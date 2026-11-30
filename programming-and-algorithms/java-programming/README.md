@@ -38,8 +38,9 @@
 | 9 | [DateTime · 열거형 · 생성자](week09-constructors/README.md) | Instant · LocalDateTime · ZonedDateTime, enum, 생성자 오버로딩과 `this()`, final · static 필드 초기화, 소멸자 |
 | 10 | [상속](week10-inheritance/README.md) | 접근 제어, 메소드 재정의, 생성자 호출 순서, 추상 클래스, 인터페이스, 바인딩, 익명 클래스, 형변환, Wrapper |
 | 11 | [예외 처리](week11-exceptions/README.md) | try-catch-finally, 다중 catch, checked / unchecked, 사용자 정의 예외, throw · throws, 상속 추가 실습 |
+| 12 | [지네릭과 컬렉션](week12-generics/README.md) | 지네릭 클래스 · 메소드, 와일드카드(`?` · `? extends` · `? super`), Iterator, Set(HashSet · TreeSet), List(ArrayList · Vector · Stack), Queue(PriorityQueue · LinkedList), Map(HashMap · TreeMap · LinkedHashMap), `Comparable` · `Comparator` |
 
-8주차 정리는 따로 없다. 12주차(지네릭과 컬렉션)와 13주차(파일 입출력)는 강의 자료만 있고 아직 정리하지 않았다.
+8주차 정리는 따로 없다. 13주차(파일 입출력)는 강의 자료만 있고 아직 정리하지 않았다.
 
 ## 코드 실행
 
