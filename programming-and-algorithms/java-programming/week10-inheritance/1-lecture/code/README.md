@@ -2,7 +2,9 @@
 
 [🏠 10주차 학습 가이드](../../README.md)
 
-강의 노트([`1-lecture/`](../))에 나온 코드를 실행할 수 있는 파일로 정리했습니다. 노트를 먼저 읽고, 여기서 코드를 실행하며 결과를 확인하세요.
+강의 노트([`1-lecture/`](../))에 나온 코드를 실행할 수 있는 파일로 정리하였다. 노트로 개념을 먼저 익힌 뒤, 여기서 코드를 실행하며 결과를 확인한다.
+
+같은 폴더의 여러 예제에 같은 이름의 클래스(A, B, Shape, Rectangle 등)가 있으므로, 대부분의 예제는 보조 클래스를 public class 안의 static 중첩 클래스로 넣어 이름이 겹치지 않게 하였다. 강의 코드처럼 파일 맨 아래에 따로 써도 동작은 같다. 강의 코드의 public class 이름이 다른 경우(Program, Test, Example 등)는 각 절에 적어 두었다.
 
 | 파일 | 내용 |
 |---|---|
@@ -14,12 +16,12 @@
 | [ConstructorOrderTest.java](#상위-클래스-생성자-호출-순서) | 부모 → 자식 생성자 순서, 소멸자(`finalize`). ⚠ `super.finalize()`를 안 부르면 부모 소멸자는 안 불림 |
 | [ConstructorChainTest.java](#상위-클래스-생성자-및-동일-클래스의-다른-생성자-호출) | `this(0, 0, 0, 0)` → `super(x, y)` 호출 순서. ⚠ `Shape()`는 불리지 않음 |
 | [AbstractShapeTest.java](#추상-클래스와-추상-메소드) | `abstract String getName()`을 추가하면 생기는 오류와 해결 |
-| [InterfaceTest.java](#인터페이스) | `IShape` / `MyShape`, `static final` 필드, `static` 메소드, 💡 `default` 메소드 |
+| [InterfaceTest.java](#인터페이스) | `IShape` / `MyShape`, `static final` 필드, `static` 메소드, `default` 메소드 |
 | [InterfaceMultipleInheritance.java](#인터페이스를-이용한-다중-상속) | `class C extends A implements IB` + `B` 객체에게 맡기기(위임) |
 | [MultipleInheritanceTest.java](#실습-자바를-이용하여-다중-상속-구현하기) | [실습] 다중 상속 구현하기: `PassengerCar`, `Truck`, `Pickup` |
-| [BindingTest.java](#상속과-바인딩) | 필드는 정적 바인딩, 메소드는 동적 바인딩 (📝 정적 타입 언어 vs 동적 바인딩) |
+| [BindingTest.java](#상속과-바인딩) | 필드는 정적 바인딩, 메소드는 동적 바인딩 (정적 타입 언어 vs 동적 바인딩) |
 | [StaticBindingTest.java](#상속과-바인딩---static) | static 필드 · 메소드는 모두 정적 바인딩 (⚠ 재정의가 아니라 숨김) |
-| [AnonymousTest.java](#익명-내부-클래스) | 익명 클래스 vs 이름 있는 클래스, 💡 람다식 |
+| [AnonymousTest.java](#익명-내부-클래스) | 익명 클래스 vs 이름 있는 클래스, 람다식 |
 | [AnonymousArgumentTest.java](#익명-내부-클래스---생성과-동시에-인수로-사용) | 익명 클래스 객체를 생성과 동시에 인수로 사용 |
 | [TypeCastingTest.java](#클래스-형변환-type-casting) | [실습] 업캐스팅 · 다운캐스팅. ⚠ `(Square) new Poly()`는 실행 오류 |
 | [InterfaceCastingTest.java](#인터페이스의-형변환) | 인터페이스 타입 변수는 인터페이스에 선언된 것만 접근 |
@@ -33,8 +35,6 @@
 ## 상속 및 접근 제어 - 같은 패키지 안에서의 접근
 
 `10-1 상속1` · 📄 [`AccessControlTest.java`](AccessControlTest.java)
-
-#### 💻 코드
 
 <!-- code: AccessControlTest.java -->
 ```java
@@ -87,7 +87,7 @@ class C {               // (3) 동일 패키지 내 비하위 클래스 (강의 
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 ---- (1) A 안에서 ----
@@ -106,38 +106,31 @@ a 는 getA() 로 : 1
 15
 ```
 
-**포인트**
+상속은 부모 클래스에 정의된 필드와 메소드를 물려받는 것이다. extends 키워드로 부모 클래스를 지정한다(`class Subclass extends Superclass { … }`). 접근자에 따라 하위 클래스에서 쓸 수 있는 부모 클래스의 기능이 제한된다.
 
-- 상속 : 부모 클래스에 정의된 필드와 메소드를 물려받는 것. extends 키워드로 부모 클래스를 지정한다.
-  ```java
-  class Subclass extends Superclass { … }
-  ```
-- 접근자에 따라 하위 클래스에서 쓸 수 있는 부모 클래스의 기능이 제한된다.
+| 위치 | private | default | protected | public |
+|---|---|---|---|---|
+| 동일 클래스 | O | O | O | O |
+| 동일 패키지 하위 클래스 | X | O | O | O |
+| 동일 패키지 비하위 클래스 | X | O | O | O |
+| 다른 패키지 하위 클래스 | X | X | O | O |
+| 다른 패키지 비하위 클래스 | X | X | X | O |
 
-```java
-                        private   default   protected   public
-동일 클래스                O         O          O          O
-동일 패키지 하위 클래스      X         O          O          O
-동일 패키지 비하위 클래스    X         O          O          O
-다른 패키지 하위 클래스      X         X          O          O
-다른 패키지 비하위 클래스    X         X          X          O
-```
+- (1) 동일 클래스: 접근자의 종류와 상관없이 모든 필드와 메소드에 접근할 수 있다(`A.test()`).
+- (2) 동일 패키지 하위 클래스: private을 뺀 나머지에 접근할 수 있다(`B.test()`).
+- (3) 동일 패키지 비하위 클래스: 하위 클래스와 똑같이 private을 뺀 나머지에 접근할 수 있다(`C.test()`).
+- (4), (5) 다른 패키지는 OtherPackageAccessTest.java에서 다룬다.
+- 같은 패키지 안에서는 default와 protected의 차이가 없다. 차이는 "다른 패키지의 하위 클래스"에서 생긴다.
+- 강의 코드에서는 (2)의 하위 클래스와 (3)의 비하위 클래스가 둘 다 이름이 B이다. 한 파일에 넣으려고 (3)을 C로 바꾸었다.
+- 이 파일의 A, B, C는 private 접근 규칙을 그대로 보여 주려고 최상위 클래스로 두었다. 한 클래스 안에 중첩 클래스로 넣으면 바깥 클래스와 private 멤버를 서로 볼 수 있어서 결과가 달라진다.
 
-- (1) 동일 클래스 : 접근자의 종류와 상관없이 모든 필드와 메소드에 접근할 수 있다.        → A.test()
-- (2) 동일 패키지 하위 클래스 : private 를 뺀 나머지에 접근할 수 있다.                   → B.test()
-- (3) 동일 패키지 비하위 클래스 : 하위 클래스와 똑같이 private 를 뺀 나머지에 접근할 수 있다. → C.test()
-- (4) (5) 다른 패키지 → OtherPackageAccessTest.java
-
-- ⚠ 자주 틀리는 부분 : private 필드도 "물려받기는" 한다. B 객체 안에는 a 가 들어 있다.<br>다만 B 의 코드에서 a 라는 이름으로 직접 쓸 수 없을 뿐이다. 부모의 public 메소드(getter 등)를 거치면 쓸 수 있다.<br>(퀴즈 2번 (2) 📝 필기 : 상속을 받으면 부모 클래스 private 데이터도 물려받는데 임의로 건드릴 수 없음)
-- 💡 같은 패키지 안에서는 default 와 protected 의 차이가 없다. 차이는 "다른 패키지의 하위 클래스"에서 생긴다.
-- 💡 강의 코드에서는 (2) 의 하위 클래스와 (3) 의 비하위 클래스가 둘 다 이름이 B 다. 한 파일에 넣으려고 (3) 을 C 로 바꿨다.
-- 💡 이 파일의 A, B, C 는 private 접근 규칙을 그대로 보여 주려고 최상위 클래스로 두었다.<br>(한 클래스 안에 중첩 클래스로 넣으면 바깥 클래스와 private 멤버를 서로 볼 수 있어서 결과가 달라진다)
+> ⚠ **주의:** private 필드도 "물려받기는" 한다. B 객체 안에는 a가 들어 있다. 다만 B의 코드에서 a라는 이름으로 직접 쓸 수 없을 뿐이다. 부모의 public 메소드(getter 등)를 거치면 쓸 수 있다. 상속을 받으면 부모 클래스의 private 데이터도 물려받지만 임의로 건드릴 수 없다(퀴즈 2번 (2)).
 
 ## 상속 및 접근 제어 - 다른 패키지에서의 접근
 
 `10-1 상속1` · 📄 [`OtherPackageAccessTest.java`](OtherPackageAccessTest.java)
 
-#### 💻 코드
+이 파일의 B, C는 AccessControlTest.java의 B, C와 이름이 겹치지 않도록 static 중첩 클래스로 넣었다. 부모 A가 다른 패키지에 있으므로 접근 규칙은 그대로이다(강의 코드에서는 (4), (5)의 클래스 이름이 둘 다 B).
 
 <!-- code: OtherPackageAccessTest.java -->
 ```java
@@ -174,7 +167,7 @@ public class OtherPackageAccessTest {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 ---- (4) 다른 패키지의 하위 클래스 ----
@@ -184,29 +177,21 @@ public class OtherPackageAccessTest {
 15
 ```
 
-**포인트**
-
-- (4) 다른 패키지 내의 하위 클래스 : protected 와 public 만 접근 가능  → B.test()
-- (5) 다른 패키지 내의 비하위 클래스 : public 만 접근 가능             → C.test()
-- 부모 클래스 A 는 otherpkg 패키지에 있다. (1-lecture/code/otherpkg/A.java)
+- (4) 다른 패키지 내의 하위 클래스: protected와 public만 접근할 수 있다(`B.test()`).
+- (5) 다른 패키지 내의 비하위 클래스: public만 접근할 수 있다(`C.test()`).
+- 부모 클래스 A는 otherpkg 패키지에 있다(1-lecture/code/otherpkg/A.java).
   ```java
   package otherpkg;
   public class A { private int a = 1; int b = 5; protected int c = 10; public int d = 15; }
   ```
+- protected = default(같은 패키지) + 다른 패키지의 하위 클래스이다. 부모가 자식에게만 물려주고 바깥에는 숨기고 싶은 멤버에 쓴다.
+- JDK 22 이상에서는 `java 1-lecture/code/OtherPackageAccessTest.java`로 실행하면 otherpkg/A.java도 자동으로 찾아 컴파일한다.
 
-- 💡 protected = default(같은 패키지) + 다른 패키지의 하위 클래스.<br>부모가 자식에게만 물려주고 바깥에는 숨기고 싶은 멤버에 쓴다.
-- ⚠ 자주 틀리는 부분 : 다른 패키지의 하위 클래스라도 "부모 타입 객체를 새로 만들어서" protected 멤버에 접근할 수는 없다.
-  ```text
-  A ob = new A();  ob.c   → ❌ error: c has protected access in A
-  ``` 자기 자신(this)이 물려받은 c 로만 접근할 수 있다.
-- 💡 이 파일의 B, C 는 같은 폴더의 다른 예제(AccessControlTest.java)의 B, C 와 이름이 겹치지 않도록 OtherPackageAccessTest 안에 static 중첩 클래스로 넣었다. 부모 A 가 다른 패키지에 있으므로 접근 규칙은 그대로다.<br>(강의 코드에서는 (4), (5) 의 클래스 이름이 둘 다 B)
-- 💡 JDK 22 이상에서는 java 1-lecture/code/OtherPackageAccessTest.java 로 실행하면 otherpkg/A.java 도 자동으로 찾아 컴파일한다.
+> ⚠ **주의:** 다른 패키지의 하위 클래스라도 "부모 타입 객체를 새로 만들어서" protected 멤버에 접근할 수는 없다. `A ob = new A();  ob.c`는 `error: c has protected access in A`이다. 자기 자신(this)이 물려받은 c로만 접근할 수 있다.
 
 ## 상속의 구조 - 부모 클래스 Car 를 상속한 SportsCar
 
 `10-1 상속1` · 📄 [`SportsCarTest.java`](SportsCarTest.java)
-
-#### 💻 코드
 
 <!-- code: SportsCarTest.java -->
 ```java
@@ -258,18 +243,17 @@ public class SportsCarTest {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 기어 : 2, 속도 : 20, 색 : red, 터보 : false
 기어 : 2, 속도 : 70, 색 : red, 터보 : true
 ```
 
-**포인트 (강의 그림을 코드로 옮긴 것)**
-
-SportsCar
+강의 그림을 코드로 옮겼다. +는 public, -는 private을 뜻하는 UML 표기이다.
 
 ```text
+SportsCar
 ┌──────────────────┐
 │ +speed           │
 │ +gear            │
@@ -283,21 +267,15 @@ SportsCar
 └──────────────────┘
 ```
 
-(+ 는 public, - 는 private 를 뜻하는 UML 표기)
-
-- 자식 클래스 SportsCar 에는 turbo, setTurbo() 만 새로 쓰면 된다.<br>나머지는 부모 Car 에서 물려받으므로 다시 쓸 필요가 없다. → 소프트웨어 재사용성 증가
-- 부모 : 기능을 물려주는 클래스 (부모, 상위, 슈퍼 클래스)<br>자식 : 기능을 받는 클래스 (자식, 하위, 파생 클래스)
-
-- 💡 자바에는 bool 이 없다. 그림의 bool 은 boolean 으로 썼다.
-- 💡 그림에는 필드의 자료형과 메소드의 내용이 없어서 간단히 채웠다. (speed 는 int, color 는 String 등)
-- 💡 자식 객체는 부모의 필드와 자기 필드를 "모두" 가진다. 하지만 부모 객체(new Car())에는 turbo 가 없다.
-- 💡 같은 폴더의 다른 예제와 클래스 이름이 겹치지 않도록 SportsCarTest 안에 static 중첩 클래스로 넣었다.
+- 자식 클래스 SportsCar에는 turbo, `setTurbo()`만 새로 쓰면 된다. 나머지는 부모 Car에서 물려받으므로 다시 쓸 필요가 없다. 소프트웨어 재사용성이 높아진다.
+- 부모는 기능을 물려주는 클래스(부모, 상위, 슈퍼 클래스)이고, 자식은 기능을 받는 클래스(자식, 하위, 파생 클래스)이다.
+- 자바에는 bool이 없다. 그림의 bool은 boolean으로 썼다.
+- 그림에는 필드의 자료형과 메소드의 내용이 없어서 간단히 채웠다(speed는 int, color는 String 등).
+- 자식 객체는 부모의 필드와 자기 필드를 "모두" 가진다. 하지만 부모 객체(`new Car()`)에는 turbo가 없다.
 
 ## 메소드 재정의 (method overriding)
 
 `10-1 상속1` · 📄 [`MethodOverridingTest.java`](MethodOverridingTest.java)
-
-#### 💻 코드
 
 <!-- code: MethodOverridingTest.java -->
 ```java
@@ -356,7 +334,7 @@ public class MethodOverridingTest {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 ---- B 객체 ----
@@ -371,48 +349,43 @@ A.f1(int) : x = 5
 StackOverflowError : 자기 자신을 끝없이 호출했다
 ```
 
-**포인트**
+메소드 재정의는 상위 클래스의 메소드를 "똑같은 형태"(이름이 같고, 인수의 개수와 타입도 같다)로 다시 정의하는 것이다.
 
-- 메소드 재정의 : 상위 클래스의 메소드를 "똑같은 형태"로 다시 정의하는 것<br>(이름이 같고, 인수의 개수와 타입도 같다)
-  ```java
-  class A {                  class B extends A {
-      void f1() {...}            // A 의 f1() 도 사용 가능
-      void f1(int x) {...}       void f1(int x) {...}         // A 의 인수 한 개 f1 을 재정의
-  }                              void f1(int x, int y) {...}  // B 에 새로 추가된 인수 두 개 f1
-                             }
-  ```
-- 재정의되는 메소드 안에서 기존 메소드를 그냥 부르면 "자기 자신"을 다시 부르게 되어 재귀에 빠질 위험이 있다.
-  ```java
-  void f1(int x) { f1(5); ... }         // ❌ 재귀 호출로 인한 무한 반복
-  void f1(int x) { super.f1(5); ... }   // ✅ 올바른 기존 메소드 호출
-  ```
+```java
+class A {                  class B extends A {
+    void f1() {...}            // A 의 f1() 도 사용 가능
+    void f1(int x) {...}       void f1(int x) {...}         // A 의 인수 한 개 f1 을 재정의
+}                              void f1(int x, int y) {...}  // B 에 새로 추가된 인수 두 개 f1
+                           }
+```
 
-- 📝 필기 (퀴즈 1번 (1)) : 자식 클래스에서 재정의된 부모 클래스의 메소드를 호출하려면 super.메소드이름() 으로 호출한다.<br>자식이 재정의하면 부모의 메소드는 가려진다. 그래서 그냥 메소드이름() 으로 부르면 자식의 메소드가 실행된다.
-- 📝 필기 (퀴즈 1번 (2)) : 중복 정의(overloading) vs 재정의(overriding)
-  ```text
-                중복 정의 (Overloading)               재정의 (Overriding)
-  관계          주로 같은 클래스 안 (상속 관계도 가능)  반드시 부모 - 자식 상속 관계
-  메소드 이름   같음                                   같음
-  매개변수      반드시 달라야 함 (개수, 타입)           반드시 같아야 함
-  반환형        상관없음                               같아야 함 (또는 하위 타입)
-  접근 지정자   상관없음                               부모보다 좁은 범위로 변경 불가
-  목적          같은 기능에 여러 입력을 처리 (편의성)   부모의 기능을 자식에 맞게 변경 (다형성)
-  ```
-- 📝 필기 (퀴즈 1번 (3)) : 자식 클래스에 부모 클래스의 멤버 함수와 시그니처(이름 + 매개변수 목록)가 같은 함수가 있으면 → 재정의.<br>시그니처(매개변수)가 다르면 중복 정의다. 그래서 위 B 의 f1(int, int) 는 "상속 관계에서의 중복 정의"다.
-- 📝 필기 (퀴즈 1번 (4)) : 재정의는 부모로부터 물려받은 기본 기능을 자식 클래스의 특성에 맞게 바꾸거나 확장할 때 쓴다.<br>→ 특수화(예 : Animal 의 소리내기() 를 Dog 는 "멍멍", Cat 은 "야옹"으로), 다형성과 동적 바인딩(10-3)
+재정의되는 메소드 안에서 기존 메소드를 그냥 부르면 "자기 자신"을 다시 부르게 되어 재귀에 빠질 위험이 있다.
 
-- 💡 @Override 를 붙이면 컴파일러가 "정말 부모에 같은 메소드가 있는지" 검사해 준다.<br>f1(int x) 를 f1(long x) 처럼 잘못 쓰면 재정의가 아니라 새 메소드(중복 정의)가 되는데, @Override 가 있으면 오류로 알려 준다.
-  ```text
-  error: method does not override or implement a method from a supertype
-  ```
-- 💡 아래 BadB 의 무한 재귀는 실제로 실행하면 StackOverflowError 로 끝난다. 확인용으로 try-catch 로 잡았다. (예외 처리는 11강)
-- 💡 같은 폴더의 다른 예제와 클래스 이름(A, B)이 겹치지 않도록 MethodOverridingTest 안에 static 중첩 클래스로 넣었다.<br>강의 코드처럼 파일 맨 아래에 따로 써도 동작은 같다.
+```java
+void f1(int x) { f1(5); ... }         // ❌ 재귀 호출로 인한 무한 반복
+void f1(int x) { super.f1(5); ... }   // ✅ 올바른 기존 메소드 호출
+```
+
+- 자식 클래스에서 재정의된 부모 클래스의 메소드를 호출하려면 `super.메소드이름()`으로 호출한다(퀴즈 1번 (1)). 자식이 재정의하면 부모의 메소드는 가려지므로, 그냥 `메소드이름()`으로 부르면 자식의 메소드가 실행된다.
+- 자식 클래스에 부모 클래스의 멤버 함수와 시그니처(이름 + 매개변수 목록)가 같은 함수가 있으면 재정의이다(퀴즈 1번 (3)). 시그니처(매개변수)가 다르면 중복 정의이다. 그래서 위 B의 `f1(int, int)`는 "상속 관계에서의 중복 정의"이다.
+- 재정의는 부모로부터 물려받은 기본 기능을 자식 클래스의 특성에 맞게 바꾸거나 확장할 때 쓴다(퀴즈 1번 (4)). 특수화(예: Animal의 소리내기()를 Dog는 "멍멍", Cat은 "야옹"으로)와 다형성 · 동적 바인딩(10-3)에 쓰인다.
+- `@Override`를 붙이면 컴파일러가 "정말 부모에 같은 메소드가 있는지" 검사해 준다. `f1(int x)`를 `f1(long x)`처럼 잘못 쓰면 재정의가 아니라 새 메소드(중복 정의)가 되는데, `@Override`가 있으면 `error: method does not override or implement a method from a supertype` 오류로 알려 준다.
+- BadB의 무한 재귀는 실제로 실행하면 StackOverflowError로 끝난다. 확인용으로 try-catch로 잡았다(예외 처리는 11강).
+
+### 중복 정의(overloading) vs 재정의(overriding) (퀴즈 1번 (2))
+
+| 구분 | 중복 정의 (Overloading) | 재정의 (Overriding) |
+|---|---|---|
+| 관계 | 주로 같은 클래스 안 (상속 관계도 가능) | 반드시 부모 - 자식 상속 관계 |
+| 메소드 이름 | 같음 | 같음 |
+| 매개변수 | 반드시 달라야 함 (개수, 타입) | 반드시 같아야 함 |
+| 반환형 | 상관없음 | 같아야 함 (또는 하위 타입) |
+| 접근 지정자 | 상관없음 | 부모보다 좁은 범위로 변경 불가 |
+| 목적 | 같은 기능에 여러 입력을 처리 (편의성) | 부모의 기능을 자식에 맞게 변경 (다형성) |
 
 ## final 메소드와 final 클래스
 
 `10-1 상속1` · 📄 [`FinalMethodTest.java`](FinalMethodTest.java)
-
-#### 💻 코드
 
 <!-- code: FinalMethodTest.java -->
 ```java
@@ -455,15 +428,13 @@ public class FinalMethodTest {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 Parent.show() : final 이라 재정의할 수 없음
 Child.hello() : 재정의함
 Last 는 final 클래스라 상속할 수 없음
 ```
-
-**포인트**
 
 - final 키워드가 붙은 메소드는 하위 클래스에서 재정의할 수 없다.
 - 클래스 앞에 final 키워드가 붙으면 상속할 수 없다.
@@ -478,22 +449,21 @@ final class Last {...}
 class Next extends Last {...}  // ❌ error: cannot inherit from final Last
 ```
 
-**💡 final 의 세 가지 쓰임**
+final의 세 가지 쓰임은 다음과 같다.
 
-```text
-final 변수   : 값을 한 번만 정할 수 있다 (상수, 2강 · 9강)
-```
+| 대상 | 의미 |
+|---|---|
+| final 변수 | 값을 한 번만 정할 수 있다 (상수, 2강 · 9강) |
+| final 메소드 | 재정의할 수 없다 |
+| final 클래스 | 상속할 수 없다. 예: String, Integer, Math는 final 클래스라서 `extends String`은 오류 |
 
-final 메소드 : 재정의할 수 없다<br>final 클래스 : 상속할 수 없다. 예) String, Integer, Math 는 final 클래스라서 extends String 은 오류
-
-- 💡 final 메소드도 "물려받아서 호출하는 것"은 된다. 바꿀 수만 없다.
-- 💡 같은 폴더의 다른 예제와 클래스 이름이 겹치지 않도록 FinalMethodTest 안에 static 중첩 클래스로 넣었다.
+final 메소드도 "물려받아서 호출하는 것"은 된다. 바꿀 수만 없다.
 
 ## 상위 클래스 생성자 호출 순서
 
 `10-1 상속1` · 📄 [`ConstructorOrderTest.java`](ConstructorOrderTest.java)
 
-#### 💻 코드
+강의 코드의 public class 이름은 Program이다.
 
 <!-- code: ConstructorOrderTest.java -->
 ```java
@@ -557,7 +527,7 @@ public class ConstructorOrderTest {
 ```
 <!-- /code -->
 
-#### 실행 결과 (아래 두 줄씩의 소멸자 출력은 실행마다 다를 수 있음)
+**실행 결과** (소멸자 출력은 실행마다 다를 수 있다)
 
 ```text
 ---- 강의 코드 ----
@@ -572,10 +542,7 @@ RectangleSuper 소멸자
 Shape 소멸자
 ```
 
-**포인트**
-
-- 자식 클래스는 부모 클래스로부터 상속받은 멤버들이 있다. 그것을 초기화하기 위해 부모 클래스의 생성자도 자동으로 호출된다.
-- 자식 클래스의 객체가 생성될 때 당연히 자식 클래스의 생성자가 호출된다. 이때 부모 클래스 생성자도 호출될까? → 호출된다.
+자식 클래스는 부모 클래스로부터 상속받은 멤버들이 있다. 그것을 초기화하기 위해 부모 클래스의 생성자도 자동으로 호출된다. 즉 자식 클래스의 객체가 생성될 때 자식 클래스의 생성자뿐 아니라 부모 클래스 생성자도 호출된다.
 
 ```text
 객체의 생성   [부모 클래스 생성자] → [자식 클래스 생성자]
@@ -585,25 +552,25 @@ Shape 소멸자
 객체의 소멸   [부모 클래스 소멸자] ← [자식 클래스 소멸자]
 ```
 
-\* 위의 순서는 일반적인 얘기다. 소멸자의 실행 순서는 보장할 수 없다. 가비지 컬렉터에 따른다.
+위의 순서는 일반적인 이야기이다. 소멸자의 실행 순서는 보장할 수 없고 가비지 컬렉터에 따른다. C++에서 소멸자는 생성자의 역순으로 호출되지만, Java의 경우 가비지 컬렉터에 따라 달라질 수 있다.
 
-- C++ 에서 소멸자는 (생성자의) 역순으로 호출되지만, Java 의 경우 가비지 컬렉터에 따라 달라질 수 있다.
+퀴즈 2번의 O/X는 다음과 같다.
 
-- 📝 필기 (퀴즈 2번 (1)) : 자식 클래스의 생성자가 부모 클래스의 생성자를 명시적으로 호출하지 않아도 컴파일러가 자동으로 부모의 기본 생성자 super() 를 (자식 생성자의 첫 줄에) 넣어 호출한다.<br>→ "호출되지 않는다" 는 X
-- 📝 필기 (퀴즈 2번 (3)) : 부모가 (먼저) 호출이 되고 자식이 호출이 됨. → "자식 생성자가 먼저" 는 X 자식이 부모의 멤버를 쓰려면 부모 쪽 멤버가 먼저 초기화되어 있어야 하기 때문이다.
-- 📝 필기 (퀴즈 2번 (4)) : 소멸자는 자식 → 부모 순서(생성자의 역순)라는 문제는 O.<br>자바에서는 소멸자가 없는 형태로 가고 있어서 (수업에서는) 중복 정답 처리하겠다고 했다. C++ 등에서는 이러하니 알아둘 것.
+- (1) 자식 클래스의 생성자가 부모 클래스의 생성자를 명시적으로 호출하지 않아도, 컴파일러가 자동으로 부모의 기본 생성자 `super()`를 자식 생성자의 첫 줄에 넣어 호출한다. 그래서 "호출되지 않는다"는 X이다.
+- (3) 부모가 먼저 호출되고 그다음 자식이 호출된다. 그래서 "자식 생성자가 먼저"는 X이다. 자식이 부모의 멤버를 쓰려면 부모 쪽 멤버가 먼저 초기화되어 있어야 하기 때문이다.
+- (4) 소멸자는 자식 → 부모 순서(생성자의 역순)라는 문제는 O이다. 자바는 소멸자가 없는 방향으로 가고 있어서 수업에서는 중복 정답으로 처리하였다. C++ 등에서는 이 순서가 적용되므로 알아 둔다.
 
-- ⚠ 자주 틀리는 부분 : 강의 코드의 main 은 static void main(string args\[]) 이다.<br>자바의 문자열 클래스는 대문자 String 이고, main 에는 public 이 있어야 시작점이 된다. (C# 은 소문자 string 을 쓴다)
-    - ✅ public static void main(String\[] args)   (String args\[] 처럼 써도 된다)
-- ⚠ 자주 틀리는 부분 : 자바의 finalize() 는 C++ 소멸자와 달리 부모 것이 자동으로 호출되지 않는다.<br>Rectangle 처럼 finalize() 를 재정의하고 super.finalize() 를 부르지 않으면 "Shape 소멸자" 는 출력되지 않는다.<br>부모 쪽 정리도 하려면 RectangleSuper 처럼 마지막에 super.finalize() 를 직접 호출해야 한다.
-- ⚠ finalize() 는 JDK 9 부터 deprecated, JDK 18 부터 삭제 예정(for removal)이다. 컴파일하면 경고가 나온다.<br>호출 시점도, 호출 여부도 보장되지 않는다. (9-3 소멸자, week09 FinalizeTest.java)<br>그래서 System.gc() 로 가비지 컬렉션을 "요청"하고 잠깐 기다렸다. 보통은 출력되지만 순서와 출력 여부는 실행마다 다를 수 있다.
-- 💡 강의 코드의 public class 이름은 Program. 같은 폴더의 다른 예제와 겹치지 않도록 Shape, Rectangle 을 ConstructorOrderTest 안에 static 중첩 클래스로 넣었다.
+> ⚠ **주의:** 강의 코드의 main은 `static void main(string args[])`이다. 자바의 문자열 클래스는 대문자 String이고, main에는 public이 있어야 시작점이 된다(C#은 소문자 string을 쓴다). `public static void main(String[] args)`로 써야 한다(`String args[]`처럼 써도 된다).
+
+> ⚠ **주의:** 자바의 `finalize()`는 C++ 소멸자와 달리 부모 것이 자동으로 호출되지 않는다. Rectangle처럼 `finalize()`를 재정의하고 `super.finalize()`를 부르지 않으면 "Shape 소멸자"는 출력되지 않는다. 부모 쪽 정리도 하려면 RectangleSuper처럼 마지막에 `super.finalize()`를 직접 호출해야 한다.
+
+> ⚠ **주의:** `finalize()`는 JDK 9부터 deprecated, JDK 18부터 삭제 예정(for removal)이라 컴파일하면 경고가 나온다. 호출 시점도, 호출 여부도 보장되지 않는다(9-3 소멸자, week09 FinalizeTest.java). 그래서 `System.gc()`로 가비지 컬렉션을 "요청"하고 잠깐 기다렸다. 보통은 출력되지만 순서와 출력 여부는 실행마다 다를 수 있다.
 
 ## 상위 클래스 생성자 및 동일 클래스의 다른 생성자 호출
 
 `10-1 상속1` · 📄 [`ConstructorChainTest.java`](ConstructorChainTest.java)
 
-#### 💻 코드
+강의 코드의 public class 이름은 Program이고, main은 `static void main(string[] args)`이다. 자바에서는 `public static void main(String[] args)`로 쓴다.
 
 <!-- code: ConstructorChainTest.java -->
 ```java
@@ -651,7 +618,7 @@ public class ConstructorChainTest {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 Shape 유인 생성자
@@ -662,11 +629,9 @@ Shape 유인 생성자
 Shape 생성자
 ```
 
-**포인트**
-
-- 자식 클래스에서 부모 클래스의 "특정" 생성자를 호출할 때는 super 키워드를 사용한다.  → super(x, y);
-- 같은 클래스의 다른 생성자를 호출할 때는 this 키워드를 사용한다.                    → this(0, 0, 0, 0);
-- 부모 생성자 호출은 코드 제일 앞에 위치시켜야 한다. (this(...) 도 마찬가지)
+- 자식 클래스에서 부모 클래스의 "특정" 생성자를 호출할 때는 super 키워드를 사용한다(`super(x, y);`).
+- 같은 클래스의 다른 생성자를 호출할 때는 this 키워드를 사용한다(`this(0, 0, 0, 0);`).
+- 부모 생성자 호출은 코드 제일 앞에 위치시켜야 한다(`this(...)`도 마찬가지).
 
 ```text
 new Rectangle() 의 실행 순서
@@ -677,21 +642,18 @@ new Rectangle() 의 실행 순서
     └ "Rectangle 생성자" 출력
 ```
 
-- 📝 필기 (퀴즈 2번 (2)) : 공개된 메소드를 사용하든지, 부모 생성자에서 호출하는 방향으로 초기화해야 한다.<br>→ 자식은 부모의 private 필드(x, y)를 직접 대입할 수 없으므로 super(x, y) 로 부모 생성자에게 맡긴다.
-- 📝 필기 (퀴즈 3번 (7)) : super() 로 부모 클래스 생성자를 호출해 초기화.
+- 부모의 private 필드는 공개된 메소드를 사용하든지, 부모 생성자에서 호출하는 방향으로 초기화해야 한다(퀴즈 2번 (2)). 자식은 부모의 private 필드(x, y)를 직접 대입할 수 없으므로 `super(x, y)`로 부모 생성자에게 맡긴다. 즉 `super()`로 부모 클래스 생성자를 호출해 초기화한다(퀴즈 3번 (7)).
+- JDK 25(JEP 513)부터는 `super(...)` / `this(...)` 앞에 this를 쓰지 않는 문장(인수 검사 등)을 쓸 수 있다. 시험은 수업 기준 "생성자 호출은 첫 문장"으로 답한다(9-3).
 
-- ⚠ 자주 틀리는 부분 : 강의 코드의 Shape() 는 this(0, 0) 을 부르는데, 결과에는 "Shape 생성자" 가 나오지 않는다.<br>Rectangle(int, int, int, int) 가 super(x, y) 로 Shape(int, int) 를 "직접" 고르기 때문에 Shape() 는 한 번도 불리지 않는다.<br>(super(...) 를 안 썼다면 컴파일러가 super() 를 넣어서 Shape() → this(0, 0) 순서로 불렸을 것)
-- ⚠ 자주 틀리는 부분 : 한 생성자 안에서 this(...) 와 super(...) 를 함께 쓸 수 없다. 둘 다 "첫 문장"이어야 하기 때문이다.<br>그래서 Rectangle() 은 this(...) 로 다른 생성자에게 넘기고, 그 생성자가 super(...) 를 부른다.
-- ⚠ 자주 틀리는 부분 : 부모에 매개변수 없는 생성자가 없으면, 자식 생성자에서 super(...) 를 꼭 써야 한다.<br>(컴파일러가 넣는 super() 가 부를 생성자가 없어서 error: constructor Shape in class Shape cannot be applied to given types)
-- 💡 JDK 25 (JEP 513) 부터는 super(...) / this(...) 앞에 this 를 쓰지 않는 문장(인수 검사 등)을 쓸 수 있다.<br>시험은 수업 기준 "생성자 호출은 첫 문장" 으로 답한다. (9-3)
-- 💡 강의 코드의 main 은 static void main(string\[] args) 이다. 자바에서는 public static void main(String\[] args).
-- 💡 같은 폴더의 다른 예제와 겹치지 않도록 Shape, Rectangle 을 ConstructorChainTest 안에 static 중첩 클래스로 넣었다.<br>(강의 코드의 public class 이름은 Program)
+> ⚠ **주의:** 강의 코드의 `Shape()`는 `this(0, 0)`을 부르는데, 결과에는 "Shape 생성자"가 나오지 않는다. `Rectangle(int, int, int, int)`가 `super(x, y)`로 `Shape(int, int)`를 "직접" 고르기 때문에 `Shape()`는 한 번도 불리지 않는다. `super(...)`를 쓰지 않았다면 컴파일러가 `super()`를 넣어서 `Shape()` → `this(0, 0)` 순서로 불렸을 것이다.
+
+> ⚠ **주의:** 한 생성자 안에서 `this(...)`와 `super(...)`를 함께 쓸 수 없다. 둘 다 "첫 문장"이어야 하기 때문이다. 그래서 `Rectangle()`은 `this(...)`로 다른 생성자에게 넘기고, 그 생성자가 `super(...)`를 부른다.
+
+> ⚠ **주의:** 부모에 매개변수 없는 생성자가 없으면, 자식 생성자에서 `super(...)`를 꼭 써야 한다. 컴파일러가 넣는 `super()`가 부를 생성자가 없어서 `error: constructor Shape in class Shape cannot be applied to given types`가 난다.
 
 ## 추상 클래스와 추상 메소드
 
 `10-2 상속2` · 📄 [`AbstractShapeTest.java`](AbstractShapeTest.java)
-
-#### 💻 코드
 
 <!-- code: AbstractShapeTest.java -->
 ```java
@@ -744,7 +706,7 @@ public class AbstractShapeTest {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 Shape 생성자
@@ -755,41 +717,33 @@ Circle 생성자
 이름 : 원
 ```
 
-**포인트**
-
-- 추상 메소드 : 메소드 선언만 있고 구현(몸체 { })이 없는 메소드. abstract 키워드를 쓴다.
-  ```text
-  abstract String getName();      ← 끝에 { } 대신 ; 를 쓴다
-  ```
+- 추상 메소드는 메소드 선언만 있고 구현(몸체 `{ }`)이 없는 메소드이다. abstract 키워드를 쓰며, 끝에 `{ }` 대신 `;`를 쓴다(`abstract String getName();`).
 - 상속받는 클래스에서 내부를 구현하여 사용한다.
-- 추상 메소드가 하나라도 있는 클래스는 클래스 앞에 abstract 키워드를 붙여야 한다. (추상 클래스)
-- 추상 클래스로부터 객체를 생성할 수 없다.  new Shape()  → ❌
-- 추상 메소드를 모두 구현해야 일반 클래스가 된다.
+- 추상 메소드가 하나라도 있는 클래스는 클래스 앞에 abstract 키워드를 붙여야 한다(추상 클래스). abstract를 붙이지 않으면 컴파일 오류이다(퀴즈 2번 (5): O).
+- 추상 클래스로부터 객체를 생성할 수 없다(`new Shape()` → ❌).
+- 추상 클래스를 상속할 경우, 자식 클래스도 추상 클래스로 선언하든지 아니면 부모 클래스의 추상 메소드를 모두 재정의해 주면 된다(퀴즈 2번 (6): O). 추상 메소드를 모두 구현해야 일반 클래스가 된다.
+- 추상 클래스도 일반 필드, 일반 메소드, 생성자를 가질 수 있다(Shape의 x, y와 생성자). 생성자는 `new Shape()`로 직접 부를 수는 없지만, 자식 객체를 만들 때 `super()`로 불린다.
+- 추상 클래스 타입의 "변수"는 만들 수 있다. `Shape s = new Rectangle();`이면 실제 객체의 `getName()`이 실행된다.
 
-\[생각해 보기] 앞의 예제(ConstructorOrderTest.java)의 Shape 클래스 안에 abstract String getName(); 을 추가하면?
+### [생각해 보기] Shape 클래스 안에 `abstract String getName();`을 추가하면?
 
-1. Shape 클래스 오류. 추가한 메소드가 추상 메소드이므로 당연히 Shape 도 추상 클래스다. → 클래스명 앞에 abstract 를 추가
-  ```text
-  error: Shape is not abstract and does not override abstract method getName() in Shape
-  ```
-2. Rectangle 클래스도 오류. 추상 클래스를 상속받았으므로 Rectangle 도 추상 클래스다.<br>→ 추상 메소드인 getName 메소드를 재정의하든지, 아니면 클래스명 앞에 abstract 키워드를 붙여야 한다.
-  ```text
-  error: Rectangle is not abstract and does not override abstract method getName() in Shape
-  ```
-3. 추상 메소드 구현 팁 (이클립스) : 클래스명 밑에 빨간 줄이 생기는데, 마우스를 갖다 대면 팝업창이 뜬다.<br>그중에 "Add unimplemented methods" 를 선택하면 구현해야 할 메소드의 골격이 자동으로 추가된다.<br>(IntelliJ 에서는 Alt + Enter → Implement methods)
+앞의 예제(ConstructorOrderTest.java)의 Shape에 추상 메소드를 추가한 경우이다.
 
-- 📝 필기 (퀴즈 2번 (5)) : 추상 메소드는 abstract 가 붙고, 이게 하나라도 존재하면 그 클래스도 추상 클래스 abstract class 로 선언되어야 한다. → O (abstract 를 안 붙이면 컴파일 오류)
-- 📝 필기 (퀴즈 2번 (6)) : 추상 클래스를 상속할 경우, 자식 클래스도 추상 클래스로 선언하든지 아니면 부모 클래스의 추상 메소드를 (모두) 재정의해 주면 된다. → O
-
-- 💡 추상 클래스도 일반 필드, 일반 메소드, 생성자를 가질 수 있다. (아래 Shape 의 x, y 와 생성자)<br>생성자는 new Shape() 로 직접 부를 수는 없지만, 자식 객체를 만들 때 super() 로 불린다.
-- 💡 추상 클래스 타입의 "변수"는 만들 수 있다.  Shape s = new Rectangle();  → 실제 객체의 getName() 이 실행된다.
-- 💡 같은 폴더의 다른 예제와 겹치지 않도록 Shape, Rectangle 을 AbstractShapeTest 안에 static 중첩 클래스로 넣었다.
+1. Shape 클래스가 오류이다. 추가한 메소드가 추상 메소드이므로 Shape도 추상 클래스여야 한다. 클래스명 앞에 abstract를 추가한다.
+   ```text
+   error: Shape is not abstract and does not override abstract method getName() in Shape
+   ```
+2. Rectangle 클래스도 오류이다. 추상 클래스를 상속받았으므로 Rectangle도 추상 클래스가 된다. 추상 메소드인 getName 메소드를 재정의하든지, 아니면 클래스명 앞에 abstract 키워드를 붙여야 한다.
+   ```text
+   error: Rectangle is not abstract and does not override abstract method getName() in Shape
+   ```
+3. 추상 메소드 구현 팁(이클립스): 클래스명 밑에 빨간 줄이 생기는데, 마우스를 갖다 대면 팝업창이 뜬다. 그중에 "Add unimplemented methods"를 선택하면 구현해야 할 메소드의 골격이 자동으로 추가된다. IntelliJ에서는 Alt + Enter → Implement methods이다.
 
 ## 인터페이스
 
 `10-2 상속2` · 📄 [`InterfaceTest.java`](InterfaceTest.java)
 
-#### 💻 코드
+IShape, MyShape를 InterfaceTest 안에 중첩해서 넣었다. 중첩된 interface는 자동으로 static이다.
 
 <!-- code: InterfaceTest.java -->
 ```java
@@ -846,7 +800,7 @@ public class InterfaceTest {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 이름 : 정육면체 (한 변 2.0)
@@ -857,9 +811,7 @@ hoho
 기본 구현 : 정육면체 (한 변 2.0)
 ```
 
-**포인트**
-
-- 인터페이스 : 모든 메소드가 다 추상 메소드인 클래스. 객체가 가져야 할 기능만을 명시한 것
+- 인터페이스는 모든 메소드가 다 추상 메소드인 클래스로, 객체가 가져야 할 기능만을 명시한 것이다.
 - 추상 클래스와 같이 인터페이스로 객체를 생성할 수 없다.
 - 상속(extends)과 다르게 implements 키워드를 사용한다.
   ```java
@@ -869,55 +821,54 @@ hoho
       public String getName();                public String getName() {...}
   }                                       }
   ```
-- 일반 필드는 불가, static final 필드는 허용한다. (선언과 동시에 초기화)
-  ```java
-  int x = 3;      // ⇒ static final int x = 3 으로 바뀐다
-  ```
-- 일반 메소드는 불가, static 메소드는 허용한다.
+- 일반 필드는 불가하고, static final 필드는 허용한다(선언과 동시에 초기화). `int x = 3;`은 `static final int x = 3`으로 바뀐다. x는 static final이므로 `IShape.x`로 쓰고 값을 바꿀 수 없다(`IShape.x = 5;` → ❌ cannot assign a value to final variable x).
+- 일반 메소드는 불가하고, static 메소드는 허용한다.
   ```java
   public void print() { System.out.println("hoho"); }          // ❌ 불가 (몸체가 있는 일반 메소드)
   public static void print() { System.out.println("hoho"); }   // ✅ static 메소드는 가능
   ```
 
-**추상 클래스와 인터페이스의 공통점과 차이점**
+### 퀴즈 2번 (7) ~ (9)
+
+- 인터페이스는 모든 메소드들이 추상 메소드(abstract)인 형태라고 보면 된다. 메소드만 선언하는 것이 아니라 필드도 올 수 있지만, 일반 필드가 아니라 static 필드만 올 수 있다. 그래서 "필드는 올 수 없고 추상 메소드만 올 수 있다"는 X이다(상수 필드 public static final이 올 수 있다).
+- 인터페이스에는 정적 메소드가 올 수 있다 → O. Java 8부터이며 `인터페이스이름.정적메소드()`로 호출한다.
+- 인터페이스에는 일반 필드는 허용되지 않지만 final 필드는 허용된다 → O. 일반 필드처럼 선언해도 내부적으로 (public static) final로 취급되며, 그래서 필드 선언 시 초기화해야 한다(`int MAX = 10;` → `public static final int MAX = 10;`).
+
+### 자동으로 붙는 키워드
+
+인터페이스 안에서는 public, abstract, static final을 쓰지 않아도 자동으로 붙는다.
+
+```java
+double area();          // ⇒  public abstract double area();
+int x = 3;              // ⇒  public static final int x = 3;
+```
+
+그래서 구현하는 클래스의 메소드는 반드시 public이어야 한다(부모보다 좁은 접근 범위로 재정의할 수 없다). `double area() {...}`처럼 public을 빼면 `error: attempting to assign weaker access privileges; was public`이 난다.
+
+### default 메소드 (Java 8)
+
+Java 8부터 인터페이스에도 몸체가 있는 메소드를 넣을 수 있다. 단, default나 static을 붙여야 한다.
+
+```java
+default void hello() { System.out.println("기본 구현"); }   // 구현 클래스가 그대로 쓰거나 재정의
+```
+
+그래서 수업의 "인터페이스는 일반 메소드가 없다"는 Java 7까지의 설명이다. 시험은 수업 기준으로 답한다.
+
+### 추상 클래스와 인터페이스의 공통점과 차이점
 
 - 추상 클래스와 인터페이스는 객체를 생성할 수 없다.
 - 파생 클래스에서 추상 메소드를 모두 구현해 주어야만 일반 클래스가 된다.
 - 추상 클래스의 모든 메소드가 추상 메소드이면 인터페이스로 바꿀 수 있다.
-- 추상 클래스에는 일반 메소드가 있을 수 있다. (인터페이스는 없음 → 💡 아래 default 메소드 참고)
-- 인터페이스는 다중 상속을 지원한다. (추상 클래스는 불가)
-- 추상 클래스 하나와 인터페이스 여러 개를 함께 상속할 수 있다.
-  ```java
-  class B extends A implements IShape { ... }
-  ```
-
-- 📝 필기 (퀴즈 2번 (7)) : 인터페이스는 모든 메소드들이 추상 메소드 abstract 인 형태라고 보면 된다.<br>메소드만 선언하는 게 아니라 필드도 올 수 있지만, 일반 필드가 아니라 static 필드만 올 수 있다.<br>→ "필드는 올 수 없고 추상 메소드만 올 수 있다" 는 X (상수 필드 public static final 이 올 수 있다)
-- 📝 필기 (퀴즈 2번 (8)) : 인터페이스에는 정적 메소드가 올 수 있다. → O (Java 8 부터. 인터페이스이름.정적메소드() 로 호출)
-- 📝 필기 (퀴즈 2번 (9)) : 인터페이스에는 일반 필드는 허용되지 않지만 final 필드는 허용된다.<br>일반 필드처럼 선언해도 내부적으로 (public static) final 로 취급되며, 그래서 필드 선언 시 초기화해야 한다. → O
-  ```java
-  int MAX = 10;  →  public static final int MAX = 10;
-  ```
-
-- 💡 인터페이스 안에서는 public, abstract, static final 을 안 써도 자동으로 붙는다.
-  ```java
-  double area();          ⇒  public abstract double area();
-  int x = 3;              ⇒  public static final int x = 3;
-  ```<br>그래서 구현하는 클래스의 메소드는 반드시 public 이어야 한다. (부모보다 좁은 접근 범위로 재정의 불가)
-  ```text
-  double area() {...}     ← public 을 빼면 error: attempting to assign weaker access privileges; was public
-  ```
-- 💡 Java 8 부터 인터페이스에도 몸체가 있는 메소드를 넣을 수 있다. 단, default 나 static 을 붙여야 한다.
-  ```java
-  default void hello() { System.out.println("기본 구현"); }   // 구현 클래스가 그대로 쓰거나 재정의
-  ```<br>그래서 수업의 "인터페이스는 일반 메소드가 없다" 는 Java 7 까지의 설명이다. 시험은 수업 기준으로 답한다.
-- 💡 x 는 static final 이므로 IShape.x 로 쓰고, 값을 바꿀 수 없다.  IShape.x = 5;  → ❌ cannot assign a value to final variable x
-- 💡 같은 폴더의 다른 예제와 겹치지 않도록 IShape, MyShape 를 InterfaceTest 안에 중첩해서 넣었다.<br>(중첩된 interface 는 자동으로 static 이다)
+- 추상 클래스에는 일반 메소드가 있을 수 있다(인터페이스는 없다. 단, 위 default 메소드 참고).
+- 인터페이스는 다중 상속을 지원한다(추상 클래스는 불가).
+- 추상 클래스 하나와 인터페이스 여러 개를 함께 상속할 수 있다(`class B extends A implements IShape { ... }`).
 
 ## 인터페이스를 이용한 다중 상속
 
 `10-2 상속2` · 📄 [`InterfaceMultipleInheritance.java`](InterfaceMultipleInheritance.java)
 
-#### 💻 코드
+강의 코드는 public class A, B, C를 한 화면에 보여 준다. 실제로는 public class는 파일마다 하나라서 파일을 나눠야 하므로, 여기서는 static 중첩 클래스로 넣었다.
 
 <!-- code: InterfaceMultipleInheritance.java -->
 ```java
@@ -964,7 +915,7 @@ public class InterfaceMultipleInheritance {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 A.f1()
@@ -977,10 +928,8 @@ C.h2()
 B.g1()
 ```
 
-**포인트**
-
-- 자바는 클래스를 두 개 이상 extends 할 수 없다.  class C extends A, B  → ❌
-- 대신 클래스 하나를 상속하고(extends A), 인터페이스(IB)를 구현한다.<br>인터페이스의 메소드는 그 인터페이스를 이미 구현한 클래스 B 의 객체를 필드로 두고 "일을 맡긴다".
+- 자바는 클래스를 두 개 이상 extends할 수 없다(`class C extends A, B` → ❌).
+- 대신 클래스 하나를 상속하고(extends A), 인터페이스(IB)를 구현한다. 인터페이스의 메소드는 그 인터페이스를 이미 구현한 클래스 B의 객체를 필드로 두고 "일을 맡긴다".
 
 ```text
 class A { f1(), f2() }          interface IB { g1(), g2() }
@@ -988,23 +937,19 @@ class A { f1(), f2() }          interface IB { g1(), g2() }
       │ extends                        │ implements   │ implements
       │                                │              │
 class C extends A implements IB ───────┘        class B implements IB
+  ├ ob = new B()  ────────────────────────────────▶ (B 객체를 필드로 가짐)
+  ├ g1() { ob.g1(); }   g2() { ob.g2(); }   → B 에게 맡김
+  └ h1(), h2()          → C 에 새로 추가
 ```
 
+- C는 A의 기능(f1, f2)은 상속으로, B의 기능(g1, g2)은 포함(B 객체에게 맡기기)으로 가진다. C는 A 타입으로도, IB 타입으로도 쓸 수 있다.
+- 이렇게 다른 객체에게 일을 맡기는 것을 위임(delegation)이라고 한다. MultipleInheritanceTest.java의 Pickup도 같은 방식이다.
 
-      - ob = new B()  ───────────────────────────────▶ (B 객체를 필드로 가짐)
-      - g1() { ob.g1(); }   g2() { ob.g2(); }   → B 에게 맡김
-      - h1(), h2()          → C 에 새로 추가
-
-→ C 는 A 의 기능(f1, f2)은 상속으로, B 의 기능(g1, g2)은 포함(B 객체에게 맡기기)으로 가진다.<br>C 는 A 타입으로도, IB 타입으로도 쓸 수 있다.
-
-- 💡 강의 코드는 public class A, B, C 를 한 화면에 보여 준다. 실제로는 public class 는 파일마다 하나라서 파일을 나눠야 한다.<br>여기서는 InterfaceMultipleInheritance 안에 static 중첩 클래스로 넣었다.
-- 💡 이렇게 다른 객체에게 일을 맡기는 것을 위임(delegation)이라고 한다. MultipleInheritanceTest.java 의 Pickup 도 같은 방식이다.
-
-## \[실습] 자바를 이용하여 다중 상속 구현하기
+## [실습] 자바를 이용하여 다중 상속 구현하기
 
 `10-2 상속2` · 📄 [`MultipleInheritanceTest.java`](MultipleInheritanceTest.java)
 
-#### 💻 코드
+강의 코드에서 "…"로 생략된 부분은 앞뒤 강의 코드를 모아 채웠다.
 
 <!-- code: MultipleInheritanceTest.java -->
 ```java
@@ -1073,7 +1018,7 @@ public class MultipleInheritanceTest {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 좌석 수 : 2
@@ -1081,13 +1026,8 @@ public class MultipleInheritanceTest {
 좌석 수 : 4, 적재 하중 : 2000, 견인 능력 : 10000
 ```
 
-**포인트**
-
-- 픽업트럭(Pickup)은 승용차(PassengerCar)이면서 트럭(Truck)이기도 하다.<br>하지만 자바는 클래스를 두 개 상속할 수 없으므로
-  ```java
-  class Pickup extends PassengerCar implements ITruck
-  ```<br>처럼 승용차는 상속(extends), 트럭 기능은 인터페이스(ITruck)로 구현한다.
-- ITruck 의 메소드(getPayload, setPayload)는 필드로 가진 Truck 객체에게 맡긴다.  → truck.getPayload()
+- 픽업트럭(Pickup)은 승용차(PassengerCar)이면서 트럭(Truck)이기도 하다. 하지만 자바는 클래스를 두 개 상속할 수 없으므로 `class Pickup extends PassengerCar implements ITruck`처럼 승용차는 상속(extends), 트럭 기능은 인터페이스(ITruck)로 구현한다.
+- ITruck의 메소드(getPayload, setPayload)는 필드로 가진 Truck 객체에게 맡긴다(`truck.getPayload()`).
 
 ```text
 interface Car { showInfo() }
@@ -1098,19 +1038,17 @@ class Pickup ──────────────────────�
   └ Truck truck (필드) ─────────────────────────────────────▶ 일을 맡김
 ```
 
-- main 에서는 세 종류의 차를 모두 Car 타입 배열에 넣고 showInfo() 를 부른다.<br>→ 실제 객체의 showInfo() 가 실행된다. (동적 바인딩, 10-3)
-
-- 💡 interface ITruck extends Car : 인터페이스끼리는 extends 로 상속한다. (여러 개도 가능 : extends Car, Other)<br>그래서 Truck 과 Pickup 은 ITruck 의 메소드와 Car 의 showInfo() 를 모두 구현해야 한다.
-- 💡 강의 코드는 interface ITruck { … }; 처럼 닫는 중괄호 뒤에 ; 가 있다. 클래스 / 인터페이스 선언 뒤의 ; 는 무시되므로 오류는 아니지만 쓰지 않는 것이 보통이다.
-- 💡 Pickup 의 showInfo() 는 getSeats()(PassengerCar 에게서 상속)와 getPayload()(truck 에게 맡김)를 함께 쓴다.<br>seats 는 PassengerCar 의 private 필드라서 Pickup 에서 직접 쓸 수 없다. → getSeats()
-- 💡 @Override 는 인터페이스의 메소드를 구현할 때도 붙일 수 있다.
-- 💡 같은 폴더의 다른 예제와 겹치지 않도록 모든 클래스를 MultipleInheritanceTest 안에 중첩해서 넣었다.<br>강의 코드에서 "…" 로 생략된 부분은 앞뒤 강의 코드를 모아 채웠다.
+- main에서는 세 종류의 차를 모두 Car 타입 배열에 넣고 `showInfo()`를 부른다. 실제 객체의 `showInfo()`가 실행된다(동적 바인딩, 10-3).
+- `interface ITruck extends Car`: 인터페이스끼리는 extends로 상속한다(여러 개도 가능: `extends Car, Other`). 그래서 Truck과 Pickup은 ITruck의 메소드와 Car의 `showInfo()`를 모두 구현해야 한다.
+- 강의 코드는 `interface ITruck { … };`처럼 닫는 중괄호 뒤에 `;`가 있다. 클래스 / 인터페이스 선언 뒤의 `;`는 무시되므로 오류는 아니지만 쓰지 않는 것이 보통이다.
+- Pickup의 `showInfo()`는 `getSeats()`(PassengerCar에게서 상속)와 `getPayload()`(truck에게 맡김)를 함께 쓴다. seats는 PassengerCar의 private 필드라서 Pickup에서 직접 쓸 수 없으므로 `getSeats()`를 쓴다.
+- `@Override`는 인터페이스의 메소드를 구현할 때도 붙일 수 있다.
 
 ## 상속과 바인딩
 
 `10-3 상속3` · 📄 [`BindingTest.java`](BindingTest.java)
 
-#### 💻 코드
+강의 코드의 public class 이름은 Test이다.
 
 <!-- code: BindingTest.java -->
 ```java
@@ -1140,7 +1078,7 @@ public class BindingTest {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 2
@@ -1150,53 +1088,45 @@ hhh
 hhh
 ```
 
-**포인트**
-
-- 바인딩 : 이름(필드, 메소드)을 실제로 어느 것과 연결할지 정하는 것
-- 필드는 정적 바인딩 : 컴파일할 때 "변수의 타입"을 보고 결정한다.
-- 메소드는 동적 바인딩 : 실행할 때 "객체의 타입"에 따라 결정한다.
+- 바인딩은 이름(필드, 메소드)을 실제로 어느 것과 연결할지 정하는 것이다.
+- 필드는 정적 바인딩이다. 컴파일할 때 "변수의 타입"을 보고 결정한다.
+- 메소드는 동적 바인딩이다. 실행할 때 "객체의 타입"에 따라 결정한다.
 
 ```java
 A c = new B();
-c.X     → A 에서 상속받은 X  (변수 c 의 타입이 A → 정적 바인딩)   = 2
-c.f()   → B 의 f()           (실제 객체가 B → 동적 바인딩)       = hhh
+c.X     // → A 에서 상속받은 X  (변수 c 의 타입이 A → 정적 바인딩)   = 2
+c.f()   // → B 의 f()           (실제 객체가 B → 동적 바인딩)       = hhh
 ```
 
-- static(정적) 필드, static 메소드는 모두 정적 바인딩이다. (컴파일 시 결정) → StaticBindingTest.java
+- static(정적) 필드, static 메소드는 모두 정적 바인딩이다(컴파일 시 결정). StaticBindingTest.java에서 다룬다.
+- 실제 실행될 때는 상위 타입의 변수라고 해서 상위 타입의 메소드를 호출하는 것이 아니라, 실제 객체가 무엇이냐에 따라 결정된다(퀴즈).
 
-- 📝 필기 (퀴즈) : 자바는 동적 바인딩<br>질문 : 자바는 동적 바인딩이면 동적 타입 언어인가? → 아니다. 자바는 대표적인 "정적 타입 언어"다.<br>두 개념이 비슷해 보여 헷갈리기 쉽다.
-  1. 정적 타입 언어 (Static Typing)
-      - 변수를 선언할 때 자료형(int, String, Human 등)을 명시해야 하고, 컴파일 시점에 변수의 타입이 정해지고 검사된다.
-      - 한 번 선언된 변수의 타입은 실행 중에 바뀔 수 없고, 맞지 않는 타입의 값을 넣으면 컴파일 에러가 난다.
-        ```java
-        int age = 10;
-        age = "열살";     // 컴파일 에러 (정적 타입 검사)
-        ```
-      - (참고) 파이썬, 자바스크립트처럼 변수에 타입을 적지 않고 실행 시점에 타입이 정해지는 언어가 "동적 타입 언어"다.
-  2. 동적 바인딩 (Dynamic Binding)
-      - 자바는 정적 타입 언어이지만, 상속 관계에서 메소드를 호출할 때는 동적 바인딩을 쓴다.
-        ```java
-        Human h = new Student("철수", 20, "컴퓨터");
-        h.print();
-        ```
-      - 컴파일 시점 : 컴파일러는 h 의 타입을 Human 으로 보고, Human 클래스에 print() 가 있는지만 검사한다.
-      - 실행 시점 : JVM 이 h 가 가리키는 실제 객체가 Student 임을 확인하고, Student 가 재정의한 print() 를 실행한다.
+### 자바는 동적 바인딩이면 동적 타입 언어인가? (퀴즈)
 
-요약 : 언어의 타입 시스템 → 정적 타입 / 오버라이딩된 메소드 호출 방식 → 동적 바인딩
+아니다. 자바는 대표적인 "정적 타입 언어"이다. 두 개념이 비슷해 보여 헷갈리기 쉽다.
 
-- 📝 필기 (퀴즈) : 실제 돌아갈 때는 상위 타입의 변수에 대해서 상위 타입 메소드를 호출하는 게 아니라 객체가 뭐냐에 따라서 결정.
+1. **정적 타입 언어(Static Typing):** 변수를 선언할 때 자료형(int, String, Human 등)을 명시해야 하고, 컴파일 시점에 변수의 타입이 정해지고 검사된다. 한 번 선언된 변수의 타입은 실행 중에 바뀔 수 없고, 맞지 않는 타입의 값을 넣으면 컴파일 에러가 난다.
+   ```java
+   int age = 10;
+   age = "열살";     // 컴파일 에러 (정적 타입 검사)
+   ```
+   파이썬, 자바스크립트처럼 변수에 타입을 적지 않고 실행 시점에 타입이 정해지는 언어가 "동적 타입 언어"이다.
+2. **동적 바인딩(Dynamic Binding):** 자바는 정적 타입 언어이지만, 상속 관계에서 메소드를 호출할 때는 동적 바인딩을 쓴다.
+   ```java
+   Human h = new Student("철수", 20, "컴퓨터");
+   h.print();
+   ```
+   컴파일 시점에 컴파일러는 h의 타입을 Human으로 보고, Human 클래스에 `print()`가 있는지만 검사한다. 실행 시점에 JVM이 h가 가리키는 실제 객체가 Student임을 확인하고, Student가 재정의한 `print()`를 실행한다.
 
-- ⚠ 자주 틀리는 부분 : 필드는 재정의되지 않는다. B 에 같은 이름의 X 를 만들면 A 의 X 를 "가릴(hide)" 뿐이고, B 객체 안에는 A 의 X(2) 와 B 의 X(0) 가 둘 다 들어 있다. 어느 X 를 쓸지는 변수의 타입이 정한다.
-  ```text
-  ((B) c).X  → 0   (변수 타입을 B 로 바꾸면 B 의 X)
-  ```<br>그래서 부모와 자식에 같은 이름의 필드를 만들지 않는 것이 좋다. (보통 private 필드 + getter 로 쓴다)
-- 💡 같은 폴더의 다른 예제와 겹치지 않도록 A, B 를 BindingTest 안에 static 중첩 클래스로 넣었다. (강의 코드의 public class 이름은 Test)
+요약하면 언어의 타입 시스템은 정적 타입, 오버라이딩된 메소드 호출 방식은 동적 바인딩이다.
+
+> ⚠ **주의:** 필드는 재정의되지 않는다. B에 같은 이름의 X를 만들면 A의 X를 "가릴(hide)" 뿐이고, B 객체 안에는 A의 X(2)와 B의 X(0)가 둘 다 들어 있다. 어느 X를 쓸지는 변수의 타입이 정한다(`((B) c).X` → 0). 그래서 부모와 자식에 같은 이름의 필드를 만들지 않는 것이 좋다(보통 private 필드 + getter로 쓴다).
 
 ## 상속과 바인딩 - static
 
 `10-3 상속3` · 📄 [`StaticBindingTest.java`](StaticBindingTest.java)
 
-#### 💻 코드
+강의 코드의 public class 이름은 Test이다.
 
 <!-- code: StaticBindingTest.java -->
 ```java
@@ -1226,7 +1156,7 @@ public class StaticBindingTest {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 2
@@ -1236,28 +1166,22 @@ kkk
 hhh
 ```
 
-**포인트**
+정적(static) 필드, 정적 메소드는 모두 정적 바인딩이다(컴파일 시 결정).
 
-- 정적(static) 필드, 정적 메소드는 모두 정적 바인딩이다. (컴파일 시 결정)
-  ```java
-  A c = new B();
-  c.X     → A 의 X
-  c.f()   → A 의 f()      ← 실제 객체가 B 인데도 A 의 f() 가 불린다 (BindingTest.java 와 비교)
-  ```
+```java
+A c = new B();
+c.X     // → A 의 X
+c.f()   // → A 의 f()      ← 실제 객체가 B 인데도 A 의 f() 가 불린다 (BindingTest.java 와 비교)
+```
 
-- 💡 static 메소드는 객체가 아니라 "클래스"에 속한다. 그래서 변수 c 가 가리키는 객체는 보지 않고 변수의 타입(A)만 본다.<br>c.f() 라고 써도 컴파일러는 A.f() 로 바꿔서 호출한다.
-- 💡 그래서 static 멤버는 객체 변수 대신 클래스 이름으로 쓰는 것이 좋다.  A.X, A.f(), B.f()<br>(객체 변수로 쓰면 이클립스는 "The static method f() from the type A should be accessed in a static way" 경고를 준다)
-- ⚠ 자주 틀리는 부분 : B 의 static f() 는 A 의 f() 를 재정의(override)한 것이 아니라 "숨긴(hide)" 것이다.<br>static 메소드에 @Override 를 붙이면 컴파일 오류가 난다.
-  ```text
-  error: method does not override or implement a method from a supertype
-  ```<br>반대로 static 메소드를 인스턴스 메소드로(또는 그 반대로) 바꿔 쓰는 것도 오류다.
-- 💡 같은 폴더의 다른 예제와 겹치지 않도록 A, B 를 StaticBindingTest 안에 static 중첩 클래스로 넣었다. (강의 코드의 public class 이름은 Test)
+- static 메소드는 객체가 아니라 "클래스"에 속한다. 그래서 변수 c가 가리키는 객체는 보지 않고 변수의 타입(A)만 본다. `c.f()`라고 써도 컴파일러는 `A.f()`로 바꿔서 호출한다.
+- 그래서 static 멤버는 객체 변수 대신 클래스 이름으로 쓰는 것이 좋다(`A.X`, `A.f()`, `B.f()`). 객체 변수로 쓰면 이클립스는 "The static method f() from the type A should be accessed in a static way" 경고를 준다.
+
+> ⚠ **주의:** B의 static `f()`는 A의 `f()`를 재정의(override)한 것이 아니라 "숨긴(hide)" 것이다. static 메소드에 `@Override`를 붙이면 `error: method does not override or implement a method from a supertype` 컴파일 오류가 난다. 반대로 static 메소드를 인스턴스 메소드로(또는 그 반대로) 바꿔 쓰는 것도 오류이다.
 
 ## 익명 내부 클래스
 
 `10-3 상속3` · 📄 [`AnonymousTest.java`](AnonymousTest.java)
-
-#### 💻 코드
 
 <!-- code: AnonymousTest.java -->
 ```java
@@ -1295,7 +1219,7 @@ public class AnonymousTest {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 테스트입니다.
@@ -1303,34 +1227,33 @@ public class AnonymousTest {
 람다식 테스트입니다.
 ```
 
-**포인트**
-
-- 익명 내부 클래스 : 클래스 이름이 없는 클래스
+- 익명 내부 클래스는 클래스 이름이 없는 클래스이다.
 - 선언과 함께 객체 생성이 동시에 된다.
 - 보통 기존 클래스의 메소드를 재정의할 경우, 또는 인터페이스를 구현할 경우에 쓴다.
-  ```java
-  MyInterface an_inner = new MyInterface() {    ← 인터페이스를 구현하는 이름 없는 클래스를 정의하면서
-      public void test() {                         동시에 그 객체를 만든다
-          ........
-      }
-  };                                            ← 대입문이므로 끝에 ; 가 필요
-  ```
 
-- (1) 익명 클래스 사용 : 인터페이스를 구현하는 익명 클래스를 정의함과 동시에 객체를 생성
-- (2) 익명 클래스를 사용하지 않았을 경우 : class MyClass implements MyInterface 를 따로 만들고 new MyClass()<br>→ 결과는 같다. 한 번만 쓰고 말 클래스라면 (1) 처럼 이름을 붙이지 않고 바로 만들면 코드가 짧아진다.
+```java
+MyInterface an_inner = new MyInterface() {    // 인터페이스를 구현하는 이름 없는 클래스를 정의하면서
+    public void test() {                      // 동시에 그 객체를 만든다
+        ........
+    }
+};                                            // 대입문이므로 끝에 ; 가 필요
+```
 
-- ⚠ 자주 틀리는 부분 : 강의 코드의 Interface MyInterface 처럼 대문자로 쓰면 컴파일 오류다. 자바의 키워드는 모두 소문자 interface.
-- ⚠ 자주 틀리는 부분 : 익명 클래스는 마지막에 }; 로 끝난다. 클래스 몸체를 닫는 } 와 대입문을 끝내는 ; 를 둘 다 써야 한다.
-- 💡 익명 클래스도 컴파일하면 AnonymousTest$1.class 처럼 번호가 붙은 클래스 파일이 따로 생긴다. "이름이 없다" 는 것은 코드에서 부를 이름이 없다는 뜻이다.
-- 💡 인터페이스의 메소드는 public 이므로 익명 클래스 안의 test() 도 public 이어야 한다.
-- 💡 메소드가 하나뿐인 인터페이스는 Java 8 의 람다식으로 더 짧게 쓸 수 있다.  MyInterface in3 = () -> System.out.println("...");
-- 💡 같은 폴더의 다른 예제와 겹치지 않도록 MyInterface, MyClass 를 AnonymousTest 안에 중첩해서 넣었다.
+- (1) 익명 클래스 사용: 인터페이스를 구현하는 익명 클래스를 정의함과 동시에 객체를 생성한다.
+- (2) 익명 클래스를 사용하지 않았을 경우: `class MyClass implements MyInterface`를 따로 만들고 `new MyClass()`를 한다. 결과는 같다. 한 번만 쓰고 말 클래스라면 (1)처럼 이름을 붙이지 않고 바로 만들면 코드가 짧아진다.
+- 익명 클래스도 컴파일하면 `AnonymousTest$1.class`처럼 번호가 붙은 클래스 파일이 따로 생긴다. "이름이 없다"는 것은 코드에서 부를 이름이 없다는 뜻이다.
+- 인터페이스의 메소드는 public이므로 익명 클래스 안의 `test()`도 public이어야 한다.
+- 메소드가 하나뿐인 인터페이스는 Java 8의 람다식으로 더 짧게 쓸 수 있다: `MyInterface in3 = () -> System.out.println("...");`
+
+> ⚠ **주의:** 강의 코드의 `Interface MyInterface`처럼 대문자로 쓰면 컴파일 오류이다. 자바의 키워드는 모두 소문자 interface이다.
+
+> ⚠ **주의:** 익명 클래스는 마지막에 `};`로 끝난다. 클래스 몸체를 닫는 `}`와 대입문을 끝내는 `;`를 둘 다 써야 한다.
 
 ## 익명 내부 클래스 - 생성과 동시에 인수로 사용
 
 `10-3 상속3` · 📄 [`AnonymousArgumentTest.java`](AnonymousArgumentTest.java)
 
-#### 💻 코드
+강의 코드의 public class 이름은 AnonymousTest이며, 앞의 예제(AnonymousTest.java)와 겹쳐서 AnonymousArgumentTest로 바꾸었다.
 
 <!-- code: AnonymousArgumentTest.java -->
 ```java
@@ -1359,37 +1282,32 @@ public class AnonymousArgumentTest {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 안녕하세요
 반갑습니다
 ```
 
-**포인트**
+익명 클래스 객체는 변수에 담지 않고, 만들자마자 메소드의 인수로 넘길 수 있다.
 
-- 익명 클래스 객체는 변수에 담지 않고, 만들자마자 메소드의 인수로 넘길 수 있다.
-  ```java
-  ob.display(new Greeting() {          // 생성과 동시에 인수로 사용
-      public String message() {
-          return "안녕하세요";
-      }
-  });                                  ← } 는 익명 클래스 몸체, ) 는 display( 의 닫는 괄호, ; 는 문장 끝
-  ```
-- display(Greeting g) 는 Greeting 인터페이스를 구현한 객체라면 무엇이든 받을 수 있다.<br>호출하는 쪽에서 message() 의 내용을 마음대로 정해서 넘긴다.
+```java
+ob.display(new Greeting() {          // 생성과 동시에 인수로 사용
+    public String message() {
+        return "안녕하세요";
+    }
+});                                  // } 는 익명 클래스 몸체, ) 는 display( 의 닫는 괄호, ; 는 문장 끝
+```
 
-- 💡 display 는 static 이 아닌 일반(인스턴스) 메소드다. 그래서 static main 에서 부르려면 먼저 객체 ob 를 만든다.
-  ```java
-  AnonymousTest ob = new AnonymousTest();   ob.display(...);
-  ```<br>(static 메소드에서 인스턴스 메소드를 바로 부르면 error: non-static method display(Greeting) cannot be referenced from a static context)
-- 💡 main(String args\[]) 처럼 배열 괄호를 변수 이름 뒤에 써도 된다. (C 스타일)
-- 💡 강의 코드의 public class 이름은 AnonymousTest. 앞의 예제(AnonymousTest.java)와 겹쳐서 AnonymousArgumentTest 로 바꿨다.
+- `display(Greeting g)`는 Greeting 인터페이스를 구현한 객체라면 무엇이든 받을 수 있다. 호출하는 쪽에서 `message()`의 내용을 마음대로 정해서 넘긴다.
+- display는 static이 아닌 일반(인스턴스) 메소드이다. 그래서 static main에서 부르려면 먼저 객체 ob를 만든다(`AnonymousTest ob = new AnonymousTest();   ob.display(...);`). static 메소드에서 인스턴스 메소드를 바로 부르면 `error: non-static method display(Greeting) cannot be referenced from a static context`가 난다.
+- `main(String args[])`처럼 배열 괄호를 변수 이름 뒤에 써도 된다(C 스타일).
 
 ## 클래스 형변환 (Type Casting)
 
 `10-3 상속3` · 📄 [`TypeCastingTest.java`](TypeCastingTest.java)
 
-#### 💻 코드
+강의 코드의 public class 이름은 Program, Example이다. 강의 코드의 `main(String arg[])`도 그대로 썼다.
 
 <!-- code: TypeCastingTest.java -->
 ```java
@@ -1451,7 +1369,7 @@ public class TypeCastingTest {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 ---- Poly / Square ----
@@ -1468,42 +1386,38 @@ Child method :abc
 Child value : 17
 ```
 
-**포인트**
+| 규칙 | 예 |
+|---|---|
+| 하위 클래스 → 상위 클래스로의 변환은 묵시적(자동)이다 (업캐스팅) | `Poly y = new Square();` |
+| 상위 클래스 → 하위 클래스로의 변환은 명시적(강제적)이다 (다운캐스팅) | `Square x = (Square) p;` |
+| 필드에 대한 접근은 객체 변수의 타입에 의해 결정된다 | 정적 바인딩 |
+| 메소드 호출은 실제 저장된 인스턴스의 타입에 의해 결정된다 | 동적 바인딩 |
 
-- 하위 클래스 → 상위 클래스로의 변환은 묵시적(자동)이다.   Poly y = new Square();          (업캐스팅)
-- 상위 클래스 → 하위 클래스로의 변환은 명시적(강제적)이다. Square x = (Square) p;          (다운캐스팅)
-- 필드에 대한 접근은 객체 변수의 타입에 의해 결정된다.        (정적 바인딩)
-- 메소드 호출은 실제 저장된 인스턴스의 타입에 의해 결정된다.  (동적 바인딩)
+**(1) [실습] 하위 타입의 객체를 상위 타입의 변수에 저장하기**
 
-- (1) \[실습] 하위 타입의 객체를 상위 타입의 변수에 저장하기
-  ```java
-  A p = new B();
-  p.print();     → B 의 메소드 호출 (Child method :17, Child method :abc)
-  p.x            → A 의 필드 접근 (53)
-  ```
-- (2) \[실습] 상위 타입의 객체를 하위 타입의 변수에 저장하기
-  ```text
-  B p = (B) new A();    → 컴파일 오류는 아니지만 실행 오류 (ClassCastException)
-  A p = new B();  B c = (B) p;   → 아래 형태는 허용 (p 가 실제로 B 객체를 가리키므로)
-  ```
+```java
+A p = new B();
+p.print();     // → B 의 메소드 호출 (Child method :17, Child method :abc)
+p.x            // → A 의 필드 접근 (53)
+```
 
-- ⚠ 자주 틀리는 부분 : 강의의 Square x = (Square) new Poly(); // 명시적  은 "명시적 형변환을 쓰는 문법" 의 예일 뿐, 실제로 실행하면 ClassCastException 이 난다. new Poly() 로 만든 객체는 Square 가 아니기 때문이다.
-  - (2) 의 B p = (B) new A(); 와 같은 경우다. 다운캐스팅은 "원래 하위 타입이었던 객체"를 되돌릴 때만 성공한다.
+**(2) [실습] 상위 타입의 객체를 하위 타입의 변수에 저장하기**
 
-→ 안전하게 하려면 instanceof 로 먼저 검사한다. (IsTest.java)
+```java
+B p = (B) new A();               // 컴파일 오류는 아니지만 실행 오류 (ClassCastException)
+A p = new B();  B c = (B) p;     // 이 형태는 허용 (p 가 실제로 B 객체를 가리키므로)
+```
 
-- 💡 업캐스팅한 변수로는 부모에 있는 것만 쓸 수 있다. A p = new B(); 에서 p.y 는 컴파일 오류 (A 에는 y 가 없다)
-  ```text
-  error: cannot find symbol  symbol: variable y  location: variable p of type A
-  ```
-- 💡 왜 업캐스팅을 쓰나? 서로 다른 자식 객체들을 부모 타입 하나로 묶어서(배열, 매개변수) 똑같이 다룰 수 있기 때문이다.<br>(MultipleInheritanceTest.java 의 Car\[] cars, 퀴즈 3번의 Human\[] arr)
-- 💡 강의 코드의 public class 이름은 Program, Example. 같은 폴더의 다른 예제와 겹치지 않도록 Poly, Square, A, B 를 TypeCastingTest 안에 static 중첩 클래스로 넣었다. 강의 코드의 main(String arg\[]) 도 그대로 썼다.
+- 업캐스팅한 변수로는 부모에 있는 것만 쓸 수 있다. `A p = new B();`에서 `p.y`는 컴파일 오류이다(A에는 y가 없다: `error: cannot find symbol  symbol: variable y  location: variable p of type A`).
+- 업캐스팅을 쓰는 이유는 서로 다른 자식 객체들을 부모 타입 하나로 묶어서(배열, 매개변수) 똑같이 다룰 수 있기 때문이다(MultipleInheritanceTest.java의 `Car[] cars`, 퀴즈 3번의 `Human[] arr`).
+
+> ⚠ **주의:** 강의의 `Square x = (Square) new Poly(); // 명시적`은 "명시적 형변환을 쓰는 문법"의 예일 뿐, 실제로 실행하면 ClassCastException이 난다. `new Poly()`로 만든 객체는 Square가 아니기 때문이다. (2)의 `B p = (B) new A();`와 같은 경우로, 다운캐스팅은 "원래 하위 타입이었던 객체"를 되돌릴 때만 성공한다. 안전하게 하려면 instanceof로 먼저 검사한다(IsTest.java).
 
 ## 인터페이스의 형변환
 
 `10-3 상속3` · 📄 [`InterfaceCastingTest.java`](InterfaceCastingTest.java)
 
-#### 💻 코드
+강의 코드의 public class 이름은 Example이다.
 
 <!-- code: InterfaceCastingTest.java -->
 ```java
@@ -1533,7 +1447,7 @@ public class InterfaceCastingTest {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 print method :17
@@ -1541,27 +1455,18 @@ print method :abc
 x : 17
 ```
 
-**포인트**
-
-- 인터페이스로 객체를 생성하지는 못하지만, 인터페이스 유형의 객체 참조 변수에 그 인터페이스를 구현하고 있는
-  ```java
-  클래스 객체를 할당할 수 있다.        IA p = new A();
-  ```
+- 인터페이스로 객체를 생성하지는 못하지만, 인터페이스 유형의 객체 참조 변수에 그 인터페이스를 구현하고 있는 클래스 객체를 할당할 수 있다(`IA p = new A();`).
 - 클래스 형변환과 마찬가지로, 인터페이스 유형의 객체 참조 변수는 인터페이스에 선언된 요소에만 접근할 수 있다.
   ```text
   p.print();    → ✅ IA 에 선언된 메소드. 실제로는 A 의 print() 가 실행된다
   p.x           → ❌ 접근 불가능 (IA 에는 x 가 없다)
     error: cannot find symbol  symbol: variable x  location: variable p of type IA
   ```
+- A의 필드를 쓰고 싶으면 다시 A 타입으로 형변환한다: `((A) p).x` 또는 `A a = (A) p;`
 
-- 💡 A 의 필드를 쓰고 싶으면 다시 A 타입으로 형변환한다.  ((A) p).x  또는  A a = (A) p;
-- 💡 같은 폴더의 다른 예제와 겹치지 않도록 IA, A 를 InterfaceCastingTest 안에 중첩해서 넣었다. (강의 코드의 public class 이름은 Example)
-
-## \[실습] instanceof 연산자 사용하기
+## [실습] instanceof 연산자 사용하기
 
 `10-3 상속3` · 📄 [`IsTest.java`](IsTest.java)
-
-#### 💻 코드
 
 <!-- code: IsTest.java -->
 ```java
@@ -1601,7 +1506,7 @@ public class IsTest {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 o is Class1
@@ -1612,34 +1517,21 @@ c1 instanceof Object : true
 null instanceof Class1 : false
 ```
 
-**포인트**
-
-- instanceof : 레퍼런스 변수가 가리키는 객체가 어떤 타입인지 검사하는 연산자. 주로 조건문에 쓴다.
-  ```text
-  o instanceof Class1     ← 왼쪽에는 레퍼런스 변수, 오른쪽에는 타입(클래스명)
-  ```
+- instanceof는 레퍼런스 변수가 가리키는 객체가 어떤 타입인지 검사하는 연산자이다. 주로 조건문에 쓴다. `o instanceof Class1`처럼 왼쪽에는 레퍼런스 변수, 오른쪽에는 타입(클래스명)을 쓴다.
 - 연산 결과로 boolean 값인 true, false 중 하나를 반환한다.
-- 실제 인스턴스와 같은 타입뿐만 아니라 조상 타입에 대해서도 true 를 반환한다.<br>따라서 instanceof 연산의 결과가 true 라는 것은 검사한 타입으로 형변환이 가능하다는 뜻이다.
+- 실제 인스턴스와 같은 타입뿐만 아니라 조상 타입에 대해서도 true를 반환한다. 따라서 instanceof 연산의 결과가 true라는 것은 검사한 타입으로 형변환이 가능하다는 뜻이다.
   ```java
-  if (o instanceof Class1) { ob1 = (Class1) o; }   ← 검사한 뒤 안전하게 다운캐스팅
+  if (o instanceof Class1) { ob1 = (Class1) o; }   // 검사한 뒤 안전하게 다운캐스팅
   ```
-
-- test(Object o) : Object 는 모든 클래스의 조상이므로 어떤 객체든(Class1, Class2, String) 받을 수 있다.
-
-- 💡 실행 결과의 마지막 줄은 코드대로 "o is neither Class1 nor Class2." 처럼 마침표까지 출력된다.<br>(강의 자료의 실행 결과에는 마침표가 빠져 있다)
-- 💡 "조상 타입에 대해서도 true" 확인 : 모든 객체는 Object 의 자손이므로 c1 instanceof Object 는 true 다.
-- 💡 null instanceof 아무타입 은 항상 false 다. 그래서 instanceof 검사를 통과하면 null 이 아님도 보장된다.
-- 💡 Java 16 부터는 검사와 형변환을 한 번에 쓸 수 있다. (패턴 매칭)
-  ```java
-  if (o instanceof Class1 ob1) { ... ob1 을 바로 사용 ... }
-  ```
-- 💡 같은 폴더의 다른 예제와 겹치지 않도록 Class1, Class2 를 IsTest 안에 static 중첩 클래스로 넣었다.
+- `test(Object o)`: Object는 모든 클래스의 조상이므로 어떤 객체든(Class1, Class2, String) 받을 수 있다.
+- 실행 결과의 마지막 줄은 코드대로 "o is neither Class1 nor Class2."처럼 마침표까지 출력된다(강의 자료의 실행 결과에는 마침표가 빠져 있다).
+- 모든 객체는 Object의 자손이므로 `c1 instanceof Object`는 true이다(조상 타입에 대해서도 true인지 확인).
+- `null instanceof 아무타입`은 항상 false이다. 그래서 instanceof 검사를 통과하면 null이 아님도 보장된다.
+- Java 16부터는 검사와 형변환을 한 번에 쓸 수 있다(패턴 매칭): `if (o instanceof Class1 ob1) { ... ob1 을 바로 사용 ... }`
 
 ## Wrapper(포장) 클래스
 
 `10-3 상속3` · 📄 [`WrapperTest.java`](WrapperTest.java)
-
-#### 💻 코드
 
 <!-- code: WrapperTest.java -->
 ```java
@@ -1672,7 +1564,7 @@ public class WrapperTest {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 Integer.MAX_VALUE = 2147483647
@@ -1685,47 +1577,41 @@ Integer.parseInt("123") + 1 = 124
 equals : true
 ```
 
-**포인트**
+기본형 타입을 객체로 사용해야 하는 경우에 Wrapper 클래스를 쓴다. Wrapper 클래스는 기본형 자료에 대한 메소드를 제공한다.
 
-- 기본형 타입을 객체로 사용해야 하는 경우에 쓴다. Wrapper 클래스는 기본형 자료에 대한 메소드를 제공한다.
-  ```java
-  int → Integer,   double → Double,   byte → Byte
-  short → Short,   long → Long,       float → Float
-  char → Character, boolean → Boolean, void → Void
-  ```
+| 기본형 | Wrapper | 기본형 | Wrapper |
+|---|---|---|---|
+| int | Integer | double | Double |
+| byte | Byte | short | Short |
+| long | Long | float | Float |
+| char | Character | boolean | Boolean |
+| void | Void | | |
+
 - Void 클래스는 실체화(객체 생성)될 수 없으며 단지 "공 참조(null)" 개념이다.
-- Void 를 제외한 포장 클래스의 생성자는 저장할 기본형 타입 값을 인수로 받는다.
-- 포장 클래스는 다양한 메소드 및 상수를 제공한다.<br>Integer.MAX\_VALUE : int 형 변수가 가질 수 있는 최대값<br>Integer.MIN\_VALUE : int 형 변수가 가질 수 있는 최소값
-  ```text
-  Integer.SIZE      : int 형 변수의 비트 크기
-  ```
-- boxing : 기본 자료형을 포장 클래스로 변환     Integer iObj = new Integer(30);
-  ```java
-  unboxing : 포장 클래스를 기본 자료형으로 변환  int age2 = iObj.intValue();
-  ```
-- JDK 1.5 이후는 자동으로 boxing, unboxing 이 처리되는 autoboxing, autounboxing 을 제공한다.
+- Void를 제외한 포장 클래스의 생성자는 저장할 기본형 타입 값을 인수로 받는다.
+- 포장 클래스는 다양한 메소드 및 상수를 제공한다. `Integer.MAX_VALUE`는 int형 변수가 가질 수 있는 최대값, `Integer.MIN_VALUE`는 최소값, `Integer.SIZE`는 int형 변수의 비트 크기이다.
+- boxing은 기본 자료형을 포장 클래스로 변환하는 것이고(`Integer iObj = new Integer(30);`), unboxing은 포장 클래스를 기본 자료형으로 변환하는 것이다(`int age2 = iObj.intValue();`).
+- JDK 1.5 이후는 자동으로 boxing, unboxing이 처리되는 autoboxing, autounboxing을 제공한다.
   ```text
   int i = 123;
   Integer o = i;   // autoboxing      i [123]     o [ ●─]──▶ [int : 123]   (o 는 객체를 가리킨다)
   int j = o;       // autounboxing    j [123]
   ```
-- autoboxing 과 autounboxing 은 기본형 타입과 그에 상응하는 포장 클래스 사이에서만 일어난다. 다른 경우 컴파일 에러가 난다.
+- autoboxing과 autounboxing은 기본형 타입과 그에 상응하는 포장 클래스 사이에서만 일어난다. 다른 경우 컴파일 에러가 난다.
   ```java
   Double dObj = 1.23;
   int n2 = dObj;              // ❌ 오류 발생 : error: incompatible types: Double cannot be converted to int
   int n = dObj.intValue();    // ✅ 메소드로 직접 변환 (소수점 이하 버림 → 1)
   ```
+- 포장 객체끼리 값을 비교할 때는 `==`가 아니라 `equals()`를 쓴다(String과 같은 이유: `==`는 참조 비교). `Integer.valueOf`는 -128 ~ 127은 미리 만든 객체를 재사용해서 `==`가 우연히 true가 될 수 있어 더 헷갈린다.
+- 포장 클래스가 필요한 대표적인 곳은 `ArrayList<Integer>`처럼 객체만 담을 수 있는 컬렉션과 null이 필요한 값이다.
+- `Integer.parseInt("123")`처럼 문자열을 기본형으로 바꾸는 static 메소드도 포장 클래스에 있다.
 
-- ⚠ 자주 틀리는 부분 : new Integer(30) 처럼 포장 클래스의 생성자를 쓰는 방법은 JDK 9 부터 deprecated(사용 자제)라서 컴파일하면 "uses or overrides a deprecated API" 안내가 나온다. Integer.valueOf(30) 또는 autoboxing 을 쓴다.<br>(-Xlint 로 컴파일하면) warning: \[deprecation] Integer(int) in Integer has been deprecated
-- 💡 포장 객체끼리 값을 비교할 때는 == 가 아니라 equals() 를 쓴다. (String 과 같은 이유 : == 는 참조 비교)<br>Integer.valueOf 는 -128 \~ 127 은 미리 만든 객체를 재사용해서 == 가 우연히 true 가 될 수 있어 더 헷갈린다.
-- 💡 포장 클래스가 필요한 대표적인 곳 : ArrayList&lt;Integer> 처럼 객체만 담을 수 있는 컬렉션, null 이 필요한 값
-- 💡 Integer.parseInt("123") 처럼 문자열을 기본형으로 바꾸는 static 메소드도 포장 클래스에 있다.
+> ⚠ **주의:** `new Integer(30)`처럼 포장 클래스의 생성자를 쓰는 방법은 JDK 9부터 deprecated(사용 자제)라서 컴파일하면 "uses or overrides a deprecated API" 안내가 나온다(-Xlint로 컴파일하면 `warning: [deprecation] Integer(int) in Integer has been deprecated`). `Integer.valueOf(30)` 또는 autoboxing을 쓴다.
 
-## \[실습] boxing 과 unboxing
+## [실습] boxing 과 unboxing
 
 `10-3 상속3` · 📄 [`BoxingUnBoxingTest.java`](BoxingUnBoxingTest.java)
-
-#### 💻 코드
 
 <!-- code: BoxingUnBoxingTest.java -->
 ```java
@@ -1747,32 +1633,29 @@ public class BoxingUnBoxingTest {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 30 30 30
 5 5 5
 ```
 
-**포인트**
+| 변환 | 코드 | 설명 |
+|---|---|---|
+| boxing | `Integer iOb = Integer.valueOf(val);` | 기본형 → 포장 객체 (메소드로 직접) |
+| autoboxing | `Integer jOb = val;` | 컴파일러가 `Integer.valueOf(val)`로 바꿔 준다 |
+| unboxing | `int i = ob.intValue();` | 포장 객체 → 기본형 (메소드로 직접) |
+| autounboxing | `int j = ob;` | 컴파일러가 `ob.intValue()`로 바꿔 준다 |
 
-- boxing      : Integer iOb = Integer.valueOf(val);   기본형 → 포장 객체 (메소드로 직접)
-- autoboxing  : Integer jOb = val;                    컴파일러가 Integer.valueOf(val) 로 바꿔 준다
-- unboxing    : int i = ob.intValue();                포장 객체 → 기본형 (메소드로 직접)
-- autounboxing: int j = ob;                           컴파일러가 ob.intValue() 로 바꿔 준다
-- println 에 포장 객체를 넣으면 toString() 이 불려 안의 값이 출력된다.
+println에 포장 객체를 넣으면 `toString()`이 불려 안의 값이 출력된다.
 
-- ⚠ 자주 틀리는 부분 : 강의 코드의 Integer ob = new Integer(5); 는 JDK 9 부터 deprecated(사용 자제)다.<br>JDK 25 에서도 컴파일은 되지만 "uses or overrides a deprecated API" 안내가 나온다.<br>(-Xlint 로 컴파일하면) warning: \[deprecation] Integer(int) in Integer has been deprecated Integer.valueOf(5) 로 바꿔 썼다. 결과는 같다.
-- ⚠ 자주 틀리는 부분 : null 인 포장 객체를 autounboxing 하면 NullPointerException 이 난다.
-  ```text
-  Integer none = null;  int k = none;   → 실행 오류 (none.intValue() 를 부르는 것과 같기 때문)
-  ```
+> ⚠ **주의:** 강의 코드의 `Integer ob = new Integer(5);`는 JDK 9부터 deprecated(사용 자제)이다. JDK 25에서도 컴파일은 되지만 "uses or overrides a deprecated API" 안내가 나온다(-Xlint로 컴파일하면 `warning: [deprecation] Integer(int) in Integer has been deprecated`). `Integer.valueOf(5)`로 바꿔 썼으며, 결과는 같다.
+
+> ⚠ **주의:** null인 포장 객체를 autounboxing하면 NullPointerException이 난다. `Integer none = null;  int k = none;`은 `none.intValue()`를 부르는 것과 같기 때문에 실행 오류가 난다.
 
 ## 다른 패키지에 있는 부모 클래스 (OtherPackageAccessTest.java 에서 사용)
 
 `10-1 상속1` · 📄 [`otherpkg/A.java`](otherpkg/A.java)
-
-#### 💻 코드
 
 <!-- code: otherpkg/A.java -->
 ```java
@@ -1787,10 +1670,8 @@ public class A {
 ```
 <!-- /code -->
 
-#### 📒 해설
-
-- 💡 다른 패키지에서 쓰려면 클래스 자체가 public 이어야 한다.<br>class A 처럼 public 을 빼면 다른 패키지에서는 import 도 할 수 없다.<br>(error: A is not public in otherpkg; cannot be accessed from outside package)
-- 💡 강의 코드의 패키지 이름은 다르지만 내용은 같다.
+- 다른 패키지에서 쓰려면 클래스 자체가 public이어야 한다. `class A`처럼 public을 빼면 다른 패키지에서는 import도 할 수 없다(`error: A is not public in otherpkg; cannot be accessed from outside package`).
+- 강의 코드의 패키지 이름은 다르지만 내용은 같다.
 
 ---
 

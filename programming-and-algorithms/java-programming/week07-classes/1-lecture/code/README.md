@@ -2,7 +2,9 @@
 
 [🏠 7주차 학습 가이드](../../README.md)
 
-강의 노트([`1-lecture/`](../))에 나온 코드를 실행할 수 있는 파일로 정리했습니다. 노트를 먼저 읽고, 여기서 코드를 실행하며 결과를 확인하세요.
+강의 노트([`1-lecture/`](../))에 나온 코드를 실행할 수 있는 파일로 정리하였다. 노트로 개념을 먼저 익힌 뒤, 여기서 코드를 실행하며 결과를 확인한다.
+
+같은 모듈의 여러 예제에 같은 이름의 클래스(MyInteger, Student, MyRectangle 등)가 있으면 IntelliJ에서 함께 빌드할 때 중복 오류가 난다. 그래서 일부 클래스 이름을 바꾸었으며, 각 절에 강의 코드의 원래 이름을 적어 두었다.
 
 | 파일 | 내용 |
 |---|---|
@@ -19,10 +21,10 @@
 | [SwapTest.java](#메소드-인수-전달---기본-자료형-vs-배열레퍼런스) | 기본 자료형 swap(실패) vs 배열 swap(성공). ⚠ static main 에서 non-static 메소드 호출 |
 | [ModifyArrayTest.java](#배열-인수---메소드에서-배열을-인수로-받아들이는-예) | 배열을 인수로 받아 메소드 안에서 바꾸기 |
 | [ArrayArgument.java](#배열-데이터-메소드에서-변경하기) | [실습] 배열 데이터를 메소드에서 변경하기 (난수 배열 1씩 증가) |
-| [CommandLineTest.java](#명령행-인수-command-line-arguments) | 명령행 인수 `args`. 💡 인수 개수 검사 추가 |
+| [CommandLineTest.java](#명령행-인수-command-line-arguments) | 명령행 인수 `args`. 인수 개수 검사 추가 |
 | [InnerTest.java](#내부-클래스-inner-class) | 내부 클래스, 다른 클래스에서 내부 클래스 객체 만들기 (`private` → `public`) |
 | [MethodLocalInnerTest.java](#메소드-내부-클래스-method-local-inner-class) | 메소드 내부 클래스. ⚠ 메소드 안에서는 `private class` 불가 |
-| [MyRectangleInnerPoint.java](#내부-클래스와-일반-클래스로-선언할-경우의-차이) | [실습] MyPoint를 **내부 클래스**로 (📝 내부 vs 일반 클래스 비교표) |
+| [MyRectangleInnerPoint.java](#내부-클래스와-일반-클래스로-선언할-경우의-차이) | [실습] MyPoint를 **내부 클래스**로 (내부 vs 일반 클래스 비교표) |
 | [MyRectangleOuterPoint.java](#내부-클래스와-일반-클래스로-선언할-경우의-차이-1) | [실습] MyPoint를 **일반 클래스**로 (getter / setter를 거쳐야 함) |
 
 ---
@@ -30,8 +32,6 @@
 ## 필드 선언 - 객체마다 고유의 필드가 따로 존재한다
 
 `7-1` · 📄 [`FieldDeclaration.java`](FieldDeclaration.java)
-
-#### 💻 코드
 
 <!-- code: FieldDeclaration.java -->
 ```java
@@ -70,7 +70,7 @@ class MyRectangle2 {          // 강의 코드에서는 이름이 MyRectangle (�
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 위치 : 0, 0 폭 : 10 높이 : 10
@@ -78,36 +78,25 @@ class MyRectangle2 {          // 강의 코드에서는 이름이 MyRectangle (�
 origin : 3, 4 폭 : 20 높이 : 30
 ```
 
-**포인트**
-
-- 필드 선언부는 객체들이 유지해야 할 데이터를 저장하는 변수들을 선언하는 곳
-- 객체를 생성할 때마다 고유의 필드가 따로 생기기 때문에 "객체식별자.필드명" 으로 써야 한다.
-  ```text
-  ob1.x = 0;   ← ob1 객체의 x
-  ob2.x = 5;   ← ob2 객체의 x (ob1 의 x 와 다른 변수)
-  ```
-- 필드에는 기본 자료형뿐 아니라 객체의 레퍼런스를 저장하는 변수도 선언할 수 있다. (아래 MyRectangle2)
+- 필드 선언부는 객체들이 유지해야 할 데이터를 저장하는 변수들을 선언하는 곳이다.
+- 객체를 생성할 때마다 고유의 필드가 따로 생기기 때문에 "객체식별자.필드명"으로 써야 한다. `ob1.x = 0;`은 ob1 객체의 x이고, `ob2.x = 5;`는 ob2 객체의 x(ob1의 x와 다른 변수)이다.
+- 필드에는 기본 자료형뿐 아니라 객체의 레퍼런스를 저장하는 변수도 선언할 수 있다(MyRectangle2).
 
 ```text
 Stack                Heap
-┌─────┐       ┌─────────────────────────┐
+┌─────┐       ┌────────────────────────────┐
 │ ob1 │──────▶│ x=0 y=0 width=10 height=10 │
-├─────┤       └─────────────────────────┘
-│ ob2 │──────▶┌─────────────────────────┐
+├─────┤       └────────────────────────────┘
+│ ob2 │──────▶┌────────────────────────────┐
 └─────┘       │ x=5 y=5 width=15 height=10 │
-              └─────────────────────────┘
+              └────────────────────────────┘
 ```
 
-- ⚠ 자주 틀리는 부분 : 한 파일에 public class 는 하나만 둘 수 있다. 그래서 MyRectangle 은
-  ```java
-  public 을 빼고 같은 파일에 넣었다. (퀴즈 5번 📝 필기 참고)
-  ```
+> ⚠ **주의:** 한 파일에 public class는 하나만 둘 수 있다. 그래서 MyRectangle은 public을 빼고 같은 파일에 넣었다(퀴즈 5번 참고).
 
 ## 학생 성적 클래스 정의하기
 
 `7-1 실습` · 📄 [`StudentScore.java`](StudentScore.java)
-
-#### 💻 코드
 
 <!-- code: StudentScore.java -->
 ```java
@@ -164,7 +153,7 @@ class Student {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 bmkim1, 2016001, 70, 80, 90
@@ -176,15 +165,10 @@ bmkim3, 2016003, 50, 60, 70
 전체 평균 : 70.0
 ```
 
-**포인트**
-
-- Student 클래스 = 필드(sname, sid, kor, eng, math) + 메소드(setInfo, getAverage, getInfo)
-- Student\[] students = new Student\[3];  → "레퍼런스 3칸" 만 생긴다. (객체는 아직 없음, 모두 null)
-  ```text
-  students[0] = new Student();         → 각 칸마다 new 로 객체를 따로 만들어 넣어야 한다.
-  ```
-- students\[i].kor 처럼 필드에 직접 접근 (필드에 접근 수정자가 없어서 같은 패키지면 접근 가능, 7-3 참고)
-- korSum / (double) students.length : 정수 / 정수 는 소수점이 버려지므로 double 로 형변환
+- Student 클래스는 필드(sname, sid, kor, eng, math)와 메소드(setInfo, getAverage, getInfo)로 이루어진다.
+- `Student[] students = new Student[3];`은 "레퍼런스 3칸"만 만든다. 객체는 아직 없고 모두 null이다. `students[0] = new Student();`처럼 각 칸마다 new로 객체를 따로 만들어 넣어야 한다.
+- `students[i].kor`처럼 필드에 직접 접근한다. 필드에 접근 수정자가 없어서 같은 패키지이면 접근할 수 있다(7-3 참고).
+- `korSum / (double) students.length`: 정수 / 정수는 소수점이 버려지므로 double로 형변환한다.
 
 ```text
 students ──▶ [ ● | ● | ● ]
@@ -193,13 +177,13 @@ students ──▶ [ ● | ● | ● ]
                └──────────▶ Student{bmkim1, 2016001, 70, 80, 90}
 ```
 
-- ⚠ 자주 틀리는 부분 : public class 이름이 StudentScore 이면 파일 이름도 StudentScore.java 여야 한다.<br>(StudentInfo.java 처럼 다른 이름으로 저장하면 컴파일 오류)
+> ⚠ **주의:** public class 이름이 StudentScore이면 파일 이름도 StudentScore.java여야 한다. StudentInfo.java처럼 다른 이름으로 저장하면 컴파일 오류가 난다.
 
 ## this 키워드 - 현재 메소드를 실행하고 있는 객체의 레퍼런스
 
 `7-2` · 📄 [`MyIntegerThis.java`](MyIntegerThis.java)
 
-#### 💻 코드
+강의 코드의 클래스 이름은 MyInteger이며, 이름 중복을 피하려고 MyInteger2로 바꾸었다.
 
 <!-- code: MyIntegerThis.java -->
 ```java
@@ -230,7 +214,7 @@ class MyInteger2 {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 ob1.add(ob2) = 13
@@ -241,25 +225,21 @@ ob1.multiply(ob2) = 30
 ob1.divide(ob2) = 3.3333333333333335
 ```
 
-**포인트**
-
-- this 는 "지금 이 메소드를 호출한 객체" 를 가리키는 레퍼런스 변수
+- this는 "지금 이 메소드를 호출한 객체"를 가리키는 레퍼런스 변수이다.
   ```java
   int r  = ob1.add(ob2);   // this ← ob1,  ob ← ob2  →  ob1.val + ob2.val
   int r2 = ob2.add(ob1);   // this ← ob2,  ob ← ob1  →  ob2.val + ob1.val
   ```
-- 메소드 코드는 클래스에 하나만 있고 모든 객체가 공유한다.<br>그래서 "어느 객체의 val 인지" 를 this 로 구분한다. (실습 클래스1 1번 📝 필기 참고)
-- divide 는 ((double) this.val) / ob.val 로 실수 나눗셈
+- 메소드 코드는 클래스에 하나만 있고 모든 객체가 공유한다. 그래서 "어느 객체의 val인지"를 this로 구분한다(실습 클래스1 1번 참고).
+- divide는 `((double) this.val) / ob.val`로 실수 나눗셈을 한다.
 
-- ⚠ 자주 틀리는 부분 : 문서에서 복사한 "this.val – ob.val" 의 – 는 빼기 기호(-)가 아니라 en dash(–)라서 컴파일 오류가 난다.
-
-- 💡 같은 모듈의 다른 예제에도 같은 이름의 클래스가 있어서 IntelliJ 에서 함께 빌드하면 중복 오류가 난다.<br>그래서 클래스 이름을 바꿨다. (MyInteger → MyInteger2, 강의 코드에서는 바꾸기 전 이름)
+> ⚠ **주의:** 문서에서 복사한 "this.val – ob.val"의 –는 빼기 기호(-)가 아니라 en dash(–)라서 컴파일 오류가 난다.
 
 ## 정적 필드 (static field) - 같은 클래스의 객체들끼리 값을 공유
 
 `7-2` · 📄 [`StaticFieldTest.java`](StaticFieldTest.java)
 
-#### 💻 코드
+강의 코드의 public class 이름은 MyApp이며, 7-2의 정적 메소드 예제와 이름이 겹쳐서 StaticFieldTest로 바꾸었다.
 
 <!-- code: StaticFieldTest.java -->
 ```java
@@ -288,7 +268,7 @@ class StaticTest {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 3
@@ -296,11 +276,10 @@ class StaticTest {
 StaticTest.value = 3
 ```
 
-**포인트**
-
-- 자료형 앞에 static 을 붙인다.
+- 자료형 앞에 static을 붙인다.
 - 일반 필드와 달리 객체마다 생기지 않고 "클래스당 하나만" 생성되어 같은 클래스의 객체가 공유한다.
-- 특정 객체와 무관하므로 객체 생성 전에도 클래스명으로 사용할 수 있다.  → StaticTest.value
+- 특정 객체와 무관하므로 객체 생성 전에도 클래스명으로 사용할 수 있다(`StaticTest.value`).
+- 일반 필드는 객체를 생성할 때마다 따로따로 할당된다. 스태틱 필드는 객체마다가 아니라 하나만 공유되는 형태로 할당되고, 객체 생성 없이도 접근할 수 있다(퀴즈 6번).
 
 ```text
     ┌──────── StaticTest (클래스당 하나) ────────┐
@@ -310,15 +289,11 @@ ob1 ──▶ [ instVal = 5 ]
 ob2 ──▶ [ instVal = 0 ]   ← 객체마다 따로 (ob1 에 넣은 5 가 안 보임)
 ```
 
-- 📝 퀴즈 6번 필기 : 일반 필드는 객체 생성시마다 따로따로 할당된다. 스태틱 필드는 객체마다가 아니라 하나만 공유되는 형태로 할당되고, 객체 생성 없이도 접근이 가능하다.
-
-- 💡 강의 코드의 public class 이름은 MyApp (7-2 의 정적 메소드 예제와 이름이 겹쳐서 StaticFieldTest 로 바꿈)
-
 ## 앞 예제(StudentScore.java)를 this 키워드와 정적 변수를 사용하여 재구현하기
 
 `7-2 실습` · 📄 [`StudentScoreStatic.java`](StudentScoreStatic.java)
 
-#### 💻 코드
+이 파일은 강의의 StudentStatic.java와 StudentScore.java 두 파일을 한 파일로 합친 것이다. public class는 하나만 둘 수 있으므로 StudentStatic의 public을 뺐다. 원래 이름 StudentScore는 7-1 예제와 겹쳐서 StudentScoreStatic으로, 클래스 Student는 StudentStatic으로 바꾸었다.
 
 <!-- code: StudentScoreStatic.java -->
 ```java
@@ -374,7 +349,7 @@ class StudentStatic {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 bmkim1, 2016001, 70, 80, 90
@@ -386,25 +361,20 @@ bmkim3, 2016003, 50, 60, 70
 전체 평균 : 70.0
 ```
 
-**포인트**
+### 1. this 키워드 사용
 
-1. this 키워드 사용
-    - this.sname = name; 처럼 "이 객체의 필드" 임을 명시.<br>여기서는 매개변수 이름(name, k ...)과 필드 이름이 달라서 this 를 빼도 같은 의미다.<br>이름이 같을 때(this.name = name)는 this 가 꼭 필요하다. (실습 클래스1 1번 📝 필기)
-2. 정적 변수 count 추가
-    - static int count = 0;  → 모든 StudentStatic 객체가 공유하는 "학생 수"
-    - StudentStatic.count++;       → 클래스명으로 접근 (students\[0].count++ 로 써도 같은 변수)
-    - 배열은 100칸이지만 실제로 들어 있는 학생은 count 명 → for 문을 students.length 가 아니라 StudentStatic.count 까지만 돈다. (100 까지 돌면 비어 있는 칸(null)에서 NullPointerException)
+`this.sname = name;`처럼 "이 객체의 필드"임을 명시한다. 여기서는 매개변수 이름(name, k ...)과 필드 이름이 달라서 this를 빼도 같은 의미이다. 이름이 같을 때(`this.name = name`)는 this가 꼭 필요하다(실습 클래스1 1번).
 
-- 💡 이 파일은 강의의 StudentStatic.java + StudentScore.java 두 파일을 한 파일로 합쳤다.<br>public class 는 하나만 둘 수 있으므로 StudentStatic 의 public 을 뺐다.<br>(원래 이름 StudentScore 는 7-1 예제와 겹쳐서 StudentScoreStatic 으로 바꿈)
-- 💡 count++ 를 main 에서 직접 하지 않고 setInfo 안에서 하면 빠뜨릴 걱정이 없다.<br>9주차 생성자에서 "객체가 만들어질 때마다 count++" 하는 형태로 많이 쓴다.
+### 2. 정적 변수 count 추가
 
-- 💡 같은 모듈의 다른 예제에도 같은 이름의 클래스가 있어서 IntelliJ 에서 함께 빌드하면 중복 오류가 난다.<br>그래서 클래스 이름을 바꿨다. (Student → StudentStatic, 강의 코드에서는 바꾸기 전 이름)
+- `static int count = 0;`은 모든 StudentStatic 객체가 공유하는 "학생 수"이다.
+- `StudentStatic.count++;`처럼 클래스명으로 접근한다. `students[0].count++`로 써도 같은 변수이다.
+- 배열은 100칸이지만 실제로 들어 있는 학생은 count명이다. 그래서 for 문을 `students.length`가 아니라 `StudentStatic.count`까지만 돈다. 100까지 돌면 비어 있는 칸(null)에서 NullPointerException이 난다.
+- count++를 main에서 직접 하지 않고 setInfo 안에서 하면 빠뜨릴 걱정이 없다. 9주차 생성자에서 "객체가 만들어질 때마다 count++"하는 형태로 많이 쓴다.
 
 ## 수학 라이브러리 작성 - 원주와 원 면적, 마일을 킬로미터로
 
 `7-2 실습` · 📄 [`MyMathDemo.java`](MyMathDemo.java)
-
-#### 💻 코드
 
 <!-- code: MyMathDemo.java -->
 ```java
@@ -439,7 +409,7 @@ class MyMath {
 ```
 <!-- /code -->
 
-#### 실행 예
+**실행 예**
 
 ```text
 반지름을 입력하세요 :
@@ -454,20 +424,16 @@ class MyMath {
 10.0마일에 해당합니다.
 ```
 
-**포인트**
-
-- 정적 메소드(static method) 는 일반 필드(인스턴스 변수)를 사용하지 않는 메소드<br>→ 객체 생성 없이 "클래스명.메소드명()" 으로 실행 가능  (MyMath.getCircleArea(r))
-- 정적 메소드는 정적 필드, 인수, 지역 변수만 사용 가능. 즉 일반 필드는 사용 불가
-- static final : 객체마다 가질 필요 없는 "상수" (PI, KMPerMILE)
-- 💡 자바의 Math 클래스(Math.PI, Math.sqrt, Math.max ...)도 같은 방식으로 만들어져 있다.<br>그래서 new Math() 없이 Math.max(a, b) 로 쓴다.
-
-- 📝 퀴즈 8번 필기 : static 메서드 안에서는 지역변수, static 필드, static 메서드만 사용 가능
+- 정적 메소드(static method)는 일반 필드(인스턴스 변수)를 사용하지 않는 메소드이다. 객체 생성 없이 "클래스명.메소드명()"으로 실행할 수 있다(`MyMath.getCircleArea(r)`).
+- 정적 메소드는 정적 필드, 인수, 지역 변수만 사용할 수 있다. 즉 일반 필드는 사용할 수 없다. static 메서드 안에서는 지역변수, static 필드, static 메서드만 사용 가능하다(퀴즈 8번).
+- `static final`은 객체마다 가질 필요 없는 "상수"이다(PI, KMPerMILE).
+- 자바의 Math 클래스(`Math.PI`, `Math.sqrt`, `Math.max` ...)도 같은 방식으로 만들어져 있다. 그래서 `new Math()` 없이 `Math.max(a, b)`로 쓴다.
 
 ## 접근자에 따른 변수 접근성 확인하기 - 필드를 private 으로, getter 로 읽기
 
 `7-3 실습` · 📄 [`StudentScorePrivate.java`](StudentScorePrivate.java)
 
-#### 💻 코드
+강의 코드는 main의 "..." 부분이 생략되어 있어 7-1 예제의 학생 3명 데이터로 채웠다. 원래 이름 StudentScore는 StudentScorePrivate로, Student는 StudentPrivate로 바꾸었다.
 
 <!-- code: StudentScorePrivate.java -->
 ```java
@@ -526,7 +492,7 @@ class StudentPrivate {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 bmkim1, 2016001, 70, 80, 90
@@ -538,26 +504,16 @@ bmkim3, 2016003, 50, 60, 70
 전체 평균 : 70.0
 ```
 
-**포인트**
-
-- 필드를 private 으로 선언하면 해당 클래스 내부에서만 접근 가능<br>→ main(StudentScorePrivate 클래스)에서 students\[i].kor 로 직접 접근하면 컴파일 오류!
-  ```text
-  error: kor has private access in StudentPrivate
-  ```
+- 필드를 private으로 선언하면 해당 클래스 내부에서만 접근할 수 있다. 그래서 main(StudentScorePrivate 클래스)에서 `students[i].kor`로 직접 접근하면 컴파일 오류(`error: kor has private access in StudentPrivate`)가 난다.
 - 그래서 public 메소드인 getter(getKor, getEng, getMath)로 값을 읽는다.
-- private 필드는 public 메소드로 접근<br>getter : private 로 선언된 필드 값을 읽는 메소드<br>setter : private 로 선언된 필드 값을 수정하는 메소드  (여기서는 setInfo 가 setter 역할)
-
-- 📝 퀴즈 2번 필기 (getter/setter 를 쓰는 이유) : 캡슐화와 정보 은닉.<br>데이터 무결성(유효성 검사), 접근 권한 제어(읽기 전용/쓰기 전용), 유지보수성
-
-- 💡 강의 코드는 main 의 "..." 부분이 생략되어 있어 7-1 예제의 학생 3명 데이터로 채웠다.<br>(원래 이름 StudentScore 는 7-1 예제와 겹쳐서 StudentScorePrivate 로 바꿈)
-
-- 💡 같은 모듈의 다른 예제에도 같은 이름의 클래스가 있어서 IntelliJ 에서 함께 빌드하면 중복 오류가 난다.<br>그래서 클래스 이름을 바꿨다. (Student → StudentPrivate, 강의 코드에서는 바꾸기 전 이름)
+- private 필드는 public 메소드로 접근한다. getter는 private로 선언된 필드 값을 읽는 메소드이고, setter는 private로 선언된 필드 값을 수정하는 메소드이다. 여기서는 setInfo가 setter 역할을 한다.
+- getter/setter를 쓰는 이유는 캡슐화와 정보 은닉이다(퀴즈 2번). 데이터 무결성(유효성 검사), 접근 권한 제어(읽기 전용/쓰기 전용), 유지보수성을 얻는다.
 
 ## 사각형 클래스 - private 필드 + getter / setter
 
 `7-3 실습` · 📄 [`MyRectangleTest.java`](MyRectangleTest.java)
 
-#### 💻 코드
+강의 코드의 클래스 이름 MyRectangle은 MyRectanglePrivate로 바꾸었다.
 
 <!-- code: MyRectangleTest.java -->
 ```java
@@ -590,28 +546,21 @@ class MyRectanglePrivate {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 면적은 20입니다.
 ```
 
-**포인트**
-
-- 필드(x, y, width, height)를 private 로 선언하여 외부 접근 불가
-- getX / setX ... : 필드 하나마다 읽는 기능(getter)과 변경하는 기능(setter)을 public 메소드로 제공
-- resize(newW, newH) : 크기를 한 번에 변경하는 기능
-- getArea() : 면적을 계산하는 기능 (필드에 저장하지 않고 필요할 때 계산)
-
-- 💡 setHeight(int newY) 의 매개변수 이름 newY 는 newH 가 자연스럽다. (동작은 같음, 강의 코드 그대로 둠)
-
-- 💡 같은 모듈의 다른 예제에도 같은 이름의 클래스가 있어서 IntelliJ 에서 함께 빌드하면 중복 오류가 난다.<br>그래서 클래스 이름을 바꿨다. (MyRectangle → MyRectanglePrivate, 강의 코드에서는 바꾸기 전 이름)
+- 필드(x, y, width, height)를 private로 선언하여 외부에서 접근할 수 없다.
+- getX / setX ...: 필드 하나마다 읽는 기능(getter)과 변경하는 기능(setter)을 public 메소드로 제공한다.
+- `resize(newW, newH)`는 크기를 한 번에 변경하는 기능이다.
+- `getArea()`는 면적을 계산하는 기능이다. 필드에 저장하지 않고 필요할 때 계산한다.
+- `setHeight(int newY)`의 매개변수 이름 newY는 newH가 자연스럽다. 동작은 같으므로 강의 코드 그대로 두었다.
 
 ## 변수의 유효범위 테스트
 
 `7-3 실습` · 📄 [`VariableScopeTest.java`](VariableScopeTest.java)
-
-#### 💻 코드
 
 <!-- code: VariableScopeTest.java -->
 ```java
@@ -641,7 +590,7 @@ class VariableScope {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 x = 3 y = 5
@@ -651,40 +600,34 @@ z = 1
 z = 2
 ```
 
-**포인트**
+변수는 선언 위치에 따라 접근할 수 있는 범위와 생존 기간이 달라진다.
 
-- 변수는 선언 위치에 따라 접근할 수 있는 범위와 생존 기간이 달라진다.
-  ```text
-  필드(x)         : 클래스 내에 선언 → 클래스의 모든 메소드에서 사용 가능, 객체가 살아 있는 동안 존재
-  지역 변수(y)    : 메소드 안에 선언 → 그 메소드 안에서만 사용, 메소드가 끝나면 사라짐
-  블록 변수(z)    : for 문 안에 선언 → for 블록 안에서만 사용
+| 변수 | 선언 위치 | 범위와 생존 기간 |
+|---|---|---|
+| 필드(x) | 클래스 내 | 클래스의 모든 메소드에서 사용 가능, 객체가 살아 있는 동안 존재 |
+| 지역 변수(y) | 메소드 안 | 그 메소드 안에서만 사용, 메소드가 끝나면 사라진다 |
+| 블록 변수(z) | for 문 안 | for 블록 안에서만 사용 |
 
-  class VariableScope {
-      int x = 3;  ───────────────────────────┐ 필드 : 클래스 전체
-      method1() {                            │
-          int y = 5; ─────┐ method1 안에서만  │
-      }  ─────────────────┘                  │
-      method2() {                            │
-          for (int z ...) { ─┐ for 안에서만   │
-          } ─────────────────┘               │
-      }                                      │
-  } ─────────────────────────────────────────┘
-  ```
+```text
+class VariableScope {
+    int x = 3;  ───────────────────────────┐ 필드 : 클래스 전체
+    method1() {                            │
+        int y = 5; ─────┐ method1 안에서만  │
+    }  ─────────────────┘                  │
+    method2() {                            │
+        for (int z ...) { ─┐ for 안에서만   │
+        } ─────────────────┘               │
+    }                                      │
+} ─────────────────────────────────────────┘
+```
 
-- 📝 퀴즈 1-❷ 필기 (필드 vs 지역 변수) : 필드는 기본값(0, false, null)으로 자동 초기화되지만 지역 변수는 자동 초기화되지 않아 사용 전에 반드시 초기화해야 한다.
+필드는 기본값(0, false, null)으로 자동 초기화되지만, 지역 변수는 자동 초기화되지 않아 사용 전에 반드시 초기화해야 한다(퀴즈 1-❷).
 
-- ⚠ 자주 틀리는 부분 : method2 에 있는 두 줄은 일부러 넣은 "오류" 줄이다. 그대로 두면 컴파일되지 않으므로
-  - ❌ 틀린 줄은 주석으로 남기고 ✅ 로 고친 줄을 넣었다.
-    ```text
-    error: cannot find symbol  y   (method1 의 지역변수)
-    error: cannot find symbol  z   (for 문의 변수)
-    ```
+> ⚠ **주의:** method2에 있는 두 줄은 일부러 넣은 "오류" 줄이다. 그대로 두면 `error: cannot find symbol  y`(method1의 지역변수), `error: cannot find symbol  z`(for 문의 변수)로 컴파일되지 않으므로, ❌ 틀린 줄은 주석으로 남기고 ✅로 고친 줄을 넣었다.
 
 ## 정수 클래스의 기능 중복 정의하기 - 메소드 중복정의(오버로딩, overloading)
 
 `7-3 실습` · 📄 [`MyIntegerTest.java`](MyIntegerTest.java)
-
-#### 💻 코드
 
 <!-- code: MyIntegerTest.java -->
 ```java
@@ -714,17 +657,15 @@ class MyInteger {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 5, 3.5
 add(MyInteger) : 15
 ```
 
-**포인트**
-
-- 같은 이름의 메소드로 여러 형태를 지원하는 것 (System.out.println 도 중복정의되어 있어 자료형에 상관없이 같은 메소드로 불러 쓸 수 있다)
-- 구분 기준은 "매개변수의 개수·자료형" 뿐이다. 반환형만 다르면 구분하지 못한다.
+- 오버로딩은 같은 이름의 메소드로 여러 형태를 지원하는 것이다. `System.out.println`도 중복정의되어 있어 자료형에 상관없이 같은 메소드로 불러 쓸 수 있다.
+- 구분 기준은 "매개변수의 개수·자료형"뿐이다. 반환형만 다르면 구분하지 못한다.
   ```java
   int f1() {...}
   int f1(int x) {...}          // ok
@@ -732,16 +673,13 @@ add(MyInteger) : 15
   int f1(double x) {...}       // ok
   void f1(int x)               // error, 두번째 함수와 구분하지 못함 (반환형만 다름)
   ```
-- ob.add(5)   → add(int i)    호출 (val 은 기본값 0) → 5
-  ```text
-  ob.add(3.5) → add(double d) 호출                  → 3.5
-  ```
+- `ob.add(5)`는 `add(int i)`를 호출하므로(val은 기본값 0) 5이고, `ob.add(3.5)`는 `add(double d)`를 호출하므로 3.5이다.
 
 ## 메소드 인수 전달 - 기본 자료형 vs 배열(레퍼런스)
 
 `7-4` · 📄 [`SwapTest.java`](SwapTest.java)
 
-#### 💻 코드
+기본 자료형 swap과 배열 swap 예제는 둘 다 SwapTest 클래스라서 한 파일에 합쳤다. swap이 매개변수가 다른 두 형태로 중복정의(오버로딩)된다.
 
 <!-- code: SwapTest.java -->
 ```java
@@ -777,7 +715,7 @@ public class SwapTest {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 5
@@ -786,9 +724,7 @@ public class SwapTest {
 5
 ```
 
-**포인트**
-
-- 기본 자료형 인자는 "값" 이 복사되어 전달된다 (call-by-value)<br>→ swap(x, y) 안에서 a, b 를 바꿔도 main 의 x, y 는 그대로
+기본 자료형 인자는 "값"이 복사되어 전달된다(call-by-value). 그래서 `swap(x, y)` 안에서 a, b를 바꿔도 main의 x, y는 그대로이다.
 
 ```text
 main          swap(int a, int b)
@@ -796,7 +732,7 @@ x [5]  ──복사──▶ a [5] → [3]
 y [3]  ──복사──▶ b [3] → [5]      ← 바뀌는 건 복사본뿐
 ```
 
-- 배열(레퍼런스형) 인자는 "레퍼런스(주소)" 가 전달된다<br>→ 메소드 안의 arr 와 main 의 arr 가 같은 배열 객체를 가리키므로 원본이 바뀜
+배열(레퍼런스형) 인자는 "레퍼런스(주소)"가 전달된다. 메소드 안의 arr와 main의 arr가 같은 배열 객체를 가리키므로 원본이 바뀐다.
 
 ```text
 main arr ──┐
@@ -804,19 +740,13 @@ main arr ──┐
 swap arr ──┘
 ```
 
-- 💡 정확히 말하면 자바는 항상 call-by-value 이다. 레퍼런스형은 "레퍼런스 값(주소)" 이 복사되어 전달되는 것이라서 같은 객체를 가리키게 되고, 결과적으로 call-by-reference 처럼 동작한다.<br>("배열은 레퍼런스가 값으로 전달되기 때문에 작업 후 원래 배열의 원소도 바뀜")<br>그래서 메소드 안에서 arr = new int\[]{...} 처럼 "새 배열을 대입" 하면 main 의 배열은 바뀌지 않는다.
+정확히 말하면 자바는 항상 call-by-value이다. 레퍼런스형은 "레퍼런스 값(주소)"이 복사되어 전달되므로 같은 객체를 가리키게 되고, 결과적으로 call-by-reference처럼 동작한다("배열은 레퍼런스가 값으로 전달되기 때문에 작업 후 원래 배열의 원소도 바뀜"). 그래서 메소드 안에서 `arr = new int[]{...}`처럼 "새 배열을 대입"하면 main의 배열은 바뀌지 않는다.
 
-- ⚠ 자주 틀리는 부분 : 배열 swap 을 public void swap(...) (static 없음) 으로 만들고 static main 에서 바로 swap(arr, 0, 1) 로 호출해서 컴파일 오류가 난다.
-  ```text
-  error: non-static method swap(int[],int,int) cannot be referenced from a static context
-  ```<br>→ public static void swap(...) 로 써야 한다 (퀴즈 8번과 같은 오류)
-- 💡 기본 자료형 swap 과 배열 swap 예제는 둘 다 SwapTest 클래스라서 한 파일에 합쳤다. swap 이 매개변수가 다른 두 형태로 중복정의(오버로딩)된다.
+> ⚠ **주의:** 배열 swap을 `public void swap(...)`(static 없음)으로 만들고 static main에서 바로 `swap(arr, 0, 1)`로 호출하면 `error: non-static method swap(int[],int,int) cannot be referenced from a static context` 컴파일 오류가 난다. `public static void swap(...)`로 써야 한다(퀴즈 8번과 같은 오류).
 
 ## 배열 인수 - 메소드에서 배열을 인수로 받아들이는 예
 
 `7-4` · 📄 [`ModifyArrayTest.java`](ModifyArrayTest.java)
-
-#### 💻 코드
 
 <!-- code: ModifyArrayTest.java -->
 ```java
@@ -835,28 +765,24 @@ public class ModifyArrayTest {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 2 4 6
 ```
 
-**포인트**
-
 - 배열도 객체이기 때문에 값이 아닌 참조(레퍼런스)가 전달된다.
-- 배열을 인수로 전달할 때는 "배열명만" 인수로 전달하고,<br>메소드 선언부에서는 배열의 레퍼런스가 넘어온다고 표시한다.
+- 배열을 인수로 전달할 때는 "배열명만" 인수로 전달하고, 메소드 선언부에서는 배열의 레퍼런스가 넘어온다고 표시한다.
   ```java
-  ModifyArray( t );                 // 호출 : 배열명만 (t[] 아님)
-  ```<br>static void ModifyArray( int\[] b ) // 선언 : int\[] 로 받음
+  ModifyArray( t );                   // 호출 : 배열명만 (t[] 아님)
+  static void ModifyArray( int[] b )  // 선언 : int[] 로 받음
+  ```
 - 배열은 레퍼런스가 값으로 전달되기 때문에 작업 후 원래 배열의 원소도 바뀐다.
-
-- 💡 자바 관례로는 메소드 이름을 소문자로 시작한다 (modifyArray). 강의 코드의 이름 그대로 둠.
+- 자바 관례로는 메소드 이름을 소문자로 시작한다(modifyArray). 강의 코드의 이름 그대로 두었다.
 
 ## 배열 데이터 메소드에서 변경하기
 
 `7-4 실습` · 📄 [`ArrayArgument.java`](ArrayArgument.java)
-
-#### 💻 코드
 
 <!-- code: ArrayArgument.java -->
 ```java
@@ -886,25 +812,20 @@ public class ArrayArgument {
 ```
 <!-- /code -->
 
-#### 실행 예 (난수라서 매번 다름)
+**실행 예** (난수라서 매번 다르다)
 
 ```text
 변경 전 : -1155484576 -723955400 1033096058 ... (10개)
 변경 후 : -1155484575 -723955399 1033096059 ... (각각 1씩 증가)
 ```
 
-**포인트**
-
-- increaseArray(array) : 배열의 레퍼런스가 전달되므로 메소드 안에서 arr\[i]++ 하면 main 의 array 원소도 1씩 증가한다.
-- printArray 도 static : static main 에서 객체 없이 바로 호출하려면 static 이어야 한다.
-- rnd.nextInt() : int 범위 전체(음수 포함)의 난수 → 실행할 때마다 값이 다르다.
-  - 💡 rnd.nextInt(100) 처럼 범위를 주면 0 \~ 99
+- `increaseArray(array)`: 배열의 레퍼런스가 전달되므로 메소드 안에서 `arr[i]++`하면 main의 array 원소도 1씩 증가한다.
+- printArray도 static이다. static main에서 객체 없이 바로 호출하려면 static이어야 한다.
+- `rnd.nextInt()`는 int 범위 전체(음수 포함)의 난수이므로 실행할 때마다 값이 다르다. `rnd.nextInt(100)`처럼 범위를 주면 0 ~ 99이다.
 
 ## 명령행 인수 (command-line arguments)
 
 `7-4` · 📄 [`CommandLineTest.java`](CommandLineTest.java)
-
-#### 💻 코드
 
 <!-- code: CommandLineTest.java -->
 ```java
@@ -927,7 +848,7 @@ public class CommandLineTest {
 ```
 <!-- /code -->
 
-#### 실행 예
+**실행 예**
 
 ```text
 > java 1-lecture/code/CommandLineTest.java aaa bbb
@@ -937,24 +858,16 @@ args[0] = aaa
 args[1] = bbb
 ```
 
-**포인트**
-
-- main 은 String 타입의 배열(String\[] args)을 인수로 받는다.
-- 실행할 때 클래스 이름 뒤에 적은 단어들이 공백 기준으로 나뉘어 args 에 들어간다.
-  ```java
-  java CommandLineTest aaa bbb    →  args = { "aaa", "bbb" }
-  ```
-- foreach 문으로 출력하거나, 배열이므로 첨자(args\[0], args\[1])로 접근할 수 있다.
-- 이클립스 : Run → Run Configurations → Arguments 탭 → Program arguments 에 입력
-
-- 💡 인수 없이 실행하면 args.length 가 0 이라서 args\[0] 에서 ArrayIndexOutOfBoundsException 이 난다.<br>그래서 아래 코드는 길이 검사를 먼저 한다.
-- 💡 class 앞의 public 은 빼도 된다. (파일 하나에 클래스 하나면 public 이 없어도 실행됨)<br>공백이 들어간 인수는 따옴표로 묶는다 : java CommandLineTest "hello world" → args\[0] = "hello world"
+- main은 String 타입의 배열(`String[] args`)을 인수로 받는다.
+- 실행할 때 클래스 이름 뒤에 적은 단어들이 공백 기준으로 나뉘어 args에 들어간다. `java CommandLineTest aaa bbb`이면 args = { "aaa", "bbb" }이다.
+- foreach 문으로 출력하거나, 배열이므로 첨자(`args[0]`, `args[1]`)로 접근할 수 있다.
+- 이클립스에서는 Run → Run Configurations → Arguments 탭 → Program arguments에 입력한다.
+- 인수 없이 실행하면 `args.length`가 0이라서 `args[0]`에서 ArrayIndexOutOfBoundsException이 난다. 그래서 코드는 길이 검사를 먼저 한다.
+- class 앞의 public은 빼도 된다(파일 하나에 클래스 하나이면 public이 없어도 실행된다). 공백이 들어간 인수는 따옴표로 묶는다: `java CommandLineTest "hello world"` → `args[0]` = "hello world"
 
 ## 내부 클래스 (inner class)
 
 `7-5` · 📄 [`InnerTest.java`](InnerTest.java)
-
-#### 💻 코드
 
 <!-- code: InnerTest.java -->
 ```java
@@ -987,7 +900,7 @@ class Outer {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 5
@@ -995,16 +908,16 @@ This is an inner class : 10
 This is an inner class : 10
 ```
 
-**포인트**
-
 - 클래스 내부(outer class)에 다시 클래스(inner class)를 정의할 수 있다.
-- 내부 클래스는 외부 클래스의 필드, 메소드를 마음대로 접근할 수 있다. (Inner.print 에서 Outer 의 num 사용)
-- 반대로 Inner 의 private 멤버도 Outer 에서 접근할 수 있다. (display\_Inner 에서 inner.x)
-- 내부 클래스가 public 이나 접근자 없이 선언되면, 다른 클래스에서 내부 클래스 타입의 객체를 직접 생성하여 사용할 수 있다.
+- 내부 클래스는 외부 클래스의 필드, 메소드를 마음대로 접근할 수 있다(Inner.print에서 Outer의 num 사용).
+- 반대로 Inner의 private 멤버도 Outer에서 접근할 수 있다(display\_Inner에서 inner.x).
+- 내부 클래스가 public이나 접근자 없이 선언되면, 다른 클래스에서 내부 클래스 타입의 객체를 직접 생성하여 사용할 수 있다.
   ```java
   Outer outer = new Outer();                 // ① 외부 클래스 객체를 먼저 만들고
   Outer.Inner inner = outer.new Inner();     // ② 그 외부 객체를 통해 내부 클래스 객체 생성
-  ```<br>→ 내부 클래스 객체는 "어느 Outer 객체의 num 인지" 알아야 하므로 외부 객체 없이는 만들 수 없다.
+  ```
+  내부 클래스 객체는 "어느 Outer 객체의 num인지" 알아야 하므로 외부 객체 없이는 만들 수 없다.
+- B가 내부 클래스가 되면 `B inner = new B();`를 `A.B inner = outer.new B();`로 바꾼다(퀴즈 9번).
 
 ```text
 outer ──▶ [ Outer : num = 10 ]
@@ -1013,18 +926,11 @@ outer ──▶ [ Outer : num = 10 ]
 inner ──▶ [ Inner : x = 5 ]  → print() 에서 num 을 쓰면 이 Outer 의 num
 ```
 
-- 📝 퀴즈 9번 필기 : B가 내부 클래스 inner class가 되면 B inner = new B(); 를 A.B inner = outer.new B(); 로 변경한다.
-
-- ⚠ 자주 틀리는 부분 : 바깥에서 Outer.Inner 를 쓰려면 Inner 의 접근자를 private 에서 public 으로 바꿔야 한다.<br>private class Inner 그대로면 InnerTest 에서 Outer.Inner 를 쓸 수 없다.
-  ```text
-  error: Outer.Inner has private access in Outer
-  ```<br>그래서 아래에서는 public class Inner 로 바꿨다.
+> ⚠ **주의:** 바깥에서 Outer.Inner를 쓰려면 Inner의 접근자를 private에서 public으로 바꿔야 한다. `private class Inner` 그대로이면 InnerTest에서 Outer.Inner를 쓸 수 없다(`error: Outer.Inner has private access in Outer`). 그래서 `public class Inner`로 바꾸었다.
 
 ## 메소드 내부 클래스 (method-local inner class)
 
 `7-5` · 📄 [`MethodLocalInnerTest.java`](MethodLocalInnerTest.java)
-
-#### 💻 코드
 
 <!-- code: MethodLocalInnerTest.java -->
 ```java
@@ -1053,30 +959,24 @@ class Outer2 {                                    // 강의 코드에서는 이�
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 5
 This is an inner class : 10
 ```
 
-**포인트**
-
 - 메소드 안에서도 클래스를 선언하여 사용할 수 있다. 이를 메소드 내부 클래스라 한다.
-- 지역 변수처럼 "그 메소드 안에서만" 사용 가능하다. (display\_Inner 밖에서는 Inner 를 모름)
-- public, private 는 불가하며 abstract 나 final 또는 접근자 없이 사용한다.<br>(지역 변수에 public/private 를 못 붙이는 것과 같은 이유)
+- 지역 변수처럼 "그 메소드 안에서만" 사용할 수 있다(display\_Inner 밖에서는 Inner를 모른다).
+- public, private는 불가하며 abstract나 final 또는 접근자 없이 사용한다. 지역 변수에 public/private를 붙이지 못하는 것과 같은 이유이다.
 
-- ⚠ 자주 틀리는 부분 : 메소드 안에서 "private class Inner" 로 선언하면 컴파일 오류가 난다.<br>메소드 지역 내부 클래스에는 public, private 를 붙일 수 없다.
-    - ❌ private class Inner { ... }     error: illegal start of expression
-    - ✅ class Inner { ... }             (접근자 없이)
+> ⚠ **주의:** 메소드 안에서 `private class Inner`로 선언하면 컴파일 오류(`error: illegal start of expression`)가 난다. 메소드 지역 내부 클래스에는 public, private를 붙일 수 없으므로 접근자 없이 `class Inner { ... }`로 쓴다.
 
 ## 내부 클래스와 일반 클래스로 선언할 경우의 차이
 
 `7-5 실습` · 📄 [`MyRectangleInnerPoint.java`](MyRectangleInnerPoint.java)
 
-          - (1) MyPoint 클래스를 MyRectangleInner 의 "내부 클래스" 로 작성
-
-#### 💻 코드
+(1) MyPoint 클래스를 MyRectangleInner의 "내부 클래스"로 작성한다. 강의 코드의 public class 이름은 MyRectangleTest이며(7-3 예제, (2) 버전과 겹쳐서 바꾸었다), MyRectangle은 MyRectangleInner로 바꾸었다.
 
 <!-- code: MyRectangleInnerPoint.java -->
 ```java
@@ -1117,49 +1017,30 @@ class MyRectangleInner {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 면적은 20입니다.
 3, 5
 ```
 
-**포인트**
+- MyPoint 클래스를 MyRectangleInner 클래스의 내부 클래스로 정의하여 MyRectangleInner 클래스에서 MyPoint를 사용한다.
+- 내부 클래스이므로 MyRectangleInner에서 MyPoint의 private 필드에 "직접" 접근할 수 있다: `public int getX() { return corner.x; }`. `corner.getX()`를 거치지 않아도 된다.
+- main에서 MyPoint를 사용할 경우 외부 클래스 객체를 생성한 후 내부 클래스 객체를 생성한다: `MyRectangleInner.MyPoint p = r1.new MyPoint();`. 내부 클래스의 객체는 '외부객체.new 내부클래스()' 형태로 생성한다(실습 클래스2 1-❷).
 
-- MyPoint 클래스를 MyRectangleInner 클래스의 내부 클래스로 정의하여 MyRectangleInner 클래스에서 MyPoint 사용
-- 내부 클래스이므로 MyRectangleInner 에서 MyPoint 의 private 필드에 "직접" 접근할 수 있다.
-  ```java
-  public int getX() { return corner.x; }     ← corner.getX() 를 거치지 않아도 됨
-  ```
-- main 에서 MyPoint 를 사용할 경우 외부 클래스 객체 생성 후 내부 클래스 생성
-  ```java
-  MyRectangleInner.MyPoint p = r1.new MyPoint();
-  ```
+일반 클래스 버전(MyRectangleOuterPoint.java)과 비교하면 다음과 같다.
 
-- (2) 일반 클래스 버전(MyRectangleOuterPoint.java)과 비교
-  ```text
-  ┌────────────────────┬──────────────────────────────┬───────────────────────────────┐
-  │                    │ (1) 내부 클래스              │ (2) 일반 클래스               │
-  ├────────────────────┼──────────────────────────────┼───────────────────────────────┤
-  │ MyRectangleInner 에서   │ corner.x  (private 직접 접근)│ corner.getX() (getter 필요)   │
-  │ main 에서 생성     │ r1.new MyPoint()             │ new MyPoint()                 │
-  │ 타입 이름          │ MyRectangleInner.MyPoint          │ MyPoint                       │
-  └────────────────────┴──────────────────────────────┴───────────────────────────────┘
-  ```
-
-- 📝 실습 클래스2 1-❷ 필기 : 내부 클래스의 객체는 '외부객체.new 내부클래스()' 형태로 생성
-
-- 💡 강의 코드의 public class 이름은 MyRectangleTest (7-3 예제, (2) 버전과 겹쳐서 바꿈)
-
-- 💡 같은 모듈의 다른 예제에도 같은 이름의 클래스가 있어서 IntelliJ 에서 함께 빌드하면 중복 오류가 난다.<br>그래서 클래스 이름을 바꿨다. (MyRectangle → MyRectangleInner, 강의 코드에서는 바꾸기 전 이름)
+| 구분 | (1) 내부 클래스 | (2) 일반 클래스 |
+|---|---|---|
+| MyRectangle에서 | `corner.x` (private 직접 접근) | `corner.getX()` (getter 필요) |
+| main에서 생성 | `r1.new MyPoint()` | `new MyPoint()` |
+| 타입 이름 | `MyRectangleInner.MyPoint` | `MyPoint` |
 
 ## 내부 클래스와 일반 클래스로 선언할 경우의 차이
 
 `7-5 실습` · 📄 [`MyRectangleOuterPoint.java`](MyRectangleOuterPoint.java)
 
-          - (2) MyPointOuter 클래스를 "일반 클래스" 로 작성
-
-#### 💻 코드
+(2) MyPointOuter 클래스를 "일반 클래스"로 작성한다. 강의 코드의 public class 이름은 MyRectangleTest이며, MyPoint는 MyPointOuter로, MyRectangle은 MyRectangleOuter로 바꾸었다.
 
 <!-- code: MyRectangleOuterPoint.java -->
 ```java
@@ -1200,27 +1081,17 @@ class MyPointOuter {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 면적은 20입니다.
 3, 5
 ```
 
-**포인트**
-
-- MyPointOuter 가 MyRectangleOuter 밖의 별도 클래스이므로 MyPointOuter 의 private 필드(x, y)에 직접 접근할 수 없다.
-  ```text
-  corner.x          ❌ error: x has private access in MyPointOuter
-  corner.getX()     ✅ getter / setter 를 거쳐야 한다
-  ```
-- main 에서도 외부 객체 없이 바로 new MyPointOuter() 로 생성한다.
-- (1) 내부 클래스 버전과의 비교표는 MyRectangleInnerPoint.java 참고
-
-- 💡 MyRectangleOuter 이 MyPointOuter 를 필드로 "가지고 있는" 구조를 포함 관계(Composition)라고 한다.<br>과제 클래스2 4번(Rectangle + Point), 실습 클래스2 1번(Circle + Point)이 같은 구조다.
-- 💡 강의 코드의 public class 이름은 MyRectangleTest (겹쳐서 바꿈)
-
-- 💡 같은 모듈의 다른 예제에도 같은 이름의 클래스가 있어서 IntelliJ 에서 함께 빌드하면 중복 오류가 난다.<br>그래서 클래스 이름을 바꿨다. (MyPoint → MyPointOuter, MyRectangle → MyRectangleOuter, 강의 코드에서는 바꾸기 전 이름)
+- MyPointOuter가 MyRectangleOuter 밖의 별도 클래스이므로 MyPointOuter의 private 필드(x, y)에 직접 접근할 수 없다. `corner.x`는 `error: x has private access in MyPointOuter`가 나고, `corner.getX()`처럼 getter / setter를 거쳐야 한다.
+- main에서도 외부 객체 없이 바로 `new MyPointOuter()`로 생성한다.
+- (1) 내부 클래스 버전과의 비교표는 앞 절을 참고한다.
+- MyRectangleOuter가 MyPointOuter를 필드로 "가지고 있는" 구조를 포함 관계(Composition)라고 한다. 과제 클래스2 4번(Rectangle + Point), 실습 클래스2 1번(Circle + Point)이 같은 구조이다.
 
 ---
 

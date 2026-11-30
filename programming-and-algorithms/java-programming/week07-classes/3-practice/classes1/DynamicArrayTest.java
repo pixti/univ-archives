@@ -77,7 +77,7 @@ class DynamicArray {
         return -1;
     }
 
-    // 📝 교수님 팁 버전 : 나눗셈을 한 번만 하고 재사용
+    // 교수님 팁 버전 : 나눗셈을 한 번만 하고 재사용
     public int shrinkOptimized() {
         int newCapacity = capacity / 2;
         if (size <= newCapacity) {

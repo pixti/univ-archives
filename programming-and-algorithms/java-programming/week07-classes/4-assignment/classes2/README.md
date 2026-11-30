@@ -4,10 +4,10 @@
 
 | 파일 | 내용 |
 |---|---|
-| [DiceTest.java](#1-주사위-굴리기-mathrandom으로-16-만들기) | 1. 주사위 굴리기 (📝 `Math.random()`으로 1~6 만들기) |
-| [CellPhoneTest.java](#2-cellphone-boolean-필드와-is-getter) | 2. CellPhone: boolean 필드와 `is~` getter (📝 핵심 개념 표) |
-| [TriangleTest.java](#3-삼각형의-넓이) | 3. 삼각형의 넓이 (📝 int vs double, 💡 정수 나눗셈) |
-| [RectangleTest.java](#4-사각형-면적-비교와-겹치는-영역-intersect) | 4. 사각형 면적 비교와 겹치는 영역 `intersect` (📝 포함 관계, `Math.max` / `Math.min`. 💡 겹치는 예시 추가) |
+| [DiceTest.java](#1-주사위-굴리기-mathrandom으로-16-만들기) | 1. 주사위 굴리기 (`Math.random()`으로 1~6 만들기) |
+| [CellPhoneTest.java](#2-cellphone-boolean-필드와-is-getter) | 2. CellPhone: boolean 필드와 `is~` getter (핵심 개념 표) |
+| [TriangleTest.java](#3-삼각형의-넓이) | 3. 삼각형의 넓이 (int vs double, 정수 나눗셈) |
+| [RectangleTest.java](#4-사각형-면적-비교와-겹치는-영역-intersect) | 4. 사각형 면적 비교와 겹치는 영역 `intersect` (포함 관계, `Math.max` / `Math.min`, 겹치는 예시 추가) |
 
 ---
 
@@ -15,16 +15,10 @@
 
 `7강 과제` · 📄 [`DiceTest.java`](DiceTest.java)
 
-#### 문제
+**문제:** 주사위의 눈(face)을 필드로 가지는 Dice 클래스를 작성하시오. main에서 주사위를 10번 굴려 나온 숫자를 출력한다.
 
-> 주사위의 눈(face)을 필드로 가지는 Dice 클래스를 작성하시오.
->
->   - roll()    : 1\~6 사이의 숫자를 무작위로 정해 face 에 저장
->   - getFace() : face 반환
->
-> main 에서 주사위를 10번 굴려 나온 숫자를 출력한다.
-
-#### 💻 코드
+- `roll()`: 1 ~ 6 사이의 숫자를 무작위로 정해 face에 저장
+- `getFace()`: face 반환
 
 <!-- code: DiceTest.java -->
 ```java
@@ -52,7 +46,7 @@ class Dice {
 ```
 <!-- /code -->
 
-#### 실행 예 (무작위라 매번 다름)
+**실행 예** (무작위라 매번 다르다)
 
 ```text
 주사위의 숫자는 3입니다.
@@ -61,31 +55,26 @@ class Dice {
 ... (총 10줄)
 ```
 
-**포인트**
+face는 private이므로 `roll()`로만 바뀌고 `getFace()`로만 읽을 수 있다. `Math.random()`으로 1 ~ 6을 만드는 과정은 다음과 같다.
 
-- face 는 private → roll() 로만 바뀌고 getFace() 로만 읽을 수 있다.
+| 식 | 범위 |
+|---|---|
+| `Math.random()` | 0.0 <= x < 1.0 (1.0은 나오지 않는다) |
+| `Math.random() * 6` | 0.0 <= x < 6.0 |
+| `(int)(Math.random() * 6)` | 0, 1, 2, 3, 4, 5 (소수점 버림) |
+| `(int)(Math.random() * 6) + 1` | 1, 2, 3, 4, 5, 6 |
 
-- 📝 필기 : Math.random() 으로 1\~6 만들기
-  ```text
-  Math.random()                  0.0 <= x < 1.0      (1.0 은 나오지 않음)
-  Math.random() * 6              0.0 <= x < 6.0
-  (int)(Math.random() * 6)       0, 1, 2, 3, 4, 5    (소수점 버림)
-  (int)(Math.random() * 6) + 1   1, 2, 3, 4, 5, 6
-  ```<br>→ 일반화 : (int)(Math.random() \* 개수) + 시작값
+일반화하면 `(int)(Math.random() * 개수) + 시작값`이다.
 
-- ⚠ (int)Math.random() \* 6 + 1 처럼 괄호를 빼면 (int) 가 Math.random() 에만 적용되어 항상 0 → 결과가 항상 1
+- main의 참조 변수 이름 D1은 문제 그대로 두었다. 자바 관례로는 소문자로 시작하는 d1이 좋다.
 
-- 💡 main 의 참조 변수 이름 D1 은 문제 그대로 두었다. (자바 관례로는 소문자로 시작하는 d1 이 좋다)
+> ⚠ **주의:** `(int)Math.random() * 6 + 1`처럼 괄호를 빼면 (int)가 `Math.random()`에만 적용되어 항상 0이 되고, 결과는 항상 1이다.
 
 ## 2. CellPhone: boolean 필드와 `is~` getter
 
 `7강 과제` · 📄 [`CellPhoneTest.java`](CellPhoneTest.java)
 
-#### 문제
-
-> 모델명(model), 제조사(manufacturer), 색상(color), 전원(power), 카메라 장착 여부(camera)를 필드로 가지는 CellPhone 클래스를 작성하시오. getter / setter 와 전원을 켜고 끄는 turnOn() / turnOff() 를 만든다.<br>main 에서 값을 넣고 휴대폰 정보를 출력한다.
-
-#### 💻 코드
+**문제:** 모델명(model), 제조사(manufacturer), 색상(color), 전원(power), 카메라 장착 여부(camera)를 필드로 가지는 CellPhone 클래스를 작성하시오. getter / setter와 전원을 켜고 끄는 `turnOn()` / `turnOff()`를 만든다. main에서 값을 넣고 휴대폰 정보를 출력한다.
 
 <!-- code: CellPhoneTest.java -->
 ```java
@@ -133,7 +122,7 @@ class CellPhone {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 모델명 : NEXUS ONE
@@ -142,37 +131,24 @@ class CellPhone {
 카메라 장착여부 : 장착
 ```
 
-#### 📒 해설
+| 개념 | 이 코드에서 | 설명 |
+|---|---|---|
+| private | `private String model; ...` | 필드를 밖에서 직접 못 바꾸게 숨긴다 (캡슐화) |
+| getter | `getModel()`, `isPower()`, `isCamera()` | 필드 값을 읽어 돌려준다 |
+| setter | `setModel(...)`, `setCamera(true)` | 필드 값을 바꾼다 |
+| boolean | `private boolean power, camera;` | true / false 두 가지 상태 |
+| turnOn | `power = true;` | 전원 켜기 |
+| turnOff | `power = false;` | 전원 끄기 |
+| 삼항 연산자 | `phone.isCamera() ? "장착" : "미장착"` | 조건 ? 참일 때 값 : 거짓일 때 값 |
 
-- 📝 필기 : 핵심 개념
-  ```text
-  | 개념         | 이 코드에서                                       | 설명                                       |
-  ```<br>|--------------|---------------------------------------------------|--------------------------------------------|
-  ```text
-  | private      | private String model; ...                         | 필드를 밖에서 직접 못 바꾸게 숨김 (캡슐화) |
-  | getter       | getModel(), isPower(), isCamera()                 | 필드 값을 읽어 돌려줌                      |
-  | setter       | setModel(...), setCamera(true)                    | 필드 값을 바꿈                             |
-  | boolean      | private boolean power, camera;                    | true / false 두 가지 상태                  |
-  | turnOn       | power = true;                                     | 전원 켜기                                  |
-  | turnOff      | power = false;                                    | 전원 끄기                                  |
-  | 삼항 연산자  | phone.isCamera() ? "장착" : "미장착"              | 조건 ? 참일 때 값 : 거짓일 때 값           |
-  ```
-  - boolean 필드의 getter 는 관례적으로 get 대신 is 를 붙인다.  getCamera() → isCamera()<br>("카메라가 있는가?" 처럼 질문 형태로 읽힘)
-
-- 💡 power 는 turnOn() 으로 true 가 되지만 출력하지는 않는다. 확인하려면
-  ```java
-  System.out.println("전원 : " + (phone.isPower() ? "켜짐" : "꺼짐"));
-  ```
+- boolean 필드의 getter는 관례적으로 get 대신 is를 붙인다(`getCamera()` → `isCamera()`). "카메라가 있는가?"처럼 질문 형태로 읽힌다.
+- power는 `turnOn()`으로 true가 되지만 출력하지는 않는다. 확인하려면 `System.out.println("전원 : " + (phone.isPower() ? "켜짐" : "꺼짐"));`을 추가한다.
 
 ## 3. 삼각형의 넓이
 
 `7강 과제` · 📄 [`TriangleTest.java`](TriangleTest.java)
 
-#### 문제
-
-> 밑변(base)과 높이(height)를 필드로 가지는 Triangle 클래스를 작성하고,<br>넓이를 돌려주는 getArea() 를 만드시오.
-
-#### 💻 코드
+**문제:** 밑변(base)과 높이(height)를 필드로 가지는 Triangle 클래스를 작성하고, 넓이를 돌려주는 `getArea()`를 만드시오.
 
 <!-- code: TriangleTest.java -->
 ```java
@@ -205,7 +181,7 @@ class Triangle {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 삼각형의 밑변 : 4
@@ -213,32 +189,18 @@ class Triangle {
 삼각형의 넓이는 8입니다.
 ```
 
-**📝 필기**
-
-  - 삼각형의 넓이 = 밑변 × 높이 ÷ 2   →   return base \* height / 2;
-  - 출력 결과(8)가 정수이므로 int 를 사용했다.<br>소수점이 나올 수 있는 값(예 : 밑변 3, 높이 5 → 7.5)을 다루려면 double 을 쓴다.
-
-- 💡 int 끼리의 나눗셈은 소수점을 버린다. (정수 나눗셈)
-  ```java
-      3 * 5 / 2   = 15 / 2 = 7      (7.5 가 아님!)
-      3 * 5 / 2.0 = 7.5             (하나라도 실수면 실수 나눗셈)
-  double 로 바꾸려면 :  public double getArea() { return base * height / 2.0; }
-  ```
+- 삼각형의 넓이 = 밑변 × 높이 ÷ 2이므로 `return base * height / 2;`이다.
+- 출력 결과(8)가 정수이므로 int를 사용하였다. 소수점이 나올 수 있는 값(예: 밑변 3, 높이 5 → 7.5)을 다루려면 double을 쓴다.
+- int끼리의 나눗셈은 소수점을 버린다(정수 나눗셈). `3 * 5 / 2` = 15 / 2 = 7(7.5가 아니다)이고, `3 * 5 / 2.0` = 7.5(하나라도 실수이면 실수 나눗셈)이다. double로 바꾸려면 `public double getArea() { return base * height / 2.0; }`로 쓴다.
 
 ## 4. 사각형 면적 비교와 겹치는 영역 `intersect`
 
 `7강 과제` · 📄 [`RectangleTest.java`](RectangleTest.java)
 
-#### 문제
+**문제:** 시작점(Point startPoint, 왼쪽 아래 꼭짓점), 너비(width), 높이(height)를 가지는 Rectangle 클래스를 작성하시오. main에서 두 사각형의 면적을 비교하고, 겹치는 영역을 출력한다.
 
-> 시작점(Point startPoint, 왼쪽 아래 꼭짓점), 너비(width), 높이(height)를 가지는 Rectangle 클래스를 작성하시오.
->
->   - getArea()                 : 면적
->   - intersect(Rectangle other): 두 사각형이 겹치는 영역을 새 Rectangle 로 반환, 겹치지 않으면 null
->
-> main 에서 두 사각형의 면적을 비교하고, 겹치는 영역을 출력한다.
-
-#### 💻 코드
+- `getArea()`: 면적
+- `intersect(Rectangle other)`: 두 사각형이 겹치는 영역을 새 Rectangle로 반환, 겹치지 않으면 null
 
 <!-- code: RectangleTest.java -->
 ```java
@@ -344,7 +306,7 @@ class Point {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 첫 번째 사각형 면적이 더 넓습니다.
@@ -352,31 +314,33 @@ class Point {
 (💡 추가 예시) (12, 10)에서 너비 3, 높이 2 만큼 겹칩니다.
 ```
 
-#### 📒 해설
+- Point 클래스는 x, y 좌표를 저장한다.
+- Rectangle 클래스는 Point를 필드로 가진다. 이를 포함 관계(Composition, "has-a")라 한다. `getX()` / `getY()`는 `startPoint.getX()`를 대신 불러 주는 편의 메서드이다.
+- `getArea()`는 width \* height이다.
+- `intersect()`는 겹치면 새 Rectangle 객체를, 겹치지 않으면 null을 반환한다.
 
-- 📝 필기 : 핵심 개념
-  - Point 클래스      : x, y 좌표를 저장
-  - Rectangle 클래스  : Point 를 필드로 가진다 → 포함 관계 (Composition, "has-a")<br>getX() / getY() 는 startPoint.getX() 를 대신 불러 주는 편의 메서드
-  - getArea()         : width \* height
-  - intersect()       : 겹치면 새 Rectangle 객체를, 겹치지 않으면 null 을 반환
-  - Math.max / Math.min 으로 겹치는 영역의 경계를 구한다.
+### 겹치는 영역 구하기
 
-```text
-겹치는 영역의  왼쪽   = 두 사각형 왼쪽(x)       중 큰 값   Math.max
-               아래   = 두 사각형 아래(y)       중 큰 값   Math.max
-               오른쪽 = 두 사각형 오른쪽(x + w) 중 작은 값 Math.min
-               위     = 두 사각형 위(y + h)     중 작은 값 Math.min
-```
+Math.max / Math.min으로 겹치는 영역의 경계를 구한다.
 
-left >= right 또는 bottom >= top 이면 겹치지 않음 → null
+| 경계 | 계산 |
+|---|---|
+| 왼쪽 | 두 사각형 왼쪽(x) 중 큰 값 (Math.max) |
+| 아래 | 두 사각형 아래(y) 중 큰 값 (Math.max) |
+| 오른쪽 | 두 사각형 오른쪽(x + w) 중 작은 값 (Math.min) |
+| 위 | 두 사각형 위(y + h) 중 작은 값 (Math.min) |
 
-  - 이 문제의 값<br>r1 : (10, 10) 에서 5 x 5  → x 10 \~ 15, y 10 \~ 15, 면적 25<br>r2 : ( 3,  7) 에서 6 x 4  → x  3 \~  9, y  7 \~ 11, 면적 24
-    ```text
-    left = max(10, 3) = 10,  right = min(15, 9) = 9   → left >= right → 겹치지 않음
-    ```
+left >= right 또는 bottom >= top이면 겹치지 않으므로 null을 반환한다.
 
-- 💡 intersect 가 null 을 돌려줄 수 있으므로 main 에서 반드시 if (inter == null) 을 먼저 검사해야 한다.<br>검사 없이 inter.getX() 를 부르면 NullPointerException 이 난다.
-- 💡 실제로 겹치는 경우도 확인하려고 r3 예시를 추가했다. (문제에는 없음)<br>r1 (10,10) 5x5 와 r3 (12,8) 6x4 → x 12 \~ 15, y 10 \~ 12 → (12, 10) 에서 너비 3, 높이 2
+이 문제의 값은 다음과 같다.
+
+- r1: (10, 10)에서 5 x 5 → x 10 ~ 15, y 10 ~ 15, 면적 25
+- r2: (3, 7)에서 6 x 4 → x 3 ~ 9, y 7 ~ 11, 면적 24
+- left = max(10, 3) = 10, right = min(15, 9) = 9이므로 left >= right → 겹치지 않는다.
+
+실제로 겹치는 경우도 확인하려고 r3 예시를 추가하였다(문제에는 없다). r1 (10,10) 5x5와 r3 (12,8) 6x4는 x 12 ~ 15, y 10 ~ 12가 겹치므로 (12, 10)에서 너비 3, 높이 2이다.
+
+> ⚠ **주의:** intersect가 null을 돌려줄 수 있으므로 main에서 반드시 `if (inter == null)`을 먼저 검사해야 한다. 검사 없이 `inter.getX()`를 부르면 NullPointerException이 난다.
 
 ---
 

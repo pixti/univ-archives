@@ -141,7 +141,7 @@ public class IterationQuiz {
         System.out.println(sum);
     }
 
-    // 📝 필기 : 선언을 반복문 밖에서 vs 안에서 하는 경우
+    // 선언을 반복문 밖에서 vs 안에서 하는 경우
     static void scope() {
         int prod = 0;                       // 밖에서 선언 (⚠ 위 설명 때문에 0 으로 초기화)
         for (int i = 1; i <= 2; i++) {

@@ -2,7 +2,7 @@
 
 [🏠 6주차 학습 가이드](../README.md)
 
-> 관련 코드: [`code/SplitTest.java`](code/SplitTest.java), [`code/FormatTest.java`](code/FormatTest.java), [`code/IDPassword.java`](code/IDPassword.java), [`code/SearchReplace.java`](code/SearchReplace.java), [`code/VariableSum.java`](code/VariableSum.java), [`quiz/StringQuiz.java`](../2-quiz/StringQuiz.java)
+> 관련 코드: [`code/SplitTest.java`](code/SplitTest.java), [`code/FormatTest.java`](code/FormatTest.java), [`code/IDPassword.java`](code/IDPassword.java), [`code/SearchReplace.java`](code/SearchReplace.java), [`code/VariableSum.java`](code/VariableSum.java), [`2-quiz/StringQuiz.java`](../2-quiz/StringQuiz.java)
 
 ---
 
@@ -25,19 +25,18 @@ for (String s : split) System.out.println("-"+s+"-");
 -two,three:four.five-
 ```
 
-> 💡 **보충:**
-> - 💡 분리 문자가 공백 `" "` 하나뿐이라 쉼표·콜론·점에서는 나뉘지 않는다. 그래서 `two,three:four.five`가 한 덩어리로 남는다. (퀴즈 6번)
-> - 📝 **필기 (퀴즈 6번):** split의 인자는 **정규식**이다. `.`, `+`, `|` 같은 특수문자로 나누려면 `\\.`처럼 이스케이프해야 한다.
->
->   | 코드 | 결과 |
->   |---|---|
->   | `words.split(" \|,\|:\|\\.")` | `minus`, `one`, `two`, `three`, `four`, `five` |
->   | `"a.b.c".split(".")` | 길이 **0**: `.`은 "모든 문자"라서 전부 구분자가 된다. |
->   | `"a.b.c".split("\\.")` | `a`, `b`, `c` |
-> - 💡 split의 두 가지 성질은 실습과 과제에서 계속 나온다.
->   - 문자열 **맨 뒤**에 생기는 빈 문자열은 자동으로 지워진다.
->   - **맨 앞**에 구분자가 있으면 결과 배열의 첫 원소가 빈 문자열 `""`이 된다. (실습 문자열1 1번 "2로 나오는 문제", 과제 문자열1 1번 trim)
-> - 💡 구분자가 여러 개 이어질 수 있으면 `+`를 붙인다. 예: `"\\s+"`, `"( |,|\\.)+"`
+- 분리 문자가 공백 `" "` 하나뿐이라 쉼표·콜론·점에서는 나뉘지 않는다. 그래서 `two,three:four.five`가 한 덩어리로 남는다. (퀴즈 6번)
+- split의 인자는 **정규식**이다. `.`, `+`, `|` 같은 특수문자로 나누려면 `\\.`처럼 이스케이프해야 한다(퀴즈 6번).
+
+  | 코드 | 결과 |
+  |---|---|
+  | `words.split(" \|,\|:\|\\.")` | `minus`, `one`, `two`, `three`, `four`, `five` |
+  | `"a.b.c".split(".")` | 길이 **0**: `.`은 "모든 문자"라서 전부 구분자가 된다. |
+  | `"a.b.c".split("\\.")` | `a`, `b`, `c` |
+- split의 두 가지 성질은 실습과 과제에서 계속 나온다.
+  - 문자열 **맨 뒤**에 생기는 빈 문자열은 자동으로 지워진다.
+  - **맨 앞**에 구분자가 있으면 결과 배열의 첫 원소가 빈 문자열 `""`이 된다. (실습 문자열1 1번 "2로 나오는 문제", 과제 문자열1 1번 trim)
+- 구분자가 여러 개 이어질 수 있으면 `+`를 붙인다. 예: `"\\s+"`, `"( |,|\\.)+"`
 
 ---
 
@@ -62,20 +61,19 @@ System.out.println(fs);
 학과 컴퓨터공학 - 최대값 : 98, 최소값 : 72, 평균 : 85.333333
 ```
 
-> 💡 **보충:**
-> - 💡 **서식 지정자:**
->
->   | 지정자 | 의미 |
->   |---|---|
->   | `%s` | 문자열 |
->   | `%d` | 정수 |
->   | `%f` | 실수. 기본은 소수점 아래 6자리 |
->   | `%.1f` | 소수점 아래 1자리까지 (반올림) |
->   | `%5d` | 5칸 폭으로 오른쪽 정렬 |
->   | `%n` | 줄바꿈 |
-> - 💡 `printf`는 줄을 바꾸지 않는다. 줄을 바꾸려면 서식 끝에 `%n`이나 `\n`을 붙인다.
-> - 💡 depart, max, min, avg의 값은 실행해 보려고 예제 코드에서 정했다.
-> - ⚠ **자주 틀리는 부분:** 같은 메소드 안에서 `String formatStr`을 두 번 선언하면 컴파일 에러(`variable already defined`)가 난다. 위 코드처럼 이름을 바꾸거나(`formatStr2`), 선언 없이 다시 대입한다.
+- **서식 지정자:**
+
+  | 지정자 | 의미 |
+  |---|---|
+  | `%s` | 문자열 |
+  | `%d` | 정수 |
+  | `%f` | 실수. 기본은 소수점 아래 6자리 |
+  | `%.1f` | 소수점 아래 1자리까지 (반올림) |
+  | `%5d` | 5칸 폭으로 오른쪽 정렬 |
+  | `%n` | 줄바꿈 |
+- `printf`는 줄을 바꾸지 않는다. 줄을 바꾸려면 서식 끝에 `%n`이나 `\n`을 붙인다.
+- depart, max, min, avg의 값은 실행해 보려고 예제 코드에서 정했다.
+- ⚠ **주의:** 같은 메소드 안에서 `String formatStr`을 두 번 선언하면 컴파일 에러(`variable already defined`)가 난다. 위 코드처럼 이름을 바꾸거나(`formatStr2`), 선언 없이 다시 대입한다.
 
 ---
 
@@ -112,10 +110,9 @@ public class IDPassword {
 }
 ```
 
-> 💡 **보충:**
-> - 💡 `trim()`, `toLowerCase()`는 새 문자열을 돌려주므로 `login = login.trim();`처럼 **다시 대입**한다. (String 불변)
-> - 💡 `sc.next()`는 공백 앞까지만 읽기 때문에 이미 앞뒤 공백이 없다. 여기서 `trim()`은 사실상 필요 없다. `nextLine()`으로 읽을 때 의미가 있다.
-> - 💡 실제 서비스에서는 비밀번호를 소문자로 바꾸면 안 된다. `Koala`와 `koala`가 같은 비밀번호가 되어 버린다. 아이디만 대소문자를 무시하려면 `equalsIgnoreCase`를 쓰는 방법도 있다.
+- `trim()`, `toLowerCase()`는 새 문자열을 돌려주므로 `login = login.trim();`처럼 **다시 대입**한다. (String 불변)
+- `sc.next()`는 공백 앞까지만 읽기 때문에 이미 앞뒤 공백이 없다. 여기서 `trim()`은 사실상 필요 없다. `nextLine()`으로 읽을 때 의미가 있다.
+- 실제 서비스에서는 비밀번호를 소문자로 바꾸면 안 된다. `Koala`와 `koala`가 같은 비밀번호가 되어 버린다. 아이디만 대소문자를 무시하려면 `equalsIgnoreCase`를 쓰는 방법도 있다.
 
 ---
 
@@ -151,10 +148,9 @@ like
 I like you. You love me.
 ```
 
-> 💡 **보충:**
-> - 💡 `replaceFirst`는 **첫 번째로** 일치하는 부분만 바꾼다. 모두 바꾸려면 `replaceAll`이나 `replace`를 쓴다.
-> - 💡 `replaceFirst`/`replaceAll`의 첫 번째 인자는 **정규식**이다. 사용자가 `.`이나 `+`가 들어간 단어를 입력하면 의도와 다르게 동작한다. 글자 그대로 찾으려면 `Pattern.quote(sword)`로 감싸거나 `replace`를 쓴다.
-> - 💡 같은 프로그램을 StringBuilder로 다시 만든 버전이 6-3에 있다. → [`code/SearchReplaceBuilder.java`](code/SearchReplaceBuilder.java)
+- `replaceFirst`는 **첫 번째로** 일치하는 부분만 바꾼다. 모두 바꾸려면 `replaceAll`이나 `replace`를 쓴다.
+- `replaceFirst`/`replaceAll`의 첫 번째 인자는 **정규식**이다. 사용자가 `.`이나 `+`가 들어간 단어를 입력하면 의도와 다르게 동작한다. 글자 그대로 찾으려면 `Pattern.quote(sword)`로 감싸거나 `replace`를 쓴다.
+- 같은 프로그램을 StringBuilder로 다시 만든 버전이 6-3에 있다. → [`code/SearchReplaceBuilder.java`](code/SearchReplaceBuilder.java)
 
 ---
 
@@ -183,6 +179,5 @@ public class VariableSum {
 10
 ```
 
-> 💡 **보충:**
-> - 💡 `Integer.parseInt(s)`는 문자열 `"12"`를 정수 `12`로 바꾼다. 숫자가 아닌 문자열이면 `NumberFormatException`이 발생한다.
-> - ⚠ `split(" ")`은 공백이 **두 칸 이상**이거나 맨 앞에 공백이 있으면 빈 문자열 `""`이 생긴다. 그러면 `Integer.parseInt("")`에서 `NumberFormatException`이 발생한다. `statement.trim().split("\\s+")`로 쓰면 안전하다.
+- `Integer.parseInt(s)`는 문자열 `"12"`를 정수 `12`로 바꾼다. 숫자가 아닌 문자열이면 `NumberFormatException`이 발생한다.
+- ⚠ `split(" ")`은 공백이 **두 칸 이상**이거나 맨 앞에 공백이 있으면 빈 문자열 `""`이 생긴다. 그러면 `Integer.parseInt("")`에서 `NumberFormatException`이 발생한다. `statement.trim().split("\\s+")`로 쓰면 안전하다.

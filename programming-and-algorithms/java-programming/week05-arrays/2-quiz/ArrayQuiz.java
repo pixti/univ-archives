@@ -105,7 +105,7 @@ public class ArrayQuiz {
             System.out.println(r + "행의 원소 개수 : " + data[r].length);
         }
 
-        // 📝 필기 코드 : 전체 원소 개수
+        // 코드 : 전체 원소 개수
         int count = 0;
         for (int r = 0; r < data.length; r++) {        // 행 반복
             for (int c = 0; c < data[r].length; c++) { // 열 반복

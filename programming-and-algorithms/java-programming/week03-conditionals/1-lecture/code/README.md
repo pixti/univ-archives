@@ -2,7 +2,7 @@
 
 [🏠 3주차 학습 가이드](../../README.md)
 
-강의 노트([`1-lecture/`](../))에 나온 코드를 실행할 수 있는 파일로 정리했습니다. 노트를 먼저 읽고, 여기서 코드를 실행하며 결과를 확인하세요.
+강의 노트([`1-lecture/`](../))에 나온 코드를 실행할 수 있는 파일로 정리하였다. 노트로 개념을 먼저 익힌 뒤, 여기서 코드를 실행하며 결과를 확인한다.
 
 | 파일 | 내용 |
 |---|---|
@@ -21,20 +21,12 @@
 
 ## if 문 - 복합 조건식 vs 중첩 if 문
 
-`3-1 조건문1` · 📄 [`Qualification.java`](Qualification.java)
+`3-1` · 📄 [`Qualification.java`](Qualification.java)
 
-나이가 40 이상 && 키가 170 이상 → "자격이 됩니다"
+나이가 40 이상이고 키가 170 이상이면 "자격이 됩니다", 그렇지 않으면 "자격이 안 됩니다"를 출력한다. 같은 판단을 두 가지 방법으로 작성해 비교한다.
 
-```text
-그렇지 않은 경우              → "자격이 안 됩니다"
-```
-
-같은 판단을 두 가지 방법으로 작성해 비교한다.
-
-1) 복합 조건식 : 조건 두 개를 && 로 묶어 if-else 한 번에 처리
-2) 중첩 if 문  : if 안에 if 를 넣어 단계적으로 처리
-
-#### 💻 코드
+1. 복합 조건식: 조건 두 개를 `&&`로 묶어 if-else 한 번에 처리한다.
+2. 중첩 if 문: if 안에 if를 넣어 단계적으로 처리한다.
 
 <!-- code: Qualification.java -->
 ```java
@@ -73,7 +65,7 @@ public class Qualification {
 ```
 <!-- /code -->
 
-#### 실행 예
+**실행 예**
 
 ```text
 나이 ? 45
@@ -82,20 +74,13 @@ public class Qualification {
 [중첩 if 문 ] 자격이 됩니다
 ```
 
-#### 📒 해설
-
-- 💡 else 는 "가장 가까운, 짝이 없는 if" 와 짝을 이룬다 (dangling else).<br>중첩할 때는 중괄호로 짝을 분명히 해 두는 것이 안전하다.
+- `else`는 "가장 가까운, 짝이 없는 if"와 짝을 이룬다(dangling else). 중첩할 때는 중괄호로 짝을 분명히 해 두는 것이 안전하다.
 
 ## else if 문 - 점수에 따른 학점 판단
 
-`3-1 조건문1` · 📄 [`Grade.java`](Grade.java)
+`3-1` · 📄 [`Grade.java`](Grade.java)
 
-```text
-else if 는 "순차적으로 진행" 된다!
- → 어느 조건이 true 이면 그 블록만 실행하고, 다음 조건문들은 실행(검사)되지 않는다.
-```
-
-#### 💻 코드
+else if는 위에서부터 순서대로 진행된다. 어느 조건이 true이면 그 블록만 실행하고, 다음 조건은 검사하지 않는다.
 
 <!-- code: Grade.java -->
 ```java
@@ -124,14 +109,14 @@ public class Grade {
 ```
 <!-- /code -->
 
-#### 실행 예
+**실행 예**
 
 ```text
 점수 ? 85
 B 학점 입니다
 ```
 
-**첫 번째 버전 (불필요한 조건 포함)**
+첫 번째 버전에는 불필요한 조건이 들어 있었다.
 
 ```java
 if (score >= 90) ...A
@@ -141,23 +126,12 @@ else if (score < 70 && score >= 60) ...D
 else ...F
 ```
 
-→ 두 번째 조건까지 왔다는 것은 이미 score >= 90 이 거짓이라는 뜻.<br>즉 score &lt; 90 은 항상 참이므로 "불필요한 조건 생략!" → 아래 수정 버전
+- 두 번째 조건까지 왔다는 것은 이미 `score >= 90`이 거짓이라는 뜻이다. 즉 `score < 90`은 항상 참이므로 생략할 수 있고, 이를 고친 것이 위 코드이다.
+- 조건의 **순서**가 틀리면 논리 오류가 난다(퀴즈 3-②). `if (grade >= 2.0) C else if (grade >= 3.0) B`로 쓰면 3.0 이상도 첫 조건(`>= 2.0`)에서 먼저 걸려 C가 출력된다. 이 예제처럼 큰 값부터 검사해야 한다.
 
-**📝 필기 (퀴즈 3-② 와 연결)**
+## [실습] 3개의 정수 중 중간 값 찾기
 
-조건의 "순서" 가 틀리면 논리 오류가 난다.
-
-```java
-if (grade >= 2.0) C  else if (grade >= 3.0) B
-```
-
-→ 3.0 이상도 첫 조건(>= 2.0)에서 먼저 걸려 C 가 출력된다.<br>→ 이 예제처럼 큰 값부터 검사해야 한다.
-
-## \[실습] 3개의 정수 중 중간 값 찾기
-
-`3-1 조건문1` · 📄 [`Median.java`](Median.java)
-
-#### 💻 코드
+`3-1` · 📄 [`Median.java`](Median.java)
 
 <!-- code: Median.java -->
 ```java
@@ -197,7 +171,7 @@ public class Median {
 ```
 <!-- /code -->
 
-#### 실행 예
+**실행 예**
 
 ```text
 첫 번째 숫자 (음수도 가능) >>
@@ -209,27 +183,12 @@ public class Median {
 중간값 : 7
 ```
 
-**풀이 아이디어**
+- 먼저 `s1 > s2`로 두 수의 대소를 정해 둔다. 그다음 s3가 어디에 끼어드는지(맨 위, 가운데, 맨 아래)만 따지면 된다.
+- `s1 > s2` 블록 안을 `if (s2 > s3) s2; else if (s1 > s3) s3; else s1;` 순서로 비교해도 된다. 비교 순서만 다르고 두 방식 모두 정답이다.
 
-- 먼저 s1 > s2 로 두 수의 대소를 정해 둔다.
-- 그다음 s3 가 어디에 끼어드는지 (맨 위 / 가운데 / 맨 아래) 만 따지면 된다.
+## [실습] 좌표값의 분면 결정하기
 
-**💡 다른 풀이: s1 > s2 블록 안을**
-
-```java
-if (s2 > s3) s2;  else if (s1 > s3) s3;  else s1;
-```
-
-순서로 비교해도 된다. 비교 순서만 다르고 두 방식 모두 정답.
-
-## \[실습] 좌표값의 분면 결정하기
-
-`3-2 조건문2` · 📄 [`Quadrant.java`](Quadrant.java)
-
-- x 나 y 가 0 이면 축 위의 점이라 분면을 판단할 수 없으므로 먼저 걸러낸다.
-- return; 은 메소드를 즉시 끝낸다. main 에서 쓰면 프로그램이 그 자리에서 종료된다.<br>(잘못된 입력을 걸러낼 때 자주 쓰는 패턴)
-
-#### 💻 코드
+`3-2` · 📄 [`Quadrant.java`](Quadrant.java)
 
 <!-- code: Quadrant.java -->
 ```java
@@ -278,7 +237,7 @@ public class Quadrant {
 ```
 <!-- /code -->
 
-#### 실행 예
+**실행 예**
 
 ```text
 좌표의 x값 >>
@@ -288,17 +247,15 @@ public class Quadrant {
 좌표 (4, -3)의 분면은 4분면입니다.
 ```
 
-#### 📒 해설
+- x나 y가 0이면 축 위의 점이라 분면을 판단할 수 없으므로 먼저 걸러낸다.
+- `return;`은 메소드를 즉시 끝낸다. main에서 쓰면 프로그램이 그 자리에서 종료된다. 잘못된 입력을 걸러낼 때 자주 쓰는 패턴이다.
+- 2주차 과제 Quadrant.java는 `?:`만으로 풀어서 0을 처리하지 못했지만, if 문을 쓰면 축 위의 점을 따로 처리할 수 있다.
 
-- 💡 2주차 과제 Quadrant.java 는 ?: 만으로 풀어서 0 을 처리하지 못했지만,<br>if 문을 배운 지금은 축 위의 점을 따로 처리할 수 있다.
+## [실습] 메뉴 방식의 사칙 연산 (if - else if 버전)
 
-## \[실습] 메뉴 방식의 사칙 연산 (if - else if 버전)
+`3-2` · 📄 [`Calculator.java`](Calculator.java)
 
-`3-2 조건문2` · 📄 [`Calculator.java`](Calculator.java)
-
-→ switch 버전은 CalculatorSwitch.java (3-3)
-
-#### 💻 코드
+switch 버전은 [CalculatorSwitch.java](#실습-메뉴-방식의-사칙-연산-switch-버전)(3-3)이다.
 
 <!-- code: Calculator.java -->
 ```java
@@ -333,7 +290,7 @@ public class Calculator {
 ```
 <!-- /code -->
 
-#### 실행 예
+**실행 예**
 
 ```text
 첫 번째 숫자 (음수도 가능) >>
@@ -345,28 +302,18 @@ m
 결과는 15.0입니다.
 ```
 
-**참고) sc.next().charAt(0)**
+- `sc.next()`는 공백 전까지의 단어 하나를 String으로 읽고, `.charAt(0)`은 그 문자열의 0번째(첫 번째) 글자를 char로 꺼낸다(인덱스는 0부터).
+- `result`를 초기화하지 않았는데도 에러가 나지 않는 이유는, else 블록이 `return;`으로 끝나므로 출력문까지 오는 모든 경로에서 result에 값이 대입되기 때문이다(확정 대입, definite assignment).
 
-- sc.next()    : 공백 전까지의 단어 하나를 String 으로 읽는다.
-- .charAt(0)   : 그 문자열의 0번째(첫 번째) 글자를 char 로 꺼낸다. (인덱스는 0부터)
+> ⚠ **주의**
+> 1. `result`는 double이지만 `a / b`는 int끼리의 나눗셈이다. `7 / 2`는 3이 먼저 계산된 뒤 3.0으로 저장된다. 소수점까지 원하면 `(double) a / b`로 써야 한다(2주차 형변환).
+> 2. `b`가 0인데 `'d'`를 고르면 `ArithmeticException: / by zero`로 프로그램이 죽는다.
 
-**💡 주의할 점**
+## [실습] 문자 변환 (소문자 → 대문자, 대문자 → 소문자)
 
-1) result 는 double 이지만 a / b 는 int 끼리의 나눗셈이다.<br>7 / 2 → 3 이 먼저 계산된 뒤 3.0 으로 저장된다.<br>소수점까지 원하면 (double) a / b 로 써야 한다. (2주차 형변환)
-2) b 가 0 인데 'd' 를 고르면 ArithmeticException: / by zero 로 프로그램이 죽는다.
-3) result 를 초기화하지 않았는데도 에러가 나지 않는 이유:
-  ```text
-  else 블록이 return; 으로 끝나므로 출력문까지 오는 모든 경로에서
-  ```<br>result 에 값이 대입된다. (확정 대입, definite assignment)
+`3-2` · 📄 [`CaseConversion.java`](CaseConversion.java)
 
-## \[실습] 문자 변환 (소문자 → 대문자, 대문자 → 소문자)
-
-`3-2 조건문2` · 📄 [`CaseConversion.java`](CaseConversion.java)
-
-- 문자는 내부적으로 2Byte 숫자(유니코드)로 표현된다.
-- 그래서 코드값을 비교하여 대/소문자를 판별할 수 있다.  (c >= 'a' && c &lt;= 'z')
-
-#### 💻 코드
+문자는 내부적으로 2Byte 숫자(유니코드)로 표현된다. 그래서 코드값을 비교하여(`c >= 'a' && c <= 'z'`) 대소문자를 판별할 수 있다.
 
 <!-- code: CaseConversion.java -->
 ```java
@@ -391,7 +338,7 @@ public class CaseConversion {
 ```
 <!-- /code -->
 
-#### 실행 예
+**실행 예**
 
 ```text
 영문자를 입력하세요 :
@@ -399,28 +346,20 @@ B
 변환 결과 : b
 ```
 
-**📝 필기 (실습 조건문1 3번에서 정리)**
+### 문자 사이의 거리
 
-- 아스키코드상 A 는 65, ..... , Z 는 90, \[ 는 91, .... , a 는 97, ..... , z 는 122.
-- char 타입은 내부적으로 아스키 코드(int) 값으로 저장된다.<br>따라서 두 문자를 빼서 연산하면 알파벳 순서상 떨어져 있는 "거리(알파벳 위치 차이)" 를 구할 수 있다.
-- 문자들 간의 거리는 어떻게 구할까?  x = 'B' 라고 하면<br>x - 'A' 를 하면 실제로는 66 - 65 라서 1 이 나온다.
-  ```text
-  'B' - 'A' → 66 - 65 = 1   (A 로부터 1번째 뒤에 위치)
-  ```<br>'Z' - 'A' → 90 - 65 = 25  (A 로부터 25번째 뒤에 위치)
-- 대문자 → 소문자 : 'a' + (x - 'A')
-    1. x - 'A'   → 'B' - 'A' = 1  (거리 계산)
-    2. 'a' + 1   → 97 + 1    = 98
-    3. (char) 98 → 'b'
-- 소문자 → 대문자는 반대로 'A' + (x - 'a')  (아래 코드의 c - 'a' + 'A' 와 같다)
+- 코드상 `A`는 65, …, `Z`는 90, `[`는 91, …, `a`는 97, …, `z`는 122이다.
+- char 타입은 내부적으로 코드(정수) 값으로 저장된다. 따라서 두 문자를 빼면 알파벳 순서상 떨어진 "거리(알파벳 위치 차이)"를 구할 수 있다.
+  - `'B' - 'A'` → 66 - 65 = 1 (A로부터 1번째 뒤에 위치)
+  - `'Z' - 'A'` → 90 - 65 = 25 (A로부터 25번째 뒤에 위치)
+- 대문자 → 소문자: `'a' + (x - 'A')`. x가 `'B'`이면 `x - 'A'` = 1(거리) → `'a' + 1` = 98 → `(char) 98` = `'b'`이다.
+- 소문자 → 대문자는 반대로 `'A' + (x - 'a')`이다. 코드의 `c - 'a' + 'A'`와 같다.
+- `char - char`, `char + int`의 결과는 int이다(연산 시 int로 자동 형변환). 그래서 다시 char 변수에 넣으려면 `(char)`로 강제 형변환해야 한다.
+- 대문자와 소문자는 항상 32만큼 차이 난다(`'a' - 'A'` = 97 - 65 = 32). `c + 32`로도 되지만 `'a' - 'A'`처럼 의미가 보이게 쓰는 편이 읽기 좋다.
 
-- 💡 char - char, char + int 의 결과는 int 이다. (연산 시 int 로 자동 형변환)<br>그래서 다시 char 변수에 넣으려면 (char) 로 강제 형변환해야 한다.
-- 💡 대문자와 소문자는 항상 32 차이 ('a' - 'A' = 97 - 65 = 32).<br>c + 32 로도 되지만 'a' - 'A' 처럼 의미가 보이게 쓰는 편이 읽기 좋다.
+## [실습] 홀짝 맞히기
 
-## \[실습] 홀짝 맞히기
-
-`3-3 조건문3` · 📄 [`OddEven.java`](OddEven.java)
-
-#### 💻 코드
+`3-3` · 📄 [`OddEven.java`](OddEven.java)
 
 <!-- code: OddEven.java -->
 ```java
@@ -450,7 +389,7 @@ public class OddEven {
 ```
 <!-- /code -->
 
-#### 실행 예
+**실행 예**
 
 ```text
 짝수라 생각하면 e를, 홀수라고 생각하면 o를 입력하세요 :
@@ -458,18 +397,16 @@ o
 축하합니다!!!
 ```
 
-**참고) 난수(Random) 만들기**
+- `java.util.Random`을 import한 뒤 `new Random()`으로 객체를 만든다.
+- `rnd.nextInt(n)`은 0 이상 n 미만의 정수를 돌려준다. `nextInt(100)` → 0 ~ 99이다. 1 ~ 100을 원하면 `rnd.nextInt(100) + 1`로 쓴다.
+- 다른 방법으로 `(int) (Math.random() * n)`이 있다. 과제 RockPaperScissors.java에서 사용하였다.
+- 정답 문자는 2주차에 배운 조건 연산자 `?:`로 한 줄에 정했다.
 
-- java.util.Random 을 import 한 뒤 new Random() 으로 객체를 만든다.
-- rnd.nextInt(n) : 0 이상 n 미만의 정수.  nextInt(100) → 0 \~ 99<br>(1 \~ 100 을 원하면 rnd.nextInt(100) + 1)
-- 다른 방법: (int) (Math.random() \* n)  → 과제 RockPaperScissors.java 에서 사용
-- 2주차에 배운 조건 연산자 ?: 로 정답 문자를 한 줄에 결정했다.
-
-- ⚠ 자주 틀리는 부분: 문자열 리터럴은 줄을 넘길 수 없다.<br>안내문을 두 줄에 걸쳐 쓰면 컴파일 에러가 난다. 길면 "..." + "..." 로 나눠 쓴다.
+> ⚠ **주의:** 문자열 리터럴은 줄을 넘길 수 없다. 안내문을 두 줄에 걸쳐 쓰면 컴파일 에러가 난다. 길면 `"..." + "..."`로 나눠 쓴다.
 
 ## switch 문 - 식에 문자열(String) 변수 사용
 
-`3-3 조건문3` · 📄 [`FruitType.java`](FruitType.java)
+`3-3` · 📄 [`FruitType.java`](FruitType.java)
 
 ```java
 switch (식) {
@@ -479,12 +416,10 @@ switch (식) {
 }
 ```
 
-
-- if - else if 문과 유사하지만, "조건" 이 아닌 "식의 값" 에 따라 작업을 달리한다.
-- Python 에는 없음 (Python 3.10 부터 비슷한 match-case 문이 생겼다)
-- 식에는 수식, 문자 변수뿐만 아니라 문자열 변수도 사용 가능 (Java 7 이상)
-
-#### 💻 코드
+- if - else if 문과 비슷하지만, "조건"이 아닌 "식의 값"에 따라 작업을 나눈다.
+- Python에는 없다(Python 3.10부터 비슷한 match-case 문이 생겼다).
+- 식에는 수식, 문자 변수뿐만 아니라 문자열 변수도 쓸 수 있다(Java 7 이상).
+- 실행할 수 있도록 과일 이름을 입력받는 코드를 덧붙였다.
 
 <!-- code: FruitType.java -->
 ```java
@@ -517,31 +452,28 @@ public class FruitType {
 ```
 <!-- /code -->
 
-#### 실행 예
+**실행 예**
 
 ```text
 과일 이름 ? banana
 type = 2
 ```
 
-**참고)**
+- switch 식에 쓸 수 있는 자료형은 byte, short, char, int(와 각 래퍼 클래스), String, enum이다. long, float, double, boolean은 쓸 수 없다.
+- String switch는 내부적으로 `==`가 아니라 `equals()`로 내용을 비교한다.
+- case에는 값 외의 변수나 수식(조건식)이 올 수 없다. 단, final 상수나 `case 1 + 2:` 같은 "컴파일 시간 상수식"은 허용된다.
 
-- switch 식에 쓸 수 있는 자료형: byte, short, char, int (+ 래퍼 클래스), String, enum<br>→ long, float, double, boolean 은 불가
-- String switch 는 내부적으로 == 가 아니라 equals() 로 내용을 비교한다.
-- case 에는 값 외의 변수나 수식(조건식)이 오지 못한다.
-  ```text
-  case x : ...        // 오류 (변수)
-  case x > 5 : ...    // 오류 (조건식)
-  case x == 3 : ...   // 오류 (조건식)
-  ```<br>단, final 상수나 case 1 + 2: 같은 "컴파일 시간 상수식" 은 허용된다.
+```text
+case x : ...        // 오류 (변수)
+case x > 5 : ...    // 오류 (조건식)
+case x == 3 : ...   // 오류 (조건식)
+```
 
-- 💡 실행할 수 있도록 과일 이름을 입력받는 코드를 추가했다.
+## [실습] 메뉴 방식의 사칙 연산 (switch 버전)
 
-## \[실습] 메뉴 방식의 사칙 연산 (switch 버전)
+`3-3` · 📄 [`CalculatorSwitch.java`](CalculatorSwitch.java)
 
-`3-3 조건문3` · 📄 [`CalculatorSwitch.java`](CalculatorSwitch.java)
-
-3-2 의 "메뉴 방식의 사칙 연산" 예제(Calculator.java)에서<br>if 문으로 작성된 부분을 switch 문으로 바꾸어 본다.
+3-2의 "메뉴 방식의 사칙 연산" 예제(Calculator.java)에서 if 문으로 작성한 부분을 switch 문으로 바꾼다.
 
 ```java
 if (c == 'a') result = a + b;          switch (c) {
@@ -551,10 +483,8 @@ else { ...; return; }                      default : ...; return;
                                         }
 ```
 
-- 같은 변수를 == 로 여러 번 비교하는 if - else if 는 switch 로 바꾸면 더 깔끔하다.
-- else 의 역할은 default 가 맡는다.
-
-#### 💻 코드
+- 같은 변수를 `==`로 여러 번 비교하는 if - else if는 switch로 바꾸면 더 깔끔하다.
+- else의 역할은 default가 맡는다.
 
 <!-- code: CalculatorSwitch.java -->
 ```java
@@ -587,7 +517,7 @@ public class CalculatorSwitch {
 ```
 <!-- /code -->
 
-#### 실행 예
+**실행 예**
 
 ```text
 첫 번째 숫자 (음수도 가능) >>
@@ -599,17 +529,9 @@ a
 결과는 8.0입니다.
 ```
 
-## \[실습] 월의 일수 맞히기
+## [실습] 월의 일수 맞히기
 
-`3-3 조건문3` · 📄 [`Month.java`](Month.java)
-
-- break 없이 case 를 나열하면 여러 값을 같은 동작으로 묶을 수 있다. (fall-through 활용)
-  ```java
-  case 1 : case 3 : ... case 12 : days = 31; break;
-  ```<br>→ 1 이 들어오면 case 1 로 점프한 뒤, break 를 만날 때까지 아래로 흘러가 days = 31 실행
-- default 에서 return; 으로 끝내므로 days 를 초기화하지 않아도 컴파일 에러가 없다. (확정 대입)
-
-#### 💻 코드
+`3-3` · 📄 [`Month.java`](Month.java)
 
 <!-- code: Month.java -->
 ```java
@@ -641,7 +563,7 @@ public class Month {
 ```
 <!-- /code -->
 
-#### 실행 예
+**실행 예**
 
 ```text
 월 (1 ~ 12) ?
@@ -649,9 +571,9 @@ public class Month {
 3월은 31까지 입니다.
 ```
 
-#### 📒 해설
-
-- 💡 2월은 윤년이면 29일이다.<br>2주차의 윤년식 (year % 4 == 0 && year % 100 != 0) || year % 400 == 0 과 함께 쓰면 연도까지 고려할 수 있다.
+- break 없이 case를 나열하면 여러 값을 같은 동작으로 묶을 수 있다(fall-through 활용). `case 1 : case 3 : ... case 12 : days = 31; break;`에서 1이 들어오면 case 1로 점프한 뒤, break를 만날 때까지 아래로 흘러가 `days = 31`을 실행한다.
+- default에서 `return;`으로 끝내므로 days를 초기화하지 않아도 컴파일 에러가 없다(확정 대입).
+- 2월은 윤년이면 29일이다. 2주차의 윤년식 `(year % 4 == 0 && year % 100 != 0) || year % 400 == 0`과 함께 쓰면 연도까지 고려할 수 있다.
 
 ---
 

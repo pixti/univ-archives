@@ -1,26 +1,25 @@
 # Week 04: 반복문 (while · do-while · for)
 
-자바프로그래밍(GA1001) 4주차 정리입니다.
+자바프로그래밍(GA1001) 4주차 정리이다.
 
-- 강의 내용은 `1-lecture/`에 정리했습니다.
-- 퀴즈 · 실습 · 과제는 폴더마다 `README.md`에 **문제 → 풀이 코드 → 실행 결과 → 📝 필기 · 해설** 순서로 정리했습니다. 같은 폴더의 `.java` 파일은 바로 실행해 볼 수 있는 코드입니다.
+- 강의 내용은 `1-lecture/`에 정리하였다.
+- 퀴즈 · 실습 · 과제는 폴더마다 `README.md`에 **문제 → 풀이 코드 → 실행 결과 → 해설** 순서로 정리하였다. 같은 폴더의 `.java` 파일은 바로 실행해 볼 수 있는 코드이다.
 
 | 표시 | 의미 |
 |---|---|
-| 📝 **필기** | 수업 중 필기한 내용, 질문하며 정리한 설명 |
-| 💡 **보충** | 정리하면서 덧붙인 설명, 참고 답안 |
 | ⚠ **주의** | 자주 틀리는 부분, 헷갈리기 쉬운 부분 |
+| 💡 **참고** | 이해를 돕는 보충 설명, 수업 기준과 최신 JDK의 차이 |
 
 ## 📚 학습 순서
 
-수업 흐름(교안 → 퀴즈 → 실습 → 과제)대로 읽도록 폴더 이름에 번호를 붙였습니다.
+수업 흐름(교안 → 퀴즈 → 실습 → 과제)대로 읽도록 폴더 이름에 번호를 붙였다.
 
-| 단계 | 이렇게 공부하세요 | 바로가기 |
+| 단계 | 공부 방법 | 바로가기 |
 |---|---|---|
-| 1️⃣ 강의 | 강의 노트로 개념을 익히고, 예제 코드를 직접 실행해 결과를 확인합니다. | 노트 [4-1](1-lecture/4-1_while문.md) · [4-2](1-lecture/4-2_do-while문.md) · [4-3](1-lecture/4-3_for문.md) · [4-4](1-lecture/4-4_break_continue_이중for_foreach.md) · [예제 코드](1-lecture/code/README.md) |
-| 2️⃣ 퀴즈 | 문제만 보고 답을 먼저 떠올린 뒤, 정답과 📝 필기로 확인합니다. | [퀴즈](2-quiz/README.md) |
-| 3️⃣ 실습 | 문제를 직접 풀어 본 뒤, 풀이 코드 · 실행 결과 · 해설과 비교합니다. | [iteration1](3-practice/iteration1/README.md) · [iteration2](3-practice/iteration2/README.md) |
-| 4️⃣ 과제 | 실습에서 익힌 내용을 응용합니다. ⚠ 자주 틀리는 부분을 다시 확인하세요. | [iteration1](4-assignment/iteration1/README.md) · [iteration2](4-assignment/iteration2/README.md) |
+| 1️⃣ 강의 | 강의 노트로 개념을 익히고, 예제 코드를 직접 실행해 결과를 확인한다. | 노트 [4-1](1-lecture/4-1_while문.md) · [4-2](1-lecture/4-2_do-while문.md) · [4-3](1-lecture/4-3_for문.md) · [4-4](1-lecture/4-4_break_continue_이중for_foreach.md) · [예제 코드](1-lecture/code/README.md) |
+| 2️⃣ 퀴즈 | 문제만 보고 답을 먼저 떠올린 뒤, 정답과 해설로 확인한다. | [퀴즈](2-quiz/README.md) |
+| 3️⃣ 실습 | 문제를 직접 풀어 본 뒤, 풀이 코드 · 실행 결과 · 해설과 비교한다. | [iteration1](3-practice/iteration1/README.md) · [iteration2](3-practice/iteration2/README.md) |
+| 4️⃣ 과제 | 실습에서 익힌 내용을 응용한다. ⚠ 표시한 자주 틀리는 부분을 다시 확인한다. | [iteration1](4-assignment/iteration1/README.md) · [iteration2](4-assignment/iteration2/README.md) |
 
 ## 1️⃣ 강의 노트 (`1-lecture/`)
 
@@ -76,12 +75,12 @@
 | [iteration2/ArithmeticMeanFor.java](3-practice/iteration2/README.md#1-산술-평균-for-초기식에-선언과-식을-섞은-컴파일-오류-분석) | 1. 산술 평균 (for). 초기식에 선언과 식을 섞은 컴파일 오류 분석 |
 | [iteration2/FuelEfficiencyFor.java](3-practice/iteration2/README.md#2-연비-계산-반복-for---조건--) | 2. 연비 계산 반복 (`for ( ; 조건 ; )`) |
 | [iteration2/PermutationFor.java](3-practice/iteration2/README.md#3-순열-npr-for) | 3. 순열 nPr (for) |
-| [iteration2/PyramidFor.java](3-practice/iteration2/README.md#4-피라미드-출력-for--필기한-쌍둥이-피라미드) | 4. 피라미드 출력 (for) + 필기한 쌍둥이 피라미드 |
+| [iteration2/PyramidFor.java](3-practice/iteration2/README.md#4-피라미드-출력-for--쌍둥이-피라미드) | 4. 피라미드 출력 (for) + 쌍둥이 피라미드 |
 
 ## 4️⃣ 과제 (`4-assignment/`)
 
-각 문제마다 직접 작성한 코드와, 그 코드를 리팩터링한 버전(`...Refactored.java`)이 있습니다.
-리팩터링 버전에서 과제 조건과 다른 부분, 쓰이지 않는 상수, 실제 동작과 다른 주석은 ⚠로 표시했습니다.
+각 문제마다 직접 작성한 코드와, 그 코드를 리팩터링한 버전(`...Refactored.java`)이 있다.
+리팩터링 버전에서 과제 조건과 다른 부분, 쓰이지 않는 상수, 실제 동작과 다른 주석은 ⚠로 표시하였다.
 
 | 파일 | 문제 |
 |---|---|
@@ -112,7 +111,7 @@ week04-iteration/
 
 ## ▶ 실행 방법
 
-모든 파일에 `package` 선언이 없습니다. 그래서 JDK 11 이상에서는 컴파일 없이 바로 실행할 수 있습니다.
+모든 파일에 `package` 선언이 없다. 그래서 JDK 11 이상에서는 컴파일 없이 바로 실행할 수 있다.
 
 ```bash
 java 1-lecture/code/WhileSum.java
@@ -121,5 +120,5 @@ java 2-quiz/IterationQuiz.java
 java 4-assignment/iteration2/FibonacciFor.java
 ```
 
-이클립스에서는 `src`의 default package에 파일을 넣고 실행하면 됩니다.
-실습·과제는 원래 이클립스에서 `Problem.java`, `Main.java`로 작성했던 코드입니다. 여기서는 문제 내용에 맞게 클래스 이름을 바꿨습니다.
+이클립스에서는 `src`의 default package에 파일을 넣고 실행하면 된다.
+실습·과제는 원래 이클립스에서 `Problem.java`, `Main.java`로 작성했던 코드이다. 여기서는 문제 내용에 맞게 클래스 이름을 바꾸었다.

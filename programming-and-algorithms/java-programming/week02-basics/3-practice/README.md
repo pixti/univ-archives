@@ -16,6 +16,6 @@
 
 | 파일 | 내용 |
 |---|---|
-| [Literal.java](variables/README.md#리터럴-지역-변수-초기화-scanner-필기가-가장-많은-파일) | 리터럴, 지역 변수 초기화, Scanner. 필기가 가장 많은 파일 |
-| [PersonInfo.java](variables/README.md#이름-나이-키-몸무게-입력-및-출력-printf-필기) | 이름, 나이, 키, 몸무게 입력 및 출력 (`printf` 필기) |
+| [Literal.java](variables/README.md#리터럴-지역-변수-초기화-scanner) | 리터럴, 지역 변수 초기화, Scanner, import |
+| [PersonInfo.java](variables/README.md#이름-나이-키-몸무게-입력-및-출력-printf) | 이름, 나이, 키, 몸무게 입력 및 출력 (`printf`) |
 
