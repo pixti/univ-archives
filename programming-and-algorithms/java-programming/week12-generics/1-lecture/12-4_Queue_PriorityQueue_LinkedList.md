@@ -1,0 +1,319 @@
+# 12-4. 지네릭과 컬렉션 4: Queue 관련 클래스 (PriorityQueue · LinkedList)
+
+[🏠 12주차 학습 가이드](../README.md)
+
+> 관련 코드: [`code/PriorityQueueTest.java`](code/PriorityQueueTest.java), [`code/CatPriorityTest.java`](code/CatPriorityTest.java), [`code/LinkedListTest.java`](code/LinkedListTest.java), [`2-quiz/GenericCollectionQuiz.java`](../2-quiz/GenericCollectionQuiz.java)
+
+**목차**
+
+1. Queue 관련 클래스
+2. [실습] PriorityQueue 실습
+3. [실습] 객체 우선순위 지정하기 (Comparable · Comparator)
+4. LinkedList
+5. [실습] LinkedList 사용하기
+
+---
+
+## 1. Queue 관련 클래스
+
+`Queue` 인터페이스를 구현한 클래스들은 기본적으로 요소들을 **FIFO**(First In First Out, 선입선출) 방식으로 처리할 수 있는 기능을 제공한다. 줄을 서서 먼저 온 사람이 먼저 나가는 것과 같다.
+
+- 대표적으로 `LinkedList`와 `PriorityQueue`가 있다.
+- `PriorityQueue`는 **우선순위가 높은 요소들을 먼저** 처리해야 하는 경우 자주 사용되는 컬렉션이다. 들어온 순서가 아니라 우선순위 순서로 나간다.
+
+```java
+Queue<String> queue = new PriorityQueue<String>();
+queue.add("aaa");        // 큐에 요소 추가. 내부에서 offer 메소드를 사용하여 구현됨 (Collection 인터페이스에서 상속)
+queue.offer("bbb");      // 큐에 요소 추가. PriorityQueue 클래스 내에서는 add와 차이 없음 (Queue 인터페이스에서 상속)
+queue.clear();           // 모든 요소 제거
+queue.contains("aaa");   // 주어진 요소가 큐에 있는지 여부를 알려 줌
+queue.peek();            // 최우선 순위 요소를 반환. 단, 반환 요소는 큐에서 제거되지 않음
+queue.poll();            // 최우선 순위 요소를 반환. 단, 반환 요소는 큐에서 제거
+queue.remove("aaa");     // 주어진 요소를 큐에서 제거하고 존재 여부를 반환
+```
+
+| 작업 | 실패하면 예외 | 실패하면 특수값 반환 |
+|---|---|---|
+| 추가 | `add(x)` | `offer(x)` → `false` |
+| 꺼내고 삭제 | `remove()` | `poll()` → `null` |
+| 보기만 | `element()` | `peek()` → `null` |
+
+- 비어 있는 큐에서 `poll()`, `peek()`는 `null`을 돌려주지만, `remove()`, `element()`는 `NoSuchElementException`을 던진다. 크기 제한이 있는 큐에서는 꽉 찼을 때 `add()`는 예외, `offer()`는 `false`이다. PriorityQueue는 크기 제한이 없어서 둘의 차이가 없다.
+
+---
+
+## 2. [실습] PriorityQueue 실습
+
+```java
+public class QueueTest {
+    public static void main(String[] args) {
+        Queue<Integer> integerPriorityQueue = new PriorityQueue<Integer>(5);
+        Random rand = new Random();
+        for (int i = 0; i < 5; i++) {
+            integerPriorityQueue.add(new Integer(rand.nextInt(100)));
+        }
+        for (int i = 0; i < 5; i++) {
+            Integer in = integerPriorityQueue.poll();
+            System.out.println("Processing Integer:" + in);
+        }
+        Queue<String> stringPriorityQueue = new PriorityQueue<String>(3);
+        stringPriorityQueue.add("def");
+        stringPriorityQueue.add("abc");
+        stringPriorityQueue.add("fff");
+        for (int i = 0; i < 3; i++) {
+            String in = stringPriorityQueue.poll();
+            System.out.println("Processing String:" + in);
+        }
+    }
+}
+```
+
+```
+Processing Integer:27       ← 난수라서 실행할 때마다 다르다
+Processing Integer:53
+Processing Integer:55
+Processing Integer:74
+Processing Integer:80
+Processing String:abc
+Processing String:def
+Processing String:fff
+```
+
+→ [`code/PriorityQueueTest.java`](code/PriorityQueueTest.java)
+
+- 요소들이 우선순위에 맞추어(**작은 값이 더 우선순위가 높게**) 처리된다. 정수는 오름차순, 문자열은 알파벳순으로 먼저 처리된다.
+- `new PriorityQueue<Integer>(5)`의 5는 **초기 용량**이다. 최대 크기가 아니라서 5개보다 많이 넣어도 된다.
+- PriorityQueue는 **null 값이나 비교 불가능한 요소를 허용하지 않는다.** `add(null)`은 `NullPointerException`이다.
+
+> ⚠ **주의: 출력(`toString`)이나 for-each 순서는 정렬 순서가 아니다** — `System.out.println(integerPriorityQueue)`로 출력하면 `[27, 53, 80, 74, 55]`처럼 정렬되지 않은 모습이 나온다. PriorityQueue는 내부적으로 **힙(heap)** 이라는 트리 구조를 써서 "맨 앞(루트)이 가장 작다"는 것만 보장하기 때문이다. 우선순위 순서로 처리하려면 위 코드처럼 `poll()`로 하나씩 꺼내야 한다. `poll()`은 O(log n), `peek()`는 O(1)이다.
+
+> 💡 **참고:** 강의 코드의 `new Integer(...)`는 Java 9부터 deprecated, Java 16부터 삭제 예정(for removal)이다. JDK 25에서는 `warning: [removal] Integer(int) in Integer has been deprecated and marked for removal` 경고가 난다. `add(rand.nextInt(100))`처럼 쓰면 자동으로 박싱된다(`Integer.valueOf()`).
+
+---
+
+## 3. [실습] 객체 우선순위 지정하기 (Comparable · Comparator)
+
+사용자 정의 클래스 객체를 PriorityQueue에 저장할 경우, 객체 간의 순서를 정할 수 있도록 **`Comparable` 인터페이스를 구현**하거나 **`Comparator` 인터페이스를 구현한 객체를 제공**해야 한다. 12-2의 TreeSet과 같은 이유이다.
+
+### 방법 1: `Comparable` 구현 (클래스의 기본 순서)
+
+```java
+class Cat implements Comparable {
+    int size;
+    public Cat(int s) { size = s; }
+    public String toString() { return size + ""; }
+    @Override
+    public int compareTo(Object o) {
+        return size - ((Cat) o).size;
+    }
+}
+```
+
+### 방법 2: `Comparator` 객체 제공 (원하는 순서)
+
+```java
+final Comparator<Cat> idComparator = new Comparator<Cat>() {
+    public int compare(Cat c1, Cat c2) {
+        return c1.size - c2.size;
+    }
+};
+Queue<Cat> catPriorityQueue = new PriorityQueue<Cat>(3, idComparator);
+catPriorityQueue.add(new Cat(5));
+catPriorityQueue.add(new Cat(3));
+catPriorityQueue.add(new Cat(7));
+for (int i = 0; i < 3; i++) {
+    Cat in = catPriorityQueue.poll();
+    System.out.println("Processing Cat:" + in);
+}
+```
+
+### [실습] 두 방법을 함께
+
+```java
+public class PriorityTest {
+    public static void main(String[] args) {
+        Queue<Cat> catPriorityQueue = new PriorityQueue<Cat>(3);   // Comparable 사용
+        catPriorityQueue.add(new Cat(5));
+        catPriorityQueue.add(new Cat(3));
+        catPriorityQueue.add(new Cat(7));
+        System.out.println("크기 순");
+        for (int i = 0; i < 3; i++) {
+            Cat in = catPriorityQueue.poll();
+            System.out.println("Processing Cat:" + in);
+        }
+        final Comparator<Cat> idComparator = new Comparator<Cat>() {
+            public int compare(Cat c1, Cat c2) {
+                return c2.size - c1.size;                           // 큰 것이 우선
+            }
+        };
+        Queue<Cat> catPriorityQueue2 = new PriorityQueue<Cat>(3, idComparator);
+        catPriorityQueue2.add(new Cat(5));
+        catPriorityQueue2.add(new Cat(3));
+        catPriorityQueue2.add(new Cat(7));
+        System.out.println();
+        System.out.println("크기 역순");
+        for (int i = 0; i < 3; i++) {
+            Cat in = catPriorityQueue2.poll();
+            System.out.println("Processing Cat:" + in);
+        }
+    }
+}
+```
+
+```
+크기 순
+Processing Cat:3
+Processing Cat:5
+Processing Cat:7
+
+크기 역순
+Processing Cat:7
+Processing Cat:5
+Processing Cat:3
+```
+
+→ [`code/CatPriorityTest.java`](code/CatPriorityTest.java)
+
+| 구분 | `Comparable<T>` | `Comparator<T>` |
+|---|---|---|
+| 패키지 | `java.lang` | `java.util` |
+| 메소드 | `int compareTo(T o)` | `int compare(T o1, T o2)` |
+| 구현 위치 | 비교할 클래스 **안** | 클래스 **밖**의 별도 객체 |
+| 쓰는 법 | `new PriorityQueue<Cat>()` | `new PriorityQueue<Cat>(용량, comparator)` |
+| 용도 | 그 클래스의 기본 순서(자연 순서) | 기본 순서와 다른 순서, 또는 Comparable이 아닌 클래스 |
+
+- 반환값의 규칙은 같다. **음수면 앞(우선), 0이면 같음, 양수면 뒤**이다. `c1.size - c2.size`는 작은 것이 우선(오름차순), `c2.size - c1.size`는 큰 것이 우선(내림차순)이다.
+- Comparator를 넘기면 Comparable보다 **Comparator가 우선**한다. 그래서 같은 Cat으로 크기 순과 크기 역순을 모두 만들 수 있다.
+- `new Comparator<Cat>() { … }`는 **익명 클래스**이다(10강). Java 8부터는 람다식 `(c1, c2) -> c2.size - c1.size`나 `Comparator.comparingInt(c -> c.size)`로 짧게 쓸 수 있다.
+
+> 💡 **참고:** 강의 코드의 `implements Comparable`은 raw 타입이라 `(Cat) o` 형변환이 필요하다. `implements Comparable<Cat>`으로 쓰면 `compareTo(Cat o)`로 형변환 없이 쓸 수 있다(12-2 참고).
+
+> ★ 실습 collections2의 PriorityQueue 문제(이벤트를 시작 시간 순서로 처리)도 같은 방식으로 `Comparator`를 쓴다. → [실습 collections2](../3-practice/collections2/README.md)
+
+---
+
+## 4. LinkedList
+
+`LinkedList`는 **`List` 인터페이스와 `Queue` 인터페이스를 모두 구현**한 자료구조로, **연결 리스트** 형태로 자료를 저장한다. 각 요소(노드)가 앞뒤 요소의 위치(주소)를 기억해서 사슬처럼 연결되어 있다.
+
+```text
+null ← [aaa] ⇄ [bbb] ⇄ [ccc] → null
+        head          tail
+```
+
+- 데이터가 많은 경우 **검색 시 처음 자료부터 순차적으로** 찾아가기 때문에 성능이 저하되는 단점이 있다. `get(i)`가 O(n)이다.
+- 반면 데이터의 **추가, 삭제는 위치 정보의 수정만으로** 가능하여 추가, 삭제의 처리가 빠르다는 장점이 있다. 특히 맨 앞, 맨 뒤의 추가·삭제는 O(1)이다.
+
+| 작업 | ArrayList | LinkedList |
+|---|---|---|
+| `get(i)` 인덱스 접근 | **O(1)** | O(n) |
+| 맨 앞 삽입·삭제 | O(n) (뒤 요소를 모두 옮김) | **O(1)** |
+| 맨 뒤 삽입 | O(1) (가끔 배열 확장) | **O(1)** |
+| 메모리 | 적음 | 노드마다 앞뒤 주소를 저장해서 많음 |
+
+```java
+LinkedList<String> list = new LinkedList<String>();   // 생성
+list.addFirst("aaa");    // 리스트 제일 앞에 추가
+list.addLast("ccc");     // 리스트 끝에 추가
+list.getLast();          // 마지막 위치의 데이터 반환
+list.offer("ddd");       // 마지막 원소로 추가
+list.peek();             // 리스트의 첫 번째 데이터 반환 (제거하지는 않음)
+list.poll();             // 리스트의 첫 번째 데이터 제거 및 반환
+list.push("eee");        // 리스트의 맨 앞에 추가      ⚠ 슬라이드에는 "마지막에 추가"
+list.pop();              // 리스트의 첫 번째 데이터 제거 및 반환  ⚠ 슬라이드에는 "마지막 데이터"
+```
+
+> ⚠ **주의: `push()`와 `pop()`은 맨 앞에서 일어난다** — 강의 슬라이드에는 `push`가 "리스트의 마지막에 추가", `pop`이 "리스트의 마지막 데이터 제거 및 반환"이라고 되어 있지만, 실제로는 **맨 앞**이다. `push(x)`는 `addFirst(x)`, `pop()`은 `removeFirst()`와 같다(자바 API 문서). 넣는 곳과 꺼내는 곳이 같아서 스택(LIFO)으로 동작하는 것은 맞다. 5절의 실행 결과 `Stack : [bbb, aaa]`(aaa, bbb 순서로 push)로 확인할 수 있다.
+
+### 스택(LIFO)처럼 사용
+
+```java
+LinkedList<String> stack = new LinkedList<String>();
+stack.push("aaa");
+stack.push("bbb");
+String s = stack.pop();     // "bbb" (나중에 넣은 것이 먼저)
+```
+
+### 큐(FIFO)처럼 사용
+
+```java
+LinkedList<String> queue = new LinkedList<String>();
+queue.offer("aaa");         // 맨 뒤에 추가
+queue.offer("bbb");
+String s = queue.poll();    // "aaa" (먼저 넣은 것이 먼저)
+```
+
+### 임의의 위치에 데이터를 저장하거나 제거
+
+```java
+LinkedList<String> list = new LinkedList<String>();
+list.add("aaa");
+list.add("bbb");
+list.add(0, "ccc");          // [ccc, aaa, bbb]
+String s = list.remove(1);   // "aaa" 제거 → [ccc, bbb]
+String t = list.get(1);      // "bbb"
+```
+
+| 쓰임 | 넣기 | 꺼내기 | 보기 |
+|---|---|---|---|
+| 스택 (LIFO) | `push(x)` = `addFirst(x)` | `pop()` = `removeFirst()` | `peek()` = `peekFirst()` |
+| 큐 (FIFO) | `offer(x)` = `offerLast(x)` | `poll()` = `pollFirst()` | `peek()` = `peekFirst()` |
+
+> 💡 **참고: LinkedList에서는 인덱스 for문을 피한다** — `for (int i = 0; i < list.size(); i++) list.get(i)`는 `get(i)`마다 처음(또는 끝)부터 노드를 따라가므로 전체가 O(n²)이 된다. LinkedList는 for-each나 Iterator로 순회한다. 퀴즈 4번에서 `LinkedList<Employee>`를 for-each로 도는 이유이다. → [퀴즈](../2-quiz/README.md)
+
+---
+
+## 5. [실습] LinkedList 사용하기
+
+```java
+import java.util.*;
+public class UserExceptionTest {            // ⚠ 11강 코드의 이름이 그대로 남은 것 → LinkedListTest
+    public static void main(String[] args) {
+        LinkedList<String> stack = new LinkedList<String>();
+        stack.push("aaa");
+        stack.push("bbb");
+        System.out.println("Stack : " + stack);
+        String s = stack.pop();
+        System.out.println(s + "가(이) 팝업됨");
+        System.out.println("Stack : " + stack);
+        LinkedList<String> queue = new LinkedList<String>();
+        queue.offer("ccc");
+        queue.offer("ddd");
+        System.out.println("Queue : " + queue);
+        String ss = queue.poll();
+        System.out.println(ss + "가(이) 반환 및 제거됨");
+        System.out.println("Queue : " + queue);
+        LinkedList<String> list = new LinkedList<String>();
+        list.add("eee");
+        list.add("fff");
+        list.add(0, "ggg");
+        System.out.println("List : " + list);
+        String sss = list.remove(1);
+        System.out.println(sss + "가(이) 제거됨");
+        String t = list.get(1);
+        System.out.println("인덱스 1 위치의 값은 " + t);
+        System.out.println("List : " + list);
+    }
+}
+```
+
+```
+Stack : [bbb, aaa]
+bbb가(이) 팝업됨
+Stack : [aaa]
+Queue : [ccc, ddd]
+ccc가(이) 반환 및 제거됨
+Queue : [ddd]
+List : [ggg, eee, fff]
+eee가(이) 제거됨
+인덱스 1 위치의 값은 fff
+List : [ggg, fff]
+```
+
+→ [`code/LinkedListTest.java`](code/LinkedListTest.java)
+
+- 스택: "aaa", "bbb" 순서로 push하면 맨 앞에 차례로 들어가서 `[bbb, aaa]`가 된다. pop은 맨 앞의 "bbb"를 꺼낸다. 나중에 넣은 것이 먼저 나온다(LIFO).
+- 큐: "ccc", "ddd" 순서로 offer하면 맨 뒤에 차례로 들어가서 `[ccc, ddd]`가 된다. poll은 맨 앞의 "ccc"를 꺼낸다. 먼저 넣은 것이 먼저 나온다(FIFO).
+- 리스트: `add(0, "ggg")`로 맨 앞에 끼워 넣어 `[ggg, eee, fff]`, `remove(1)`로 "eee"를 지우면 `[ggg, fff]`가 되고 `get(1)`은 "fff"이다.
+
+> ★ 과제 collections2 1번(LinkedList 과제 (a) ~ (e))과 4번(학생 정보 관리)이 LinkedList 문제이다. → [과제 collections2](../4-assignment/collections2/README.md)
