@@ -55,7 +55,7 @@ class Complex {
         return result;
     }
 
-    // 📝 필기 버전 : 같은 클래스이므로 c 의 private 필드에 직접 접근
+    // 버전 : 같은 클래스이므로 c 의 private 필드에 직접 접근
     public Complex addDirect(Complex c) {
         Complex result = new Complex();
         result.real = this.real + c.real;

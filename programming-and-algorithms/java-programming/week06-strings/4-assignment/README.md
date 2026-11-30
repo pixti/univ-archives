@@ -20,5 +20,5 @@
 | [AlphanumericCheck.java](strings2/README.md#1-영문자와-숫자로만-이루어졌는지) | 1. 영문자와 숫자로만 이루어졌는지 |
 | [PStartQEnd.java](strings2/README.md#2-p로-시작하고-q로-끝나는-문자열) | 2. p로 시작하고 q로 끝나는 문자열 |
 | [StartsWithFive.java](strings2/README.md#3-숫자-5로-시작하는지) | 3. 숫자 5로 시작하는지 |
-| [VowelCount.java](strings2/README.md#4-모음-개수-세기) | 4. 모음 개수 세기 (📝 import가 필요한 이유, `replaceAll`로 세는 방법) |
+| [VowelCount.java](strings2/README.md#4-모음-개수-세기) | 4. 모음 개수 세기 (import가 필요한 이유, `replaceAll`로 세는 방법) |
 

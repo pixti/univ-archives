@@ -25,7 +25,7 @@ public class PyramidFor {
         }
     }
 
-    // 📝 확장 : 피라미드 두 개
+    // 확장 : 피라미드 두 개
     static void twinPyramid() {
         int start1 = 3, end1 = 3, start2 = 11, end2 = 11;
         for (int r = 0; r <= 3; r++) {

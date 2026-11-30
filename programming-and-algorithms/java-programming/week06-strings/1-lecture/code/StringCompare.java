@@ -35,7 +35,7 @@ public class StringCompare {
         else if (Str1.compareTo(Str3) < 0) System.out.println("Less");
         else                               System.out.println("Equal");
 
-        // 💡 실제 반환값 확인 (📝 필기의 예)
+        // 💡 실제 반환값 확인 (예)
         System.out.println("Str1.compareTo(Str3) = " + Str1.compareTo(Str3));
         System.out.println("\"Apple\".compareTo(\"Banana\") = " + "Apple".compareTo("Banana"));
         System.out.println("\"Java\".compareTo(\"JavaScript\") = " + "Java".compareTo("JavaScript"));

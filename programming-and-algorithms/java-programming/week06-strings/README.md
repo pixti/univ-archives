@@ -1,27 +1,26 @@
 # Week 06: 문자열
 
-자바프로그래밍(GA1001) 6주차 정리입니다.
+자바프로그래밍(GA1001) 6주차 정리이다.
 
-- 강의 내용은 `1-lecture/`에 정리했습니다.
-- 퀴즈 · 실습 · 과제는 폴더마다 `README.md`에 **문제 → 풀이 코드 → 실행 결과 → 📝 필기 · 해설** 순서로 정리했습니다. 같은 폴더의 `.java` 파일은 바로 실행해 볼 수 있는 코드입니다.
+- 강의 내용은 `1-lecture/`에 정리하였다.
+- 퀴즈 · 실습 · 과제는 폴더마다 `README.md`에 **문제 → 풀이 코드 → 실행 결과 → 해설** 순서로 정리하였다. 같은 폴더의 `.java` 파일은 바로 실행해 볼 수 있는 코드이다.
 
 | 표시 | 의미 |
 |---|---|
-| 📝 **필기** | 수업 중 필기한 내용, 질문하며 정리한 설명 |
-| 💡 **보충** | 정리하면서 덧붙인 설명, 참고 답안 |
 | ⚠ **주의** | 자주 틀리는 부분, 헷갈리기 쉬운 부분 |
+| 💡 **참고** | 이해를 돕는 보충 설명, 수업 기준과 최신 JDK의 차이 |
 | ❌ / ✅ | 틀린 코드 / 고친 코드 |
 
 ## 📚 학습 순서
 
-수업 흐름(교안 → 퀴즈 → 실습 → 과제)대로 읽도록 폴더 이름에 번호를 붙였습니다.
+수업 흐름(교안 → 퀴즈 → 실습 → 과제)대로 읽도록 폴더 이름에 번호를 붙였다.
 
-| 단계 | 이렇게 공부하세요 | 바로가기 |
+| 단계 | 공부 방법 | 바로가기 |
 |---|---|---|
-| 1️⃣ 강의 | 강의 노트로 개념을 익히고, 예제 코드를 직접 실행해 결과를 확인합니다. | 노트 [6-1](1-lecture/6-1_String생성_비교_검색_조작.md) · [6-2](1-lecture/6-2_split_format_실습.md) · [6-3](1-lecture/6-3_StringBuilder.md) · [6-4](1-lecture/6-4_정규식_Pattern_Matcher.md) · [예제 코드](1-lecture/code/README.md) |
-| 2️⃣ 퀴즈 | 문제만 보고 답을 먼저 떠올린 뒤, 정답과 📝 필기로 확인합니다. | [퀴즈](2-quiz/README.md) |
-| 3️⃣ 실습 | 문제를 직접 풀어 본 뒤, 풀이 코드 · 실행 결과 · 해설과 비교합니다. | [strings1](3-practice/strings1/README.md) · [strings2](3-practice/strings2/README.md) |
-| 4️⃣ 과제 | 실습에서 익힌 내용을 응용합니다. ⚠ 자주 틀리는 부분을 다시 확인하세요. | [strings1](4-assignment/strings1/README.md) · [strings2](4-assignment/strings2/README.md) |
+| 1️⃣ 강의 | 강의 노트로 개념을 익히고, 예제 코드를 직접 실행해 결과를 확인한다. | 노트 [6-1](1-lecture/6-1_String생성_비교_검색_조작.md) · [6-2](1-lecture/6-2_split_format_실습.md) · [6-3](1-lecture/6-3_StringBuilder.md) · [6-4](1-lecture/6-4_정규식_Pattern_Matcher.md) · [예제 코드](1-lecture/code/README.md) |
+| 2️⃣ 퀴즈 | 문제만 보고 답을 먼저 떠올린 뒤, 정답과 해설로 확인한다. | [퀴즈](2-quiz/README.md) |
+| 3️⃣ 실습 | 문제를 직접 풀어 본 뒤, 풀이 코드 · 실행 결과 · 해설과 비교한다. | [strings1](3-practice/strings1/README.md) · [strings2](3-practice/strings2/README.md) |
+| 4️⃣ 과제 | 실습에서 익힌 내용을 응용한다. ⚠ 표시한 자주 틀리는 부분을 다시 확인한다. | [strings1](4-assignment/strings1/README.md) · [strings2](4-assignment/strings2/README.md) |
 
 ## 1️⃣ 강의 노트 (`1-lecture/`)
 
@@ -47,7 +46,7 @@
 | [VariableSum.java](1-lecture/code/README.md#가변-개수의-숫자-더하기) | 6-2 | [실습] 가변 개수의 숫자 더하기 (`split` + `Integer.parseInt`) |
 | [StringBuilderCapacity.java](1-lecture/code/README.md#stringbuilder-클래스---생성--용량-length--capacity--ensurecapacity) | 6-3 | `capacity` · `ensureCapacity` (용량이 늘어나는 규칙) |
 | [StringBuilderMethods.java](1-lecture/code/README.md#stringbuilder-클래스---주요-메소드) | 6-3 | `append` · `insert` · `delete` · `replace` · `reverse` · `substring` · `setCharAt` 등 |
-| [SearchReplaceBuilder.java](1-lecture/code/README.md#부분-문자열-바꾸기---이전-프로그램searchreplacejava-을-stringbuilder-로-수정) | 6-3 | [실습] StringBuilder로 검색 및 치환. 💡 찾지 못했을 때(-1) 처리 추가 |
+| [SearchReplaceBuilder.java](1-lecture/code/README.md#부분-문자열-바꾸기---이전-프로그램searchreplacejava-을-stringbuilder-로-수정) | 6-3 | [실습] StringBuilder로 검색 및 치환. 찾지 못했을 때(-1) 처리 추가 |
 | [RegexMatches.java](1-lecture/code/README.md#정규식-관련-클래스---string-클래스의-matches) | 6-4 | `String.matches`로 전화번호 형식 검사 |
 | [PatternMatcherFind.java](1-lecture/code/README.md#정규식-관련-클래스---pattern-matcher-클래스) | 6-4 | `Pattern` · `Matcher`, `matches` · `lookingAt` · `find`, 꽃 · 고향 · 산골 찾기 |
 | [RegularExpression.java](1-lecture/code/README.md#정규식을-이용한-사용자-입력-값-검사) | 6-4 | [실습] 정규식으로 사용자 입력 값 검사. ⚠ 긴 정규식은 `+`로 이어 쓴다 |
@@ -62,11 +61,11 @@
 
 | 파일 | 문제 |
 |---|---|
-| [strings1/WordCount.java](3-practice/strings1/README.md#1-단어-개수-세기-split-없이-characterisletter로) | 1. 💡 단어 개수 세기 (split 없이 `Character.isLetter`로) |
+| [strings1/WordCount.java](3-practice/strings1/README.md#1-단어-개수-세기-split-없이-characterisletter로) | 1. 단어 개수 세기 (split 없이 `Character.isLetter`로) · 참고 풀이 |
 | [strings1/WordCountSplit.java](3-practice/strings1/README.md#1-변형-split-정규식으로-단어-나누기) | 1. 변형: split 정규식으로 단어 나누기 (⚠ null 검사 → `isEmpty`) |
 | [strings1/Palindrome.java](3-practice/strings1/README.md#2-회문-검사-공백-제거--양-끝-비교) | 2. 회문 검사 (공백 제거 + 양 끝 비교) |
-| [strings1/PalindromeRegex.java](3-practice/strings1/README.md#2-같은-문제를-정규식으로-특수문자까지-제거) | 2. 같은 문제를 정규식으로 특수문자까지 제거 (📝 두 방법 비교표, ⚠ 한글도 지워짐) |
-| [strings1/SpellCorrection.java](3-practice/strings1/README.md#3-철자-교정-문장-첫-글자-대문자-등) | 3. 💡 철자 교정 (문장 첫 글자 대문자 등) |
+| [strings1/PalindromeRegex.java](3-practice/strings1/README.md#2-같은-문제를-정규식으로-특수문자까지-제거) | 2. 같은 문제를 정규식으로 특수문자까지 제거 (두 방법 비교표, ⚠ 한글도 지워짐) |
+| [strings1/SpellCorrection.java](3-practice/strings1/README.md#3-철자-교정-문장-첫-글자-대문자-등) | 3. 철자 교정 (문장 첫 글자 대문자 등) · 참고 풀이 |
 | [strings1/RegexCatDog.java](3-practice/strings1/README.md#3-풀이-중-해-본-정규식-실험-matches--replaceall--find) | 3. 풀이 중 해 본 정규식 실험 (`matches` · `replaceAll` · `find`) |
 | [strings1/WordFrequency.java](3-practice/strings1/README.md#4-단어-빈도수) | 4. 단어 빈도수 |
 | [strings2/LowercaseUnderscore.java](3-practice/strings2/README.md#1-밑줄로-연결된-소문자-문자열-찾기) | 1. 밑줄로 연결된 소문자 문자열 찾기 (⚠ 첫 시도 ❌ / ✅) |
@@ -87,7 +86,7 @@
 | [strings2/AlphanumericCheck.java](4-assignment/strings2/README.md#1-영문자와-숫자로만-이루어졌는지) | 1. 영문자와 숫자로만 이루어졌는지 |
 | [strings2/PStartQEnd.java](4-assignment/strings2/README.md#2-p로-시작하고-q로-끝나는-문자열) | 2. p로 시작하고 q로 끝나는 문자열 |
 | [strings2/StartsWithFive.java](4-assignment/strings2/README.md#3-숫자-5로-시작하는지) | 3. 숫자 5로 시작하는지 |
-| [strings2/VowelCount.java](4-assignment/strings2/README.md#4-모음-개수-세기) | 4. 모음 개수 세기 (📝 import가 필요한 이유, `replaceAll`로 세는 방법) |
+| [strings2/VowelCount.java](4-assignment/strings2/README.md#4-모음-개수-세기) | 4. 모음 개수 세기 (import가 필요한 이유, `replaceAll`로 세는 방법) |
 
 ## 📁 구조
 
@@ -107,7 +106,7 @@ week06-strings/
 
 ## ▶ 실행 방법
 
-모든 파일에 `package` 선언이 없습니다. 그래서 JDK 11 이상에서는 컴파일 없이 바로 실행할 수 있습니다.
+모든 파일에 `package` 선언이 없다. 그래서 JDK 11 이상에서는 컴파일 없이 바로 실행할 수 있다.
 
 ```bash
 java 1-lecture/code/StringBuilderMethods.java
@@ -116,11 +115,11 @@ java 2-quiz/StringQuiz.java
 java 4-assignment/strings1/CaesarCipher.java
 ```
 
-Windows 콘솔에서 한글이 깨지면 다음과 같이 인코딩을 지정합니다.
+Windows 콘솔에서 한글이 깨지면 다음과 같이 인코딩을 지정한다.
 
 ```bash
 java -Dstdout.encoding=UTF-8 -Dstdin.encoding=UTF-8 -Dfile.encoding=UTF-8 1-lecture/code/RegularExpression.java
 ```
 
-이클립스에서는 `src`의 default package에 파일을 넣고 실행하면 됩니다.
-실습·과제는 원래 이클립스에서 `Problem.java`, `Main.java`로 작성했던 코드입니다. 여기서는 문제 내용에 맞게 클래스 이름을 바꿨습니다.
+이클립스에서는 `src`의 default package에 파일을 넣고 실행하면 된다.
+실습·과제는 원래 이클립스에서 `Problem.java`, `Main.java`로 작성했던 코드이다. 여기서는 문제 내용에 맞게 클래스 이름을 바꾸었다.

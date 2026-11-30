@@ -37,7 +37,7 @@ public class ConstructorQuiz {
         System.out.println("cat3 : " + cat3.name + ", " + cat3.weight);
     }
 
-    // 1. (추가) 📝 추가 질문 : 생성자와 게터 세터의 차이
+    // 1. (추가) 추가 질문 : 생성자와 게터 세터의 차이
     static void q1Extra() {
         CatGS myCat = new CatGS("나비", 3);
         System.out.println(myCat.getWeight());   // 3 출력

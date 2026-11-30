@@ -15,7 +15,7 @@ public class SplitTest {
         System.out.println("---- \" |,|:|\\\\.\" 로 분리 ----");
         for (String s : words.split(" |,|:|\\.")) System.out.println("-" + s + "-");
 
-        // 💡 📝 split 의 인자는 정규식
+        // 💡 split 의 인자는 정규식
         System.out.println("---- \".\" vs \"\\\\.\" ----");
         System.out.println("\"a.b.c\".split(\".\").length   = " + "a.b.c".split(".").length);
         System.out.println("\"a.b.c\".split(\"\\\\.\").length = " + "a.b.c".split("\\.").length);

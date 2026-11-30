@@ -26,7 +26,7 @@ public class MiddleG {
             }
         }
 
-        // 📝 시험 삼아 바꿔 본 패턴 : 단어 끝의 g
+        // 시험 삼아 바꿔 본 패턴 : 단어 끝의 g
         System.out.println("---- \\Bg\\b (끝 g) ----");
         Pattern p2 = Pattern.compile("\\Bg\\b");
         for (String s : strs) {

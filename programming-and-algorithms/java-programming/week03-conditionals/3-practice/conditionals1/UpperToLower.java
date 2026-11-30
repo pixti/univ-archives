@@ -14,7 +14,7 @@ public class UpperToLower {
         if ('A' <= c && c <= 'Z') {            // 대문자인 경우 ('A' ~ 'Z')
             int lower = 'a' + (c - 'A');
             System.out.println((char) lower);
-            // 📝 팁: System.out.println((char) ('a' + (c - 'A')));
+            // 팁: System.out.println((char) ('a' + (c - 'A')));
         }
         else if (c >= 'a' && c <= 'z') {       // 소문자인 경우 ('a' ~ 'z')
             System.out.println("대문자를 입력하세요.");
