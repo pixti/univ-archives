@@ -1,5 +1,7 @@
 # 컴퓨터네트워크 (GA1010)
 
+[🏠 컴퓨터 시스템](../README.md)
+
 2026학년도 2학기 컴퓨터네트워크 정리본이다. 교재는 Kurose & Ross, *Computer Networking: A Top-Down Approach* (7th Edition)이며, 교재 슬라이드와 추가 강의 자료, 수업 필기를 합쳐 정리했다.
 
 ## 표시

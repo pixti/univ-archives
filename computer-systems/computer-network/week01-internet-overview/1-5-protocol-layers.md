@@ -1,6 +1,6 @@
 # 1-5. 프로토콜 계층과 캡슐화
 
-[🏠 1주차 학습 가이드](README.md) · [◀ 1-4. 지연, 손실, 처리율](1-4-delay-loss-throughput.md)
+[🏠 1주차 학습 가이드](README.md) · [◀ 1-4. 지연, 손실, 처리율](1-4-delay-loss-throughput.md) · 다음 주차: [2주차 네트워크 모델 ▶](../week02-network-models/README.md)
 
 ---
 
