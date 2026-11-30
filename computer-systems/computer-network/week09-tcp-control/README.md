@@ -1,5 +1,7 @@
 # Week 09: TCP와 혼잡 제어 (Chapter 3.5~3.7)
 
+[🏠 컴퓨터네트워크](../README.md)
+
 컴퓨터네트워크(GA1010) 9주차 정리이다. 교재 Chapter 3(Transport Layer)의 3.5~3.7을 다룬다. 3.1~3.4는 [6~7주차](../week06-07-transport-layer/README.md)에 있다.
 
 > ⚠ **시험:** 3.5부터 기말고사 범위이다.
