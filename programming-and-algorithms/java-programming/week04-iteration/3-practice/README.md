@@ -18,5 +18,5 @@
 | [ArithmeticMeanFor.java](iteration2/README.md#1-산술-평균-for-초기식에-선언과-식을-섞은-컴파일-오류-분석) | 1. 산술 평균 (for). 초기식에 선언과 식을 섞은 컴파일 오류 분석 |
 | [FuelEfficiencyFor.java](iteration2/README.md#2-연비-계산-반복-for---조건--) | 2. 연비 계산 반복 (`for ( ; 조건 ; )`) |
 | [PermutationFor.java](iteration2/README.md#3-순열-npr-for) | 3. 순열 nPr (for) |
-| [PyramidFor.java](iteration2/README.md#4-피라미드-출력-for--필기한-쌍둥이-피라미드) | 4. 피라미드 출력 (for) + 필기한 쌍둥이 피라미드 |
+| [PyramidFor.java](iteration2/README.md#4-피라미드-출력-for--쌍둥이-피라미드) | 4. 피라미드 출력 (for) + 쌍둥이 피라미드 |
 

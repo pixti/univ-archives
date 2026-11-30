@@ -14,7 +14,7 @@ public class IncomeTax {
 
         int tax = 0;
         if (income > 8000) {
-            tax = (int) (income * 0.35);     // 📝 0.35 는 double → 강제 형변환
+            tax = (int) (income * 0.35);     // 0.35 는 double → 강제 형변환
         }
         else if (income > 4000) {
             tax = (int) (income * 0.26);

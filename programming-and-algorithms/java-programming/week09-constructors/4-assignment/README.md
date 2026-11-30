@@ -6,10 +6,12 @@
 |---|---|
 | [EmployeeTest.java](#1-employee-생성자-3개-7강-과제에-생성자-추가) | 1. Employee: 생성자 3개 (7강 과제에 생성자 추가) |
 | [CellPhoneTest.java](#2-cellphone-생성자-3개-is-getter) | 2. CellPhone: 생성자 3개, `is~` getter |
-| [TriangleTest.java](#3-triangle-생성자와-넓이-int-형변환-출력) | 3. Triangle: 생성자와 넓이 (💡 `(int)` 형변환 출력) |
-| [RectangleTest.java](#4-rectangle--point-정적-필드로-객체-수-세기) | 4. Rectangle + Point: 정적 필드로 객체 수 세기 (💡 체이닝으로 `rectCount++`는 한 곳에만, 이클립스 미사용 필드 경고) |
-| [SMSTest.java](#5-sms-생성자-2개-나중에-setter로-값-넣기) | 5. SMS: 생성자 2개, 나중에 setter로 값 넣기 (💡 `setText` / `setMsgtext`) |
-| [MyWorldTest.java](#6-myworld-같은-클래스-객체를-필드로-가지는-일촌-관계-인기도) | 6. MyWorld: 같은 클래스 객체를 필드로 가지는 일촌 관계, 인기도 (💡 `null` 검사) |
+| [TriangleTest.java](#3-triangle-생성자와-넓이-int-형변환-출력) | 3. Triangle: 생성자와 넓이 (`(int)` 형변환 출력) |
+| [RectangleTest.java](#4-rectangle--point-정적-필드로-객체-수-세기) | 4. Rectangle + Point: 정적 필드로 객체 수 세기 (체이닝으로 `rectCount++`는 한 곳에만, 이클립스 미사용 필드 경고) |
+| [SMSTest.java](#5-sms-생성자-2개-나중에-setter로-값-넣기) | 5. SMS: 생성자 2개, 나중에 setter로 값 넣기 (`setText` / `setMsgtext`) |
+| [MyWorldTest.java](#6-myworld-같은-클래스-객체를-필드로-가지는-일촌-관계-인기도) | 6. MyWorld: 같은 클래스 객체를 필드로 가지는 일촌 관계, 인기도 (`null` 검사) |
+
+모든 문제는 원래 이클립스에서 Main 클래스로 작성한 코드이며, 문제에 맞는 이름(EmployeeTest 등)으로 바꾸었다. 실행 결과에서 💡가 붙은 줄은 문제에 없는 확인용 출력을 덧붙인 것이다.
 
 ---
 
@@ -17,15 +19,11 @@
 
 `9강 과제` · 📄 [`EmployeeTest.java`](EmployeeTest.java)
 
-#### 문제 (요약)
+**문제 (요약):** 이름(name), 전화번호(phone), 연봉(salary)을 필드로 가지는 Employee 클래스를 작성하시오.
 
-> 이름(name), 전화번호(phone), 연봉(salary)을 필드로 가지는 Employee 클래스를 작성하시오.
->
-> - 생성자를 중복 정의한다 : Employee(), Employee(name), Employee(name, phone, salary)
-> - 필드는 private, getter / setter 를 둔다.
-> - main 에서 홍길동 직원을 만들어 정보를 출력한다.
-
-#### 💻 코드
+- 생성자를 중복 정의한다: `Employee()`, `Employee(name)`, `Employee(name, phone, salary)`
+- 필드는 private이며 getter / setter를 둔다.
+- main에서 홍길동 직원을 만들어 정보를 출력한다.
 
 <!-- code: EmployeeTest.java -->
 ```java
@@ -76,7 +74,7 @@ class Employee {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 이름 : 홍길동, 전화번호 : 010-1234-5678, 연봉 : 40000000원
@@ -84,27 +82,19 @@ class Employee {
 💡 이름 : 김철수, 전화번호 : 000-0000-0000, 연봉 : 0원
 ```
 
-**포인트**
-
-- 7강 과제 클래스1 1번 Employee(getter / setter 만 사용)에 생성자를 추가한 문제.
-- 생성자 체이닝 : 값이 주어지지 않은 항목은 "미정", "000-0000-0000", 0 으로 채운다.
-
-- 💡 printEmployeeInfo() 를 만들어 두었지만 main 은 문제의 실행 결과 형식대로 getter 로 출력했다.<br>두 방법 모두 결과는 같다. (💡 줄에서 printEmployeeInfo() 도 호출)
-- 💡 원래 이클립스에서 Main 클래스로 작성한 코드. EmployeeTest 로 이름을 바꿨다.
+- 7강 과제 클래스1 1번 Employee(getter / setter만 사용)에 생성자를 추가한 문제이다.
+- 생성자 체이닝으로, 값이 주어지지 않은 항목은 "미정", "000-0000-0000", 0으로 채운다.
+- `printEmployeeInfo()`를 만들어 두었지만 main은 문제의 실행 결과 형식대로 getter로 출력하였다. 두 방법 모두 결과는 같다(확인용 줄에서 `printEmployeeInfo()`도 호출한다).
 
 ## 2. CellPhone: 생성자 3개, `is~` getter
 
 `9강 과제` · 📄 [`CellPhoneTest.java`](CellPhoneTest.java)
 
-#### 문제 (요약)
+**문제 (요약):** 모델명(model), 제조사(manufacturer), 색상(color), 전원 상태(power), 카메라 장착 여부(hasCamera)를 필드로 가지는 CellPhone 클래스를 작성하시오.
 
-> 모델명(model), 제조사(manufacturer), 색상(color), 전원 상태(power), 카메라 장착 여부(hasCamera)를 필드로 가지는 CellPhone 클래스를 작성하시오.
->
-> - 생성자를 중복 정의한다 : CellPhone(), CellPhone(model, manufacturer), 모든 값을 받는 생성자
-> - powerOn() / powerOff() 와 getter / setter 를 둔다.
-> - NEXUS ONE, HTC, Black, 전원 off, 카메라 장착인 휴대폰을 만들어 출력한다.
-
-#### 💻 코드
+- 생성자를 중복 정의한다: `CellPhone()`, `CellPhone(model, manufacturer)`, 모든 값을 받는 생성자
+- `powerOn()` / `powerOff()`와 getter / setter를 둔다.
+- NEXUS ONE, HTC, Black, 전원 off, 카메라 장착인 휴대폰을 만들어 출력한다.
 
 <!-- code: CellPhoneTest.java -->
 ```java
@@ -160,7 +150,7 @@ class CellPhone {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 모델명 : NEXUS ONE
@@ -169,27 +159,19 @@ class CellPhone {
 카메라 장착여부 : 장착
 ```
 
-**포인트**
-
-- 7강 과제 클래스2 2번 CellPhone(setter 로 값 설정)을 생성자로 바꾼 문제.
-- boolean 필드의 getter 는 get\~ 대신 is\~ 로 짓는다 : isPower(), isHasCamera()<br>(7강 과제 📝 핵심 개념 표 참고)
-
-- 💡 boolean 값을 "장착 / 미장착" 처럼 글자로 보여 주려고 삼항 연산자 (조건 ? A : B) 를 썼다.
-- 💡 원래 이클립스에서 Main 클래스로 작성한 코드. CellPhoneTest 로 이름을 바꿨다.
+- 7강 과제 클래스2 2번 CellPhone(setter로 값 설정)을 생성자로 바꾼 문제이다.
+- boolean 필드의 getter는 get~ 대신 is~로 짓는다: `isPower()`, `isHasCamera()`(7강 과제의 핵심 개념 표 참고).
+- boolean 값을 "장착 / 미장착"처럼 글자로 보여 주려고 삼항 연산자(조건 ? A : B)를 썼다.
 
 ## 3. Triangle: 생성자와 넓이 (`(int)` 형변환 출력)
 
 `9강 과제` · 📄 [`TriangleTest.java`](TriangleTest.java)
 
-#### 문제 (요약)
+**문제 (요약):** 밑변(base)과 높이(height)를 필드로 가지는 Triangle 클래스를 작성하시오.
 
-> 밑변(base)과 높이(height)를 필드로 가지는 Triangle 클래스를 작성하시오.
->
-> - 생성자 : Triangle(), Triangle(base, height)
-> - getter / setter 와 넓이를 구하는 getArea() 를 둔다.
-> - 밑변 4, 높이 4 인 삼각형을 만들어 밑변, 높이, 넓이를 출력한다.
-
-#### 💻 코드
+- 생성자: `Triangle()`, `Triangle(base, height)`
+- getter / setter와 넓이를 구하는 `getArea()`를 둔다.
+- 밑변 4, 높이 4인 삼각형을 만들어 밑변, 높이, 넓이를 출력한다.
 
 <!-- code: TriangleTest.java -->
 ```java
@@ -227,7 +209,7 @@ class Triangle {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 삼각형의 밑변 : 4
@@ -235,30 +217,22 @@ class Triangle {
 삼각형의 넓이는 8입니다.
 ```
 
-**포인트**
-
-- 7강 과제 클래스2 3번 Triangle 을 생성자로 바꾼 문제.
-- Triangle() 은 this(0.0, 0.0) 으로 연결 (생성자 체이닝)
-
-- 💡 필드가 double 이라 그대로 출력하면 4.0, 8.0 이 나온다. 실행 결과(4, 8)에 맞추려고 (int) 로 형변환해서 출력했다.<br>넓이가 7.5 처럼 소수가 되는 경우에는 (int) 가 소수점을 버리므로 주의. (7강 과제 💡 정수 나눗셈)
-- 💡 new Triangle(4, 4) 처럼 int 를 넘겨도 double 매개변수로 자동 형변환된다.
-- 💡 (base \* height) / 2.0 : 2 가 아니라 2.0 으로 나눠 실수 나눗셈임을 분명히 했다.
-- 💡 원래 이클립스에서 Main 클래스로 작성한 코드. TriangleTest 로 이름을 바꿨다.
+- 7강 과제 클래스2 3번 Triangle을 생성자로 바꾼 문제이다.
+- `Triangle()`은 `this(0.0, 0.0)`으로 연결한다(생성자 체이닝).
+- 필드가 double이라 그대로 출력하면 4.0, 8.0이 나온다. 실행 결과(4, 8)에 맞추려고 `(int)`로 형변환해서 출력하였다. 넓이가 7.5처럼 소수가 되는 경우에는 (int)가 소수점을 버리므로 주의한다(7강 과제의 정수 나눗셈 참고).
+- `new Triangle(4, 4)`처럼 int를 넘겨도 double 매개변수로 자동 형변환된다.
+- `(base * height) / 2.0`: 2가 아니라 2.0으로 나눠 실수 나눗셈임을 분명히 하였다.
 
 ## 4. Rectangle + Point: 정적 필드로 객체 수 세기
 
 `9강 과제` · 📄 [`RectangleTest.java`](RectangleTest.java)
 
-#### 문제 (요약)
+**문제 (요약):** 왼쪽 위 꼭짓점(origin, Point), 너비(width), 높이(height)를 필드로 가지는 Rectangle 클래스를 작성하시오.
 
-> 왼쪽 위 꼭짓점(origin, Point), 너비(width), 높이(height)를 필드로 가지는 Rectangle 클래스를 작성하시오.
->
-> - Point 클래스 : Point(), Point(x, y), getX(), getY()
-> - Rectangle 생성자 : Rectangle(), Rectangle(w, h), Rectangle(Point origin, w, h)
-> - 넓이를 구하는 area() 와, 지금까지 만든 Rectangle 객체 수를 세는 정적 필드 rectCount 를 둔다.
-> - 주어진 main 으로 세 사각형의 넓이와 전체 객체 수를 출력한다.
-
-#### 💻 코드
+- Point 클래스: `Point()`, `Point(x, y)`, `getX()`, `getY()`
+- Rectangle 생성자: `Rectangle()`, `Rectangle(w, h)`, `Rectangle(Point origin, w, h)`
+- 넓이를 구하는 `area()`와, 지금까지 만든 Rectangle 객체 수를 세는 정적 필드 rectCount를 둔다.
+- 주어진 main으로 세 사각형의 넓이와 전체 객체 수를 출력한다.
 
 <!-- code: RectangleTest.java -->
 ```java
@@ -325,7 +299,7 @@ class Rectangle {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 Area 1 : 30
@@ -334,29 +308,21 @@ Area 3 : 30
 Total Number of Objects : 3
 ```
 
-**포인트**
-
-- 포함 관계 : Rectangle 이 Point 객체를 필드로 가진다. (7강 MyRectangle / MyPoint)
-- 정적 필드 rectCount : 객체끼리 공유하는 "클래스당 하나" 의 변수 (7-2)
-
-- 💡 생성자 체이닝 덕분에 rectCount++ 를 마지막 생성자 Rectangle(Point, int, int) 한 곳에만 쓰면 된다.<br>어떤 생성자로 만들어도 결국 그 생성자를 거치므로 개수가 빠짐없이 세어진다.<br>(생성자마다 rectCount++ 를 쓰면 this(...) 로 연결된 경우 두 번 세는 실수를 할 수 있다.)
-- 💡 이클립스에서 origin 필드에 경고 아이콘(노란 느낌표)이 떴다. "The value of the field Rectangle.origin is not used",<br>즉 값을 넣기만 하고 어디서도 읽지 않는다는 뜻이다. 오류가 아니라 실행에는 문제없다.<br>getOrigin() 같은 getter 를 만들어 쓰면 경고가 사라진다. (아래에 💡 getOrigin() 추가)
-- 💡 rectCount 는 public static 이라 Rectangle.rectCount 로 바로 읽을 수 있다. private 으로 숨기고 static int getRectCount() 를 두는 것이 캡슐화 측면에서는 더 좋다.
-- 💡 원래 이클립스에서 Main 클래스로 작성한 코드. RectangleTest 로 이름을 바꿨다.
+- 포함 관계: Rectangle이 Point 객체를 필드로 가진다(7강 MyRectangle / MyPoint).
+- 정적 필드 rectCount는 객체끼리 공유하는 "클래스당 하나"의 변수이다(7-2).
+- 생성자 체이닝 덕분에 `rectCount++`를 마지막 생성자 `Rectangle(Point, int, int)` 한 곳에만 쓰면 된다. 어떤 생성자로 만들어도 결국 그 생성자를 거치므로 개수가 빠짐없이 세어진다. 생성자마다 `rectCount++`를 쓰면 `this(...)`로 연결된 경우 두 번 세는 실수를 할 수 있다.
+- 이클립스에서 origin 필드에 경고 아이콘(노란 느낌표)이 떴다. "The value of the field Rectangle.origin is not used", 즉 값을 넣기만 하고 어디서도 읽지 않는다는 뜻이다. 오류가 아니므로 실행에는 문제없으며, `getOrigin()` 같은 getter를 만들어 쓰면 경고가 사라진다(코드에 `getOrigin()`을 추가하였다).
+- rectCount는 public static이라 `Rectangle.rectCount`로 바로 읽을 수 있다. private으로 숨기고 `static int getRectCount()`를 두는 것이 캡슐화 측면에서는 더 좋다.
 
 ## 5. SMS: 생성자 2개, 나중에 setter로 값 넣기
 
 `9강 과제` · 📄 [`SMSTest.java`](SMSTest.java)
 
-#### 문제 (요약)
+**문제 (요약):** 송신자(sender), 수신자(receiver), 메시지 내용(msgtext), 시각(time)을 필드로 가지는 SMS 클래스를 작성하시오.
 
-> 송신자(sender), 수신자(receiver), 메시지 내용(msgtext), 시각(time)을 필드로 가지는 SMS 클래스를 작성하시오.
->
-> - 생성자 : SMS(sender, receiver), SMS(sender, receiver, msgtext, time)
-> - setTime(), setText() 와 getter, 메시지를 출력하는 print() 를 둔다.
-> - 주어진 main 으로 두 메시지를 출력한다.
-
-#### 💻 코드
+- 생성자: `SMS(sender, receiver)`, `SMS(sender, receiver, msgtext, time)`
+- `setTime()`, `setText()`와 getter, 메시지를 출력하는 `print()`를 둔다.
+- 주어진 main으로 두 메시지를 출력한다.
 
 <!-- code: SMSTest.java -->
 ```java
@@ -408,7 +374,7 @@ class SMS {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 송신자 : 010-555-2111
@@ -420,28 +386,20 @@ class SMS {
 메시지 : Hm..
 ```
 
-**포인트**
-
-- SMS(sender, receiver) 는 아직 내용과 시각이 없는 메시지 → this(sender, receiver, "", "") 로 빈 문자열을 채운다.<br>나중에 setTime(), setMsgtext() 로 값을 넣는다. (생성자 = 초기 상태, 세터 = 나중에 수정 → 퀴즈 📝 필기)
-
-- 💡 문제는 메시지를 바꾸는 메소드를 setText() 로 요구하지만 주어진 main 은 setMsgtext() 를 호출한다.<br>그래서 두 메소드를 모두 만들고 setText() 는 setMsgtext() 를 호출하게 했다.
-- 💡 빈 값을 null 대신 "" 로 넣으면 출력할 때 "null" 이 찍히지 않고, 문자열 메소드를 호출해도 NullPointerException 이 안 난다.
-- 💡 receiver 는 print() 에서 출력하지 않는다. (문제의 실행 결과 형식)
-- 💡 원래 이클립스에서 Main 클래스로 작성한 코드. SMSTest 로 이름을 바꿨다.
+- `SMS(sender, receiver)`는 아직 내용과 시각이 없는 메시지이므로 `this(sender, receiver, "", "")`로 빈 문자열을 채운다. 나중에 `setTime()`, `setMsgtext()`로 값을 넣는다. 생성자는 초기 상태를, 세터는 나중의 수정을 담당한다(퀴즈 추가 질문).
+- 문제는 메시지를 바꾸는 메소드를 `setText()`로 요구하지만 주어진 main은 `setMsgtext()`를 호출한다. 그래서 두 메소드를 모두 만들고 `setText()`는 `setMsgtext()`를 호출하게 하였다.
+- 빈 값을 null 대신 ""로 넣으면 출력할 때 "null"이 찍히지 않고, 문자열 메소드를 호출해도 NullPointerException이 나지 않는다.
+- receiver는 `print()`에서 출력하지 않는다(문제의 실행 결과 형식).
 
 ## 6. MyWorld: 같은 클래스 객체를 필드로 가지는 일촌 관계, 인기도
 
 `9강 과제` · 📄 [`MyWorldTest.java`](MyWorldTest.java)
 
-#### 문제 (요약)
+**문제 (요약):** 이름(name), 일촌(myFrd, MyWorld 객체), 인기도(loveP)를 필드로 가지는 MyWorld 클래스를 작성하시오.
 
-> 이름(name), 일촌(myFrd, MyWorld 객체), 인기도(loveP)를 필드로 가지는 MyWorld 클래스를 작성하시오.
->
-> - 생성자 MyWorld(name) : 이름을 받고 일촌은 없음(null), 인기도는 0 으로 초기화한다.
-> - getName(), setMyFrd(친구), incLoveP()(인기도 1 증가), print() 를 둔다.
-> - 주어진 main 에서 Lee, Kim, Kang, Song 네 명을 만들고, 한 명씩 친구 이름을 입력받아 일촌을 맺는다.<br>일촌으로 선택된 사람은 인기도가 1 올라간다.
-
-#### 💻 코드
+- 생성자 `MyWorld(name)`: 이름을 받고 일촌은 없음(null), 인기도는 0으로 초기화한다.
+- `getName()`, `setMyFrd(친구)`, `incLoveP()`(인기도 1 증가), `print()`를 둔다.
+- 주어진 main에서 Lee, Kim, Kang, Song 네 명을 만들고, 한 명씩 친구 이름을 입력받아 일촌을 맺는다. 일촌으로 선택된 사람은 인기도가 1 올라간다.
 
 <!-- code: MyWorldTest.java -->
 ```java
@@ -512,7 +470,7 @@ class MyWorld {
 ```
 <!-- /code -->
 
-#### 실행 결과 (입력 : Kim, Kang, Kim, Lee)
+**실행 결과** (입력: Kim, Kang, Kim, Lee)
 
 ```text
 =======================
@@ -553,16 +511,13 @@ Song의 친구를 입력하세요 : Lee
 인기도 : 0
 ```
 
-**포인트**
+- 자기 자신과 같은 클래스(MyWorld)의 객체를 필드로 가진다. 객체끼리 서로 "가리키는" 관계이다.
+- 객체 배열 `P[]`에서 입력한 이름과 같은 객체를 찾아 그 레퍼런스를 setMyFrd로 넘긴다.
+- 문자열 비교는 `==`가 아니라 `equals()`를 쓴다(6강 문자열).
+- `P[j].incLoveP()`는 "친구로 선택된 사람"(내가 아니라 상대방)의 인기도를 올린다.
+- 입력한 이름이 목록에 없으면 아무 일도 일어나지 않는다(일촌 없음 유지). 주어진 main 그대로 두었다.
 
-- 자기 자신과 같은 클래스(MyWorld)의 객체를 필드로 가진다. → 객체끼리 서로 "가리키는" 관계
-- 객체 배열 P\[] 에서 입력한 이름과 같은 객체를 찾아 그 레퍼런스를 setMyFrd 로 넘긴다.
-
-- 💡 myFrd 가 null 인 상태에서 myFrd.getName() 을 호출하면 NullPointerException 이 난다.<br>그래서 print() 에서 (myFrd != null ? myFrd.getName() : "없음") 으로 먼저 검사했다.
-- 💡 문자열 비교는 == 가 아니라 equals() 를 쓴다. (6강 문자열)
-- 💡 P\[j].incLoveP() 는 "친구로 선택된 사람" 의 인기도를 올린다. (내가 아니라 상대방)
-- 💡 입력한 이름이 목록에 없으면 아무 일도 일어나지 않는다(일촌 없음 유지). 주어진 main 그대로 두었다.
-- 💡 원래 이클립스에서 Main 클래스로 작성한 코드. MyWorldTest 로 이름을 바꿨다.
+> ⚠ **주의:** myFrd가 null인 상태에서 `myFrd.getName()`을 호출하면 NullPointerException이 난다. 그래서 `print()`에서 `(myFrd != null ? myFrd.getName() : "없음")`으로 먼저 검사하였다.
 
 ---
 

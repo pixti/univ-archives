@@ -1,26 +1,25 @@
 # Week 02: 자바 기초 (변수와 자료형 · 수식)
 
-자바프로그래밍(GA1001) 2주차 정리입니다.
+자바프로그래밍(GA1001) 2주차 정리이다.
 
-- 강의 내용은 `1-lecture/`에 정리했습니다.
-- 퀴즈 · 실습 · 과제는 폴더마다 `README.md`에 **문제 → 풀이 코드 → 실행 결과 → 📝 필기 · 해설** 순서로 정리했습니다. 같은 폴더의 `.java` 파일은 바로 실행해 볼 수 있는 코드입니다.
+- 강의 내용은 `1-lecture/`에 정리하였다.
+- 퀴즈 · 실습 · 과제는 폴더마다 `README.md`에 **문제 → 풀이 코드 → 실행 결과 → 해설** 순서로 정리하였다. 같은 폴더의 `.java` 파일은 바로 실행해 볼 수 있는 코드이다.
 
 | 표시 | 의미 |
 |---|---|
-| 📝 **필기** | 수업 중 필기한 내용, 질문하며 정리한 설명 |
-| 💡 **보충** | 정리하면서 덧붙인 설명, 참고 답안 |
 | ⚠ **주의** | 자주 틀리는 부분, 헷갈리기 쉬운 부분 |
+| 💡 **참고** | 이해를 돕는 보충 설명, 수업 기준과 최신 JDK의 차이 |
 
 ## 📚 학습 순서
 
-수업 흐름(교안 → 퀴즈 → 실습 → 과제)대로 읽도록 폴더 이름에 번호를 붙였습니다.
+수업 흐름(교안 → 퀴즈 → 실습 → 과제)대로 읽도록 폴더 이름에 번호를 붙였다.
 
-| 단계 | 이렇게 공부하세요 | 바로가기 |
+| 단계 | 공부 방법 | 바로가기 |
 |---|---|---|
-| 1️⃣ 강의 | 강의 노트로 개념을 익히고, 예제 코드를 직접 실행해 결과를 확인합니다. | 노트 [2-1](1-lecture/2-1_프로그램구성_콘솔입출력_import.md) · [2-2](1-lecture/2-2_변수와자료형.md) · [2-3](1-lecture/2-3_리터럴_기호상수_대입문.md) · [2-4](1-lecture/2-4_대입문실습_형변환_사용자정의자료형.md) · [2-5](1-lecture/2-5_수식_산술연산자.md) · [2-6](1-lecture/2-6_비트연산자_관계연산자.md) · [2-7](1-lecture/2-7_논리_축약대입_조건연산자.md) · [예제 코드](1-lecture/code/README.md) |
-| 2️⃣ 퀴즈 | 문제만 보고 답을 먼저 떠올린 뒤, 정답과 📝 필기로 확인합니다. | [퀴즈](2-quiz/README.md) |
-| 3️⃣ 실습 | 문제를 직접 풀어 본 뒤, 풀이 코드 · 실행 결과 · 해설과 비교합니다. | [expressions](3-practice/expressions/README.md) · [variables](3-practice/variables/README.md) |
-| 4️⃣ 과제 | 실습에서 익힌 내용을 응용합니다. ⚠ 자주 틀리는 부분을 다시 확인하세요. | [expressions](4-assignment/expressions/README.md) · [variables](4-assignment/variables/README.md) |
+| 1️⃣ 강의 | 강의 노트로 개념을 익히고, 예제 코드를 직접 실행해 결과를 확인한다. | 노트 [2-1](1-lecture/2-1_프로그램구성_콘솔입출력_import.md) · [2-2](1-lecture/2-2_변수와자료형.md) · [2-3](1-lecture/2-3_리터럴_기호상수_대입문.md) · [2-4](1-lecture/2-4_대입문실습_형변환_사용자정의자료형.md) · [2-5](1-lecture/2-5_수식_산술연산자.md) · [2-6](1-lecture/2-6_비트연산자_관계연산자.md) · [2-7](1-lecture/2-7_논리_축약대입_조건연산자.md) · [예제 코드](1-lecture/code/README.md) |
+| 2️⃣ 퀴즈 | 문제만 보고 답을 먼저 떠올린 뒤, 정답과 해설로 확인한다. | [퀴즈](2-quiz/README.md) |
+| 3️⃣ 실습 | 문제를 직접 풀어 본 뒤, 풀이 코드 · 실행 결과 · 해설과 비교한다. | [expressions](3-practice/expressions/README.md) · [variables](3-practice/variables/README.md) |
+| 4️⃣ 과제 | 실습에서 익힌 내용을 응용한다. ⚠ 표시한 자주 틀리는 부분을 다시 확인한다. | [expressions](4-assignment/expressions/README.md) · [variables](4-assignment/variables/README.md) |
 
 ## 1️⃣ 강의 노트 (`1-lecture/`)
 
@@ -63,8 +62,8 @@
 
 | 파일 | 문제 |
 |---|---|
-| [variables/Literal.java](3-practice/variables/README.md#리터럴-지역-변수-초기화-scanner-필기가-가장-많은-파일) | 리터럴, 지역 변수 초기화, Scanner. 필기가 가장 많은 파일 |
-| [variables/PersonInfo.java](3-practice/variables/README.md#이름-나이-키-몸무게-입력-및-출력-printf-필기) | 이름, 나이, 키, 몸무게 입력 및 출력 (`printf` 필기) |
+| [variables/Literal.java](3-practice/variables/README.md#리터럴-지역-변수-초기화-scanner) | 리터럴, 지역 변수 초기화, Scanner, import |
+| [variables/PersonInfo.java](3-practice/variables/README.md#이름-나이-키-몸무게-입력-및-출력-printf) | 이름, 나이, 키, 몸무게 입력 및 출력 (`printf`) |
 | [expressions/BoxVolume.java](3-practice/expressions/README.md#1-상자의-체적) | 1. 상자의 체적 |
 | [expressions/PyungToSquareMeter.java](3-practice/expressions/README.md#2-평---기호-상수) | 2. 평 → ㎡ (기호 상수) |
 | [expressions/TimeToSeconds.java](3-practice/expressions/README.md#3-시분초--초) | 3. 시·분·초 → 초 |
@@ -101,11 +100,11 @@ week02-basics/
 
 ## ▶ 실행 방법
 
-모든 파일에 `package` 선언이 없습니다. 그래서 JDK 11 이상에서는 컴파일 없이 바로 실행할 수 있습니다.
+모든 파일에 `package` 선언이 없다. 그래서 JDK 11 이상에서는 컴파일 없이 바로 실행할 수 있다.
 
 ```bash
 java 1-lecture/code/IntegerToTime.java
 java 3-practice/expressions/QuadraticEquation.java
 ```
 
-이클립스에서는 `src`의 default package에 파일을 넣고 실행하면 됩니다.
+이클립스에서는 `src`의 default package에 파일을 넣고 실행하면 된다.

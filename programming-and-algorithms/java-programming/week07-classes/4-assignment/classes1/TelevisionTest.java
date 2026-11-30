@@ -33,7 +33,7 @@ class Television {
     public void turnOn() { isOn = true; }
     public void turnOff() { isOn = false; }
 
-    @Override       // 📝 Object 의 toString() 을 재정의
+    @Override       // Object 의 toString() 을 재정의
     public String toString() {
         return "TV 상태 [전원: " + (isOn ? "켜짐" : "꺼짐") + ", 채널: " + channel + ", 볼륨: " + volume + "]";
     }

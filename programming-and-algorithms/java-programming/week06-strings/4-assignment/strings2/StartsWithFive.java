@@ -15,7 +15,7 @@ public class StartsWithFive {
             }
         }
 
-        // 📝 정규식 없이
+        // 정규식 없이
         System.out.println("---- startsWith(\"5\") ----");
         for (String s : strs) {
             System.out.println(s.startsWith("5"));

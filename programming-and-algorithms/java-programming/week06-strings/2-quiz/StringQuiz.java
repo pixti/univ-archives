@@ -92,7 +92,7 @@ public class StringQuiz {
         } catch (StringIndexOutOfBoundsException e) {
             System.out.println("substring(20) → " + e);
         }
-        System.out.println("substring(2)  → [" + str1.substring(2) + "]");   // 📝 필기 : 2 로 바꿔서 확인
+        System.out.println("substring(2)  → [" + str1.substring(2) + "]");   // 2 로 바꿔서 확인
 
         str1.replace('a', 'A');                         // 재대입하지 않음 → 변화 없음
         System.out.println("[" + str1 + "]");

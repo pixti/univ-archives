@@ -44,7 +44,7 @@ public class InheritanceQuiz {
         s3.print();
     }
 
-    // 3. (추가) 📝 추가 정리
+    // 3. (추가) 추가 정리
     static void q3Extra() {
         Human h = new Human("개똥", 10);
         h.setAge(25);                    // Setter : 값을 바꿀 때

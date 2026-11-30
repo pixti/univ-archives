@@ -35,7 +35,7 @@ class Circle {
         this.center = newPos;
     }
 
-    public void resize(double newRadius) {      // 📝 int → double 로 변경
+    public void resize(double newRadius) {      // int → double 로 변경
         this.radius = newRadius;
     }
 

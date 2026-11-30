@@ -5,10 +5,12 @@
 | 파일 | 내용 |
 |---|---|
 | [VehicleRepairTest.java](#1-vehicle--car-drive-재정의) | 1. Vehicle / Car: `drive()` 재정의 |
-| [HRManagerTest.java](#2-employee--hrmanager-work-재정의--addemployee-추가) | 2. Employee / HRManager: `work()` 재정의 + `addEmployee()` 추가 (💡 `Employee2`로 이름 변경) |
+| [HRManagerTest.java](#2-employee--hrmanager-work-재정의--addemployee-추가) | 2. Employee / HRManager: `work()` 재정의 + `addEmployee()` 추가 (`Employee2`로 이름 변경) |
 | [CheetahTest.java](#3-animal--cheetah-move-재정의) | 3. Animal / Cheetah: `move()` 재정의 |
 | [CircleShapeTest.java](#4-shape--circle-둘레와-넓이-mathpi) | 4. Shape / Circle: 둘레와 넓이 (`Math.PI`) |
 | [EmployeeHierarchyTest.java](#5-employee--manager--developer--programmer-보너스-성과-보고서) | 5. Employee / Manager / Developer / Programmer: 보너스, 성과 보고서 |
+
+모든 문제는 원래 이클립스에서 Main 클래스로 작성한 코드이며, 문제에 맞는 이름(VehicleRepairTest 등)으로 바꾸었다.
 
 ---
 
@@ -16,22 +18,18 @@
 
 `10강 과제` · 📄 [`VehicleRepairTest.java`](VehicleRepairTest.java)
 
-#### 문제
+**문제:** `drive()`라는 메소드를 갖는 Vehicle이라는 클래스를 작성하라. 이 메소드는 "Repairing a vehicle"을 출력한다. 그리고 `drive()` 메서드를 재정의하는 Car라는 하위 클래스도 작성하라. 이 메서드는 "Repairing a car"를 출력하도록 부모 클래스의 `drive()` 메서드를 재정의한다.
 
-> drive() 라는 메소드를 갖는 Vehicle 이라는 클래스를 작성하라. 이 메소드는 "Repairing a vehicle" 을 출력한다.<br>그리고 drive() 메서드를 재정의하는 Car 라는 하위 클래스도 작성하라.<br>이 메서드는 "Repairing a car" 를 출력토록 부모 클래스의 drive() 메서드를 재정의한다. main 은 다음과 같다.
->
-> ```java
-> public class Main {
->     public static void main(String[] args) {
->         Vehicle vehicle = new Vehicle();
->         Car car = new Car();
->         vehicle.drive();   // Output: Repairing a vehicle
->         car.drive();       // Output: Repairing a car
->     }
-> }
-> ```
-
-#### 💻 코드
+```java
+public class Main {
+    public static void main(String[] args) {
+        Vehicle vehicle = new Vehicle();
+        Car car = new Car();
+        vehicle.drive();   // Output: Repairing a vehicle
+        car.drive();       // Output: Repairing a car
+    }
+}
+```
 
 <!-- code: VehicleRepairTest.java -->
 ```java
@@ -59,47 +57,41 @@ class Car extends Vehicle {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 Repairing a vehicle
 Repairing a car
 ```
 
-**포인트**
-
-- class Car extends Vehicle 로 상속하고, drive() 를 똑같은 형태로 다시 정의(재정의)한다.
-- vehicle.drive() 는 Vehicle 의 것, car.drive() 는 Car 가 재정의한 것이 실행된다.
-
-- 💡 메서드 이름은 drive 인데 출력은 "Repairing ..." 이다. 문제에 주어진 대로 작성했다.
-- 💡 원래 이클립스에서 Main 클래스로 작성한 코드. 문제에 맞게 VehicleRepairTest 로 이름을 바꿨다.
+- `class Car extends Vehicle`로 상속하고, `drive()`를 똑같은 형태로 다시 정의(재정의)한다.
+- `vehicle.drive()`는 Vehicle의 것이, `car.drive()`는 Car가 재정의한 것이 실행된다.
+- 메서드 이름은 drive인데 출력은 "Repairing ..."이다. 문제에 주어진 대로 작성하였다.
 
 ## 2. Employee / HRManager: `work()` 재정의 + `addEmployee()` 추가
 
 `10강 과제` · 📄 [`HRManagerTest.java`](HRManagerTest.java)
 
-#### 문제
+**문제:** `work()` 및 `getSalary()`라는 메서드를 갖는 Employee라는 클래스를 작성하라. 그리고 `work()` 메서드가 재정의되고 `addEmployee()`라는 새 메서드를 갖는 HRManager라는 하위 클래스도 작성하라.
 
-> work() 및 getSalary() 라는 메서드를 갖는 Employee 라는 클래스를 작성하라.<br>그리고 work() 메서드가 재정의되고 addEmployee() 라는 새 메서드를 갖는 HRManager 라는 하위 클래스도 작성하라.<br>main 은 다음과 같다.
->
-> ```java
-> // Main class
-> public class Main {
->     public static void main(String[] args) {
->         Employee emp = new Employee(40000);
->         HRManager mgr = new HRManager(70000);
->
->         emp.work();
->         System.out.println("Employee salary: " + emp.getSalary());
->
->         mgr.work();
->         System.out.println("Manager salary: " + mgr.getSalary());
->         mgr.addEmployee();
->     }
-> }
-> ```
+```java
+// Main class
+public class Main {
+    public static void main(String[] args) {
+        Employee emp = new Employee(40000);
+        HRManager mgr = new HRManager(70000);
 
-#### 💻 코드
+        emp.work();
+        System.out.println("Employee salary: " + emp.getSalary());
+
+        mgr.work();
+        System.out.println("Manager salary: " + mgr.getSalary());
+        mgr.addEmployee();
+    }
+}
+```
+
+같은 폴더의 5번 문제(EmployeeHierarchyTest.java)에도 Employee 클래스가 있어서 IntelliJ에서 함께 빌드하면 중복 오류가 난다. 그래서 이 파일의 Employee를 Employee2로 바꾸었다(문제와 처음 작성한 코드에서는 Employee).
 
 <!-- code: HRManagerTest.java -->
 ```java
@@ -150,7 +142,7 @@ class HRManager extends Employee2 {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 working as an employee!
@@ -160,37 +152,28 @@ Manager salary: 70000
 Adding new employee!
 ```
 
-**포인트**
-
-- salary 는 Employee 의 private 필드다. HRManager 생성자는 super(salary) 로 부모 생성자에게 값을 넘긴다.
-- getSalary() 는 재정의하지 않았으므로 mgr.getSalary() 는 물려받은 Employee 의 것이 실행된다.
-- work() 는 재정의, addEmployee() 는 HRManager 에만 있는 새 메서드다.<br>→ Employee 타입 변수로는 addEmployee() 를 부를 수 없다. (Employee e = mgr; e.addEmployee(); → ❌ cannot find symbol)
-
-- ⚠ 문제의 실행 결과에는 "Employee salary: 40000" 과 "Managing employees" 사이 등에 빈 줄이 있지만, main 코드에는 빈 줄을 출력하는 문장이 없다. 실제 실행 결과는 아래처럼 빈 줄 없이 나온다.
-- 💡 같은 폴더의 5번 문제(EmployeeHierarchyTest.java)에도 Employee 클래스가 있어서 IntelliJ 에서 함께 빌드하면 중복 오류가 난다.<br>그래서 이 파일의 Employee 를 Employee2 로 바꿨다. (문제와 처음 작성한 코드에서는 Employee)
-- 💡 원래 이클립스에서 Main 클래스로 작성한 코드. 문제에 맞게 HRManagerTest 로 이름을 바꿨다.
+- salary는 Employee의 private 필드이다. HRManager 생성자는 `super(salary)`로 부모 생성자에게 값을 넘긴다.
+- `getSalary()`는 재정의하지 않았으므로 `mgr.getSalary()`는 물려받은 Employee의 것이 실행된다.
+- `work()`는 재정의, `addEmployee()`는 HRManager에만 있는 새 메서드이다. 그래서 Employee 타입 변수로는 `addEmployee()`를 부를 수 없다(`Employee e = mgr; e.addEmployee();` → ❌ cannot find symbol).
+- 문제의 실행 결과에는 "Employee salary: 40000"과 "Managing employees" 사이 등에 빈 줄이 있지만, main 코드에는 빈 줄을 출력하는 문장이 없다. 실제 실행 결과는 위처럼 빈 줄 없이 나온다.
 
 ## 3. Animal / Cheetah: `move()` 재정의
 
 `10강 과제` · 📄 [`CheetahTest.java`](CheetahTest.java)
 
-#### 문제
+**문제:** `move()`라는 메소드를 갖는 Animal이라는 클래스를 작성하라. `move()` 메서드를 재정의하는 Cheetah라는 하위 클래스도 정의하라.
 
-> move() 라는 메소드를 갖는 Animal 이라는 클래스를 작성하라. move() 메서드를 재정의하는 Cheetah 라는 하위 클래스도 정의하라.<br>main 은 다음과 같다.
->
-> ```java
-> // Main class
-> public class Main {
->     public static void main(String[] args) {
->         Animal animal = new Animal();
->         animal.move();
->         Cheetah cheetah = new Cheetah();
->         cheetah.move();
->     }
-> }
-> ```
-
-#### 💻 코드
+```java
+// Main class
+public class Main {
+    public static void main(String[] args) {
+        Animal animal = new Animal();
+        animal.move();
+        Cheetah cheetah = new Cheetah();
+        cheetah.move();
+    }
+}
+```
 
 <!-- code: CheetahTest.java -->
 ```java
@@ -219,47 +202,39 @@ class Cheetah extends Animal {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 Animal moves
 This cheetah is running!
 ```
 
-**포인트**
-
-- Cheetah 는 Animal 을 상속(extends)하고 move() 를 재정의한다.
-
-- 💡 Animal animal = new Cheetah(); 로 바꿔도 animal.move() 는 "This cheetah is running!" 을 출력한다.<br>실제 객체가 Cheetah 이기 때문이다. (동적 바인딩, 10-3)
-- 💡 원래 이클립스에서 Main 클래스로 작성한 코드. 문제에 맞게 CheetahTest 로 이름을 바꿨다.
+- Cheetah는 Animal을 상속(extends)하고 `move()`를 재정의한다.
+- `Animal animal = new Cheetah();`로 바꿔도 `animal.move()`는 "This cheetah is running!"을 출력한다. 실제 객체가 Cheetah이기 때문이다(동적 바인딩, 10-3).
 
 ## 4. Shape / Circle: 둘레와 넓이 (`Math.PI`)
 
 `10강 과제` · 📄 [`CircleShapeTest.java`](CircleShapeTest.java)
 
-#### 문제
+**문제:** `getPerimeter()` 및 `getArea()`라는 메서드를 갖는 Shape라는 클래스를 작성하라. 원의 면적과 둘레를 계산하기 위해 `getPerimeter()` 및 `getArea()` 메서드를 재정의하는 Circle이라는 하위 클래스도 작성하라.
 
-> getPerimeter() 및 getArea() 라는 메서드를 갖는 Shape 라는 클래스를 작성하라.<br>원의 면적과 둘레를 계산하기 위해 getPerimeter() 및 getArea() 메서드를 재정의하는 Circle 이라는 하위 클래스도 작성하라.<br>main 은 다음과 같다.
->
-> ```java
-> // Main class
-> public class Main {
->     public static void main(String[] args) {
->         double r = 8.0;
->         Circle c1 = new Circle(r);
->         System.out.println("Radius of the circle=" + r);
->         System.out.println("Perimeter: " + c1.getPerimeter());
->         System.out.println("Area: " + c1.getArea());
->         r = 3.2;
->         Circle c2 = new Circle(r);
->         System.out.println("\nRadius of the circle=" + r);
->         System.out.println("Perimeter: " + c2.getPerimeter());
->         System.out.println("Area: " + c2.getArea());
->     }
-> }
-> ```
-
-#### 💻 코드
+```java
+// Main class
+public class Main {
+    public static void main(String[] args) {
+        double r = 8.0;
+        Circle c1 = new Circle(r);
+        System.out.println("Radius of the circle=" + r);
+        System.out.println("Perimeter: " + c1.getPerimeter());
+        System.out.println("Area: " + c1.getArea());
+        r = 3.2;
+        Circle c2 = new Circle(r);
+        System.out.println("\nRadius of the circle=" + r);
+        System.out.println("Perimeter: " + c2.getPerimeter());
+        System.out.println("Area: " + c2.getArea());
+    }
+}
+```
 
 <!-- code: CircleShapeTest.java -->
 ```java
@@ -309,7 +284,7 @@ class Circle extends Shape {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 Radius of the circle=8.0
@@ -321,47 +296,39 @@ Perimeter: 20.106192982974676
 Area: 32.169908772759484
 ```
 
-**포인트**
-
-- 원의 둘레 = 2 x π x r,  원의 넓이 = π x r x r   (π 는 Math.PI)
-- Shape 에서는 어떤 도형인지 모르므로 0.0 을 돌려주고, Circle 에서 재정의한다.
-
-- 💡 r = 3.2 로 바꾼 뒤 new Circle(r) 을 하면 c2 의 radius 에는 3.2 가 복사된다. c1 의 radius(8.0)는 그대로다.<br>(기본형 값은 매개변수로 넘길 때 복사된다)
-- 💡 둘레, 넓이가 50.26548245743669 처럼 길게 나오는 것은 double 값을 그대로 출력했기 때문이다.<br>소수점 둘째 자리까지만 보려면 String.format("%.2f", c1.getArea()) 를 쓴다. (문제의 실행 결과는 그대로 출력)
-- 💡 원래 이클립스에서 Main 클래스로 작성한 코드. 문제에 맞게 CircleShapeTest 로 이름을 바꿨다.
+- 원의 둘레 = 2 x π x r, 원의 넓이 = π x r x r이다(π는 `Math.PI`).
+- Shape에서는 어떤 도형인지 모르므로 0.0을 돌려주고, Circle에서 재정의한다.
+- `r = 3.2`로 바꾼 뒤 `new Circle(r)`을 하면 c2의 radius에는 3.2가 복사된다. c1의 radius(8.0)는 그대로이다(기본형 값은 매개변수로 넘길 때 복사된다).
+- 둘레, 넓이가 50.26548245743669처럼 길게 나오는 것은 double 값을 그대로 출력했기 때문이다. 소수점 둘째 자리까지만 보려면 `String.format("%.2f", c1.getArea())`를 쓴다(문제의 실행 결과는 그대로 출력한다).
 
 ## 5. Employee / Manager / Developer / Programmer: 보너스, 성과 보고서
 
 `10강 과제` · 📄 [`EmployeeHierarchyTest.java`](EmployeeHierarchyTest.java)
 
-#### 문제
+**문제:** 회사 직원을 위한 클래스 계층 구조를 생성하는 Java 프로그램을 작성하라. 기본 클래스는 Employee이며 하위 클래스는 Manager, Developer 및 Programmer이다. 각 하위 클래스에는 이름, 주소, 급여, 직위 등의 속성이 있고, 보너스 계산, 성과 보고서 생성 및 프로젝트 관리 방법을 갖는다.
 
-> 회사 직원을 위한 클래스 계층 구조를 생성하는 Java 프로그램을 작성하라. 기본 클래스는 Employee 이며 하위 클래스는 Manager, Developer 및 Programmer 이다. 각 하위 클래스에는 이름, 주소, 급여, 직위 등의 속성이 있고, 보너스 계산, 성과 보고서 생성 및 프로젝트 관리 방법을 갖는다. main 은 다음과 같다.
->
-> ```java
-> //Main.class
-> public class Main {
->     public static void main(String[] args) {
->         Manager manager = new Manager("Avril Aroldo", "1 ABC St", 80000.0, "Manager", 5);
->         Developer developer = new Developer("Iver Dipali", "2 PQR St", 72000.0, "Developer", "Java");
->         Programmer programmer = new Programmer("Yaron Gabriel", "3 ABC St", 76000.0, "Python");
->
->         System.out.println("Manager's Bonus: $" + manager.calculateBonus());
->         System.out.println("Developer's Bonus: $" + developer.calculateBonus());
->         System.out.println("Programmer's Bonus: $" + programmer.calculateBonus());
->
->         System.out.println(manager.generatePerformanceReport());
->         System.out.println(developer.generatePerformanceReport());
->         System.out.println(programmer.generatePerformanceReport());
->
->         manager.manageProject();
->         developer.writeCode();
->         programmer.debugCode();
->     }
-> }
-> ```
+```java
+//Main.class
+public class Main {
+    public static void main(String[] args) {
+        Manager manager = new Manager("Avril Aroldo", "1 ABC St", 80000.0, "Manager", 5);
+        Developer developer = new Developer("Iver Dipali", "2 PQR St", 72000.0, "Developer", "Java");
+        Programmer programmer = new Programmer("Yaron Gabriel", "3 ABC St", 76000.0, "Python");
 
-#### 💻 코드
+        System.out.println("Manager's Bonus: $" + manager.calculateBonus());
+        System.out.println("Developer's Bonus: $" + developer.calculateBonus());
+        System.out.println("Programmer's Bonus: $" + programmer.calculateBonus());
+
+        System.out.println(manager.generatePerformanceReport());
+        System.out.println(developer.generatePerformanceReport());
+        System.out.println(programmer.generatePerformanceReport());
+
+        manager.manageProject();
+        developer.writeCode();
+        programmer.debugCode();
+    }
+}
+```
 
 <!-- code: EmployeeHierarchyTest.java -->
 ```java
@@ -478,7 +445,7 @@ class Programmer extends Employee {
 ```
 <!-- /code -->
 
-#### 실행 결과
+**실행 결과**
 
 ```text
 Manager's Bonus: $12000.0
@@ -492,19 +459,18 @@ Developer Iver Dipali is writing code in Java
 Programmer Yaron Gabriel is debugging code in Python
 ```
 
-**포인트**
+- 공통 속성(name, address, salary, jobTitle)은 Employee에 protected로 두어 자식 클래스가 바로 쓸 수 있게 하였다.
+- `calculateBonus()`, `generatePerformanceReport()`는 Employee에서 기본값(0.0, "")을 주고, 자식마다 재정의한다.
 
-- 공통 속성(name, address, salary, jobTitle)은 Employee 에 protected 로 두어 자식 클래스가 바로 쓸 수 있게 했다.
-- calculateBonus(), generatePerformanceReport() 는 Employee 에서 기본값(0.0, "")을 주고, 자식마다 재정의한다.
-  ```text
-  Manager    : 급여 x 0.15 = 80000.0 x 0.15 = 12000.0, "Excellent"
-  ``` Developer  : 급여 x 0.10 = 72000.0 x 0.10 = 7200.0,  "Good"<br>Programmer : 급여 x 0.12 = 76000.0 x 0.12 = 9120.0,  "Excellent"
-- manageProject(), writeCode(), debugCode() 는 각 자식 클래스에만 있는 새 메서드다.
-- Programmer 의 생성자는 직위를 인수로 받지 않는다. → super(name, address, salary, "Programmer") 로 직위를 직접 정해서 넘긴다.
+  | 클래스 | 보너스 | 성과 |
+  |---|---|---|
+  | Manager | 급여 x 0.15 = 80000.0 x 0.15 = 12000.0 | "Excellent" |
+  | Developer | 급여 x 0.10 = 72000.0 x 0.10 = 7200.0 | "Good" |
+  | Programmer | 급여 x 0.12 = 76000.0 x 0.12 = 9120.0 | "Excellent" |
 
-- 💡 Employee 의 calculateBonus() 와 generatePerformanceReport() 는 "직원마다 다르므로 부모에서는 정할 수 없는" 메서드다.<br>추상 메서드로 만들면 0.0, "" 같은 의미 없는 기본값을 쓰지 않아도 된다. (abstract class Employee, 3-practice/inheritance2)
-- 💡 같은 폴더의 2번 문제(HRManagerTest.java)에도 Employee 가 있어서, 2번 쪽의 이름을 Employee2 로 바꿨다.
-- 💡 원래 이클립스에서 Main 클래스로 작성한 코드. 문제에 맞게 EmployeeHierarchyTest 로 이름을 바꿨다.
+- `manageProject()`, `writeCode()`, `debugCode()`는 각 자식 클래스에만 있는 새 메서드이다.
+- Programmer의 생성자는 직위를 인수로 받지 않는다. 그래서 `super(name, address, salary, "Programmer")`로 직위를 직접 정해서 넘긴다.
+- Employee의 `calculateBonus()`와 `generatePerformanceReport()`는 직원마다 다르므로 부모에서는 정할 수 없는 메서드이다. 추상 메서드로 만들면 0.0, "" 같은 의미 없는 기본값을 쓰지 않아도 된다(`abstract class Employee`, 3-practice/inheritance2).
 
 ---
 
