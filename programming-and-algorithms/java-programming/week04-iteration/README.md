@@ -1,5 +1,7 @@
 # Week 04: 반복문 (while · do-while · for)
 
+[🏠 자바프로그래밍](../README.md)
+
 자바프로그래밍(GA1001) 4주차 정리이다.
 
 - 강의 내용은 `1-lecture/`에 정리하였다.
