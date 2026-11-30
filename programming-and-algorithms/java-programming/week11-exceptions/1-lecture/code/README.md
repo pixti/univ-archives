@@ -605,8 +605,8 @@ i= 5
 i= 4
 i= 3
 Exception in thread "main" MyException: 사용자 정의 예외
-    at UserExceptionTest.displayMymsg(UserExceptionTest.java:46)
-    at UserExceptionTest.main(UserExceptionTest.java:39)
+    at UserExceptionTest.displayMymsg(UserExceptionTest.java:21)
+    at UserExceptionTest.main(UserExceptionTest.java:14)
 ```
 
 | 키워드 | 의미 | 위치 | 예 |

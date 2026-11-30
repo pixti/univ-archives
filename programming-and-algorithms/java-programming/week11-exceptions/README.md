@@ -1,5 +1,7 @@
 # Week 11: 예외 처리 (try-catch-finally · checked / unchecked · 사용자 정의 예외) + 상속 추가 실습
 
+[🏠 자바프로그래밍](../README.md)
+
 자바프로그래밍(GA1001) 11주차 정리이다.
 
 - 강의 내용은 `1-lecture/`에 정리하였다.

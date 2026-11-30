@@ -1,5 +1,7 @@
 # Week 01: 인터넷 개요 (Chapter 1)
 
+[🏠 컴퓨터네트워크](../README.md)
+
 컴퓨터네트워크(GA1010) 1주차 정리이다. 교재 Chapter 1(Introduction)의 1.1~1.5를 다룬다.
 
 | 표시 | 의미 |
