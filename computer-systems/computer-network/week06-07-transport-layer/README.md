@@ -1,5 +1,7 @@
 # Week 06~07: 전송 계층 (Chapter 3.1~3.4)
 
+[🏠 컴퓨터네트워크](../README.md)
+
 컴퓨터네트워크(GA1010) 6~7주차 정리이다. 교재 Chapter 3(Transport Layer)의 3.1~3.4를 다룬다. TCP(3.5~3.7)는 [9주차](../week09-tcp-control/README.md)에서 이어진다.
 
 > ⚠ **시험:** 3.4까지가 중간고사 범위이다.

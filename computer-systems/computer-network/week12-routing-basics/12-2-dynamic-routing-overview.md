@@ -1,6 +1,6 @@
 # 12-2. 동적 라우팅의 분류와 메트릭
 
-[🏠 12주차 학습 가이드](README.md) · [◀ 12-1. 라우팅 테이블과 정적·디폴트 라우팅](12-1-routing-table-and-static-default.md)
+[🏠 12주차 학습 가이드](README.md) · [◀ 12-1. 라우팅 테이블과 정적·디폴트 라우팅](12-1-routing-table-and-static-default.md) · 다음 주차: [13주차 동적 라우팅 프로토콜 (RIP, OSPF, BGP) ▶](../week13-dynamic-routing/README.md)
 
 ---
 

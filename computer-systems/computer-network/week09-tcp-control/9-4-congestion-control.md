@@ -1,6 +1,6 @@
 # 9-4. 혼잡 제어 (3.6~3.7)
 
-[🏠 9주차 학습 가이드](README.md) · [◀ 9-3. 흐름 제어와 연결 관리](9-3-tcp-flow-control-and-connection.md)
+[🏠 9주차 학습 가이드](README.md) · [◀ 9-3. 흐름 제어와 연결 관리](9-3-tcp-flow-control-and-connection.md) · 다음 주차: [10주차 IP 주소 ▶](../week10-ip-addressing/README.md)
 
 ---
 
@@ -196,6 +196,8 @@ ACK 하나당 MSS × (MSS / cwnd)를 더하는 이유는 다음과 같다.
   - 3중복 ACK: 중복 ACK가 온다는 것은 네트워크가 일부 세그먼트는 전달할 수 있다는 뜻이다. 심각하지 않으므로 절반(중간값)으로 잡고 거기서 바로 선형 증가를 시작한다. 타임아웃을 기다리지 않고 즉시 재전송하는 것을 **빠른 재전송**(Fast Retransmit), 윈도우를 절반으로만 줄이는 것을 **빠른 회복**(Fast Recovery)이라고 한다.
 
 그림의 예: 라운드 8에서 cwnd = 12일 때 손실이 일어나면 ssthresh = 6이 된다. Tahoe는 cwnd = 1부터 슬로 스타트를 다시 하고, Reno(3중복 ACK)는 cwnd = 6에서 바로 선형 증가한다.
+
+> 💡 **참고:** 수업과 그림은 빠른 회복을 "cwnd = ssthresh"로 단순화하였다. 실제 표준(RFC 5681)과 교재 본문은 3중복 ACK를 받으면 cwnd = ssthresh + 3 MSS(중복 ACK 3개만큼 네트워크를 떠난 세그먼트를 반영)로 잡는다. 이후 새 ACK가 오면 cwnd를 ssthresh로 되돌리고 혼잡 회피를 한다. 그래서 교재 그림의 Reno는 12 → 9에서 선형 증가한다.
 
 ### 요약
 

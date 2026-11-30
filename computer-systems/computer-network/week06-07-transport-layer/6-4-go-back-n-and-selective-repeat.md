@@ -1,6 +1,6 @@
 # 6-4. Go-Back-N과 Selective Repeat (3.4)
 
-[🏠 6~7주차 학습 가이드](README.md) · [◀ 6-3. 신뢰성 있는 데이터 전송의 원리](6-3-reliable-data-transfer.md)
+[🏠 6~7주차 학습 가이드](README.md) · [◀ 6-3. 신뢰성 있는 데이터 전송의 원리](6-3-reliable-data-transfer.md) · 다음 주차: [9주차 TCP와 혼잡 제어 (Chapter 3.5~3.7) ▶](../week09-tcp-control/README.md)
 
 ---
 

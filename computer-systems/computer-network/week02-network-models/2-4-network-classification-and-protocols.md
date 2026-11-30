@@ -1,6 +1,6 @@
 # 2-4. 네트워크 분류와 프로토콜
 
-[🏠 2주차 학습 가이드](README.md) · [◀ 2-3. TCP/IP 모델과 계층별 장치](2-3-tcp-ip-model-and-devices.md)
+[🏠 2주차 학습 가이드](README.md) · [◀ 2-3. TCP/IP 모델과 계층별 장치](2-3-tcp-ip-model-and-devices.md) · 다음 주차: [3~4주차 응용 계층 (Chapter 2) ▶](../week03-04-application-layer/README.md)
 
 ---
 
