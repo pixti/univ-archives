@@ -1,5 +1,7 @@
 # Week 11: NAT, DHCP, IP 프로토콜
 
+[🏠 컴퓨터네트워크](../README.md)
+
 컴퓨터네트워크(GA1010) 11주차 정리이다. 11-1강은 IPv4 주소 부족에 대한 대책인 NAT와 DHCP를, 11-2강은 교재 Chapter 4(Network Layer: Data Plane)의 IP 데이터그램, 단편화, IPv6을 다룬다.
 
 | 표시 | 의미 |
