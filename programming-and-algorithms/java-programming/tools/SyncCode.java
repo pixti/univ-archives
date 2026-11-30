@@ -15,6 +15,7 @@ import java.util.stream.Stream;
  *
  *   <!-- code: SecondLargest.java -->          파일 전체 (맨 위의 머리말 주석은 뺌)
  *   <!-- code: ExceptionQuiz.java#q2,process --> 메소드나 클래스 (이름으로 찾음, 쉼표로 여러 개)
+ *   <!-- code: GenericCollectionQuiz.java#printArray* -->  이름 뒤에 * 를 붙이면 같은 이름(오버로딩)을 모두
  *   ```java
  *   (이 사이가 자동으로 바뀐다)
  *   ```
@@ -29,7 +30,7 @@ import java.util.stream.Stream;
 public class SyncCode {
 
     private static final Pattern BLOCK = Pattern.compile(
-            "<!-- code: ([^#\\s]+)(?:#([\\w,]+))? -->\\R```java\\R(.*?)```\\R<!-- /code -->",
+            "<!-- code: ([^#\\s]+)(?:#([\\w,*]+))? -->\\R```java\\R(.*?)```\\R<!-- /code -->",
             Pattern.DOTALL);
 
     public static void main(String[] args) throws IOException {
@@ -90,10 +91,13 @@ public class SyncCode {
 
     static String extractOne(String src, String name) {
         String[] lines = src.split("\n", -1);
+        boolean all = name.endsWith("*");             // printArray* → 같은 이름(오버로딩)을 모두 꺼낸다
+        if (all) name = name.substring(0, name.length() - 1);
         Pattern decl = Pattern.compile(
                 "^\\s*(?:@\\w+\\s+)*(?:(?:public|private|protected|static|final|abstract|default)\\s+)*"
                 + "(?:(?:class|interface|enum|record)\\s+" + name + "\\b"
-                + "|[\\w<>\\[\\],.? ]+\\s+" + name + "\\s*\\()");
+                + "|[\\w<>\\[\\],.?][\\w<>\\[\\],.? ]*\\s+" + name + "\\s*\\()");   // 이름 앞에 반환형이 있어야 함 (호출문 제외)
+        List<String> found = new ArrayList<>();
         for (int i = 0; i < lines.length; i++) {
             if (!decl.matcher(lines[i]).find() || lines[i].trim().endsWith(";")) continue;
             int start = i;
@@ -105,9 +109,12 @@ public class SyncCode {
             int end = matchBraces(lines, i);
             List<String> body = new ArrayList<>();
             for (int k = start; k <= end; k++) body.add(lines[k]);
-            return dedent(body);
+            found.add(dedent(body));
+            if (!all) break;
+            i = end;
         }
-        throw new IllegalArgumentException("'" + name + "' 을(를) 찾을 수 없음");
+        if (found.isEmpty()) throw new IllegalArgumentException("'" + name + "' 을(를) 찾을 수 없음");
+        return String.join("\n\n", found);
     }
 
     /** 맨 앞의 머리말 주석(첫 번째 / ** ... * /)을 뺀다. import 문은 남긴다. */
