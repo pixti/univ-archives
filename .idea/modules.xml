@@ -34,6 +34,11 @@
       <module fileurl="file://$PROJECT_DIR$/programming-and-algorithms/java-programming/week11-exceptions/3-practice/exceptions/practice11.iml" filepath="$PROJECT_DIR$/programming-and-algorithms/java-programming/week11-exceptions/3-practice/exceptions/practice11.iml" />
       <module fileurl="file://$PROJECT_DIR$/programming-and-algorithms/java-programming/week11-exceptions/4-assignment/inheritance3/assignment9.iml" filepath="$PROJECT_DIR$/programming-and-algorithms/java-programming/week11-exceptions/4-assignment/inheritance3/assignment9.iml" />
       <module fileurl="file://$PROJECT_DIR$/programming-and-algorithms/java-programming/week11-exceptions/4-assignment/exceptions/assignment10.iml" filepath="$PROJECT_DIR$/programming-and-algorithms/java-programming/week11-exceptions/4-assignment/exceptions/assignment10.iml" />
+      <module fileurl="file://$PROJECT_DIR$/programming-and-algorithms/java-programming/week12-generics/week12-generics.iml" filepath="$PROJECT_DIR$/programming-and-algorithms/java-programming/week12-generics/week12-generics.iml" />
+      <module fileurl="file://$PROJECT_DIR$/programming-and-algorithms/java-programming/week12-generics/3-practice/collections1/practice12.iml" filepath="$PROJECT_DIR$/programming-and-algorithms/java-programming/week12-generics/3-practice/collections1/practice12.iml" />
+      <module fileurl="file://$PROJECT_DIR$/programming-and-algorithms/java-programming/week12-generics/3-practice/collections2/practice13.iml" filepath="$PROJECT_DIR$/programming-and-algorithms/java-programming/week12-generics/3-practice/collections2/practice13.iml" />
+      <module fileurl="file://$PROJECT_DIR$/programming-and-algorithms/java-programming/week12-generics/4-assignment/collections1/assignment11.iml" filepath="$PROJECT_DIR$/programming-and-algorithms/java-programming/week12-generics/4-assignment/collections1/assignment11.iml" />
+      <module fileurl="file://$PROJECT_DIR$/programming-and-algorithms/java-programming/week12-generics/4-assignment/collections2/assignment12.iml" filepath="$PROJECT_DIR$/programming-and-algorithms/java-programming/week12-generics/4-assignment/collections2/assignment12.iml" />
     </modules>
   </component>
 </project>
