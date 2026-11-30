@@ -1,5 +1,7 @@
 # 컴퓨터 시스템 (computer-systems)
 
+[🏠 univ-archives](../README.md)
+
 컴퓨터 시스템 분야 과목의 정리본을 모은 폴더이다.
 
 | 과목 | 학기 | 내용 |
