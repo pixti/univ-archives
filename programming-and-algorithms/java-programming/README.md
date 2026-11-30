@@ -1,0 +1,57 @@
+# 자바프로그래밍 (GA1001)
+
+[🏠 프로그래밍과 알고리즘](../README.md)
+
+2026학년도 2학기 자바프로그래밍 정리본이다. 강의 자료와 수업 필기, 퀴즈 · 실습 · 과제 풀이를 합쳐 주차별로 정리하였다. 모든 코드는 JDK 25로 실행을 확인하였다.
+
+## 폴더 구성
+
+각 주차 폴더는 다음과 같이 나뉜다. 주차 폴더의 `README.md`가 그 주의 학습 가이드이다.
+
+| 폴더 | 내용 |
+|---|---|
+| `1-lecture/` | 강의 노트(`.md`)와 강의 예제 코드(`code/`) |
+| `2-quiz/` | 퀴즈 문제, 정답 코드, 해설 |
+| `3-practice/` | 실습 문제, 풀이 코드, 해설 |
+| `4-assignment/` | 과제 문제, 풀이 코드, 해설 (일부는 리팩터링 버전 포함) |
+
+## 표시
+
+| 표시 | 의미 |
+|---|---|
+| ⚠ **주의** | 자주 틀리는 부분, 헷갈리기 쉬운 부분 |
+| ★ | 시험 출제 예상, 꼭 기억할 내용 |
+| 💡 **참고** | 이해를 돕는 보충 설명, 수업 기준과 최신 JDK의 차이 |
+| ❌ / ✅ | 틀린 코드 / 고친 코드 |
+
+## 주차별 정리
+
+| 주차 | 주제 | 내용 |
+|---|---|---|
+| 1 | [자바 소개 · 개발 환경](week01-introduction/README.md) | 자바의 역사와 특성, 객체지향 프로그래밍, JDK 설치, 이클립스 한글 깨짐 해결 |
+| 2 | [자바 기초](week02-basics/README.md) | 프로그램 구성, 콘솔 입출력, 변수와 자료형, 리터럴과 기호 상수, 형변환, 연산자 |
+| 3 | [조건문](week03-conditionals/README.md) | if, if-else, 중첩 if, switch |
+| 4 | [반복문](week04-iteration/README.md) | while, do-while, for, break · continue, 이중 for, foreach |
+| 5 | [배열](week05-arrays/README.md) | 배열 선언 · 생성, 정렬과 탐색(`Arrays.sort`, `binarySearch`), 배열 복사(`clone`), 다차원 · Jagged 배열 |
+| 6 | [문자열](week06-strings/README.md) | String 생성 · 비교 · 검색 · 조작, `split` · `format`, StringBuilder, 정규식과 Pattern / Matcher |
+| 7 | [클래스](week07-classes/README.md) | 클래스와 객체, `this`, 정적 필드 · 메소드, 접근자와 유효 범위, 오버로딩, 인수 전달, 내부 클래스, 패키지 |
+| 9 | [DateTime · 열거형 · 생성자](week09-constructors/README.md) | Instant · LocalDateTime · ZonedDateTime, enum, 생성자 오버로딩과 `this()`, final · static 필드 초기화, 소멸자 |
+| 10 | [상속](week10-inheritance/README.md) | 접근 제어, 메소드 재정의, 생성자 호출 순서, 추상 클래스, 인터페이스, 바인딩, 익명 클래스, 형변환, Wrapper |
+| 11 | [예외 처리](week11-exceptions/README.md) | try-catch-finally, 다중 catch, checked / unchecked, 사용자 정의 예외, throw · throws, 상속 추가 실습 |
+
+8주차 정리는 따로 없다. 12주차(지네릭과 컬렉션)와 13주차(파일 입출력)는 강의 자료만 있고 아직 정리하지 않았다.
+
+## 코드 실행
+
+각 `.java` 파일은 독립된 프로그램이다. JDK 11 이상에서는 컴파일 없이 바로 실행할 수 있다.
+
+```text
+java week04-iteration/1-lecture/code/WhileSum.java
+```
+
+README의 코드 블록은 `tools/SyncCode.java`가 같은 폴더의 `.java` 파일에서 채운다. 코드를 고친 뒤에는 다음 명령으로 README를 다시 맞춘다.
+
+```text
+java -Dstdout.encoding=UTF-8 tools/SyncCode.java          # README 갱신
+java -Dstdout.encoding=UTF-8 tools/SyncCode.java --check  # 확인만
+```
