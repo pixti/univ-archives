@@ -1,6 +1,6 @@
 # 3-3. DNS (Domain Name System)
 
-[🏠 3~4주차 학습 가이드](README.md) · [◀ 3-2. 전자 메일](3-2-electronic-mail.md)
+[🏠 3~4주차 학습 가이드](README.md) · [◀ 3-2. 전자 메일](3-2-electronic-mail.md) · 다음 주차: [5주차 데이터 흐름 ▶](../week05-data-flow/README.md)
 
 ---
 

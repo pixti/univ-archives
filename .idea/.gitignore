@@ -6,3 +6,5 @@
 # Datasource local storage ignored files
 /dataSources/
 /dataSources.local.xml
+# 개인 플러그인 상태 (Claude Code 탭)
+/claudeCodeTabState.xml

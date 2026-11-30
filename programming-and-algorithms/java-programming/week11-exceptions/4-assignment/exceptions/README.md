@@ -88,8 +88,8 @@ IndexException: out of index error
 
 ```text
 IndexException: out of index error
-    at SafeArray.setAt(SafeArrayTest.java:80)
-    at SafeArrayTest.main(SafeArrayTest.java:58)
+    at SafeArray.setAt(SafeArrayTest.java:36)
+    at SafeArrayTest.main(SafeArrayTest.java:14)
 ```
 
 - 사용자 정의 예외 `IndexException extends Exception`은 Checked이므로 setAt에 `throws IndexException`이 필요하다.
@@ -210,8 +210,8 @@ myAccount 계좌가 생성 되었습니다.
 현재 잔액은 : 1020000
 1020001원 인출 시도 ...
 NegativeBalance: 잔액 부족
-    at BankAccount.withdraw(BankAccountTest.java:114)
-    at BankAccountTest.main(BankAccountTest.java:70)
+    at BankAccount.withdraw(BankAccountTest.java:57)
+    at BankAccountTest.main(BankAccountTest.java:13)
 ```
 
 - `NegativeBalance extends Exception`은 Checked이므로 withdraw에 `throws NegativeBalance`가 필요하다.
@@ -343,8 +343,8 @@ Stack_Underflow: Stack Underflow
 <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
 
 java.lang.Exception: Stack Underflow
-    at Stack.pop(StackTest.java:128)
-    at StackTest.main(StackTest.java:95)
+    at Stack.pop(StackTest.java:51)
+    at StackTest.main(StackTest.java:18)
 ```
 
 - top은 마지막으로 넣은 데이터의 인덱스이다. 비어 있을 때는 -1이다.
@@ -480,8 +480,8 @@ NotFound: 원소가 존재하지 않음
 [11] [22] [33] [44] [55] [66] [77] [88] [99] [111]
 찾을 값을 입력하세요 : 13
 NotFound: 원소가 존재하지 않음
-    at SearchArray.searchNum(SearchArrayTest.java:117)
-    at SearchArrayTest.main(SearchArrayTest.java:77)
+    at SearchArray.searchNum(SearchArrayTest.java:57)
+    at SearchArrayTest.main(SearchArrayTest.java:17)
 ```
 
 - 주어진 main에는 try/catch가 없다. 그래서 `searchNum()` 안에서 예외를 던지고(throw) 바로 잡아서(catch) 처리하였다(실습 Exception\_OddNumber.java의 방법 1과 같은 구조).
