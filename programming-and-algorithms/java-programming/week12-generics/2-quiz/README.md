@@ -20,7 +20,7 @@
 | 4. `Employee`타입의 LinkedList를 받아 월급을 `rate`만큼 올리는 메소드와 출력하는 메소드 | `q4()` |
 | 5. `String` 키와 `int` 값을 가지는 맵을 처음부터 끝까지 반복하며 출력하기 | `q5()` |
 
-한 파일 안에서 실행하려고 각 문제를 `q1()` ~ `q5()` 메소드로 나누고, 4번의 `Employee`는 `static` 중첩 클래스로 넣었다. 원래는 이클립스에서 `ArrayTest1`, `ArrayTest2`, `GenericMax`, `Test` 클래스로 작성했던 코드이다. 💡 표시가 있는 줄은 확인용으로 덧붙인 코드이다.
+한 파일 안에서 실행하려고 각 문제를 `q1()` \~ `q5()` 메소드로 나누고, 4번의 `Employee`는 `static` 중첩 클래스로 넣었다. 원래는 이클립스에서 `ArrayTest1`, `ArrayTest2`, `GenericMax`, `Test` 클래스로 작성했던 코드이다. 💡 표시가 있는 줄은 확인용으로 덧붙인 코드이다.
 
 **실행 결과**
 
@@ -189,7 +189,7 @@ public static <T> T max(T a, T b) {
 }
 ```
 
-- `>` 연산자는 `int`, `double` 같은 **기본 타입에만** 쓸 수 있다. `T`는 항상 **참조 타입(객체)**이다.
+- `>` 연산자는 `int`, `double` 같은 **기본 타입에만** 쓸 수 있다. `T`는 항상 **참조 타입**(객체)이다.
 - 아무 객체나 크기 비교가 되는 것도 아니다.
 
 그래서 `T`를 "비교할 수 있는 타입"으로 제한한다.
@@ -328,7 +328,7 @@ public static double getAverage(ArrayList<Double> list) {
 
 ② 와일드카드로 일반화(`getAverageOfNumbers()`): `List<? extends Number>`로 받으면 `ArrayList<Integer>`, `ArrayList<Double>`, `LinkedList<Long>`처럼 숫자를 담은 리스트라면 모두 받을 수 있다. 매개변수를 `ArrayList` 대신 인터페이스 `List`로 받으면 더 유연하다.
 
-> ⚠ **주의:** 매개변수를 `ArrayList<Number>`로 선언하면 `ArrayList<Double>`을 넘길 수 없다. `Double`이 `Number`의 하위 클래스이더라도 `ArrayList<Double>`은 `ArrayList<Number>`의 하위 타입이 아니기 때문이다. 지네릭은 이렇게 **불공변(invariant)**이다. 그래서 와일드카드 `?`가 필요하다. → 강의 노트 [12-1](../1-lecture/12-1-generic-classes-methods-wildcards.md#5--extends--상위-타입-제한)
+> ⚠ **주의:** 매개변수를 `ArrayList<Number>`로 선언하면 `ArrayList<Double>`을 넘길 수 없다. `Double`이 `Number`의 하위 클래스이더라도 `ArrayList<Double>`은 `ArrayList<Number>`의 하위 타입이 아니기 때문이다. 지네릭은 이렇게 **불공변**(invariant)이다. 그래서 와일드카드 `?`가 필요하다. → 강의 노트 [12-1](../1-lecture/12-1-generic-classes-methods-wildcards.md#5--extends--상위-타입-제한)
 
 <!-- code: GenericCollectionQuiz.java#q3,getAverage,getAverageOfNumbers -->
 ```java

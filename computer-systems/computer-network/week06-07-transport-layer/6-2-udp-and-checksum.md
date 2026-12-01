@@ -1,6 +1,6 @@
 # 6-2. UDP와 체크섬 (3.3)
 
-[🏠 6~7주차 학습 가이드](README.md) · [◀ 6-1. 전송 계층 서비스와 다중화](6-1-transport-services-and-multiplexing.md) · 다음: [6-3. 신뢰성 있는 데이터 전송의 원리 ▶](6-3-reliable-data-transfer.md)
+[🏠 6\~7주차 학습 가이드](README.md) · [◀ 6-1. 전송 계층 서비스와 다중화](6-1-transport-services-and-multiplexing.md) · 다음: [6-3. 신뢰성 있는 데이터 전송의 원리 ▶](6-3-reliable-data-transfer.md)
 
 ---
 

@@ -83,7 +83,7 @@ array[3] 접근 → ArrayIndexOutOfBoundsException: Index 3 out of bounds for le
 |---|---|
 | `double[] array;` | 선언: 배열을 "가리킬" 참조 변수만 생긴다. `double array[]`도 가능하나 권장하지 않는다. |
 | `array = new double[3];` | 생성: double 3칸이 만들어지고 기본값 0.0으로 채워진다. |
-| `array[0] = 1.0;` | 첨자(인덱스)를 붙여 접근한다. 인덱스는 0 ~ length-1이다. |
+| `array[0] = 1.0;` | 첨자(인덱스)를 붙여 접근한다. 인덱스는 0 \~ length-1이다. |
 | `new double[] {1.0, 2.0, 3.0}` / `{1.0, 2.0, 3.0}` | 선언과 동시에 초기화한다. 크기는 값의 개수로 자동 결정된다. |
 
 - `new double[3] {1.0, 2.0, 3.0}`처럼 크기를 쓰면 컴파일 오류이다.
@@ -261,7 +261,7 @@ public class ReadIntoArray {
 
 `5-1 배열1` · 📄 [`ScoreStatistics.java`](ScoreStatistics.java)
 
-0 ~ 100 사이의 점수를 배열에 모두 저장한 뒤, 반복문으로 평균 · 최대값 · 최소값을 구한다.
+0 \~ 100 사이의 점수를 배열에 모두 저장한 뒤, 반복문으로 평균 · 최대값 · 최소값을 구한다.
 
 <!-- code: ScoreStatistics.java -->
 ```java
@@ -527,7 +527,7 @@ public class ScoreSort {
 - sum은 선언만 되고 쓰이지 않는다. 앞 실습 코드를 고쳐 쓰다 남은 것으로, 그대로 두었다.
 
 > ⚠ **주의: `Arrays.sort(array, 0, cnt-1)`**
-> toIndex(끝)는 포함하지 않는다(exclusive). cnt-1이면 `array[0]` ~ `array[cnt-2]`만 정렬되고 마지막 값은 정렬에서 빠진다. 입력 50 40 30 70은 마지막 70이 우연히 가장 커서 맞게 나오지만, 50 40 70 30을 넣으면 "40 50 70 30"이 나온다.
+> toIndex(끝)는 포함하지 않는다(exclusive). cnt-1이면 `array[0]` \~ `array[cnt-2]`만 정렬되고 마지막 값은 정렬에서 빠진다. 입력 50 40 30 70은 마지막 70이 우연히 가장 커서 맞게 나오지만, 50 40 70 30을 넣으면 "40 50 70 30"이 나온다.
 
 ## 배열 탐색 : java.util.Arrays 의 정적 메소드 binarySearch
 
@@ -927,7 +927,7 @@ public class MultiDimensionTest {
 
 `5-3 배열3` · 📄 [`MatrixAdd.java`](MatrixAdd.java)
 
-3 × 3 행렬 두 개를 0 ~ 99 난수로 채우고 더한다.
+3 × 3 행렬 두 개를 0 \~ 99 난수로 채우고 더한다.
 
 <!-- code: MatrixAdd.java -->
 ```java
@@ -1002,7 +1002,7 @@ public class MatrixAdd {
 ```
 
 - 행렬 덧셈은 같은 위치끼리 더한다: `m3[i][j] = m1[i][j] + m2[i][j]` (예: 31 + 18 = 49).
-- `rnd.nextInt(100)`은 0 이상 100 미만(0 ~ 99)이다.
+- `rnd.nextInt(100)`은 0 이상 100 미만(0 \~ 99)이다.
 - 초기화 · 덧셈 · 출력 모두 "바깥 for = 행, 안쪽 for = 열"의 이중 for이다.
 - 같은 "행렬 출력" 코드가 세 번 반복된다. 메소드로 빼면 `printMatrix(m1);`처럼 한 줄로 줄일 수 있다. 과제 배열(2) 3 · 4번의 리팩터링 코드가 그렇게 하였다.
 - 행렬 곱셈은 같은 위치끼리 곱하는 것이 아니다([4-assignment/arrays2/MatrixMultiply.java](../../4-assignment/arrays2/MatrixMultiply.java)).

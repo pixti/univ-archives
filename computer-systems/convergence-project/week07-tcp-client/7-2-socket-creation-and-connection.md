@@ -40,7 +40,7 @@ flowchart TB
 
 | `InetSocketAddress` 생성자 | 설명 |
 |---|---|
-| `InetSocketAddress(int port)` | **와일드카드 IP 주소**와 지정한 포트 번호. 포트는 0 ~ 65535이고, **0이면 운영체제가 임의의 포트**를 고른다. |
+| `InetSocketAddress(int port)` | **와일드카드 IP 주소**와 지정한 포트 번호. 포트는 0 \~ 65535이고, **0이면 운영체제가 임의의 포트**를 고른다. |
 | `InetSocketAddress(InetAddress addr, int port)` | 지정한 IP 주소(`addr`)와 포트 번호 |
 | `InetSocketAddress(String hostname, int port)` | 지정한 호스트 이름과 포트 번호. `hostname`은 DNS로 IP 주소를 얻는다. |
 

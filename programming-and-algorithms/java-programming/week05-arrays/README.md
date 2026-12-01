@@ -55,7 +55,7 @@
 
 | 파일 | 내용 |
 |---|---|
-| [ArrayQuiz.java](2-quiz/README.md#배열) | 배열 1~8번: 선언·초기화 오류 수정, 범위를 벗어난 인덱스, `clone()` vs 대입(⚠ 4·5번 자주 틀리는 부분), 2차원 배열·Jagged 배열 생성, 행마다 원소 개수 |
+| [ArrayQuiz.java](2-quiz/README.md#배열) | 배열 1\~8번: 선언·초기화 오류 수정, 범위를 벗어난 인덱스, `clone()` vs 대입(⚠ 4·5번 자주 틀리는 부분), 2차원 배열·Jagged 배열 생성, 행마다 원소 개수 |
 
 ## 3️⃣ 실습 (`3-practice/`)
 
@@ -92,11 +92,11 @@
 | [arrays1/DaysInMonth.java](4-assignment/arrays1/README.md#배열1---2번-문제) · [Refactored](4-assignment/arrays1/README.md#배열1---2번-문제-리팩터링-버전) | 2. 입력한 달의 날짜 수 (배열을 표로 쓰기, ⚠ 범위 검사) |
 | [arrays1/DecimalToBinary.java](4-assignment/arrays1/README.md#배열1---3번-문제) · [Refactored](4-assignment/arrays1/README.md#배열1---3번-문제-리팩터링-버전) | 3. 10진수 → 2진수 (역순 저장과 index, ⚠ 0·음수 입력) |
 | [arrays1/MeanStdDev.java](4-assignment/arrays1/README.md#4-실수-30개-이하의-평균과-표준편차) | 4. 실수 30개 이하의 평균과 표준편차 (배열이 필요한 이유) |
-| [arrays1/RandomFrequency.java](4-assignment/arrays1/README.md#배열1---5번-문제) · [Refactored](4-assignment/arrays1/README.md#배열1---5번-문제-리팩터링-버전) | 5. 0 ~ 19 난수 1000개 중 가장 많이 나온 수 (count 배열, ⚠ 숫자 대신 횟수 출력) |
+| [arrays1/RandomFrequency.java](4-assignment/arrays1/README.md#배열1---5번-문제) · [Refactored](4-assignment/arrays1/README.md#배열1---5번-문제-리팩터링-버전) | 5. 0 \~ 19 난수 1000개 중 가장 많이 나온 수 (count 배열, ⚠ 숫자 대신 횟수 출력) |
 | [arrays2/InventoryArray1D.java](4-assignment/arrays2/README.md#5-재고-관리-1차원-과제-배열2-1번의-출발점이라-과제-폴더에-있음) · [Refactored](4-assignment/arrays2/README.md#배열2---1번-문제-실습-5번-1차원-버전의-리팩터링-버전) · [2D 참고 답안](4-assignment/arrays2/README.md#배열2---1번-문제---참고-답안-직접-작성하지-않은-부분) | 1. 재고 관리를 2차원 배열로 확장 (직접 작성한 것은 1차원 버전, 2차원은 참고 답안) |
 | [arrays2/RowColumnSum.java](4-assignment/arrays2/README.md#배열2---2번-문제) · [Refactored](4-assignment/arrays2/README.md#배열2---2번-문제-리팩터링-버전) | 2. 2차원 배열의 행 합계 · 열 합계 |
 | [arrays2/Transpose.java](4-assignment/arrays2/README.md#배열2---3번-문제) · [Refactored](4-assignment/arrays2/README.md#배열2---3번-문제-리팩터링-버전) | 3. 전치 행렬 (`transpose[col][row] = arr[row][col]`, ⚠ 입력 대신 코드에 직접 작성) |
-| [arrays2/MatrixMultiply.java](4-assignment/arrays2/README.md#배열2---4번-문제) · [Refactored](4-assignment/arrays2/README.md#배열2---4번-문제-리팩터링-버전) | 4. 임의 크기 행렬의 곱셈 (0 ~ 99 난수, 곱할 수 없는 크기 검사) |
+| [arrays2/MatrixMultiply.java](4-assignment/arrays2/README.md#배열2---4번-문제) · [Refactored](4-assignment/arrays2/README.md#배열2---4번-문제-리팩터링-버전) | 4. 임의 크기 행렬의 곱셈 (0 \~ 99 난수, 곱할 수 없는 크기 검사) |
 
 ## 📁 구조
 

@@ -15,16 +15,28 @@
 
 | 차시 | 노트 | 주요 내용 |
 |---|---|---|
-| 1-1 (블로그 1강) | [DB 프로그래밍 기초](1-1-db-programming-basics.md) | DBMS, MySQL 역사 · 장점 · 설치(Server · Connector/J, root 비밀번호), Workbench로 `mydb` · `board` 테이블 만들기(⚠ AI 누락, `hit` 자료형), IntelliJ · Java 17, 빌드 도구 Gradle과 의존성 관리, JDBC API · DriverManager · 드라이버 구조, 접속 URL, 연동 테스트와 자주 나는 오류 |
+| 1-1 | [DB 프로그래밍 기초](1-1-db-programming-basics.md) | DBMS, MySQL 역사 · 장점 · 설치(Server · Connector/J, root 비밀번호), Workbench로 `mydb` · `board` 테이블 만들기(⚠ AI 누락, `hit` 자료형), IntelliJ · Java 17, 빌드 도구 Gradle과 의존성 관리, JDBC API · DriverManager · 드라이버 구조, 접속 URL, 연동 테스트와 자주 나는 오류 |
 
 ## 핵심 정리
 
-- DBMS는 데이터베이스의 데이터를 쉽게 조작하게 해 주는 소프트웨어이다. 수업은 **MySQL**(오픈 소스, 2009년부터 오라클 소유)을 쓴다.
-- MySQL 설치의 핵심은 **Server**와 **Connector/J**(자바용 JDBC 드라이버)이다. 기본 포트는 **3306**이다.
-- **Gradle** 같은 빌드 도구는 의존성(라이브러리)과 버전을 관리해 준다. `build.gradle`에 `implementation("com.mysql:mysql-connector-j:8.4.0")`를 넣고 Gradle을 새로고침하면 드라이버를 받는다.
-- ★ **JDBC**는 자바 표준 DB 접속 API이다. 프로그래머는 DB 종류와 관계없이 같은 인터페이스(`Connection` · `Statement` · `ResultSet`)를 쓰고, 실제 동작은 DB 제조사가 만든 **드라이버**가 한다. `DriverManager`가 접속 URL(`jdbc:mysql://localhost/mydb`)을 보고 드라이버를 고른다.
-- JDBC 프로그램의 흐름은 드라이버 로드 → 연결 → Statement 생성 → SQL 실행 → 결과 수신 → 닫기(역순)이다(자세히는 2주차).
-- 비밀번호는 코드에 적은 채로 저장소에 올리지 않는다.
+- **DBMS와 MySQL**
+  - DBMS는 데이터베이스의 데이터를 쉽게 조작하게 해 주는 소프트웨어이다.
+  - 수업은 **MySQL**(오픈 소스, 2009년부터 오라클 소유)을 쓴다.
+- **MySQL 설치**
+  - 설치의 핵심은 **Server**와 **Connector/J**(자바용 JDBC 드라이버)이다.
+  - 기본 포트는 **3306**이다.
+- **빌드 도구 Gradle**
+  - **Gradle** 같은 빌드 도구는 의존성(라이브러리)과 버전을 관리해 준다.
+  - `build.gradle`에 `implementation("com.mysql:mysql-connector-j:8.4.0")`를 넣고 Gradle을 새로고침하면 드라이버를 받는다.
+- ★ **JDBC**
+  - **JDBC**는 자바 표준 DB 접속 API이다.
+  - 프로그래머는 DB 종류와 관계없이 같은 인터페이스(`Connection` · `Statement` · `ResultSet`)를 쓴다.
+  - 실제 동작은 DB 제조사가 만든 **드라이버**가 한다.
+  - `DriverManager`가 접속 URL(`jdbc:mysql://localhost/mydb`)을 보고 드라이버를 고른다.
+- **JDBC 프로그램 흐름**
+  - 드라이버 로드 → 연결 → Statement 생성 → SQL 실행 → 결과 수신 → 닫기(역순)이다(자세히는 2주차).
+- **비밀번호 관리**
+  - 비밀번호는 코드에 적은 채로 저장소에 올리지 않는다.
 
 ## 예제 코드 ([`code/`](code/README.md))
 

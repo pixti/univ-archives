@@ -70,10 +70,10 @@
 | [collections1/RandomListTest.java](3-practice/collections1/README.md#1-랜덤-리스트-randomlistt) | 1. 랜덤 리스트 `RandomList<T>` (지네릭 클래스, 배열로 직접 구현) |
 | [collections1/ArrayQueueTest.java](3-practice/collections1/README.md#2-배열로-만드는-지네릭-큐-queuet-원형-큐) | 2. 배열로 만드는 지네릭 큐 `Queue<T>` (원형 큐, ⚠ `java.util.Queue`와 이름 충돌) |
 | [collections1/CompareArraysTest.java](3-practice/collections1/README.md#3-두-배열을-비교하는-지네릭-메소드-compare_arrays) | 3. 두 배열을 비교하는 지네릭 메소드 `compare_Arrays` (⚠ `==`가 아니라 `equals()`) |
-| [collections1/HashSetPractice.java](3-practice/collections1/README.md#4-hashset-실습-a--e) | 4. HashSet 실습 (a) ~ (e) (⚠ HashSet의 출력 순서는 우연) |
-| [collections1/ArrayListPractice.java](3-practice/collections1/README.md#5-arraylist-실습-a--g) | 5. ArrayList 실습 (a) ~ (g): `add(i, e)` · 검색 · `shuffle` · `swap` · 정렬(`Comparable` vs `Comparator`) |
-| [collections2/LinkedListPractice.java](3-practice/collections2/README.md#1-linkedlist-실습-a--d) | 1. LinkedList 실습 (a) ~ (d): `listIterator(1)` · `addFirst` / `addLast` / `add(i, e)` · `peekFirst` |
-| [collections2/PriorityQueuePractice.java](3-practice/collections2/README.md#2-priorityqueue-실습-a--d) | 2. PriorityQueue 실습 (a) ~ (d): 최소 힙과 출력 순서 · `addAll` · `clear` · `contains` |
+| [collections1/HashSetPractice.java](3-practice/collections1/README.md#4-hashset-실습-a--e) | 4. HashSet 실습 (a) \~ (e) (⚠ HashSet의 출력 순서는 우연) |
+| [collections1/ArrayListPractice.java](3-practice/collections1/README.md#5-arraylist-실습-a--g) | 5. ArrayList 실습 (a) \~ (g): `add(i, e)` · 검색 · `shuffle` · `swap` · 정렬(`Comparable` vs `Comparator`) |
+| [collections2/LinkedListPractice.java](3-practice/collections2/README.md#1-linkedlist-실습-a--d) | 1. LinkedList 실습 (a) \~ (d): `listIterator(1)` · `addFirst` / `addLast` / `add(i, e)` · `peekFirst` |
+| [collections2/PriorityQueuePractice.java](3-practice/collections2/README.md#2-priorityqueue-실습-a--d) | 2. PriorityQueue 실습 (a) \~ (d): 최소 힙과 출력 순서 · `addAll` · `clear` · `contains` |
 | [collections2/EventQueueTest.java](3-practice/collections2/README.md#3-시작-시간-순서대로-이벤트-처리-priorityqueue-e) | 3. 시작 시간 순서대로 이벤트 처리: Comparable / Comparator / 익명 클래스 / `Comparator.comparing` |
 
 ## 4️⃣ 과제 (`4-assignment/`)
@@ -82,9 +82,9 @@
 |---|---|
 | [collections1/PairTest.java](4-assignment/collections1/README.md#1-두-개의-수를-저장하는-pairt-u) | 1. 두 개의 수를 저장하는 `Pair<T, U>` (타입 매개변수 2개) |
 | [collections1/SetTest.java](4-assignment/collections1/README.md#2-집합을-구현하는-지네릭-클래스-sett) | 2. 집합을 구현하는 지네릭 클래스 `Set<T>` (⚠ `equals()`, `java.util.Set`과 이름 충돌) |
-| [collections1/HashSetAssignment.java](4-assignment/collections1/README.md#3-hashset-과제-a--e) | 3. HashSet 과제 (a) ~ (e): `clone()` · `toArray()` · `contains()` · `retainAll()` · `clear()` |
-| [collections1/ArrayListAssignment.java](4-assignment/collections1/README.md#4-arraylist-과제-a--f) | 4. ArrayList 과제 (a) ~ (f): `get` · `set`(⚠ `add(i, x)`와 차이) · `remove`(⚠ `Integer` 리스트) · `sort` · `subList`(⚠ 원본의 창) · `addAll` |
-| [collections2/LinkedListAssignment.java](4-assignment/collections2/README.md#1-linkedlist-과제-a--e) | 1. LinkedList 과제 (a) ~ (e): `descendingIterator` · `getFirst` / `getLast` · `contains` · ArrayList로 변환 · `isEmpty` / `clear` |
+| [collections1/HashSetAssignment.java](4-assignment/collections1/README.md#3-hashset-과제-a--e) | 3. HashSet 과제 (a) \~ (e): `clone()` · `toArray()` · `contains()` · `retainAll()` · `clear()` |
+| [collections1/ArrayListAssignment.java](4-assignment/collections1/README.md#4-arraylist-과제-a--f) | 4. ArrayList 과제 (a) \~ (f): `get` · `set`(⚠ `add(i, x)`와 차이) · `remove`(⚠ `Integer` 리스트) · `sort` · `subList`(⚠ 원본의 창) · `addAll` |
+| [collections2/LinkedListAssignment.java](4-assignment/collections2/README.md#1-linkedlist-과제-a--e) | 1. LinkedList 과제 (a) \~ (e): `descendingIterator` · `getFirst` / `getLast` · `contains` · ArrayList로 변환 · `isEmpty` / `clear` |
 | [collections2/ScoreTest.java](4-assignment/collections2/README.md#2-장기-자랑-심사-점수-집계-scoretest) | 2. 장기 자랑 심사 점수 집계: `ArrayList<Double>`, 최저 · 최고 점수 제외 |
 | [collections2/Dictionary.java](4-assignment/collections2/README.md#3-영어-사전-dictionary) | 3. 영어 사전: `HashMap<String, String>` 메뉴 (⚠ `nextInt()`와 `nextLine()`) |
 | [collections2/StudentManager.java](4-assignment/collections2/README.md#4-학생-정보-관리-studentmanager) | 4. 학생 정보 관리: `LinkedList<Student>` (⚠ 삭제는 Iterator의 `remove()`) |
@@ -134,4 +134,4 @@ java -Dstdout.encoding=UTF-8 -Dstdin.encoding=UTF-8 4-assignment/collections2/Di
 
 > 💡 **실행할 때마다 결과가 달라지는 파일**
 > - `1-lecture/code/PriorityQueueTest.java`, `3-practice/collections1/RandomListTest.java`, `3-practice/collections1/ArrayListPractice.java`(`shuffle`), `4-assignment/collections2/Lotto.java`는 난수를 쓴다.
-> - `1-lecture/code/HashSetCatTest.java`의 (1) ~ (3)은 `Object`의 `hashCode()`를 쓰므로 출력 순서가 실행 환경에 따라 달라질 수 있다.
+> - `1-lecture/code/HashSetCatTest.java`의 (1) \~ (3)은 `Object`의 `hashCode()`를 쓰므로 출력 순서가 실행 환경에 따라 달라질 수 있다.

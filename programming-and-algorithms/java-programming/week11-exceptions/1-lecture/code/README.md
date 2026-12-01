@@ -87,7 +87,7 @@ public class DivideExample {
 
 `11-1 예외처리1` · 📄 [`FinallyTest.java`](FinallyTest.java)
 
-강의 코드의 클래스 이름은 세 경우 모두 FinallyTest이다. 한 파일에 넣으려고 각 경우를 case1 ~ case3 메소드로 나누었다.
+강의 코드의 클래스 이름은 세 경우 모두 FinallyTest이다. 한 파일에 넣으려고 각 경우를 case1 \~ case3 메소드로 나누었다.
 
 <!-- code: FinallyTest.java -->
 ```java
@@ -417,7 +417,7 @@ The specified file is not present at the given path
 
 `11-2 예외처리2` · 📄 [`UncheckedExceptionTest.java`](UncheckedExceptionTest.java)
 
-강의 코드의 public class 이름은 모두 Example이다. 한 파일에 넣으려고 case1 ~ case4 메소드로 나누었다.
+강의 코드의 public class 이름은 모두 Example이다. 한 파일에 넣으려고 case1 \~ case4 메소드로 나누었다.
 
 <!-- code: UncheckedExceptionTest.java -->
 ```java

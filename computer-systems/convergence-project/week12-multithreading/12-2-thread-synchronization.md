@@ -262,7 +262,7 @@ synchronized (obj) {
 | 동기화 블록만 | `log1() { synchronized(this) }`, `log2() { synchronized(this) }` | `this` 1개 | 한 순간에 한 메소드만 실행 (동기화 맞춤) |
 | 객체 2개 | `synchronized log1()`, `log2() { synchronized(key1) }` | `this`, `key1` 2개 | **log1()과 log2()는 동시에 실행 가능** |
 | 객체 2개 | `log1() { synchronized(key1) }`, `log2() { synchronized(key2) }` | `key1`, `key2` 2개 | **log1()과 log2()는 동시에 실행 가능** |
-| 메소드 4개, 객체 1개 | `synchronized log1()` ~ `log4()` | `this` 1개 | 넷 중 한 순간에 하나만 실행 |
+| 메소드 4개, 객체 1개 | `synchronized log1()` \~ `log4()` | `this` 1개 | 넷 중 한 순간에 하나만 실행 |
 | 메소드 4개, 객체 2개 | log1 · log2는 `key1`, log3 · log4는 `key2` | `key1`, `key2` 2개 | log1 · log2 중 하나, log3 · log4 중 하나가 **동시에** 실행 가능 |
 
 ```java
@@ -311,7 +311,7 @@ flowchart LR
 | | 객체 1개 공유 | 객체 2개 |
 |---|---|---|
 | 한 쓰레드가 동기화 메소드 실행 중일 때 | 다른 쓰레드는 **블록됨** | 다른 쓰레드도 **실행 가능** |
-| 결과 (`add(0)` ~ `add(9)`를 쓰레드마다 10번) | 공유 count가 0 → **90**까지 | 각자 0 → **45**까지 |
+| 결과 (`add(0)` \~ `add(9)`를 쓰레드마다 10번) | 공유 count가 0 → **90**까지 | 각자 0 → **45**까지 |
 
 📝 counter 객체 하나를 두 쓰레드가 같이 쓰면, 즉 자원을 공유하면 동기화 문제가 생길 가능성이 있다(그래서 synchronized가 필요). counterA와 counterB 두 객체를 쓰면 문제가 생기지 않는다.
 

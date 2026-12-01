@@ -1,6 +1,6 @@
 # 2-4. 네트워크 분류와 프로토콜
 
-[🏠 2주차 학습 가이드](README.md) · [◀ 2-3. TCP/IP 모델과 계층별 장치](2-3-tcp-ip-model-and-devices.md) · 다음 주차: [3~4주차 응용 계층 (Chapter 2) ▶](../week03-04-application-layer/README.md)
+[🏠 2주차 학습 가이드](README.md) · [◀ 2-3. TCP/IP 모델과 계층별 장치](2-3-tcp-ip-model-and-devices.md) · 다음 주차: [3\~4주차 응용 계층 (Chapter 2) ▶](../week03-04-application-layer/README.md)
 
 ---
 
@@ -8,16 +8,16 @@
 
 | 구분 | 명칭 | 영역 | 망 크기 | 망 구성 복잡도 |
 |---|---|---|---|---|
-| **LAN** | Local Area Network(근거리 네트워크) | ~1km | 작음 | 단순 |
-| **MAN** | Metropolitan Area Network(도시권 네트워크) | 1~100km | 보통 | 보통 |
-| **WAN** | Wide Area Network(원거리·광역 네트워크) | 100km~ | 큼 | 복잡 |
+| **LAN** | Local Area Network(근거리 네트워크) | \~1km | 작음 | 단순 |
+| **MAN** | Metropolitan Area Network(도시권 네트워크) | 1\~100km | 보통 | 보통 |
+| **WAN** | Wide Area Network(원거리·광역 네트워크) | 100km\~ | 큼 | 복잡 |
 
 ### LAN (Local Area Network)
 
 - 한정된 좁은 지역에 구성한 네트워크이다. 예: PC방, 사무실, 연구소, 학교
 - 일반적으로 사용자의 장치를 포함한다. 예: 컴퓨터, 서버, 스마트폰, 노트북
 - 예: 금오공대 네트워크, 서울대 네트워크, 경북대 네트워크
-- 라우터 하나의 인터페이스(잭)에 물려 있는 장치들의 집합이며, 많아야 수십~수백 대 규모이다.
+- 라우터 하나의 인터페이스(잭)에 물려 있는 장치들의 집합이며, 많아야 수십\~수백 대 규모이다.
 
 ### MAN (Metropolitan Area Network)
 
@@ -50,8 +50,8 @@ flowchart LR
 - 요즘은 MAN과 WAN의 경계가 애매해져 MAN이라는 말은 거의 사용하지 않고 WAN이라고 한다.
 
 > 💡 **참고:** LAN보다 더 좁은 범위의 네트워크도 있다.
-> - **PAN**(Personal Area Network): 블루투스처럼 수 m~10m 안팎에서 개인 기기를 연결한다.
-> - **BAN**(Body Area Network): 스마트워치나 의료 센서처럼 몸에 착용한 기기들이 2~3m 이내에서 연결된다.
+> - **PAN**(Personal Area Network): 블루투스처럼 수 m\~10m 안팎에서 개인 기기를 연결한다.
+> - **BAN**(Body Area Network): 스마트워치나 의료 센서처럼 몸에 착용한 기기들이 2\~3m 이내에서 연결된다.
 
 ### 인터넷 (INTERNET)
 
