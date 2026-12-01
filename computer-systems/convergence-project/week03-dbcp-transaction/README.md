@@ -33,7 +33,7 @@
 - **DB 접속 정보 관리**
   - DB 접속 정보는 `src/main/resources/config/db.properties`에 두고 **클래스패스**(`getClassLoader().getResourceAsStream()`)로 읽는다.
   - `FileInputStream`은 jar로 배포하면 경로가 없어 실패한다.
-  - `db.properties`는 저장소에 올리지 않는다.
+  - `db.properties`에는 비밀번호가 있으므로 GitHub 등에 공유하지 않는다.
 - **풀 생성과 주입**
   - `PooledDataSource`의 **static 블록**은 클래스가 처음 사용될 때 한 번 실행되어 풀을 하나만 만든다.
   - DAO는 `DataSource`를 생성자로 받는다.

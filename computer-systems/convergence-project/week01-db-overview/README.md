@@ -15,7 +15,7 @@
 
 | 차시 | 노트 | 주요 내용 |
 |---|---|---|
-| 1-1 | [DB 프로그래밍 기초](1-1-db-programming-basics.md) | DBMS, MySQL 역사 · 장점 · 설치(Server · Connector/J, root 비밀번호), Workbench로 `mydb` · `board` 테이블 만들기(⚠ AI 누락, `hit` 자료형), IntelliJ · Java 17, 빌드 도구 Gradle과 의존성 관리, JDBC API · DriverManager · 드라이버 구조, 접속 URL, 연동 테스트와 자주 나는 오류 |
+| 1-1 | [DB 프로그래밍 기초](1-1-db-programming-basics.md) | DBMS의 위치(그림), MySQL 역사 · 장점 · 설치 화면별 설정(Server · Connector/J, 포트 3306, root 비밀번호, 서비스 MySQL80), Workbench로 `mydb` · `board` 테이블 만들기(열 옵션 PK · NN · AI 등, ⚠ AI 누락, `hit` 자료형), IntelliJ · Java 17, Gradle 프로젝트 생성과 구조, 빌드 도구 Gradle과 의존성 관리, JDBC API · DriverManager · 드라이버 구조, 접속 URL, 연동 테스트 실행 결과와 자주 나는 오류 |
 
 ## 핵심 정리
 

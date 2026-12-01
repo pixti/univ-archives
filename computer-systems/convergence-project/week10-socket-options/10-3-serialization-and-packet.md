@@ -34,6 +34,8 @@ flowchart LR
     bytes2 -->|"역직렬화"| o2
 ```
 
+- 강의 자료 그림: 객체 → **직렬화** → 바이트 열 → `write()` → 저장/통신(**파일** 또는 **소켓**), 반대로 파일 · 소켓 → `read()` → 바이트 열 → **역직렬화** → 객체.
+
 ```java
 class Person {
     private String name;
@@ -41,6 +43,15 @@ class Person {
     private int age;
 }
 ```
+
+```text
+병렬 구조 (객체)                    직렬 구조 (바이트 열)
+  이름  [홍길동]
+  주소  [경상북도 구미시 양호동]  ── 직렬화 ──▶  [홍길동][경상북도 구미시 양호동][25]
+  나이  [25]
+```
+
+- 강의 자료는 패킷 직렬화(3절)를 설명할 때도 같은 그림을 쓴다.
 
 직렬화 방법은 두 가지를 배운다.
 
@@ -147,6 +158,14 @@ sequenceDiagram
 
 프로토콜(메시지 클래스) 정의:
 
+```text
+  4바이트     4바이트      N바이트      N바이트
+   (int)       (int)      (String)     (String)
+┌─────────┬──────────┬────────────┬────────────┐
+│  Type   │   Code   │ Value (id) │ Value (pwd)│
+└─────────┴──────────┴────────────┴────────────┘
+```
+
 ```java
 public class LoginMessage implements Serializable {
     static final long serialVersionUID = 1L;
@@ -160,6 +179,7 @@ public class LoginMessage implements Serializable {
 
 - 서버: `LoginMessage.java` + `LoginServer_TCP.java`, 클라이언트: `LoginMessage.java` + `LoginClient_TCP.java`. 양쪽에 **같은 `LoginMessage` 클래스**가 있어야 한다.
 - 예제용 계정은 ID `software`, PWD `1234`이다.
+- 강의 자료 실행 결과: 클라이언트를 세 번 실행해 ① ID `soft` / PWD `12` → 서버 `Wrong ID`, 클라이언트 `Login Failure: Wrong ID` ② `software` / `12` → `Wrong Password` ③ `software` / `1234` → `Login Success`가 나온다. 서버는 접속마다 `Client connected.`, `Login Message Received`, `ID: ..., PWD: ...`를 찍는다.
 - → 코드 [`LoginMessage` / `LoginServer_TCP` / `LoginClient_TCP`](code/README.md#자바-직렬화를-이용한-로그인-프로그램)
 
 ---
@@ -267,7 +287,19 @@ public static byte bitsToByte(byte type, byte code) {
 }
 ```
 
-예: Type = 3(`0011`), Code = 2(`0010`)
+강의 자료 그림의 예: Type = 5(`0101`), Code = 2(`0010`)
+
+```text
+0x0F    0000 1111            0x0F    0000 1111
+Type  & 0000 0101            Code  & 0000 0010
+&결과   0000 0101            &결과   0000 0010
+<<4결과 0101 0000            <<0결과 0000 0010
+                 OR(|) 결과  0101 0010  (= 0x52)
+```
+
+`0x0f &`는 하위 4비트만 남겨, 혹시 4비트를 넘는 값이 들어와도 옆 필드를 침범하지 않게 한다.
+
+또 다른 예: Type = 3(`0011`), Code = 2(`0010`)
 
 ```text
 0x0f & type  = 0000 0011   →  << 4  →  0011 0000
@@ -323,6 +355,14 @@ public static int bytesToInt(byte[] data) {
 | 클라이언트 | `LoginPacketClient_TCP.java` | 클라이언트 프로그램 |
 
 순서 번호는 서버 요청 1 → 클라이언트 응답 2 → 서버 결과 3으로 늘어난다.
+
+강의 자료 실행 결과(받은 패킷의 필드를 찍은 것):
+
+| 받는 쪽 | 패킷 | Type | Code | Seq | ID Len | PWD Len | Body Len | ID / PWD | 이어서 찍는 줄 |
+|---|---|---|---|---|---|---|---|---|---|
+| 클라이언트 | 로그인 정보 요청 | 1 | 0 | 1 | 0 | 0 | 0 | (없음) | `Login Request Received` → ID · Password 입력 |
+| 서버 | 로그인 정보 응답 | 2 | 0 | 2 | 8 | 4 | 12 | `software` / `1234` | `Login Response Received`, `Login Success` |
+| 클라이언트 | 로그인 결과 | 3 | 1 | 3 | 0 | 0 | 0 | (없음) | `Login Result Received`, `>> Login success` |
 
 → 코드 [`Packet` / `Message` / `LoginPacketServer_TCP` / `LoginPacketClient_TCP`](code/README.md#패킷-직렬화를-이용한-로그인-프로그램)
 

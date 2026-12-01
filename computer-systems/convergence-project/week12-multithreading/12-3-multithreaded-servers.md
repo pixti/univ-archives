@@ -60,6 +60,36 @@ public void run() {
 
 - 메인 쓰레드가 `readLine()`에서 블로킹되지 않으므로, **한 클라이언트가 입력을 안 하고 있어도 다른 클라이언트가 접속하고 서비스받을 수 있다.** 10-1강의 반복(iterative) 서버는 앞 클라이언트가 끝나야 다음 클라이언트를 받았다.
 - 실제 실행: 클라이언트 2개를 거의 동시에 붙이고, 1번이 접속해 있는 동안 2번이 메시지를 보내고 먼저 끝냈다. 서버 로그에 `Client #1`과 `Client #2`가 섞여 찍힌다. → [code/README 실행 결과](code/README.md#echoserver_multithread--echoclient_tcp-멀티-쓰레드-에코-서버)
+- 슬라이드의 실행 결과도 같다. 클라이언트 1(`Hello`, `This ia James`, `quit`)과 클라이언트 2(`Hi`, `I am Sun`, `Good bye`, `quit`)의 메시지가 서버 로그에 섞여 찍히고, 나중에 접속한 2번이 먼저 끝난다.
+
+```text
+서버
+Waiting for connection...
+Connection received from 127.0.0.1 : 52944
+Client #1: Hello
+Connection received from 127.0.0.1 : 52946
+Client #2: Hi
+Client #1: This ia James
+Client #2: I am Sun
+Client #2: Good bye
+Client #2: quit
+Client #2: Socket closing
+Client #1: quit
+Client #1: Socket closing
+```
+
+```text
+클라이언트 1                      클라이언트 2
+Connection successful             Connection successful
+Input Message: Hello              Input Message: Hi
+RX Message: Hello                 RX Message: Hi
+Input Message: This ia James      Input Message: I am Sun
+RX Message: This ia James         RX Message: I am Sun
+Input Message: quit               Input Message: Good bye
+                                  RX Message: Good bye
+                                  Input Message: quit
+```
+
 - 클라이언트(`EchoClient_TCP`)는 지금까지의 TCP 에코 클라이언트와 같다. 서버만 바꾸면 여러 클라이언트를 동시에 받을 수 있다.
 
 💡 **참고:** 서버 쪽에서 `accept()`가 돌려주는 통신 소켓은 연결마다 하나씩 생긴다. 서버 포트(5000)는 같아도 TCP는 (출발지 IP, 출발지 포트, 목적지 IP, 목적지 포트) 4개 값으로 연결을 구분하므로, 클라이언트마다 다른 소켓으로 데이터가 전달된다. → 컴퓨터네트워크 [6-1 연결 지향형 역다중화 (TCP)](../../computer-network/week06-07-transport-layer/6-1-transport-services-and-multiplexing.md#연결-지향형-역다중화-tcp)
@@ -101,6 +131,21 @@ flowchart TB
 | `ChatClient_MultiThread` (main) | 서버에 연결하고 ReadData · SendData 쓰레드를 시작 |
 | `ReadData` | `readLine()`으로 받은 줄을 `Client: ...` / `Server: ...`로 출력 |
 | `SendData` | 키보드에서 한 줄 읽어 전송, `quit`이면 반복 종료 |
+
+슬라이드의 실행 결과는 다음과 같다. 자기가 입력한 줄은 그대로 보이고, 상대가 보낸 줄은 `Client:` / `Server:`를 붙여 출력한다. 서버가 `Hi`, `This is Server`, `How are you?` 세 줄을 연달아 보내도 클라이언트가 바로바로 받는다.
+
+```text
+서버                                  클라이언트
+Waiting for connection...             Connection successful
+                                      Hello
+Connection successful                 Server: Hi
+Client: Hello
+                                      Server: This is Server
+Hi
+This is Server                        Server: How are you?
+How are you?
+Client: Thanks                        Thanks
+```
 
 - main 메소드는 쓰레드 2개를 시작하고 곧바로 끝나지만, 프로그램은 ReadData · SendData가 살아 있는 동안 계속 실행된다([12-1 쓰레드 종료 시점](12-1-thread-basics.md#쓰레드와-프로그램이-끝나는-시점)).
 
@@ -209,6 +254,39 @@ sequenceDiagram
 - `sendDataToAllClients(cliInfo, msg)`는 목록을 돌며 `aClient != cliInfo`인(보낸 사람이 아닌) 클라이언트의 `BufferedWriter`로 보낸다.
 - `doJoin()`은 입장 알림을 **먼저 보내고 나서** 목록에 추가하므로, 본인에게는 자기 입장 알림이 가지 않는다.
 - 실제로 클라이언트 3개(alice, bob, carol)로 실행한 결과 → [code/README](code/README.md#chatserver_multithread_sync--chatclient_multithread_sync-다중-채팅-서버)
+
+슬라이드의 실행 결과(KIM → SUN → MYE 순서로 접속)는 다음과 같다. 각 클라이언트 화면에서 접두어가 없는 줄은 자기가 입력한 줄이다.
+
+```text
+서버
+Waiting for connection...
+Connection received from 127.0.0.1 : 53309
+KIM entered the room
+Connection received from 127.0.0.1 : 53318
+SUN entered the room
+Connection received from 127.0.0.1 : 53319
+MYE entered the room
+KIM left the room
+SUN left the room
+MYE left the room
+```
+
+| 클라이언트 1 (KIM) | 클라이언트 2 (SUN) | 클라이언트 3 (MYE) |
+|---|---|---|
+| `Enter your nickname: KIM` | `Enter your nickname: SUN` | `Enter your nickname: MYE` |
+| `Welcome KIM` | `Welcome SUN` | `Welcome MYE` |
+| `SUN entered the room` | `MYE entered the room` | |
+| `MYE entered the room` | | |
+| `HI!!!` | `KIM: HI!!!` | `KIM: HI!!!` |
+| `SUN: Hello` | `Hello` | `SUN: Hello` |
+| `MYE: Good afternoon` | `MYE: Good afternoon` | `Good afternoon` |
+| `How are you?` | `KIM: How are you?` | `KIM: How are you?` |
+| `SUN: Thanks` | `Thanks` | `SUN: Thanks` |
+| `quit` | `KIM left the room` | `KIM left the room` |
+| | `quit` | `SUN left the room` |
+| | | `quit` |
+
+- 먼저 들어온 사람일수록 나중에 들어온 사람의 입장 알림을 더 많이 받는다(KIM 2개, SUN 1개, MYE 0개). 퇴장 알림도 아직 남아 있는 사람만 받는다.
 
 ### 이전 버전(`ChatServer_MultiThread_Sync(기존).java`)과의 차이
 
