@@ -53,7 +53,7 @@ convergence-project/
 
 - 모든 코드는 **JDK 25**로 컴파일과 실행을 확인하였다. 대부분 `package` 선언이 없어 `java 파일이름.java`로 바로 실행할 수 있다.
 - **네트워크 예제**는 서버와 클라이언트를 **터미널 두 개**에서 실행한다. 서버를 먼저 띄운 뒤 클라이언트를 실행한다. 포트 번호와 실행 순서는 각 `code/README.md`에 적었다.
-- **DB 예제**(1 · 2주차)는 MySQL 서버와 `mydb` 데이터베이스가 필요하다. 2주차 게시판은 Gradle 프로젝트이며, DB 접속 정보는 `db.properties.example`을 `db.properties`로 복사해 채운다(`db.properties`는 `.gitignore` 대상이라 저장소에 올라가지 않는다).
+- **DB 예제**(1 · 2주차)는 MySQL 서버와 `mydb` 데이터베이스가 필요하다. 2주차 게시판은 Gradle 프로젝트이며, DB 접속 정보는 `db.properties.example`을 `db.properties`로 복사해 채운다(`db.properties`에는 비밀번호가 들어 있으므로 공유하지 않는다).
 - README의 코드 블록은 자바프로그래밍과 같은 `SyncCode` 도구로 `.java` 파일에서 채운다. 이 폴더에서 다음과 같이 실행한다.
 
 ```text

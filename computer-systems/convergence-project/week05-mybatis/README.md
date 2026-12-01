@@ -15,7 +15,7 @@
 
 | 차시 | 노트 | 주요 내용 |
 |---|---|---|
-| 5-1 | [SQL 매퍼 MyBatis](5-1-mybatis.md) | 영속성 프레임워크, SQL 매퍼의 아이디어, JDBC와 MyBatis 비교 표, 의존성, `mybatis-config.xml`(typeAliases · environments · mappers, 요소 순서), resultType vs resultMap, select 속성, SqlSessionFactory · SqlSession, insert와 commit, `commit(force)`, Mapper 인터페이스, `@Results` vs `@ConstructorArgs`, `@SelectKey` · `@ResultMap` · `@Param`, `@SelectProvider`와 SQL 빌더 |
+| 5-1 | [SQL 매퍼 MyBatis](5-1-mybatis.md) | 영속성 프레임워크(자바 프레임워크 6종), SQL 매퍼의 아이디어, JDBC와 MyBatis 비교 표, 의존성, `mybatis-config.xml`(typeAliases · environments · mappers, 요소 순서), resultType vs resultMap, select 속성, SqlSessionFactory · SqlSession, insert와 commit, `commit(force)`, Mapper 인터페이스, `@Results` vs `@ConstructorArgs`, `@SelectKey` · `@ResultMap` · `@Param`, `@SelectProvider`와 SQL 빌더(Provider 메소드의 `@Param`) |
 
 ## 핵심 정리
 
@@ -39,6 +39,7 @@
   - `@Results`는 세터 기반, `@ConstructorArgs`는 생성자 기반 매핑이다.
 - **동적 쿼리**
   - 조건에 따라 WHERE가 바뀌는 검색은 `@SelectProvider` + SQL 빌더로 만든다.
+  - 파라미터가 여러 개이면 Provider 메소드에도 `@Param`을 붙여야 한다(없으면 `Parameter 'arg0' not found` 오류).
   - 팀 프로젝트의 프로젝트 검색 동적 쿼리는 **반드시 MyBatis**로 작성해야 한다.
 
 ## 예제 코드

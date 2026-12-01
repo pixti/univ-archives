@@ -76,6 +76,14 @@ public class JdbcSelectExample {
 ```
 <!-- /code -->
 
+**실행 결과** (슬라이드의 실행 화면. IntelliJ에서 Gradle로 원본 `Main`을 실행했고, `board`에 더미 데이터 한 행이 있는 경우)
+
+```text
+> Task :org.example.Main.main()
+1 | test 2 | kim | test contents2 | 2026-09-07T10:39:49
+-------------------------------------
+```
+
 **실행 결과** (MySQL에 `mydb.board` 테이블과 더미 데이터가 있고, 계정 · 비밀번호를 자기 것으로 바꾼 경우의 출력 형식 예)
 
 ```text
