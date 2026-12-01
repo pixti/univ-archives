@@ -261,10 +261,77 @@ class Cat implements Comparable {
 
 → [`code/TreeSetCatTest.java`](code/TreeSetCatTest.java)
 
-- `compareTo()`는 두 객체의 순서를 정한다. **음수면 this가 앞, 0이면 같음, 양수면 this가 뒤**이다. `size - o.size`는 크기 오름차순이 된다.
-- TreeSet은 `compareTo()`가 **0이면 같은 원소**로 본다. 그래서 TreeSet에서는 `hashCode()`, `equals()` 없이도 같은 크기의 Cat이 중복으로 걸러진다.
 - 순서대로 저장되는 장점이 있지만, 추가할 때마다 정렬된 자리를 찾아야 해서 요소가 많아질수록 HashSet과 성능 차이가 많이 난다(HashSet은 평균 O(1), TreeSet은 O(log n)).
 
-> 💡 **참고: `Comparable<Cat>`으로 쓰기** — 강의 코드의 `implements Comparable`은 raw 타입이라 `compareTo(Object o)`에서 `(Cat) o`로 형변환해야 하고 unchecked 경고가 난다. `implements Comparable<Cat>`으로 쓰면 `public int compareTo(Cat o) { return size - o.size; }`처럼 형변환 없이 쓸 수 있다. 예제 코드는 이 방식으로 작성하였다.
+### `Comparable` 인터페이스와 `compareTo()` 자세히
+
+`Comparable`은 "이 클래스의 객체끼리는 **크기(순서)를 비교할 수 있다**"고 알려 주는 인터페이스이다. `java.lang` 패키지에 있어서 import가 필요 없다. 추상 메소드는 `compareTo()` 하나뿐이다.
+
+```java
+public interface Comparable<T> {
+    public int compareTo(T o);     // 나(this)와 o를 비교한 결과를 int로 돌려준다
+}
+```
+
+`implements Comparable`이라고 쓰면 인터페이스의 규칙(10강)대로 `compareTo()`를 **반드시 재정의**해야 한다.
+
+**강의 코드 한 줄씩 보기**
+
+| 코드 | 뜻 |
+|---|---|
+| `class Cat implements Comparable` | Cat은 비교할 수 있는 클래스라고 선언한다. 그래야 TreeSet이 Cat을 `Comparable`로 형변환해서 `compareTo()`를 부를 수 있다 |
+| `public int compareTo(Object o)` | raw 타입 `Comparable`의 메소드 모양 그대로이다. `public`, 반환형 `int`, 매개변수 `Object`가 모두 맞아야 재정의가 된다 |
+| `((Cat) o).size` | `Object`에는 `size`가 없으므로 Cat으로 형변환한 뒤 `size`를 꺼낸다. 괄호를 **두 겹**으로 써야 한다 |
+| `size - ((Cat) o).size` | 내(`this`) 크기에서 상대 크기를 뺀다. 내가 작으면 음수, 같으면 0, 크면 양수가 된다 |
+
+**반환값 규칙** — `a.compareTo(b)`
+
+| 반환값 | 뜻 | 정렬했을 때 |
+|---|---|---|
+| 음수 | a < b | a가 **앞** |
+| 0 | a = b | 같은 것 (TreeSet은 중복으로 보고 추가하지 않음) |
+| 양수 | a > b | a가 **뒤** |
+
+- 반환값의 크기(-1인지 -100인지)는 상관없고 **부호만** 의미가 있다.
+- `this.size - o.size` → **오름차순**(작은 것이 앞): `1 2 3 4 5`
+- `o.size - this.size` → **내림차순**(큰 것이 앞): `5 4 3 2 1`
+- 외우는 법: "**나 − 상대**면 오름차순, 순서를 뒤집으면 내림차순".
+
+**TreeSet이 `compareTo()`를 부르는 모습** — `compareTo()` 안에 출력문을 넣어 실행해 보면 다음과 같다(JDK 25).
+
+```text
+add(c) : Cat(2)        2.compareTo(2) =  0    ← 첫 원소도 자기 자신과 한 번 비교 (비교 가능한지 확인)
+add(new Cat(1))        1.compareTo(2) = -1    → 음수 → 2보다 앞
+add(new Cat(3))        3.compareTo(2) =  1    → 양수 → 2보다 뒤
+add(c) 한 번 더         2.compareTo(2) =  0    → 같은 원소 → add()가 false, 추가 안 함
+결과                    [1, 2, 3]
+```
+
+- `compareTo()`는 우리가 직접 부르지 않는다. **TreeSet이 `add()`할 때 알아서 호출**한다.
+- **새로 넣는 원소가 `this`**, 이미 들어 있는 원소가 매개변수 `o`가 된다. 결과가 음수면 왼쪽(앞), 양수면 오른쪽(뒤)으로 내려가며 자리를 찾는다.
+- TreeSet은 `compareTo()`가 **0이면 같은 원소**로 본다. 그래서 `hashCode()`, `equals()` 없이도 같은 크기의 Cat이 중복으로 걸러진다(6절의 HashSet과 다른 점).
+
+**Comparable이 아니면** — 실행하면 `ClassCastException: class Cat cannot be cast to class java.lang.Comparable`이 난다. TreeSet은 내부에서 원소를 `(Comparable)`로 형변환해서 `compareTo()`를 부르는데, Cat이 `Comparable`이 아니라서 형변환에 실패하는 것이다. 위 실행 결과처럼 첫 원소도 비교하므로 **첫 `add()`에서 바로** 예외가 난다. 컴파일러는 `TreeSet<Cat>`의 Cat이 Comparable인지 검사하지 않아서 컴파일은 된다.
+
+**raw 타입 vs 지네릭 버전**
+
+| | raw 타입 (강의 코드) | 지네릭 (권장) |
+|---|---|---|
+| 선언 | `implements Comparable` | `implements Comparable<Cat>` |
+| 메소드 | `compareTo(Object o)` | `compareTo(Cat o)` |
+| 본문 | `size - ((Cat) o).size` (형변환 필요) | `size - o.size` (형변환 없음) |
+| 경고 | `-Xlint`로 컴파일하면 rawtypes 경고 | 없음 |
+
+예제 코드는 지네릭 버전으로 작성하였다.
+
+> ⚠ **주의: 자주 틀리는 `compareTo()` 컴파일 오류** — 모두 JDK 25로 컴파일해서 확인했다.
+>
+> | 잘못 쓴 코드 | 컴파일 오류 | 이유 |
+> |---|---|---|
+> | `implements Comparable` + `compareTo(Cat o)` | `Cat is not abstract and does not override abstract method compareTo(Object)` | raw 타입이면 매개변수가 `Object`여야 한다. `Cat`으로 쓰면 오버로딩이 되어 추상 메소드가 그대로 남는다 |
+> | `implements Comparable<Cat>` + `compareTo(Object o)` | `name clash: ... have the same erasure, yet neither overrides the other` | 지네릭 버전이면 매개변수는 `Cat`이다 |
+> | `int compareTo(Object o)` (`public` 빠짐) | `attempting to assign weaker access privileges; was public` | 인터페이스 메소드는 `public`이므로 재정의도 `public`이어야 한다 |
+> | `public boolean compareTo(Cat o)` | `return type boolean is not compatible with int` | 반환형은 `int`이다. 크다/작다가 아니라 **음수 · 0 · 양수**로 답한다 |
+> | `size - (Cat) o.size` | `cannot find symbol: variable size` | `.`이 형변환보다 먼저 계산되어 `Object`인 `o`에서 `size`를 찾는다. `((Cat) o).size`로 쓴다 |
 
 > 💡 **참고: `size - o.size`의 함정** — 두 값의 차이가 `int` 범위를 넘으면 오버플로로 부호가 뒤집힐 수 있다(2강). 고양이 크기처럼 작은 값은 문제없지만, 일반적으로는 `Integer.compare(size, o.size)`를 쓰는 것이 안전하다.
