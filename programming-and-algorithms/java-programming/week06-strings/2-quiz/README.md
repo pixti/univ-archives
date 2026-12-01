@@ -4,7 +4,7 @@
 
 | 파일 | 내용 |
 |---|---|
-| [StringQuiz.java](#문자열-string--stringbuilder--정규식) | 문자열 1~11번: String 생성, `equals` vs `==`, `compareTo`, 검색·조작 메소드(⚠ 5번 `substring(20)` 예외), `split`, `matches`, StringBuilder `replace`·`capacity`, Pattern/Matcher 빈칸 채우기, StringBuilder 메소드 |
+| [StringQuiz.java](#문자열-string--stringbuilder--정규식) | 문자열 1\~11번: String 생성, `equals` vs `==`, `compareTo`, 검색·조작 메소드(⚠ 5번 `substring(20)` 예외), `split`, `matches`, StringBuilder `replace`·`capacity`, Pattern/Matcher 빈칸 채우기, StringBuilder 메소드 |
 
 ---
 
@@ -14,7 +14,7 @@
 
 | 문제 | 메소드 |
 |---|---|
-| 1. 다음 코드의 str1 ~ str4 출력 결과를 쓰시오. | `q1()` |
+| 1. 다음 코드의 str1 \~ str4 출력 결과를 쓰시오. | `q1()` |
 | 2. `String str = "I lobe You";`의 b를 v로 바꾸는 코드를 작성하시오. | `q2()` |
 | 3. equals와 ==를 사용한 두 코드의 출력 결과를 쓰시오. | `q3()` |
 | 4. compareTo를 사용한 코드의 출력 결과를 쓰시오. | `q4()` |
@@ -295,7 +295,7 @@ static void q4() {
 |---|---|---|---|
 | `*` | 0번 이상 | `+` | 1번 이상 |
 | `?` | 0 또는 1번 | `{n}` | 정확히 n번 |
-| `{n,}` | n번 이상 | `{n,m}` | n ~ m번 |
+| `{n,}` | n번 이상 | `{n,m}` | n \~ m번 |
 
 자바에서 쓸 때는 `\`를 두 번 쓴다. 정규식 `^\d{5}$`는 `Pattern.compile("^\\d{5}$")`가 된다.
 
@@ -398,7 +398,7 @@ static void q7() {
 
 ## 8. StringBuilder.replace vs String.replace
 
-- StringBuilder의 `replace(2, 5, "love")`는 인덱스 2 ~ 4("llo")를 "love"로 바꾼다. 원본이 바뀌므로 helove가 나온다.
+- StringBuilder의 `replace(2, 5, "love")`는 인덱스 2 \~ 4("llo")를 "love"로 바꾼다. 원본이 바뀌므로 helove가 나온다.
 - String의 `replace("llo", "love")`는 새 String을 반환하지만 받지 않았다. 재대입하지 않았으므로 그대로 hello가 나온다.
 
 | 구분 | String.replace | StringBuilder.replace |

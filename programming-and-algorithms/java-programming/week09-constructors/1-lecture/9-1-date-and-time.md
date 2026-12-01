@@ -2,7 +2,7 @@
 
 [🏠 9주차 학습 가이드](../README.md)
 
-> 관련 코드: [`code/OldDateProblem.java`](code/OldDateProblem.java), [`code/InstantTest.java`](code/InstantTest.java), [`code/LocalDateTimeTest.java`](code/LocalDateTimeTest.java), [`code/ZonedDateTimeTest.java`](code/ZonedDateTimeTest.java), [`code/ElapsedTimeTest.java`](code/ElapsedTimeTest.java), [`3-practice/datetime-enum/`](../3-practice/datetime-enum/) (4~7번)
+> 관련 코드: [`code/OldDateProblem.java`](code/OldDateProblem.java), [`code/InstantTest.java`](code/InstantTest.java), [`code/LocalDateTimeTest.java`](code/LocalDateTimeTest.java), [`code/ZonedDateTimeTest.java`](code/ZonedDateTimeTest.java), [`code/ElapsedTimeTest.java`](code/ElapsedTimeTest.java), [`3-practice/datetime-enum/`](../3-practice/datetime-enum/) (4\~7번)
 
 ---
 
@@ -192,7 +192,7 @@ public LocalDateTime withNano(int nanoOfSecond)
   d = d.plusDays(1);      // ✅
   ```
 - `with~`는 특정 항목만 **지정한 값으로 바꾼** 새 객체를 만든다. (예: `withDayOfMonth(1)` → 그 달의 1일)
-- 값을 꺼내는 getter도 많이 쓴다: `getYear()`, `getMonth()`(→ `Month` 열거형), `getMonthValue()`(→ 1~12), `getDayOfMonth()`, `getDayOfWeek()`, `getHour()`, `getMinute()`, `getSecond()`. 실습 DateTime 4번에서 사용했다.
+- 값을 꺼내는 getter도 많이 쓴다: `getYear()`, `getMonth()`(→ `Month` 열거형), `getMonthValue()`(→ 1\~12), `getDayOfMonth()`, `getDayOfWeek()`, `getHour()`, `getMinute()`, `getSecond()`. 실습 DateTime 4번에서 사용했다.
 
 ### 5-3. 예제
 
@@ -227,7 +227,7 @@ datetime4 = 2016-10-06T10:34      (100일 전)
   | `yyyy` | 연도 | 2026 |
   | `MM` / `MMM` | 월(숫자) / 월(약어) | 11 / Nov (한국어 로케일이면 11월) |
   | `dd` | 일 | 05 |
-  | `HH` / `hh` | 시(0~23) / 시(1~12) | 15 / 03 |
+  | `HH` / `hh` | 시(0\~23) / 시(1\~12) | 15 / 03 |
   | `mm` | **분** (대문자 `MM`은 월!) | 07 |
   | `ss` | 초 | 09 |
   | `a` | 오전/오후 | PM (한국어 로케일이면 오후) |
@@ -263,7 +263,7 @@ Calcutta time : 05-Nov-2026 11:42 AM IST
 New_York time : 05-Nov-2026 01:12 AM EST
 ```
 
-- `IST`는 인도 표준시(UTC+5:30), `EST`는 미국 동부 표준시(UTC-5)다. 서머타임 기간(3월~11월 초)에는 뉴욕이 `EDT`(UTC-4)가 된다. `ZonedDateTime`이 이것을 자동으로 처리한다.
+- `IST`는 인도 표준시(UTC+5:30), `EST`는 미국 동부 표준시(UTC-5)다. 서머타임 기간(3월\~11월 초)에는 뉴욕이 `EDT`(UTC-4)가 된다. `ZonedDateTime`이 이것을 자동으로 처리한다.
 - `Asia/Calcutta`는 옛 이름이고 지금 정식 이름은 `Asia/Kolkata`다. 둘 다 동작한다.
 - `MMM`, `a`, `z`는 **로케일**에 따라 글자가 달라진다. 한국어 Windows에서 실행하면 `05-11월-2026 11:42 오전 IST`처럼 나온다. 영어로 고정하려면 `DateTimeFormatter.ofPattern("dd-MMM-yyyy hh:mm a z", Locale.ENGLISH)`처럼 로케일을 넘긴다.
 - 실습 DateTime 5번(뉴욕의 현재 시간)은 `ZonedDateTime.now(ZoneId.of("America/New_York"))`로 풀었다.

@@ -4,15 +4,15 @@
 
 | 파일 | 내용 |
 |---|---|
-| [LinkedListPractice.java](#1-linkedlist-실습-a--d) | 1. LinkedList 실습 (a) ~ (d): 반복 · `listIterator(1)` · `addFirst` / `addLast` / `add(i, e)` · `peekFirst` (Deque 메소드 비교) |
-| [PriorityQueuePractice.java](#2-priorityqueue-실습-a--d) | 2. PriorityQueue 실습 (a) ~ (d): 최소 힙과 출력 순서(⚠ `println`은 정렬 순서가 아님) · `addAll` · `clear` · `contains` |
+| [LinkedListPractice.java](#1-linkedlist-실습-a--d) | 1. LinkedList 실습 (a) \~ (d): 반복 · `listIterator(1)` · `addFirst` / `addLast` / `add(i, e)` · `peekFirst` (Deque 메소드 비교) |
+| [PriorityQueuePractice.java](#2-priorityqueue-실습-a--d) | 2. PriorityQueue 실습 (a) \~ (d): 최소 힙과 출력 순서(⚠ `println`은 정렬 순서가 아님) · `addAll` · `clear` · `contains` |
 | [EventQueueTest.java](#3-시작-시간-순서대로-이벤트-처리-priorityqueue-e) | 3. 시작 시간 순서대로 이벤트 처리 (PriorityQueue (e)): Comparable / Comparator 클래스 / 익명 클래스 / `Comparator.comparing` (⚠ 무한 재귀 `compareTo`) |
 
 원래는 문제마다 이클립스에서 `Main` 클래스를 따로 만들었다(문제의 코드 일부에는 `Exercise2`, `Exercise3` 등으로 되어 있다). 한 파일에서 실행하려고 소문제를 `a()`, `b()` … 메소드로 나누었다.
 
 ---
 
-## 1. LinkedList 실습 (a) ~ (d)
+## 1. LinkedList 실습 (a) \~ (d)
 
 `12강 실습` · 📄 [`LinkedListPractice.java`](LinkedListPractice.java)
 
@@ -329,11 +329,11 @@ Pink 까지 추가 후      first ──▶ [Red] ◀─▶ [Green] ◀─▶ [B
 
 마지막 요소를 제거하지 않고 조회하려면 `c1.peekLast()`(또는 `c1.getLast()`)를 쓴다.
 
-> 💡 **참고: `import java.util.*;`** — (a) ~ (c)에서는 `import java.util.LinkedList;`처럼 클래스 이름을 정확히 적었는데, (d)의 문제 코드에는 `import java.util.*;`라고 적혀 있다. `*`는 java.util 패키지 안에 들어 있는 모든 클래스(LinkedList, ArrayList, Iterator, Scanner 등)를 한꺼번에 불러오겠다는 뜻이다. 자주 틀리는 상식 두 가지:
+> 💡 **참고: `import java.util.*;`** — (a) \~ (c)에서는 `import java.util.LinkedList;`처럼 클래스 이름을 정확히 적었는데, (d)의 문제 코드에는 `import java.util.*;`라고 적혀 있다. `*`는 java.util 패키지 안에 들어 있는 모든 클래스(LinkedList, ArrayList, Iterator, Scanner 등)를 한꺼번에 불러오겠다는 뜻이다. 자주 틀리는 상식 두 가지:
 > 1. **하위 패키지는 포함되지 않는다.** `java.util.*`를 써도 `java.util.regex`나 `java.util.concurrent` 같은 하위 패키지의 클래스는 불러와지지 않는다.
 > 2. **프로그램 실행 속도가 느려지지 않는다.** import는 컴파일러가 코드에서 클래스 위치를 찾을 때만 참고하는 안내서일 뿐이고, 실제 실행 파일에는 사용한 클래스만 연결되므로 실행 성능 차이는 없다. 다만 실무에서는 코드 가독성과 이름 충돌(실습 collections1 2번의 `Queue`)을 막기 위해 클래스 이름을 하나씩 명시하는 편을 선호한다.
 
-## 2. PriorityQueue 실습 (a) ~ (d)
+## 2. PriorityQueue 실습 (a) \~ (d)
 
 `12강 실습` · 📄 [`PriorityQueuePractice.java`](PriorityQueuePractice.java)
 
@@ -479,9 +479,9 @@ retainAll : [Black, Red]
 
 - **일반 큐(Queue):** FIFO 방식이다. 먼저 들어온 데이터가 먼저 나간다.
 - **우선순위 큐(PriorityQueue):** 들어온 순서와 상관없이 **우선순위가 가장 높은 데이터가 먼저 나간다.** 병원 응급실에서 먼저 접수한 가벼운 감기 환자보다 나중에 실려 왔더라도 위급한 중환자가 먼저 진료를 받는 것과 같다. → 강의 노트 [12-4](../../1-lecture/12-4-queue-priorityqueue-linkedlist.md)
-- **기본 우선순위 기준(Natural Ordering):** 별도의 기준을 지정하지 않으면 PriorityQueue는 **"값이 작을수록 우선순위가 높다"(최소 힙, Min-Heap)**고 판단한다. 숫자는 작은 숫자부터, 문자열은 사전순(A → Z)으로 앞에 있는 단어가 우선이다. 문제의 5개 색상의 실제 우선순위는 Black > Green > Orange > Red > White이다.
+- **기본 우선순위 기준(Natural Ordering):** 별도의 기준을 지정하지 않으면 PriorityQueue는 "**값이 작을수록 우선순위가 높다**"(최소 힙, Min-Heap)고 판단한다. 숫자는 작은 숫자부터, 문자열은 사전순(A → Z)으로 앞에 있는 단어가 우선이다. 문제의 5개 색상의 실제 우선순위는 Black > Green > Orange > Red > White이다.
 
-PriorityQueue는 데이터를 완벽하게 정렬된 배열로 저장하지 않고, **이진 최소 힙(Binary Min-Heap)**이라는 트리 모양을 배열에 저장한다. 최소 힙의 유일한 규칙은 **"부모 노드는 항상 자신의 두 자식 노드보다 작다"**이다. 왼쪽 자식과 오른쪽 자식 사이나, 다른 가지에 있는 노드들끼리의 순서는 신경 쓰지 않는다.
+PriorityQueue는 데이터를 완벽하게 정렬된 배열로 저장하지 않고, **이진 최소 힙**(Binary Min-Heap)이라는 트리 모양을 배열에 저장한다. 최소 힙의 유일한 규칙은 "**부모 노드는 항상 자신의 두 자식 노드보다 작다**"이다. 왼쪽 자식과 오른쪽 자식 사이나, 다른 가지에 있는 노드들끼리의 순서는 신경 쓰지 않는다.
 
 | 단계 | 동작 | 내부 배열 |
 |---|---|---|
@@ -500,7 +500,7 @@ PriorityQueue는 데이터를 완벽하게 정렬된 배열로 저장하지 않�
 ```
 
 - 부모-자식 관계: Black < Green, Orange (성립), Green < White, Red (성립)
-- `System.out.println(queue)`는 이 트리를 **위에서 아래로, 왼쪽에서 오른쪽 순서(인덱스 0 → 4)**대로 그대로 출력한다. 그래서 `[Black, Green, Orange, White, Red]`가 출력된다. PriorityQueue도 `AbstractCollection`을 상속받기 때문에 `toString()`이 자동 호출되어 `[...]` 형태로 출력된다.
+- `System.out.println(queue)`는 이 트리를 **위에서 아래로, 왼쪽에서 오른쪽 순서**(인덱스 0 → 4)대로 그대로 출력한다. 그래서 `[Black, Green, Orange, White, Red]`가 출력된다. PriorityQueue도 `AbstractCollection`을 상속받기 때문에 `toString()`이 자동 호출되어 `[...]` 형태로 출력된다.
 
 > ⚠ **주의 (시험·면접 단골 함정):** `System.out.println(queue)`나 for-each 반복문으로 순회할 때는 **완벽한 정렬 순서가 보장되지 않는다.** 오직 맨 첫 번째 요소가 최솟값이라는 것만 보장한다. 완벽하게 정렬된 순서(Black → Green → Orange → Red → White)로 데이터를 얻고 싶다면 반드시 **`queue.poll()`을 반복해서 하나씩 꺼내야** 한다. `poll()`로 맨 위 값을 꺼낼 때마다 힙이 자동으로 재정렬되어 그다음 최솟값이 맨 위로 올라온다(실행 예의 "poll() 로 꺼낸 순서").
 
@@ -695,9 +695,9 @@ class EventComparator implements Comparator<Event> {
 ... PriorityQueue<Event> eventQueue = new PriorityQueue<>(Comparator.comparing(Event::getStartTime)); ...
 ```
 
-(Comparator를 쓰는 방법 2 ~ 4의 `Event` 클래스는 `Comparable`을 구현하지 않는다.)
+(Comparator를 쓰는 방법 2 \~ 4의 `Event` 클래스는 `Comparable`을 구현하지 않는다.)
 
-이 파일에서는 네 방법을 한 파일에서 실행하려고 방법 1의 `Event`를 `ComparableEvent`로 이름을 바꾸고, 방법 2 ~ 4에서 같은 부분(이벤트 3개를 넣고 꺼내기)은 `schedule()` 메소드로 묶었다.
+이 파일에서는 네 방법을 한 파일에서 실행하려고 방법 1의 `Event`를 `ComparableEvent`로 이름을 바꾸고, 방법 2 \~ 4에서 같은 부분(이벤트 3개를 넣고 꺼내기)은 `schedule()` 메소드로 묶었다.
 
 <!-- code: EventQueueTest.java -->
 ```java

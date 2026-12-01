@@ -398,7 +398,7 @@ o
 ```
 
 - `java.util.Random`을 import한 뒤 `new Random()`으로 객체를 만든다.
-- `rnd.nextInt(n)`은 0 이상 n 미만의 정수를 돌려준다. `nextInt(100)` → 0 ~ 99이다. 1 ~ 100을 원하면 `rnd.nextInt(100) + 1`로 쓴다.
+- `rnd.nextInt(n)`은 0 이상 n 미만의 정수를 돌려준다. `nextInt(100)` → 0 \~ 99이다. 1 \~ 100을 원하면 `rnd.nextInt(100) + 1`로 쓴다.
 - 다른 방법으로 `(int) (Math.random() * n)`이 있다. 과제 RockPaperScissors.java에서 사용하였다.
 - 정답 문자는 2주차에 배운 조건 연산자 `?:`로 한 줄에 정했다.
 

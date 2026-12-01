@@ -64,7 +64,7 @@
 
 | 파일 | 내용 |
 |---|---|
-| [ClassQuiz.java](2-quiz/README.md#클래스-클래스와-객체--gettersetter--static--내부-클래스) | 클래스 1~9번: 클래스와 객체, getter / setter를 쓰는 이유, Audio 클래스 오류 찾기(⚠ main이 클래스 안에 있어 `bose.volume`은 오류 아님), Point 캡슐화와 PointTest 분리, static 필드 · 메서드, ★ 7번 static 필드 출력 결과(기말고사 출제 유력), 8번 static 메서드 오류 고치기, 9번 내부 클래스로 바꾸기 |
+| [ClassQuiz.java](2-quiz/README.md#클래스-클래스와-객체--gettersetter--static--내부-클래스) | 클래스 1\~9번: 클래스와 객체, getter / setter를 쓰는 이유, Audio 클래스 오류 찾기(⚠ main이 클래스 안에 있어 `bose.volume`은 오류 아님), Point 캡슐화와 PointTest 분리, static 필드 · 메서드, ★ 7번 static 필드 출력 결과(기말고사 출제 유력), 8번 static 메서드 오류 고치기, 9번 내부 클래스로 바꾸기 |
 
 ## 3️⃣ 실습 (`3-practice/`)
 
@@ -78,8 +78,8 @@
 | [classes2/CircleTest.java](3-practice/classes2/README.md#1-❶-circle--point-포함-관계-resizedouble로-변경-메서드-체이닝) | 1-❶. Circle + Point 포함 관계 (`resize(double)`로 변경, 메서드 체이닝) |
 | [classes2/CircleInnerPointTest.java](3-practice/classes2/README.md#1-❷-point를-circle의-내부-클래스로-c1new-point) | 1-❷. Point를 Circle의 내부 클래스로 (`c1.new Point()`) |
 | [classes2/MatrixTest.java](3-practice/classes2/README.md#2-3x3-행렬의-합--차--전치--곱-참고-답안) | 2. 3x3 행렬의 합 · 차 · 전치 · 곱 (참고 답안) · 참고 풀이 |
-| [classes2/TheaterTest.java](3-practice/classes2/README.md#3-영화관-좌석-예약-실행-클래스--좌석-관리-클래스) | 3. 영화관 좌석 예약: 실행 클래스 + 좌석 관리 클래스 (개념 정리 1~5: 클래스와 객체, 필드와 메서드, `private`, `static`, 생성자) |
-| [classes2/TheaterSeatsSystem.java](3-practice/classes2/README.md#4-영화관-좌석-예약-하나의-클래스로-통합) | 4. 영화관 좌석 예약: 하나의 클래스로 통합 (개념 정리 6~10: 2차원 배열, `this`, 단축 평가, do-while · switch, 3번 vs 4번 설계 비교, ★ 시험 포인트) |
+| [classes2/TheaterTest.java](3-practice/classes2/README.md#3-영화관-좌석-예약-실행-클래스--좌석-관리-클래스) | 3. 영화관 좌석 예약: 실행 클래스 + 좌석 관리 클래스 (개념 정리 1\~5: 클래스와 객체, 필드와 메서드, `private`, `static`, 생성자) |
+| [classes2/TheaterSeatsSystem.java](3-practice/classes2/README.md#4-영화관-좌석-예약-하나의-클래스로-통합) | 4. 영화관 좌석 예약: 하나의 클래스로 통합 (개념 정리 6\~10: 2차원 배열, `this`, 단축 평가, do-while · switch, 3번 vs 4번 설계 비교, ★ 시험 포인트) |
 
 ## 4️⃣ 과제 (`4-assignment/`)
 
@@ -89,7 +89,7 @@
 | [classes1/BankAccountTest.java](4-assignment/classes1/README.md#2-uml을-보고-bankaccount-작성-입금--출금) | 2. UML을 보고 BankAccount 작성 (입금 · 출금) |
 | [classes1/TelevisionTest.java](4-assignment/classes1/README.md#3-television-전원--채널--볼륨-tostring) | 3. Television: 전원 · 채널 · 볼륨, `toString` (`@Override`를 붙이는 이유) |
 | [classes1/StopwatchTest.java](4-assignment/classes1/README.md#4-stopwatch-instant--duration-getelapsedtime-오버로딩) | 4. Stopwatch: `Instant` · `Duration`, `getElapsedTime` 오버로딩 |
-| [classes2/DiceTest.java](4-assignment/classes2/README.md#1-주사위-굴리기-mathrandom으로-16-만들기) | 1. 주사위 굴리기 (`Math.random()`으로 1~6 만들기) |
+| [classes2/DiceTest.java](4-assignment/classes2/README.md#1-주사위-굴리기-mathrandom으로-16-만들기) | 1. 주사위 굴리기 (`Math.random()`으로 1\~6 만들기) |
 | [classes2/CellPhoneTest.java](4-assignment/classes2/README.md#2-cellphone-boolean-필드와-is-getter) | 2. CellPhone: boolean 필드와 `is~` getter (핵심 개념 표) |
 | [classes2/TriangleTest.java](4-assignment/classes2/README.md#3-삼각형의-넓이) | 3. 삼각형의 넓이 (int vs double, 정수 나눗셈) |
 | [classes2/RectangleTest.java](4-assignment/classes2/README.md#4-사각형-면적-비교와-겹치는-영역-intersect) | 4. 사각형 면적 비교와 겹치는 영역 `intersect` (포함 관계, `Math.max` / `Math.min`. 겹치는 예시 추가) |

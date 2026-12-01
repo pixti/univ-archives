@@ -158,7 +158,7 @@ public void process() throws FileNotFoundException, ArithmeticException   // ③
 
 **③ 메서드 선언부의 예외 전가(throws):** `throws FileNotFoundException, ArithmeticException`(또는 `throws FileNotFoundException`)
 
-- `process()` 안에서 발생한 예외를 자체적으로 try-catch로 처리하지 않고, 자신을 호출한 곳(`main()`)으로 떠넘기기(전가하기) 위해 메서드 선언부 끝에 throws 키워드를 사용한다. try ~ catch로 하지 않는 경우에는 throws로 어떤 예외가 발생할 수 있는지 명시해야 한다.
+- `process()` 안에서 발생한 예외를 자체적으로 try-catch로 처리하지 않고, 자신을 호출한 곳(`main()`)으로 떠넘기기(전가하기) 위해 메서드 선언부 끝에 throws 키워드를 사용한다. try \~ catch로 하지 않는 경우에는 throws로 어떤 예외가 발생할 수 있는지 명시해야 한다.
 - 여러 개의 예외를 던질 수 있을 때는 쉼표(,)로 구분하여 나열한다.
 - FileNotFoundException은 일반 Exception(Checked Exception)이므로 반드시 throws로 명시해야 컴파일 에러가 발생하지 않는다. 반면 ArithmeticException은 RuntimeException(Unchecked Exception)의 하위 클래스이므로 컴파일러가 예외 처리를 강제하지 않는다. 따라서 문법적으로는 `throws FileNotFoundException`만 적어 주어도 정상 작동하지만, 문제의 출제 의도상 발생하는 두 예외를 모두 명시하는 것이 정석이다.
 
@@ -177,12 +177,12 @@ public void process() throws FileNotFoundException, ArithmeticException   // ③
 
 예외가 발생할 가능성이 있는 코드(`throw new ...`)를 작성했을 때는 반드시 다음 두 가지 방법 중 하나를 선택해야 한다.
 
-1. **직접 처리(try ~ catch):** 예외가 발생한 그 메서드 내부에서 직접 try ~ catch 블록으로 감싸서 예외를 즉시 처리한다.
-2. **예외 떠넘기기(throws):** 예외가 발생한 메서드 내부에서 직접 처리하지 않고(try ~ catch를 쓰지 않고), 이 메서드를 호출한 곳(상위 메서드)으로 예외 처리를 위임한다.
+1. **직접 처리(try \~ catch):** 예외가 발생한 그 메서드 내부에서 직접 try \~ catch 블록으로 감싸서 예외를 즉시 처리한다.
+2. **예외 떠넘기기(throws):** 예외가 발생한 메서드 내부에서 직접 처리하지 않고(try \~ catch를 쓰지 않고), 이 메서드를 호출한 곳(상위 메서드)으로 예외 처리를 위임한다.
 
-2번 문제의 `process()`는 내부에서 try ~ catch로 직접 처리하지 않았기 때문에, 메서드 선언부에 `throws FileNotFoundException, ArithmeticException`을 작성하여 "이 메서드를 실행하면 이러한 예외들이 발생할 수 있으니 호출하는 쪽에서 처리하라"고 반드시 명시해야 한다.
+2번 문제의 `process()`는 내부에서 try \~ catch로 직접 처리하지 않았기 때문에, 메서드 선언부에 `throws FileNotFoundException, ArithmeticException`을 작성하여 "이 메서드를 실행하면 이러한 예외들이 발생할 수 있으니 호출하는 쪽에서 처리하라"고 반드시 명시해야 한다.
 
-**방식 A: 메서드 내부에서 직접 try ~ catch로 처리하는 경우(throws 불필요)**
+**방식 A: 메서드 내부에서 직접 try \~ catch로 처리하는 경우(throws 불필요)**
 
 `process()` 내부에서 직접 예외를 잡아서 처리했으므로, 외부로 예외가 빠져나가지 않아 throws를 명시할 필요가 없다.
 
@@ -199,16 +199,16 @@ public void process()   // throws 명시할 필요 없음
 }
 ```
 
-**방식 B: try ~ catch로 처리하지 않는 경우(throws 명시 필수 - 문제의 상황)**
+**방식 B: try \~ catch로 처리하지 않는 경우(throws 명시 필수 - 문제의 상황)**
 
-문제의 조건이 "예외를 `process()`가 발생시키고, 이것을 `main()`에서 처리한다"이므로, `process()` 내부에서는 try ~ catch를 쓰지 않는다. 대신 throws로 발생할 수 있는 예외를 명시하여 `main()`에게 처리를 넘긴다.
+문제의 조건이 "예외를 `process()`가 발생시키고, 이것을 `main()`에서 처리한다"이므로, `process()` 내부에서는 try \~ catch를 쓰지 않는다. 대신 throws로 발생할 수 있는 예외를 명시하여 `main()`에게 처리를 넘긴다.
 
 ```java
 // 1. try - catch 를 쓰지 않는 대신, 어떤 예외가 발생할 수 있는지 throws 로 명시함
 public void process() throws FileNotFoundException, ArithmeticException { … }
 ```
 
-이렇게 명시해 두면, `process()`를 호출하는 `main()` 메서드 쪽에서 의무적으로 try ~ catch를 작성하여 넘겨받은 예외를 처리하게 된다.
+이렇게 명시해 두면, `process()`를 호출하는 `main()` 메서드 쪽에서 의무적으로 try \~ catch를 작성하여 넘겨받은 예외를 처리하게 된다.
 
 ### 예외의 계층 구조와 두 가지 분류
 
@@ -224,12 +224,12 @@ FileNotFoundException    ArithmeticException
 
 | 분류 | 해당 클래스 | 특징 |
 |---|---|---|
-| ① 일반 Exception (Checked Exception - 체크 예외) | RuntimeException을 제외한 모든 Exception의 하위 클래스 (예: FileNotFoundException, IOException 등) | 외부 환경(파일 없음, 네트워크 끊김 등)에 의해 발생할 수 있는 예외이므로, 컴파일러가 예외 처리 여부를 엄격하게 검사(Check)한다. 이 예외가 발생할 수 있는 코드는 반드시 try ~ catch로 감싸거나 throws로 명시해야 한다. 둘 중 하나라도 하지 않으면 컴파일 에러가 발생하여 프로그램 실행 자체가 불가능하다. |
-| ② RuntimeException (Unchecked Exception - 언체크 예외) | RuntimeException 및 이를 상속받은 모든 하위 클래스 (예: ArithmeticException, NullPointerException, ArrayIndexOutOfBoundsException 등) | 주로 프로그래머의 부주의나 논리적 실수(0으로 나누기, 배열 인덱스 초과, null 참조 등)로 인해 프로그램 실행(Runtime) 중에 발생하는 예외이다. 컴파일러가 예외 처리(try ~ catch나 throws) 여부를 검사하지 않는다(Unchecked). 따라서 throws에 명시하지 않아도 컴파일 에러가 발생하지 않으며, 예외가 실제로 발생하면 자동으로 호출한 메서드(`main()`) 쪽으로 던져진다. |
+| ① 일반 Exception (Checked Exception - 체크 예외) | RuntimeException을 제외한 모든 Exception의 하위 클래스 (예: FileNotFoundException, IOException 등) | 외부 환경(파일 없음, 네트워크 끊김 등)에 의해 발생할 수 있는 예외이므로, 컴파일러가 예외 처리 여부를 엄격하게 검사(Check)한다. 이 예외가 발생할 수 있는 코드는 반드시 try \~ catch로 감싸거나 throws로 명시해야 한다. 둘 중 하나라도 하지 않으면 컴파일 에러가 발생하여 프로그램 실행 자체가 불가능하다. |
+| ② RuntimeException (Unchecked Exception - 언체크 예외) | RuntimeException 및 이를 상속받은 모든 하위 클래스 (예: ArithmeticException, NullPointerException, ArrayIndexOutOfBoundsException 등) | 주로 프로그래머의 부주의나 논리적 실수(0으로 나누기, 배열 인덱스 초과, null 참조 등)로 인해 프로그램 실행(Runtime) 중에 발생하는 예외이다. 컴파일러가 예외 처리(try \~ catch나 throws) 여부를 검사하지 않는다(Unchecked). 따라서 throws에 명시하지 않아도 컴파일 에러가 발생하지 않으며, 예외가 실제로 발생하면 자동으로 호출한 메서드(`main()`) 쪽으로 던져진다. |
 
 ### 왜 RuntimeException은 명시를 강제하지 않는가?
 
-만약 RuntimeException까지 무조건 try ~ catch나 throws로 명시하도록 강제한다면, 프로그래머는 사소한 코드 한 줄을 작성할 때마다 예외 처리를 해야 한다. 예를 들어 단순한 나눗셈 연산이나 배열 접근을 할 때마다 다음처럼 코드를 짜야 하는 비효율이 발생한다.
+만약 RuntimeException까지 무조건 try \~ catch나 throws로 명시하도록 강제한다면, 프로그래머는 사소한 코드 한 줄을 작성할 때마다 예외 처리를 해야 한다. 예를 들어 단순한 나눗셈 연산이나 배열 접근을 할 때마다 다음처럼 코드를 짜야 하는 비효율이 발생한다.
 
 ```java
 // 만약 RuntimeException 도 예외 처리를 강제한다면,
@@ -238,7 +238,7 @@ int result = a / b;     // ArithmeticException 발생 가능 구간
 int value = arr[0];     // ArrayIndexOutOfBoundsException 발생 가능 구간
 ```
 
-이처럼 코드 전반에서 언제든 발생할 수 있는 예외이기 때문에, Java는 이를 프로그래머가 코드를 올바르게 작성하여 예방할 문제로 보고 throws 명시나 try ~ catch 작성을 강제하지 않는다.
+이처럼 코드 전반에서 언제든 발생할 수 있는 예외이기 때문에, Java는 이를 프로그래머가 코드를 올바르게 작성하여 예방할 문제로 보고 throws 명시나 try \~ catch 작성을 강제하지 않는다.
 
 ### 문제 코드에의 적용
 
@@ -253,7 +253,7 @@ public void process() throws FileNotFoundException   // ArithmeticException 생�
 }
 ```
 
-1. FileNotFoundException은 RuntimeException이 아닌 일반 Exception이므로, try ~ catch를 안 썼다면 `throws FileNotFoundException`을 무조건 적어야만 컴파일이 된다.
+1. FileNotFoundException은 RuntimeException이 아닌 일반 Exception이므로, try \~ catch를 안 썼다면 `throws FileNotFoundException`을 무조건 적어야만 컴파일이 된다.
 2. ArithmeticException은 RuntimeException의 자식 클래스이므로, throws에 적어도 되고 적지 않아도 된다. 적지 않더라도 실행 중에 예외가 발생하면 알아서 `main()` 메서드의 `catch(ArithmeticException e)` 블록으로 전달되어 정상적으로 처리된다.
 
 실행해서 두 catch를 모두 확인하려고 `process(int x)`로 x를 바꿔 가며 두 번 호출하였다.
@@ -326,7 +326,7 @@ public double getTax(int salary, double rate) throws NegativeSalary
 }
 ```
 
-**방식 B: 메서드 내부에서 try ~ catch로 직접 처리하는 경우**
+**방식 B: 메서드 내부에서 try \~ catch로 직접 처리하는 경우**
 
 ```java
 public double getTax(int salary, double rate)
@@ -348,7 +348,7 @@ public double getTax(int salary, double rate)
 
 1번 문제에서 다뤘듯, Java에서는 일반 클래스로는 예외를 발생(throw)시킬 수 없으며 반드시 Throwable 타입(또는 그 하위 클래스)이어야만 예외로 던지고 잡을 수 있다. 따라서 프로그래머가 직접 새로운 예외 클래스를 만들 때(사용자 정의 예외)는 Throwable의 하위 클래스인 Exception 또는 RuntimeException을 상속(extends)받아야만 예외 클래스로서 동작할 수 있다.
 
-- extends Exception 사용 시: Checked Exception이 되므로, `getTax()`에서 try ~ catch를 쓰지 않으면 선언부에 `throws NegativeSalary`를 필수로 적어야 한다.
+- extends Exception 사용 시: Checked Exception이 되므로, `getTax()`에서 try \~ catch를 쓰지 않으면 선언부에 `throws NegativeSalary`를 필수로 적어야 한다.
 - extends RuntimeException 사용 시: Unchecked Exception이 되므로, `throws NegativeSalary`를 생략해도 컴파일 에러가 나지 않는다.
 
 > ⚠ **주의:** `else new NegativeSalary();`처럼 객체를 생성(new)만 하면 예외가 발생하지 않는다. 반드시 앞에 throw 키워드를 붙여서 `else throw new NegativeSalary();` 형태로 작성해야 예외로 던져진다.

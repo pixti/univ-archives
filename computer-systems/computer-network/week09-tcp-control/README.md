@@ -1,8 +1,8 @@
-# Week 09: TCP와 혼잡 제어 (Chapter 3.5~3.7)
+# Week 09: TCP와 혼잡 제어 (Chapter 3.5\~3.7)
 
 [🏠 컴퓨터네트워크](../README.md)
 
-컴퓨터네트워크(GA1010) 9주차 정리이다. 교재 Chapter 3(Transport Layer)의 3.5~3.7을 다룬다. 3.1~3.4는 [6~7주차](../week06-07-transport-layer/README.md)에 있다.
+컴퓨터네트워크(GA1010) 9주차 정리이다. 교재 Chapter 3(Transport Layer)의 3.5\~3.7을 다룬다. 3.1\~3.4는 [6\~7주차](../week06-07-transport-layer/README.md)에 있다.
 
 > ⚠ **시험:** 3.5부터 기말고사 범위이다.
 
@@ -19,7 +19,7 @@
 | 3.5 | [TCP 개요와 세그먼트 구조](9-1-tcp-overview-and-segment.md) | TCP = GBN + SR, 흐름·혼잡 제어 미리 보기, 바이트 스트림과 메시지 경계, 전이중, 세그먼트 필드와 플래그, 바이트 단위 순서 번호, ACK = Seq + 데이터 길이 |
 | 3.5 | [TCP 신뢰성 있는 전송](9-2-tcp-reliable-transfer.md) | RTT 측정과 Karn 알고리즘, EWMA, DevRTT, RTO 계산 예, 송신자 이벤트, 재전송 시나리오, 지연 ACK, 빠른 재전송 |
 | 3.5 | [TCP 흐름 제어와 연결 관리](9-3-tcp-flow-control-and-connection.md) | 송수신 버퍼, rwnd, 슬라이딩 윈도우 예, TCP 타이머 4종, 3-way 핸드셰이크, 연결 종료와 TIME_WAIT, RST, netstat |
-| 3.6~3.7 | [혼잡 제어](9-4-congestion-control.md) | 혼잡의 원인과 비용, 손실 이벤트, AIMD, 슬로 스타트, 혼잡 회피, ssthresh, Tahoe·Reno, 처리율, 공정성, ECN |
+| 3.6\~3.7 | [혼잡 제어](9-4-congestion-control.md) | 혼잡의 원인과 비용, 손실 이벤트, AIMD, 슬로 스타트, 혼잡 회피, ssthresh, Tahoe·Reno, 처리율, 공정성, ECN |
 
 ## 핵심 정리
 

@@ -226,7 +226,7 @@ LOWERED : 3
 
 ### 이 문제에서만 import가 필요한 이유
 
-String 클래스에는 "정규식에 일치하는 개수를 세는" 메소드가 없다. 그래서 `find()`를 반복할 수 있는 Pattern / Matcher가 필요한데, 이 클래스들은 java.lang이 아니라 java.util.regex 패키지에 있어서 import해야 한다. 1 ~ 3번은 String의 matches / split / replaceAll만 썼는데, String은 java.lang 패키지라 자동으로 import되므로 import 문이 필요 없었다.
+String 클래스에는 "정규식에 일치하는 개수를 세는" 메소드가 없다. 그래서 `find()`를 반복할 수 있는 Pattern / Matcher가 필요한데, 이 클래스들은 java.lang이 아니라 java.util.regex 패키지에 있어서 import해야 한다. 1 \~ 3번은 String의 matches / split / replaceAll만 썼는데, String은 java.lang 패키지라 자동으로 import되므로 import 문이 필요 없었다.
 
 | 구분 | String 메소드 (matches, split, replaceAll) | Pattern / Matcher |
 |---|---|---|

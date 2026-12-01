@@ -821,7 +821,7 @@ public class ArrayArgument {
 
 - `increaseArray(array)`: 배열의 레퍼런스가 전달되므로 메소드 안에서 `arr[i]++`하면 main의 array 원소도 1씩 증가한다.
 - printArray도 static이다. static main에서 객체 없이 바로 호출하려면 static이어야 한다.
-- `rnd.nextInt()`는 int 범위 전체(음수 포함)의 난수이므로 실행할 때마다 값이 다르다. `rnd.nextInt(100)`처럼 범위를 주면 0 ~ 99이다.
+- `rnd.nextInt()`는 int 범위 전체(음수 포함)의 난수이므로 실행할 때마다 값이 다르다. `rnd.nextInt(100)`처럼 범위를 주면 0 \~ 99이다.
 
 ## 명령행 인수 (command-line arguments)
 
