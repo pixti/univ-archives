@@ -20,7 +20,7 @@
 
 | 단계 | 공부 방법 | 바로가기 |
 |---|---|---|
-| 1️⃣ 강의 | 강의 노트로 개념을 익히고, 예제 코드를 직접 실행해 결과를 확인한다. | 노트 [9-1](1-lecture/9-1_날짜와시간_DateTime.md) · [9-2](1-lecture/9-2_열거형_Enumeration.md) · [9-3](1-lecture/9-3_생성자와소멸자.md) · [예제 코드](1-lecture/code/README.md) |
+| 1️⃣ 강의 | 강의 노트로 개념을 익히고, 예제 코드를 직접 실행해 결과를 확인한다. | 노트 [9-1](1-lecture/9-1-date-and-time.md) · [9-2](1-lecture/9-2-enumeration.md) · [9-3](1-lecture/9-3-constructors-and-destructors.md) · [예제 코드](1-lecture/code/README.md) |
 | 2️⃣ 퀴즈 | 문제만 보고 답을 먼저 떠올린 뒤, 정답과 해설로 확인한다. | [퀴즈](2-quiz/README.md) |
 | 3️⃣ 실습 | 문제를 직접 풀어 본 뒤, 풀이 코드 · 실행 결과 · 해설과 비교한다. | [constructors](3-practice/constructors/README.md) · [datetime-enum](3-practice/datetime-enum/README.md) |
 | 4️⃣ 과제 | 실습에서 익힌 내용을 응용한다. ⚠ 표시한 자주 틀리는 부분을 다시 확인한다. | [전체](4-assignment/README.md) |
@@ -29,9 +29,9 @@
 
 | 차시 | 노트 | 주요 내용 |
 |---|---|---|
-| 9-1 | [날짜와 시간 (DateTime)](1-lecture/9-1_날짜와시간_DateTime.md) | 기존 `Date` / `Calendar`의 문제점(월이 0부터), 기계 시간 `Instant` vs 휴먼 시간, `LocalDateTime`(불변 객체, 팩토리 메소드, `plus` / `minus` / `with`, `DateTimeFormatter`), `ZonedDateTime`과 시간대, 실행 시간 측정(`currentTimeMillis` · `nanoTime` · `Duration`) |
-| 9-2 | [열거형 (Enumeration)](1-lecture/9-2_열거형_Enumeration.md) | `static final int` 상수의 문제점 4가지, `enum` 선언, 타입 안전성과 이름 공간, `values()`, `==` 비교, `switch`, `valueOf` · `ordinal` · `Month` / `DayOfWeek` |
-| 9-3 | [생성자와 소멸자](1-lecture/9-3_생성자와소멸자.md) | 생성자(반환형 없음, 기본 생성자), 생성자 중복 정의(오버로딩 규칙), `this(...)`로 다른 생성자 호출(⚠ JDK 25 JEP 513), `this.필드`, `final` · `static` 필드 초기화와 static 블록, 소멸자와 `finalize`(⚠ deprecated), 가비지 컬렉터 |
+| 9-1 | [날짜와 시간 (DateTime)](1-lecture/9-1-date-and-time.md) | 기존 `Date` / `Calendar`의 문제점(월이 0부터), 기계 시간 `Instant` vs 휴먼 시간, `LocalDateTime`(불변 객체, 팩토리 메소드, `plus` / `minus` / `with`, `DateTimeFormatter`), `ZonedDateTime`과 시간대, 실행 시간 측정(`currentTimeMillis` · `nanoTime` · `Duration`) |
+| 9-2 | [열거형 (Enumeration)](1-lecture/9-2-enumeration.md) | `static final int` 상수의 문제점 4가지, `enum` 선언, 타입 안전성과 이름 공간, `values()`, `==` 비교, `switch`, `valueOf` · `ordinal` · `Month` / `DayOfWeek` |
+| 9-3 | [생성자와 소멸자](1-lecture/9-3-constructors-and-destructors.md) | 생성자(반환형 없음, 기본 생성자), 생성자 중복 정의(오버로딩 규칙), `this(...)`로 다른 생성자 호출(⚠ JDK 25 JEP 513), `this.필드`, `final` · `static` 필드 초기화와 static 블록, 소멸자와 `finalize`(⚠ deprecated), 가비지 컬렉터 |
 
 ### 강의 예제 코드 ([`1-lecture/code/`](1-lecture/code/README.md))
 

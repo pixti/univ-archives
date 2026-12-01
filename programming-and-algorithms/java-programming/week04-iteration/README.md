@@ -18,7 +18,7 @@
 
 | 단계 | 공부 방법 | 바로가기 |
 |---|---|---|
-| 1️⃣ 강의 | 강의 노트로 개념을 익히고, 예제 코드를 직접 실행해 결과를 확인한다. | 노트 [4-1](1-lecture/4-1_while문.md) · [4-2](1-lecture/4-2_do-while문.md) · [4-3](1-lecture/4-3_for문.md) · [4-4](1-lecture/4-4_break_continue_이중for_foreach.md) · [예제 코드](1-lecture/code/README.md) |
+| 1️⃣ 강의 | 강의 노트로 개념을 익히고, 예제 코드를 직접 실행해 결과를 확인한다. | 노트 [4-1](1-lecture/4-1-while-loop.md) · [4-2](1-lecture/4-2-do-while-loop.md) · [4-3](1-lecture/4-3-for-loop.md) · [4-4](1-lecture/4-4-break-continue-nested-for-foreach.md) · [예제 코드](1-lecture/code/README.md) |
 | 2️⃣ 퀴즈 | 문제만 보고 답을 먼저 떠올린 뒤, 정답과 해설로 확인한다. | [퀴즈](2-quiz/README.md) |
 | 3️⃣ 실습 | 문제를 직접 풀어 본 뒤, 풀이 코드 · 실행 결과 · 해설과 비교한다. | [iteration1](3-practice/iteration1/README.md) · [iteration2](3-practice/iteration2/README.md) |
 | 4️⃣ 과제 | 실습에서 익힌 내용을 응용한다. ⚠ 표시한 자주 틀리는 부분을 다시 확인한다. | [iteration1](4-assignment/iteration1/README.md) · [iteration2](4-assignment/iteration2/README.md) |
@@ -27,10 +27,10 @@
 
 | 차시 | 노트 | 주요 내용 |
 |---|---|---|
-| 4-1 | [while 문](1-lecture/4-1_while문.md) | while, 합·곱 누적(0과 1로 초기화), 특정 구구단, 반복 횟수가 정해지지 않은 경우, 성적 처리, 메뉴 반복, 숫자 맞히기 |
-| 4-2 | [do-while 문](1-lecture/4-2_do-while문.md) | do-while(최소 1번 실행), 반복 여부 묻기, 메뉴 반복, 숫자 맞히기 게임 반복 |
-| 4-3 | [for 문](1-lecture/4-3_for문.md) | for, 파이썬 for → 자바 for, 반복 변수의 범위, 증감식의 여러 형태, 무한 반복, 팩토리얼, 3의 배수의 합 |
-| 4-4 | [break · continue · 이중 for · foreach](1-lecture/4-4_break_continue_이중for_foreach.md) | break, 소수 판별, continue, 이중 for(별 찍기·구구단), n보다 작은 소수, foreach, 학생 성적 처리 |
+| 4-1 | [while 문](1-lecture/4-1-while-loop.md) | while, 합·곱 누적(0과 1로 초기화), 특정 구구단, 반복 횟수가 정해지지 않은 경우, 성적 처리, 메뉴 반복, 숫자 맞히기 |
+| 4-2 | [do-while 문](1-lecture/4-2-do-while-loop.md) | do-while(최소 1번 실행), 반복 여부 묻기, 메뉴 반복, 숫자 맞히기 게임 반복 |
+| 4-3 | [for 문](1-lecture/4-3-for-loop.md) | for, 파이썬 for → 자바 for, 반복 변수의 범위, 증감식의 여러 형태, 무한 반복, 팩토리얼, 3의 배수의 합 |
+| 4-4 | [break · continue · 이중 for · foreach](1-lecture/4-4-break-continue-nested-for-foreach.md) | break, 소수 판별, continue, 이중 for(별 찍기·구구단), n보다 작은 소수, foreach, 학생 성적 처리 |
 
 ### 강의 예제 코드 ([`1-lecture/code/`](1-lecture/code/README.md))
 

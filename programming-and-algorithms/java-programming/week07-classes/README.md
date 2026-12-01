@@ -19,7 +19,7 @@
 
 | 단계 | 공부 방법 | 바로가기 |
 |---|---|---|
-| 1️⃣ 강의 | 강의 노트로 개념을 익히고, 예제 코드를 직접 실행해 결과를 확인한다. | 노트 [7-1](1-lecture/7-1_클래스정의_필드_메소드.md) · [7-2](1-lecture/7-2_this_정적필드_정적메소드.md) · [7-3](1-lecture/7-3_필드접근자_유효범위_오버로딩.md) · [7-4](1-lecture/7-4_메소드인수전달_명령행인수.md) · [7-5](1-lecture/7-5_내부클래스.md) · [7-6](1-lecture/7-6_패키지.md) · [예제 코드](1-lecture/code/README.md) |
+| 1️⃣ 강의 | 강의 노트로 개념을 익히고, 예제 코드를 직접 실행해 결과를 확인한다. | 노트 [7-1](1-lecture/7-1-class-definition-fields-methods.md) · [7-2](1-lecture/7-2-this-static-fields-static-methods.md) · [7-3](1-lecture/7-3-access-modifiers-scope-overloading.md) · [7-4](1-lecture/7-4-argument-passing-command-line-arguments.md) · [7-5](1-lecture/7-5-inner-classes.md) · [7-6](1-lecture/7-6-packages.md) · [예제 코드](1-lecture/code/README.md) |
 | 2️⃣ 퀴즈 | 문제만 보고 답을 먼저 떠올린 뒤, 정답과 해설로 확인한다. | [퀴즈](2-quiz/README.md) |
 | 3️⃣ 실습 | 문제를 직접 풀어 본 뒤, 풀이 코드 · 실행 결과 · 해설과 비교한다. | [classes1](3-practice/classes1/README.md) · [classes2](3-practice/classes2/README.md) |
 | 4️⃣ 과제 | 실습에서 익힌 내용을 응용한다. ⚠ 표시한 자주 틀리는 부분을 다시 확인한다. | [classes1](4-assignment/classes1/README.md) · [classes2](4-assignment/classes2/README.md) |
@@ -28,12 +28,12 @@
 
 | 차시 | 노트 | 주요 내용 |
 |---|---|---|
-| 7-1 | [클래스 정의 · 필드 · 메소드](1-lecture/7-1_클래스정의_필드_메소드.md) | 클래스와 객체, `new`와 레퍼런스, 필드 선언(객체마다 따로 존재), 레퍼런스 타입 필드, 메소드 정의와 호출, [실습] 학생 성적 클래스 |
-| 7-2 | [this · 정적 필드 · 정적 메소드](1-lecture/7-2_this_정적필드_정적메소드.md) | `this`(현재 객체의 레퍼런스), 정적 필드(클래스당 하나, 객체끼리 공유), 정적 메소드(객체 없이 `클래스명.메소드()`), `static final` 상수, [실습] 수학 라이브러리 |
-| 7-3 | [필드 접근자 · 유효 범위 · 오버로딩](1-lecture/7-3_필드접근자_유효범위_오버로딩.md) | `public` · `private` · default, getter / setter와 캡슐화, 변수의 유효 범위(필드 · 지역 변수 · 블록), 메소드 중복정의(오버로딩), [실습] 사각형 · 정수 클래스 |
-| 7-4 | [메소드 인수 전달 · 명령행 인수](1-lecture/7-4_메소드인수전달_명령행인수.md) | 값에 의한 전달(기본 자료형) vs 레퍼런스 전달(배열 · 객체), swap 예제, 배열 인수, `String[] args`와 명령행 인수 |
-| 7-5 | [내부 클래스](1-lecture/7-5_내부클래스.md) | 내부 클래스, `외부객체.new 내부클래스()`, 메소드 내부 클래스, [실습] 내부 클래스 vs 일반 클래스 비교 |
-| 7-6 | [패키지](1-lecture/7-6_패키지.md) | 패키지와 폴더 구조, 이클립스에서 패키지 만들기, 콘솔에서 `javac -d .`로 컴파일하고 `java 패키지.클래스`로 실행 (⚠ `wrong name` 오류) |
+| 7-1 | [클래스 정의 · 필드 · 메소드](1-lecture/7-1-class-definition-fields-methods.md) | 클래스와 객체, `new`와 레퍼런스, 필드 선언(객체마다 따로 존재), 레퍼런스 타입 필드, 메소드 정의와 호출, [실습] 학생 성적 클래스 |
+| 7-2 | [this · 정적 필드 · 정적 메소드](1-lecture/7-2-this-static-fields-static-methods.md) | `this`(현재 객체의 레퍼런스), 정적 필드(클래스당 하나, 객체끼리 공유), 정적 메소드(객체 없이 `클래스명.메소드()`), `static final` 상수, [실습] 수학 라이브러리 |
+| 7-3 | [필드 접근자 · 유효 범위 · 오버로딩](1-lecture/7-3-access-modifiers-scope-overloading.md) | `public` · `private` · default, getter / setter와 캡슐화, 변수의 유효 범위(필드 · 지역 변수 · 블록), 메소드 중복정의(오버로딩), [실습] 사각형 · 정수 클래스 |
+| 7-4 | [메소드 인수 전달 · 명령행 인수](1-lecture/7-4-argument-passing-command-line-arguments.md) | 값에 의한 전달(기본 자료형) vs 레퍼런스 전달(배열 · 객체), swap 예제, 배열 인수, `String[] args`와 명령행 인수 |
+| 7-5 | [내부 클래스](1-lecture/7-5-inner-classes.md) | 내부 클래스, `외부객체.new 내부클래스()`, 메소드 내부 클래스, [실습] 내부 클래스 vs 일반 클래스 비교 |
+| 7-6 | [패키지](1-lecture/7-6-packages.md) | 패키지와 폴더 구조, 이클립스에서 패키지 만들기, 콘솔에서 `javac -d .`로 컴파일하고 `java 패키지.클래스`로 실행 (⚠ `wrong name` 오류) |
 
 ### 강의 예제 코드 ([`1-lecture/code/`](1-lecture/code/README.md))
 
@@ -58,7 +58,7 @@
 | [MyRectangleInnerPoint.java](1-lecture/code/README.md#내부-클래스와-일반-클래스로-선언할-경우의-차이) | 7-5 | [실습] MyPoint를 **내부 클래스**로 (내부 vs 일반 클래스 비교표) |
 | [MyRectangleOuterPoint.java](1-lecture/code/README.md#내부-클래스와-일반-클래스로-선언할-경우의-차이-1) | 7-5 | [실습] MyPoint를 **일반 클래스**로 (getter / setter를 거쳐야 함) |
 
-7-6(패키지)은 콘솔과 이클립스에서 직접 해 보는 실습이라 예제 파일 대신 [강의 노트](1-lecture/7-6_패키지.md)에 과정을 정리하였다.
+7-6(패키지)은 콘솔과 이클립스에서 직접 해 보는 실습이라 예제 파일 대신 [강의 노트](1-lecture/7-6-packages.md)에 과정을 정리하였다.
 
 ## 2️⃣ 퀴즈 ([`2-quiz/`](2-quiz/README.md))
 
