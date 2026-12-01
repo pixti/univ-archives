@@ -828,7 +828,7 @@ hoho
   public static void print() { System.out.println("hoho"); }   // ✅ static 메소드는 가능
   ```
 
-### 퀴즈 2번 (7) ~ (9)
+### 퀴즈 2번 (7) \~ (9)
 
 - 인터페이스는 모든 메소드들이 추상 메소드(abstract)인 형태라고 보면 된다. 메소드만 선언하는 것이 아니라 필드도 올 수 있지만, 일반 필드가 아니라 static 필드만 올 수 있다. 그래서 "필드는 올 수 없고 추상 메소드만 올 수 있다"는 X이다(상수 필드 public static final이 올 수 있다).
 - 인터페이스에는 정적 메소드가 올 수 있다 → O. Java 8부터이며 `인터페이스이름.정적메소드()`로 호출한다.
@@ -1603,7 +1603,7 @@ equals : true
   int n2 = dObj;              // ❌ 오류 발생 : error: incompatible types: Double cannot be converted to int
   int n = dObj.intValue();    // ✅ 메소드로 직접 변환 (소수점 이하 버림 → 1)
   ```
-- 포장 객체끼리 값을 비교할 때는 `==`가 아니라 `equals()`를 쓴다(String과 같은 이유: `==`는 참조 비교). `Integer.valueOf`는 -128 ~ 127은 미리 만든 객체를 재사용해서 `==`가 우연히 true가 될 수 있어 더 헷갈린다.
+- 포장 객체끼리 값을 비교할 때는 `==`가 아니라 `equals()`를 쓴다(String과 같은 이유: `==`는 참조 비교). `Integer.valueOf`는 -128 \~ 127은 미리 만든 객체를 재사용해서 `==`가 우연히 true가 될 수 있어 더 헷갈린다.
 - 포장 클래스가 필요한 대표적인 곳은 `ArrayList<Integer>`처럼 객체만 담을 수 있는 컬렉션과 null이 필요한 값이다.
 - `Integer.parseInt("123")`처럼 문자열을 기본형으로 바꾸는 static 메소드도 포장 클래스에 있다.
 

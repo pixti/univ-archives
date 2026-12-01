@@ -180,7 +180,7 @@ public class MultiplesOfThree {
 
 - i를 3부터 시작해서 3씩 증가시키므로 3의 배수만 돈다. 1부터 1씩 증가하며 `if (i % 3 == 0)`으로 거르는 방법도 있지만 반복 횟수가 3배이다.
 - 0은 3의 배수이지만 문제의 출력 예가 \[3]부터 시작하므로 i = 3에서 시작하였다.
-- 입력이 0 ~ 2이면 조건 `i <= num`이 처음부터 거짓이므로 아무것도 출력하지 않는다.
+- 입력이 0 \~ 2이면 조건 `i <= num`이 처음부터 거짓이므로 아무것도 출력하지 않는다.
 - i는 else 블록 안에서만 쓰지만, 선언은 블록 밖에서 하였다(`int num, i;`). 블록 안에서 `int i = 3;`으로 선언해도 된다(퀴즈 "선언 위치" 참고).
 - 리팩터링 버전은 MultiplesOfThreeRefactored.java이다.
 
@@ -340,9 +340,9 @@ public class PythagoreanTriple {
 
 | 반복문 | 범위 |
 |---|---|
-| `while (c <= 100)` | c가 1 ~ 100까지 반복 |
-| `while (a < c)` | a가 1 ~ c-1까지 반복 |
-| `while (b < c)` | b가 1 ~ c-1까지 반복 |
+| `while (c <= 100)` | c가 1 \~ 100까지 반복 |
+| `while (a < c)` | a가 1 \~ c-1까지 반복 |
+| `while (b < c)` | b가 1 \~ c-1까지 반복 |
 
 - 빗변 c가 가장 긴 변이므로 a, b는 c보다 작은 값만 보면 된다(`a < c`, `b < c`).
 - while로 3중 반복을 만들 때는 안쪽 변수를 바깥 반복 안에서 다시 1로 초기화해야 한다. c가 바뀔 때마다 `a = 1;`, a가 바뀔 때마다 `b = 1;`을 한다. 빼먹으면 두 번째 c부터 안쪽 반복이 돌지 않는다. 실습 Pyramid의 `col = 0;`과 같은 이야기이다.
@@ -487,7 +487,7 @@ public class RockPaperScissorsRepeat {
 - `random.nextInt(3)`은 0, 1, 2 중 하나이므로 1을 더해 1, 2, 3으로 만든다.
 - 승리 조건은 가위(1) > 보(3), 바위(2) > 가위(1), 보(3) > 바위(2)이다.
 - "Y"(대문자)를 넣으면 `equals("y")`가 거짓이라 종료된다. 대소문자를 모두 받으려면 `answer.equalsIgnoreCase("y")`를 쓴다.
-- 1 ~ 3이 아닌 수를 넣어도 검사하지 않는다. 예를 들어 5를 넣으면 비기지도 이기지도 않으므로 "졌습니다."가 나온다. 리팩터링 버전에서 `isValidMove()`로 검사한다.
+- 1 \~ 3이 아닌 수를 넣어도 검사하지 않는다. 예를 들어 5를 넣으면 비기지도 이기지도 않으므로 "졌습니다."가 나온다. 리팩터링 버전에서 `isValidMove()`로 검사한다.
 - 리팩터링 버전은 RockPaperScissorsRepeatRefactored.java이다.
 
 ## 반복문1 - 4번 문제 (리팩터링 버전)
@@ -651,7 +651,7 @@ public class RockPaperScissorsRepeatRefactored {
 - main의 반복 조건이 boolean 변수 continuePlaying이라 "계속할지"가 이름에 드러난다.
 - `sc.next().trim().toLowerCase()`로 앞뒤 공백을 제거하고 소문자로 바꾸므로 "Y"도 계속으로 처리된다.
 - "y"를 상수 쪽에 두고 `CONTINUE_YES.equals(answer)`로 비교한다. answer가 null이어도 NullPointerException이 나지 않는 습관적인 작성법이다.
-- Random 대신 `Math.random()`을 사용한다. 0.0 이상 1.0 미만 실수에 3을 곱하면 0.0 ~ 2.999…이고, (int)로 0 ~ 2를 만든 뒤 1을 더한다.
+- Random 대신 `Math.random()`을 사용한다. 0.0 이상 1.0 미만 실수에 3을 곱하면 0.0 \~ 2.999…이고, (int)로 0 \~ 2를 만든 뒤 1을 더한다.
 - `isValidMove()`는 반복문2 리팩터링 버전과 같은 코드이다.
 - 반복은 모두 while이므로 반복문1 과제 조건은 지켰다.
 

@@ -57,7 +57,7 @@
 
 | 파일 | 내용 |
 |---|---|
-| [StringQuiz.java](2-quiz/README.md#문자열-string--stringbuilder--정규식) | 문자열 1~11번: String 생성, `equals` vs `==`, `compareTo`, 검색·조작 메소드(⚠ 5번 `substring(20)` 예외), `split`, `matches`, StringBuilder `replace`·`capacity`, Pattern/Matcher 빈칸 채우기, StringBuilder 메소드 |
+| [StringQuiz.java](2-quiz/README.md#문자열-string--stringbuilder--정규식) | 문자열 1\~11번: String 생성, `equals` vs `==`, `compareTo`, 검색·조작 메소드(⚠ 5번 `substring(20)` 예외), `split`, `matches`, StringBuilder `replace`·`capacity`, Pattern/Matcher 빈칸 채우기, StringBuilder 메소드 |
 
 ## 3️⃣ 실습 (`3-practice/`)
 

@@ -4,17 +4,17 @@
 
 | 파일 | 내용 |
 |---|---|
-| [LinkedListAssignment.java](#1-linkedlist-과제-a--e) | 1. LinkedList 과제 (a) ~ (e): `descendingIterator()` · `getFirst()` / `getLast()`(⚠ 빈 리스트) · `contains()` · ArrayList로 변환(⚠ 대입은 변환이 아님) · `isEmpty()` / `clear()` |
+| [LinkedListAssignment.java](#1-linkedlist-과제-a--e) | 1. LinkedList 과제 (a) \~ (e): `descendingIterator()` · `getFirst()` / `getLast()`(⚠ 빈 리스트) · `contains()` · ArrayList로 변환(⚠ 대입은 변환이 아님) · `isEmpty()` / `clear()` |
 | [ScoreTest.java](#2-장기-자랑-심사-점수-집계-scoretest) | 2. 장기 자랑 심사 점수 집계: `ArrayList<Double>`, `Collections.min()` / `max()`, ⚠ `remove()`의 두 가지 버전 |
 | [Dictionary.java](#3-영어-사전-dictionary) | 3. 영어 사전: `HashMap<String, String>`의 `put()` · `get()` · `remove()` · `containsKey()`, ⚠ `nextInt()`와 `nextLine()`을 섞으면 생기는 버그 |
 | [StudentManager.java](#4-학생-정보-관리-studentmanager) | 4. 학생 정보 관리: `LinkedList<Student>`, getter / setter, ⚠ 객체 리스트에서 `contains()`를 못 쓰는 이유, ⚠ 삭제는 Iterator의 `remove()` |
 | [Lotto.java](#5-로또-번호-생성기-lotto) | 5. 로또 번호 생성기: `HashSet<Integer>`로 중복 제거, ⚠ `Random.nextInt(n)`의 범위 |
 
-원래는 이클립스에서 LinkedList 과제를 모두 `Exercise` 클래스로, 나머지는 `ScoreTest`, `Dictionary`, `StudentManager`, `Lotto` 클래스로 작성했다. LinkedList 과제 (a) ~ (e)는 한 파일에서 실행하려고 `a()` ~ `e()` 메소드로 나누었다. 💡 표시가 있는 줄은 해설을 확인하려고 덧붙인 코드이다.
+원래는 이클립스에서 LinkedList 과제를 모두 `Exercise` 클래스로, 나머지는 `ScoreTest`, `Dictionary`, `StudentManager`, `Lotto` 클래스로 작성했다. LinkedList 과제 (a) \~ (e)는 한 파일에서 실행하려고 `a()` \~ `e()` 메소드로 나누었다. 💡 표시가 있는 줄은 해설을 확인하려고 덧붙인 코드이다.
 
 ---
 
-## 1. LinkedList 과제 (a) ~ (e)
+## 1. LinkedList 과제 (a) \~ (e)
 
 `12강 과제` · 📄 [`LinkedListAssignment.java`](LinkedListAssignment.java)
 
@@ -190,7 +190,7 @@ Check the above linked list is empty or not! true
 
 ### LinkedList란?
 
-원소들을 **노드(상자)**에 담고, 각 노드가 **앞·뒤 노드의 주소를 기억**해서 사슬처럼 연결한 리스트이다. 자바의 LinkedList는 양쪽 방향으로 연결된 **이중 연결 리스트**이고, 맨 앞 노드(head)와 맨 뒤 노드(tail)를 항상 알고 있다. → 강의 노트 [12-4](../../1-lecture/12-4-queue-priorityqueue-linkedlist.md)
+원소들을 **노드**(상자)에 담고, 각 노드가 **앞·뒤 노드의 주소를 기억**해서 사슬처럼 연결한 리스트이다. 자바의 LinkedList는 양쪽 방향으로 연결된 **이중 연결 리스트**이고, 맨 앞 노드(head)와 맨 뒤 노드(tail)를 항상 알고 있다. → 강의 노트 [12-4](../../1-lecture/12-4-queue-priorityqueue-linkedlist.md)
 
 ```text
 null ← [Red] ⇄ [Green] ⇄ [Black] ⇄ [Pink] ⇄ [orange] → null
@@ -273,7 +273,7 @@ Collections.reverse(copy);   // [orange, Pink, Black, Green, Red]
   head                                 tail
 ```
 
-- LinkedList는 head와 tail의 주소를 항상 기억하므로 두 메소드 모두 노드를 따라갈 필요 없이 바로 꺼내는 **O(1)**이다.
+- LinkedList는 head와 tail의 주소를 항상 기억하므로 두 메소드 모두 노드를 따라갈 필요 없이 바로 꺼내는 **O**(1)이다.
 - 이 두 메소드도 (a)의 `descendingIterator()`처럼 `Deque` 인터페이스의 메소드라서, 변수를 `LinkedList`로 선언해야 쓸 수 있다.
 
 > 💡 **참고:** Java 21부터는 `List`에도 `getFirst()`, `getLast()`가 추가되어(`SequencedCollection`) ArrayList에서도 쓸 수 있다. Java 17 이하라면 LinkedList에서만 쓸 수 있다고 알아 두면 된다.
@@ -479,7 +479,7 @@ public class ScoreTest {
 ```
 <!-- /code -->
 
-**이 코드의 실행 예** (입력: 1 ~ 10)
+**이 코드의 실행 예** (입력: 1 \~ 10)
 
 ```text
 점수를 입력하시오. : 1
@@ -1003,7 +1003,7 @@ StudentManager  : LinkedList<Student>로 여러 학생 관리, 메뉴 처리
 
 > ⚠ **주의: 삭제는 Iterator의 `remove()`로** — collections1 3-(e)에서 for-each 안에서 `list.remove()`를 하면 `ConcurrentModificationException`이 난다고 배웠다. 그래서 삭제는 Iterator로 돌면서 `it.remove()`를 쓴다(방금 `next()`로 꺼낸 학생을 삭제).
 >
-> 1-(a)에서 비교했듯이 LinkedList는 노드의 연결만 바꾸면 되기 때문에, Iterator로 위치를 찾은 뒤 지우는 작업이 **O(1)**로 빠르다. 이 문제에서 LinkedList를 쓰는 이유가 여기에 있다. Java 8 이상이라면 한 줄로도 쓸 수 있다.
+> 1-(a)에서 비교했듯이 LinkedList는 노드의 연결만 바꾸면 되기 때문에, Iterator로 위치를 찾은 뒤 지우는 작업이 **O**(1)로 빠르다. 이 문제에서 LinkedList를 쓰는 이유가 여기에 있다. Java 8 이상이라면 한 줄로도 쓸 수 있다.
 > ```java
 > boolean removed = list.removeIf(s -> s.getId().equals(id));
 > if (!removed) System.out.println("찾는 이름이 없습니다.");
@@ -1068,12 +1068,12 @@ public class Lotto {
 
 추가로 10만 번 돌려서 확인했다. 번호는 항상 정확히 6개였고, 가장 작은 번호는 1, 가장 큰 번호는 45였다.
 
-> 💡 **참고:** 문제에는 "0부터 45 사이의 난수"라고 되어 있지만, 0번 공은 없으니 1 ~ 45가 맞다. 그래서 `nextInt(45) + 1`로 만들었다(아래 ② 참고).
+> 💡 **참고:** 문제에는 "0부터 45 사이의 난수"라고 되어 있지만, 0번 공은 없으니 1 \~ 45가 맞다. 그래서 `nextInt(45) + 1`로 만들었다(아래 ② 참고).
 
 ### 1. 풀이 과정
 
 1. **Set 준비:** 로또 번호는 중복되면 안 되므로 `HashSet<Integer>`를 쓴다.
-2. **난수 발생:** `Random`으로 1 ~ 45 사이의 수를 만든다.
+2. **난수 발생:** `Random`으로 1 \~ 45 사이의 수를 만든다.
 3. **추가 반복:** `add()`로 넣다가 **Set의 크기가 6이 되면** 멈춘다. 같은 번호가 나오면 Set이 알아서 무시하기 때문에, 그 번은 크기가 늘지 않고 한 번 더 뽑는다.
 4. **출력:** for-each로 Set의 번호를 하나씩 출력한다.
 
@@ -1102,15 +1102,15 @@ t.add(5);   // false (이미 있음 → 무시)
 
 | 코드 | 나오는 수 |
 |---|---|
-| `rand.nextInt(45)` | 0 ~ 44 (45는 안 나옴) |
-| `rand.nextInt(45) + 1` | 1 ~ 45 ✅ |
-| `rand.nextInt(46)` | 0 ~ 45 (0이 나올 수 있어 ❌) |
+| `rand.nextInt(45)` | 0 \~ 44 (45는 안 나옴) |
+| `rand.nextInt(45) + 1` | 1 \~ 45 ✅ |
+| `rand.nextInt(46)` | 0 \~ 45 (0이 나올 수 있어 ❌) |
 
-`nextInt(n)`은 **0 이상 n 미만**이다. collections1 4-(e)의 `subList(from, to)`처럼 끝 숫자는 포함되지 않는다. 그래서 1부터 시작하게 하려면 +1을 한다. `Math.random()`으로도 같은 범위를 만들 수 있다(`int num = (int) (Math.random() * 45) + 1;` → 0.0 이상 1.0 미만 × 45 = 0 ~ 44 → +1).
+`nextInt(n)`은 **0 이상 n 미만**이다. collections1 4-(e)의 `subList(from, to)`처럼 끝 숫자는 포함되지 않는다. 그래서 1부터 시작하게 하려면 +1을 한다. `Math.random()`으로도 같은 범위를 만들 수 있다(`int num = (int) (Math.random() * 45) + 1;` → 0.0 이상 1.0 미만 × 45 = 0 \~ 44 → +1).
 
 **③ 출력 순서** — 실행 결과의 번호가 뽑은 순서도, 크기순도 아닌 것은 HashSet이 **순서를 보장하지 않기** 때문이다(collections1 3-(a)). 실제 로또처럼 작은 수부터 보여 주려면 `TreeSet<Integer>`를 쓰면 된다. `new HashSet<>()`을 `new TreeSet<>()`으로 바꾸기만 하면 `로또 번호 : 7 10 16 19 41 44`처럼 정렬되어 나온다.
 
-> 💡 **참고: 다른 풀이 — 섞어서 앞 6개 뽑기** — 1 ~ 45를 리스트에 다 넣고 `Collections.shuffle()`로 섞은 뒤 앞에서 6개를 꺼내도 된다. 중복 검사 자체가 필요 없는 방법이다.
+> 💡 **참고: 다른 풀이 — 섞어서 앞 6개 뽑기** — 1 \~ 45를 리스트에 다 넣고 `Collections.shuffle()`로 섞은 뒤 앞에서 6개를 꺼내도 된다. 중복 검사 자체가 필요 없는 방법이다.
 > ```java
 > List<Integer> balls = new ArrayList<>();
 > for (int i = 1; i <= 45; i++) balls.add(i);

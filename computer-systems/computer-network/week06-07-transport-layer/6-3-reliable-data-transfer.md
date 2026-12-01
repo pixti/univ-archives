@@ -1,6 +1,6 @@
 # 6-3. 신뢰성 있는 데이터 전송의 원리 (3.4 rdt)
 
-[🏠 6~7주차 학습 가이드](README.md) · [◀ 6-2. UDP와 체크섬](6-2-udp-and-checksum.md) · 다음: [6-4. Go-Back-N과 Selective Repeat ▶](6-4-go-back-n-and-selective-repeat.md)
+[🏠 6\~7주차 학습 가이드](README.md) · [◀ 6-2. UDP와 체크섬](6-2-udp-and-checksum.md) · 다음: [6-4. Go-Back-N과 Selective Repeat ▶](6-4-go-back-n-and-selective-repeat.md)
 
 ---
 

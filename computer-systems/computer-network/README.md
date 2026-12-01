@@ -18,10 +18,10 @@
 |---|---|---|---|
 | 1 | [인터넷 개요 (Chapter 1)](week01-internet-overview/README.md) | 인터넷과 프로토콜, 네트워크 엣지, 네트워크 코어(패킷·서킷 스위칭), 지연·손실·처리율, 프로토콜 계층과 캡슐화 | 중간 |
 | 2 | [네트워크 모델](week02-network-models/README.md) | 계층화, OSI 7계층, TCP/IP 모델과 계층별 장치, LAN·MAN·WAN | 중간 |
-| 3~4 | [응용 계층 (Chapter 2)](week03-04-application-layer/README.md) | 클라이언트-서버와 P2P, 포트 번호, TCP·UDP, 전자 메일(SMTP, MIME, Base64, POP3, IMAP), DNS | 중간 |
+| 3\~4 | [응용 계층 (Chapter 2)](week03-04-application-layer/README.md) | 클라이언트-서버와 P2P, 포트 번호, TCP·UDP, 전자 메일(SMTP, MIME, Base64, POP3, IMAP), DNS | 중간 |
 | 5 | [데이터 흐름](week05-data-flow/README.md) | 상위 계층 식별 정보, IP와 MAC 주소, 신뢰성, 계층별 헤더와 구간별 주소 변화 | 중간 |
-| 6~7 | [전송 계층 (Chapter 3.1~3.4)](week06-07-transport-layer/README.md) | 다중화·역다중화, UDP와 체크섬, rdt 1.0~3.0, Go-Back-N, Selective Repeat | 중간 |
-| 9 | [TCP와 혼잡 제어 (Chapter 3.5~3.7)](week09-tcp-control/README.md) | TCP 세그먼트, 순서 번호·ACK, RTT·RTO, 빠른 재전송, 흐름 제어, 연결 관리, 혼잡 제어(Tahoe·Reno) | 기말 |
+| 6\~7 | [전송 계층 (Chapter 3.1\~3.4)](week06-07-transport-layer/README.md) | 다중화·역다중화, UDP와 체크섬, rdt 1.0\~3.0, Go-Back-N, Selective Repeat | 중간 |
+| 9 | [TCP와 혼잡 제어 (Chapter 3.5\~3.7)](week09-tcp-control/README.md) | TCP 세그먼트, 순서 번호·ACK, RTT·RTO, 빠른 재전송, 흐름 제어, 연결 관리, 혼잡 제어(Tahoe·Reno) | 기말 |
 | 10 | [IP 주소](week10-ip-addressing/README.md) | Network ID·Host ID, 클래스, 특수 주소, 서브넷팅, VLSM, 게이트웨이, 수퍼넷팅 | 기말 |
 | 11 | [NAT, DHCP, IP 프로토콜 (Chapter 4)](week11-ip-protocol/README.md) | NAT 유형과 PAT, DHCP 메시지와 Relay Agent, IPv4 헤더, MTU·MSS, 단편화, IPv6, 터널링 | 기말 |
 | 12 | [라우팅 프로토콜 기본 개념](week12-routing-basics/README.md) | 라우팅 테이블, 정적·디폴트·동적 라우팅, IGP·EGP와 AS, 관리 거리, 메트릭 | 기말 |

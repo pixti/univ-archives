@@ -104,7 +104,7 @@ Checking Port number 81 ==> not connected
 - 81번은 응답이 없어 연결 시간 초과(`ConnectException: Connection timed out`)가 난다. 이 예외는 `SocketException`의 하위 클래스이므로 `"not connected"`가 출력된다. 이 PC에서는 81번 검사에 약 21초가 걸렸다(Windows의 기본 연결 시간 제한).
 - `"not connected"`는 `System.err`로 출력하므로, 터미널에서는 같은 줄에 보이지만 표준 출력만 파일로 저장하면 빠진다.
 
-> ⚠ **주의:** 검사 범위를 넓히면(예: 1 ~ 1024) 응답 없는 포트마다 수십 초씩 기다리므로 매우 오래 걸린다. 또 남의 서버 포트를 대량으로 검사하는 것은 포트 스캔으로 취급되어 차단될 수 있다. 연습은 범위를 좁게 하거나 `localhost`로 한다. 연결 시간 제한을 줄이려면 빈 소켓을 만든 뒤 `cliSocket.connect(new InetSocketAddress(host, i), 1000)`처럼 제한 시간(밀리초)을 주는 `connect()`를 쓴다.
+> ⚠ **주의:** 검사 범위를 넓히면(예: 1 \~ 1024) 응답 없는 포트마다 수십 초씩 기다리므로 매우 오래 걸린다. 또 남의 서버 포트를 대량으로 검사하는 것은 포트 스캔으로 취급되어 차단될 수 있다. 연습은 범위를 좁게 하거나 `localhost`로 한다. 연결 시간 제한을 줄이려면 빈 소켓을 만든 뒤 `cliSocket.connect(new InetSocketAddress(host, i), 1000)`처럼 제한 시간(밀리초)을 주는 `connect()`를 쓴다.
 
 ## 소켓의 주소 정보 확인 (SocketMethods_Example)
 

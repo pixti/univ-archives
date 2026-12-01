@@ -31,7 +31,7 @@ flowchart LR
 | 성질 | 뜻 | 설명 |
 |---|---|---|
 | **A**tomicity (원자성) | All or nothing | 트랜잭션의 모든 작업이 수행되거나, 하나도 수행되지 않는다. 모든 태스크가 성공하거나 모든 태스크가 실패한다. |
-| **C**onsistency (일관성) | 올바른 상태 유지 | 트랜잭션 전후에 DB가 **올바른 상태**(도메인의 제약과 규칙)를 지킨다. 예: 잔액(돈)은 0 이상, 고등학교 학년은 1~3, 기본 키는 NOT NULL이고 UNIQUE |
+| **C**onsistency (일관성) | 올바른 상태 유지 | 트랜잭션 전후에 DB가 **올바른 상태**(도메인의 제약과 규칙)를 지킨다. 예: 잔액(돈)은 0 이상, 고등학교 학년은 1\~3, 기본 키는 NOT NULL이고 UNIQUE |
 | **I**solation (격리성, 고립성) | 트랜잭션 간 간섭 없음 | 여러 트랜잭션을 동시에 실행한 결과가, 그 트랜잭션들을 **순서대로 하나씩** 실행한 결과와 같아야 한다. |
 | **D**urability (지속성) | 커밋은 영구적 | 한번 커밋된 트랜잭션은 시스템 장애(정전, 충돌)가 나도 커밋된 상태로 남는다. |
 
@@ -142,7 +142,7 @@ sequenceDiagram
 
 > ⚠ **주의: 이름과 상수값**
 > - 슬라이드 표의 "Serializable Read", "SERIABLIZABLE"은 오타이다. 정식 이름은 **SERIALIZABLE**이다.
-> - level 0~3은 단계를 나타낸 번호이다. JDBC의 상수값은 다르다(JDK에서 확인).
+> - level 0\~3은 단계를 나타낸 번호이다. JDBC의 상수값은 다르다(JDK에서 확인).
 > ```text
 > Connection.TRANSACTION_NONE = 0
 > Connection.TRANSACTION_READ_UNCOMMITTED = 1
@@ -257,7 +257,7 @@ public void write(BoardDTO board) throws SQLException {
 
 **제대로 되지 않는다.** 각 DAO가 `dataSource.getConnection()`으로 **서로 다른 커넥션**(A, B)을 빌리고, auto-commit이므로 각 SQL이 따로 커밋된다. `increasePoint`에서 오류가 나도 `insert`는 이미 커밋되었으므로 되돌릴 수 없다. 트랜잭션은 **커넥션 단위**이기 때문이다.
 
-> ⚠ **주의:** 슬라이드의 `BoardDAO.insert`는 열 이름을 `content`, getter를 `getContent()`로 썼다. 1~2주차의 `board` 테이블과 `BoardDTO`는 **`contents`** 이므로 실제로는 `contents`, `getContents()`이다.
+> ⚠ **주의:** 슬라이드의 `BoardDAO.insert`는 열 이름을 `content`, getter를 `getContent()`로 썼다. 1\~2주차의 `board` 테이블과 `BoardDTO`는 **`contents`** 이므로 실제로는 `contents`, `getContents()`이다.
 
 ### 트랜잭션을 관리하려면 (복잡해짐)
 

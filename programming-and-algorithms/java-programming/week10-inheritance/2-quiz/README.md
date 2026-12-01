@@ -58,7 +58,7 @@
 
 ## 1. 다음 질문에 간단히 답하라.
 
-(1) ~ (4)의 코드 예제는 1-lecture/code/MethodOverridingTest.java, (5)는 1-lecture/code/AccessControlTest.java, OtherPackageAccessTest.java에 있다.
+(1) \~ (4)의 코드 예제는 1-lecture/code/MethodOverridingTest.java, (5)는 1-lecture/code/AccessControlTest.java, OtherPackageAccessTest.java에 있다.
 
 **(1) 자식 클래스에서 재정의된 부모 클래스의 메서드를 호출하려면 어떻게 해야 하나?**
 
@@ -137,7 +137,7 @@ static void q1() {
 
 ## 2. 아래의 질문에 O, X 를 하시오.
 
-(1), (3)의 예제는 1-lecture/code/ConstructorOrderTest.java, ConstructorChainTest.java에, (5), (6)은 AbstractShapeTest.java에, (7) ~ (9)는 InterfaceTest.java에 있다.
+(1), (3)의 예제는 1-lecture/code/ConstructorOrderTest.java, ConstructorChainTest.java에, (5), (6)은 AbstractShapeTest.java에, (7) \~ (9)는 InterfaceTest.java에 있다.
 
 **(1) 자식 클래스의 생성자가 부모 클래스의 생성자를 명시적으로 호출하지 않으면 부모 클래스의 생성자는 호출되지 않는다. → X**
 
