@@ -364,7 +364,7 @@ erDiagram
 ```
 
 - 📝 비식별 관계가 더 좋다. 상품 번호 · 주문 번호 FK는 일반 속성으로 두고, 1, 2, 3, 4 같은 새 기본키를 둔다.
-- 💡 **참고:** 비식별 관계에서도 "같은 조합은 한 번만"이 필요하면 `UNIQUE(order_no, product_no)` 제약을 따로 걸면 된다. 규칙이 바뀌면 PK는 그대로 두고 UNIQUE 제약만 지우면 된다. 팀 프로젝트의 `funding` 테이블이 이 방식이다([05 DB 설계 발표](../project/05-db-design-presentation.md)).
+- 💡 **참고:** 비식별 관계에서도 "같은 조합은 한 번만"이 필요하면 `UNIQUE(order_no, product_no)` 제약을 따로 걸면 된다. 규칙이 바뀌면 PK는 그대로 두고 UNIQUE 제약만 지우면 된다.
 
 ### 5.5 테이블 관계 ★
 
@@ -502,4 +502,4 @@ CREATE TABLE image_file (
 
 - 📝 첨부 파일을 따로 테이블로 둔다면, 첨부 파일 쪽(다)에 FK가 있어야 한다.
 - 💡 **참고:** JDBC에서는 `pstmt.setBytes(i, bytes)` 또는 `setBinaryStream(i, in)`으로 저장하고, `rs.getBytes("image_data")`로 꺼내 `Files.write(경로, bytes)`로 로컬 디렉터리에 저장하면 "다운로드"가 된다.
-- 이 요구사항은 9강에서 "리워드 등록 시 대표 이미지 1개도 함께 등록, 원본과 다른 로컬 디렉터리에 다운로드되는지 검사"로 확정되었다([05 DB 설계 발표](../project/05-db-design-presentation.md#1-최종-구현-요구사항-변경)).
+- 이 요구사항은 9강에서 "리워드 등록 시 대표 이미지 1개도 함께 등록, 원본과 다른 로컬 디렉터리에 다운로드되는지 검사"로 확정되었다.
