@@ -1,6 +1,6 @@
 # 6-4. Go-Back-N과 Selective Repeat (3.4)
 
-[🏠 6~7주차 학습 가이드](README.md) · [◀ 6-3. 신뢰성 있는 데이터 전송의 원리](6-3-reliable-data-transfer.md) · 다음 주차: [9주차 TCP와 혼잡 제어 (Chapter 3.5~3.7) ▶](../week09-tcp-control/README.md)
+[🏠 6\~7주차 학습 가이드](README.md) · [◀ 6-3. 신뢰성 있는 데이터 전송의 원리](6-3-reliable-data-transfer.md) · 다음 주차: [9주차 TCP와 혼잡 제어 (Chapter 3.5\~3.7) ▶](../week09-tcp-control/README.md)
 
 ---
 
@@ -104,7 +104,7 @@
 - 송신자: `SendBase = 0`, `NextSeqNum = 0`, Timer 꺼짐, WindowRange = [0, 3]
 - 수신자: `ExpectedSeqNum = 0`
 
-**[1단계] 송신자가 pkt0~pkt3을 연속 전송**
+**[1단계] 송신자가 pkt0\~pkt3을 연속 전송**
 
 | 전송 | 조건 확인 | 변수 변화 |
 |---|---|---|
@@ -233,7 +233,7 @@ sequenceDiagram
 N = 4일 때:
 
 - 처음(RcvBase = 0): [0, 0 + 4 − 1] = [0, 3]. 0, 1, 2, 3번(4개)을 받을 수 있다. 수신자는 이 범위에 들어오는 패킷만 받아 버퍼에 저장하고 ACK를 보낸다.
-- pkt0, pkt1을 받아 상위 계층으로 보낸 뒤(RcvBase = 2): [2, 5]. 2~5번만 정상 수락하고, 이 범위를 넘는 패킷(예: 6번)은 버퍼 공간이 없어 무시한다.
+- pkt0, pkt1을 받아 상위 계층으로 보낸 뒤(RcvBase = 2): [2, 5]. 2\~5번만 정상 수락하고, 이 범위를 넘는 패킷(예: 6번)은 버퍼 공간이 없어 무시한다.
 - 나중에 RcvBase = 6이 되면 수신 윈도우 범위는 [6, 6 + 4 − 1] = [6, 9]가 된다.
 
 송신자 윈도우 [SendBase, SendBase + N − 1]과 수신자 윈도우 [RcvBase, RcvBase + N − 1]은 모두 시작점부터 N개의 영역을 지정하는 같은 원리이다.
@@ -245,7 +245,7 @@ N = 4일 때:
 - 송신자: `SendBase = 0`, `NextSeqNum = 0`, WindowRange = [0, 3]
 - 수신자: `RcvBase = 0`, WindowRange = [0, 3]
 
-**[1단계] 송신자가 pkt0~pkt3을 연속 전송 (wait 상태 진입)**
+**[1단계] 송신자가 pkt0\~pkt3을 연속 전송 (wait 상태 진입)**
 
 - `NextSeqNum`이 0 → 1 → 2 → 3 → 4로 증가한다. 4는 범위 [0, 3]을 넘어가므로 대기한다.
 - 각 패킷마다 개별 타이머가 독립적으로 가동된다.

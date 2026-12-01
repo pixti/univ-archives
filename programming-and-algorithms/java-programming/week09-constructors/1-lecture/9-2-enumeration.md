@@ -2,7 +2,7 @@
 
 [🏠 9주차 학습 가이드](../README.md)
 
-> 관련 코드: [`code/SuitEnumTest.java`](code/SuitEnumTest.java), [`3-practice/datetime-enum/`](../3-practice/datetime-enum/) (1~3번)
+> 관련 코드: [`code/SuitEnumTest.java`](code/SuitEnumTest.java), [`3-practice/datetime-enum/`](../3-practice/datetime-enum/) (1\~3번)
 
 ---
 
@@ -47,7 +47,7 @@ public void setHorizontalAlignment(int alignment) {
 
 - 값이 그냥 정수이므로 컴파일러는 **아무 정수나** 유효하다고 판단한다.
 - 예를 들어 다음 메소드에 `1`, `-3`, `438523423`을 전달하는 것을 막을 수 없다.
-- "suit" 정수(0~3)로만 제한할 방법이 없다.
+- "suit" 정수(0\~3)로만 제한할 방법이 없다.
 
 ```java
 public void drawSuitOnCard(int suit) {
@@ -190,7 +190,7 @@ switch (suit) {
 | `name()` / `toString()` | 상수 → 이름(문자열) | `"HEARTS"` |
 | `ordinal()` | 선언된 순서 (0부터) | `2` |
 
-- 자바가 미리 만들어 둔 열거형도 있다. 9-1의 `java.time.Month`(`JANUARY` ~ `DECEMBER`)와 `java.time.DayOfWeek`(`MONDAY` ~ `SUNDAY`)가 열거형이다. 그래서 `LocalDate.now().getMonth()`를 출력하면 `NOVEMBER`처럼 대문자 이름이 나온다. (실습 DateTime 6번)
+- 자바가 미리 만들어 둔 열거형도 있다. 9-1의 `java.time.Month`(`JANUARY` \~ `DECEMBER`)와 `java.time.DayOfWeek`(`MONDAY` \~ `SUNDAY`)가 열거형이다. 그래서 `LocalDate.now().getMonth()`를 출력하면 `NOVEMBER`처럼 대문자 이름이 나온다. (실습 DateTime 6번)
 - 열거형도 클래스처럼 필드, 생성자, 메소드를 가질 수 있다. 이때 열거형의 생성자는 항상 `private`이다(밖에서 `new`로 새 값을 만들 수 없음).
   ```java
   enum Planet {

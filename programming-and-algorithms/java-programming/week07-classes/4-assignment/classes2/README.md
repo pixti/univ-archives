@@ -4,20 +4,20 @@
 
 | 파일 | 내용 |
 |---|---|
-| [DiceTest.java](#1-주사위-굴리기-mathrandom으로-16-만들기) | 1. 주사위 굴리기 (`Math.random()`으로 1~6 만들기) |
+| [DiceTest.java](#1-주사위-굴리기-mathrandom으로-16-만들기) | 1. 주사위 굴리기 (`Math.random()`으로 1\~6 만들기) |
 | [CellPhoneTest.java](#2-cellphone-boolean-필드와-is-getter) | 2. CellPhone: boolean 필드와 `is~` getter (핵심 개념 표) |
 | [TriangleTest.java](#3-삼각형의-넓이) | 3. 삼각형의 넓이 (int vs double, 정수 나눗셈) |
 | [RectangleTest.java](#4-사각형-면적-비교와-겹치는-영역-intersect) | 4. 사각형 면적 비교와 겹치는 영역 `intersect` (포함 관계, `Math.max` / `Math.min`, 겹치는 예시 추가) |
 
 ---
 
-## 1. 주사위 굴리기 (`Math.random()`으로 1~6 만들기)
+## 1. 주사위 굴리기 (`Math.random()`으로 1\~6 만들기)
 
 `7강 과제` · 📄 [`DiceTest.java`](DiceTest.java)
 
 **문제:** 주사위의 눈(face)을 필드로 가지는 Dice 클래스를 작성하시오. main에서 주사위를 10번 굴려 나온 숫자를 출력한다.
 
-- `roll()`: 1 ~ 6 사이의 숫자를 무작위로 정해 face에 저장
+- `roll()`: 1 \~ 6 사이의 숫자를 무작위로 정해 face에 저장
 - `getFace()`: face 반환
 
 <!-- code: DiceTest.java -->
@@ -55,7 +55,7 @@ class Dice {
 ... (총 10줄)
 ```
 
-face는 private이므로 `roll()`로만 바뀌고 `getFace()`로만 읽을 수 있다. `Math.random()`으로 1 ~ 6을 만드는 과정은 다음과 같다.
+face는 private이므로 `roll()`로만 바뀌고 `getFace()`로만 읽을 수 있다. `Math.random()`으로 1 \~ 6을 만드는 과정은 다음과 같다.
 
 | 식 | 범위 |
 |---|---|
@@ -334,11 +334,11 @@ left >= right 또는 bottom >= top이면 겹치지 않으므로 null을 반환�
 
 이 문제의 값은 다음과 같다.
 
-- r1: (10, 10)에서 5 x 5 → x 10 ~ 15, y 10 ~ 15, 면적 25
-- r2: (3, 7)에서 6 x 4 → x 3 ~ 9, y 7 ~ 11, 면적 24
+- r1: (10, 10)에서 5 x 5 → x 10 \~ 15, y 10 \~ 15, 면적 25
+- r2: (3, 7)에서 6 x 4 → x 3 \~ 9, y 7 \~ 11, 면적 24
 - left = max(10, 3) = 10, right = min(15, 9) = 9이므로 left >= right → 겹치지 않는다.
 
-실제로 겹치는 경우도 확인하려고 r3 예시를 추가하였다(문제에는 없다). r1 (10,10) 5x5와 r3 (12,8) 6x4는 x 12 ~ 15, y 10 ~ 12가 겹치므로 (12, 10)에서 너비 3, 높이 2이다.
+실제로 겹치는 경우도 확인하려고 r3 예시를 추가하였다(문제에는 없다). r1 (10,10) 5x5와 r3 (12,8) 6x4는 x 12 \~ 15, y 10 \~ 12가 겹치므로 (12, 10)에서 너비 3, 높이 2이다.
 
 > ⚠ **주의:** intersect가 null을 돌려줄 수 있으므로 main에서 반드시 `if (inter == null)`을 먼저 검사해야 한다. 검사 없이 `inter.getX()`를 부르면 NullPointerException이 난다.
 

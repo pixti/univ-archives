@@ -6,8 +6,8 @@
 |---|---|
 | [PairTest.java](#1-두-개의-수를-저장하는-pairt-u) | 1. 두 개의 수를 저장하는 `Pair<T, U>` (타입 매개변수 2개, ⚠ `Pair<Double, Integer>(6, 8)`은 오류) |
 | [SetTest.java](#2-집합을-구현하는-지네릭-클래스-sett) | 2. 집합을 구현하는 지네릭 클래스 `Set<T>` (중복 검사 `add()`, 배열 확장, ⚠ `equals()`, `java.util.Set`과 이름 충돌) |
-| [HashSetAssignment.java](#3-hashset-과제-a--e) | 3. HashSet 과제 (a) ~ (e): `clone()`(⚠ 복제본의 출력 순서) · `toArray()` · `contains()` · `retainAll()`(집합 연산) · `clear()` |
-| [ArrayListAssignment.java](#4-arraylist-과제-a--f) | 4. ArrayList 과제 (a) ~ (f): `get()` · `set()`(⚠ `add(index, x)`와 차이) · `remove()`(⚠ `Integer` 리스트) · `Collections.sort()` · `subList()`(⚠ 원본의 창) · `addAll()` |
+| [HashSetAssignment.java](#3-hashset-과제-a--e) | 3. HashSet 과제 (a) \~ (e): `clone()`(⚠ 복제본의 출력 순서) · `toArray()` · `contains()` · `retainAll()`(집합 연산) · `clear()` |
+| [ArrayListAssignment.java](#4-arraylist-과제-a--f) | 4. ArrayList 과제 (a) \~ (f): `get()` · `set()`(⚠ `add(index, x)`와 차이) · `remove()`(⚠ `Integer` 리스트) · `Collections.sort()` · `subList()`(⚠ 원본의 창) · `addAll()` |
 
 원래 이클립스에서 `Test2` 클래스로 작성했던 코드이다. 같은 폴더의 문제들이 모두 `Test2`라서 문제에 맞는 이름(`PairTest` 등)으로 바꾸었다.
 
@@ -139,7 +139,7 @@ class Pair<T, U> { ... }   // T, U 는 아직 정해지지 않은 타입
 - 객체를 만들 때 실제 타입을 넣으면 그 타입으로 정해진다(`Pair<Integer, Double>` → T = Integer, U = Double).
 - 지네릭을 쓰지 않으면 `IntIntPair`, `IntDoublePair`, `DoubleIntPair`, `DoubleDoublePair`처럼 클래스를 4개 만들어야 한다. 지네릭 덕분에 **클래스 하나로 모든 조합**을 처리할 수 있다.
 
-**② 왜 `int`가 아니라 `Integer`인가? (래퍼 클래스)** — 지네릭의 타입 매개변수에는 **객체 타입(참조형)**만 넣을 수 있다. `Pair<int, double> p;`는 컴파일 오류이고 `Pair<Integer, Double> p;`처럼 쓴다(`int` → `Integer`, `double` → `Double`, `char` → `Character`, `boolean` → `Boolean`).
+**② 왜 `int`가 아니라 `Integer`인가? (래퍼 클래스)** — 지네릭의 타입 매개변수에는 **객체 타입**(참조형)만 넣을 수 있다. `Pair<int, double> p;`는 컴파일 오류이고 `Pair<Integer, Double> p;`처럼 쓴다(`int` → `Integer`, `double` → `Double`, `char` → `Character`, `boolean` → `Boolean`).
 
 **③ 오토박싱** — `new Pair<Integer, Double>(3, 4.5)`에서 `3`은 `int`, `4.5`는 `double`인데도 오류가 나지 않는다. 컴파일러가 **자동으로** `Integer.valueOf(3)`, `Double.valueOf(4.5)`로 바꿔 주기 때문이다(오토박싱). 반대로 객체를 기본형으로 꺼내는 것은 언박싱이다.
 
@@ -348,7 +348,7 @@ data = (T[]) new Object[capacity];      // ✅
 
 자바 지네릭은 컴파일이 끝나면 `T` 정보가 지워지고 `Object`로 바뀐다(타입 소거, Type Erasure). 실행할 때는 `T`가 무슨 타입인지 모르기 때문에 `T` 배열을 만들 수 없다. 그래서 `Object` 배열을 만들고 `T[]`로 형변환한다. `@SuppressWarnings("unchecked")`는 "이 형변환은 안전하니 경고를 띄우지 마라"는 표시이다. 빼도 실행은 되고 경고만 난다(원래 코드에는 없어서 이클립스에서 노란 경고가 보였다). 강의의 지네릭 스택(`(T []) new Object[size]`)과 같은 방식이다. → 강의 노트 [12-1](../../1-lecture/12-1-generic-classes-methods-wildcards.md)
 
-**③ ⚠ 중복 검사는 `==`가 아니라 `equals()`** — `a == b`는 같은 객체(같은 주소)인지, `a.equals(b)`는 값(내용)이 같은지를 비교한다. `Integer`, `String`은 객체라서 `==`로 비교하면 값이 같아도 `false`가 나올 수 있다(`Integer a = 1000, b = 1000;`이면 `a == b`는 `false`, `a.equals(b)`는 `true`). `Integer`는 -128 ~ 127 범위의 값만 같은 객체를 재사용(캐시)하기 때문에, 5나 3처럼 작은 수로 테스트하면 `==`로 해도 맞는 것처럼 보인다. 하지만 1000을 두 번 넣으면 중복이 걸러지지 않는 버그가 생긴다. **객체 비교는 항상 `equals()`를 쓴다**(실습 collections1 3번).
+**③ ⚠ 중복 검사는 `==`가 아니라 `equals()`** — `a == b`는 같은 객체(같은 주소)인지, `a.equals(b)`는 값(내용)이 같은지를 비교한다. `Integer`, `String`은 객체라서 `==`로 비교하면 값이 같아도 `false`가 나올 수 있다(`Integer a = 1000, b = 1000;`이면 `a == b`는 `false`, `a.equals(b)`는 `true`). `Integer`는 -128 \~ 127 범위의 값만 같은 객체를 재사용(캐시)하기 때문에, 5나 3처럼 작은 수로 테스트하면 `==`로 해도 맞는 것처럼 보인다. 하지만 1000을 두 번 넣으면 중복이 걸러지지 않는 버그가 생긴다. **객체 비교는 항상 `equals()`를 쓴다**(실습 collections1 3번).
 
 **④ 오토박싱** — `set.add(value)`에서 `add(T item)`의 `T`가 `Integer`이므로, `int` 값이 자동으로 `Integer` 객체로 포장(박싱)되어 들어간다.
 
@@ -358,7 +358,7 @@ data = (T[]) new Object[capacity];      // ✅
 
 **⑦ (참고) 다른 타입으로 바꿔 보기** — `main`에서 `Set<String> set = new Set<>();`로 바꾸고 `sc.nextInt()` 대신 `sc.next()`로 읽으면 바로 문자열 집합이 된다. 이렇게 바로 바꿀 수 있다는 점이 지네릭을 쓰는 이유이다.
 
-## 3. HashSet 과제 (a) ~ (e)
+## 3. HashSet 과제 (a) \~ (e)
 
 `12강 과제` · 📄 [`HashSetAssignment.java`](HashSetAssignment.java)
 
@@ -370,7 +370,7 @@ data = (T[]) new Object[capacity];      // ✅
 | (d) 두 세트를 비교하고 동일한 요소를 유지하는 Java 프로그램을 작성하시오. | `d()` | `Frist HashSet content: [Red, White, Black, Green]`, `Second HashSet content: [Red, Pink, Black, Orange]`, `Common content:` `[Red, Black]` |
 | (e) 해시 세트에서 모든 요소를 제거하는 Java 프로그램을 작성하시오. | `e()` | `Original hash set contains: [Red, White, Black, Green]`, `After removing: []` |
 
-원래는 문제마다 `HashSetClone`, `HashSetToArray`, `CompareHashSet`, `RetainHashSet`, `ClearHashSet` 클래스로 작성했다. 한 파일에서 실행하려고 `a()` ~ `e()` 메소드로 나누었다.
+원래는 문제마다 `HashSetClone`, `HashSetToArray`, `CompareHashSet`, `RetainHashSet`, `ClearHashSet` 클래스로 작성했다. 한 파일에서 실행하려고 `a()` \~ `e()` 메소드로 나누었다.
 
 <!-- code: HashSetAssignment.java -->
 ```java
@@ -696,7 +696,7 @@ HashSet에는 인덱스가 없어서 "3번째 원소"를 꺼낼 수 없다. 배�
 | Black | ✅ | 남음 |
 | Green | ❌ | 삭제 |
 
-결과는 `[Red, Black]`이고, 수학의 **교집합(A ∩ B)**과 같다. 이번 실행 결과는 (c)와 달리 HashSet의 실제 출력 순서(`[Red, White, Black, Green]`)로 적혀 있어서 순서도 맞는다.
+결과는 `[Red, Black]`이고, 수학의 **교집합**(A ∩ B)과 같다. 이번 실행 결과는 (c)와 달리 HashSet의 실제 출력 순서(`[Red, White, Black, Green]`)로 적혀 있어서 순서도 맞는다.
 
 - **`retainAll()`:** "retain"은 "유지하다"라는 뜻이다. **인자로 준 컬렉션에 있는 원소만 남기고 나머지는 지운다.** 반환값은 boolean으로, 원소가 하나라도 삭제되어 세트가 **바뀌었으면** `true`, 그대로면 `false`이다. 이 문제에서는 White와 Green이 지워졌으니 `true`이다. 내부 동작은 (c)에서 직접 짠 비교 코드와 비슷하다. hSet1의 원소를 하나씩 보면서 `hSet2.contains(원소)`가 `false`면 삭제한다.
 - **공통 요소는 왜 `[Red, Black]` 순서로 나올까?** (a)에서 계산한 해시 칸 번호를 보면 Red는 0번, Black은 11번 칸이다. 삭제된 원소가 빠질 뿐 남은 원소들의 칸은 그대로라서, 0번 칸부터 꺼내면 Red → Black 순서가 된다.
@@ -776,7 +776,7 @@ hSet.removeIf(s -> s.startsWith("B"));     // B 로 시작하는 원소(Black) �
 > ```
 > (c)에서 설명했듯이 for-each는 내부적으로 Iterator를 쓰는데, 순회하는 도중에 세트를 직접 바꾸면 Iterator가 이를 감지하고 예외를 던진다. 반복문으로 지워야 할 때는 Iterator의 `remove()`를 써야 한다(`while (it.hasNext()) { it.next(); it.remove(); }`). 전부 지울 때는 이렇게 할 필요 없이 `clear()` 한 줄이면 된다.
 
-## 4. ArrayList 과제 (a) ~ (f)
+## 4. ArrayList 과제 (a) \~ (f)
 
 `12강 과제` · 📄 [`ArrayListAssignment.java`](ArrayListAssignment.java)
 
@@ -789,7 +789,7 @@ hSet.removeIf(s -> s.startsWith("B"));     // B 로 시작하는 원소(Black) �
 | (e) 배열 목록의 일부를 추출하는 Java 프로그램을 작성하시오. | `e()` | `Original list: [Red, Green, Orange, White, Black]`, `List of first three elements: [Red, Green, Orange]` |
 | (f) 두 개의 배열 목록을 결합하는 Java 프로그램을 작성하시오. | `f()` | `List of first array: [Red, Green, Black, White, Pink]`, `List of second array: [Red, Green, Black, Pink]`, `New array: [Red, Green, Black, White, Pink, Red, Green, Black, Pink]` |
 
-원래는 문제마다 `ArrayListGet`, `ArrayListSet`, `ArrayListRemove`, `ArrayListSort`, `ArrayListSubList`, `ArrayListJoin` 클래스로 작성했다. 한 파일에서 실행하려고 `a()` ~ `f()` 메소드로 나누고, (a) ~ (e)에서 똑같이 만드는 5개 색 리스트는 `colors()` 메소드로 묶었다. 💡 표시가 있는 줄은 해설을 확인하려고 덧붙인 코드이다.
+원래는 문제마다 `ArrayListGet`, `ArrayListSet`, `ArrayListRemove`, `ArrayListSort`, `ArrayListSubList`, `ArrayListJoin` 클래스로 작성했다. 한 파일에서 실행하려고 `a()` \~ `f()` 메소드로 나누고, (a) \~ (e)에서 똑같이 만드는 5개 색 리스트는 `colors()` 메소드로 묶었다. 💡 표시가 있는 줄은 해설을 확인하려고 덧붙인 코드이다.
 
 <!-- code: ArrayListAssignment.java -->
 ```java
@@ -967,7 +967,7 @@ LinkedHashSet 으로 합치기 : [Red, Green, Black, White, Pink]
 
 이번 문제처럼 "**몇 번째 요소**"를 다룰 때는 인덱스가 있는 ArrayList를 써야 한다.
 
-> 💡 **참고: 왜 `List<String> list = new ArrayList<>()`로 쓰나?** — 변수 타입은 **인터페이스(`List`)**, 객체는 **구현 클래스(`ArrayList`)**로 쓰는 방식이다(10강 다형성). 나중에 `LinkedList`로 바꾸고 싶으면 오른쪽만 `new LinkedList<>()`로 고치면 되고, 나머지 코드는 그대로 동작한다. `ArrayList<String> list = new ArrayList<>();`로 써도 정답이다.
+> 💡 **참고: 왜 `List<String> list = new ArrayList<>()`로 쓰나?** — 변수 타입은 **인터페이스(`List`)**, 객체는 **구현 클래스**(`ArrayList`)로 쓰는 방식이다(10강 다형성). 나중에 `LinkedList`로 바꾸고 싶으면 오른쪽만 `new LinkedList<>()`로 고치면 되고, 나머지 코드는 그대로 동작한다. `ArrayList<String> list = new ArrayList<>();`로 써도 정답이다.
 
 ### (a) 인덱스로 검색: `get()`
 
@@ -980,10 +980,10 @@ LinkedHashSet 으로 합치기 : [Red, Green, Black, White, Pink]
 
 3. **요소 꺼내기:** 첫 번째는 `get(0)`, 세 번째는 `get(2)`이다.
 
-- 내부가 배열이라서 `배열[index]`를 바로 읽는다. 그래서 몇 번째 요소든 **O(1)**로 빠르게 꺼낸다.
+- 내부가 배열이라서 `배열[index]`를 바로 읽는다. 그래서 몇 번째 요소든 **O**(1)로 빠르게 꺼낸다.
 - 반환 타입은 지네릭 `<String>`으로 정한 `String`이라서 형변환이 필요 없다(1번 문제의 지네릭이 여기서 쓰인다).
 
-> ⚠ **주의: 인덱스는 0부터, 범위를 벗어나면 예외** — "첫 번째 = `get(0)`", "세 번째 = `get(2)`"처럼 **사람이 세는 순서 − 1**이 인덱스이다. `list.get(5)`나 `list.get(-1)`은 `IndexOutOfBoundsException`이다(유효 인덱스 0 ~ 4). 마지막 요소는 `list.get(list.size() - 1)`로 꺼낸다.
+> ⚠ **주의: 인덱스는 0부터, 범위를 벗어나면 예외** — "첫 번째 = `get(0)`", "세 번째 = `get(2)`"처럼 **사람이 세는 순서 − 1**이 인덱스이다. `list.get(5)`나 `list.get(-1)`은 `IndexOutOfBoundsException`이다(유효 인덱스 0 \~ 4). 마지막 요소는 `list.get(list.size() - 1)`로 꺼낸다.
 
 **(참고) 반대로, 값으로 인덱스 찾기** — "요소 검색"을 값으로 묻는 문제도 자주 나온다.
 
@@ -1012,7 +1012,7 @@ LinkedHashSet 으로 합치기 : [Red, Green, Black, White, Pink]
 >
 > 이 문제는 "업데이트(교체)"이므로 `set()`이 정답이다. `add(index, x)`는 뒤 원소를 전부 옮겨야 해서 O(n)으로 더 느리다.
 
-> ⚠ **주의: 없는 인덱스는 `set`할 수 없다** — `list.set(5, "Blue")`는 `IndexOutOfBoundsException`이다. 배열은 `new String[10]`처럼 만들면 빈칸이 있지만, ArrayList는 **원소가 실제로 있는 칸(0 ~ size−1)**만 `set`할 수 있다. 빈 리스트에 `set(0, x)`를 해도 예외가 난다. 맨 뒤에 새로 붙이려면 `add(x)`를 쓴다.
+> ⚠ **주의: 없는 인덱스는 `set`할 수 없다** — `list.set(5, "Blue")`는 `IndexOutOfBoundsException`이다. 배열은 `new String[10]`처럼 만들면 빈칸이 있지만, ArrayList는 **원소가 실제로 있는 칸**(0 \~ size−1)만 `set`할 수 있다. 빈 리스트에 `set(0, x)`를 해도 예외가 난다. 맨 뒤에 새로 붙이려면 `add(x)`를 쓴다.
 
 - **값으로 찾아서 바꾸기:** 위치를 모르고 "Orange를 Yellow로 바꿔라"처럼 값으로 주어지면 (a)의 `indexOf()`와 함께 쓴다.
   ```java
@@ -1034,7 +1034,7 @@ LinkedHashSet 으로 합치기 : [Red, Green, Black, White, Pink]
 | 삭제 후 | Red | Green | White ← | Black ← | (없음) |
 
 - `remove(index)`는 (b)의 `set()`처럼 **지운 값을 돌려준다**(`String removed = list.remove(2);` → `Orange`). 크기는 5에서 4로 줄어든다.
-- 지운 자리를 채우려고 뒤 원소를 전부 앞으로 옮기기 때문에 **O(n)**이다. (b)의 `add(index, x)`가 뒤로 밀어낸 것과 반대 동작이다.
+- 지운 자리를 채우려고 뒤 원소를 전부 앞으로 옮기기 때문에 **O**(n)이다. (b)의 `add(index, x)`가 뒤로 밀어낸 것과 반대 동작이다.
 
 | 메소드 | 동작 | 크기 변화 | 반환값 |
 |---|---|---|---|
@@ -1073,7 +1073,7 @@ LinkedHashSet 으로 합치기 : [Red, Green, Black, White, Pink]
 
 ### (d) 정렬: `Collections.sort()`
 
-`Collections.sort(list)`를 호출하면 문자열이 **사전순(알파벳순)**으로 정렬된다. 첫 글자 기준 B → G → O → R → W 순서이다.
+`Collections.sort(list)`를 호출하면 문자열이 **사전순**(알파벳순)으로 정렬된다. 첫 글자 기준 B → G → O → R → W 순서이다.
 
 | 정렬 전 | Red | Green | Orange | White | Black |
 |---|---|---|---|---|---|
@@ -1089,7 +1089,7 @@ LinkedHashSet 으로 합치기 : [Red, Green, Black, White, Pink]
   ```
 - **내림차순:** 두 번째 인자로 `Comparator`(비교 기준)를 넘기면 정렬 방향을 바꿀 수 있다. `Collections.sort(list, Collections.reverseOrder());` → `[White, Red, Orange, Green, Black]`(실행 결과의 `내림차순`). `list.sort(Comparator.reverseOrder());`도 같은 뜻이다.
 
-> ⚠ **주의: 대문자가 소문자보다 앞에 온다** — 문자열의 사전순은 실제로는 **유니코드 값 순서**이고, 대문자(A~Z: 65~90)가 소문자(a~z: 97~122)보다 값이 작다.
+> ⚠ **주의: 대문자가 소문자보다 앞에 온다** — 문자열의 사전순은 실제로는 **유니코드 값 순서**이고, 대문자(A\~Z: 65\~90)가 소문자(a\~z: 97\~122)보다 값이 작다.
 > ```java
 > List<String> m = new ArrayList<>(List.of("banana", "Cherry", "apple"));
 > Collections.sort(m);                        // [Cherry, apple, banana] ← 대문자 C가 맨 앞
@@ -1140,7 +1140,7 @@ LinkedHashSet 으로 합치기 : [Red, Green, Black, White, Pink]
 
 첫 번째 리스트는 5개, 두 번째는 4개이다. 새 배열은 첫 번째 리스트 **뒤에** 두 번째 리스트를 그대로 이어 붙인 것이다. Red, Green, Black, Pink가 **두 번씩** 들어 있으니 중복을 없애지 않고 합친 것이다. 빈 리스트 `newList`를 만들고 `addAll()`로 list1, list2를 차례로 넣는다. 크기는 5 + 4 = **9**이다.
 
-| 인덱스 | 0 ~ 4 | 5 ~ 8 |
+| 인덱스 | 0 \~ 4 | 5 \~ 8 |
 |---|---|---|
 | 출처 | list1 (Red, Green, Black, White, Pink) | list2 (Red, Green, Black, Pink) |
 

@@ -80,7 +80,7 @@ outer ──▶ [ Outer : num = 10 ]
 inner ──▶ [ Inner : x = 5 ]   → print()의 num은 "이 outer"의 num
 ```
 
-- **Java 내부 클래스 문법 (퀴즈 9번):** `new A`, `new B`로 각각 생성했었는데, B가 **내부 클래스(inner class)**가 되었다. 그래서 `A outer = new A(); B inner = new B();`에서 B 클래스에 접근할 때는 아래처럼 바꾼다.
+- **Java 내부 클래스 문법 (퀴즈 9번):** `new A`, `new B`로 각각 생성했었는데, B가 **내부 클래스**(inner class)가 되었다. 그래서 `A outer = new A(); B inner = new B();`에서 B 클래스에 접근할 때는 아래처럼 바꾼다.
   ```java
   A.B inner = outer.new B();
   ```
@@ -96,7 +96,7 @@ inner ──▶ [ Inner : x = 5 ]   → print()의 num은 "이 outer"의 num
 
 ## 3. 메소드 내부 클래스 (method-local inner class)
 
-- 메소드 안에서도 클래스를 선언해 쓸 수 있다. 이것을 **메소드 내부 클래스(method-local inner class)**라고 한다.
+- 메소드 안에서도 클래스를 선언해 쓸 수 있다. 이것을 **메소드 내부 클래스**(method-local inner class)라고 한다.
 - 지역 변수처럼 **메소드 안에서만** 사용할 수 있다.
 - `public`, `private`는 붙일 수 없다. `abstract`나 `final`을 붙이거나 접근자 없이 쓴다.
 
@@ -225,5 +225,5 @@ class MyPoint {
 | 쓰임 | MyRectangle 전용 부품일 때 | 여러 클래스가 함께 쓸 때 (Circle, Rectangle …) |
 
 - (2)에서 `corner.x`처럼 쓰면 `error: x has private access in MyPoint` 오류가 난다. MyPoint가 MyRectangle 밖의 별도 클래스이기 때문이다.
-- 두 경우 모두 MyRectangle이 MyPoint를 필드로 **가지고 있다**. 이런 구조를 **포함 관계(Composition)**라고 한다. (과제 클래스2 4번, 실습 클래스2 1번)
+- 두 경우 모두 MyRectangle이 MyPoint를 필드로 **가지고 있다**. 이런 구조를 **포함 관계**(Composition)라고 한다. (과제 클래스2 4번, 실습 클래스2 1번)
 - Circle 안에서 중심 좌표를 읽을 때 `this.center.getX()`, `center.getX()`, `this.getCenter().getX()`, `getCenter().getX()` 네 가지가 모두 같은 결과다. 마지막 두 개처럼 메소드를 이어 부르는 것을 **메서드 체이닝**이라고 한다(실습 클래스2 1번).

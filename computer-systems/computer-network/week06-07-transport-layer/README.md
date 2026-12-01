@@ -1,8 +1,8 @@
-# Week 06~07: 전송 계층 (Chapter 3.1~3.4)
+# Week 06\~07: 전송 계층 (Chapter 3.1\~3.4)
 
 [🏠 컴퓨터네트워크](../README.md)
 
-컴퓨터네트워크(GA1010) 6~7주차 정리이다. 교재 Chapter 3(Transport Layer)의 3.1~3.4를 다룬다. TCP(3.5~3.7)는 [9주차](../week09-tcp-control/README.md)에서 이어진다.
+컴퓨터네트워크(GA1010) 6\~7주차 정리이다. 교재 Chapter 3(Transport Layer)의 3.1\~3.4를 다룬다. TCP(3.5\~3.7)는 [9주차](../week09-tcp-control/README.md)에서 이어진다.
 
 > ⚠ **시험:** 3.4까지가 중간고사 범위이다.
 
@@ -16,9 +16,9 @@
 
 | 절 | 노트 | 주요 내용 |
 |---|---|---|
-| 3.1~3.2 | [전송 계층 서비스와 다중화·역다중화](6-1-transport-services-and-multiplexing.md) | 논리적 통신, 전송 계층과 네트워크 계층, TCP·UDP, 포트 할당, UDP는 목적지 포트로·TCP는 4-튜플로 역다중화 |
+| 3.1\~3.2 | [전송 계층 서비스와 다중화·역다중화](6-1-transport-services-and-multiplexing.md) | 논리적 통신, 전송 계층과 네트워크 계층, TCP·UDP, 포트 할당, UDP는 목적지 포트로·TCP는 4-튜플로 역다중화 |
 | 3.3 | [UDP와 체크섬](6-2-udp-and-checksum.md) | UDP의 특징, 8바이트 헤더, 패리티 비트, 1의 보수 합, IP 체크섬과 UDP/TCP 체크섬(의사 헤더) 계산 예 |
-| 3.4 | [신뢰성 있는 데이터 전송의 원리](6-3-reliable-data-transfer.md) | 신뢰성의 조건, rdt 1.0~3.0, 조기 타임아웃, 이용률, 파이프라이닝 |
+| 3.4 | [신뢰성 있는 데이터 전송의 원리](6-3-reliable-data-transfer.md) | 신뢰성의 조건, rdt 1.0\~3.0, 조기 타임아웃, 이용률, 파이프라이닝 |
 | 3.4 | [Go-Back-N과 Selective Repeat](6-4-go-back-n-and-selective-repeat.md) | 누적·개별 ACK, 수신 버퍼, 타이머 개수, 매개변수, 단계별 변수 변화, 순서 번호 공간 ≥ SN + RN |
 
 ## 핵심 정리

@@ -20,7 +20,7 @@
 
 - 생성자를 중복 정의해 `Plane()`, `Plane(id)`, `Plane(id, model)`, `Plane(id, model, passenger)`로 만들 수 있게 한다.
 - 필드는 private이며 getter / setter를 둔다.
-- main에서 p1 ~ p4를 만들고 setter로 값을 바꾼 뒤 출력한다.
+- main에서 p1 \~ p4를 만들고 setter로 값을 바꾼 뒤 출력한다.
 
 원래 이클립스에서 Main 클래스로 작성한 코드이며, 문제에 맞게 PlaneTest로 이름을 바꾸었다.
 

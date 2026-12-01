@@ -160,7 +160,7 @@ class CellPhone {
 ```
 
 - 7강 과제 클래스2 2번 CellPhone(setter로 값 설정)을 생성자로 바꾼 문제이다.
-- boolean 필드의 getter는 get~ 대신 is~로 짓는다: `isPower()`, `isHasCamera()`(7강 과제의 핵심 개념 표 참고).
+- boolean 필드의 getter는 get\~ 대신 is\~로 짓는다: `isPower()`, `isHasCamera()`(7강 과제의 핵심 개념 표 참고).
 - boolean 값을 "장착 / 미장착"처럼 글자로 보여 주려고 삼항 연산자(조건 ? A : B)를 썼다.
 
 ## 3. Triangle: 생성자와 넓이 (`(int)` 형변환 출력)

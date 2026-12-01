@@ -40,8 +40,8 @@ o
 ### 난수(Random) 만들기
 
 - `java.util.Random`을 `import`한 뒤 `new Random()`으로 객체를 만든다.
-- `rnd.nextInt(n)`은 **0 이상 n 미만**의 정수를 돌려준다. `nextInt(100)`이면 0 ~ 99이다.
-- 1 ~ 100을 원하면 `rnd.nextInt(100) + 1`로 쓴다.
+- `rnd.nextInt(n)`은 **0 이상 n 미만**의 정수를 돌려준다. `nextInt(100)`이면 0 \~ 99이다.
+- 1 \~ 100을 원하면 `rnd.nextInt(100) + 1`로 쓴다.
 - 다른 방법으로 `(int) (Math.random() * n)`이 있다. `Math.random()`은 0.0 이상 1.0 미만의 double이다. 이 방법은 [과제: 가위바위보](../4-assignment/conditionals2/RockPaperScissors.java)에서 썼다.
 - 정답 문자는 2주차에 배운 **조건 연산자 `?:`** 로 한 줄에 정했다.
 

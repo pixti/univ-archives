@@ -37,8 +37,8 @@
 | 파일 | 차시 | 내용 |
 |---|---|---|
 | [WhileTable.java](1-lecture/code/README.md#while-문---1--10--100-표-출력) | 4-1 | 1 / 10 / 100 표 출력 |
-| [WhileSum.java](1-lecture/code/README.md#while-문---1--5까지의-합) | 4-1 | 1 ~ 5까지의 합 |
-| [WhileProduct.java](1-lecture/code/README.md#while-문---1--5까지의-곱) | 4-1 | 1 ~ 5까지의 곱 |
+| [WhileSum.java](1-lecture/code/README.md#while-문---1--5까지의-합) | 4-1 | 1 \~ 5까지의 합 |
+| [WhileProduct.java](1-lecture/code/README.md#while-문---1--5까지의-곱) | 4-1 | 1 \~ 5까지의 곱 |
 | [MultiplicationTableWhile.java](1-lecture/code/README.md#실습-특정-구구단-출력하기-while-버전) | 4-1 | 특정 구구단 출력 (while) |
 | [ContinueQuestion.java](1-lecture/code/README.md#반복-횟수가-정해지지-않은-경우---계속-하시겠습니까) | 4-1 · 4-2 | "계속 하시겠습니까?" (반복 횟수가 정해지지 않은 경우) |
 | [ScoreProcessing.java](1-lecture/code/README.md#실습-성적-처리) | 4-1 | 성적 처리 |
@@ -54,7 +54,7 @@
 | [MenuCalculatorFor.java](1-lecture/code/README.md#실습-메뉴-반복-처리하기-for-버전) | 4-3 | 메뉴 반복 처리 (for) |
 | [BreakExample.java](1-lecture/code/README.md#break-문) | 4-4 | break |
 | [PrimeCheck.java](1-lecture/code/README.md#실습-소수-판별하기-break) | 4-4 | 소수 판별 (break) |
-| [ContinueOddSum.java](1-lecture/code/README.md#continue-문---1--100-홀수의-합) | 4-4 | continue로 1 ~ 100 홀수의 합 |
+| [ContinueOddSum.java](1-lecture/code/README.md#continue-문---1--100-홀수의-합) | 4-4 | continue로 1 \~ 100 홀수의 합 |
 | [StarPattern.java](1-lecture/code/README.md#이중-for-문---별-찍기-사각형-삼각형) | 4-4 | 이중 for로 별 찍기 (사각형, 삼각형) |
 | [MultiplicationTableAll.java](1-lecture/code/README.md#실습-구구단-전체-출력하기-이중-for-문) | 4-4 | 구구단 전체 출력 (이중 for) |
 | [PrimesBelowN.java](1-lecture/code/README.md#실습-n보다-작은-소수-찾기-이중-for-문--break) | 4-4 | n보다 작은 소수 (이중 for + break) |
@@ -64,7 +64,7 @@
 
 | 파일 | 내용 |
 |---|---|
-| [IterationQuiz.java](2-quiz/README.md#반복문) | 반복문 1~3번: 출력 결과 예측, while → for 변환(표현력이 같다), Σ·Π 계산, 변수 선언 위치(범위) |
+| [IterationQuiz.java](2-quiz/README.md#반복문) | 반복문 1\~3번: 출력 결과 예측, while → for 변환(표현력이 같다), Σ·Π 계산, 변수 선언 위치(범위) |
 
 ## 3️⃣ 실습 (`3-practice/`)
 
@@ -86,7 +86,7 @@
 
 | 파일 | 문제 |
 |---|---|
-| [iteration1/MultiplesOfThree.java](4-assignment/iteration1/README.md#반복문1---1번-문제) · [Refactored](4-assignment/iteration1/README.md#반복문1---1번-문제-리팩터링-버전) | 1. 0 ~ 입력값 사이의 3의 배수 (while, 입력 검증) |
+| [iteration1/MultiplesOfThree.java](4-assignment/iteration1/README.md#반복문1---1번-문제) · [Refactored](4-assignment/iteration1/README.md#반복문1---1번-문제-리팩터링-버전) | 1. 0 \~ 입력값 사이의 3의 배수 (while, 입력 검증) |
 | [iteration1/PythagoreanTriple.java](4-assignment/iteration1/README.md#반복문1---2번-문제) · [Refactored](4-assignment/iteration1/README.md#반복문1---2번-문제-리팩터링-버전) | 2. 피타고라스 삼중항 (3중 while, 104개 / 중복 제거 시 52개) |
 | [iteration1/Fibonacci.java](4-assignment/iteration1/README.md#반복문1---3번-문제) · [Refactored](4-assignment/iteration1/README.md#반복문1---3번-문제-리팩터링-버전) | 3. 5000보다 작은 피보나치 수 |
 | [iteration1/RockPaperScissorsRepeat.java](4-assignment/iteration1/README.md#반복문1---4번-문제) · [Refactored](4-assignment/iteration1/README.md#반복문1---4번-문제-리팩터링-버전) | 4. 가위바위보 반복 (`equals`, 메소드 분리) |

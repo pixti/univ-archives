@@ -377,7 +377,7 @@ cp src/main/resources/config/db.properties.example src/main/resources/config/db.
 ./gradlew run            # Windows: .\gradlew.bat run
 ```
 
-**방법 2: Fat JAR를 만들어 실행** (3주차 슬라이드 15~16)
+**방법 2: Fat JAR를 만들어 실행** (3주차 슬라이드 15\~16)
 
 ```bash
 ./gradlew clean shadowJar                         # Windows: .\gradlew.bat clean shadowJar

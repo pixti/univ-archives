@@ -50,7 +50,7 @@
 
 | 파일 | 내용 |
 |---|---|
-| [ConditionalQuiz.java](2-quiz/README.md#조건문-연습문제-1--5번) | 조건문 1~5번: 조건문 작성, boolean 조건식, 오류 찾기(문법·논리), if → switch, fall-through |
+| [ConditionalQuiz.java](2-quiz/README.md#조건문-연습문제-1--5번) | 조건문 1\~5번: 조건문 작성, boolean 조건식, 오류 찾기(문법·논리), if → switch, fall-through |
 
 ## 3️⃣ 실습 (`3-practice/`)
 

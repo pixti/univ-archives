@@ -411,7 +411,7 @@ public class HashSetCatTest {
 ```
 <!-- /code -->
 
-**실행 결과** (⚠ (1) ~ (3)의 출력 순서는 실행 환경에 따라 다를 수 있다)
+**실행 결과** (⚠ (1) \~ (3)의 출력 순서는 실행 환경에 따라 다를 수 있다)
 
 ```text
 ---- (1) Cat 5개 ----
@@ -431,7 +431,7 @@ public class HashSetCatTest {
 | (3) 같은 객체 `c`를 두 번 | 5개 | 같은 객체라서 `Object`의 `equals()`로도 같다. Set은 중복을 저장하지 않는다. |
 | (4) `hashCode()` · `equals()` 재정의 | 5개 | 내용(`size`)이 같으면 같은 해시값, `equals()`가 `true` → 같은 원소로 본다. |
 
-- (1) ~ (3)의 순서는 `Object`의 `hashCode()`(객체마다 JVM이 정하는 값)로 정해지므로, 강의 슬라이드(`4 2 1 3 5`)와 다르고 실행 환경에 따라서도 달라질 수 있다. (4)는 `"1"`, `"2"`, … 문자열의 해시값을 쓰므로 항상 `1 2 3 4 5`이다.
+- (1) \~ (3)의 순서는 `Object`의 `hashCode()`(객체마다 JVM이 정하는 값)로 정해지므로, 강의 슬라이드(`4 2 1 3 5`)와 다르고 실행 환경에 따라서도 달라질 수 있다. (4)는 `"1"`, `"2"`, … 문자열의 해시값을 쓰므로 항상 `1 2 3 4 5`이다.
 - `equals()`를 재정의할 때는 `hashCode()`도 **반드시 함께** 재정의한다. HashSet은 먼저 `hashCode()`로 칸을 찾고, 같은 칸 안에서 `equals()`로 비교하기 때문이다.
 
 > ⚠ **주의:** 강의 코드의 `equals()`는 `Cat obj = (Cat) a;`로 바로 형변환한다. Cat이 아닌 객체와 비교하면 `ClassCastException`이 나므로, 여기서는 `instanceof`로 먼저 검사했다.
@@ -679,7 +679,7 @@ size : 11, capacity : 20
 removeAllElements 후 size : 0, capacity : 20
 ```
 
-- `capacity()`는 요소 개수(`size()`)가 아니라 **내부 배열의 크기(용량)**이다. 기본 용량은 10이고, 꽉 차면 **100%(2배)** 늘어난다. 11번째 요소를 넣는 순간 10 → 20이 되었다. ArrayList는 50%(1.5배) 늘어나고 `capacity()` 메소드가 없다.
+- `capacity()`는 요소 개수(`size()`)가 아니라 **내부 배열의 크기**(용량)이다. 기본 용량은 10이고, 꽉 차면 **100%(2배)** 늘어난다. 11번째 요소를 넣는 순간 10 → 20이 되었다. ArrayList는 50%(1.5배) 늘어나고 `capacity()` 메소드가 없다.
 - `addElement()`는 Vector에만 있는 옛날 메소드로 `add()`와 같다. `removeAllElements()`도 `clear()`와 같다. 요소를 지워도 용량은 줄지 않는다.
 
 > ⚠ **주의:** 강의 코드의 `system.out.println(v.capacity());`는 `System`의 오타라서 컴파일 오류이다. 자바는 대소문자를 구분한다.
@@ -964,7 +964,7 @@ addFirst/addLast 후 : [iii, ggg, fff, hhh], getLast() : hhh, peek() : iii
 
 `12-5 지네릭과 컬렉션5` · 📄 [`HashMapTest.java`](HashMapTest.java)
 
-강의의 요소 추가 · 반복 · 제거 예(슬라이드 4 ~ 6)와 [실습] "사용자 정의 클래스 객체를 HashMap 키로 사용"(슬라이드 7 ~ 10)을 한 파일에 모았다. 재정의한 Cat은 `HashCat`으로 이름을 바꾸었다.
+강의의 요소 추가 · 반복 · 제거 예(슬라이드 4 \~ 6)와 [실습] "사용자 정의 클래스 객체를 HashMap 키로 사용"(슬라이드 7 \~ 10)을 한 파일에 모았다. 재정의한 Cat은 `HashCat`으로 이름을 바꾸었다.
 
 <!-- code: HashMapTest.java -->
 ```java

@@ -4,7 +4,7 @@
 
 | 파일 | 내용 |
 |---|---|
-| [ClassQuiz.java](#클래스-클래스와-객체--gettersetter--static--내부-클래스) | 클래스 1~9번: 클래스와 객체, getter / setter를 쓰는 이유, Audio 클래스 오류 찾기(⚠ main이 클래스 안에 있어 `bose.volume`은 오류 아님), Point 캡슐화와 PointTest 분리, static 필드 · 메서드, ★ 7번 static 필드 출력 결과(기말고사 출제 유력), 8번 static 메서드 오류 고치기, 9번 내부 클래스로 바꾸기 |
+| [ClassQuiz.java](#클래스-클래스와-객체--gettersetter--static--내부-클래스) | 클래스 1\~9번: 클래스와 객체, getter / setter를 쓰는 이유, Audio 클래스 오류 찾기(⚠ main이 클래스 안에 있어 `bose.volume`은 오류 아님), Point 캡슐화와 PointTest 분리, static 필드 · 메서드, ★ 7번 static 필드 출력 결과(기말고사 출제 유력), 8번 static 메서드 오류 고치기, 9번 내부 클래스로 바꾸기 |
 
 ---
 
