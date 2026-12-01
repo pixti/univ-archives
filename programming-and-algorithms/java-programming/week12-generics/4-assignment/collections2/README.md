@@ -190,7 +190,7 @@ Check the above linked list is empty or not! true
 
 ### LinkedList란?
 
-원소들을 **노드(상자)**에 담고, 각 노드가 **앞·뒤 노드의 주소를 기억**해서 사슬처럼 연결한 리스트이다. 자바의 LinkedList는 양쪽 방향으로 연결된 **이중 연결 리스트**이고, 맨 앞 노드(head)와 맨 뒤 노드(tail)를 항상 알고 있다. → 강의 노트 [12-4](../../1-lecture/12-4_Queue_PriorityQueue_LinkedList.md)
+원소들을 **노드(상자)**에 담고, 각 노드가 **앞·뒤 노드의 주소를 기억**해서 사슬처럼 연결한 리스트이다. 자바의 LinkedList는 양쪽 방향으로 연결된 **이중 연결 리스트**이고, 맨 앞 노드(head)와 맨 뒤 노드(tail)를 항상 알고 있다. → 강의 노트 [12-4](../../1-lecture/12-4-queue-priorityqueue-linkedlist.md)
 
 ```text
 null ← [Red] ⇄ [Green] ⇄ [Black] ⇄ [Pink] ⇄ [orange] → null
@@ -220,7 +220,7 @@ collections1 4-(c)에서 `remove(2)`를 하면 ArrayList는 뒤 원소를 당겨
 | 일반 `iterator()` | Red | Green | Black | Pink | orange |
 | `descendingIterator()` | orange | Pink | Black | Green | Red |
 
-**Iterator의 기본 사용법** — collections1 3-(c), 3-(e)에서 잠깐 봤던 Iterator를 이번에는 직접 쓴다. → 강의 노트 [12-2](../../1-lecture/12-2_컬렉션_Iterator_Set.md)
+**Iterator의 기본 사용법** — collections1 3-(c), 3-(e)에서 잠깐 봤던 Iterator를 이번에는 직접 쓴다. → 강의 노트 [12-2](../../1-lecture/12-2-collections-iterator-set.md)
 
 | 메소드 | 의미 |
 |---|---|
@@ -710,7 +710,7 @@ boy의 의미는 남자 아이
 
 ### 2. 핵심 개념
 
-**① Map이란? — 키(key)와 값(value)의 쌍** → 강의 노트 [12-5](../../1-lecture/12-5_Map_HashMap_TreeMap_LinkedHashMap.md)
+**① Map이란? — 키(key)와 값(value)의 쌍** → 강의 노트 [12-5](../../1-lecture/12-5-map-hashmap-treemap-linkedhashmap.md)
 
 | key (영어 단어) | value (뜻) |
 |---|---|
