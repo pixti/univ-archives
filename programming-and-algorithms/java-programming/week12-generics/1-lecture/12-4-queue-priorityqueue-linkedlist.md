@@ -316,4 +316,4 @@ List : [ggg, fff]
 - 큐: "ccc", "ddd" 순서로 offer하면 맨 뒤에 차례로 들어가서 `[ccc, ddd]`가 된다. poll은 맨 앞의 "ccc"를 꺼낸다. 먼저 넣은 것이 먼저 나온다(FIFO).
 - 리스트: `add(0, "ggg")`로 맨 앞에 끼워 넣어 `[ggg, eee, fff]`, `remove(1)`로 "eee"를 지우면 `[ggg, fff]`가 되고 `get(1)`은 "fff"이다.
 
-> ★ 과제 collections2 1번(LinkedList 과제 (a) ~ (e))과 4번(학생 정보 관리)이 LinkedList 문제이다. → [과제 collections2](../4-assignment/collections2/README.md)
+> ★ 과제 collections2 1번(LinkedList 과제 (a) \~ (e))과 4번(학생 정보 관리)이 LinkedList 문제이다. → [과제 collections2](../4-assignment/collections2/README.md)

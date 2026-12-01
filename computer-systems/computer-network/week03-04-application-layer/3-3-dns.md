@@ -1,6 +1,6 @@
 # 3-3. DNS (Domain Name System)
 
-[🏠 3~4주차 학습 가이드](README.md) · [◀ 3-2. 전자 메일](3-2-electronic-mail.md) · 다음 주차: [5주차 데이터 흐름 ▶](../week05-data-flow/README.md)
+[🏠 3\~4주차 학습 가이드](README.md) · [◀ 3-2. 전자 메일](3-2-electronic-mail.md) · 다음 주차: [5주차 데이터 흐름 ▶](../week05-data-flow/README.md)
 
 ---
 
@@ -118,7 +118,7 @@ www.amazon.com의 IP 주소를 찾는 과정(첫 번째 근사)은 다음과 같
   - 이름 대응을 모르면 책임 있는(authoritative) 네임 서버에 연락한다.
   - 대응 정보를 얻는다.
   - 대응 정보를 로컬 네임 서버에 돌려준다.
-- 전 세계에 **13개의 논리적 루트 네임 "서버"**(a~m)가 있다. 각 "서버"는 여러 곳에 복제되어 있다. 예: a. Verisign(LA), i. Netnod(스톡홀름), k. RIPE(런던), m. WIDE(도쿄)
+- 전 세계에 **13개의 논리적 루트 네임 "서버"**(a\~m)가 있다. 각 "서버"는 여러 곳에 복제되어 있다. 예: a. Verisign(LA), i. Netnod(스톡홀름), k. RIPE(런던), m. WIDE(도쿄)
 
 ### TLD 서버와 책임 있는 서버
 

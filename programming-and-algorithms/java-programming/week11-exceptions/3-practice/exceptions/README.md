@@ -686,7 +686,7 @@ Error: String does not contain any vowels
 ⑥ 예외 / 통과
 ```
 
-- 두 실행 결과를 한 번에 확인하려고, 주석을 바꾸는 대신 두 문자열을 차례로 검사하도록 main을 반복문으로 바꾸었다. "---- 방법 ① ~ ⑥ ----"는 여섯 가지 방법이 모두 같은 결과를 내는지 확인용으로 덧붙인 것이다.
+- 두 실행 결과를 한 번에 확인하려고, 주석을 바꾸는 대신 두 문자열을 차례로 검사하도록 main을 반복문으로 바꾸었다. "---- 방법 ① \~ ⑥ ----"는 여섯 가지 방법이 모두 같은 결과를 내는지 확인용으로 덧붙인 것이다.
 - 첫 번째 문자열은 끝에 공백이 하나 있다("exceptions "). 그래서 출력도 공백으로 끝나지만 눈에는 보이지 않는다.
 
 ### 1. 문제 분석
@@ -839,13 +839,13 @@ class NoVowelsException extends Exception {
 
 ### 6. checkVowels를 작성하는 여러 가지 방법
 
-코드의 checkVowels1 ~ checkVowels6이 각 방법이다.
+코드의 checkVowels1 \~ checkVowels6이 각 방법이다.
 
 1. **|| 연산자로 10개 직접 비교하기:** 가장 직관적인 방법이다.
 2. **`toLowerCase()` + || 5개 비교하기:** 문자열 전체를 소문자로 통일한 뒤 비교한다. 실수를 줄이고 코드가 깔끔하다.
-3. **`indexOf()` 사용하기:** vowels 안에 ch가 있으면 위치(0 ~ 9), 없으면 -1을 반환한다. 짧고 세련된 방식이다.
+3. **`indexOf()` 사용하기:** vowels 안에 ch가 있으면 위치(0 \~ 9), 없으면 -1을 반환한다. 짧고 세련된 방식이다.
 4. **`contains()` 사용하기:** 원문 모범 답안 스타일이다. `contains()`는 String만 받으므로 char를 String으로 변환한다. 처음 작성한 코드(`checkVowels`)가 이 방식이다.
-5. **switch 문 사용하기(return 활용):** 모음을 찾자마자 return으로 메서드 자체를 끝내므로 boolean 변수도 필요 없다. 사실 방법 1 ~ 4에서도 `containsVowels = true; break;` 대신 return을 써도 똑같이 동작한다.
+5. **switch 문 사용하기(return 활용):** 모음을 찾자마자 return으로 메서드 자체를 끝내므로 boolean 변수도 필요 없다. 사실 방법 1 \~ 4에서도 `containsVowels = true; break;` 대신 return을 써도 똑같이 동작한다.
 6. **정규표현식(Regex)으로 한 줄에 끝내기:** 자바에 익숙해지면 for 문조차 없이 정규표현식으로 한 줄에 끝낼 수도 있다. `".*[aeiouAEIOU].*"`는 문자열 어딘가에 모음이 하나라도 들어 있는지 검사한다(6강 정규 표현식).
 
 > ⚠ **주의:** for 문 안에 switch가 있을 때 break를 쓰면 for 문이 아니라 switch만 탈출한다. 그래서 방법 5에서는 return을 써서 모음을 찾자마자 메서드를 끝낸다.

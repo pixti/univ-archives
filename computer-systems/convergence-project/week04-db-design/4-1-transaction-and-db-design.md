@@ -223,7 +223,7 @@ public static void main(String[] args) {
 }
 ```
 
-- ⚠ **주의:** 슬라이드 12~13("Main 수정")의 부제가 "BoardService에 write 메소드 추가"로 되어 있는데, 앞 슬라이드에서 복사된 오타이다(수업 중에도 오타라고 했다).
+- ⚠ **주의:** 슬라이드 12\~13("Main 수정")의 부제가 "BoardService에 write 메소드 추가"로 되어 있는데, 앞 슬라이드에서 복사된 오타이다(수업 중에도 오타라고 했다).
 - ⚠ **주의:** 슬라이드 3의 SQL은 `content` 컬럼, 슬라이드 6부터는 `contents` 컬럼을 쓴다. 실습 테이블의 컬럼 이름은 `contents`이다. 5주차 MyBatis 예제에서도 이 차이 때문에 매핑 오류가 난다([5-1](../week05-mybatis/5-1-mybatis.md#4-resulttype과-resultmap)).
 
 ### 왜 RuntimeException으로 바꿔 던지는가

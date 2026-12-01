@@ -8,8 +8,8 @@
 | [RandomListTest.java](#1-랜덤-리스트-randomlistt) | 1. 랜덤 리스트 `RandomList<T>` (지네릭 클래스, `select()` · `getCount()`, 배열로 직접 구현) |
 | [ArrayQueueTest.java](#2-배열로-만드는-지네릭-큐-queuet-원형-큐) | 2. 배열로 만드는 지네릭 큐 `Queue<T>` (원형 큐, ⚠ `java.util.Queue`와 이름 충돌) |
 | [CompareArraysTest.java](#3-두-배열을-비교하는-지네릭-메소드-compare_arrays) | 3. 두 배열을 비교하는 지네릭 메소드 `compare_Arrays` (⚠ `==`가 아니라 `equals()`, null 처리) |
-| [HashSetPractice.java](#4-hashset-실습-a--e) | 4. HashSet 실습 (a) ~ (e): 추가 · 반복 · 크기 · 비우기 · 비었는지 검사 (⚠ HashSet의 출력 순서는 우연) |
-| [ArrayListPractice.java](#5-arraylist-실습-a--g) | 5. ArrayList 실습 (a) ~ (g): 추가 · 반복 · `add(i, e)` · 검색 · `shuffle` · `swap` · 정렬(`Comparable` vs `Comparator`) |
+| [HashSetPractice.java](#4-hashset-실습-a--e) | 4. HashSet 실습 (a) \~ (e): 추가 · 반복 · 크기 · 비우기 · 비었는지 검사 (⚠ HashSet의 출력 순서는 우연) |
+| [ArrayListPractice.java](#5-arraylist-실습-a--g) | 5. ArrayList 실습 (a) \~ (g): 추가 · 반복 · `add(i, e)` · 검색 · `shuffle` · `swap` · 정렬(`Comparable` vs `Comparator`) |
 
 원래 이클립스에서 `Main`, `Test2` 클래스로 작성했던 코드이다. 같은 폴더의 다른 문제와 겹치지 않도록 문제에 맞는 이름(`RandomListTest` 등)으로 바꾸었다. 문제 `main`의 `// Create instances of each vehicle type` 주석은 다른 문제에서 남은 것이라 이 문제들과는 관계없다.
 
@@ -41,7 +41,7 @@ elementData:  "A"  "B"  "C"  "D"  null  null
 
 처음 요소를 넣을 때 기본 용량은 10이고, 10 → 15 → 22 → 33 … 식으로 늘어난다.
 
-**빠른 조회 O(1):** 배열은 연속된 메모리라서 위치를 계산으로 바로 찾는다(`i번째 요소 주소 = 배열 시작 주소 + i × 요소 크기`). `get(5000)`도 `get(0)`과 걸리는 시간이 같다. 이것을 **임의 접근(Random Access)**이라고 한다.
+**빠른 조회 O(1):** 배열은 연속된 메모리라서 위치를 계산으로 바로 찾는다(`i번째 요소 주소 = 배열 시작 주소 + i × 요소 크기`). `get(5000)`도 `get(0)`과 걸리는 시간이 같다. 이것을 **임의 접근**(Random Access)이라고 한다.
 
 **느린 중간 삽입·삭제 O(n):** 중간에 값을 넣거나 빼면 **뒤에 있는 요소를 전부 한 칸씩 밀거나 당겨야** 한다. 요소가 100만 개면 최악의 경우 100만 번 이동한다.
 
@@ -54,7 +54,7 @@ add(1, "X") 실행 시
 
 ### 2. LinkedList: 연결 리스트 기반
 
-각 요소를 **노드(Node)** 객체로 감싸고, 노드끼리 참조(주소)로 연결한다. 자바의 LinkedList는 앞뒤를 모두 가리키는 **이중 연결 리스트(Doubly Linked List)**이다.
+각 요소를 **노드(Node)** 객체로 감싸고, 노드끼리 참조(주소)로 연결한다. 자바의 LinkedList는 앞뒤를 모두 가리키는 **이중 연결 리스트**(Doubly Linked List)이다.
 
 ```java
 private static class Node<E> {
@@ -85,10 +85,10 @@ first → [A] ⇄ [B] ⇄ [C] ⇄ [D] ← last
 | 메모리 사용 | 적음 (데이터만 저장) | 많음 (노드마다 prev/next 참조 추가) |
 | CPU 캐시 효율 | 높음 (연속 메모리) | 낮음 (흩어진 메모리) |
 
-\* 가끔 확장이 일어나지만, 전체로 나누면 한 번당 O(1)이다. 이를 **분할 상환(amortized) O(1)**이라고 한다.
+\* 가끔 확장이 일어나지만, 전체로 나누면 한 번당 O(1)이다. 이를 **분할 상환(amortized) O**(1)이라고 한다.
 
 > ⚠ **주의: 흔히 하는 오해 두 가지**
-> 1. "ArrayList는 추가·삭제 시 배열 크기를 조정해야 해서 느리다" → 정확히는 **"요소를 이동해야 해서 느리다"**이다. 배열 크기 조정(확장)은 용량이 찼을 때만 가끔 일어나고, 삭제할 때는 배열을 줄이지 않는다. 중간 삽입·삭제가 느린 진짜 이유는 뒤쪽 요소들을 한 칸씩 밀고 당기는 작업이다.
+> 1. "ArrayList는 추가·삭제 시 배열 크기를 조정해야 해서 느리다" → 정확히는 "**요소를 이동해야 해서 느리다**"이다. 배열 크기 조정(확장)은 용량이 찼을 때만 가끔 일어나고, 삭제할 때는 배열을 줄이지 않는다. 중간 삽입·삭제가 느린 진짜 이유는 뒤쪽 요소들을 한 칸씩 밀고 당기는 작업이다.
 > 2. "LinkedList는 추가·삭제 성능이 우수하다" → **조건이 붙는다.** 참조 변경 자체는 O(1)이지만, `list.add(5000, x)`처럼 인덱스로 위치를 지정하면 먼저 그 위치까지 찾아가는 데 O(n)이 든다. LinkedList가 확실히 유리한 경우는 **맨 앞·맨 뒤 작업**이나 **Iterator로 순회하면서 바로 그 자리에서 삽입·삭제**하는 경우이다. 실제로 측정해 보면 CPU 캐시 효율 덕분에 중간 삽입조차 ArrayList가 더 빠른 경우가 많다.
 
 ```java
@@ -261,7 +261,7 @@ List 삽입 원소 : 12,52,38,87,28,10
 ### 2. 실행 흐름
 
 1. `add()`를 6번 호출하면 내부 리스트는 `[12, 52, 38, 87, 28, 10]`이 되고, `getCount()`는 6을 돌려준다.
-2. `rnd.nextInt(0, 6)`은 0 이상 6 미만, 즉 0 ~ 5 중 하나를 무작위로 만든다.
+2. `rnd.nextInt(0, 6)`은 0 이상 6 미만, 즉 0 \~ 5 중 하나를 무작위로 만든다.
 3. 예를 들어 1이 나오면 `select(1)`은 52를 돌려준다.
 
 | 인덱스 | 0 | 1 | 2 | 3 | 4 | 5 |
@@ -447,7 +447,7 @@ q.dequeue() : 23
 | `q.dequeue()` | 큐 앞쪽에서 데이터를 꺼내 돌려주는 `dequeue()` |
 | "배열을 사용하여" | 내부 저장소는 ArrayList가 아니라 **배열**로 만들어야 한다 |
 
-넣은 순서(34, 26, 68, 20, 24, 23) 그대로 나오면 된다. 이것이 **FIFO(First In, First Out, 선입선출)**이다.
+넣은 순서(34, 26, 68, 20, 24, 23) 그대로 나오면 된다. 이것이 **FIFO**(First In, First Out, 선입선출)이다.
 
 > ⚠ **주의:** `import java.util.*;`를 쓰면 자바에 원래 있는 `java.util.Queue` 인터페이스와 이름이 겹친다. 이 문제에서는 import 없이 직접 만든 `Queue`만 쓴다.
 
@@ -473,7 +473,7 @@ q.dequeue() : 23
 
 ### 3. 핵심 개념
 
-**① 큐(Queue)와 FIFO** — 은행 번호표 줄과 같다. 먼저 온 사람이 먼저 처리된다. 반대로 나중에 넣은 것이 먼저 나오는 구조는 **스택(Stack, LIFO)**이다(11강 과제 3번).
+**① 큐(Queue)와 FIFO** — 은행 번호표 줄과 같다. 먼저 온 사람이 먼저 처리된다. 반대로 나중에 넣은 것이 먼저 나오는 구조는 **스택**(Stack, LIFO)이다(11강 과제 3번).
 
 ```text
 꺼내는 쪽(front)                      넣는 쪽(rear)
@@ -688,8 +688,8 @@ public static <T> boolean compare_Arrays(...)         // 지네릭 메소드 : �
 
 | 연산자 | 비교 대상 |
 |---|---|
-| `==` | 두 변수가 **같은 객체(같은 주소)**를 가리키는지 |
-| `equals()` | 두 객체의 **내용(값)**이 같은지 |
+| `==` | 두 변수가 **같은 객체**(같은 주소)를 가리키는지 |
+| `equals()` | 두 객체의 **내용**(값)이 같은지 |
 
 ```java
 String a = new String("Java");
@@ -701,13 +701,13 @@ a.equals(b)     // true  (내용이 같음)
 이 문제에서 `==`를 써도 우연히 정답이 나올 수 있다. 하지만 그것은 자바의 내부 최적화 덕분이다.
 
 - 문자열 리터럴(`"Java"`)은 String Pool에서 같은 객체를 공유한다.
-- `Integer`의 -128 ~ 127은 캐시된 객체를 재사용한다(10강 래퍼 클래스).
+- `Integer`의 -128 \~ 127은 캐시된 객체를 재사용한다(10강 래퍼 클래스).
 
 그래서 `Integer` 값이 1000이거나, 문자열을 `new String()`이나 입력으로 만들면 `==`는 틀린 결과를 낸다(실행 예의 "== 와 equals()" 부분).
 
 ★ 객체 비교는 `==`가 아닌 `.equals()`를 사용해야 한다.
 
-**③ 지네릭에서 `equals()`를 쓸 수 있는 이유** — `T`가 무슨 타입인지 몰라도 **모든 클래스는 `Object`를 상속**하므로 `equals()`가 반드시 있다. 그리고 `Integer`, `String`은 `equals()`를 **값 비교로 재정의(오버라이딩)**해 두었기 때문에 각 타입에 맞는 비교가 자동으로 실행된다. 이것이 다형성이다(10강).
+**③ 지네릭에서 `equals()`를 쓸 수 있는 이유** — `T`가 무슨 타입인지 몰라도 **모든 클래스는 `Object`를 상속**하므로 `equals()`가 반드시 있다. 그리고 `Integer`, `String`은 `equals()`를 **값 비교로 재정의**(오버라이딩)해 두었기 때문에 각 타입에 맞는 비교가 자동으로 실행된다. 이것이 다형성이다(10강).
 
 **④ 왜 `int[]`가 아니라 `Integer[]`인가?** — 지네릭의 `T`에는 참조형(객체)만 들어갈 수 있다. `int[]`를 넘기면 `T`를 `int`로 정할 수 없어서 컴파일 오류가 난다. 문제에서 일부러 `Integer[]`를 쓴 이유가 이것이다(퀴즈 1번).
 
@@ -721,7 +721,7 @@ a.equals(b)     // true  (내용이 같음)
 
 **시간 복잡도:** 최악의 경우(모두 같거나 마지막만 다를 때) 모든 요소를 비교하므로 O(n)이다.
 
-## 4. HashSet 실습 (a) ~ (e)
+## 4. HashSet 실습 (a) \~ (e)
 
 `12강 실습` · 📄 [`HashSetPractice.java`](HashSetPractice.java)
 
@@ -737,7 +737,7 @@ a.equals(b)     // true  (내용이 같음)
 | (d) 해시 세트를 비우는 Java 프로그램을 작성하시오. | `d()` | `Original Hash Set: [...]`, `Hash Set after removing all the elements []` |
 | (e) 해시 세트가 비어 있는지 여부를 테스트하는 Java 프로그램을 작성하시오. | `e()` | `Checking the above array list is empty or not! false`, `Remove all the elements from a Hash Set:`, `Hash Set after removing all the elements []` |
 
-원래는 문제마다 `Main` 클래스를 따로 만들었다. 한 파일에서 실행하려고 `a()` ~ `e()` 메소드로 나누었다.
+원래는 문제마다 `Main` 클래스를 따로 만들었다. 한 파일에서 실행하려고 `a()` \~ `e()` 메소드로 나누었다.
 
 <!-- code: HashSetPractice.java -->
 ```java
@@ -926,7 +926,7 @@ HashSet은 다음 두 단계로 "같은 값인지" 판단한다.
 1. `hashCode()`가 같은가? → 같은 칸인지 확인
 2. 같은 칸이면 `equals()`가 true인가? → 정말 같은 값인지 확인
 
-`String`, `Integer`는 이 두 메소드가 이미 값 기준으로 구현되어 있어서 바로 중복이 걸러진다. 3번 문제에서 본 "**`equals()`로 내용을 비교한다**"는 원리가 여기서도 쓰인다. 직접 만든 클래스(예: `Student`, 강의의 `Cat`)를 HashSet에 넣으려면 **두 메소드를 반드시 함께 재정의(오버라이딩)**해야 중복이 제대로 걸러진다. → 강의 노트 [12-2 HashSet 사용자 정의 객체](../../1-lecture/12-2-collections-iterator-set.md)
+`String`, `Integer`는 이 두 메소드가 이미 값 기준으로 구현되어 있어서 바로 중복이 걸러진다. 3번 문제에서 본 "**`equals()`로 내용을 비교한다**"는 원리가 여기서도 쓰인다. 직접 만든 클래스(예: `Student`, 강의의 `Cat`)를 HashSet에 넣으려면 **두 메소드를 반드시 함께 재정의**(오버라이딩)해야 중복이 제대로 걸러진다. → 강의 노트 [12-2 HashSet 사용자 정의 객체](../../1-lecture/12-2-collections-iterator-set.md)
 
 ### 4. HashSet / LinkedHashSet / TreeSet 비교
 
@@ -952,7 +952,7 @@ HashSet은 다음 두 단계로 "같은 값인지" 판단한다.
 
 `HashSet<String>`의 `<String>`은 앞 문제들에서 배운 지네릭이다. 이 Set에는 문자열만 넣을 수 있다는 뜻이다.
 
-## 5. ArrayList 실습 (a) ~ (g)
+## 5. ArrayList 실습 (a) \~ (g)
 
 `12강 실습` · 📄 [`ArrayListPractice.java`](ArrayListPractice.java)
 
@@ -1000,7 +1000,7 @@ public static void main(String[] args) {
 }
 ```
 
-원래는 문제마다 `Main` 클래스를 따로 만들었다. 한 파일에서 실행하려고 `a()` ~ `g()` 메소드로 나누고, (g)의 `Fruit`는 `static` 중첩 클래스로 넣었다.
+원래는 문제마다 `Main` 클래스를 따로 만들었다. 한 파일에서 실행하려고 `a()` \~ `g()` 메소드로 나누고, (g)의 `Fruit`는 `static` 중첩 클래스로 넣었다.
 
 <!-- code: ArrayListPractice.java -->
 ```java

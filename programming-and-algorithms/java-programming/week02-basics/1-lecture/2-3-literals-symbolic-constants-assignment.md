@@ -60,7 +60,7 @@ char c = '\u0042';   // char c = 'B' 와 동일. 0042 는 'B' 의 유니코드 �
 char c = '\uae00';   // char c = '글' 과 동일. ae00 은 '글' 의 유니코드 값
 ```
 
-- char는 내부적으로 0 ~ 65535의 정수이다. 그래서 `char c = 66;`도 `'B'`가 되고, `'A' + 1`은 66(int)이 된다. 자세한 내용은 [2-4 노트](2-4-assignment-practice-type-casting-user-defined-types.md)의 형변환을 보라.
+- char는 내부적으로 0 \~ 65535의 정수이다. 그래서 `char c = 66;`도 `'B'`가 되고, `'A' + 1`은 66(int)이 된다. 자세한 내용은 [2-4 노트](2-4-assignment-practice-type-casting-user-defined-types.md)의 형변환을 보라.
 
 ### 이스케이프 시퀀스 (Escape Sequence)
 

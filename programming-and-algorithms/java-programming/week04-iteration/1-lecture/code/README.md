@@ -7,8 +7,8 @@
 | 파일 | 내용 |
 |---|---|
 | [WhileTable.java](#while-문---1--10--100-표-출력) | 1 / 10 / 100 표 출력 |
-| [WhileSum.java](#while-문---1--5까지의-합) | 1 ~ 5까지의 합 |
-| [WhileProduct.java](#while-문---1--5까지의-곱) | 1 ~ 5까지의 곱 |
+| [WhileSum.java](#while-문---1--5까지의-합) | 1 \~ 5까지의 합 |
+| [WhileProduct.java](#while-문---1--5까지의-곱) | 1 \~ 5까지의 곱 |
 | [MultiplicationTableWhile.java](#실습-특정-구구단-출력하기-while-버전) | 특정 구구단 출력 (while) |
 | [ContinueQuestion.java](#반복-횟수가-정해지지-않은-경우---계속-하시겠습니까) | "계속 하시겠습니까?" (반복 횟수가 정해지지 않은 경우) |
 | [ScoreProcessing.java](#실습-성적-처리) | 성적 처리 |
@@ -24,7 +24,7 @@
 | [MenuCalculatorFor.java](#실습-메뉴-반복-처리하기-for-버전) | 메뉴 반복 처리 (for) |
 | [BreakExample.java](#break-문) | break |
 | [PrimeCheck.java](#실습-소수-판별하기-break) | 소수 판별 (break) |
-| [ContinueOddSum.java](#continue-문---1--100-홀수의-합) | continue로 1 ~ 100 홀수의 합 |
+| [ContinueOddSum.java](#continue-문---1--100-홀수의-합) | continue로 1 \~ 100 홀수의 합 |
 | [StarPattern.java](#이중-for-문---별-찍기-사각형-삼각형) | 이중 for로 별 찍기 (사각형, 삼각형) |
 | [MultiplicationTableAll.java](#실습-구구단-전체-출력하기-이중-for-문) | 구구단 전체 출력 (이중 for) |
 | [PrimesBelowN.java](#실습-n보다-작은-소수-찾기-이중-for-문--break) | n보다 작은 소수 (이중 for + break) |
@@ -121,7 +121,7 @@ sum = sum + 4;  // 4까지 합
 sum = sum + 5;  // 5까지 합
 ```
 
-바뀌는 부분(1 ~ 5)을 변수 i로 바꾸면 매번 `sum = sum + i;`라는 같은 문장이 된다.
+바뀌는 부분(1 \~ 5)을 변수 i로 바꾸면 매번 `sum = sum + i;`라는 같은 문장이 된다.
 
 ```text
 (i : 1)  sum = sum + i;   → sum = 1
@@ -175,7 +175,7 @@ public class WhileProduct {
 
 `4-1` · 📄 [`MultiplicationTableWhile.java`](MultiplicationTableWhile.java)
 
-원하는 단을 입력받아 dan × 1 ~ dan × 9를 출력한다. index를 1로 초기화하고, `index <= 9`인 동안 반복하며, 매번 `index++`를 한다.
+원하는 단을 입력받아 dan × 1 \~ dan × 9를 출력한다. index를 1로 초기화하고, `index <= 9`인 동안 반복하며, 매번 `index++`를 한다.
 
 <!-- code: MultiplicationTableWhile.java -->
 ```java
@@ -210,7 +210,7 @@ public class MultiplicationTableWhile {
 7 * 9 = 63
 ```
 
-- 같은 문제를 4-3에서 for 문으로([MultiplicationTableFor.java](#실습-특정-구구단-출력하기-for-버전)), 4-4에서 이중 for 문으로([MultiplicationTableAll.java](#실습-구구단-전체-출력하기-이중-for-문), 2 ~ 9단 전체) 다시 푼다.
+- 같은 문제를 4-3에서 for 문으로([MultiplicationTableFor.java](#실습-특정-구구단-출력하기-for-버전)), 4-4에서 이중 for 문으로([MultiplicationTableAll.java](#실습-구구단-전체-출력하기-이중-for-문), 2 \~ 9단 전체) 다시 푼다.
 
 ## 반복 횟수가 정해지지 않은 경우 - "계속 하시겠습니까?"
 
@@ -284,7 +284,7 @@ n
 
 `4-1` · 📄 [`ScoreProcessing.java`](ScoreProcessing.java)
 
-0 ~ 100 사이의 점수를 계속 입력받고, 범위 밖의 값이 들어오면 입력을 끝낸다. 그다음 평균, 최대값, 최소값을 출력한다.
+0 \~ 100 사이의 점수를 계속 입력받고, 범위 밖의 값이 들어오면 입력을 끝낸다. 그다음 평균, 최대값, 최소값을 출력한다.
 
 <!-- code: ScoreProcessing.java -->
 ```java
@@ -411,7 +411,7 @@ q
 
 `4-1` · 📄 [`NumberGuessing.java`](NumberGuessing.java)
 
-1 ~ 100 사이의 무작위 숫자를 맞힐 때까지 반복한다.
+1 \~ 100 사이의 무작위 숫자를 맞힐 때까지 반복한다.
 
 <!-- code: NumberGuessing.java -->
 ```java
@@ -454,7 +454,7 @@ public class NumberGuessing {
 정답!!!
 ```
 
-- `(new Random()).nextInt(100)`은 0 ~ 99이므로 1을 더해 1 ~ 100으로 만든다(3주차 홀짝 맞히기에서 배운 방법).
+- `(new Random()).nextInt(100)`은 0 \~ 99이므로 1을 더해 1 \~ 100으로 만든다(3주차 홀짝 맞히기에서 배운 방법).
 - 몇 번 만에 맞힐지 모르는, 반복 횟수가 정해지지 않은 경우이므로 while이 어울린다.
 - 정답이면 `cont = false`로 바꾸어 다음 조건 검사에서 빠져나온다.
 - 4-2에서 "게임을 계속할지"를 묻는 바깥 반복문(do-while)을 추가한다([NumberGuessingRepeat.java](#실습-숫자-맞히기-게임-반복하기)).
@@ -816,7 +816,7 @@ public class MultiplicationTableFor {
 
 `4-3` · 📄 [`Factorial.java`](Factorial.java)
 
-1 ~ n까지의 곱(n!)을 구한다.
+1 \~ n까지의 곱(n!)을 구한다.
 
 <!-- code: Factorial.java -->
 ```java
@@ -1006,7 +1006,7 @@ n보다 작은 수 중 n을 나누어떨어지게 하는 수가 있으면 더 �
 
 `i == n`으로 소수를 판단하는 이유는 다음과 같다.
 
-- 2 ~ n-1 중 나누어떨어지는 수가 "없으면" 끝까지 돌고, 조건 `i < n`이 깨질 때 i는 n이다.
+- 2 \~ n-1 중 나누어떨어지는 수가 "없으면" 끝까지 돌고, 조건 `i < n`이 깨질 때 i는 n이다.
 - 나누어떨어지는 수가 "있으면" break로 중간에 나오므로 i는 n보다 작다.
 - 반복이 끝난 뒤 i를 써야 하므로 `int i;`를 for 문 "밖에서" 선언하였다(4-3 반복 변수의 범위).
 
@@ -1141,7 +1141,7 @@ for (x = 0; x < 3; x++) { for (y = 0; y <= 2; y++) System.out.println(x); System
 
 `4-4` · 📄 [`MultiplicationTableAll.java`](MultiplicationTableAll.java)
 
-4-1, 4-3의 "특정 구구단 출력하기"는 단(dan)을 입력받았다. 이번에는 단을 바깥 for로 2 ~ 9까지 돌리면서, 안쪽에 그 코드를 그대로 넣었다.
+4-1, 4-3의 "특정 구구단 출력하기"는 단(dan)을 입력받았다. 이번에는 단을 바깥 for로 2 \~ 9까지 돌리면서, 안쪽에 그 코드를 그대로 넣었다.
 
 | 반복문 | 값 |
 |---|---|
@@ -1186,7 +1186,7 @@ public class MultiplicationTableAll {
 
 `4-4` · 📄 [`PrimesBelowN.java`](PrimesBelowN.java)
 
-"소수 판별하기"(PrimeCheck.java)를 바깥 for로 감싸서 2 ~ n-1의 모든 수(p)를 검사한다.
+"소수 판별하기"(PrimeCheck.java)를 바깥 for로 감싸서 2 \~ n-1의 모든 수(p)를 검사한다.
 
 <!-- code: PrimesBelowN.java -->
 ```java
@@ -1288,7 +1288,7 @@ public class ForEach {
 | 인덱스 | 없음 | `i` |
 | 값 바꾸기 | 불가 (복사본) | 가능 (`array[i] = 0`) |
 
-- `array.length`는 배열의 요소 개수(여기서는 7)이다. 인덱스는 0 ~ length-1이다(배열은 5주차).
+- `array.length`는 배열의 요소 개수(여기서는 7)이다. 인덱스는 0 \~ length-1이다(배열은 5주차).
 - 인덱스가 필요하거나, 값을 바꾸거나, 거꾸로 돌 때는 일반 for를 쓴다.
 
 > ⚠ **주의:** 두 번째 반복(foreach를 for 문으로) 전에 `total = 0;`으로 되돌려야 한다. 빠뜨리면 첫 번째 합에 이어서 더해져 두 번째 출력이 521이 아니라 1042가 된다.

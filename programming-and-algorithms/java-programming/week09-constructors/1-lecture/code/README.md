@@ -110,7 +110,7 @@ public class InstantTest {
 ```
 
 - Instant는 1970-01-01T00:00:00Z(epoch)부터 흐른 시간을 초 + 나노초로 표현하는 "기계용 시간"이다.
-- `getEpochSecond()`는 epoch부터 지난 초, `getNano()`는 그 초 안의 나노초(0 ~ 999,999,999)이다.
+- `getEpochSecond()`는 epoch부터 지난 초, `getNano()`는 그 초 안의 나노초(0 \~ 999,999,999)이다.
 - `atZone(zone)`은 같은 순간을 원하는 시간대의 날짜 · 시각(ZonedDateTime)으로 바꿔 본다.
 - Instant를 그냥 출력하면 끝에 Z가 붙는다. Z는 UTC(+00:00)라는 뜻이다. 그래서 한국 시각 10:42가 01:42Z로 찍힌다(한국은 UTC+9).
 - 강의 예시의 `getNano()` 값(98150300)은 instant(…804485700)와 다른 실행에서 나온 값이라 숫자가 맞지 않는다. 같은 실행이라면 804485700이 나온다.
@@ -120,7 +120,7 @@ public class InstantTest {
 
 `9-1 DateTime` · 📄 [`LocalDateTimeTest.java`](LocalDateTimeTest.java)
 
-강의에 없는 isBefore, with~, getter와 "결과를 버리는 실수"를 추가하였다.
+강의에 없는 isBefore, with\~, getter와 "결과를 버리는 실수"를 추가하였다.
 
 <!-- code: LocalDateTimeTest.java -->
 ```java
@@ -188,7 +188,7 @@ plusDays 결과를 버리면 : 2017-01-14T10:34
 
 - 객체 생성은 new가 아니라 팩토리 메소드 `now()`, `of(...)`로 한다. LocalDateTime의 생성자는 private이기 때문이다(9-3 "private 생성자이면 같은 클래스 안에서만 생성 가능").
 - `of(...)`가 여러 개인 것은 메소드 오버로딩이다(퀴즈: 파라미터의 개수나 타입이 다르게).
-- plus~ / minus~ / with~는 원래 객체를 바꾸지 않고 "새 객체"를 돌려준다(불변).
+- plus\~ / minus\~ / with\~는 원래 객체를 바꾸지 않고 "새 객체"를 돌려준다(불변).
 - `LocalDateTime.of(2017, 1, ...)`의 1은 1월이다(Calendar와 달리 1부터 센다). 월을 `Month.MARCH`처럼 열거형(9-2)으로 넘길 수도 있다.
 - 마지막 인수 000000은 나노초이다. 0으로 시작하는 정수는 8진수이지만 값이 0이라 문제없다. 010을 쓰면 10이 아니라 8이 되므로 주의한다.
 
@@ -241,7 +241,7 @@ New_York time (ENGLISH) : 05-Nov-2026 01:12 AM EST
 
 - ZonedDateTime = 날짜 + 시각 + 시간대(ZoneId)이다. 같은 순간(Instant)을 나라별 시각으로 표현할 수 있다.
 - `ZoneId.of("Asia/Seoul")`은 한국 PC에서 `ZoneId.systemDefault()`와 같다.
-- IST는 인도 표준시(UTC+5:30), EST는 미국 동부 표준시(UTC-5)이다. 서머타임 기간(3월 ~ 11월 초)에는 뉴욕이 EDT(UTC-4)가 되며, ZonedDateTime이 자동으로 처리한다.
+- IST는 인도 표준시(UTC+5:30), EST는 미국 동부 표준시(UTC-5)이다. 서머타임 기간(3월 \~ 11월 초)에는 뉴욕이 EDT(UTC-4)가 되며, ZonedDateTime이 자동으로 처리한다.
 - Asia/Calcutta는 옛 이름이고 지금 정식 이름은 Asia/Kolkata이다. 둘 다 동작한다.
 - MMM, a, z는 로케일에 따라 글자가 달라진다. 한국어 Windows에서는 "05-11월-2026 11:42 오전 IST"처럼 나온다. 영어로 고정하려면 `ofPattern(..., Locale.ENGLISH)`처럼 로케일을 넘긴다(코드의 마지막 두 줄).
 
@@ -249,7 +249,7 @@ New_York time (ENGLISH) : 05-Nov-2026 01:12 AM EST
 
 `9-1 DateTime` · 📄 [`ElapsedTimeTest.java`](ElapsedTimeTest.java)
 
-측정 대상으로 1 ~ 1억 합계 계산(work 메소드)을 넣었다. 강의 코드는 "// ..." / "// CODE HERE"로 비워 두었다.
+측정 대상으로 1 \~ 1억 합계 계산(work 메소드)을 넣었다. 강의 코드는 "// ..." / "// CODE HERE"로 비워 두었다.
 
 <!-- code: ElapsedTimeTest.java -->
 ```java
