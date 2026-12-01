@@ -13,6 +13,17 @@
 | **SQL 매퍼** | **MyBatis** | SQL은 개발자가 직접 쓰고, SQL ↔ 자바 객체 연결(매핑)을 프레임워크가 해 준다. |
 | ORM (Object-Relational Mapping) | Hibernate(JPA) | 객체를 저장하면 SQL을 프레임워크가 만든다. |
 
+슬라이드 3은 잘 알려진 자바 영속성 프레임워크 · 라이브러리 6가지를 소개한다.
+
+| 프레임워크 | 설명 |
+|---|---|
+| Hibernate | 자바용 ORM(객체-관계 매핑) 프레임워크 |
+| Spring Data JPA | JPA 기반 리포지토리를 구현하는 데 쓴다. Spring 생태계의 일부로, JPA 기반 데이터 접근 계층을 더 편하게 만들어 준다. |
+| **MyBatis** | 객체를 저장 프로시저나 SQL 문과 연결한다. 연결은 XML 기술자(descriptor) 또는 어노테이션으로 한다. |
+| EclipseLink | 관계형 DB, XML, DB 웹 서비스를 다루는 종합 오픈 소스 자바 영속성 솔루션 |
+| Apache OpenJPA | 단독 POJO 영속성 계층으로 쓰거나 Java EE 호환 컨테이너에 통합해 쓸 수 있다. |
+| Apache Torque | 객체-관계 매퍼를 써서 관계형 DB의 데이터에 접근하고 조작한다. |
+
 - 📝 수업에서는 MyBatis를 다루지만, 현업에서는 Hibernate(JPA)가 대세라고 했다.
 - MyBatis의 역사: 원래 Apache의 오픈 소스 프로젝트 **iBATIS**였고, 2010년에 Google Code로 옮기면서 이름이 MyBatis가 되었다. 자바 기반 영속성 계층 프레임워크이다. 공식 문서: <https://mybatis.org/mybatis-3/>
 
@@ -106,6 +117,8 @@ src/main/resources/
     └── board.xml              ← 매퍼 XML
 ```
 
+- 슬라이드 6의 프로젝트 화면 기준이다. 슬라이드 7의 화면에는 `config/` 아래가 `config.xml`, `db.yml`로 되어 있는데, 파일 이름은 달라도 된다. `Resources.getResourceAsReader("config/mybatis-config.xml")`(5절)와 `<mapper resource="…"/>`에 적는 경로만 실제 파일과 맞으면 된다.
+
 ### 설정 파일 `config/mybatis-config.xml`
 
 ```xml
@@ -150,6 +163,26 @@ src/main/resources/
 <resultMap id="result" type="BoardDTO"> ... </resultMap>
 ```
 
+슬라이드 14의 예처럼 매퍼 XML과 별칭은 여러 개를 나란히 등록한다.
+
+```xml
+<!-- mappers: 매핑된 SQL이 있는 곳을 MyBatis에 알려 준다 -->
+<mappers>
+    <mapper resource="sqlmap/board.xml"/>
+    <mapper resource="sqlmap/member.xml"/>
+</mappers>
+
+<!-- typeAliases: 패키지까지 붙은 긴 클래스 이름을 반복해 쓰지 않도록 -->
+<typeAliases>
+    <typeAlias alias="Author"  type="domain.blog.Author"/>
+    <typeAlias alias="Blog"    type="domain.blog.Blog"/>
+    <typeAlias alias="Comment" type="domain.blog.Comment"/>
+    <typeAlias alias="Post"    type="domain.blog.Post"/>
+    <typeAlias alias="Section" type="domain.blog.Section"/>
+    <typeAlias alias="Tag"     type="domain.blog.Tag"/>
+</typeAliases>
+```
+
 ★ **요소 순서가 정해져 있다**(슬라이드의 "element order"). DTD가 `properties → settings → typeAliases → typeHandlers → … → environments → databaseIdProvider → mappers` 순서를 강제한다. 실제로 `environments`를 `typeAliases`보다 앞에 두고 `SqlSessionFactory`를 만들어 보면 `PersistenceException`(원인 `SAXParseException: The content of element type "configuration" must match …`)이 난다(MyBatis 3.5.19로 확인).
 
 ⚠ **주의:**
@@ -188,6 +221,33 @@ src/main/resources/
 
 ⚠ **주의:** 슬라이드 7의 resultMap은 `property="content" column="content"`인데, 실습 `board` 테이블의 컬럼은 `contents`이다(4주차 실습, 슬라이드 18의 INSERT도 `contents`). 그대로 쓰면 본문이 `null`로 나온다. **컬럼 이름(`column`)과 DTO 필드 이름(`property`), `type`의 패키지 경로**를 실제 코드와 맞춰야 한다. 위 코드는 `contents`로 고친 것이다.
 
+📝 수업 중 설명: 슬라이드 그대로 따라 했을 때 확인할 것은 두 가지이다.
+
+1. **DB 컬럼 이름**: 테이블 컬럼은 `contents`(복수형)인데 resultMap은 `content`(단수형)이다. `column` 속성을 DB의 실제 컬럼 이름으로 고친다. `property`는 DTO 필드 이름이므로 DTO 필드가 `content`라면 그대로 둔다.
+
+   ```xml
+   <!-- 기존 -->
+   <result property="content" column="content"/>
+   <!-- 수정 후 (DTO 필드가 content일 때) -->
+   <result property="content" column="contents"/>
+   ```
+
+2. **DTO 패키지 경로와 필드 이름**: `type="org.example.persistence.dto.BoardDTO"`가 실제 `BoardDTO.java`의 `package` 선언과 같은지 본다. 프로젝트 그룹(`build.gradle`의 `group`)이 다르면 패키지 경로도 다르므로 `type`도 똑같이 바꾼다. DTO의 필드 이름도 `property`와 하나씩 맞춰 본다.
+
+   ```java
+   package org.example.persistence.dto;   // XML의 type과 같아야 한다
+
+   @Data   // Lombok
+   public class BoardDTO {
+       private Long id;                // property="id"
+       private String title;           // property="title"
+       private String writer;          // property="writer"
+       private String content;         // property="content"
+       private LocalDateTime regdate;  // property="regdate"
+       private Integer hit;            // property="hit"
+   }
+   ```
+
 ### 둘 중 하나만 쓴다 ★
 
 | 속성 | 언제 | 방식 |
@@ -217,6 +277,20 @@ src/main/resources/
 - 💡 **참고:** DB는 `board_id`(스네이크 케이스), 자바는 `boardId`(카멜 케이스)처럼 규칙만 다르다면 설정에 `<settings><setting name="mapUnderscoreToCamelCase" value="true"/></settings>`를 추가하면 resultType만으로 자동 매핑된다(기본값 false).
 
 ### select 요소의 속성 (슬라이드 15)
+
+```xml
+<select
+        id="selectPerson"
+        parameterType="int"
+        resultType="hashmap"
+        resultMap="personResultMap"
+        flushCache="false"
+        useCache="true"
+        timeout="10"
+        fetchSize="256"
+        statementType="PREPARED"
+        resultSetType="FORWARD_ONLY">
+```
 
 | 속성 | 뜻 |
 |---|---|
@@ -322,7 +396,33 @@ for (BoardDTO dto : boardDTOS) {
 
 ## 6. insert · update · delete와 트랜잭션
 
-### 속성
+### 속성 (슬라이드 17)
+
+```xml
+<insert
+        id="insertAuthor"
+        parameterType="domain.blog.Author"
+        flushCache="true"
+        statementType="PREPARED"
+        keyProperty=""
+        keyColumn=""
+        useGeneratedKeys=""
+        timeout="20">
+
+<update
+        id="updateAuthor"
+        parameterType="domain.blog.Author"
+        flushCache="true"
+        statementType="PREPARED"
+        timeout="20">
+
+<delete
+        id="deleteAuthor"
+        parameterType="domain.blog.Author"
+        flushCache="true"
+        statementType="PREPARED"
+        timeout="20">
+```
 
 | 속성 | 뜻 |
 |---|---|
@@ -539,7 +639,8 @@ public interface BoardMapper {
 
 ```java
 public class BoardSqlProvider {
-    public String search(String title, String writer) {
+    // 슬라이드는 search(String title, String writer): @Param이 없으면 실행 시 오류(아래 주의)
+    public String search(@Param("title") String title, @Param("writer") String writer) {
         SQL sql = new SQL()            // org.apache.ibatis.jdbc.SQL: MyBatis의 SQL 빌더
                 .SELECT("*")
                 .FROM("board");
@@ -573,6 +674,7 @@ WHERE (title LIKE CONCAT('%', #{title}, '%') AND writer = #{writer})
 - `WHERE()`를 여러 번 부르면 빌더가 알아서 `AND`로 잇는다. 조건이 하나도 없으면 `WHERE`가 아예 붙지 않는다. 문자열을 직접 이어 붙일 때 생기는 "`WHERE AND …`" 같은 실수가 없다.
 - 반환한 문자열 안의 `#{title}`은 그대로 `?` 바인딩된다. 사용자 입력을 문자열에 직접 붙이지 않으므로 안전하다.
 - `LIKE CONCAT('%', #{title}, '%')`는 "제목에 title이 포함된" 검색이다.
+- ⚠ **주의:** 슬라이드 29의 Provider 메소드 `search(String title, String writer)`에는 `@Param`이 없다. Mapper 메소드의 파라미터가 여러 개이면 MyBatis는 Provider 메소드의 **파라미터 이름**으로 값을 찾아 넘기는데, 자바는 기본 컴파일에서 파라미터 이름을 남기지 않아 이름이 `arg0`, `arg1`이 된다. 그래서 그대로 실행하면 `BindingException: Parameter 'arg0' not found. Available parameters are [writer, title, param1, param2]`가 난다(MyBatis 3.5.19로 SQL을 만들어 보며 확인). 위 코드처럼 Provider 메소드에도 `@Param`을 붙이거나, 컴파일러 옵션 `-parameters`를 켜면(Gradle: `tasks.withType(JavaCompile) { options.compilerArgs << '-parameters' }`) 위 출력처럼 정상 동작한다.
 - ⚠ **주의:** 슬라이드 28은 `WHERE BOARD_ID = #{id}`, 슬라이드 29는 `WHERE id = #{id}`로 같은 테이블의 PK 컬럼 이름이 다르다. 자기 테이블의 실제 컬럼 이름에 맞춰 쓴다.
 - ★ 팀 프로젝트에서는 **프로젝트 검색(카테고리 · 진행/마감 필터 + 정렬)의 동적 쿼리를 반드시 MyBatis로** 작성해야 한다(XML 기반 / 자바 API 기반은 팀이 결정).
 - 💡 **참고:** XML 매퍼에서는 `<where>`, `<if test="title != null">`, `<choose>`, `<foreach>` 태그로 같은 일을 한다.

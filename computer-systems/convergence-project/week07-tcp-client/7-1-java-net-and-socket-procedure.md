@@ -32,6 +32,41 @@
 | | `Socket` | TCP 클라이언트 소켓 |
 | URL | `URL`, `URLConnection`, `URLEncoder`, `URLDecoder` | URL 표현, URL 객체와 응용 프로그램 사이의 통신, URL 인코딩 · 디코딩 (이 수업에서는 다루지 않는다) |
 
+### java.net 패키지의 클래스 계층
+
+슬라이드 4쪽의 그림이다. `java.net`의 클래스는 대부분 `java.lang.Object`를 바로 상속하고, 예외 클래스는 `java.io.IOException`을 상속한다.
+
+```text
+java.lang.Object
+ ├─ ContentHandler
+ ├─ DatagramPacket
+ ├─ DatagramSocket ──── MulticastSocket
+ ├─ DatagramSocketImpl
+ ├─ InetAddress
+ ├─ NetworkInterface
+ ├─ ServerSocket
+ ├─ Socket
+ ├─ SocketAddress ───── InetSocketAddress
+ ├─ SocketImpl
+ ├─ URI
+ ├─ URL
+ ├─ URLConnection ───── HttpURLConnection, JarURLConnection
+ ├─ URLEncoder
+ ├─ URLDecoder
+ └─ URLStreamHandler
+
+java.io.IOException
+ ├─ MalformedURLException
+ ├─ ProtocolException
+ ├─ SocketException ─── BindException, ConnectException,
+ │                      NoRouteToHostException, PortUnreachableException
+ ├─ UnknownHostException
+ └─ UnknownServiceException
+```
+
+- `SocketAddress`는 추상 클래스이고, 실제 객체는 하위 클래스 `InetSocketAddress`로 만든다(7-2).
+- 소켓 예외는 모두 `IOException`의 하위 클래스이다. 연결 실패(`ConnectException`)와 바인딩 실패(`BindException`)는 `SocketException`의 하위 클래스이므로, 예제 코드에서 `catch (SocketException e)` 하나로 둘 다 잡힌다.
+
 ★ 이 수업에서 실제로 쓰는 것은 다음 **6가지**이다.
 
 | 클래스 | TCP/UDP | 비고 |
@@ -117,10 +152,14 @@ sequenceDiagram
     Note over C: ④ socket()
     C->>S: ⑤ connect(서버 IP, 서버 포트)
     Note over S: ⑥ accept() → 이 클라이언트 전담 소켓
-    C->>S: ⑦ send()
-    S->>C: ⑦ send()
-    Note over C,S: ⑧ close()
+    loop ⑦ 데이터 송 · 수신 반복
+        C->>S: 클라이언트 send() → 서버 recv()
+        S->>C: 서버 send() → 클라이언트 recv()
+    end
+    C-->S: ⑧ close() (TCP 종료)
 ```
+
+- 슬라이드 9쪽 그림에서 서버는 `socket()` → `bind()` → `listen()` → `accept()` → `recv()` ⇄ `send()` → `close()`, 클라이언트는 `socket()` → `connect()` → `send()` ⇄ `recv()` → `close()` 순서이다. `connect()` → `accept()` 사이가 **TCP 연결**, `send()` → `recv()`가 **데이터 송 · 수신**, 양쪽 `close()`가 **TCP 종료**이다.
 
 📝 수업 설명
 
@@ -156,6 +195,25 @@ sequenceDiagram
 | ⑥ | 클라이언트 | `Socket`으로 입 · 출력 스트림 개설 |
 | ⑦ | 서버, 클라이언트 | `OutputStream.write()`와 `InputStream.read()`로 송 · 수신 |
 | ⑧ | 서버, 클라이언트 | `close()` |
+
+슬라이드 11쪽 그림(C/C++ 그림의 자바판)은 다음과 같다. C/C++과 달리 양쪽 모두 소켓 다음에 **I/O Stream** 단계가 들어간다.
+
+```text
+       TCP 서버                              TCP 클라이언트
+   ServerSocket()
+         │
+      accept()   ◀────── TCP 연결 ──────     Socket()
+         │                                      │
+     I/O Stream                             I/O Stream
+         │                                      │
+  ┌─▶  read()    ◀───────────────────────    write()  ◀─┐
+  │      │              데이터 송 · 수신          │       │
+  └──  write()   ───────────────────────▶    read()  ───┘
+         │                                      │
+      close()    ◀────── TCP 종료 ──────▶    close()
+```
+
+슬라이드 13쪽 그림은 같은 절차를 코드로 나타낸 것이다.
 
 ```mermaid
 flowchart LR

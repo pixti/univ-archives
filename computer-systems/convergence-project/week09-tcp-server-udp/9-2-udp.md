@@ -88,6 +88,22 @@ flowchart LR
 | ④ | 서버, 클라이언트 | `DatagramSocket`의 `send()`와 `receive()`로 `DatagramPacket`을 주고받는다. **TCP와 달리 입 · 출력 스트림을 개설하지 않는다.** |
 | ⑤ | 서버, 클라이언트 | `close()` |
 
+```mermaid
+sequenceDiagram
+    participant S as UDP 서버
+    participant C as UDP 클라이언트
+    Note over S: DatagramSocket() 소켓 생성<br/>DatagramPacket() 데이터그램 패킷 생성
+    Note over C: DatagramSocket() 소켓 생성<br/>DatagramPacket() 데이터그램 패킷 생성
+    Note over S: receive() 클라이언트로부터 데이터 수신 (기다림)
+    loop 데이터 송 · 수신 반복
+        C->>S: send() 서버로 데이터 송신 → 서버 receive()
+        S->>C: send() 클라이언트로 데이터 송신 → 클라이언트 receive()
+    end
+    Note over S,C: close() 소켓 종료
+```
+
+- 자바의 UDP 서버와 클라이언트 프로그램은 **순서가 같은 5단계**(`DatagramSocket()` → `DatagramPacket()` → 송 · 수신 → `close()`)이다. 다른 점은 서버가 `receive()`로 먼저 기다리고, 클라이언트가 `send()`로 먼저 보낸다는 것뿐이다(6절).
+- 사용하는 java.net 클래스(`InetAddress` · `SocketAddress` · `DatagramPacket` · `DatagramSocket`)와 주소 클래스 설명은 [9-1의 java.net 패키지 표](9-1-tcp-server.md#javanet-패키지의-주요-클래스)와 같다.
 - 📝 `DatagramPacket()`은 **D(데이터) + IP + Port** 3가지 정보를 저장하는 객체이다. 응용 계층이 상대 정보를 알아야 하기 때문이다. TCP는 데이터만 보내면 끝이다.
 - 📝 TCP와 달리 UDP는 소켓을 만들면 바로 응용 계층과 연결된다. 입출력 스트림을 개설하지 않는다.
 - 서버에서는 포트만 준다. 📝 IP를 주지 않는 이유는 컴퓨터가 달라지면 IP도 달라지니 운영체제에 떠넘기는 것이다.
@@ -221,7 +237,19 @@ DatagramSocket(SocketAddress bindaddr);
 | `void disconnect()` | 설정한 원격 주소와 포트 삭제 |
 | `void close()` | 소켓 종료. 이후 송 · 수신 불가 |
 
+> ⚠ **주의:** 슬라이드는 `connect()` 뒤에 "다른 주소의 데이터그램을 **송수신**하면 예외 발생"이라고 한다. 예외가 나는 것은 **송신**뿐이다(`IllegalArgumentException: Connected and packet address differ`). 다른 주소에서 온 데이터그램은 예외 없이 **버려져서** `receive()`에 전달되지 않는다. 이 PC(JDK 25)에서 connected 소켓에 연결 상대와 다른 소켓이 먼저 보내고 연결 상대가 나중에 보내 보니, `receive()`는 연결 상대의 데이터만 받았고 다음 `receive()`는 시간 초과로 끝났다.
+
 📝 UDP인데 연결을 안 맺는데 `connect()` · `disconnect()`가 있다? **Connected UDP**라는 것이 있는데, TCP처럼 연결을 맺는 것은 아니다(8절).
+
+### 클라이언트 프로그램 작성 절차
+
+| 순서 | 메소드 | 하는 일 |
+|---|---|---|
+| 1 | `DatagramSocket()` | 소켓 생성 |
+| 2 | `DatagramPacket()` | 데이터그램 패킷 생성 |
+| 3 | `send()` | 서버로 데이터 송신 |
+| 4 | `receive()` | 서버로부터 데이터 수신 |
+| 5 | `close()` | 소켓 종료 |
 
 ### 클라이언트 소켓 객체 생성
 
@@ -229,7 +257,17 @@ DatagramSocket(SocketAddress bindaddr);
 DatagramSocket cliSocket = new DatagramSocket();
 ```
 
+| 항목 | 값 (슬라이드 예) |
+|---|---|
+| 지역 IP 주소 | 0.0.0.0 |
+| 지역 포트 번호 | 4521 (운영체제가 임의로 선택) |
+| 원격 IP 주소 | * (없음) |
+| 원격 포트 번호 | * (없음) |
+| 송신 버퍼 | (빈 버퍼) |
+| 수신 버퍼 | (빈 버퍼) |
+
 - IP 주소: 주지 않았으므로 `0.0.0.0`으로 설정. 포트 번호: 운영체제가 임의로 선택.
+- TCP 소켓과 달리 응용 프로그램 아래의 전송 계층이 **UDP**이다.
 - 📝 운영체제가 내 IP와 내 포트를 채운다. 상대방 것은 채우지 않는다.
 
 ### 데이터 송 · 수신 과정
@@ -279,6 +317,7 @@ UDP에서는 서버와 클라이언트가 **같은 `DatagramSocket` 클래스**�
 |---|---|---|
 | 소켓 생성 | 특정 포트 번호를 입력해 설정 `new DatagramSocket(3333)` | 포트 번호를 입력하지 않음 `new DatagramSocket()` |
 | 처음 하는 일 | `receive()`로 상대방의 데이터를 **기다린다** | `send()`로 상대방에게 **먼저 보낸다** |
+| 작성 절차 | `DatagramSocket()` → `DatagramPacket()` → `receive()`(클라이언트로부터 수신) → `send()`(클라이언트로 송신) → `close()` | `DatagramSocket()` → `DatagramPacket()` → `send()` → `receive()` → `close()` |
 
 - 📝 데이터(포트)를 아무것도 주지 않으면 클라이언트, 포트를 주면 서버이다. 내 포트만 제공하면 서버이고, 하나의 소켓이 여러 클라이언트와 통신한다.
 - 서버 소켓 구조체의 IP 주소도 주지 않았으므로 `0.0.0.0`이다.
@@ -287,10 +326,25 @@ UDP에서는 서버와 클라이언트가 **같은 `DatagramSocket` 클래스**�
 DatagramSocket cliSocket = new DatagramSocket(3333);   // 슬라이드 그대로 (서버 소켓인데 이름이 cliSocket)
 ```
 
+| 항목 | 값 (서버 소켓 구조체) |
+|---|---|
+| 지역 IP 주소 | 0.0.0.0 |
+| 지역 포트 번호 | **3333** (생성자에서 지정) |
+| 원격 IP 주소 | * (없음) |
+| 원격 포트 번호 | * (없음) |
+| 송신 버퍼 | (빈 버퍼) |
+| 수신 버퍼 | (빈 버퍼) |
+
 > 💡 **참고:** 슬라이드 36쪽은 서버 소켓 예에서 변수 이름을 `cliSocket`으로 썼다. 동작에는 문제가 없지만, 서버 소켓이므로 `serverSocket`이나 예제 코드처럼 `dsocket`으로 읽으면 헷갈리지 않는다.
 
 ```mermaid
 flowchart TB
+    subgraph a["(a) 서버 실행 & 대기"]
+        A["UDP 서버<br/>● UDP 소켓 1개"]
+    end
+    subgraph b["(b) 클라이언트 1 데이터 통신"]
+        B["UDP 서버<br/>● UDP 소켓 1개"] <--> B1["● 클라이언트 1"]
+    end
     subgraph c["(c) 클라이언트 1, 2, 3, 4 데이터 통신"]
         S["UDP 서버<br/>● UDP 소켓 1개"]
         S <--> C1["● 클라이언트 1"]
@@ -298,8 +352,10 @@ flowchart TB
         S <--> C3["● 클라이언트 3"]
         S <--> C4["● 클라이언트 4"]
     end
+    a --> b --> c
 ```
 
+- TCP와 달리 클라이언트가 늘어도 서버에 새 소켓이 생기지 않는다(대기 소켓 · 통신 소켓 구분이 없다).
 - TCP 서버는 클라이언트 4개에 소켓 5개(대기 1 + 통신 4)가 필요했지만, UDP 서버는 **소켓 1개**로 모든 클라이언트와 통신한다.
 
 ### UDP 소켓의 다자간 통신
@@ -342,6 +398,19 @@ Enter Message: Hello
 [IP: 127.0.0.1, Port: 5000] Hello
 ```
 
+- 강의 자료의 서버 실행 결과에서도 서버 소켓 하나가 두 클라이언트(포트 64979, 64980)의 데이터를 모두 받았다.
+
+```text
+Local: 0:0:0:0:0:0:0:0, 5000
+Remote: null, -1
+[IP: 127.0.0.1, Port: 64979] Hello
+[IP: 127.0.0.1, Port: 64979] This is James.
+[IP: 127.0.0.1, Port: 64979] Good bye
+[IP: 127.0.0.1, Port: 64980] Hi. This is Kim.
+[IP: 127.0.0.1, Port: 64980] How are you?
+[IP: 127.0.0.1, Port: 64980] Bye.
+```
+
 - 서버의 `Remote: null, -1`: UDP 소켓에는 원격 정보가 없다.
 - 클라이언트의 `"quit"`은 서버에 보내지 않는다. 연결이 없으므로 끝을 알릴 필요가 없고, 서버는 계속 다음 데이터그램을 기다린다.
 - 서버가 없을 때 클라이언트를 실행하면 TCP처럼 `Connection refused`가 나지 않고 `receive()`에서 계속 기다린다. 연결 과정이 없기 때문이다.
@@ -371,6 +440,7 @@ Enter Message: Hello
 | **Connected** UDP 소켓 | Unconnected 소켓에 `connect()`를 호출해 전환. `connect()`로 원격 IP 주소와 포트 번호 설정 | **설정함** |
 
 - ★ `connect()`를 호출해도 TCP처럼 서버와 클라이언트 사이에 **연결 과정을 수행하지 않는다**.
+- 📝 상대방 정보가 없는 형태가 unconnected이다.
 
 ### 사용 이유와 유의 사항
 
@@ -398,6 +468,8 @@ sequenceDiagram
     Note over C,S: close()
 ```
 
+- 슬라이드의 흐름도에서는 `disconnect()` 뒤에 다시 `connect()`로 돌아가는 화살표가 있다. 끝낸 뒤 다른 목적지로 `connect()`해서 다시 연속 전송할 수 있다는 뜻이다. 서버 쪽 절차는 일반 UDP 서버와 같다(서버 코드는 바꿀 필요가 없다).
+
 ```java
 // 데이터그램 소켓 객체 생성 (Unconnected 소켓)
 DatagramSocket dSocket = new DatagramSocket();
@@ -419,6 +491,10 @@ dSocket.connect(remoteIP, remotePort);
 | 원격 포트 번호 | **12345** |
 | 송신 버퍼 | (빈 버퍼) |
 | 수신 버퍼 | (빈 버퍼) |
+
+- 원격 IP 주소 · 포트 번호 칸이 `*`가 아니라 `connect()`로 넣은 값으로 채워져 있다는 것이 Unconnected 소켓과 다르다.
+
+> ⚠ **주의:** 슬라이드 47쪽 소켓 구조체의 지역 포트가 `3333`으로 되어 있다. 바로 앞 코드는 `new DatagramSocket()`으로 포트를 주지 않았으므로, 실제로는 운영체제가 고른 임의의 포트가 들어간다(23쪽 클라이언트 예의 `4521`처럼). `3333`이 되려면 `new DatagramSocket(3333)`으로 만들어야 한다.
 
 - 📝 당연히 서버에서도 필요하다면 `connect()`를 쓸 수 있다.
 

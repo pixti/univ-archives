@@ -49,6 +49,15 @@ flowchart TB
 
 ### 수신 과정
 
+```text
+전송 계층 (TCP)   [세그먼트 Data 1][세그먼트 Data 2]          ← 인터넷에서 도착
+                          │
+소켓 수신 버퍼    1010101010101010101010101010101010    ← 경계 없이 이어서 쌓임
+                          │  InputStream
+응용 프로그램     read() → Data 1 (짧게) | read() → Data 2 (길게)
+                  (readBuf)  ← 읽는 순간 버퍼에 있는 만큼 가져오므로 세그먼트 단위와도 다르다
+```
+
 - 도착한 세그먼트의 데이터는 수신 버퍼에 경계 없이 차례로 쌓인다.
 - 응용 프로그램이 `read()`를 호출하면 **그 순간 버퍼에 있는 만큼**(최대 요청한 크기까지) 읽어 온다.
 
@@ -75,8 +84,12 @@ flowchart TB
 - 서버: `readLine()`으로 받아 출력한다. "quit" 입력 시 종료한다.
 
 ```text
-(클라이언트 입력)  Hello
-(서버 출력)        HelloHello
+[클라이언트]                        [서버]
+Connection successful               HelloHello
+Input Message: Hello                This is James.This is James.
+Input Message: This is James.       byebye
+Input Message: bye                  quitquit
+Input Message: quit
 ```
 
 - 클라이언트는 `write()`를 세 번 호출했지만, 서버는 `readLine()` 한 번에 `HelloHello`를 받는다. 송신 단위(3번)와 수신 단위(1번)가 다르다. → 코드 [`ByteStreamClient_TCP` / `ByteStreamServer_TCP`](code/README.md#tcp-데이터-경계-예제)
@@ -110,6 +123,15 @@ flowchart LR
 ---
 
 ## 4. TLV(Type, Length, Value) 형식
+
+```text
+ 고정 길이   고정 길이        가변 길이
+ (1바이트)   (4바이트)        (N바이트)
+┌────────┬────────────┬──────────────────────────┐
+│  Type  │   Length   │          Value           │
+└────────┴────────────┴──────────────────────────┘
+└──────── Header ─────┘└────────── Body ─────────┘
+```
 
 | 구분 | 필드 | 설명 |
 |---|---|---|
@@ -158,6 +180,8 @@ in.readFully(data);                // data 배열 크기만큼 읽음
 
 ## 5. 주어진 길이만큼 받기: readNBytes · readFully
 
+📝 수업 중 질문: Length가 10이면 10바이트를 어떻게 정확히 받을까?
+
 `read()`를 한 번 호출해서 주어진 길이를 한 번에 받는 것은 **불가능하다**(그때 수신 버퍼에 있는 만큼만 돌려주므로). `while` 문으로 `read()`를 반복해야 한다.
 
 ```java
@@ -192,6 +216,25 @@ public int readNBytes(byte[] b, int off, int len) throws IOException {
 
 - 클라이언트: 키보드로 입력받은 문자열을 TLV 형식으로 보낸다.
 - 서버: 헤더(Type, Length)를 먼저 읽어 출력하고, Length만큼 읽어 문자열을 출력한다. "quit"이면 종료한다.
+
+```text
+[서버]                         [클라이언트]
+Server socket created.         Connection successful
+Client connected.              Input Message: Hello
+Type: S, Length: 5             Input Message: This is james.
+Hello                          Input Message: Good bye
+                               Input Message: quit
+Type: S, Length: 14
+This is james.
+
+Type: S, Length: 8
+Good bye
+
+Type: S, Length: 4
+quit
+```
+
+- 클라이언트가 입력한 문자열 하나하나가 서버에서 정확히 그 길이(바이트 수)만큼 나뉘어 출력된다(강의 자료 실행 결과).
 - → 코드 [`ByteStreamTLVClient_TCP` / `ByteStreamTLVServer_TCP`](code/README.md#tlv-형식-프로그램-예제)
 
 ---
@@ -214,6 +257,15 @@ flowchart LR
     s2 -->|"데이터그램 2"| r2
 ```
 
+```text
+             송신 측 (send() 4번)                   수신 측 (receive() 4번)
+응용         [Data 1][Data 2][Data 3][Data 4]       [Data 1][Data 2][Data 3][Data 4]
+소켓 버퍼    [Data 1]|[Data 2]|[Data 3]|[Data 4]    [Data 1]|[Data 2]|[Data 3]|[Data 4]
+UDP          [Data 1][Data 2][Data 3][Data 4]       [Data 1][Data 2][Data 3][Data 4]
+```
+
+- TCP와 달리 송신 버퍼 · 수신 버퍼 안에서도 데이터그램 하나하나가 **따로 구분된 채** 저장된다(`txPacket` → `send()`, `receive()` → `rxPacket`).
+
 | 과정 | 데이터 단위 |
 |---|---|
 | 송신 | 응용 프로그램이 보낸 데이터 단위 = UDP가 전달하는 데이터 단위 |
@@ -230,6 +282,18 @@ flowchart LR
 
 - 클라이언트: 키보드로 입력받은 문자열 하나를 데이터그램 하나로 보낸다. "quit"이면 종료한다.
 - 서버: `receive()` 한 번에 하나씩 받아 번호와 함께 출력한다.
+
+```text
+[서버]                              [클라이언트]
+Server socket created.              Enter Message(1): Hello
+Waiting for incoming data...        Enter Message(2): This is James.
+RX message(1): Hello                Enter Message(3): How are you?
+RX message(2): This is James.       Enter Message(4): Good bye
+RX message(3): How are you?
+RX message(4): Good bye
+```
+
+- `send()` 4번이 `receive()` 4번으로 그대로 받아진다(강의 자료 실행 결과).
 - → 코드 [`DataBoundaryClient_UDP` / `DataBoundaryServer_UDP`](code/README.md#udp-데이터-경계-예제)
 
 ---
