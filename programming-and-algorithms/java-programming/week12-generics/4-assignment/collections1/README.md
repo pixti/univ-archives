@@ -129,7 +129,7 @@ NumberPair 합 : 7.5
 
 ### 2. 핵심 개념
 
-**① 지네릭 = 자바의 "클래스 템플릿"** — C++의 템플릿처럼, **타입을 나중에 정할 수 있게 비워 두는 기능**이다. → 강의 노트 [12-1](../../1-lecture/12-1_지네릭클래스_지네릭메소드_와일드카드.md)
+**① 지네릭 = 자바의 "클래스 템플릿"** — C++의 템플릿처럼, **타입을 나중에 정할 수 있게 비워 두는 기능**이다. → 강의 노트 [12-1](../../1-lecture/12-1-generic-classes-methods-wildcards.md)
 
 ```java
 class Pair<T, U> { ... }   // T, U 는 아직 정해지지 않은 타입
@@ -346,7 +346,7 @@ data = new T[capacity];                 // ❌ 컴파일 오류
 data = (T[]) new Object[capacity];      // ✅
 ```
 
-자바 지네릭은 컴파일이 끝나면 `T` 정보가 지워지고 `Object`로 바뀐다(타입 소거, Type Erasure). 실행할 때는 `T`가 무슨 타입인지 모르기 때문에 `T` 배열을 만들 수 없다. 그래서 `Object` 배열을 만들고 `T[]`로 형변환한다. `@SuppressWarnings("unchecked")`는 "이 형변환은 안전하니 경고를 띄우지 마라"는 표시이다. 빼도 실행은 되고 경고만 난다(원래 코드에는 없어서 이클립스에서 노란 경고가 보였다). 강의의 지네릭 스택(`(T []) new Object[size]`)과 같은 방식이다. → 강의 노트 [12-1](../../1-lecture/12-1_지네릭클래스_지네릭메소드_와일드카드.md)
+자바 지네릭은 컴파일이 끝나면 `T` 정보가 지워지고 `Object`로 바뀐다(타입 소거, Type Erasure). 실행할 때는 `T`가 무슨 타입인지 모르기 때문에 `T` 배열을 만들 수 없다. 그래서 `Object` 배열을 만들고 `T[]`로 형변환한다. `@SuppressWarnings("unchecked")`는 "이 형변환은 안전하니 경고를 띄우지 마라"는 표시이다. 빼도 실행은 되고 경고만 난다(원래 코드에는 없어서 이클립스에서 노란 경고가 보였다). 강의의 지네릭 스택(`(T []) new Object[size]`)과 같은 방식이다. → 강의 노트 [12-1](../../1-lecture/12-1-generic-classes-methods-wildcards.md)
 
 **③ ⚠ 중복 검사는 `==`가 아니라 `equals()`** — `a == b`는 같은 객체(같은 주소)인지, `a.equals(b)`는 값(내용)이 같은지를 비교한다. `Integer`, `String`은 객체라서 `==`로 비교하면 값이 같아도 `false`가 나올 수 있다(`Integer a = 1000, b = 1000;`이면 `a == b`는 `false`, `a.equals(b)`는 `true`). `Integer`는 -128 ~ 127 범위의 값만 같은 객체를 재사용(캐시)하기 때문에, 5나 3처럼 작은 수로 테스트하면 `==`로 해도 맞는 것처럼 보인다. 하지만 1000을 두 번 넣으면 중복이 걸러지지 않는 버그가 생긴다. **객체 비교는 항상 `equals()`를 쓴다**(실습 collections1 3번).
 
@@ -954,7 +954,7 @@ LinkedHashSet 으로 합치기 : [Red, Green, Black, White, Pink]
 
 ### ArrayList란?
 
-**크기가 자동으로 늘어나는 배열**이다. 2번 문제에서 직접 만든 `Set<T>`가 배열이 꽉 차면 2배 크기 배열에 복사했던 것처럼, ArrayList도 내부에 배열(`Object[] elementData`)을 두고 같은 방식으로 크기를 늘린다(ArrayList는 1.5배). → 강의 노트 [12-3](../../1-lecture/12-3_List_ArrayList_Vector_Stack.md)
+**크기가 자동으로 늘어나는 배열**이다. 2번 문제에서 직접 만든 `Set<T>`가 배열이 꽉 차면 2배 크기 배열에 복사했던 것처럼, ArrayList도 내부에 배열(`Object[] elementData`)을 두고 같은 방식으로 크기를 늘린다(ArrayList는 1.5배). → 강의 노트 [12-3](../../1-lecture/12-3-list-arraylist-vector-stack.md)
 
 3번에서 배운 HashSet과 비교하면 차이가 분명하다.
 

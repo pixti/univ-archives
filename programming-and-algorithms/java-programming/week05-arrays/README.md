@@ -18,7 +18,7 @@
 
 | 단계 | 공부 방법 | 바로가기 |
 |---|---|---|
-| 1️⃣ 강의 | 강의 노트로 개념을 익히고, 예제 코드를 직접 실행해 결과를 확인한다. | 노트 [5-1](1-lecture/5-1_배열선언_생성_사용.md) · [5-2](1-lecture/5-2_배열정렬_탐색.md) · [5-3](1-lecture/5-3_배열복사_다차원배열.md) · [예제 코드](1-lecture/code/README.md) |
+| 1️⃣ 강의 | 강의 노트로 개념을 익히고, 예제 코드를 직접 실행해 결과를 확인한다. | 노트 [5-1](1-lecture/5-1-array-declaration-creation-usage.md) · [5-2](1-lecture/5-2-array-sorting-searching.md) · [5-3](1-lecture/5-3-array-copy-multidimensional-arrays.md) · [예제 코드](1-lecture/code/README.md) |
 | 2️⃣ 퀴즈 | 문제만 보고 답을 먼저 떠올린 뒤, 정답과 해설로 확인한다. | [퀴즈](2-quiz/README.md) |
 | 3️⃣ 실습 | 문제를 직접 풀어 본 뒤, 풀이 코드 · 실행 결과 · 해설과 비교한다. | [arrays1](3-practice/arrays1/README.md) · [arrays2](3-practice/arrays2/README.md) |
 | 4️⃣ 과제 | 실습에서 익힌 내용을 응용한다. ⚠ 표시한 자주 틀리는 부분을 다시 확인한다. | [arrays1](4-assignment/arrays1/README.md) · [arrays2](4-assignment/arrays2/README.md) |
@@ -27,9 +27,9 @@
 
 | 차시 | 노트 | 주요 내용 |
 |---|---|---|
-| 5-1 | [배열 선언 · 생성 · 사용](1-lecture/5-1_배열선언_생성_사용.md) | 배열이란, 선언과 생성, 첨자, 선언과 동시에 초기화, 레퍼런스형 배열, 출력·합·최대·최소, 값 읽어들이기, 성적 처리 |
-| 5-2 | [배열 정렬 · 탐색](1-lecture/5-2_배열정렬_탐색.md) | `Arrays.sort`, 내림차순 정렬(int 배열 / 객체 배열), 성적 정렬, `Arrays.binarySearch`, 성적 정렬 및 검색 |
-| 5-3 | [배열 복사 · 다차원 배열](1-lecture/5-3_배열복사_다차원배열.md) | 레퍼런스 복사 vs `clone()`, 다차원 배열과 그 구조, 다차원 배열의 `clone()`, Jagged 배열, `length`, 행렬 덧셈 |
+| 5-1 | [배열 선언 · 생성 · 사용](1-lecture/5-1-array-declaration-creation-usage.md) | 배열이란, 선언과 생성, 첨자, 선언과 동시에 초기화, 레퍼런스형 배열, 출력·합·최대·최소, 값 읽어들이기, 성적 처리 |
+| 5-2 | [배열 정렬 · 탐색](1-lecture/5-2-array-sorting-searching.md) | `Arrays.sort`, 내림차순 정렬(int 배열 / 객체 배열), 성적 정렬, `Arrays.binarySearch`, 성적 정렬 및 검색 |
+| 5-3 | [배열 복사 · 다차원 배열](1-lecture/5-3-array-copy-multidimensional-arrays.md) | 레퍼런스 복사 vs `clone()`, 다차원 배열과 그 구조, 다차원 배열의 `clone()`, Jagged 배열, `length`, 행렬 덧셈 |
 
 ### 강의 예제 코드 ([`1-lecture/code/`](1-lecture/code/README.md))
 

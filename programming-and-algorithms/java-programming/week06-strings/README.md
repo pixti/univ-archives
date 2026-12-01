@@ -19,7 +19,7 @@
 
 | 단계 | 공부 방법 | 바로가기 |
 |---|---|---|
-| 1️⃣ 강의 | 강의 노트로 개념을 익히고, 예제 코드를 직접 실행해 결과를 확인한다. | 노트 [6-1](1-lecture/6-1_String생성_비교_검색_조작.md) · [6-2](1-lecture/6-2_split_format_실습.md) · [6-3](1-lecture/6-3_StringBuilder.md) · [6-4](1-lecture/6-4_정규식_Pattern_Matcher.md) · [예제 코드](1-lecture/code/README.md) |
+| 1️⃣ 강의 | 강의 노트로 개념을 익히고, 예제 코드를 직접 실행해 결과를 확인한다. | 노트 [6-1](1-lecture/6-1-string-creation-comparison-search-manipulation.md) · [6-2](1-lecture/6-2-split-format-practice.md) · [6-3](1-lecture/6-3-stringbuilder.md) · [6-4](1-lecture/6-4-regex-pattern-matcher.md) · [예제 코드](1-lecture/code/README.md) |
 | 2️⃣ 퀴즈 | 문제만 보고 답을 먼저 떠올린 뒤, 정답과 해설로 확인한다. | [퀴즈](2-quiz/README.md) |
 | 3️⃣ 실습 | 문제를 직접 풀어 본 뒤, 풀이 코드 · 실행 결과 · 해설과 비교한다. | [strings1](3-practice/strings1/README.md) · [strings2](3-practice/strings2/README.md) |
 | 4️⃣ 과제 | 실습에서 익힌 내용을 응용한다. ⚠ 표시한 자주 틀리는 부분을 다시 확인한다. | [strings1](4-assignment/strings1/README.md) · [strings2](4-assignment/strings2/README.md) |
@@ -28,10 +28,10 @@
 
 | 차시 | 노트 | 주요 내용 |
 |---|---|---|
-| 6-1 | [String 생성 · 비교 · 검색 · 조작](1-lecture/6-1_String생성_비교_검색_조작.md) | 문자열 저장(리터럴 vs `new`), 문자 다루기(`charAt`, `toCharArray`), `equals` vs `==`, `compareTo`, `indexOf`·`startsWith`, `substring`·`concat`, `replace` 계열, `toLowerCase`·`trim` |
-| 6-2 | [split · format · String 실습](1-lecture/6-2_split_format_실습.md) | `split`(인자는 정규식), `printf`·`String.format`, [실습] 아이디·패스워드 검사, 검색 및 치환, 가변 개수 숫자 더하기 |
-| 6-3 | [StringBuilder](1-lecture/6-3_StringBuilder.md) | String vs StringBuilder, `capacity`·`ensureCapacity`, `append`·`insert`·`delete`·`replace`·`reverse`·`setCharAt` 등, [실습] StringBuilder로 검색 및 치환 |
-| 6-4 | [정규식 · Pattern · Matcher](1-lecture/6-4_정규식_Pattern_Matcher.md) | 문자 클래스, 수량자, 위치 앵커(`^ $ \b \B`), `String.matches`, `Pattern.compile`·`matches`·`lookingAt`·`find`·`start`·`end`·`group`, [실습] 이름·주소·우편번호·핸드폰 번호 검사 |
+| 6-1 | [String 생성 · 비교 · 검색 · 조작](1-lecture/6-1-string-creation-comparison-search-manipulation.md) | 문자열 저장(리터럴 vs `new`), 문자 다루기(`charAt`, `toCharArray`), `equals` vs `==`, `compareTo`, `indexOf`·`startsWith`, `substring`·`concat`, `replace` 계열, `toLowerCase`·`trim` |
+| 6-2 | [split · format · String 실습](1-lecture/6-2-split-format-practice.md) | `split`(인자는 정규식), `printf`·`String.format`, [실습] 아이디·패스워드 검사, 검색 및 치환, 가변 개수 숫자 더하기 |
+| 6-3 | [StringBuilder](1-lecture/6-3-stringbuilder.md) | String vs StringBuilder, `capacity`·`ensureCapacity`, `append`·`insert`·`delete`·`replace`·`reverse`·`setCharAt` 등, [실습] StringBuilder로 검색 및 치환 |
+| 6-4 | [정규식 · Pattern · Matcher](1-lecture/6-4-regex-pattern-matcher.md) | 문자 클래스, 수량자, 위치 앵커(`^ $ \b \B`), `String.matches`, `Pattern.compile`·`matches`·`lookingAt`·`find`·`start`·`end`·`group`, [실습] 이름·주소·우편번호·핸드폰 번호 검사 |
 
 ### 강의 예제 코드 ([`1-lecture/code/`](1-lecture/code/README.md))
 
