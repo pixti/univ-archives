@@ -8,7 +8,7 @@
 
 ## 1. 클래스 정의
 
-- 클래스는 **필드(데이터)**와 필드를 이용하는 **메소드(기능)**로 구성된다.
+- 클래스는 **필드**(데이터)와 필드를 이용하는 **메소드**(기능)로 구성된다.
 
 ```java
 접근수정자 class 클래스명 {
@@ -108,7 +108,7 @@ public class MyRectangle {
   | 초기화 | 기본값(0, false, null)으로 **자동 초기화** | 자동 초기화되지 않음, 사용 전 **반드시 초기화** |
   | 접근 제어자 | `private`, `public` 등 사용 가능 | 사용 불가 |
 
-- 레퍼런스 필드는 `.`을 두 번 써서 접근한다: `r.origin.x = 3;`. 이렇게 객체가 다른 객체를 필드로 가지는 구조를 **포함 관계(Composition)**라고 한다. (실습 클래스2 1번 Circle + Point, 과제 클래스2 4번 Rectangle + Point)
+- 레퍼런스 필드는 `.`을 두 번 써서 접근한다: `r.origin.x = 3;`. 이렇게 객체가 다른 객체를 필드로 가지는 구조를 **포함 관계**(Composition)라고 한다. (실습 클래스2 1번 Circle + Point, 과제 클래스2 4번 Rectangle + Point)
 - ⚠ **주의:** `public class MyPoint`와 `public class MyRectangle`을 한 파일에 쓸 수는 없다. 각자 다른 파일(MyPoint.java, MyRectangle.java)에 있다는 뜻으로 읽어야 한다.
 
 ---

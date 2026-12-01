@@ -349,9 +349,9 @@ public class PythagoreanTripleFor {
 
 | 반복문 | 범위 |
 |---|---|
-| `for (c = 1; c <= 100; c++)` | c가 1 ~ 100까지 반복 |
-| `for (a = 1; a < c; a++)` | a가 1 ~ c-1까지 반복 |
-| `for (b = 1; b < c; b++)` | b가 1 ~ c-1까지 반복 |
+| `for (c = 1; c <= 100; c++)` | c가 1 \~ 100까지 반복 |
+| `for (a = 1; a < c; a++)` | a가 1 \~ c-1까지 반복 |
+| `for (b = 1; b < c; b++)` | b가 1 \~ c-1까지 반복 |
 
 - 반복문1([iteration1/PythagoreanTriple.java](../iteration1/README.md#반복문1---2번-문제))의 while 3중 반복을 for로 옮겼다.
 - for는 초기식(a = 1, b = 1)이 반복문 머리에 있어서 "안쪽 변수를 매번 다시 초기화"하는 것을 빼먹을 수가 없다. while 버전에서는 `a = 1; b = 1;`을 직접 적어야 했다.

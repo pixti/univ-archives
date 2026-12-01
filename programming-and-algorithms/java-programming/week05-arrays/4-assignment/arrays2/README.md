@@ -24,7 +24,7 @@
 
 **문제 (과제 배열(2) 1번):** 실습 5번의 재고 관리 프로그램을 2차원 배열로 확장하시오. 행은 물품 번호, 열은 저장 위치, 값은 재고 수량이다.
 
-**문제 (실습 5번):** 물품 번호(0 ~ 99)를 저장 위치(1 ~ 10)에 입고 / 출고하고 재고 현황을 보여 주는 프로그램이다. 메뉴는 입고 (i), 출고 (o), 재고 (s), 종료 (q)이며, "select menu ('i', 'o', 's' or 'q') :"로 메뉴를 고른다.
+**문제 (실습 5번):** 물품 번호(0 \~ 99)를 저장 위치(1 \~ 10)에 입고 / 출고하고 재고 현황을 보여 주는 프로그램이다. 메뉴는 입고 (i), 출고 (o), 재고 (s), 종료 (q)이며, "select menu ('i', 'o', 's' or 'q') :"로 메뉴를 고른다.
 
 이 파일은 "실습 5번 1차원 버전"이다. 2차원 확장은 직접 작성하지 않았으며 참고 답안 InventoryArray2D.java로 따로 정리하였다. 리팩터링 버전은 InventoryArray1DRefactored.java이다.
 
@@ -109,7 +109,7 @@ select menu ('i', 'o', 's' or 'q') : o
 select menu ('i', 'o', 's' or 'q') : q
 ```
 
-- `stock[위치 - 1] = 물품 번호`: 배열의 "인덱스"가 저장 위치, "값"이 물품 번호이다. 사람의 위치 1 ~ 10을 인덱스 0 ~ 9로 바꾸므로 location - 1로 접근한다. DaysInMonth의 month - 1과 같다.
+- `stock[위치 - 1] = 물품 번호`: 배열의 "인덱스"가 저장 위치, "값"이 물품 번호이다. 사람의 위치 1 \~ 10을 인덱스 0 \~ 9로 바꾸므로 location - 1로 접근한다. DaysInMonth의 month - 1과 같다.
 - 빈 칸은 0으로 표시한다. `new int[10]`의 기본값이 0이라 따로 초기화하지 않아도 된다.
 - 출고는 배열을 처음부터 훑어(순차 탐색) 같은 물품 번호를 찾으면 0으로 비우고 break한다.
 - `while (true)` + 'q'에서 break하는 구조는 메뉴형 프로그램의 기본 틀이다(4주차 반복문).
@@ -291,7 +291,7 @@ public class InventoryArray1DRefactored {
 - 기능별 메소드 printMenu, receiveProduct(입고), shipProduct(출고), printInventory(재고)로 분리하였다. main은 메뉴를 읽고 switch로 나눠 주기만 한다.
 - 메뉴 입력을 String으로 받아 길이가 1인지 검사하고, `Character.toLowerCase`로 대문자 'I'도 허용한다.
 - 정수가 아닌 입력을 검사한다. `scanner.hasNextInt()`가 false이면 `scanner.next()`로 잘못된 토큰을 버리고 return한다. 버리지 않으면 같은 토큰이 계속 남아 있어 다음 입력도 실패한다.
-- 범위를 검사한다(물품 번호 0 ~ 99, 저장 위치 1 ~ 10). ArrayIndexOutOfBoundsException을 막는다.
+- 범위를 검사한다(물품 번호 0 \~ 99, 저장 위치 1 \~ 10). ArrayIndexOutOfBoundsException을 막는다.
 - 이미 물품이 있는 위치이면 "해당 위치에 이미 물품이 있습니다."를 출력하여 덮어쓰기를 막는다.
 - 출고에 성공하면 위치를 안내하고, 없으면 "해당 물품이 재고에 없습니다."를 출력한다.
 - 재고 현황에서 빈 칸은 "비어 있음"으로 표시한다.
@@ -306,8 +306,8 @@ public class InventoryArray1DRefactored {
 
 **문제:** 실습 5번의 재고 관리 프로그램을 2차원 배열로 확장하시오.
 
-- 행: 물품 번호 (0 ~ 99)
-- 열: 저장 위치 (1 ~ 10)
+- 행: 물품 번호 (0 \~ 99)
+- 열: 저장 위치 (1 \~ 10)
 - 값: 재고 수량
 
 <!-- code: InventoryArray2D.java -->
@@ -455,7 +455,7 @@ select menu ('i', 'o', 's' or 'q') : q
 
 **문제:** 임의 크기의 두 행렬을 곱하는 프로그램을 작성하시오.
 
-- 행렬의 크기는 입력받고, 각 원소는 0 ~ 99 사이의 난수로 채운다.
+- 행렬의 크기는 입력받고, 각 원소는 0 \~ 99 사이의 난수로 채운다.
 - 곱할 수 없는 크기이면 "행렬 곱을 할 수 없는 크기입니다!!!"를 출력한다.
 
 <!-- code: MatrixMultiply.java -->
@@ -565,7 +565,7 @@ public class MatrixMultiply {
   ```
   그래서 for가 3겹이다. i는 결과의 행, j는 결과의 열, k는 곱해서 더할 짝이다.
 - 실행 예 검산: `result[0][0]` = 54\*8 + 46\*11 + 47\*30 = 432 + 506 + 1410 = 2348
-- `rnd.nextInt(100)`은 0 이상 100 미만 = 0 ~ 99이다. `Math.random() * 100`을 int로 바꾼 것과 같은 범위이다.
+- `rnd.nextInt(100)`은 0 이상 100 미만 = 0 \~ 99이다. `Math.random() * 100`을 int로 바꾼 것과 같은 범위이다.
 - 크기를 확인한 "다음에" 배열을 만든다. 크기를 입력받아야 `new int[r1][c1]`을 할 수 있다.
 - `result[i][j] = 0;`은 없어도 된다. `new int[][]`는 0으로 채워져 있다. 명시적으로 적어 두면 의도가 보인다.
 - 0이나 음수 크기를 넣으면 `new int[-1][..]`에서 NegativeArraySizeException이 발생한다. 리팩터링 버전은 양수인지 먼저 검사한다.
@@ -688,7 +688,7 @@ public class MatrixMultiplyRefactored {
 
 ### 바뀐 점
 
-- 상수 MAX\_RANDOM\_VALUE = 100을 두었다(난수 범위 0 ~ 99).
+- 상수 MAX\_RANDOM\_VALUE = 100을 두었다(난수 범위 0 \~ 99).
 - try-with-resources로 Scanner를 자동으로 닫는다.
 - 변수 이름 r1, c1, r2, c2를 firstRows, firstColumns, secondRows, secondColumns로 바꾸었다.
 - 양수 크기 검사를 추가하였다. 0이나 음수이면 "행과 열의 크기는 모두 양수여야 합니다."를 출력한 뒤 종료한다. 원래 코드는 음수 크기이면 NegativeArraySizeException이 발생한다.

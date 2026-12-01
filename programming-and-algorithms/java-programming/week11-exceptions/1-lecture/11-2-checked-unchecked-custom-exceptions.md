@@ -166,7 +166,7 @@ NullPointerException..
 | 예외 | 언제 나나 |
 |---|---|
 | `ArithmeticException` | 정수를 0으로 나눌 때 |
-| `ArrayIndexOutOfBoundsException` | 배열의 범위(0 ~ 길이-1)를 벗어난 인덱스로 접근할 때 |
+| `ArrayIndexOutOfBoundsException` | 배열의 범위(0 \~ 길이-1)를 벗어난 인덱스로 접근할 때 |
 | `NumberFormatException` | `Integer.parseInt("XYZ")`처럼 숫자로 바꿀 수 없는 문자열을 변환할 때 |
 | `NullPointerException` | `null`인 참조 변수로 필드나 메소드에 접근할 때 |
 | `IllegalArgumentException` | 메소드에 부적절한 인자가 전달됐을 때 (실습 2번) |

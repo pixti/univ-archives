@@ -8,7 +8,7 @@
 
 ## 1. 스트림의 개념
 
-**스트림(stream)**은 "개울, 시내, 흐르는 물"이라는 뜻으로, **순서가 있는 일련의 데이터 흐름**을 나타내는 추상적인 개념이다. 운영체제가 만들어 주는 가상의 연결 고리이며, 프로그램과 장치 사이에서 중간 매개자 역할을 한다.
+**스트림**(stream)은 "개울, 시내, 흐르는 물"이라는 뜻으로, **순서가 있는 일련의 데이터 흐름**을 나타내는 추상적인 개념이다. 운영체제가 만들어 주는 가상의 연결 고리이며, 프로그램과 장치 사이에서 중간 매개자 역할을 한다.
 
 - 자바는 운영체제와 시스템에 관계없이 동작하도록, 키보드 · 파일 · 네트워크 · 단말기 등 **모든 입출력 장치에 스트림을 이용**한다. 장치가 달라도 `read()` · `write()`로 똑같이 다룬다.
 
@@ -36,6 +36,26 @@
 | **기능** | 기반 스트림 | 입출력 대상에 **직접** 연결되어 읽고 쓴다. 단독으로 쓸 수 있다 |
 | | 보조 스트림 | 스스로 입출력을 못 하고 **기반 스트림에 연결해서** 쓴다(단독 사용 불가). 문자 변환, 입출력 성능 향상, 기본 자료형 입출력, 객체 입출력 같은 편리한 기능을 준다 |
 
+입출력 스트림의 출발지와 목적지는 다음과 같다. 어느 장치든 스트림 위로는 `1010…` 바이트가 흐른다.
+
+```mermaid
+flowchart LR
+    subgraph IN["입력 스트림"]
+        direction LR
+        K["키보드"] --> A1["응용 프로그램"]
+        M["마우스"] --> A1
+        F1["파일"] --> A1
+        N1["네트워크"] --> A1
+    end
+    subgraph OUT["출력 스트림"]
+        direction LR
+        A2["응용 프로그램"] --> MO["모니터"]
+        A2 --> PR["프린터"]
+        A2 --> F2["파일"]
+        A2 --> N2["네트워크"]
+    end
+```
+
 ---
 
 ## 2. 바이트 스트림과 문자 스트림, 기반 스트림과 보조 스트림
@@ -47,7 +67,17 @@
 
 ### 스트림 체인 (IO stream chain)
 
-보조 스트림은 기반 스트림에 사슬처럼 연결한다. 앞의 문제를 하나씩 보조 스트림으로 해결하는 과정이다.
+보조 스트림은 기반 스트림에 사슬처럼 연결한다. 슬라이드 12쪽의 바이트 스트림 예는 다음과 같다.
+
+```mermaid
+flowchart LR
+    D1[("Disk File")] -->|"byte"| A["FileInputStream<br/>(기반)"] -->|"block of bytes<br/>(buffer)"| B["BufferedInputStream<br/>(보조)"] --> J1["Java Program"]
+    D2[("Disk File")] -->|"byte"| C["FileInputStream<br/>(기반)"] -->|"block of bytes<br/>(buffer)"| E["BufferedInputStream<br/>(보조)"] -->|"data<br/>(int, double 등)"| G["DataInputStream<br/>(보조)"] --> J2["Java Program"]
+```
+
+- 기반 스트림(`FileInputStream`)이 파일에서 바이트를 읽고, 보조 스트림(`BufferedInputStream`)이 바이트를 버퍼에 모으고, 그 위의 보조 스트림(`DataInputStream`)이 int · double 같은 자료형으로 바꿔 준다.
+
+문자를 읽을 때는 앞의 문제를 하나씩 보조 스트림으로 해결한다.
 
 | 단계 | 문제 | 해결 |
 |---|---|---|
@@ -68,7 +98,7 @@ BufferedReader br = new BufferedReader(          // 보조: 버퍼, 줄 단위
                             new FileInputStream("test.txt")));   // 기반: 파일에 직접 연결
 ```
 
-> ⚠ **주의:** 슬라이드는 "한글은 2바이트"라고 설명한다. 이것은 **인코딩에 따라 다르다.** 자바의 `char`는 UTF-16이라 2바이트이지만, 바이트로 바꾸면 MS949(EUC-KR 확장)에서는 한글 1글자가 2바이트, **UTF-8에서는 3바이트**이다. 직접 확인한 결과: `"소프트웨어".length()` = 5, MS949 바이트 = 10, UTF-8 바이트 = 15. 슬라이드 그림(10바이트)은 MS949 기준이다.
+> ⚠ **주의:** 슬라이드는 "한글은 2바이트"라고 설명한다. 이것은 **인코딩에 따라 다르다.** 자바의 `char`는 UTF-16이라 2바이트이지만, 바이트로 바꾸면 MS949(EUC-KR 확장)에서는 한글 1글자가 2바이트, **UTF-8에서는 3바이트**이다. 직접 확인한 결과: `"소프트웨어".length()` = 5, MS949 바이트 = 10, UTF-8 바이트 = 15. 슬라이드 그림의 비트열 `11000001 10001100 11010101 00000100 …`(16진수 `C1 8C D5 04 D2 B8 C6 E8 C5 B4`)은 MS949가 아니라 **UTF-16**(빅 엔디안), 즉 자바 `char` 값 그대로이다('소' = U+C18C). MS949였다면 `BC D2 C7 C1 C6 AE BF FE BE EE`이다(직접 확인). 둘 다 10바이트라 길이는 같다.
 
 ---
 
@@ -118,6 +148,23 @@ BufferedReader br = new BufferedReader(          // 보조: 버퍼, 줄 단위
 | `ObjectInputStream` | 보조 | 데이터를 수신하여 객체로 **역직렬화**한다 |
 | `ObjectOutputStream` | 보조 | 객체를 **직렬화**하여 데이터를 전송한다 |
 
+JDK에서 제공하는 바이트 스트림 클래스의 계층 구조이다(슬라이드 20쪽). **[기반]** 표시가 슬라이드에서 빨간 상자로 표시한 기반 스트림이고, 나머지는 보조 스트림이다.
+
+```text
+InputStream                              OutputStream
+├── FileInputStream            [기반]    ├── FileOutputStream         [기반]
+├── FilterInputStream                    ├── FilterOutputStream
+│   ├── BufferedInputStream              │   ├── BufferedOutputStream
+│   ├── DataInputStream                  │   ├── DataOutputStream
+│   ├── LineNumberInputStream            │   └── PrintStream
+│   └── PushbackInputStream              ├── PipedOutputStream        [기반]
+├── PipedInputStream           [기반]    ├── ByteArrayOutputStream    [기반]
+├── SequenceInputStream                  └── ObjectOutputStream
+├── ByteArrayInputStream       [기반]
+├── StringBufferInputStream    [기반]
+└── ObjectInputStream
+```
+
 ### InputStream 메소드
 
 | 메소드 | 설명 |
@@ -127,11 +174,11 @@ BufferedReader br = new BufferedReader(          // 보조: 버퍼, 줄 단위
 | `int read(byte[] b, int off, int len)` | 최대 len바이트를 읽어 `b[off]`부터 저장하고 읽은 길이를 반환한다 |
 | `void close()` | 연결된 리소스를 닫는다(예: `FileInputStream`이면 파일을 닫는다) |
 
-- `read()`의 반환값은 **0 ~ 255** 범위의 int이다. 4바이트 int 중 마지막 1바이트에 데이터가 들어간다. 문자로 나타내려면 `char`로 캐스팅한다.
-- 반환형이 byte가 아니라 int인 이유: byte(-128~127)로는 "데이터 255"와 "끝(-1)"을 구별할 수 없기 때문이다.
+- `read()`의 반환값은 **0 \~ 255** 범위의 int이다. 4바이트 int 중 마지막 1바이트에 데이터가 들어간다. 문자로 나타내려면 `char`로 캐스팅한다.
+- 반환형이 byte가 아니라 int인 이유: byte(-128\~127)로는 "데이터 255"와 "끝(-1)"을 구별할 수 없기 때문이다.
 - `read(byte[])`는 배열을 **가득 채운다는 보장이 없다.** 반드시 반환값(읽은 길이)만큼만 사용한다.
 
-> ⚠ **주의:** 슬라이드는 `read()`의 반환값을 "0~255의 아스키코드 값"이라고 쓴다. 아스키는 0~127만 정의하므로, 정확히는 **읽은 바이트의 값(부호 없는 0~255)**이다. 바이너리 파일이면 문자와 아무 관계가 없다.
+> ⚠ **주의:** 슬라이드는 `read()`의 반환값을 "0\~255의 아스키코드 값"이라고 쓴다. 아스키는 0\~127만 정의하므로, 정확히는 **읽은 바이트의 값**(부호 없는 0\~255)이다. 바이너리 파일이면 문자와 아무 관계가 없다.
 
 #### ★ -1의 의미: 파일과 소켓
 
@@ -139,6 +186,21 @@ BufferedReader br = new BufferedReader(          // 보조: 버퍼, 줄 단위
 |---|---|
 | 파일 | 파일 끝(EOF)에 도달했다 |
 | 소켓 | 더 이상 읽어 올 데이터가 없다. 즉 **상대방이 TCP 연결을 끊었다(종료했다)** |
+
+📝 수업 중 설명
+
+- 파일 IO는 하드디스크에 있는 특정한 파일에 대해 read 또는 write를 한다(`new …`로 연다). 파일 IO를 알고 있다면 어렵지 않다.
+
+  | 메소드 | 뜻 |
+  |---|---|
+  | `FileWriter` | 문자 데이터 쓰기로 파일 열기 |
+  | `FileReader` | 문자 데이터 읽기로 파일 열기 |
+  | `write()` | 데이터를 파일에 쓰기 |
+  | `read()` | 문자 하나 읽기. 파일 끝에 도달하면 -1 반환 |
+  | `close()` | 파일 닫기 |
+
+- TCP/UDP는 특정 소켓에 대해 read 또는 write를 한다. **송신 버퍼와 수신 버퍼가 소켓마다** 있다.
+- 소켓에서는 같은 동작을 다르게 말한다. write가 끝났다는 것은 상대방이 받았다는 뜻이 아니라, **응용 계층에서 송신 버퍼로 복사가 끝났다**는 뜻이다.
 
 📝 "쟤가 끊었네 → 나도 끊어야지"라고 해석한다. read 했을 때 -1이 오는 것 말고는 상대방이 종료했는지 알 방법이 따로 없다. 그리고 `read()`는 소켓의 **수신 버퍼**에서 가져온 데이터이다(상대방이 보낸 것이 TCP 수신 버퍼에 쌓여 있다가 읽힌다).
 
@@ -234,7 +296,9 @@ public DataOutputStream(OutputStream out)
 | 문자열 | `writeBytes(String)`, `writeChars(String)`, `writeUTF(String)` | `readUTF()` | |
 | 바이트 배열 | `write(byte[])` | `readFully(byte[])`, `readFully(byte[], off, len)` | |
 
-- 여러 바이트 값은 **빅 엔디안(큰 자리 바이트 먼저)**으로 쓴다. 네트워크 바이트 순서와 같으므로 [6-2](6-2-protocol-design.md)의 헤더를 그대로 만들 수 있다([6-4 바이트 순서](6-4-socket-basics.md#바이트-순서)). 직접 확인: `writeInt(0x12345678)` → `12 34 56 78`.
+- `DataInputStream`은 위 메소드 외에 `InputStream`의 기본 메소드(`read()`, `read(byte[])`, `read(byte[], off, len)`)와 `readLine()`, `int skipBytes(int n)`(n바이트 건너뛰기)도 갖는다.
+
+- 여러 바이트 값은 **빅 엔디안**(큰 자리 바이트 먼저)으로 쓴다. 네트워크 바이트 순서와 같으므로 [6-2](6-2-protocol-design.md)의 헤더를 그대로 만들 수 있다([6-4 바이트 순서](6-4-socket-basics.md#바이트-순서)). 직접 확인: `writeInt(0x12345678)` → `12 34 56 78`.
 - `readFully(b)`는 b를 **가득 채울 때까지** 읽는다(중간에 스트림이 끝나면 `EOFException`). TCP에서 "Length만큼 정확히 읽기"에 쓴다. `read(b)`는 덜 읽고 돌아올 수 있다.
 - `writeUTF`는 앞에 2바이트 길이를 붙이고 수정된 UTF-8로 쓴다(직접 확인: `writeUTF("가")` → `00 03 EA B0 80`). 자바끼리만 쓰기 좋은 형식이다.
 
@@ -294,11 +358,26 @@ flowchart LR
     end
 ```
 
+JDK에서 제공하는 문자 스트림 클래스의 계층 구조이다(슬라이드 36쪽). **[기반]** 표시가 기반 스트림이다.
+
+```text
+Reader                                   Writer
+├── InputStreamReader                    ├── OutputStreamWriter
+│   └── FileReader             [기반]    │   └── FileWriter           [기반]
+├── BufferedReader                       ├── BufferedWriter
+│   └── LineNumberReader                 ├── FilterWriter
+├── FilterReader                         ├── CharArrayWriter          [기반]
+│   └── PushbackReader                   ├── PipedWriter              [기반]
+├── CharArrayReader            [기반]    └── StringWriter             [기반]
+├── PipedReader                [기반]
+└── StringReader               [기반]
+```
+
 ### Reader / Writer 메소드
 
 | 클래스 | 메소드 | 설명 |
 |---|---|---|
-| `Reader` | `int read()` | 다음 한 문자(2바이트)를 읽어 int로 반환. **EOF이면 -1**. 반환값은 0 ~ 65535(4바이트 중 마지막 2바이트) |
+| `Reader` | `int read()` | 다음 한 문자(2바이트)를 읽어 int로 반환. **EOF이면 -1**. 반환값은 0 \~ 65535(4바이트 중 마지막 2바이트) |
 | | `int read(char[] b)` | 문자 배열에 저장, 읽은 개수 반환. `read(b, 0, b.length)`와 같다 |
 | | `int read(char[] b, int off, int len)` | 최대 len개를 읽어 `b[off]`부터 저장 |
 | | `void close()` | 연결된 리소스를 닫는다 |
@@ -320,7 +399,15 @@ public OutputStreamWriter(OutputStream out)                    // 기본 인코�
 public OutputStreamWriter(OutputStream out, String encoding)
 ```
 
-- 추가 메소드: `getEncoding()`(사용 중인 인코딩 이름), `ready()`(읽을 준비가 되었는가).
+```mermaid
+flowchart LR
+    T["hangul.txt<br/>가나다라마바사…"] -->|"10101101"| FIN["fin<br/>FileInputStream"] -->|"10101101"| IN["in<br/>InputStreamReader<br/>문자 집합 사용<br/>(윈도우에서 MS949)"] -->|"'가', '나'"| R["in.read()"]
+```
+
+| 클래스 | 메소드 |
+|---|---|
+| `InputStreamReader` | `read()`, `read(char[] text, int offset, int length)`, `read(char[] text)`, `getEncoding()`(사용 중인 인코딩 이름), `ready()`(읽을 준비가 되었는가), `close()` |
+| `OutputStreamWriter` | `write(int c)`, `write(char[] text, int offset, int length)`, `write(String s)`, `write(String s, int offset, int length)`, `getEncoding()`, `flush()`, `close()` |
 
 > ⚠ **주의:** 슬라이드는 기본 문자 집합을 "윈도우에서 MS949"라고 설명한다. 이것은 **JDK 17 이하**의 동작이다. **JDK 18부터 기본 인코딩은 운영체제와 관계없이 UTF-8**이다(JEP 400). 직접 확인(JDK 25, 한국어 Windows): `Charset.defaultCharset()` = UTF-8, `new InputStreamReader(...).getEncoding()` = UTF8, 운영체제 인코딩(`native.encoding`)만 MS949. 따라서 MS949로 저장된 파일(이 주차의 `test.txt`)을 기본 인코딩으로 읽으면 한글이 깨진다. 인코딩을 생략하지 말고 `new InputStreamReader(in, "MS949")`처럼 **명시**하는 것이 안전하다. 서로 다른 컴퓨터가 통신할 때는 양쪽이 같은 인코딩(보통 UTF-8)을 쓰기로 프로토콜에서 정해 둔다.
 
@@ -354,7 +441,7 @@ public BufferedWriter(Writer out, int size)
 
 | 클래스 | 주요 메소드 |
 |---|---|
-| `BufferedReader` | `read()`, `read(char[], off, len)`, `skip(n)`, `ready()`, `mark()` · `reset()`, **`String readLine()`** (한 줄, 끝이면 `null`) |
+| `BufferedReader` | `read()`, `read(char[], off, len)`, `skip(n)`, `ready()`, `markSupported()`, `mark()` · `reset()`, **`String readLine()`** (한 줄, 끝이면 `null`) |
 | `BufferedWriter` | `write(...)`, `flush()`, `close()`, **`void newLine()`** (줄바꿈 문자 쓰기) |
 
 > ⚠ **주의:** 슬라이드에 `public String newLine()`이라고 되어 있다. 실제 반환형은 **`void`**이다(JDK 25로 확인).
@@ -408,13 +495,13 @@ while ((data = br.readLine()) != null) {   // 끝이면 null
 
 ## 7. 사용 예제: 스트림 연결 패턴
 
-슬라이드 51~56쪽의 조각 코드를 한 표로 모았다. 파일 대신 주석의 키보드 · 화면을 연결해도 된다. 소켓이면 `socket.getInputStream()` · `socket.getOutputStream()`을 넣는다.
+슬라이드 51\~56쪽의 조각 코드를 한 표로 모았다. 파일 대신 주석의 키보드 · 화면을 연결해도 된다. 소켓이면 `socket.getInputStream()` · `socket.getOutputStream()`을 넣는다.
 
 | 스트림 | 입력 (파일 / 키보드) | 출력 (파일 / 화면) | 읽기 · 쓰기 |
 |---|---|---|---|
 | InputStream, OutputStream | `new FileInputStream("TestIn.txt")` | `new FileOutputStream("TestOut.txt")` | `is.read(bytes)`, `os.write(bytes)` |
 | Buffered…Stream | `new BufferedInputStream(new FileInputStream(…))` / `new BufferedInputStream(System.in)` | `new BufferedOutputStream(new FileOutputStream(…))` / `new BufferedOutputStream(System.out)` | `bis.read()`, `bos.write(res)` |
-| Data…Stream | `new DataInputStream(new FileInputStream(…))` / `new DataInputStream(new BufferedInputStream(System.in))` | `new DataOutputStream(new FileOutputStream(…))` / `new DataOutputStream(new BufferedOutputStream(System.out))` | `readChar()`, `readByte()`, `readInt()` / `writeChar()`, `writeByte()`, `writeInt()` |
+| Data…Stream | `new DataInputStream(new FileInputStream(…))` / `new DataInputStream(new BufferedInputStream(System.in))` | `new DataOutputStream(new FileOutputStream(…))` / `new DataOutputStream(new BufferedOutputStream(System.out))` | `dis.read()`, `readChar()`, `readByte()`, `readInt()` / `writeChar()`, `writeByte()`, `writeInt()` |
 | Reader, Writer | `new FileReader("TestIn.txt")` | `new FileWriter("TestOut.txt")` | `rd.read(ch)`, `wr.write(ch)` |
 | InputStreamReader, OutputStreamWriter | `new InputStreamReader(new FileInputStream(…))` / `new InputStreamReader(System.in)` | `new OutputStreamWriter(new FileOutputStream(…))` | `in.read()`, `out.write((char) res)` |
 | BufferedReader, BufferedWriter | `new BufferedReader(new FileReader(…))` / `new BufferedReader(new InputStreamReader(System.in))` | `new BufferedWriter(new FileWriter(…))` / `new BufferedWriter(new OutputStreamWriter(System.out))` | `br.readLine()`(줄 변경 기호 없음) / `bw.write(line); bw.newLine();` |
@@ -432,7 +519,7 @@ while ((data = br.readLine()) != null) {   // 끝이면 null
 
 - 스트림은 순서 있는 데이터의 흐름이며 **바이트 단위 · 단방향 · FIFO**이다. 자바는 키보드 · 파일 · 네트워크를 모두 스트림으로 다룬다.
 - 분류: 대상(입력/출력), 데이터 종류(바이트 `…Stream` / 문자 `Reader` · `Writer`), 기능(기반 / 보조). 보조 스트림은 기반 스트림에 연결해야 쓸 수 있다.
-- ★ `read()`는 0~255(문자 스트림은 0~65535)를 반환하고 **끝이면 -1**. 소켓에서 -1은 **상대방이 연결을 끊었다**는 뜻이다.
+- ★ `read()`는 0\~255(문자 스트림은 0\~65535)를 반환하고 **끝이면 -1**. 소켓에서 -1은 **상대방이 연결을 끊었다**는 뜻이다.
 - 버퍼 스트림은 운영체제 호출 횟수를 줄여 빠르다(5.4MB 복사: 약 32초 → 약 16ms). 출력 버퍼는 `flush()` / `close()`해야 실제로 나간다.
 - `DataInput/OutputStream`은 기본 자료형을 **빅 엔디안**으로 읽고 쓴다. 끝은 `EOFException`으로 알린다. `readFully`로 정해진 길이만큼 읽는다.
 - `InputStreamReader` / `OutputStreamWriter`는 바이트 ↔ 문자 변환 다리이며 인코딩을 지정할 수 있다. JDK 18부터 기본 인코딩은 UTF-8이다.

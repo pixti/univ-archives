@@ -19,6 +19,6 @@
 | [CircleTest.java](classes2/README.md#1-❶-circle--point-포함-관계-resizedouble로-변경-메서드-체이닝) | 1-❶. Circle + Point 포함 관계 (`resize(double)`로 변경, 메서드 체이닝) |
 | [CircleInnerPointTest.java](classes2/README.md#1-❷-point를-circle의-내부-클래스로-c1new-point) | 1-❷. Point를 Circle의 내부 클래스로 (`c1.new Point()`) |
 | [MatrixTest.java](classes2/README.md#2-3x3-행렬의-합--차--전치--곱-참고-답안) | 2. 3x3 행렬의 합 · 차 · 전치 · 곱 (참고 답안) · 참고 풀이 |
-| [TheaterTest.java](classes2/README.md#3-영화관-좌석-예약-실행-클래스--좌석-관리-클래스) | 3. 영화관 좌석 예약: 실행 클래스 + 좌석 관리 클래스 (개념 정리 1~5: 클래스와 객체, 필드와 메서드, `private`, `static`, 생성자) |
-| [TheaterSeatsSystem.java](classes2/README.md#4-영화관-좌석-예약-하나의-클래스로-통합) | 4. 영화관 좌석 예약: 하나의 클래스로 통합 (개념 정리 6~10: 2차원 배열, `this`, 단축 평가, do-while · switch, 3번 vs 4번 설계 비교, ★ 시험 포인트) |
+| [TheaterTest.java](classes2/README.md#3-영화관-좌석-예약-실행-클래스--좌석-관리-클래스) | 3. 영화관 좌석 예약: 실행 클래스 + 좌석 관리 클래스 (개념 정리 1\~5: 클래스와 객체, 필드와 메서드, `private`, `static`, 생성자) |
+| [TheaterSeatsSystem.java](classes2/README.md#4-영화관-좌석-예약-하나의-클래스로-통합) | 4. 영화관 좌석 예약: 하나의 클래스로 통합 (개념 정리 6\~10: 2차원 배열, `this`, 단축 평가, do-while · switch, 3번 vs 4번 설계 비교, ★ 시험 포인트) |
 

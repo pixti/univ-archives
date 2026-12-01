@@ -163,7 +163,7 @@ DatagramPacket dp = new DatagramPacket(buffer, buffer.length);
 - 📝 UDP 길이 정보는 16비트라 65,535바이트이지만 헤더 정보를 빼면 실제 한계는 운영체제마다 다르다.
 - → 컴퓨터네트워크 [6-2 UDP 세그먼트 헤더](../../computer-network/week06-07-transport-layer/6-2-udp-and-checksum.md#2-udp-세그먼트-헤더)
 
-> ⚠ **주의:** 블로그 필기에 "UDP 길이정보 16비트 65535**비트**"라고 적혀 있다. 16비트 필드로 나타낼 수 있는 최대값 65,535의 단위는 **바이트**이다.
+> ⚠ **주의:** 수업 필기에 "UDP 길이정보 16비트 65535**비트**"라고 적혀 있다. 16비트 필드로 나타낼 수 있는 최대값 65,535의 단위는 **바이트**이다.
 
 ### 주요 메소드
 
@@ -193,7 +193,7 @@ DatagramPacket dp = new DatagramPacket(buffer, buffer.length);
 | `"안녕"` | 2 | 6 | 4 |
 | `"Hi 안녕"` | 5 | 9 | 10 |
 
-> ⚠ **주의:** 블로그 필기에는 "자바의 `char`는 2바이트이므로 `abcd`를 `getBytes()`하면 8", "UTF에서 한글 3바이트, 영어 2바이트"라고 적혀 있다. 자바의 `char`가 2바이트(UTF-16)인 것은 맞지만, `getBytes()`는 기본 문자 집합(JDK 18부터 UTF-8)으로 바꾸므로 `"abcd".getBytes().length`는 **4**이다. UTF-8에서 영어는 **1바이트**, 한글은 3바이트이다. 위 표는 실제로 실행한 결과이다. → [StringBytesCheck](code/README.md#문자-수와-바이트-수-stringbytescheck)
+> ⚠ **주의:** 수업 필기에는 "자바의 `char`는 2바이트이므로 `abcd`를 `getBytes()`하면 8", "UTF에서 한글 3바이트, 영어 2바이트"라고 적혀 있다. 자바의 `char`가 2바이트(UTF-16)인 것은 맞지만, `getBytes()`는 기본 문자 집합(JDK 18부터 UTF-8)으로 바꾸므로 `"abcd".getBytes().length`는 **4**이다. UTF-8에서 영어는 **1바이트**, 한글은 3바이트이다. 위 표는 실제로 실행한 결과이다. → [StringBytesCheck](code/README.md#문자-수와-바이트-수-stringbytescheck)
 
 ---
 

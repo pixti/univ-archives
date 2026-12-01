@@ -47,7 +47,7 @@ Today is MONDAY
 
 - enum은 가능한 값을 쉼표로 나열하여 선언한다(9-2).
 - 열거 값은 "열거형이름.상수"로 쓰고, 출력하면 숫자가 아니라 이름이 그대로 나온다.
-- 자바에는 이미 java.time.DayOfWeek 열거형(MONDAY ~ SUNDAY)이 있다. 이름이 겹치지 않게 DaysOfWeek로 지었다.
+- 자바에는 이미 java.time.DayOfWeek 열거형(MONDAY \~ SUNDAY)이 있다. 이름이 겹치지 않게 DaysOfWeek로 지었다.
 - `ordinal()`은 선언 순서(0부터)이다. SUNDAY를 먼저 선언했으므로 MONDAY는 1이다.
 
 ## 2. 도형 열거형
@@ -106,7 +106,7 @@ Second shape: SQUARE
 
 `9강 실습` · 📄 [`MonthsTest.java`](MonthsTest.java)
 
-**문제:** 1월부터 12월까지(JANUARY ~ DECEMBER)를 나타내는 열거형 Months를 정의하고, 이번 달을 SEPTEMBER로 지정해 출력하시오.
+**문제:** 1월부터 12월까지(JANUARY \~ DECEMBER)를 나타내는 열거형 Months를 정의하고, 이번 달을 SEPTEMBER로 지정해 출력하시오.
 
 직접 풀지 않은 문제라 참고 답안으로 채웠다.
 
@@ -263,7 +263,7 @@ public class LastDayOfMonth {
 
 - `LocalDate.now()`로 오늘 날짜를, `getMonth()`로 Month 열거형을, `lengthOfMonth()`로 그 달의 일 수(= 마지막 날)를 얻는다.
 - `TextStyle.SHORT`는 "Nov", `Locale.KOREAN`이면 "11월"이 된다.
-- 다른 방법으로 `today.withDayOfMonth(today.lengthOfMonth())`는 마지막 날의 LocalDate를 만든다(9-1 with~). 윤년도 자동으로 처리된다(2028년 2월 → 29).
+- 다른 방법으로 `today.withDayOfMonth(today.lengthOfMonth())`는 마지막 날의 LocalDate를 만든다(9-1 with\~). 윤년도 자동으로 처리된다(2028년 2월 → 29).
 
 > ⚠ **주의:** `getMonth()`를 그대로 출력하면 열거형 이름(대문자) NOVEMBER가 나온다. "November"로 쓰려면 `month.getDisplayName(TextStyle.FULL, Locale.ENGLISH)`를 쓴다.
 > ```java

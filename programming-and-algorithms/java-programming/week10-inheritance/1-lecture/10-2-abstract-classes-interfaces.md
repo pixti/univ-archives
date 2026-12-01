@@ -45,7 +45,7 @@ abstract String getName();
    ```
    error: Rectangle is not abstract and does not override abstract method getName() in Shape
    ```
-3. **추상 메소드 구현 팁:** 클래스명 밑에 빨간 줄이 생겼을 텐데, 마우스를 여기에 갖다 대면 팝업창이 뜬다. 그중에 **"Add unimplemented methods"**를 선택하면 구현해야 할 메소드의 골격이 자동으로 추가된다. (IntelliJ에서는 `Alt + Enter` → Implement methods)
+3. **추상 메소드 구현 팁:** 클래스명 밑에 빨간 줄이 생겼을 텐데, 마우스를 여기에 갖다 대면 팝업창이 뜬다. 그중에 "**Add unimplemented methods**"를 선택하면 구현해야 할 메소드의 골격이 자동으로 추가된다. (IntelliJ에서는 `Alt + Enter` → Implement methods)
 
 → [`code/AbstractShapeTest.java`](code/AbstractShapeTest.java)
 
@@ -187,7 +187,7 @@ class B extends A implements IShape {
 | 필드 | 일반 필드 가능 | 상수(`public static final`)만 |
 | 메소드 | 일반 메소드 + 추상 메소드 | 추상 메소드 (+ Java 8 `default` · `static`) |
 | 생성자 | 있을 수 있음 | 없음 |
-| 쓰는 경우 | 자식들이 공통 필드 · 코드를 공유할 때 ("~이다" 관계) | 서로 다른 클래스에 같은 기능 규격을 정할 때 ("~할 수 있다") |
+| 쓰는 경우 | 자식들이 공통 필드 · 코드를 공유할 때 ("\~이다" 관계) | 서로 다른 클래스에 같은 기능 규격을 정할 때 ("\~할 수 있다") |
 
 - 인터페이스끼리는 `extends`로 상속한다. 여러 개도 가능하다: `interface ITruck extends Car, Other { }`
 
@@ -234,7 +234,7 @@ class C extends A implements IB ───────┘         class B impleme
 → [`code/InterfaceMultipleInheritance.java`](code/InterfaceMultipleInheritance.java)
 
 - `public class`는 파일마다 하나라서 실제로는 `A`, `B`, `C`를 각각 다른 파일에 둬야 한다.
-- 이렇게 다른 객체에게 일을 맡기는 것을 **위임(delegation)**이라고 한다.
+- 이렇게 다른 객체에게 일을 맡기는 것을 **위임**(delegation)이라고 한다.
 
 ---
 

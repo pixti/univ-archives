@@ -93,7 +93,7 @@ IndexException: out of index error
 ```
 
 - 사용자 정의 예외 `IndexException extends Exception`은 Checked이므로 setAt에 `throws IndexException`이 필요하다.
-- 올바른 인덱스는 0 ~ `arr.length - 1`이다. 그래서 `index < 0 || index >= arr.length`이면 예외를 던진다. 크기가 5인 배열에서 `setAt(5, 15)`는 인덱스 5라 예외가 난다.
+- 올바른 인덱스는 0 \~ `arr.length - 1`이다. 그래서 `index < 0 || index >= arr.length`이면 예외를 던진다. 크기가 5인 배열에서 `setAt(5, 15)`는 인덱스 5라 예외가 난다.
 - 예외를 던지는 줄(throw) 다음의 `arr[index] = value;`는 실행되지 않는다.
 - main에서는 try/catch로 잡고 `e.printStackTrace()`로 예외 종류, 메시지, 발생 위치(줄 번호)를 출력한다. 줄 번호는 문제의 결과에서는 57, 36이고, 처음 작성한 코드에서는 16, 31이었다.
 - 자바의 기본 배열도 범위를 벗어나면 ArrayIndexOutOfBoundsException을 던진다. SafeArray는 그 검사를 직접 해서 우리가 정한 예외와 메시지를 쓰는 것이다. C++의 배열은 범위를 검사하지 않아서 이런 "안전한 배열" 클래스를 만든다.

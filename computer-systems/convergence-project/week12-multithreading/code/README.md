@@ -430,7 +430,7 @@ public static void main(String[] args) {
 ```
 <!-- /code -->
 
-두 파일의 `SumThread`(1~1000을 `sum`에 더함)는 같다.
+두 파일의 `SumThread`(1\~1000을 `sum`에 더함)는 같다.
 
 <!-- code: ExampleJoin.java#SumThread -->
 ```java
@@ -460,7 +460,7 @@ $ java ExampleJoin         (5번 실행, 5번 모두)
 sum: 500500
 ```
 
-- ExampleNonJoin은 main이 `start()` 직후 `getSum()`을 읽는다. 새 쓰레드가 계산을 시작하기도 전이므로 `0`이 나온다. ⚠ 이것은 보장된 값이 아니다. 쓰레드가 먼저 실행되면 0 ~ 500500 사이의 다른 값이 나올 수도 있다.
+- ExampleNonJoin은 main이 `start()` 직후 `getSum()`을 읽는다. 새 쓰레드가 계산을 시작하기도 전이므로 `0`이 나온다. ⚠ 이것은 보장된 값이 아니다. 쓰레드가 먼저 실행되면 0 \~ 500500 사이의 다른 값이 나올 수도 있다.
 - ExampleJoin은 `sumThread.join()`으로 계산 쓰레드가 끝날 때까지 기다린 뒤 읽으므로 항상 `500500`이다. 다른 쓰레드의 **결과를 받아 쓸 때** join이 필요하다.
 
 ---

@@ -1,4 +1,4 @@
-# 9-4. 혼잡 제어 (3.6~3.7)
+# 9-4. 혼잡 제어 (3.6\~3.7)
 
 [🏠 9주차 학습 가이드](README.md) · [◀ 9-3. 흐름 제어와 연결 관리](9-3-tcp-flow-control-and-connection.md) · 다음 주차: [10주차 IP 주소 ▶](../week10-ip-addressing/README.md)
 

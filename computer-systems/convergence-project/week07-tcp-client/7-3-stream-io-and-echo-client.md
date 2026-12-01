@@ -163,7 +163,7 @@ sequenceDiagram
 | `int available()` | 지금 블로킹 없이 읽을 수 있는 바이트 수 |
 | `void close()` | 스트림 종료 |
 
-> ⚠ **주의:** 슬라이드에는 `abstract void read()`라고 되어 있지만 실제 선언은 `public abstract int read()`이다. 읽은 바이트(0 ~ 255)를 `int`로 돌려주고, 연결이 끝나면 -1을 돌려준다.
+> ⚠ **주의:** 슬라이드에는 `abstract void read()`라고 되어 있지만 실제 선언은 `public abstract int read()`이다. 읽은 바이트(0 \~ 255)를 `int`로 돌려주고, 연결이 끝나면 -1을 돌려준다.
 
 > ⚠ **주의:** 슬라이드의 "read()는 TCP 연결 종료 시 -1(null) 반환"은 두 메소드를 섞어 쓴 표현이다. `InputStream.read()`와 `BufferedReader.read()`는 **-1**, `BufferedReader.readLine()`은 **`null`** 을 돌려준다. 에코 서버가 `while ((readBuf = br.readLine()) != null)`로 반복하는 이유이다.
 

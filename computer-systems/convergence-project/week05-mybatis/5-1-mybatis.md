@@ -63,7 +63,7 @@ while (rs.next()) {
 
 [2주차 JDBC](../week02-jdbc-mvc/README.md)와 [3주차 DBCP · 트랜잭션](../week03-dbcp-transaction/README.md)에서 직접 하던 일을 MyBatis가 어떻게 바꾸는지 정리하면 다음과 같다. MyBatis도 내부적으로는 JDBC를 쓴다.
 
-| 항목 | 순수 JDBC (2~3주차) | MyBatis (5주차) |
+| 항목 | 순수 JDBC (2\~3주차) | MyBatis (5주차) |
 |---|---|---|
 | SQL 위치 | 자바 코드 안의 문자열 | **XML 매퍼** 또는 **어노테이션**에 모은다. |
 | 커넥션 얻기 | `DriverManager.getConnection()` / `DataSource`(DBCP)`.getConnection()` | `SqlSessionFactory.openSession()` (설정의 `dataSource type="POOLED"`가 MyBatis 자체 커넥션 풀) |
@@ -186,7 +186,7 @@ src/main/resources/
 - `namespace` + `id`가 SQL의 이름이 된다. 자바에서는 `"mapper.BoardMapper.selectAll"`로 부른다.
 - `property`는 자바 객체의 필드(프로퍼티) 이름, `column`은 DB 컬럼 이름이다.
 
-⚠ **주의:** 슬라이드 7의 resultMap은 `property="content" column="content"`인데, 실습 `board` 테이블의 컬럼은 `contents`이다(4주차 실습, 슬라이드 18의 INSERT도 `contents`). 그대로 쓰면 본문이 `null`로 나온다. 📝 수업 후 블로그에도 이 문제를 고친 기록이 있다. **컬럼 이름(`column`)과 DTO 필드 이름(`property`), `type`의 패키지 경로**를 실제 코드와 맞춰야 한다. 위 코드는 `contents`로 고친 것이다.
+⚠ **주의:** 슬라이드 7의 resultMap은 `property="content" column="content"`인데, 실습 `board` 테이블의 컬럼은 `contents`이다(4주차 실습, 슬라이드 18의 INSERT도 `contents`). 그대로 쓰면 본문이 `null`로 나온다. **컬럼 이름(`column`)과 DTO 필드 이름(`property`), `type`의 패키지 경로**를 실제 코드와 맞춰야 한다. 위 코드는 `contents`로 고친 것이다.
 
 ### 둘 중 하나만 쓴다 ★
 
