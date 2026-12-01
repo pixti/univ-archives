@@ -574,5 +574,5 @@ WHERE (title LIKE CONCAT('%', #{title}, '%') AND writer = #{writer})
 - 반환한 문자열 안의 `#{title}`은 그대로 `?` 바인딩된다. 사용자 입력을 문자열에 직접 붙이지 않으므로 안전하다.
 - `LIKE CONCAT('%', #{title}, '%')`는 "제목에 title이 포함된" 검색이다.
 - ⚠ **주의:** 슬라이드 28은 `WHERE BOARD_ID = #{id}`, 슬라이드 29는 `WHERE id = #{id}`로 같은 테이블의 PK 컬럼 이름이 다르다. 자기 테이블의 실제 컬럼 이름에 맞춰 쓴다.
-- ★ 팀 프로젝트에서는 **프로젝트 검색(카테고리 · 진행/마감 필터 + 정렬)의 동적 쿼리를 반드시 MyBatis로** 작성해야 한다(XML 기반 / 자바 API 기반은 팀이 결정) → [07 텀 프로젝트 검사](../project/07-term-project-inspection.md).
+- ★ 팀 프로젝트에서는 **프로젝트 검색(카테고리 · 진행/마감 필터 + 정렬)의 동적 쿼리를 반드시 MyBatis로** 작성해야 한다(XML 기반 / 자바 API 기반은 팀이 결정).
 - 💡 **참고:** XML 매퍼에서는 `<where>`, `<if test="title != null">`, `<choose>`, `<foreach>` 태그로 같은 일을 한다.
