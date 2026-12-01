@@ -43,7 +43,9 @@ public class SyncCode {
         int changedFiles = 0;
         int errors = 0;
         for (Path md : mds) {
-            String text = Files.readString(md, StandardCharsets.UTF_8);
+            String original = Files.readString(md, StandardCharsets.UTF_8);
+            boolean crlf = original.contains("\r\n");        // Windows 체크아웃(core.autocrlf)이면 CRLF
+            String text = original.replace("\r\n", "\n");     // LF 로 맞춰서 처리하고, 쓸 때 원래 방식으로 되돌린다
             Matcher m = BLOCK.matcher(text);
             StringBuilder out = new StringBuilder();
             boolean found = false;
@@ -65,7 +67,8 @@ public class SyncCode {
             if (!found) continue;
             m.appendTail(out);
             String result = out.toString();
-            if (!result.equals(text)) {
+            if (crlf) result = result.replace("\n", "\r\n");
+            if (!result.equals(original)) {
                 changedFiles++;
                 System.out.println((checkOnly ? "바뀔 파일 : " : "갱신 : ") + md);
                 if (!checkOnly) Files.writeString(md, result, StandardCharsets.UTF_8);
