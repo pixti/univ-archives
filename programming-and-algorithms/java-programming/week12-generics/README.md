@@ -32,9 +32,9 @@
 | 차시 | 노트 | 주요 내용 |
 |---|---|---|
 | 12-1 | [지네릭 클래스 · 지네릭 메소드 · 와일드카드](1-lecture/12-1-generic-classes-methods-wildcards.md) | 지네릭 클래스(⚠ 기본형 불가 → wrapper), 지네릭 스택(⚠ `new T[size]` 불가, 타입 소거), 지네릭 메소드(`<T>`는 반환형 앞), `?` · `<T>`가 꼭 필요한 경우, `? extends`(⚠ 지네릭은 불공변), `? super` |
-| 12-2 | [컬렉션 · Iterator · Set](1-lecture/12-2-collections-iterator-set.md) | 컬렉션과 Iterator(`hasNext` · `next` · `remove`), 컬렉션 계층 구조, HashSet · LinkedHashSet · TreeSet, `hashCode()` · `equals()` 재정의(⚠ 함께 재정의), TreeSet과 `Comparable` |
+| 12-2 | [컬렉션 · Iterator · Set](1-lecture/12-2-collections-iterator-set.md) | 컬렉션과 Iterator(`hasNext` · `next` · `remove`), 컬렉션 계층 구조, HashSet · LinkedHashSet · TreeSet, `hashCode()` · `equals()` 재정의(⚠ 함께 재정의), TreeSet과 `Comparable`(`compareTo()` 반환값 규칙 · 호출 순서 · ⚠ 자주 틀리는 컴파일 오류) |
 | 12-3 | [List · ArrayList · Vector · Stack](1-lecture/12-3-list-arraylist-vector-stack.md) | ArrayList 주요 메소드(⚠ `removeRange`는 protected), 반복 3가지, Vector(동기화, 100% 증가, ⚠ `system` 오타), `java.util.Stack`(peek vs pop, `search`는 1부터) |
-| 12-4 | [Queue · PriorityQueue · LinkedList](1-lecture/12-4-queue-priorityqueue-linkedlist.md) | Queue 메소드(`offer` · `poll` · `peek`), PriorityQueue(⚠ 출력은 정렬 순서가 아님), `Comparable` vs `Comparator`, LinkedList를 스택 · 큐로(⚠ `push` / `pop`은 맨 앞) |
+| 12-4 | [Queue · PriorityQueue · LinkedList](1-lecture/12-4-queue-priorityqueue-linkedlist.md) | Queue 메소드(`offer` · `poll` · `peek`), PriorityQueue(⚠ 출력은 정렬 순서가 아님), `Comparable` vs `Comparator`(`compare()` 한 줄씩 · Comparator 정의 세 가지 · ⚠ 자주 틀리는 컴파일 오류), LinkedList를 스택 · 큐로(⚠ `push` / `pop`은 맨 앞) |
 | 12-5 | [Map · HashMap · TreeMap · LinkedHashMap](1-lecture/12-5-map-hashmap-treemap-linkedhashmap.md) | `put` · `get` · `remove`, `keySet` · `entrySet` 반복, 사용자 정의 키(`hashCode` · `equals` / `Comparable`), ⚠ raw 타입 `Map`의 for-each 컴파일 오류, Map 비교(⚠ LinkedHashMap 검색도 O(1)) |
 
 ### 강의 예제 코드 ([`1-lecture/code/`](1-lecture/code/README.md))
