@@ -29,6 +29,21 @@
 - ★ 자바에는 **`listen()` 메소드가 없다**. `bind()`가 내부적으로 `bind()` → `listen()`을 한다. 그래서 정확히는 자바의 `ServerSocket()`은 `socket()` + `bind()`를 합쳐 놓은 것이고, 그 `bind()` 안에서 `listen()`까지 이루어진다.
 - 그다음이 `accept()`이다.
 
+### java.net 패키지의 주요 클래스
+
+| 클래스 | TCP/UDP | 비고 |
+|---|---|---|
+| `InetAddress`, `SocketAddress` | TCP/UDP | 주소 객체 생성 |
+| `Socket` | TCP | 클라이언트 소켓 구현 (서버에서는 통신 소켓, 3절) |
+| `ServerSocket` | TCP | 서버 소켓 구현 |
+| `DatagramPacket` | UDP | 송 · 수신 데이터 패킷 (9-2) |
+| `DatagramSocket` | UDP | 클라이언트/서버 소켓 구현 (9-2) |
+
+| 주소 클래스 | 하는 일 |
+|---|---|
+| `InetAddress` | IP 주소를 저장 · 관리한다(포트 번호는 관리하지 않는다). 호스트 이름을 IP 주소로 바꾸는 DNS 관련 메소드를 제공한다. → [6-4 InetAddress 클래스](../week06-socket-overview/6-4-socket-basics.md#5-inetaddress-클래스) |
+| `SocketAddress` | IP 주소(호스트 이름) + 포트 번호를 관리한다. 즉 `InetAddress` + 포트 번호이다(실제로 쓰는 것은 하위 클래스 `InetSocketAddress`). → [7-2 SocketAddress와 InetSocketAddress](../week07-tcp-client/7-2-socket-creation-and-connection.md#socketaddress와-inetsocketaddress) |
+
 ---
 
 ## 2. 서버 소켓 객체 생성
@@ -82,6 +97,18 @@ ServerSocket(int localPort, int queueLimit, InetAddress localAddr) throws IOExce
 ServerSocket listenSocket = new ServerSocket(3333);
 ```
 
+이때 만들어지는 대기 소켓의 소켓 구조체는 다음과 같다(응용 계층의 응용 프로그램과 전송 계층의 TCP 사이에 소켓이 있다).
+
+| 항목 | 값 |
+|---|---|
+| 지역 IP 주소 | **0.0.0.0** |
+| 지역 포트 번호 | **3333** |
+| 원격 IP 주소 | * (없음) |
+| 원격 포트 번호 | * (없음) |
+| 송신 버퍼 | (빈 버퍼) |
+| 수신 버퍼 | (빈 버퍼) |
+
+- 제공된 포트 번호가 지역 포트로 들어간다. 대기 소켓은 아직 특정 클라이언트와 연결되지 않았으므로 원격 정보가 없다.
 - 생성자로 서버 IP 주소를 줄 수도 있지만 **일반적으로 하지 않는다**.
 - 지역 IP 주소를 주지 않으면 호스트의 **모든 인터페이스**로 요청된 연결을 받을 수 있다.
 - 특정 IP 주소로 설정하면, 서버 IP 주소가 바뀌거나 다른 서버에서 실행해야 할 때 서버 IP 주소를 다시 설정해야 한다. 📝 컴퓨터가 달라지면 IP도 달라지니 그냥 운영체제에 떠넘긴다.
@@ -96,6 +123,7 @@ flowchart TB
     IP --- N3["NIC #3"]
 ```
 
+- 다중 인터페이스(NIC)를 갖는 호스트를 Multihomed Host라고 한다. 슬라이드 그림에서는 클라이언트 두 대가 각각 NIC #1과 NIC #3으로 접속하고, 둘 다 같은 응용 프로그램의 소켓으로 들어간다.
 - 서버 소켓을 만들 때 IP 주소를 주지 않으면 IP 주소가 **`0.0.0.0`** 으로 설정되고, 호스트의 **모든 인터페이스**에 대해 클라이언트 접속을 기다린다.
 - 📝 내부적으로 `socket()`과 `bind()`, 그리고 `listen()`이 이루어진다. 서버의 IP가 설정되어 있을 텐데 왜 `0.0.0.0`일까? 그게 바로 Multihomed Host 때문이다. `0.0.0.0`은 "모든 곳(인터페이스)으로 오는 것을 다 받아 줄게"라는 뜻이고, 운영체제가 `0.0.0.0`으로 알아서 채운다.
 
@@ -121,7 +149,19 @@ listenSocket.bind(addr);
 
 - Multihomed Host 환경에서 **지정된 IP 주소(인터페이스)에 대해서만** 클라이언트 접속을 허용한다.
 
-예제 `MakeServerSocket_Example.java`(`new ServerSocket(80)`)의 실행 결과는 [예제 코드 README](code/README.md#서버-소켓-만들기-makeserversocket_example)에 있다. 이 PC에서는 80번을 Windows가 이미 쓰고 있어 `BindException`이 났다.
+```mermaid
+flowchart BT
+    C1["클라이언트 A"] -->|"접속 허용"| N1["NIC #1<br/>(지정한 IP)"]
+    C2["클라이언트 B"] -.->|"✘ 접속 불가"| N3["NIC #3"]
+    N1 --- IP["IP"]
+    N2["NIC #2"] --- IP
+    N3 --- IP
+    IP --- TCP["TCP"] --- APP["응용 프로그램<br/>bind(223.130.195.200, 3333)"]
+```
+
+- 슬라이드 그림에서는 NIC #1로 들어온 접속만 받아들이고, NIC #3으로 들어온 접속은 ✘로 막힌다.
+
+예제 `MakeServerSocket_Example.java`(`new ServerSocket(80)`)는 서버 소켓을 만들고 `ServerSocket Object Created`를 출력한다(강의 자료의 실행 결과). 이 PC에서는 80번을 Windows가 이미 쓰고 있어 `BindException`이 났다. → [실행 결과](code/README.md#서버-소켓-만들기-makeserversocket_example)
 
 ---
 
@@ -230,6 +270,8 @@ flowchart LR
 | Accept Queue | TCP 연결이 완료되었지만 아직 `accept()`되지 않은 클라이언트 | 운영체제 |
 | 예매 대기열 | 사이트에 접속했지만 예매 서비스를 이용할 차례를 기다리는 사용자 (접속 순번, 대기 인원 등) | 예매 사이트 서버 |
 
+📝 예매 대기열에 들어간 사용자는 이미 `accept()`가 끝난 상태이다. `accept()`를 했기 때문에 통신 소켓의 정보가 채워졌고, 그래야 실제 통신 데이터(대기 순번 등)가 오갈 수 있다. 실제로는 `accept()`하고 HTTP 요청을 받은 다음 대기열 서버에서 멈춰 있다가, 앞사람이 빠져나가면 큐에서 꺼내서 서비스를 해 준다.
+
 ★ 대기 번호(예매 대기열), SYN 큐, accept 큐는 **서로 다르다**는 것이 중요하다.
 
 📝 "동시 접속자가 많으면 서버가 다운된다"는 무슨 뜻일까? 실제 서버는 물리적으로 다운되지 않고 동작하는데 서비스가 안 되는 이유는 서버의 처리 능력보다 클라이언트가 많기 때문이다.
@@ -251,16 +293,26 @@ flowchart TB
     subgraph a["(a) 서버 실행 & 대기 소켓"]
         A1["TCP 서버<br/>□ 대기 소켓"]
     end
+    subgraph b["(b) 클라이언트 1 접속 & 연결 요청"]
+        B0["TCP 서버<br/>□ 대기 소켓"]
+        B1["● 클라이언트 1"] -->|"연결 요청"| B0
+    end
+    subgraph c["(c) 클라이언트 1 연결 완료"]
+        C0["TCP 서버<br/>□ 대기 소켓 + ● 통신 소켓 1개"]
+        C0 <--> C1["● 클라이언트 1"]
+    end
     subgraph d["(d) 클라이언트 1, 2, 3, 4 연결 완료"]
         D0["TCP 서버<br/>□ 대기 소켓 + ● 통신 소켓 4개"]
-        D0 --- D1["● 클라이언트 1"]
-        D0 --- D2["● 클라이언트 2"]
-        D0 --- D3["● 클라이언트 3"]
-        D0 --- D4["● 클라이언트 4"]
+        D0 <--> D1["● 클라이언트 1"]
+        D0 <--> D2["● 클라이언트 2"]
+        D0 <--> D3["● 클라이언트 3"]
+        D0 <--> D4["● 클라이언트 4"]
     end
-    a --> d
+    a --> b --> c --> d
 ```
 
+- (b) 클라이언트의 연결 요청은 **대기 소켓**으로 들어온다. (c) 연결이 끝나면 서버에 그 클라이언트를 담당하는 **통신 소켓**이 새로 생기고, 이후 데이터는 통신 소켓끼리 주고받는다.
+- 📝 ★ 서버는 연결용(대기) 소켓을 만들고, 클라이언트는 그 연결용 소켓으로 접속을 시도한다. 그러면 새로운 클라이언트를 위해 통신용 소켓을 만들어 주고 3-way 핸드셰이크를 한다.
 - ★ 📝 클라이언트가 4개라면 서버에는 **총 5개**의 소켓(대기 소켓 1 + 통신 소켓 4)이 만들어진다.
 
 **클라이언트 1, 2를 담당하는 통신 소켓 구조체** (서버 IP 223.130.195.200, 포트 3333)
@@ -296,7 +348,34 @@ OutputStream os = commSocket.getOutputStream();
 
 - 서버의 출력 스트림은 클라이언트의 입력 스트림과, 서버의 입력 스트림은 클라이언트의 출력 스트림과 짝을 이룬다.
 
-**데이터 송 · 수신**: 클라이언트와 같다(7주차). `read()` · `write()`, 문자열은 문자 스트림, 효율을 위해 버퍼 스트림을 쓴다.
+**서버-클라이언트 통신 소켓의 입 · 출력 스트림 연결** (응용 프로그램의 버퍼 ↔ 스트림 ↔ 소켓 버퍼 ↔ TCP, 클라이언트와 서버의 구조가 같다)
+
+```mermaid
+flowchart TB
+    subgraph CL["TCP 클라이언트"]
+        direction TB
+        cr["readBuf"] ~~~ cw["writeBuf"]
+        crb["수신 버퍼"] -->|"InputStream · read()"| cr
+        cw -->|"write() · OutputStream"| csb["송신 버퍼"]
+        ctcp["TCP"]
+        ctcp -->|"원격으로부터 데이터 수신"| crb
+        csb -->|"원격으로 데이터 송신"| ctcp
+    end
+    subgraph SV["TCP 서버"]
+        direction TB
+        sr["readBuf"] ~~~ sw["writeBuf"]
+        srb["수신 버퍼"] -->|"InputStream · read()"| sr
+        sw -->|"write() · OutputStream"| ssb["송신 버퍼"]
+        stcp["TCP"]
+        stcp -->|"원격으로부터 데이터 수신"| srb
+        ssb -->|"원격으로 데이터 송신"| stcp
+    end
+    ctcp <-->|"인터넷"| stcp
+```
+
+- 클라이언트 송신 버퍼의 데이터는 인터넷을 거쳐 서버 수신 버퍼로, 서버 송신 버퍼의 데이터는 클라이언트 수신 버퍼로 간다.
+
+**데이터 송 · 수신**: 클라이언트와 같다(7주차). 입 · 출력 스트림의 `read()` · `write()`로 주고받는다. 데이터의 종류에 따라 바이트 스트림 또는 문자 스트림을 쓰고(채팅처럼 문자열을 주고받으면 문자 스트림), 효율적인 입 · 출력을 위해 버퍼 스트림(Buffered Stream)을 쓴다.
 
 ```java
 byte[] readBuf = new byte[1024];
@@ -334,6 +413,21 @@ listenSocket.close();   // 대기 소켓 종료: 서버 프로그램을 끝낼 �
 | #1: IP 주소 미제공 | `new ServerSocket(5000)` | `0.0.0.0/0.0.0.0, 5000` | `/127.0.0.1, 5000` |
 | #2: IP 주소 제공 | `new ServerSocket(5000, 50, ir)` (`ir` = 127.0.0.1) | `/127.0.0.1, 5000` | `/127.0.0.1, 5000` |
 
+강의 자료의 서버 실행 결과(실행 #1)는 다음과 같다. 클라이언트가 보낸 문장을 받은 그대로 출력한다.
+
+```text
+Listen: 0.0.0.0/0.0.0.0, 5000
+Waiting for connection...
+Comm: /127.0.0.1, 5000
+Client: /127.0.0.1, 59566
+Hello
+This is James.
+How are you?
+Good bye
+```
+
+- `Client:`는 통신 소켓의 원격 IP · 포트(클라이언트의 IP · 포트)이다. 실행 #2에서는 `Client: /127.0.0.1, 59188`이었다(클라이언트 포트는 실행할 때마다 다르다).
+
 📝 여러 클라이언트가 서버에 접속하면?
 
 - `accept()`는 운영체제의 핸드셰이크가 끝난 연결을 **하나 꺼내 오는** 메소드이다. 이 코드에서는 **한 번만** 호출된다. 즉 첫 번째 클라이언트만 서비스하고 두 번째 클라이언트부터는 안 된다.
@@ -370,6 +464,30 @@ flowchart TB
 - 코드: `EchoServerIterative_TCP.java`. `EchoClient_TCP.java`를 실행해 통신한다.
 - 에코 서버와의 차이는 `accept()`부터 `commSocket.close()`까지를 `while (true)`로 감싼 것뿐이다.
 
+강의 자료의 서버 실행 결과는 다음과 같다. 클라이언트 3개가 **차례로** 서비스를 받았다(강의 자료에서는 클라이언트마다 테두리로 묶어 표시했다).
+
+```text
+Waiting for connection...
+
+Client #1: Connection successful
+Client #1: /127.0.0.1, 57253
+RX: Hi. This is James.
+RX: bye.
+RX: quit
+
+Client #2: Connection successful
+Client #2: /127.0.0.1, 57254
+RX: Hello. I am Kim.
+RX: See you next time.
+RX: quit
+
+Client #3: Connection successful
+Client #3: /127.0.0.1, 57255
+RX: Hi. I am Hong.
+RX: bye bye
+RX: quit
+```
+
 ★ 실행해 보면, 앞 클라이언트가 대화하는 동안 접속한 클라이언트는 `Connection successful`까지 나오지만, 앞 클라이언트가 `quit`할 때까지 답을 받지 못한다(이 PC에서 약 2.5초 대기). → [실행 결과](code/README.md#반복-에코-서버-echoserveriterative_tcp)
 
 ---
@@ -382,6 +500,7 @@ flowchart TB
 - 문자열 전송 순서: **클라이언트 → 서버 → 클라이언트 → 서버 → …**
 - 서버 또는 클라이언트가 입력한 문자열이 `"quit"`이면 양쪽의 통신 소켓을 닫는다. 서버는 반복 서버이므로 다음 클라이언트를 서비스한다.
 - 코드: `ChattingClient_TCP.java`, `ChattingServer_TCP.java`. 에코 서버와 달리 서버도 `keyInput`(키보드)에서 답을 읽어 보낸다.
+- 강의 자료의 실행 결과에서 클라이언트는 `Connection successful`, 서버는 `Client #1: Connection successful`, `Client #1: /127.0.0.1, 52545`를 출력한 뒤 아래 대화를 양쪽 화면에 똑같이 `Client: …` / `Server: …` 형식으로 보여 준다.
 
 ```mermaid
 sequenceDiagram
@@ -401,5 +520,29 @@ sequenceDiagram
 - 입력 양식: **숫자 연산자 숫자** (예: `3 + 5`). 숫자 2개와 연산자 1개(사칙연산 `+`, `-`, `*`, `/`), **연산자 앞뒤로 공백 필요**.
 - 서버는 수식 문자열을 `StringTokenizer`로 **공백을 구분자로** 숫자와 연산자를 분리한 뒤 계산한다. 토큰이 3개가 아니면 `"error"`를 보낸다(`10+3` → `error`).
 - 코드: `CalculatorClient_TCP.java`, `CalculatorServer_TCP.java`
+
+강의 자료의 실행 결과(클라이언트)는 다음과 같다. 서버 화면에는 같은 내용이 `Equation: 10 + 3` / `Answer: 13` 형식으로 찍힌다.
+
+```text
+Connection successful
+Enter the equation: 10+3
+Answer: error
+
+Enter the equation: 10 + 3
+Answer: 13
+
+Enter the equation: 10 - 3
+Answer: 7
+
+Enter the equation: 10 * 3
+Answer: 30
+
+Enter the equation: 10 / 3
+Answer: 3
+
+Enter the equation: quit
+```
+
+- `10 / 3`이 `3`인 것은 정수 나눗셈이기 때문이다.
 
 > ⚠ **주의:** 강의 코드의 계산기 서버는 `10 / 0`(`ArithmeticException`)이나 `a + 3`(`NumberFormatException`)을 받으면 예외를 처리하지 않아 **서버 전체가 종료된다**. 지원하지 않는 연산자(`10 % 3`)에는 `0`을 답한다. 예제 코드에서는 `calculate()`에 `try-catch`와 `default`를 넣어 `error`를 보내도록 고쳤다. → [실행 결과와 수정 내용](code/README.md#계산기-프로그램-calculatorserver_tcp--calculatorclient_tcp)

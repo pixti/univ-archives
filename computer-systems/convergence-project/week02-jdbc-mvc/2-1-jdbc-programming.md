@@ -143,6 +143,32 @@ try (
 - 괄호 안에는 `AutoCloseable` 인터페이스를 구현한 객체만 쓸 수 있다. `Connection`, `Statement`, `ResultSet`은 모두 `AutoCloseable`을 상속한다.
 - 자원 사이는 `;`로 구분한다. 마지막 자원 뒤의 `;`는 있어도 되고 없어도 된다.
 
+슬라이드 8은 먼저 `Class.forName()`을 그대로 둔 채 try-with-resources를 적용한다. 바깥 `try`에서 드라이버를 로드하고, 안쪽 `try (...)`에서 자원을 연다.
+
+```java
+try {
+    // Class.forName("com.mysql.jdbc.Driver");   // java 7이후 생략 가능 (슬라이드 주석)
+    Class.forName("com.mysql.cj.jdbc.Driver");
+    String url = "jdbc:mysql://localhost/mydb";
+    String query = "SELECT * FROM BOARD";
+    try (
+            Connection conn = DriverManager.getConnection(url, "root", "your_password");
+            Statement stmt = conn.createStatement();
+            ResultSet rs = stmt.executeQuery(query)
+    ) {
+        while (rs.next()) { /* 아래와 같음 */ }
+    }
+} catch (ClassNotFoundException e) {
+    e.printStackTrace();
+} catch (SQLException e) {
+    System.out.println("error : " + e);
+}
+```
+
+> ⚠ **주의:** 슬라이드 8 주석의 "java 7이후 생략 가능"은 정확하지 않다. `Class.forName()`을 생략할 수 있게 된 것은 **JDBC 4.0**(Java 6)의 드라이버 자동 등록 덕분이고, Java 7에서 들어온 것은 try-with-resources이다.
+
+슬라이드 9\~10은 `Class.forName()`을 지워 바깥 `try`를 없앤 최종 형태이다.
+
 ```java
 public class Main {
     public static void main(String[] args) {
@@ -399,6 +425,23 @@ System.out.println(sb.toString());
         [EOF]  (마지막 행 뒤)
 ```
 
+슬라이드 20의 그림은 `id` · `age` 두 열짜리 결과로 같은 내용을 보여 준다.
+
+```text
+             id        | age
+          ─────────────┼─────      BOF
+          codedragon   |  88   ←── cursor ─┐
+          prettybird   |  70   ←── cursor ◄┘ next()
+          penguin      |  60
+                                   EOF
+             ↑             ↑
+      getString("id")   getInt("id")   ← 그림의 표기
+```
+
+- `next()`를 부를 때마다 커서가 한 행씩 내려가고, 커서가 있는 행에서 `get*()`으로 열 값을 꺼낸다.
+
+> ⚠ **주의:** 그림은 `age` 열 아래에 `getInt("id")`라고 적었다. `age` 열을 읽으려면 `getInt("age")`이다. `id`는 `codedragon` 같은 문자열이라 `getInt("id")`로 읽으면 숫자로 바꿀 수 없어 `SQLException`이 난다.
+
 - 처음에 커서는 첫 행이 아니라 **첫 행 앞(BOF, Begin Of File)** 에 있다.
 - `next()`는 커서를 한 행씩 다음으로 옮기고, 그 위치에 행이 있으면 `true`, EOF(End Of File)에 도달하면 `false`를 돌려준다.
 - 그래서 값을 조회하기 전에 **무조건 `next()`를 한 번 실행**해야 한다. "첫 번째 레코드만 볼 거고, 결과가 반드시 있다"고 해도 `next()`로 커서를 먼저 옮겨야 한다. 옮기지 않고 `getString()`을 부르면 `SQLException`이 난다.
@@ -443,6 +486,15 @@ Statement stmt = conn.createStatement(
 
 - `SENSITIVE` → 반영된다. `INSENSITIVE` → 반영되지 않는다(처음 읽은 값 그대로).
 
+슬라이드 23의 그림은 다음 상황이다.
+
+```text
+                 Name   | Age      | Gender
+ TS1 ──Read──▶  John    | 27 → 28  | Male     ◀──Update── TS2
+                Jane    | 21       | Female
+                Jeanie  | 31       | Female
+```
+
 📝 수업 중: 트랜잭션 1(TS1)이 어떤 값을 27로 읽었더라도, 트랜잭션 2(TS2)가 그 값을 28로 바꾸면 `SENSITIVE`인 `ResultSet`에서는 다시 읽을 때 28로 반영된다.
 
 **Concurrency**: 모든 DB 또는 JDBC 드라이버가 제공하는 기능은 아니다.
@@ -474,4 +526,4 @@ rs.updateRow();                          // 이때 DB에 UPDATE가 실행된다
 > ResultSet.CLOSE_CURSORS_AT_COMMIT = 2
 > ```
 
-> 💡 **참고:** 어떤 타입을 지원하는지는 드라이버마다 다르다. `conn.getMetaData().supportsResultSetType(ResultSet.TYPE_SCROLL_SENSITIVE)`로 확인할 수 있고, 지원하지 않는 타입을 요청하면 드라이버가 다른 타입으로 바꾸고 `SQLWarning`을 남기기도 한다.
+> 💡 **참고:** 어떤 타입을 지원하는지는 드라이버마다 다르다. `conn.getMetaData().supportsResultSetType(ResultSet.TYPE_SCROLL_SENSITIVE)`로 확인할 수 있고, 지원하지 않는 타입을 요청하면 드라이버가 다른 타입으로 바꾸고 `SQLWarning`을 남기기도 한다. 수업에서 쓰는 MySQL Connector/J는 `TYPE_FORWARD_ONLY`(1003)와 `TYPE_SCROLL_INSENSITIVE`(1004)만 지원한다(드라이버 jar의 `supportsResultSetType`을 `javap`로 확인). 그래서 MySQL에서는 `TYPE_SCROLL_SENSITIVE`를 요청해도 위 그림처럼 다른 트랜잭션의 변경이 보이지 않는다.
