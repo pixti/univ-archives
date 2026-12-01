@@ -20,7 +20,7 @@
 
 | 단계 | 공부 방법 | 바로가기 |
 |---|---|---|
-| 1️⃣ 강의 | 강의 노트로 개념을 익히고, 예제 코드를 직접 실행해 결과를 확인한다. | 노트 [10-1](1-lecture/10-1_상속_접근제어_메소드재정의.md) · [10-2](1-lecture/10-2_추상클래스_인터페이스.md) · [10-3](1-lecture/10-3_바인딩_익명클래스_형변환_래퍼클래스.md) · [예제 코드](1-lecture/code/README.md) |
+| 1️⃣ 강의 | 강의 노트로 개념을 익히고, 예제 코드를 직접 실행해 결과를 확인한다. | 노트 [10-1](1-lecture/10-1-inheritance-access-control-overriding.md) · [10-2](1-lecture/10-2-abstract-classes-interfaces.md) · [10-3](1-lecture/10-3-binding-anonymous-classes-casting-wrapper-classes.md) · [예제 코드](1-lecture/code/README.md) |
 | 2️⃣ 퀴즈 | 문제만 보고 답을 먼저 떠올린 뒤, 정답과 해설로 확인한다. | [퀴즈](2-quiz/README.md) |
 | 3️⃣ 실습 | 문제를 직접 풀어 본 뒤, 풀이 코드 · 실행 결과 · 해설과 비교한다. | [inheritance1](3-practice/inheritance1/README.md) · [inheritance2](3-practice/inheritance2/README.md) |
 | 4️⃣ 과제 | 실습에서 익힌 내용을 응용한다. ⚠ 표시한 자주 틀리는 부분을 다시 확인한다. | [inheritance1](4-assignment/inheritance1/README.md) · [inheritance2](4-assignment/inheritance2/README.md) |
@@ -29,9 +29,9 @@
 
 | 차시 | 노트 | 주요 내용 |
 |---|---|---|
-| 10-1 | [상속 및 접근 제어 · 메소드 재정의](1-lecture/10-1_상속_접근제어_메소드재정의.md) | `extends`, 접근자별 접근 범위 표(같은 클래스 / 같은 패키지 / 다른 패키지 × 하위 · 비하위), 메소드 재정의와 `super.메소드()`(⚠ 무한 재귀), 오버로딩 vs 오버라이딩, `final` 메소드 · 클래스, 상위 클래스 생성자 호출 순서(⚠ `finalize`는 부모 것이 자동 호출되지 않음), `this(...)` · `super(...)` |
-| 10-2 | [추상 클래스 · 인터페이스](1-lecture/10-2_추상클래스_인터페이스.md) | 추상 메소드와 추상 클래스, 인터페이스(`implements`, `static final` 필드, `static` 메소드, `default` 메소드), 추상 클래스 vs 인터페이스, 인터페이스를 이용한 다중 상속(위임), [실습] `Pickup` |
-| 10-3 | [바인딩 · 익명 클래스 · 형변환 · Wrapper](1-lecture/10-3_바인딩_익명클래스_형변환_래퍼클래스.md) | 필드는 정적 바인딩, 메소드는 동적 바인딩(자바는 정적 타입 언어), static 바인딩, 익명 내부 클래스, 업캐스팅 · 다운캐스팅(⚠ `ClassCastException`), 인터페이스 형변환, `instanceof`, Wrapper 클래스와 (auto)boxing · unboxing |
+| 10-1 | [상속 및 접근 제어 · 메소드 재정의](1-lecture/10-1-inheritance-access-control-overriding.md) | `extends`, 접근자별 접근 범위 표(같은 클래스 / 같은 패키지 / 다른 패키지 × 하위 · 비하위), 메소드 재정의와 `super.메소드()`(⚠ 무한 재귀), 오버로딩 vs 오버라이딩, `final` 메소드 · 클래스, 상위 클래스 생성자 호출 순서(⚠ `finalize`는 부모 것이 자동 호출되지 않음), `this(...)` · `super(...)` |
+| 10-2 | [추상 클래스 · 인터페이스](1-lecture/10-2-abstract-classes-interfaces.md) | 추상 메소드와 추상 클래스, 인터페이스(`implements`, `static final` 필드, `static` 메소드, `default` 메소드), 추상 클래스 vs 인터페이스, 인터페이스를 이용한 다중 상속(위임), [실습] `Pickup` |
+| 10-3 | [바인딩 · 익명 클래스 · 형변환 · Wrapper](1-lecture/10-3-binding-anonymous-classes-casting-wrapper-classes.md) | 필드는 정적 바인딩, 메소드는 동적 바인딩(자바는 정적 타입 언어), static 바인딩, 익명 내부 클래스, 업캐스팅 · 다운캐스팅(⚠ `ClassCastException`), 인터페이스 형변환, `instanceof`, Wrapper 클래스와 (auto)boxing · unboxing |
 
 ### 강의 예제 코드 ([`1-lecture/code/`](1-lecture/code/README.md))
 

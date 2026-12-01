@@ -126,7 +126,7 @@ m
 > 2. `b`가 0인데 `d`를 고르면 `ArithmeticException: / by zero`로 프로그램이 죽는다. 실습 문제 풀이([`SimpleCalculator.java`](../3-practice/conditionals1/SimpleCalculator.java))에서는 `if (y != 0)`으로 막았다.
 
 - `result`는 선언만 하고 초기화하지 않았다. 그래도 컴파일 에러가 나지 않는다. else 블록이 `return;`으로 끝나므로, 출력문에 도달하는 **모든 경로에서 result에 값이 대입**되기 때문이다. 자바 컴파일러는 이를 확인하며, 이것을 "확정 대입(definite assignment)"이라 한다.
-- 예제: [`code/Calculator.java`](code/Calculator.java). switch 버전은 [3-3](3-3_if문실습_switch문.md)을 보라.
+- 예제: [`code/Calculator.java`](code/Calculator.java). switch 버전은 [3-3](3-3-if-practice-switch-statement.md)을 보라.
 
 ---
 

@@ -203,7 +203,7 @@ public static <T> T max(T a, T b) {
   - `a.compareTo(b) == 0`이면 둘이 같다.
   - `a.compareTo(b) < 0`이면 `b`가 크다.
 - `Integer`, `Double`, `String`은 모두 `Comparable`을 구현하고 있어서 그대로 쓸 수 있다. 문자열은 사전 순으로 비교한다(`max("apple", "banana")` → `banana`).
-- `extends`는 클래스 상속뿐 아니라 **인터페이스 구현**의 의미로도 쓴다(지네릭의 타입 제한에서는 `implements`라고 쓰지 않는다). → 강의 노트 [12-1의 `? extends`](../1-lecture/12-1_지네릭클래스_지네릭메소드_와일드카드.md#5--extends--상위-타입-제한)
+- `extends`는 클래스 상속뿐 아니라 **인터페이스 구현**의 의미로도 쓴다(지네릭의 타입 제한에서는 `implements`라고 쓰지 않는다). → 강의 노트 [12-1의 `? extends`](../1-lecture/12-1-generic-classes-methods-wildcards.md#5--extends--상위-타입-제한)
 
 ### ❷ 호출 시 문제가 생기는가?
 
@@ -328,7 +328,7 @@ public static double getAverage(ArrayList<Double> list) {
 
 ② 와일드카드로 일반화(`getAverageOfNumbers()`): `List<? extends Number>`로 받으면 `ArrayList<Integer>`, `ArrayList<Double>`, `LinkedList<Long>`처럼 숫자를 담은 리스트라면 모두 받을 수 있다. 매개변수를 `ArrayList` 대신 인터페이스 `List`로 받으면 더 유연하다.
 
-> ⚠ **주의:** 매개변수를 `ArrayList<Number>`로 선언하면 `ArrayList<Double>`을 넘길 수 없다. `Double`이 `Number`의 하위 클래스이더라도 `ArrayList<Double>`은 `ArrayList<Number>`의 하위 타입이 아니기 때문이다. 지네릭은 이렇게 **불공변(invariant)**이다. 그래서 와일드카드 `?`가 필요하다. → 강의 노트 [12-1](../1-lecture/12-1_지네릭클래스_지네릭메소드_와일드카드.md#5--extends--상위-타입-제한)
+> ⚠ **주의:** 매개변수를 `ArrayList<Number>`로 선언하면 `ArrayList<Double>`을 넘길 수 없다. `Double`이 `Number`의 하위 클래스이더라도 `ArrayList<Double>`은 `ArrayList<Number>`의 하위 타입이 아니기 때문이다. 지네릭은 이렇게 **불공변(invariant)**이다. 그래서 와일드카드 `?`가 필요하다. → 강의 노트 [12-1](../1-lecture/12-1-generic-classes-methods-wildcards.md#5--extends--상위-타입-제한)
 
 <!-- code: GenericCollectionQuiz.java#q3,getAverage,getAverageOfNumbers -->
 ```java
@@ -416,7 +416,7 @@ public class Test {
   ```
   `e`는 리스트 요소를 가리키는 지역 변수의 복사본이다. 3번의 `ArrayList<Double>`과 비교하면, `Double`은 **불변(immutable)** 객체라서 for-each로 값을 바꿀 수 없지만 `Employee`는 setter가 있는 가변 객체라서 수정할 수 있다.
 - **캡슐화:** `salary`는 `private`이므로 `Test` 클래스에서 `e.salary`로 접근하면 컴파일 오류가 난다. 반드시 getter/setter를 거친다. 그러면 나중에 setter 안에 "음수 월급 금지" 같은 검증 코드를 넣을 수 있다.
-- **LinkedList와 ArrayList:** 둘 다 `List` 인터페이스를 구현하므로 `add()`, `size()`, for-each 사용법은 같다. LinkedList에서 `for (int i...; list.get(i))`를 쓰면 매번 처음부터 노드를 따라가므로 비효율적이다. 그래서 이 문제처럼 for-each(내부적으로 Iterator 사용)로 순회하는 것이 좋다. → 강의 노트 [12-4](../1-lecture/12-4_Queue_PriorityQueue_LinkedList.md)
+- **LinkedList와 ArrayList:** 둘 다 `List` 인터페이스를 구현하므로 `add()`, `size()`, for-each 사용법은 같다. LinkedList에서 `for (int i...; list.get(i))`를 쓰면 매번 처음부터 노드를 따라가므로 비효율적이다. 그래서 이 문제처럼 for-each(내부적으로 Iterator 사용)로 순회하는 것이 좋다. → 강의 노트 [12-4](../1-lecture/12-4-queue-priorityqueue-linkedlist.md)
 
 | 항목 | ArrayList | LinkedList |
 |---|---|---|
@@ -493,7 +493,7 @@ for (Map.Entry<String, Integer> entry : table.entrySet()) {
 }
 ```
 
-- **Map:** 키(key)와 값(value)을 한 쌍으로 저장하는 자료구조이다. 키는 **중복될 수 없다.** 같은 키로 다시 `put()`하면 기존 값을 덮어쓴다. 값은 중복될 수 있다. `get(key)`로 키에 해당하는 값을 찾으며, HashMap에서는 평균 O(1)이다. → 강의 노트 [12-5](../1-lecture/12-5_Map_HashMap_TreeMap_LinkedHashMap.md)
+- **Map:** 키(key)와 값(value)을 한 쌍으로 저장하는 자료구조이다. 키는 **중복될 수 없다.** 같은 키로 다시 `put()`하면 기존 값을 덮어쓴다. 값은 중복될 수 있다. `get(key)`로 키에 해당하는 값을 찾으며, HashMap에서는 평균 O(1)이다. → 강의 노트 [12-5](../1-lecture/12-5-map-hashmap-treemap-linkedhashmap.md)
 - **Map은 for-each로 바로 돌릴 수 없다.** `List`와 달리 `Map`은 `Iterable`을 구현하지 않는다(`Collection`의 하위 타입이 아니다). 그래서 맵을 컬렉션 형태의 "뷰(view)"로 바꾼 뒤 반복한다.
 
 | 메소드 | 반환 타입 | 내용 |

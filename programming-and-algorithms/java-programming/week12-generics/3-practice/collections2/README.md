@@ -237,7 +237,7 @@ Pink 까지 추가 후      first ──▶ [Red] ◀─▶ [Green] ◀─▶ [B
 | 인덱스 | 0 | 1 | 2 | 3 | 4 |
 | 값 | Red | **Green** | Black | White | Pink |
 
-- **Iterator(반복자):** 컬렉션의 요소를 하나씩 꺼내 읽어 주는 "책갈피(커서)" 같은 객체이다. `hasNext()`는 현재 커서 위치에서 다음에 읽을 요소가 남아 있는지 확인하고, `next()`는 커서를 한 칸 이동시키면서 지나간 요소의 값을 돌려준다. → 강의 노트 [12-2](../../1-lecture/12-2_컬렉션_Iterator_Set.md)
+- **Iterator(반복자):** 컬렉션의 요소를 하나씩 꺼내 읽어 주는 "책갈피(커서)" 같은 객체이다. `hasNext()`는 현재 커서 위치에서 다음에 읽을 요소가 남아 있는지 확인하고, `next()`는 커서를 한 칸 이동시키면서 지나간 요소의 값을 돌려준다. → 강의 노트 [12-2](../../1-lecture/12-2-collections-iterator-set.md)
 - **`iterator()` vs `listIterator(int index)`:** `l_list.iterator()`는 무조건 맨 처음(인덱스 0 직전)에 커서를 놓는다. `l_list.listIterator(1)`은 **지정한 인덱스(1) 직전에** 커서를 놓는다.
   ```text
   커서 시작 위치 (listIterator(1))
@@ -478,7 +478,7 @@ retainAll : [Black, Red]
 > "알파벳 순서라면 Red가 White보다 앞에 나와야 하는 것 아닌가? 왜 White 뒤에 Red가 있지?" — 이 의문을 풀면 PriorityQueue의 절반 이상을 이해한 것이다.
 
 - **일반 큐(Queue):** FIFO 방식이다. 먼저 들어온 데이터가 먼저 나간다.
-- **우선순위 큐(PriorityQueue):** 들어온 순서와 상관없이 **우선순위가 가장 높은 데이터가 먼저 나간다.** 병원 응급실에서 먼저 접수한 가벼운 감기 환자보다 나중에 실려 왔더라도 위급한 중환자가 먼저 진료를 받는 것과 같다. → 강의 노트 [12-4](../../1-lecture/12-4_Queue_PriorityQueue_LinkedList.md)
+- **우선순위 큐(PriorityQueue):** 들어온 순서와 상관없이 **우선순위가 가장 높은 데이터가 먼저 나간다.** 병원 응급실에서 먼저 접수한 가벼운 감기 환자보다 나중에 실려 왔더라도 위급한 중환자가 먼저 진료를 받는 것과 같다. → 강의 노트 [12-4](../../1-lecture/12-4-queue-priorityqueue-linkedlist.md)
 - **기본 우선순위 기준(Natural Ordering):** 별도의 기준을 지정하지 않으면 PriorityQueue는 **"값이 작을수록 우선순위가 높다"(최소 힙, Min-Heap)**고 판단한다. 숫자는 작은 숫자부터, 문자열은 사전순(A → Z)으로 앞에 있는 단어가 우선이다. 문제의 5개 색상의 실제 우선순위는 Black > Green > Orange > Red > White이다.
 
 PriorityQueue는 데이터를 완벽하게 정렬된 배열로 저장하지 않고, **이진 최소 힙(Binary Min-Heap)**이라는 트리 모양을 배열에 저장한다. 최소 힙의 유일한 규칙은 **"부모 노드는 항상 자신의 두 자식 노드보다 작다"**이다. 왼쪽 자식과 오른쪽 자식 사이나, 다른 가지에 있는 노드들끼리의 순서는 신경 쓰지 않는다.
@@ -536,7 +536,7 @@ PriorityQueue는 데이터를 완벽하게 정렬된 배열로 저장하지 않�
 
 **더 알아두면 좋은 개념**
 
-- **PriorityQueue끼리만 합칠 수 있는 것이 아니다.** `addAll()`의 선언부는 `boolean addAll(Collection<? extends E> c)`이다. 매개변수 타입이 PriorityQueue가 아니라 최상위 인터페이스 중 하나인 `Collection`이므로 LinkedList나 ArrayList, HashSet에 들어 있던 데이터도 한 줄로 우선순위 큐에 통째로 쏟아부을 수 있다. `<? extends E>`(상한 경계 와일드카드)는 E 자신뿐 아니라 E를 상속받은 자식 타입의 컬렉션도 모두 받아들일 수 있다는 뜻이다(예: `PriorityQueue<Number>`에 `ArrayList<Integer>`를 통째로 추가 가능). → 강의 노트 [12-1 와일드카드](../../1-lecture/12-1_지네릭클래스_지네릭메소드_와일드카드.md#5--extends--상위-타입-제한)
+- **PriorityQueue끼리만 합칠 수 있는 것이 아니다.** `addAll()`의 선언부는 `boolean addAll(Collection<? extends E> c)`이다. 매개변수 타입이 PriorityQueue가 아니라 최상위 인터페이스 중 하나인 `Collection`이므로 LinkedList나 ArrayList, HashSet에 들어 있던 데이터도 한 줄로 우선순위 큐에 통째로 쏟아부을 수 있다. `<? extends E>`(상한 경계 와일드카드)는 E 자신뿐 아니라 E를 상속받은 자식 타입의 컬렉션도 모두 받아들일 수 있다는 뜻이다(예: `PriorityQueue<Number>`에 `ArrayList<Integer>`를 통째로 추가 가능). → 강의 노트 [12-1 와일드카드](../../1-lecture/12-1-generic-classes-methods-wildcards.md#5--extends--상위-타입-제한)
 - **`addAll()` 호출 시 주의해야 할 예외 3가지**
   1. 자기 자신을 자기 자신에게 추가할 때(`queue1.addAll(queue1)`): 자기 자신을 읽으면서 동시에 늘리면 무한 루프에 빠지므로 `IllegalArgumentException`을 발생시켜 막는다.
   2. 매개변수로 null을 넘길 때(`queue1.addAll(null)`): `NullPointerException`이 난다.

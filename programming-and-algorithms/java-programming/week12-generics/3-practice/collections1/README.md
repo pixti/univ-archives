@@ -17,7 +17,7 @@
 
 ## 참고: ArrayList와 LinkedList의 구조
 
-실습 문제를 풀기 전에 정리한 내용이다. 둘 다 `List` 인터페이스의 구현 클래스이다. 차이는 데이터를 메모리에 어떻게 저장하느냐에 있고, 그 차이에서 성능 특성이 갈린다. → 강의 노트 [12-3](../../1-lecture/12-3_List_ArrayList_Vector_Stack.md) · [12-4](../../1-lecture/12-4_Queue_PriorityQueue_LinkedList.md)
+실습 문제를 풀기 전에 정리한 내용이다. 둘 다 `List` 인터페이스의 구현 클래스이다. 차이는 데이터를 메모리에 어떻게 저장하느냐에 있고, 그 차이에서 성능 특성이 갈린다. → 강의 노트 [12-3](../../1-lecture/12-3-list-arraylist-vector-stack.md) · [12-4](../../1-lecture/12-4-queue-priorityqueue-linkedlist.md)
 
 ### 1. ArrayList: 배열 기반 리스트
 
@@ -289,7 +289,7 @@ RandomList<String>  b = new RandomList<>();        // T → String
 - **타입 안전성:** `RandomList<Integer>`에 `"hello"`를 넣으면 **컴파일 단계에서** 오류가 난다.
 - **형변환이 필요 없음:** `select()`가 이미 `Integer`를 돌려주므로 `(Integer)` 캐스팅이 필요 없다.
 
-**② 왜 `new T[10]`은 안 될까?** — 자바 지네릭은 **타입 소거(Type Erasure)** 방식으로 동작한다. 컴파일이 끝나면 `T` 정보가 지워지고 `Object`로 바뀐다. 그래서 실행 중에는 `T`가 무슨 타입인지 몰라 배열을 만들 수 없고, `Object[]`로 만든 뒤 꺼낼 때 `(T)`로 형변환한다. ArrayList도 내부적으로 똑같이 `Object[] elementData`를 쓴다. 강의의 지네릭 스택(`(T[]) new Object[size]`)도 같은 이유이다. → 강의 노트 [12-1](../../1-lecture/12-1_지네릭클래스_지네릭메소드_와일드카드.md)
+**② 왜 `new T[10]`은 안 될까?** — 자바 지네릭은 **타입 소거(Type Erasure)** 방식으로 동작한다. 컴파일이 끝나면 `T` 정보가 지워지고 `Object`로 바뀐다. 그래서 실행 중에는 `T`가 무슨 타입인지 몰라 배열을 만들 수 없고, `Object[]`로 만든 뒤 꺼낼 때 `(T)`로 형변환한다. ArrayList도 내부적으로 똑같이 `Object[] elementData`를 쓴다. 강의의 지네릭 스택(`(T[]) new Object[size]`)도 같은 이유이다. → 강의 노트 [12-1](../../1-lecture/12-1-generic-classes-methods-wildcards.md)
 
 **③ 오토박싱** — 지네릭에는 `int` 같은 기본형을 쓸 수 없고 `Integer` 같은 래퍼 클래스만 쓸 수 있다. 그런데도 `rl.add(12)`가 되는 것은 자바가 `int 12`를 자동으로 `Integer.valueOf(12)`로 바꿔 주기 때문이다(오토박싱). 반대 방향은 언박싱이다.
 
@@ -900,7 +900,7 @@ hset.add("Red");                  // false (이미 있어서 무시됨)
 System.out.println(hset.size());  // 1
 ```
 
-`add()`는 boolean을 돌려주므로 추가에 성공했는지 확인할 수 있다. 인덱스가 없어서 `get(0)`이 없다. 그래서 (b)처럼 **Iterator나 for-each로 순회**해야 한다. → 강의 노트 [12-2](../../1-lecture/12-2_컬렉션_Iterator_Set.md)
+`add()`는 boolean을 돌려주므로 추가에 성공했는지 확인할 수 있다. 인덱스가 없어서 `get(0)`이 없다. 그래서 (b)처럼 **Iterator나 for-each로 순회**해야 한다. → 강의 노트 [12-2](../../1-lecture/12-2-collections-iterator-set.md)
 
 ### 2. HashSet의 내부 구조: 해싱(Hashing)
 
@@ -926,7 +926,7 @@ HashSet은 다음 두 단계로 "같은 값인지" 판단한다.
 1. `hashCode()`가 같은가? → 같은 칸인지 확인
 2. 같은 칸이면 `equals()`가 true인가? → 정말 같은 값인지 확인
 
-`String`, `Integer`는 이 두 메소드가 이미 값 기준으로 구현되어 있어서 바로 중복이 걸러진다. 3번 문제에서 본 "**`equals()`로 내용을 비교한다**"는 원리가 여기서도 쓰인다. 직접 만든 클래스(예: `Student`, 강의의 `Cat`)를 HashSet에 넣으려면 **두 메소드를 반드시 함께 재정의(오버라이딩)**해야 중복이 제대로 걸러진다. → 강의 노트 [12-2 HashSet 사용자 정의 객체](../../1-lecture/12-2_컬렉션_Iterator_Set.md)
+`String`, `Integer`는 이 두 메소드가 이미 값 기준으로 구현되어 있어서 바로 중복이 걸러진다. 3번 문제에서 본 "**`equals()`로 내용을 비교한다**"는 원리가 여기서도 쓰인다. 직접 만든 클래스(예: `Student`, 강의의 `Cat`)를 HashSet에 넣으려면 **두 메소드를 반드시 함께 재정의(오버라이딩)**해야 중복이 제대로 걸러진다. → 강의 노트 [12-2 HashSet 사용자 정의 객체](../../1-lecture/12-2-collections-iterator-set.md)
 
 ### 4. HashSet / LinkedHashSet / TreeSet 비교
 
@@ -1277,7 +1277,7 @@ list.set(2, temp);
 
 (`list.sort(Comparator.naturalOrder());`, `list.sort(Comparator.reverseOrder());`도 정답이다.)
 
-**문제의 핵심:** `Collections.sort(list)`는 **요소끼리 크기를 비교할 수 있어야** 동작한다. `String`이나 `Integer`는 이미 비교 방법이 정해져 있지만, 직접 만든 `Fruit`는 무엇을 기준으로 비교할지 정해져 있지 않다. 그래서 **`Comparable` 인터페이스를 구현해서 "price로 비교한다"고 알려 줘야 한다.** `Comparable`을 구현하지 않으면 `Collections.sort(list)`는 컴파일 오류가 난다. 강의의 `TreeSet<Cat>`, `PriorityQueue<Cat>`도 같은 이유로 `Cat`이 `Comparable`을 구현한다. → 강의 노트 [12-2 TreeSet](../../1-lecture/12-2_컬렉션_Iterator_Set.md) · [12-4 PriorityQueue](../../1-lecture/12-4_Queue_PriorityQueue_LinkedList.md)
+**문제의 핵심:** `Collections.sort(list)`는 **요소끼리 크기를 비교할 수 있어야** 동작한다. `String`이나 `Integer`는 이미 비교 방법이 정해져 있지만, 직접 만든 `Fruit`는 무엇을 기준으로 비교할지 정해져 있지 않다. 그래서 **`Comparable` 인터페이스를 구현해서 "price로 비교한다"고 알려 줘야 한다.** `Comparable`을 구현하지 않으면 `Collections.sort(list)`는 컴파일 오류가 난다. 강의의 `TreeSet<Cat>`, `PriorityQueue<Cat>`도 같은 이유로 `Cat`이 `Comparable`을 구현한다. → 강의 노트 [12-2 TreeSet](../../1-lecture/12-2-collections-iterator-set.md) · [12-4 PriorityQueue](../../1-lecture/12-4-queue-priorityqueue-linkedlist.md)
 
 **`compareTo()` 규칙:** `a.compareTo(b)`의 반환값은 다음 뜻을 가진다.
 
