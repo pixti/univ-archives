@@ -224,3 +224,5 @@ UDP/TCP 체크섬은 IP 체크섬과 계산 범위가 다르다. 다음 세 부�
 | **체크섬** | `01101001 00010100` | |
 
 > 💡 **참고:** 네트워크 계층에는 재전송이 없다. 오류를 검출하면 버릴 뿐이다. 재전송은 전송 계층(TCP)과 링크 계층에서 한다.
+
+> 💡 **융합프로젝트 실습:** UDP 소켓(`DatagramSocket` · `DatagramPacket`)과 데이터 경계 → [9-2 UDP](../../convergence-project/week09-tcp-server-udp/9-2-udp.md) · [10-1 데이터 경계](../../convergence-project/week10-socket-options/10-1-data-boundary.md)
