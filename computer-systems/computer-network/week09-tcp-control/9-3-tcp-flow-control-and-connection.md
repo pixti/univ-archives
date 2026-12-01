@@ -359,3 +359,5 @@ netstat -a -n -p udp   UDP만 표시
 | TCP | 202.31.202.165:3323 | 202.31.202.156:22 | ESTABLISHED |
 | TCP | 202.31.202.165:3327 | 202.31.128.173:2186 | TIME_WAIT |
 | UDP | 0.0.0.0:500 | \*:\* | |
+
+> 💡 **융합프로젝트 실습:** 3-way handshake는 `connect()` · `accept()`, 연결 종료는 `close()` · Half-Close(`shutdownOutput()`)로 구현한다 → [7-2 Socket 생성과 연결](../../convergence-project/week07-tcp-client/7-2-socket-creation-and-connection.md) · [9-1 TCP 서버](../../convergence-project/week09-tcp-server-udp/9-1-tcp-server.md) · [10-2 TCP 소켓 종료](../../convergence-project/week10-socket-options/10-2-socket-close-and-half-close.md) · [10-4 소켓 옵션](../../convergence-project/week10-socket-options/10-4-socket-options.md)
