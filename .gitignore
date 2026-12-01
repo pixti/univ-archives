@@ -7,3 +7,7 @@ out/
 *.ppt
 *.hwp
 *.pdf
+
+# IDE 설정 (IntelliJ 모듈 · 프로젝트 설정은 각자 컴퓨터에만 둔다)
+.idea/
+*.iml

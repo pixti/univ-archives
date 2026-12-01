@@ -18,7 +18,7 @@
 
 | 단계 | 공부 방법 | 바로가기 |
 |---|---|---|
-| 1️⃣ 강의 | 강의 노트로 개념을 익히고, 예제 코드를 직접 실행해 결과를 확인한다. | 노트 [2-1](1-lecture/2-1_프로그램구성_콘솔입출력_import.md) · [2-2](1-lecture/2-2_변수와자료형.md) · [2-3](1-lecture/2-3_리터럴_기호상수_대입문.md) · [2-4](1-lecture/2-4_대입문실습_형변환_사용자정의자료형.md) · [2-5](1-lecture/2-5_수식_산술연산자.md) · [2-6](1-lecture/2-6_비트연산자_관계연산자.md) · [2-7](1-lecture/2-7_논리_축약대입_조건연산자.md) · [예제 코드](1-lecture/code/README.md) |
+| 1️⃣ 강의 | 강의 노트로 개념을 익히고, 예제 코드를 직접 실행해 결과를 확인한다. | 노트 [2-1](1-lecture/2-1-program-structure-console-io-import.md) · [2-2](1-lecture/2-2-variables-and-data-types.md) · [2-3](1-lecture/2-3-literals-symbolic-constants-assignment.md) · [2-4](1-lecture/2-4-assignment-practice-type-casting-user-defined-types.md) · [2-5](1-lecture/2-5-expressions-arithmetic-operators.md) · [2-6](1-lecture/2-6-bitwise-relational-operators.md) · [2-7](1-lecture/2-7-logical-compound-assignment-conditional-operators.md) · [예제 코드](1-lecture/code/README.md) |
 | 2️⃣ 퀴즈 | 문제만 보고 답을 먼저 떠올린 뒤, 정답과 해설로 확인한다. | [퀴즈](2-quiz/README.md) |
 | 3️⃣ 실습 | 문제를 직접 풀어 본 뒤, 풀이 코드 · 실행 결과 · 해설과 비교한다. | [expressions](3-practice/expressions/README.md) · [variables](3-practice/variables/README.md) |
 | 4️⃣ 과제 | 실습에서 익힌 내용을 응용한다. ⚠ 표시한 자주 틀리는 부분을 다시 확인한다. | [expressions](4-assignment/expressions/README.md) · [variables](4-assignment/variables/README.md) |
@@ -27,13 +27,13 @@
 
 | 차시 | 노트 | 주요 내용 |
 |---|---|---|
-| 2-1 | [프로그램 구성 · 콘솔 입출력 · import](1-lecture/2-1_프로그램구성_콘솔입출력_import.md) | main 메소드, `System.out`/`System.in`, Scanner, import, Python import와의 차이 |
-| 2-2 | [변수와 자료형](1-lecture/2-2_변수와자료형.md) | 변수 선언, 기본 자료형 8가지, 참조 자료형, 식별자 규칙, 예약어 |
-| 2-3 | [리터럴 · 기호 상수 · 대입문](1-lecture/2-3_리터럴_기호상수_대입문.md) | 정수/실수/문자 리터럴, 이스케이프 시퀀스, `final`, 대입 연산자 |
-| 2-4 | [대입문 실습 · 형변환 · 사용자 정의 자료형](1-lecture/2-4_대입문실습_형변환_사용자정의자료형.md) | SayHello 실습, 자동/강제 형변환, 클래스와 `new` |
-| 2-5 | [수식 · 산술 연산자](1-lecture/2-5_수식_산술연산자.md) | 연산자 우선순위와 결합 법칙, 정수 나눗셈 주의, 오버플로우 |
-| 2-6 | [비트 · 관계 연산자](1-lecture/2-6_비트연산자_관계연산자.md) | `& \| ^ ~`, 시프트 `>> >>> <<`, 관계 연산자 |
-| 2-7 | [논리 · 축약 대입 · 조건 연산자](1-lecture/2-7_논리_축약대입_조건연산자.md) | `&& \|\| ^ !`, `+=` 등, 증감 연산자, `?:` |
+| 2-1 | [프로그램 구성 · 콘솔 입출력 · import](1-lecture/2-1-program-structure-console-io-import.md) | main 메소드, `System.out`/`System.in`, Scanner, import, Python import와의 차이 |
+| 2-2 | [변수와 자료형](1-lecture/2-2-variables-and-data-types.md) | 변수 선언, 기본 자료형 8가지, 참조 자료형, 식별자 규칙, 예약어 |
+| 2-3 | [리터럴 · 기호 상수 · 대입문](1-lecture/2-3-literals-symbolic-constants-assignment.md) | 정수/실수/문자 리터럴, 이스케이프 시퀀스, `final`, 대입 연산자 |
+| 2-4 | [대입문 실습 · 형변환 · 사용자 정의 자료형](1-lecture/2-4-assignment-practice-type-casting-user-defined-types.md) | SayHello 실습, 자동/강제 형변환, 클래스와 `new` |
+| 2-5 | [수식 · 산술 연산자](1-lecture/2-5-expressions-arithmetic-operators.md) | 연산자 우선순위와 결합 법칙, 정수 나눗셈 주의, 오버플로우 |
+| 2-6 | [비트 · 관계 연산자](1-lecture/2-6-bitwise-relational-operators.md) | `& \| ^ ~`, 시프트 `>> >>> <<`, 관계 연산자 |
+| 2-7 | [논리 · 축약 대입 · 조건 연산자](1-lecture/2-7-logical-compound-assignment-conditional-operators.md) | `&& \|\| ^ !`, `+=` 등, 증감 연산자, `?:` |
 
 ### 강의 예제 코드 ([`1-lecture/code/`](1-lecture/code/README.md))
 

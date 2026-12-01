@@ -21,7 +21,7 @@
 
 | 단계 | 공부 방법 | 바로가기 |
 |---|---|---|
-| 1️⃣ 강의 | 강의 노트로 개념을 익히고, 예제 코드를 직접 실행해 결과를 확인한다. | 노트 [11-1](1-lecture/11-1_기본예외처리_예외처리순서.md) · [11-2](1-lecture/11-2_checked_unchecked_사용자정의예외.md) · [예제 코드](1-lecture/code/README.md) |
+| 1️⃣ 강의 | 강의 노트로 개념을 익히고, 예제 코드를 직접 실행해 결과를 확인한다. | 노트 [11-1](1-lecture/11-1-exception-handling-basics-order.md) · [11-2](1-lecture/11-2-checked-unchecked-custom-exceptions.md) · [예제 코드](1-lecture/code/README.md) |
 | 2️⃣ 퀴즈 | 문제만 보고 답을 먼저 떠올린 뒤, 정답과 해설로 확인한다. | [퀴즈](2-quiz/README.md) |
 | 3️⃣ 실습 | 문제를 직접 풀어 본 뒤, 풀이 코드 · 실행 결과 · 해설과 비교한다. | [exceptions](3-practice/exceptions/README.md) · [inheritance3](3-practice/inheritance3/README.md) |
 | 4️⃣ 과제 | 실습에서 익힌 내용을 응용한다. ⚠ 표시한 자주 틀리는 부분을 다시 확인한다. | [exceptions](4-assignment/exceptions/README.md) · [inheritance3](4-assignment/inheritance3/README.md) |
@@ -30,8 +30,8 @@
 
 | 차시 | 노트 | 주요 내용 |
 |---|---|---|
-| 11-1 | [기본 예외 처리 · 예외 처리 순서](1-lecture/11-1_기본예외처리_예외처리순서.md) | `try-catch`(⚠ `try` 안에서 선언한 변수), `finally`의 세 가지 경우(⚠ `int num = 3.14`), 다중 `catch`와 순서(⚠ `Exception`은 맨 아래), rethrow, 중첩 `try-catch`, `Throwable` · `Error` · `Exception` · `RuntimeException` 계층 |
-| 11-2 | [checked · unchecked · 사용자 정의 예외](1-lecture/11-2_checked_unchecked_사용자정의예외.md) | checked 예외(파일 입출력), unchecked 예외 4가지(⚠ `String str;`는 NPE가 아니라 컴파일 오류), checked vs unchecked 표, 사용자 정의 예외(`toString` 재정의, `super(message)`, ⚠ `string`), 예외 출력 방법 3가지, `throw` vs `throws` |
+| 11-1 | [기본 예외 처리 · 예외 처리 순서](1-lecture/11-1-exception-handling-basics-order.md) | `try-catch`(⚠ `try` 안에서 선언한 변수), `finally`의 세 가지 경우(⚠ `int num = 3.14`), 다중 `catch`와 순서(⚠ `Exception`은 맨 아래), rethrow, 중첩 `try-catch`, `Throwable` · `Error` · `Exception` · `RuntimeException` 계층 |
+| 11-2 | [checked · unchecked · 사용자 정의 예외](1-lecture/11-2-checked-unchecked-custom-exceptions.md) | checked 예외(파일 입출력), unchecked 예외 4가지(⚠ `String str;`는 NPE가 아니라 컴파일 오류), checked vs unchecked 표, 사용자 정의 예외(`toString` 재정의, `super(message)`, ⚠ `string`), 예외 출력 방법 3가지, `throw` vs `throws` |
 
 ### 강의 예제 코드 ([`1-lecture/code/`](1-lecture/code/README.md))
 
