@@ -321,7 +321,7 @@ flowchart LR
 
 | 예제 | 경우 | 공유하는 Counter | 실제 결과 |
 |---|---|---|---|
-| `ThreadSyncScope` (Thread 상속) | (1) Counter 1개를 두 쓰레드에 넘김 | 1개 | 두 쓰레드가 번갈아 더해 **90**에서 끝 |
+| `ThreadSyncScope` (Thread 상속) | (1) Counter 1개를 두 쓰레드에 넘김 | 1개 | 두 쓰레드가 이어서 더해 **90**에서 끝 |
 | | (2) Counter 2개를 하나씩 넘김 | 없음 | 각 쓰레드가 **45**에서 끝 |
 | `ThreadSyncScopeRun` (Runnable) | (1) Runnable 1개로 Thread 2개 | 1개 | 90 |
 | | (2) Runnable 2개, 같은 Counter를 넘김 | 1개 | 90 |
@@ -330,6 +330,12 @@ flowchart LR
 | | (2) Runnable 2개 | 없음 (Runnable마다 `new Counter()`) | 각자 45 |
 
 - ★ Runnable 방식에서 **Runnable 객체 1개로 Thread를 여러 개 만들면, 그 Runnable의 필드도 공유**된다. ThreadSyncScopeRunModi처럼 Counter를 Runnable 안에서 `new`하면, Runnable 객체를 몇 개 만드느냐가 곧 Counter 객체 개수가 된다. ThreadNonSync/ThreadSync의 `Withdraw`(안에 `Account`를 `new`)도 Runnable 1개를 두 쓰레드에 넘겼기 때문에 계좌를 공유한 것이다.
+- 슬라이드의 ThreadSyncScope 실행 결과(쓰레드 ID 13, 14)는 다음과 같다.
+
+| 쓰레드 2개가 객체 1개 공유 → 동기화 제공 | 쓰레드 2개가 객체 1개씩 사용 → 독립적으로 동작 |
+|---|---|
+| `13 : 0`, `13 : 1`, `13 : 3`, … `13 : 45`까지 쓰레드 13이 먼저 10번 더하고, 이어서 `14 : 45`, `14 : 46`, `14 : 48`, … `14 : 90`까지 쓰레드 14가 같은 count에 더한다. | `14 : 0`, `13 : 0`, `14 : 1`, `13 : 1`, `14 : 3`, `13 : 3`, … `14 : 45`, `13 : 45`처럼 두 쓰레드가 각자의 count를 0 → 45로 늘린다. |
+
 - 쓰레드 사이의 출력 순서(어느 쓰레드가 먼저, 몇 번씩 이어서)는 실행할 때마다 달라진다. 하지만 공유하는 경우 count는 항상 **겹침 없이** 0 → 90으로 늘어난다. 실제 출력 → [code/README](code/README.md#threadsyncscope-동기화-범위-thread-상속)
 
 ### 크리티컬 섹션 찾기

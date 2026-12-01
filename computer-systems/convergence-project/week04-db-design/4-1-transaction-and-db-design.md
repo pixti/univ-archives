@@ -183,6 +183,23 @@ public class BoardService {
 
 ### 3단계: write 메소드 (MemberDAO가 있다고 가정한 완성형)
 
+슬라이드 4("현재 코드 구조에서 트랜잭션을 관리하려면?")와 슬라이드 10이 보여 주는 완성형이다. Service는 `DataSource`와 두 DAO를 모두 필드로 갖는다.
+
+```java
+public class BoardService {
+    private final DataSource dataSource;
+    private final BoardDAO boardDAO;
+    private final MemberDAO memberDAO;
+
+    public BoardService(DataSource dataSource, BoardDAO boardDAO, MemberDAO memberDAO) {
+        this.dataSource = dataSource;
+        this.boardDAO = boardDAO;
+        this.memberDAO = memberDAO;
+    }
+    // write()는 아래와 같다.
+}
+```
+
 ```java
 public void write(BoardDTO board) {
     try (Connection conn = dataSource.getConnection()) {
@@ -214,6 +231,9 @@ public static void main(String[] args) {
     BoardDAO boardDAO = new BoardDAO(dataSource);
     BoardService boardService = new BoardService(boardDAO, dataSource);   // dataSource 추가
 
+    //List<BoardDTO> all = boardService.findAll();   // 조회 테스트는 주석 처리
+    //boardView.printAll(all);
+
     BoardDTO board = new BoardDTO();
     board.setTitle("트랜잭션 테스트");
     board.setWriter("kim");
@@ -223,7 +243,8 @@ public static void main(String[] args) {
 }
 ```
 
-- ⚠ **주의:** 슬라이드 12\~13("Main 수정")의 부제가 "BoardService에 write 메소드 추가"로 되어 있는데, 앞 슬라이드에서 복사된 오타이다(수업 중에도 오타라고 했다).
+- 변경 전 Main은 `new BoardService(boardDAO)`였다(슬라이드 12). 슬라이드 13("Insert 테스트")은 위처럼 조회 테스트를 주석 처리하고 `write()`를 호출해 "게시글 등록 완료"가 출력되는지 본다.
+- ⚠ **주의:** 슬라이드 12("Main 수정")의 부제가 "BoardService에 write 메소드 추가"로 되어 있는데, 앞 슬라이드에서 복사된 오타이다(수업 중에도 오타라고 했다). 슬라이드 13의 부제는 "Insert 테스트"이다.
 - ⚠ **주의:** 슬라이드 3의 SQL은 `content` 컬럼, 슬라이드 6부터는 `contents` 컬럼을 쓴다. 실습 테이블의 컬럼 이름은 `contents`이다. 5주차 MyBatis 예제에서도 이 차이 때문에 매핑 오류가 난다([5-1](../week05-mybatis/5-1-mybatis.md#4-resulttype과-resultmap)).
 
 ### 왜 RuntimeException으로 바꿔 던지는가
@@ -324,8 +345,8 @@ flowchart LR
 
 ```mermaid
 erDiagram
-    PRODUCT ||--|{ PRODUCT_ORDER : "식별(실선)"
-    ORDERS ||--|{ PRODUCT_ORDER : "식별(실선)"
+    PRODUCT ||--o{ PRODUCT_ORDER : "식별(실선)"
+    ORDERS ||--o{ PRODUCT_ORDER : "식별(실선)"
     PRODUCT {
         bigint product_no PK "상품 번호"
         varchar product_name "상품 이름"
@@ -354,8 +375,8 @@ erDiagram
 
 ```mermaid
 erDiagram
-    PRODUCT ||--o{ ORDER_PRODUCT : "비식별(점선)"
-    ORDERS ||--o{ ORDER_PRODUCT : "비식별(점선)"
+    PRODUCT ||..o{ ORDER_PRODUCT : "비식별(점선)"
+    ORDERS ||..o{ ORDER_PRODUCT : "비식별(점선)"
     ORDER_PRODUCT {
         bigint order_product_no PK "주문_상품 번호 (인조키)"
         bigint order_no FK "주문 번호"
@@ -377,7 +398,31 @@ erDiagram
 - 📝 관계는 FK로 맺어진다.
 - 중간 테이블을 굳이 해석할 필요는 없다. 예: "하나의 상품은 주문_상품 테이블에 여러 번 포함될 수 있다."
 
-같은 데이터라도 **요구사항이 관계를 결정**한다.
+슬라이드 18의 다대다 그림은 5.4의 식별 관계 예(주문_상품의 PK가 주문 번호 + 상품 번호)에 다중성을 붙인 것이다. 상품 1 : 주문_상품 \*, 주문_상품 \* : 주문 1로, 중간 테이블이 양쪽의 "다" 쪽이 된다.
+
+```text
+상품 (1) ──────── (*) 주문_상품 (*) ──────── (1) 주문
+
+상품: 상품 번호(PK), 상품 이름, 상품 가격
+주문_상품: 주문 번호(PK, FK), 상품 번호(PK, FK)
+주문: 주문 번호(PK), 회원 ID, 총 주문 금액
+```
+
+같은 데이터라도 **요구사항이 관계를 결정**한다. 슬라이드 21은 "테이블은 데이터 자체를 저장하는 것이고, 관계는 시스템 요구사항에 의해 결정된다"며 선수와 팀을 화살표로 이은 그림으로 두 경우를 비교한다.
+
+```text
+예1) 선수는 하나의 팀에만 소속될 수 있다
+  팀A ──▶ 선수A                 선수A ──▶ 팀A
+  팀A ──▶ 선수B                 선수A ──✗──▶ 팀C   (두 팀 소속 불가)
+  → 한 팀에 여러 선수(가능)        → 한 선수가 여러 팀(불가)
+  ⇒ 팀 : 선수 = 1 : N
+
+예2) 선수는 하나 이상의 팀에 소속될 수 있다
+  팀A ──▶ 선수A                 선수A ──▶ 팀A
+  팀A ──▶ 선수B                 선수A ──▶ 팀C      (두 팀 소속 가능)
+  → 한 팀에 여러 선수(가능)        → 한 선수가 여러 팀(가능)
+  ⇒ 팀 : 선수 = N : M
+```
 
 | 요구사항 | 관계 | 설계 |
 |---|---|---|
@@ -386,7 +431,7 @@ erDiagram
 
 ```mermaid
 erDiagram
-    TEAM ||--o{ PLAYER : "예1) 1:N"
+    TEAM ||..o{ PLAYER : "예1) 1:N"
     TEAM {
         bigint team_id PK
     }
@@ -398,8 +443,8 @@ erDiagram
 
 ```mermaid
 erDiagram
-    PLAYER2 ||--o{ PLAYER_TEAM : "예2) 소속"
-    TEAM2 ||--o{ PLAYER_TEAM : "예2) 소속"
+    PLAYER2 ||..o{ PLAYER_TEAM : "예2) 소속"
+    TEAM2 ||..o{ PLAYER_TEAM : "예2) 소속"
     PLAYER_TEAM {
         bigint player_team_id PK
         bigint player_id FK

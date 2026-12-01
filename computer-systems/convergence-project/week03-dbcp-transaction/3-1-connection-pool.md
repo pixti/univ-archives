@@ -117,8 +117,28 @@ sequenceDiagram
 ### 빌드 도구가 없다면 (톰캣 서버 방식)
 
 1. 바이너리 파일을 내려받는다: Commons Collections, **Commons DBCP**, **Commons Pool**(DBCP가 풀 기능을 Pool 라이브러리에 맡긴다).
+   - `http://commons.apache.org/collections/`, `http://commons.apache.org/dbcp/`, `http://commons.apache.org/pool/`
 2. 압축을 풀고 jar 파일을 Apache Tomcat 설치 경로의 `lib` 폴더에 복사한다. 이 방식에서 커넥션 풀은 이클립스 안이 아니라 **서버(톰캣)가 관리**한다.
 3. Servers 폴더의 `context.xml` 끝에 `<Resource>`를 추가한다. 사용자 이름, 비밀번호, URL 등을 자기 환경에 맞게 고치고, 리소스 이름(`jdbc/MySQL`)을 기억해 둔다.
+
+슬라이드 그림의 폴더 모습은 다음과 같다.
+
+```text
+apache-tomcat-9.0.19\lib\                  (톰캣 설치 경로의 lib 폴더)
+├── annotations-api.jar, catalina.jar ...  (톰캣 기본 jar)
+├── commons-collections4-4.3.jar           ← 복사한 jar
+├── commons-dbcp2-2.6.0.jar                ← 복사한 jar
+└── commons-pool2-2.6.2.jar                ← 복사한 jar
+
+Servers\                                   (이클립스의 Servers 프로젝트)
+└── Tomcat v9.0 Server at localhost-config\
+    ├── catalina.policy
+    ├── catalina.properties
+    ├── context.xml                        ← 여기 끝에 <Resource> 추가
+    ├── server.xml
+    ├── tomcat-users.xml
+    └── web.xml
+```
 
 ```xml
 <Resource
@@ -141,7 +161,7 @@ sequenceDiagram
 
 ### Gradle을 이용 (수업 방식)
 
-Maven Repository에서 DBCP를 검색해 원하는 버전의 의존성을 `build.gradle`에 넣는다. Commons Pool 등 필요한 라이브러리는 Gradle이 함께 받는다.
+Maven Repository에서 DBCP를 검색해 원하는 버전의 의존성을 `build.gradle`에 넣는다. 검색 결과의 **Apache Commons DBCP**(`org.apache.commons » commons-dbcp2`, "Apache Commons DBCP software implements Database Connection Pooling")를 고른다. Commons Pool 등 필요한 라이브러리는 Gradle이 함께 받는다.
 
 ```groovy
 implementation("org.apache.commons:commons-dbcp2:2.13.0")
@@ -159,6 +179,16 @@ implementation("org.apache.commons:commons-dbcp2:2.13.0")
 
 `src/main/resources` 아래에 `config` 폴더를 만들고 설정 파일 `db.properties`를 만든다. `src/main/resources` 아래 파일은 빌드할 때 **클래스패스**에 포함되기 때문이다. 파일 이름은 `application.properties`, `database.properties`처럼 다른 이름으로 정해도 된다.
 
+```text
+src
+└── main
+    ├── generated
+    ├── java
+    └── resources
+        └── config
+            └── db.properties
+```
+
 ```properties
 DRIVER_CLASS=com.mysql.cj.jdbc.Driver
 DB_USER=root
@@ -174,13 +204,34 @@ DB_PWD=your_password
 >
 > 💡 YAML(`.yml`)은 속성을 계층적으로 표현할 때 읽기 쉬워서 최근에 많이 쓴다(예: 스프링 부트의 `application.yml`). 단, 읽으려면 SnakeYAML 같은 별도 라이브러리가 필요하다.
 
-> ⚠ **주의:** `db.properties`에는 비밀번호가 들어 있으므로 `.gitignore`에 넣어 저장소에 올리지 않는다. 값을 비운 `db.properties.example`만 올리고, 각자 복사해서 쓴다(→ [2주차 예제의 설정 파일](../week02-jdbc-mvc/code/README.md#설정-파일-dbproperties와-buildgradle)).
+> ⚠ **주의:** `db.properties`에는 비밀번호가 들어 있으므로 GitHub 등에 공유하지 않는다. 값을 비운 `db.properties.example`만 공유하고, 각자 복사해서 쓴다(→ [2주차 예제의 설정 파일](../week02-jdbc-mvc/code/README.md#설정-파일-dbproperties와-buildgradle)).
 
 ---
 
 ## 6. PooledDataSource: 커넥션 풀을 하나만 만들어 제공
 
 `persistence` 패키지 바로 아래에 `PooledDataSource` 클래스를 만든다. 커넥션 풀을 싱글톤처럼 하나만 만들어 제공하고 관리한다.
+
+```text
+java
+└── persistence
+    ├── dao
+    │   └── BoardDAO
+    ├── dto
+    │   └── BoardDTO
+    └── PooledDataSource      ← dao · dto와 같은 높이
+```
+
+슬라이드 코드의 import는 다음과 같다.
+
+```java
+import org.apache.commons.dbcp2.BasicDataSource;
+import javax.sql.DataSource;
+import java.io.FileInputStream;
+import java.io.IOException;
+import java.io.InputStream;
+import java.util.Properties;
+```
 
 ```java
 public class PooledDataSource {
@@ -323,15 +374,28 @@ plugins {
     id 'com.gradleup.shadow' version '8.3.6'
 }
 
+group = 'org.example'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
 application {
     mainClass = 'org.example.Main'
 }
 
 dependencies {
+    testImplementation platform('org.junit:junit-bom:5.10.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
     implementation("com.mysql:mysql-connector-j:8.4.0")
     compileOnly 'org.projectlombok:lombok:1.18.36'
     annotationProcessor 'org.projectlombok:lombok:1.18.36'
     implementation("org.apache.commons:commons-dbcp2:2.13.0")
+}
+
+test {
+    useJUnitPlatform()
 }
 
 jar {
@@ -344,6 +408,20 @@ jar {
 ```bash
 .\gradlew.bat clean shadowJar                        # Fat JAR 만들기 → build/libs/...-all.jar
 java -jar .\JDBMProgramming-1.0-SNAPSHOT-all.jar     # build/libs 폴더에서 실행
+```
+
+- `id 'application'`과 `mainClass`는 실행할 메인 클래스를 정하고, `jar { manifest { ... } }`는 매니페스트에 `Main-Class`를 적는다. `shadowJar` 작업은 shadow 플러그인이 추가한다.
+- 만들어진 jar는 다음 위치에 생긴다(슬라이드 그림).
+
+```text
+JDBMProgramming
+├── .gradle
+├── .idea
+└── build
+    ├── classes
+    ├── generated
+    └── libs
+        └── JDBMProgramming-1.0-SNAPSHOT-all.jar
 ```
 
 - jar 이름은 `프로젝트이름-버전-all.jar`이다. 저장소의 예제는 프로젝트 이름을 `jdbc-board`로 바꾸었으므로 `jdbc-board-1.0-SNAPSHOT-all.jar`이다(→ [2주차 예제 실행 방법](../week02-jdbc-mvc/code/README.md#-실행-방법)).

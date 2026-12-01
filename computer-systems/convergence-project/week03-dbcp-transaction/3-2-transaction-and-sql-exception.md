@@ -35,6 +35,24 @@ flowchart LR
 | **I**solation (격리성, 고립성) | 트랜잭션 간 간섭 없음 | 여러 트랜잭션을 동시에 실행한 결과가, 그 트랜잭션들을 **순서대로 하나씩** 실행한 결과와 같아야 한다. |
 | **D**urability (지속성) | 커밋은 영구적 | 한번 커밋된 트랜잭션은 시스템 장애(정전, 충돌)가 나도 커밋된 상태로 남는다. |
 
+슬라이드의 그림을 옮기면 다음과 같다.
+
+```text
+일관성:  correct status ──[ Transaction ]──▶ correct status
+         (트랜잭션 전후 모두 올바른 상태)
+
+격리성:  순차 실행  [ TS1 ][   TS2   ][   TS3   ]          ──▶ DB state
+                                                                 =
+         동시 실행  [  TS1  ]
+                        [  TS2  ]
+                            [  TS3  ]                ──▶ DB state
+         (겹쳐 실행해도 순서대로 하나씩 실행한 것과 같은 DB 상태가 되어야 한다)
+
+지속성:  Transaction [ 1 | 2 | 3 ] ─ commit ─ outage(정전 · 충돌)
+         commit 직후에도 변경 내용(changes)은 디스크 버퍼에서 디스크에 쓰이기를
+         기다리는 중일 수 있다.
+```
+
 📝 수업 중:
 - 일관성: 그 도메인이 가질 수 있는 값을 트랜잭션이 끝난 뒤에도 가지고 있는가이다.
 - 격리성: 동시에 수행해도 (순서대로 수행한 것과) 동일하게 보장되어야 한다.
@@ -394,7 +412,7 @@ DataTruncation super = java.sql.SQLWarning
 | `getNextWarning()` | `SQLWarning` | 다음 경고 |
 
 - `SQLWarning`은 예외로 던져지지 않는다. 실행은 계속되고, `conn.getWarnings()`, `stmt.getWarnings()`, `rs.getWarnings()`로 꺼내 본다.
-- `DataTruncation`: 데이터가 잘렸을 때(예: 열 크기보다 긴 문자열), `BatchUpdateException`: 여러 SQL을 묶어 실행(`executeBatch`)하다 실패했을 때의 예외이다. 슬라이드의 `getUpdateCount()`는 정확히는 `getUpdateCounts()`(배열 반환)이다.
+- `DataTruncation`: 데이터가 잘렸을 때(예: 열 크기보다 긴 문자열), `BatchUpdateException`: 여러 SQL을 묶어 실행(`executeBatch`)하다 실패했을 때의 예외이다. 슬라이드 계층도의 `getUpdateCount()`는 정확히는 `getUpdateCounts()`(배열 반환)이고, `getMessages()`는 `getMessage()`이다.
 
 예외 정보를 모두 출력하는 예시는 다음과 같다.
 
@@ -475,6 +493,17 @@ try {
 | 대표 예외 | `IOException`, `FileNotFoundException`(없는 파일 이름), `ClassNotFoundException`(클래스 이름 오타), **`SQLException`** | `NullPointerException`(null 참조), `ArrayIndexOutOfBoundsException`(배열 범위 초과), `IllegalArgumentException`, `IndexOutOfBoundsException` |
 
 - 언체크 예외(`RuntimeException`)는 대부분 개발자의 실수로 생기는 것들이다.
+
+슬라이드는 API 문서의 상속 계층으로 checked와 unchecked를 구분해 보인다. 중간에 `RuntimeException`이 있으면 unchecked이다.
+
+```text
+[unchecked]                       [checked]                    [checked]
+java.lang.Object                  java.lang.Object             java.lang.Object
+ └ java.lang.Throwable             └ java.lang.Throwable        └ java.lang.Throwable
+    └ java.lang.Exception             └ java.lang.Exception        └ java.lang.Exception
+       └ java.lang.RuntimeException      └ java.io.IOException        └ java.sql.SQLException
+          └ java.lang.ArithmeticException
+```
 
 📝 수업 중: 체크 예외는 반드시 에러 처리를 해야 한다(`IOException` 등). 언체크 예외는 0으로 나누려고 할 때 등이다. SQL 예외는 딱히 처리할 방법이 없기 때문에 상위 계층에 강제할 이유가 없어서, 간단하게 끝내기 위해 언체크 예외로 바꾼다.
 

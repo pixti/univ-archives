@@ -18,8 +18,8 @@
 
 | 차시 | 노트 | 주요 내용 |
 |---|---|---|
-| 9-1 | [TCP 서버](9-1-tcp-server.md) | 서버 작성 5단계, `listen()`은 통신용 → 연결용 전환(자바에는 없음, `bind()`가 함), `ServerSocket` 생성자 · 메소드(⚠ `getLocalSocketAddress()` 반환형), Multihomed Host와 `0.0.0.0`, 대기 소켓 vs 통신 소켓, `accept()`가 리턴하는 시점, SYN 큐 · accept 큐 · 예매 대기열, 통신 소켓 구조체(지역 포트 = 대기 소켓 포트), 에코 서버, 반복 vs 동시 서버, 채팅 · 계산기(⚠ 0으로 나누면 서버 종료) |
-| 9-2 | [UDP](9-2-udp.md) | `sendto()` · `recvfrom()` = Data + IP + Port, 원격 정보는 보낼 때만 임시 저장, `DatagramPacket` 송신용 · 수신용 생성자와 메소드, 최대 크기(65,507 · 8K · 512바이트), ⚠ 문자 수 vs 바이트 수, `DatagramSocket`, 서버(포트 지정) vs 클라이언트, 1:N 통신, 에코 예제, Connected UDP(⚠ 슬라이드 변수 이름), TCP vs UDP 비교 |
+| 9-1 | [TCP 서버](9-1-tcp-server.md) | 서버 작성 5단계, java.net 주요 클래스, `listen()`은 통신용 → 연결용 전환(자바에는 없음, `bind()`가 함), `ServerSocket` 생성자 · 메소드(⚠ `getLocalSocketAddress()` 반환형), 대기 소켓 구조체(`0.0.0.0`, 원격 정보 없음), Multihomed Host와 `0.0.0.0`(예 #3은 지정 인터페이스만), 대기 소켓 vs 통신 소켓(연결 단계 (a) \~ (d)), 입 · 출력 스트림 연결, `accept()`가 리턴하는 시점, SYN 큐 · accept 큐 · 예매 대기열, 통신 소켓 구조체(지역 포트 = 대기 소켓 포트), 에코 서버, 반복 vs 동시 서버, 채팅 · 계산기(⚠ 0으로 나누면 서버 종료) |
+| 9-2 | [UDP](9-2-udp.md) | `sendto()` · `recvfrom()` = Data + IP + Port, 원격 정보는 보낼 때만 임시 저장, `DatagramPacket` 송신용 · 수신용 생성자와 메소드, 최대 크기(65,507 · 8K · 512바이트), ⚠ 문자 수 vs 바이트 수, 자바 UDP 작성 절차, `DatagramSocket`(⚠ `connect()` 뒤 다른 주소의 수신은 예외 없이 버림), 클라이언트 · 서버 소켓 구조체, 서버(포트 지정) vs 클라이언트, 1:N 통신, 에코 예제, Connected UDP(⚠ 슬라이드 변수 이름 · 소켓 구조체의 지역 포트), TCP vs UDP 비교 |
 
 ## 핵심 정리
 
@@ -59,6 +59,7 @@
   - `connect()`로 원격 IP · 포트를 소켓에 저장해 `send()`의 설정 · 삭제 단계(처리 시간의 약 1/3)를 줄인다.
   - 연결 과정이 없으므로 잘못된 주소를 넣어도 오류가 나지 않는다.
   - 끝나면 `disconnect()`한다.
+  - connected 소켓으로 다른 주소에 보내면 예외가 나고, 다른 주소에서 온 데이터그램은 받지 않고 버린다.
 
 ## 예제 코드 ([`code/`](code/README.md))
 
