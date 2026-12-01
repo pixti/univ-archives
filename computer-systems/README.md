@@ -7,4 +7,4 @@
 | 과목 | 학기 | 내용 |
 |---|---|---|
 | [컴퓨터네트워크 (GA1010)](computer-network/README.md) | 2026-2 | 인터넷 개요, 네트워크 모델, 응용 계층(전자 메일, DNS), 전송 계층(UDP, TCP, 혼잡 제어), IP 주소(서브넷팅, VLSM, 수퍼넷팅), NAT·DHCP, IPv6, 라우팅 프로토콜(RIP, OSPF, BGP) |
-| [융합프로젝트 (GA1011)](convergence-project/README.md) | 2026-2 | DB 프로그래밍(MySQL, JDBC, MVC, DBCP, 트랜잭션, MyBatis), 자바 네트워크 프로그래밍(프로토콜 설계, IO 스트림, TCP · UDP 소켓, 데이터 경계 · 직렬화, 소켓 옵션, 멀티쓰레드), 팀 프로젝트 |
+| [융합프로젝트 (GA1011)](convergence-project/README.md) | 2026-2 | DB 프로그래밍(MySQL, JDBC, MVC, DBCP, 트랜잭션, MyBatis), 자바 네트워크 프로그래밍(프로토콜 설계, IO 스트림, TCP · UDP 소켓, 데이터 경계 · 직렬화, 소켓 옵션, 멀티쓰레드) |
