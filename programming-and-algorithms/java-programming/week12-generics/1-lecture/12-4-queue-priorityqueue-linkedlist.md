@@ -184,9 +184,117 @@ Processing Cat:3
 
 - 반환값의 규칙은 같다. **음수면 앞(우선), 0이면 같음, 양수면 뒤**이다. `c1.size - c2.size`는 작은 것이 우선(오름차순), `c2.size - c1.size`는 큰 것이 우선(내림차순)이다.
 - Comparator를 넘기면 Comparable보다 **Comparator가 우선**한다. 그래서 같은 Cat으로 크기 순과 크기 역순을 모두 만들 수 있다.
-- `new Comparator<Cat>() { … }`는 **익명 클래스**이다(10강). Java 8부터는 람다식 `(c1, c2) -> c2.size - c1.size`나 `Comparator.comparingInt(c -> c.size)`로 짧게 쓸 수 있다.
 
-> 💡 **참고:** 강의 코드의 `implements Comparable`은 raw 타입이라 `(Cat) o` 형변환이 필요하다. `implements Comparable<Cat>`으로 쓰면 `compareTo(Cat o)`로 형변환 없이 쓸 수 있다(12-2 참고).
+> 💡 **참고:** 강의 코드의 `implements Comparable`은 raw 타입이라 `(Cat) o` 형변환이 필요하다. `implements Comparable<Cat>`으로 쓰면 `compareTo(Cat o)`로 형변환 없이 쓸 수 있다. `compareTo()`의 반환값 규칙, TreeSet이 호출하는 순서, 자주 틀리는 컴파일 오류는 → [12-2 7절](12-2-collections-iterator-set.md#comparable-인터페이스와-compareto-자세히)
+
+### `Comparator` 인터페이스와 `compare()` 자세히
+
+`Comparator`는 **두 객체를 받아서 순서를 정해 주는 "심판" 객체**의 규칙이다. `Comparable`이 "나는 이렇게 비교된다"고 클래스 **스스로** 정하는 것이라면, `Comparator`는 클래스 **밖에서** 비교 기준을 따로 만들어 넘겨 주는 것이다.
+
+```java
+package java.util;                  // ⚠ java.util → import java.util.Comparator; 필요
+
+public interface Comparator<T> {
+    int compare(T o1, T o2);        // o1과 o2를 비교한 결과를 int로 돌려준다
+}
+```
+
+| 반환값 | 뜻 | 우선순위 / 정렬 |
+|---|---|---|
+| 음수 | o1 < o2 | o1이 **앞** (먼저 나옴) |
+| 0 | o1 = o2 | 같은 것 |
+| 양수 | o1 > o2 | o1이 **뒤** |
+
+`compareTo(o)`와 규칙이 똑같다. **`this` 자리가 `o1`, `o` 자리가 `o2`**로 바뀌었을 뿐이다.
+
+**강의 코드 한 줄씩 보기**
+
+```java
+final Comparator<Cat> idComparator = new Comparator<Cat>() {
+    public int compare(Cat c1, Cat c2) {
+        return c2.size - c1.size;
+    }
+};
+Queue<Cat> catPriorityQueue2 = new PriorityQueue<Cat>(3, idComparator);
+```
+
+| 코드 | 뜻 |
+|---|---|
+| `final Comparator<Cat> idComparator` | `Comparator<Cat>` 타입의 변수이다. `final`은 다른 Comparator를 다시 대입하지 못하게 막을 뿐이라 없어도 동작한다 |
+| `= new Comparator<Cat>() {` | 인터페이스는 `new`로 객체를 만들 수 없으므로, **이름 없는 클래스를 그 자리에서 정의하면서 객체를 만든다**(익명 클래스, 10강) |
+| `public int compare(Cat c1, Cat c2)` | 매개변수가 **2개**이다. `<Cat>`을 붙였으므로 `Object`가 아니라 `Cat`으로 받고, 형변환이 필요 없다 |
+| `return c2.size - c1.size;` | c1이 크면 음수 → c1이 앞 → **큰 것이 우선**(내림차순) |
+| `};` | 변수에 대입하는 문장의 끝이라 **세미콜론**이 필요하다 |
+| `new PriorityQueue<Cat>(3, idComparator)` | 초기 용량 3, 비교 기준 `idComparator`인 PriorityQueue를 만든다 |
+
+**PriorityQueue가 `compare()`를 부르는 모습** — `compare()` 안에 출력문을 넣어 실행해 보면 다음과 같다(JDK 25, `c2.size - c1.size`).
+
+```text
+add(new Cat(5))     (비교 없음, 첫 원소)
+add(new Cat(3))     compare(3, 5) =  2    → 양수 → 3이 뒤 → 맨 앞은 그대로 5
+add(new Cat(7))     compare(7, 5) = -2    → 음수 → 7이 앞 → 7이 맨 앞으로
+poll()              7
+```
+
+- TreeSet의 `compareTo()`처럼 `compare()`도 우리가 직접 부르지 않고 **PriorityQueue가 `add()`, `poll()`할 때 알아서 호출**한다.
+- 새로 넣는 원소가 `c1`, 비교 대상(부모 노드)이 `c2`로 들어온다.
+
+**Comparator를 정의하는 세 가지 방법** — 모두 같은 "크기 역순" 기준이다.
+
+```java
+// ① 이름 있는 클래스로 정의 : 여러 곳에서 다시 쓸 때
+class CatSizeDesc implements Comparator<Cat> {
+    @Override
+    public int compare(Cat c1, Cat c2) {
+        return c2.size - c1.size;
+    }
+}
+Queue<Cat> q1 = new PriorityQueue<Cat>(3, new CatSizeDesc());   // 객체를 만들어서 넘긴다
+
+// ② 익명 클래스 (강의 코드) : 한 번만 쓸 때
+Queue<Cat> q2 = new PriorityQueue<Cat>(3, new Comparator<Cat>() {
+    public int compare(Cat c1, Cat c2) {
+        return c2.size - c1.size;
+    }
+});
+
+// ③ 람다식 (Java 8 이후) : compare() 하나뿐인 인터페이스라서 가능
+Queue<Cat> q3 = new PriorityQueue<Cat>(3, (c1, c2) -> c2.size - c1.size);
+```
+
+- ①은 `class 이름 implements Comparator<Cat>`으로 **클래스를 정의**하고, 넘길 때는 `new CatSizeDesc()`처럼 **객체를 만들어서** 넘긴다. 클래스 이름(`CatSizeDesc`)만 넘기면 안 된다.
+- ②는 ①의 클래스 정의와 객체 생성을 한 번에 한 것이다. 그래서 ①의 `class CatSizeDesc implements` 부분이 `new`로 바뀌었다.
+- ③은 ②에서 바뀌지 않는 부분(`new Comparator<Cat>()`, `public int compare`)을 지우고 매개변수와 반환값만 남긴 것이다. `Comparator.comparingInt(c -> c.size)`(오름차순)처럼 쓸 수도 있다.
+- 세 방법 모두 실행 결과는 `7 5 3`이다.
+
+**Comparator는 PriorityQueue 말고도 쓴다**
+
+```java
+TreeSet<Cat> set = new TreeSet<Cat>(new CatSizeDesc());   // Cat이 Comparable이 아니어도 된다
+// 1, 3, 2, 3 순서로 add → [3, 2, 1] (두 번째 3은 compare()가 0이라 추가 안 됨)
+
+Collections.sort(list, new CatSizeDesc());               // list가 [2, 9, 4]이면 → [9, 4, 2]
+```
+
+TreeSet, TreeMap(12-5), `Collections.sort()`(실습 collections1 (g))도 생성자나 인자로 Comparator를 받는다. 이때도 `compare()`가 0이면 TreeSet은 같은 원소로 본다.
+
+**오름차순 · 내림차순 한눈에 보기**
+
+| 원하는 순서 | Comparable (`compareTo(Cat o)`) | Comparator (`compare(Cat c1, Cat c2)`) |
+|---|---|---|
+| 오름차순 (작은 것 먼저) | `return this.size - o.size;` | `return c1.size - c2.size;` |
+| 내림차순 (큰 것 먼저) | `return o.size - this.size;` | `return c2.size - c1.size;` |
+| 오버플로 걱정 없는 버전 | `return Integer.compare(this.size, o.size);` | `return Integer.compare(c1.size, c2.size);` |
+
+> ⚠ **주의: 자주 틀리는 `Comparator` 컴파일 오류** — 모두 JDK 25로 컴파일해서 확인했다.
+>
+> | 잘못 쓴 코드 | 컴파일 오류 | 이유 |
+> |---|---|---|
+> | `public int compare(Cat c1)` (매개변수 1개) | `does not override abstract method compare(Cat,Cat) in Comparator` | `compare()`는 매개변수가 **2개**이다. 1개인 것은 `compareTo()` |
+> | `public int compareTo(Cat c1, Cat c2)` | `does not override abstract method compare(Cat,Cat) in Comparator` | Comparator의 메소드 이름은 `compare`이다 |
+> | `int compare(Cat c1, Cat c2)` (`public` 빠짐) | `attempting to assign weaker access privileges; was public` | 인터페이스 메소드를 재정의할 때는 `public`을 붙인다 |
+> | 익명 클래스 끝 `}` 뒤에 `;` 빠짐 | `';' expected` | `Comparator<Cat> x = new Comparator<Cat>() { ... };`는 대입문이다 |
+> | `import java.util.Comparator;` 빠짐 | `cannot find symbol: class Comparator` | `Comparable`은 `java.lang`이라 import가 필요 없지만 `Comparator`는 `java.util`이다 |
 
 > ★ 실습 collections2의 PriorityQueue 문제(이벤트를 시작 시간 순서로 처리)도 같은 방식으로 `Comparator`를 쓴다. → [실습 collections2](../3-practice/collections2/README.md)
 
