@@ -11,3 +11,13 @@ out/
 # IDE 설정 (IntelliJ 모듈 · 프로젝트 설정은 각자 컴퓨터에만 둔다)
 .idea/
 *.iml
+
+# 빌드 산출물 (Gradle)
+build/
+.gradle/
+
+# DB 접속 정보 (값을 비운 db.properties.example만 올린다)
+db.properties
+
+# 강의 자료의 큰 입력 파일 (README에 만드는 방법을 적음)
+computer-systems/convergence-project/week06-socket-overview/code/test.txt
