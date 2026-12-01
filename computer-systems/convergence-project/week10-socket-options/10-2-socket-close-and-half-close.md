@@ -68,6 +68,23 @@ sequenceDiagram
 - `close()`를 호출한 뒤에는 더 이상 데이터를 받을 수 없다(`read()` 호출 불가).
 - 상대방이 보낸 데이터는 TCP 전송 동작으로 **내 수신 버퍼까지는 도착하지만**, `read()`를 호출할 수 없어 **응용 계층은 받지 못한다**.
 
+```mermaid
+sequenceDiagram
+    participant CA as 클라이언트 응용
+    participant CT as 클라이언트 TCP
+    participant ST as 서버 TCP
+    participant SA as 서버 응용
+    CA->>CT: close() (입·출력 스트림 종료)
+    CT->>ST: FIN
+    ST->>CT: ACK
+    SA->>ST: write() · write() (아직 보낼 데이터가 있음)
+    ST->>CT: DATA
+    CT-xCA: ✕ 응용으로 전달 안 됨 (read() 호출 불가)
+    SA->>ST: close() (입·출력 스트림 종료)
+    ST->>CT: FIN
+    CT->>ST: ACK
+```
+
 📝 C가 `close()`하면 C는 송신도 수신도 안 된다. S가 아무리 C에게 데이터를 보내도 C의 TCP까지는 오지만 TCP에서 응용 계층으로 전달되지 않는다.
 
 **해결 방법**: 더 보낼 데이터가 없을 때 **출력 스트림만 종료하고 입력 스트림은 유지**한다 → Half-Close(`shutdownOutput()`).
@@ -176,7 +193,7 @@ try (Socket socket = new Socket("example.com", 8080)) {
 }
 ```
 
-> ⚠ **주의:** 강의 자료의 코드는 `while ((n = in.read(buffer)) != NULL)`로 되어 있다. 자바에는 `NULL`이 없고(소문자 `null`도 `int`와 비교할 수 없다), `InputStream.read(byte[])`는 스트림 끝에서 **`-1`**을 반환하므로 `!= -1`로 써야 컴파일된다. "NULL(EOF)"은 개념상의 표현이다.
+> ⚠ **주의:** 강의 자료의 코드는 `while ((n = in.read(buffer)) != NULL)`로 되어 있다. 자바에는 `NULL`이 없고(소문자 `null`도 `int`와 비교할 수 없다), `InputStream.read(byte[])`는 스트림 끝에서 **`-1`을** 반환하므로 `!= -1`로 써야 컴파일된다. "NULL(EOF)"은 개념상의 표현이다.
 
 💡 **참고:** 예외 메시지 문자열("Connection reset", "Broken pipe")은 운영체제 · JDK 버전에 따라 다를 수 있다. Windows에서는 "Connection reset by peer"나 "An established connection was aborted..." 같은 메시지가 나오기도 한다.
 

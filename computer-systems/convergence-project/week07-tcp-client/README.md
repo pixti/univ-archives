@@ -18,7 +18,7 @@
 
 | 차시 | 노트 | 주요 내용 |
 |---|---|---|
-| 7-1 | [자바 네트워크 패키지와 소켓 프로그래밍 절차](7-1-java-net-and-socket-procedure.md) | `java.io` · `java.net` · `java.rmi`, 이 수업의 6가지 클래스, TCP vs UDP(클라이언트별 소켓, 4가지 구분자), C/C++ 절차(`socket` · `bind` · `listen` · `connect` · `accept`), 자바 절차(⚠ `listen()`은 `ServerSocket`에서), 소켓 구조체 6가지 정보 |
+| 7-1 | [자바 네트워크 패키지와 소켓 프로그래밍 절차](7-1-java-net-and-socket-procedure.md) | `java.io` · `java.net` · `java.rmi`, `java.net` 클래스 · 예외 계층, 이 수업의 6가지 클래스, TCP vs UDP(클라이언트별 소켓, 4가지 구분자), C/C++ 절차(`socket` · `bind` · `listen` · `connect` · `accept`), 자바 절차(⚠ `listen()`은 `ServerSocket`에서), 소켓 구조체 6가지 정보 |
 | 7-2 | [Socket 생성과 연결](7-2-socket-creation-and-connection.md) | 클라이언트 작성 4단계, `InetAddress` · `SocketAddress` · `InetSocketAddress`, `Socket` 생성자(⚠ `UnknownHostException`), 빈 소켓이 필요한 이유(옵션은 `connect()` 전에), 주요 메소드, 연결 예 #1 \~ #3(⚠ 클라이언트 `bind()`) |
 | 7-3 | [스트림 입출력과 에코 클라이언트](7-3-stream-io-and-echo-client.md) | `getInputStream()` · `getOutputStream()`, 바이트 → 문자 → 버퍼 스트림, `"\n"`과 `flush()`, `write()` · `read()` 리턴의 의미와 블로킹, `read()`의 -1(⚠ `readLine()`은 `null`), 에코 클라이언트 |
 

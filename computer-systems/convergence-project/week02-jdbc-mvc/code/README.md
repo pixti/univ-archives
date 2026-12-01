@@ -52,7 +52,7 @@ code/
     │   └── view/BoardView.java
     └── resources/config/
         ├── db.properties.example    ← 복사해서 db.properties를 만든다
-        └── db.properties            (git에 올리지 않음)
+        └── db.properties            (각자 만든다, 비밀번호 포함)
 ```
 
 ---
@@ -345,7 +345,7 @@ DB_PWD=your_password
 ```
 
 - `db.properties.example`을 같은 폴더에 **`db.properties`로 복사**한 뒤 계정 · 비밀번호 · 포트를 자기 환경에 맞게 고친다.
-- `db.properties`는 저장소의 `.gitignore`에 들어 있어 커밋되지 않는다. 비밀번호를 코드나 저장소에 남기지 않기 위해서이다.
+- 비밀번호를 코드에 직접 쓰지 않고 이 파일로 분리한다. `db.properties`는 각자 만들고 다른 사람과 공유하지 않는다.
 - 접속 정보를 바꿀 때 코드 수정 → 컴파일 → 배포를 다시 하지 않고 이 파일만 고치면 된다.
 
 `build.gradle`의 핵심은 다음과 같다.
@@ -385,7 +385,7 @@ java -jar build/libs/jdbc-board-1.0-SNAPSHOT-all.jar
 ```
 
 - `shadowJar`는 내 클래스와 MySQL 드라이버 · DBCP2 등 외부 라이브러리, `config/db.properties`까지 jar 하나에 넣는다. 그래서 `java -jar` 하나로 실행된다. 프로젝트 이름을 바꾸었으므로 jar 이름은 `JDBMProgramming-...`이 아니라 `jdbc-board-1.0-SNAPSHOT-all.jar`이다.
-- ⚠ Fat JAR 안에는 `db.properties`(비밀번호 포함)가 들어간다. jar 파일을 다른 사람에게 주거나 저장소에 올리지 않는다(`build/`는 git 무시 대상).
+- ⚠ Fat JAR 안에는 `db.properties`(비밀번호 포함)가 들어간다. jar 파일을 다른 사람에게 주지 않는다.
 - IntelliJ에서는 `code/` 폴더를 Gradle 프로젝트로 열고 `Main`의 ▶ 버튼으로 실행한다.
 
 **실행 결과** (이 문서를 정리한 컴퓨터에서 `db.properties.example`의 자리표시자 비밀번호 그대로 실행)

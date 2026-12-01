@@ -15,8 +15,8 @@
 
 | 차시 | 노트 | 주요 내용 |
 |---|---|---|
-| 2-1 | [JDBC 프로그래밍](2-1-jdbc-programming.md) | JDBC 6단계, `Class.forName`과 JDBC 4.0 자동 등록, URL 옵션(⚠ `&amp;`는 XML에서만), `ResultSet` getter(열 번호는 1부터), 자원 해제 순서와 try-with-resources, Statement의 약점 · SQL 인젝션 · `PreparedStatement`, `execute` · `executeQuery` · `executeUpdate`, 상속 관계, StringBuilder(⚠ 슬라이드 코드 실수), 커서와 ResultSet 옵션(⚠ `CLOSE_CURSORS_AT_COMMIT`, `updateRow`) |
-| 2-2 | [MVC 모델 (DAO · DTO · Service · View)](2-2-mvc-dao-dto.md) | MVC와 Presentation · Service · Persistence 계층, DTO · DAO, Lombok, 싱글톤 패턴과 안티패턴, 의존성 주입, View와 `main`, 호출 흐름, 패키지 구조 |
+| 2-1 | [JDBC 프로그래밍](2-1-jdbc-programming.md) | JDBC 6단계, `Class.forName`과 JDBC 4.0 자동 등록, URL 옵션(⚠ `&amp;`는 XML에서만), `ResultSet` getter(열 번호는 1부터), 자원 해제 순서와 try-with-resources, Statement의 약점 · SQL 인젝션 · `PreparedStatement`, `execute` · `executeQuery` · `executeUpdate`, 상속 관계, StringBuilder(⚠ 슬라이드 코드 실수), 커서와 ResultSet 옵션(⚠ 커서 그림의 `getInt("id")`, `CLOSE_CURSORS_AT_COMMIT`, `updateRow`, MySQL은 `TYPE_SCROLL_SENSITIVE` 미지원) |
+| 2-2 | [MVC 모델 (DAO · DTO · Service · View)](2-2-mvc-dao-dto.md) | MVC와 Presentation · Service · Persistence 계층(①\~⑥ 흐름), DTO · DAO · VO, Lombok, 싱글톤 패턴과 안티패턴, 의존성 주입, View와 `main`, 호출 흐름, 패키지 구조 |
 
 ## 핵심 정리
 
@@ -77,7 +77,7 @@ cd code
 java -jar build/libs/jdbc-board-1.0-SNAPSHOT-all.jar
 ```
 
-> ⚠ **주의:** `db.properties`와 비밀번호가 들어간 Fat JAR(`build/`)는 커밋하지 않는다. 둘 다 `.gitignore` 대상이다.
+> ⚠ **주의:** `db.properties`와 Fat JAR(`build/libs/`) 안에는 DB 비밀번호가 들어 있으므로 다른 사람에게 공유하지 않는다.
 
 > 💡 **참고:** Lombok 1.18.36은 JDK 25에서 동작하지 않고(직접 확인), Gradle Wrapper(8.10)도 공식 호환 표 기준으로 JDK 25에서 실행할 수 없다(9.1 이상 필요). IntelliJ의 Gradle JVM을 JDK 17(수업 기준)이나 21로 지정한다. 자세한 내용은 [code/README.md](code/README.md#-실행-방법)에 있다.
 

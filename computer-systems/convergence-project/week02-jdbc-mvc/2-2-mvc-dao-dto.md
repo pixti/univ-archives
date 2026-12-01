@@ -22,19 +22,43 @@ flowchart LR
         svc["Service<br/>(business logic)"]
     end
     subgraph D["Persistence layer"]
-        dao["DAO"]
+        dao["DAO<br/>(Java code)"]
     end
     db[("DB")]
+    upd["view data update<br/>(Attribute)"]
     client -- "① request" --> ctrl
-    ctrl -- "② DTO" --> svc
-    svc -- "③ DTO / Entity" --> dao
-    dao -- "④ SQL" --> db
-    db -- "⑤ 결과" --> dao
-    dao -- "DTO" --> svc
-    svc -- "DTO" --> ctrl
-    ctrl -- "⑥ view data update<br/>(Attribute)" --> view
-    view --> client
+    ctrl -- "②" --> svc
+    svc <-->|"③ DTO / Entity"| dao
+    dao <-->|"③ DTO / Entity"| db
+    svc -.->|"④"| upd
+    svc -- "⑤" --> ctrl
+    ctrl -- "⑥ DTO / Entity" --> view
 ```
+
+슬라이드 28 그림의 번호 순서는 다음과 같다.
+
+| 번호 | 흐름 |
+|---|---|
+| ① | Client가 Controller에 요청(request)을 보낸다. |
+| ② | Controller가 알맞은 Service를 호출한다. |
+| ③ | Service ↔ DAO ↔ DB 사이에서 DTO(Entity)로 데이터를 주고받는다(양방향 화살표). |
+| ④ | Service가 처리 결과로 화면에 보여 줄 데이터를 갱신한다(view data update, Attribute). |
+| ⑤ | Service가 Controller로 돌아온다. |
+| ⑥ | Controller가 DTO(Entity)를 Viewer에 넘겨 화면에 보여 준다. |
+
+- Service 상자가 여러 장 겹쳐 그려져 있다. 서비스는 기능별로 여러 개일 수 있다는 뜻이다.
+
+슬라이드 29의 그림은 같은 흐름을 DAO 중심으로 다시 보여 준다.
+
+```text
+클라이언트 ──▶ controller ──1──▶ ┌ DAO ─────┐ ──2──▶ DB
+                                │    │4     │ ◀──3──
+                                │    ▼      │
+                                │   DTO     │
+                                └───────────┘
+```
+
+- ① controller가 DAO를 호출하고, ② DAO가 DB에 쿼리를 보내고, ③ 결과를 받아, ④ DTO에 담는다.
 
 | 계층 | 구성 요소 | 하는 일 |
 |---|---|---|
@@ -42,6 +66,8 @@ flowchart LR
 | Service layer | **Service** | 비즈니스 로직(업무 규칙)을 처리한다. 필요한 데이터는 DAO에게 요청한다. |
 | Persistence layer | **DAO** | DB에 연결해 SQL을 실행하고 결과를 DTO에 담아 돌려준다. |
 | (계층 사이) | **DTO**, Entity | 계층 사이에 데이터를 옮기는 객체 |
+
+> 💡 **참고:** 단원 제목 "MVC모델(DAO, DTO, VO)"의 **VO**(Value Object)는 값 자체를 나타내는 **읽기 전용** 객체이다(setter 없이 생성자로만 값을 정하고, 값이 같으면 같은 객체로 본다). DTO는 데이터를 옮기는 그릇이라 setter로 값을 바꿀 수 있다. 슬라이드 본문에는 VO 설명이 따로 없고, 예제도 DTO만 쓴다.
 
 - 이름의 M · V · C는 Model(데이터와 로직: Service · DAO · DTO) · View · Controller이다.
 - 이번 예제에서는 단순화를 위해 Controller가 없고 `Main`이 그 역할(객체 조립과 호출)을 대신한다.
@@ -155,7 +181,15 @@ public class BoardDAO {
 
 여러 사용자에게서 초당 수백 건의 요청이 들어올 때, 요청마다 (DB 연결을 관리하는) DAO를 `new`로 새로 만드는 것은 비효율적이다. 그래서 DAO에 **싱글톤 패턴**을 적용할 수 있다(선택 사항).
 
-**싱글톤 패턴**(Singleton pattern)은 애플리케이션 안에 인스턴스가 **하나만** 존재하도록 강제하고, 그 인스턴스에 전역적으로 접근(공유)할 수 있게 하는 패턴이다.
+```text
+요청 ──▶ ┌ server ─────────────────────┐
+요청 ──▶ │  new? ─▶ BoardDAO            │   요청마다 DAO를 새로 만들어야 할까?
+요청 ──▶ │  new? ─▶ BoardDAO            │   (슬라이드 33)
+         │  new? ─▶ BoardDAO            │
+         └──────────────────────────────┘
+```
+
+**싱글톤 패턴**(Singleton pattern)은 애플리케이션 안에 인스턴스가 **하나만** 존재하도록 강제하고, 그 인스턴스에 전역적으로 접근(공유)할 수 있게 하는 패턴이다. 슬라이드 34의 그림은 여러 객체가 가운데의 객체 하나를 함께 바라보는(공유하는) 모습이다.
 
 ### 만드는 방법
 
@@ -296,4 +330,4 @@ src/main/java/org/example/
 └── view/BoardView.java        View 계층
 ```
 
-슬라이드는 `persistence.dao`처럼 `org.example` 없이 패키지를 적었고, 실제 프로젝트는 `org.example.persistence.dao`이다. 3주차에 커넥션 풀(`persistence/PooledDataSource.java`)이 추가된 최종 프로젝트는 → [예제 코드 `code/`](code/README.md)
+슬라이드는 `persistence.dao`처럼 `org.example` 없이 패키지를 적었고, 실제 프로젝트는 `org.example.persistence.dao`이다. 슬라이드 29의 프로젝트 트리에는 `java/` 바로 아래에 `DSConnection` 클래스도 보이고, 슬라이드 31 · 36의 트리에는 그 자리에 `persistence/PooledDataSource`가 있다. 둘 다 DB 연결을 맡는 클래스이다. 2주차 슬라이드의 DAO는 이것을 쓰지 않고 `DriverManager`로 직접 연결하며, `PooledDataSource`는 3주차 커넥션 풀에서 만든다. 3주차에 커넥션 풀(`persistence/PooledDataSource.java`)이 추가된 최종 프로젝트는 → [예제 코드 `code/`](code/README.md)

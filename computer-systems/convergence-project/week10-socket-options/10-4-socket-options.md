@@ -63,6 +63,8 @@ sequenceDiagram
 
 📝 데이터가 찔끔찔끔 생길 때마다 조금 보내고 ACK를 받으면 낭비가 심하다. 1바이트 데이터를 보내려고 50\~60바이트의 헤더가 덧붙는다. 그래서 처음 것은 어쩔 수 없이 보내고, 그다음부터는 데이터를 모아서 한 번에 보내자는 것이 Nagle 알고리즘이다. 모든 TCP는 이것이 기본이다.
 
+💡 **참고:** 기본 헤더만 IPv4 20바이트 + TCP 20바이트 = 40바이트이고, 이더넷 프레임 헤더 · 트레일러(18바이트)까지 더하면 약 58바이트가 된다. 수업에서 말한 "50\~60바이트"가 이 정도이다.
+
 📝 단점은 **지연(딜레이)** 이다. 위 그림에서 N은 바로 가지만 A, G, L, E는 ACK를 기다리느라 늦게 간다. TCP로 실시간 게임을 만들면 지연이 생기므로 이 알고리즘을 꺼야 한다. `TcpNoDelay`를 `true`로 한다.
 
 | TCP_NODELAY | 동작 | 용도 |
@@ -216,14 +218,20 @@ if (!s.getOOBInline()) s.setOOBInline(true);   // 사용 예
 
 ```mermaid
 sequenceDiagram
-    participant S as 서버 (먼저 close)
-    participant C as 클라이언트
+    participant S as Active close (먼저 close, 예: 서버)
+    participant C as Passive close
+    Note over S,C: ESTABLISHED
     S->>C: FIN
+    Note over S: FIN_WAIT1
+    Note over C: CLOSE_WAIT
     C->>S: ACK
+    Note over S: FIN_WAIT2 (Half-Closed)
     C->>S: FIN
+    Note over C: LAST_ACK
     S->>C: ACK
+    Note over C: CLOSED
     Note over S: TIME_WAIT (2 × MSL)<br/>이 동안 포트가 묶여 같은 포트로 bind 불가
-    Note over S: SO_REUSEADDR = true 이면 바로 다시 bind 가능
+    Note over S: CLOSED<br/>(SO_REUSEADDR = true 이면 TIME_WAIT 중에도 다시 bind 가능)
 ```
 
 ★ 서버에서 특히 중요하다.
