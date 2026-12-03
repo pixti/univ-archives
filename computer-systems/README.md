@@ -8,3 +8,4 @@
 |---|---|---|
 | [컴퓨터네트워크 (GA1010)](computer-network/README.md) | 2026-2 | 인터넷 개요, 네트워크 모델, 응용 계층(전자 메일, DNS), 전송 계층(UDP, TCP, 혼잡 제어), IP 주소(서브넷팅, VLSM, 수퍼넷팅), NAT·DHCP, IPv6, 라우팅 프로토콜(RIP, OSPF, BGP) |
 | [융합프로젝트 (GA1011)](convergence-project/README.md) | 2026-2 | DB 프로그래밍(MySQL, JDBC, MVC, DBCP, 트랜잭션, MyBatis), 자바 네트워크 프로그래밍(프로토콜 설계, IO 스트림, TCP · UDP 소켓, 데이터 경계 · 직렬화, 소켓 옵션, 멀티쓰레드) |
+| [운영체제 (GA1009)](operating-systems/README.md) | 2026-2 | 운영체제 개요, 하드웨어와 캐시, 프로세스 · 스레드, CPU 스케줄링, 교착 상태(은행가 알고리즘), 프로세스 동기화, 물리 메모리, 가상 메모리와 페이지 교체, 입출력 · 저장장치, 디스크 스케줄링, RAID, 파일 시스템 |
