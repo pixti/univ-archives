@@ -21,3 +21,9 @@ db.properties
 
 # 강의 자료의 큰 입력 파일 (README에 만드는 방법을 적음)
 computer-systems/convergence-project/week06-socket-overview/code/test.txt
+
+# 수업 녹음 자막 원본 (정리본만 올린다)
+computer-systems/operating-systems/week*/*.txt
+
+# 파이썬 캐시
+__pycache__/
