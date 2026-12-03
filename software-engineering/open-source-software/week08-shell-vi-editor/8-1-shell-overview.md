@@ -1,0 +1,152 @@
+# 8-1. LINUX Shell 개요
+
+[🏠 8주차 학습 가이드](README.md) · 다음: [8-2. Shell 환경 ▶](8-2-shell-environment.md)
+
+---
+
+## 1. Shell이란
+
+- **쉘(Shell)** 은 커널과 사용자 사이의 **인터페이스** 역할을 한다.
+- 사용자로부터 명령을 받아 해석하고 프로그램을 실행한다.
+
+### Shell의 기능
+
+| 기능 | 설명 |
+|---|---|
+| **명령어 해석기 기능**(Interpreter/Translator) | 사용자 명령을 해석하여 해당 프로그램에 전달한다. 로그인하면 실행되는 **로그인 쉘(Login Shell)** 은 `/etc/passwd`에서 지정한다. |
+| **프로그래밍 기능** | 반복적으로 수행하는 작업을 하나의 프로그램으로 작성할 수 있다. 쉘 프로그램을 **쉘 스크립트**라고 한다. |
+| **사용자 환경 설정 기능** | 초기화 파일(`.<쉘이름>rc`, `.profile`, `.config` 등)로 사용자 환경을 설정한다. |
+
+- **로그인 쉘**: 로그인하면 자동으로 실행되는 쉘 (`/etc/passwd` 파일에서 지정)
+
+---
+
+## 2. Shell의 종류
+
+| 쉘 | 명령 | 개발 | 특징 |
+|---|---|---|---|
+| **본 쉘**(Bourne shell) | `sh` | 스티븐 본(Stephen Bourne). 유닉스 V7에 등장한 최초의 쉘 | 단순하고 처리 속도가 빨라 시스템 관리 작업용 쉘 스크립트에 쓴다. history, alias, 작업 제어 기능이 없어 다른 쉘들이 등장했다. |
+| **C 쉘**(C shell) | `csh` | 캘리포니아 버클리 대학교의 빌 조이(Bill Joy). BSD 유닉스에 포함 | history, alias 등 사용자 편의 기능을 포함한다. 쉘 스크립트 구문 형식이 **C 언어와 같아서** C 쉘이라 한다. |
+| **콘 쉘**(Korn shell) | `ksh` | AT&T 벨 연구소의 데이비드 콘(David Korn). 유닉스 SVR-4에 포함 | 본 쉘과 호환성을 유지하면서 history, alias 등의 기능을 제공한다. 처리 속도가 상대적으로 빠르다. |
+| **배시 쉘**(bash, Bourne-again shell) | `bash` | 본 쉘을 기반으로 브라이언 폭스(Brian Fox)가 개발(1988) | **bash = sh + csh + ksh**. GPL 라이선스로 자유롭게 사용할 수 있다. **리눅스의 기본 쉘**로 채택되었다. |
+| **대시 쉘**(dash shell) | `dash` | 암키스트 쉘(ash, Almquist shell)의 NetBSD 버전을 허버트 슈가 리눅스에 이식 | 본 쉘을 기반으로 POSIX 표준을 준수하면서 크기가 상대적으로 작다. 우분투 6.10부터 본 쉘 대신 대시 쉘을 쓴다(`ls -l /bin/sh`로 확인). |
+
+### 기본 쉘(로그인 쉘) 확인
+
+- `grep <사용자계정> /etc/passwd`로 확인한다. 해당 사용자 정보의 **가장 마지막 항목**이 로그인 쉘이다.
+- 프롬프트 모양으로도 알 수 있다. `$`는 sh, bash, ksh이고 `%`는 csh이다.
+
+---
+
+## 3. Shell 사용
+
+### 3.1 기본 쉘 바꾸기: `chsh`
+
+```text
+chsh [옵션] [사용자명]
+```
+
+```text
+oss@Ubuntu:~$ cat /etc/shells          ← 바꿀 수 있는 쉘 종류 확인
+/bin/sh
+/usr/bin/sh
+/bin/bash
+/usr/bin/bash
+/bin/rbash
+/usr/bin/rbash
+/bin/dash
+/usr/bin/dash
+oss@Ubuntu:~$ echo $SHELL              ← 자신의 쉘 확인
+oss@Ubuntu:~$ chsh -s sh oss
+암호:
+chsh: sh is an invalid shell           ← 실패
+oss@Ubuntu:~$ chsh -s /bin/sh oss      ← 성공
+```
+
+- ★ 바꾸려는 쉘은 **항상 절대 경로**로 지정한다.
+
+### 3.2 로그인 쉘과 서브 쉘
+
+- **로그인 쉘**: 로그인할 때 실행되는 쉘
+- **서브 쉘**: 쉘 안에서 다시 실행한 쉘. `exit` 또는 `Ctrl+D`로 끝내면 이전 쉘로 돌아간다.
+
+```text
+login ─▶ bash (login shell) ─▶ sh (sub shell) ─▶ dash (sub shell)
+logout ◀── exit, ^d ◀───────── exit, ^d ◀─────── exit, ^d
+```
+
+```text
+oss@Ubuntu:~$ sh        ← 서브 쉘 sh 실행
+$ dash                  ← 서브 쉘 dash 실행
+$ exit                  ← dash 종료 → sh로
+$ exit                  ← sh 종료 → bash로
+oss@Ubuntu:~$
+```
+
+### 3.3 쉘 명령의 종류 확인: `type`
+
+```text
+type 쉘명령
+```
+
+쉘은 같은 이름의 명령이 여러 종류로 있을 때 다음 **우선순위**로 실행한다.
+
+| 우선순위 | 명령 유형 | 설명 |
+|:-:|---|---|
+| 1 | **alias** | 특정 명령을 옵션과 함께 짧은 별칭으로 정의한 것 |
+| 2 | **쉘 예약어** | 쉘 스크립트를 작성할 때 쓰는 쉘 고유의 키워드. 예: `do`, `while`, `case` |
+| 3 | **함수** | 일련의 쉘 명령을 함수로 정의한 것 |
+| 4 | **내장 명령** | 쉘 자체에 포함된 built-in 명령. 예: `cd`, `echo`, `pwd`, `printf` |
+| 5 | **일반 명령** | 파일 시스템(`/usr/bin`, `/usr/sbin`)에 실행 파일로 존재하는 명령. 예: `ls`, `grep`, `man`, `cal` |
+
+```text
+oss@Ubuntu:~$ type cd
+cd is a shell builtin
+oss@Ubuntu:~$ type case
+case is a shell keyword
+oss@Ubuntu:~$ type ls
+ls 은/는 `ls --color=auto' 의 별칭
+oss@Ubuntu:~$ type ll
+ll 은/는 `ls -alF' 의 별칭
+```
+
+### 3.4 쉘 일반 명령 확인: `file`
+
+```text
+file [옵션] 파일명
+```
+
+- 쉘 일반 명령은 실행 파일로 존재한다(`/usr/bin`, `/usr/sbin`).
+- 실행 파일은 **바이너리 파일**이므로 `cat` 명령으로 내용을 확인할 수 없다. `file`로 파일의 종류를 확인한다.
+
+```text
+oss@Ubuntu:~$ file /usr/bin/man
+/usr/bin/man: ELF 64-bit LSB shared object, x86-64, version 1 (SYSV), dynamically linked,
+interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=1eb41e66..., for GNU/Linux 3.2.0, stripped
+```
+
+---
+
+## 4. 쉘 메타 문자
+
+**메타 문자**는 쉘이 특별한 의미로 해석하는 문자이다.
+
+| 문자 | 의미 | 예 |
+|---|---|---|
+| `>` | 표준 출력을 파일에 기록하는 **출력 리디렉션** (덮어쓰기) | `ls > list.txt` |
+| `>>` | 표준 출력을 파일의 **끝에 추가**하는 출력 리디렉션 | `date >> list.txt` |
+| `<` | 파일로부터 표준 입력을 읽어 들이는 **입력 리디렉션** | `sort < list.txt` |
+| `*` | 널 문자열을 포함한 **모든 문자열**로 치환 | `ls *.txt` |
+| `?` | **모든 단일 문자**로 치환 | `ls file?.c` |
+| `[ ]` | 대괄호 안의 **어떠한 문자와도 일치**하는 정규식 표현 | `ls [0-9]*`, `ls [A-Za-z]*[0-9]` |
+| `\|` | 표준 출력을 다음 명령의 입력으로 보내는 **파이프** | `ls \| wc -l` |
+| `\|\|` | 이전 명령이 **실패하면** 실행 (조건부 실행) | `cd dir \|\| mkdir dir` |
+| `;` | 명령어 분리자. 연속 명령을 **왼쪽부터 차례로** 실행 | `date; ls; pwd` |
+| `&` | **백그라운드** 모드 실행 | `sleep 100 &` |
+| `&&` | 이전 명령이 **성공하면** 실행 (조건부 실행) | `mkdir dir && cd dir` |
+| `#` | 주석 처리 | `# comment` |
+| `$` | **변수에 접근** | `echo $HOME` |
+| `-` | `cd` 명령으로 디렉터리를 옮기기 **직전의 작업 디렉터리** | `cd -` |
+
+- `ls [0-9]*`는 숫자로 시작하는 모든 파일, `ls [A-Za-z]*[0-9]`는 **영문자로 시작하고 숫자로 끝나는** 모든 파일을 나열한다(과제 #5).
+- 💡 **참고**: 역따옴표(`` ` ``)나 `$( )`로 감싼 명령은 먼저 실행되고 그 결과로 바뀐다(**명령 치환**). ``echo "Today is `date`"``는 `date`의 실행 결과를 문자열 안에 넣어 출력한다.
