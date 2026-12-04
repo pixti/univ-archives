@@ -92,7 +92,7 @@ Input Message: quit               Input Message: Good bye
 
 - 클라이언트(`EchoClient_TCP`)는 지금까지의 TCP 에코 클라이언트와 같다. 서버만 바꾸면 여러 클라이언트를 동시에 받을 수 있다.
 
-💡 **참고:** 서버 쪽에서 `accept()`가 돌려주는 통신 소켓은 연결마다 하나씩 생긴다. 서버 포트(5000)는 같아도 TCP는 (출발지 IP, 출발지 포트, 목적지 IP, 목적지 포트) 4개 값으로 연결을 구분하므로, 클라이언트마다 다른 소켓으로 데이터가 전달된다. → 컴퓨터네트워크 [6-1 연결 지향형 역다중화 (TCP)](../../computer-network/week06-07-transport-layer/6-1-transport-services-and-multiplexing.md#연결-지향형-역다중화-tcp)
+💡 **참고:** 서버 쪽에서 `accept()`가 돌려주는 통신 소켓은 연결마다 하나씩 생긴다. 서버 포트(5000)는 같아도 TCP는 (출발지 IP, 출발지 포트, 목적지 IP, 목적지 포트) 4개 값으로 연결을 구분하므로, 클라이언트마다 다른 소켓으로 데이터가 전달된다. → 컴퓨터네트워크 [6-1 연결 지향형 역다중화 (TCP)](../../computer-network/week06-transport-layer/6-1-transport-services-and-multiplexing.md#연결-지향형-역다중화-tcp)
 
 ---
 

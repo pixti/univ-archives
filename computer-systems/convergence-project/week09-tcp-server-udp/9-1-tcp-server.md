@@ -331,7 +331,7 @@ flowchart TB
 - 📝 첫 번째 클라이언트를 담당하는 소켓은 원래 소켓(대기 소켓)의 정보를 가져온다. 두 번째 클라이언트도 지역 IP와 지역 포트는 같지만 원격 IP와 원격 포트가 달라진다.
 - 서버는 통신 소켓을 **지역(서버) IP, 지역(서버) 포트, 원격(클라이언트) IP, 원격(클라이언트) 포트** 4가지로 구분한다. 📝 왜 4개나 저장할까? 받은 데이터를 수신 버퍼에 전달하려면 4가지가 전부 같아야 맞는 소켓에게 전달할 수 있기 때문이다.
 
-→ 컴퓨터네트워크 [6-1 연결 지향형 역다중화 (TCP)](../../computer-network/week06-07-transport-layer/6-1-transport-services-and-multiplexing.md#연결-지향형-역다중화-tcp)
+→ 컴퓨터네트워크 [6-1 연결 지향형 역다중화 (TCP)](../../computer-network/week06-transport-layer/6-1-transport-services-and-multiplexing.md#연결-지향형-역다중화-tcp)
 
 ---
 

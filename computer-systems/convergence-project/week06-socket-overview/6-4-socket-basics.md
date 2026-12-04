@@ -42,7 +42,7 @@ flowchart TB
 - 소켓은 네트워크에서 동작하는 두 프로그램 사이의 **양방향 통신 링크의 한쪽 끝**이다. 소켓으로 데이터를 보내고 받는다.
 - 소켓은 **특정 포트 번호와 연결**되어 있다.
 
-→ 컴퓨터네트워크 [6-1 전송 계층 서비스와 다중화 · 역다중화 - 소켓은 은행 창구 직원이다](../../computer-network/week06-07-transport-layer/6-1-transport-services-and-multiplexing.md#소켓은-은행-창구-직원이다)
+→ 컴퓨터네트워크 [6-1 전송 계층 서비스와 다중화 · 역다중화 - 소켓은 은행 창구 직원이다](../../computer-network/week06-transport-layer/6-1-transport-services-and-multiplexing.md#소켓은-은행-창구-직원이다)
 
 ---
 
@@ -91,7 +91,7 @@ sequenceDiagram
 
 - 수신할 때 포트 번호로 소켓을 찾는 것이 **역다중화**이다.
 
-→ 컴퓨터네트워크 [6-1 다중화와 역다중화](../../computer-network/week06-07-transport-layer/6-1-transport-services-and-multiplexing.md#3-다중화와-역다중화), [5-1 상위 계층 식별 정보와 주소 - 전송 계층: 포트 번호](../../computer-network/week05-data-flow/5-1-layer-identifiers-and-addresses.md#전송-계층-포트-번호)
+→ 컴퓨터네트워크 [6-1 다중화와 역다중화](../../computer-network/week06-transport-layer/6-1-transport-services-and-multiplexing.md#3-다중화와-역다중화), [5-1 상위 계층 식별 정보와 주소 - 전송 계층: 포트 번호](../../computer-network/week05-data-flow/5-1-layer-identifiers-and-addresses.md#전송-계층-포트-번호)
 
 ---
 
@@ -120,7 +120,7 @@ sequenceDiagram
 
 > 💡 **참고:** 프로젝트 서버처럼 직접 만든 서비스는 1024 이상(보통 수천 \~ 수만 번대)의 번호를 쓴다. 리눅스 등에서는 1023 이하 포트를 열려면 관리자 권한이 필요하다.
 
-→ 컴퓨터네트워크 [6-1 - 포트 번호의 할당](../../computer-network/week06-07-transport-layer/6-1-transport-services-and-multiplexing.md#포트-번호의-할당), [11-1 NAT](../../computer-network/week11-ip-protocol/11-1-nat.md) (포트 번호 16비트로 사설 IP 연결을 구분)
+→ 컴퓨터네트워크 [6-1 - 포트 번호의 할당](../../computer-network/week06-transport-layer/6-1-transport-services-and-multiplexing.md#포트-번호의-할당), [11-1 NAT](../../computer-network/week11-ip-protocol/11-1-nat.md) (포트 번호 16비트로 사설 IP 연결을 구분)
 
 ---
 
@@ -133,7 +133,7 @@ sequenceDiagram
 
 - 편리하므로 대부분의 사용자는 도메인 이름을 쓴다. 그런데 실제 통신에는 IP 주소가 필요하므로 **DNS 동작**(이름 → IP 변환)이 필요하다.
 
-→ 컴퓨터네트워크 [3-3 DNS](../../computer-network/week03-04-application-layer/3-3-dns.md) (로컬 DNS 서버, 반복 · 재귀 질의, 캐싱, 부하 분산)
+→ 컴퓨터네트워크 [3-3 DNS](../../computer-network/week03-application-layer/3-3-dns.md) (로컬 DNS 서버, 반복 · 재귀 질의, 캐싱, 부하 분산)
 
 ---
 

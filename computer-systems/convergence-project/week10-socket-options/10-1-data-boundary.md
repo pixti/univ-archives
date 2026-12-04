@@ -276,7 +276,7 @@ UDP          [Data 1][Data 2][Data 3][Data 4]       [Data 1][Data 2][Data 3][Dat
 - ⚠ 데이터그램이 수신 버퍼(`DatagramPacket`의 배열)보다 크면 **버퍼 크기만큼만 읽고 나머지는 버린다**. 다음 `receive()`에서 나머지가 나오지 않는다.
 - 따라서 응용 프로그램에서 데이터 경계를 구분하는 작업이 필요 없다.
 
-→ 컴퓨터네트워크 [6-2 UDP와 체크섬](../../computer-network/week06-07-transport-layer/6-2-udp-and-checksum.md)
+→ 컴퓨터네트워크 [6-2 UDP와 체크섬](../../computer-network/week06-transport-layer/6-2-udp-and-checksum.md)
 
 ### 예제: UDP 데이터 경계
 
