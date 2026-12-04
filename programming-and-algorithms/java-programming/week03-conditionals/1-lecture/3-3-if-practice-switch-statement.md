@@ -102,6 +102,15 @@ else {
 
 `break`가 없으면 일치한 case부터 **아래 case들을 계속 실행**한다(fall-through).
 
+```mermaid
+flowchart TD
+    S{"switch (x)<br/>값을 한 번만 보고 점프"} -->|"x == 0"| C0["case 0:<br/>x = 1; y = 2;"]
+    S -->|"x == 1"| C1["case 1:<br/>z = 3;"]
+    S -->|그 외| E
+    C0 -->|"break 없음 → 아래로 흘러감"| C1
+    C1 -->|break| E["switch 다음 문장"]
+```
+
 `x = 0, y = 1, z = 2`일 때 아래 코드를 실행하면 **x = 1, y = 2, z = 3**이 된다(퀴즈 5번).
 
 ```java

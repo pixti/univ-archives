@@ -73,11 +73,14 @@ x = (int) 3.14;     // 강제 형변환. x 에 3 이 대입된다 (소수점 이
 
 ### 자동 형변환이 일어나는 방향
 
+```mermaid
+flowchart LR
+    byte --> short --> int
+    char --> int
+    int --> long --> float --> double
 ```
-byte → short ─┐
-              ├→ int → long → float → double
-       char ──┘
-```
+
+화살표 방향(작은 범위 → 큰 범위)으로는 **자동**으로 바뀌고, 반대 방향은 `(int)`처럼 **강제** 형변환이 필요하다.
 
 - `long`(8 byte)이 `float`(4 byte)으로 자동 변환되는 이유는 float이 표현할 수 있는 **범위**가 더 크기 때문이다. 대신 정밀도는 손실될 수 있다.
 - `byte`/`short`와 `char` 사이에는 자동 변환이 없다. `char`는 부호가 없기 때문이다.

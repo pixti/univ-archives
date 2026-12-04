@@ -217,14 +217,33 @@ public class C extends A implements IB {   // 다중 상속의 예
 }
 ```
 
-```
-class A { f1(), f2() }          interface IB { g1(), g2() }
-      ▲                                ▲               ▲
-      │ extends                        │ implements    │ implements
-class C extends A implements IB ───────┘         class B implements IB
-  - ob = new B()  ────────────────────────────────▶ (B 객체를 필드로 가짐)
-  - g1() { ob.g1(); }   g2() { ob.g2(); }  → B 에게 맡김
-  - h1(), h2()          → C 에 새로 추가
+```mermaid
+classDiagram
+    class A {
+        +f1()
+        +f2()
+    }
+    class IB {
+        <<interface>>
+        +g1()
+        +g2()
+    }
+    class B {
+        +g1()
+        +g2()
+    }
+    class C {
+        -ob : B
+        +g1()
+        +g2()
+        +h1()
+        +h2()
+    }
+    A <|-- C : extends
+    IB <|.. C : implements
+    IB <|.. B : implements
+    C o-- B : 필드로 가짐 (위임)
+    note for C "g1(), g2()는 ob.g1(), ob.g2()를 호출해<br/>B에게 맡긴다"
 ```
 
 - 자바는 클래스 두 개를 `extends`할 수 없다(`class C extends A, B` → ❌).

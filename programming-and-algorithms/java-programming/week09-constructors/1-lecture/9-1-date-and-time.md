@@ -48,6 +48,24 @@ System.out.println(birthDay.getTime()); // Thu Sep 24 10:00:45 KST 1964
 | 인류용 시간 (시간대 O) | 연·월·일·시·분·초 + 시간대 | `ZonedDateTime`, `OffsetDateTime` |
 | 기간 | 두 시점 사이의 길이 | `Duration`(시·분·초), `Period`(연·월·일) |
 
+```mermaid
+flowchart TD
+    T["java.time"] --> MT["기계용 시간"]
+    T --> HT["인류용 시간"]
+    T --> DU["기간"]
+    MT --> I["Instant<br/>epoch부터 초 + 나노초"]
+    HT --> L["시간대 X (Local)"]
+    HT --> Z["시간대 O"]
+    L --> LD["LocalDate"]
+    L --> LT["LocalTime"]
+    L --> LDT["LocalDateTime"]
+    Z --> ZDT["ZonedDateTime"]
+    Z --> ODT["OffsetDateTime"]
+    DU --> D["Duration (시·분·초)"]
+    DU --> PE["Period (연·월·일)"]
+    I -.->|"atZone(zoneId)"| ZDT
+```
+
 ---
 
 ## 3. 기계 시간 - Instant

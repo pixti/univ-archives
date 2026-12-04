@@ -52,6 +52,21 @@ int z = -1;
 
 ## 2. 기본 자료형 (Primitive Type)
 
+자바의 자료형은 크게 **기본 자료형**과 **참조 자료형**(3절)으로 나뉜다.
+
+```mermaid
+flowchart TD
+    T["자바 자료형"] --> P["기본 자료형 (8개)<br/>값 자체를 저장"]
+    T --> R["참조 자료형<br/>객체의 참조(주소)를 저장"]
+    P --> PB["논리: boolean"]
+    P --> PC["문자: char"]
+    P --> PI["정수: byte · short · int · long"]
+    P --> PF["실수: float · double"]
+    R --> RC["클래스: String, Scanner, ..."]
+    R --> RI["인터페이스"]
+    R --> RA["배열 (5주차)"]
+```
+
 | 자료형 | 값의 유형 | 크기 | 값의 범위 |
 |---|---|---|---|
 | `boolean` | true, false | 1 byte | `true`, `false` |
@@ -117,6 +132,20 @@ String s;
 s = new String("bmkim");          // 선언 후에 객체를 생성하여 초기화
 
 String s = "bmkim";               // 편의상 기본 자료형처럼 사용 가능 (문자열 리터럴)
+```
+
+기본형 변수에는 **값이 그대로** 들어가고, 참조형 변수에는 객체가 있는 곳의 **참조**가 들어간다.
+
+```mermaid
+flowchart LR
+    subgraph 변수["변수 (스택)"]
+        n["int n<br/>10"]
+        s["String s<br/>참조 ●"]
+    end
+    subgraph 힙["객체 (힙)"]
+        o["String 객체<br/>&quot;bmkim&quot;"]
+    end
+    s --> o
 ```
 
 ---

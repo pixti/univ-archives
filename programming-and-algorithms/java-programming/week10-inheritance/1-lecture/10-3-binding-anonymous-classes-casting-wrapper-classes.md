@@ -215,6 +215,12 @@ public class AnonymousTest {
 - 필드에 대한 접근은 **객체 변수의 타입**에 의해 결정된다.
 - 메소드 호출은 **실제 저장된 인스턴스의 타입**에 의해 결정된다.
 
+```mermaid
+flowchart LR
+    P["Poly (상위)"] -->|"다운캐스팅: (Square) 명시 필요<br/>원래 Square였던 객체만 성공"| S["Square (하위)"]
+    S -->|"업캐스팅: 묵시적 (자동)"| P
+```
+
 ```java
 class Poly
 {   ...   }
