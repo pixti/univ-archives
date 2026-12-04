@@ -83,6 +83,17 @@ System.out.println("홀수의 합" + sum);   // 홀수의 합2500
 - while 문에서 continue를 쓸 때는 조심해야 한다. 증감 문장이 continue **아래**에 있으면 건너뛰어져서 무한루프가 될 수 있다.
 - break는 반복을 **끝내고**, continue는 이번 회차만 **건너뛴다.**
 
+```mermaid
+flowchart LR
+    C{"반복 조건"} -->|true| B1["앞부분 문장"]
+    B1 --> K{"break / continue?"}
+    K -->|break| E["반복문 탈출<br/>(증감식도 실행 안 함)"]
+    K -->|continue| U["증감식"]
+    K -->|해당 없음| B2["뒷부분 문장"] --> U
+    U --> C
+    C -->|false| E
+```
+
 출력이 `홀수의 합2500`처럼 붙어 나온다. `"홀수의 합 : "`처럼 띄어 쓰는 편이 보기 좋다.
 
 ---

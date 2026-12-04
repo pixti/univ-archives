@@ -24,6 +24,18 @@
 
 ### 단축 평가 (Short-circuit)
 
+```mermaid
+flowchart LR
+    subgraph AND["e1 && e2"]
+        a1{"e1"} -->|false| af["결과 false<br/>(e2 계산 안 함)"]
+        a1 -->|true| a2{"e2"} --> ar["결과 = e2"]
+    end
+    subgraph OR["e1 || e2"]
+        o1{"e1"} -->|true| ot["결과 true<br/>(e2 계산 안 함)"]
+        o1 -->|false| o2{"e2"} --> orr["결과 = e2"]
+    end
+```
+
 - `&&`는 왼쪽이 false이면, `||`는 왼쪽이 true이면 오른쪽을 **아예 계산하지 않는다**. 결과가 이미 정해졌기 때문이다.
 - 그래서 `(x != 0 && 10 / x > 1)`처럼 오른쪽 계산이 위험한 경우를 막을 수 있다. x가 0이면 나눗셈을 하지 않는다.
 - `&`, `|`를 boolean에 쓰면 단축 평가 없이 양쪽을 모두 계산한다.

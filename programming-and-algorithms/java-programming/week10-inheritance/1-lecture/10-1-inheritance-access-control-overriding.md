@@ -38,19 +38,23 @@ class Subclass extends Superclass { … }
 
 부모 클래스 `Car`를 상속한 `SportsCar`는 다음과 같은 구조다(UML에서 `+`는 public, `-`는 private).
 
-```
-         SportsCar
-┌──────────────────────┐
-│ +speed               │
-│ +gear                │
-│ +color               │   ← 부모 클래스 Car에서 상속받은 부분
-│ +setGear()           │
-│ +speedUp()           │
-│ +speedDown()         │
-├──────────────────────┤
-│ -turbo : bool        │   ← 추가한 부분
-│ +setTurbo()          │
-└──────────────────────┘
+```mermaid
+classDiagram
+    direction LR
+    class Car {
+        +speed
+        +gear
+        +color
+        +setGear()
+        +speedUp()
+        +speedDown()
+    }
+    class SportsCar {
+        -turbo : bool
+        +setTurbo()
+    }
+    Car <|-- SportsCar : extends
+    note for SportsCar "Car의 필드 · 메소드는 모두 물려받고<br/>turbo, setTurbo()만 새로 추가"
 ```
 
 - 자식 클래스에는 새로 필요한 `turbo`와 `setTurbo()`만 쓰면 된다. 나머지는 부모에게서 물려받는다.

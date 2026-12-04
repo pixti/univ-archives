@@ -21,6 +21,18 @@
 - 대표적으로 `LinkedList`와 `PriorityQueue`가 있다.
 - `PriorityQueue`는 **우선순위가 높은 요소들을 먼저** 처리해야 하는 경우 자주 사용되는 컬렉션이다. 들어온 순서가 아니라 우선순위 순서로 나간다.
 
+```mermaid
+flowchart LR
+    subgraph FIFO["LinkedList (FIFO)"]
+        direction LR
+        a1["넣은 순서<br/>30 → 10 → 20"] --> a2["poll() 순서<br/>30 → 10 → 20"]
+    end
+    subgraph PQ["PriorityQueue (우선순위)"]
+        direction LR
+        b1["넣은 순서<br/>30 → 10 → 20"] --> b2["poll() 순서<br/>10 → 20 → 30<br/>(작은 값이 먼저)"]
+    end
+```
+
 ```java
 Queue<String> queue = new PriorityQueue<String>();
 queue.add("aaa");        // 큐에 요소 추가. 내부에서 offer 메소드를 사용하여 구현됨 (Collection 인터페이스에서 상속)

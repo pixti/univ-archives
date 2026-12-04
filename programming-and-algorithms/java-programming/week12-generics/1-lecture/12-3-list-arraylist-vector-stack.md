@@ -28,6 +28,18 @@
 | `Stack` | Vector 상속 | LIFO(후입선출) 스택 |
 | `LinkedList` | 연결 리스트 | List와 Queue를 모두 구현한다(12-4). |
 
+```mermaid
+classDiagram
+    direction TB
+    class List { <<interface>> }
+    class Queue { <<interface>> }
+    List <|.. ArrayList
+    List <|.. Vector
+    Vector <|-- Stack
+    List <|.. LinkedList
+    Queue <|.. LinkedList
+```
+
 ---
 
 ## 2. ArrayList

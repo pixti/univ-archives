@@ -32,6 +32,13 @@ while (true) {   // 의도적인 무한루프
 }
 ```
 
+```mermaid
+flowchart LR
+    C{"조건식"} -->|true| B["블록 실행"]
+    B --> C
+    C -->|false| N["블록 다음 문장"]
+```
+
 | Java | Python |
 |---|---|
 | `while (조건식) { ... }` | `while 조건식 :` + 들여쓰기 |

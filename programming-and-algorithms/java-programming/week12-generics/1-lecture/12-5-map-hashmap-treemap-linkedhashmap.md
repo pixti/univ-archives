@@ -29,6 +29,17 @@
 | `TreeMap` | red-black 트리 (`SortedMap`) | **키의 정렬 순서** | `Comparable` 또는 `Comparator` |
 | `LinkedHashMap` | 해시 테이블 + 연결 리스트 | **추가한 순서** | `hashCode()`, `equals()` |
 
+```mermaid
+classDiagram
+    direction TB
+    class Map { <<interface>> }
+    class SortedMap { <<interface>> }
+    Map <|.. HashMap
+    HashMap <|-- LinkedHashMap
+    Map <|-- SortedMap
+    SortedMap <|.. TreeMap
+```
+
 > 💡 **참고:** 12-2의 Set과 짝을 이룬다. `HashSet`은 내부적으로 `HashMap`의 키 부분만 쓰고, `TreeSet`은 `TreeMap`, `LinkedHashSet`은 `LinkedHashMap`을 쓴다. 그래서 순서와 키 조건이 Set과 똑같다.
 
 ---
