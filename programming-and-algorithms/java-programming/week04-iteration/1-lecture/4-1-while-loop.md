@@ -1,6 +1,6 @@
 # 4-1. 반복문 1: while 문
 
-[🏠 4주차 학습 가이드](../README.md)
+[🏠 4주차 학습 가이드](../README.md) · 다음: [4-2. 반복문 2: do-while 문 ▶](4-2-do-while-loop.md)
 
 > 관련 코드: [`code/WhileTable.java`](code/WhileTable.java), [`code/WhileSum.java`](code/WhileSum.java), [`code/WhileProduct.java`](code/WhileProduct.java), [`code/MultiplicationTableWhile.java`](code/MultiplicationTableWhile.java), [`code/ContinueQuestion.java`](code/ContinueQuestion.java), [`code/ScoreProcessing.java`](code/ScoreProcessing.java), [`code/MenuCalculatorWhile.java`](code/MenuCalculatorWhile.java), [`code/NumberGuessing.java`](code/NumberGuessing.java)
 

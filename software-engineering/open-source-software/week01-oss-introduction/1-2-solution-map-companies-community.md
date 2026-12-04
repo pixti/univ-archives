@@ -1,6 +1,6 @@
 # 1-2. 오픈 소스 소프트웨어 솔루션 맵, 기업, 커뮤니티
 
-[🏠 1주차 학습 가이드](README.md) · [◀ 1-1. 오픈 소스 소프트웨어 개념](1-1-oss-concepts.md)
+[🏠 1주차 학습 가이드](README.md) · [◀ 1-1. 오픈 소스 소프트웨어 개념](1-1-oss-concepts.md) · 다음 주차: [2주차 LINUX 실습 환경 구축 ▶](../week02-linux-setup/README.md)
 
 ---
 

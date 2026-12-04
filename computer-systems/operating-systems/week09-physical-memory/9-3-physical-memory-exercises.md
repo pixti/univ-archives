@@ -1,6 +1,6 @@
 # 9-3. 🧮 물리 메모리 예제 풀이
 
-[🏠 9주차 학습 가이드](README.md) · [◀ 9-2. 메모리 분할 방식](9-2-memory-partitioning.md)
+[🏠 9주차 학습 가이드](README.md) · [◀ 9-2. 메모리 분할 방식](9-2-memory-partitioning.md) · 다음 주차: [10주차 가상 메모리와 페이지 교체 알고리즘 ▶](../week10-virtual-memory/README.md)
 
 ---
 

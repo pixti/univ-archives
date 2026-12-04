@@ -1,6 +1,6 @@
 # 3-1. 조건문 1: if 문
 
-[🏠 3주차 학습 가이드](../README.md)
+[🏠 3주차 학습 가이드](../README.md) · 다음: [3-2. 조건문 2: if 문 실습 ▶](3-2-if-statement-practice.md)
 
 > 관련 코드: [`code/Qualification.java`](code/Qualification.java), [`code/Grade.java`](code/Grade.java), [`code/Median.java`](code/Median.java), [`2-quiz/ConditionalQuiz.java`](../2-quiz/ConditionalQuiz.java)
 

@@ -1,6 +1,6 @@
 # 5-1. 배열 1: 배열이란? · 배열 선언 및 생성 · 배열 사용
 
-[🏠 5주차 학습 가이드](../README.md)
+[🏠 5주차 학습 가이드](../README.md) · 다음: [5-2. 배열 2: 배열 정렬 · 배열 탐색 ▶](5-2-array-sorting-searching.md)
 
 > 관련 코드: [`code/ArrayBasics.java`](code/ArrayBasics.java), [`code/ReferenceArray.java`](code/ReferenceArray.java), [`code/ArrayTypicalUsage.java`](code/ArrayTypicalUsage.java), [`code/ReadIntoArray.java`](code/ReadIntoArray.java), [`code/ScoreStatistics.java`](code/ScoreStatistics.java), [`2-quiz/ArrayQuiz.java`](../2-quiz/ArrayQuiz.java)
 

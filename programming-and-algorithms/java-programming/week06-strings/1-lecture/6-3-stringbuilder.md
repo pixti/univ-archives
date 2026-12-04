@@ -1,6 +1,6 @@
 # 6-3. 문자열 3: StringBuilder 클래스
 
-[🏠 6주차 학습 가이드](../README.md)
+[🏠 6주차 학습 가이드](../README.md) · [◀ 6-2. 문자열 2: 문자열 분리 (split) · 문자열 포맷 · String 실습](6-2-split-format-practice.md) · 다음: [6-4. 문자열 4: 정규식 관련 클래스 (String.matches · Pattern · Matcher) ▶](6-4-regex-pattern-matcher.md)
 
 > 관련 코드: [`code/StringBuilderCapacity.java`](code/StringBuilderCapacity.java), [`code/StringBuilderMethods.java`](code/StringBuilderMethods.java), [`code/SearchReplaceBuilder.java`](code/SearchReplaceBuilder.java), [`2-quiz/StringQuiz.java`](../2-quiz/StringQuiz.java) (8, 9, 11번)
 

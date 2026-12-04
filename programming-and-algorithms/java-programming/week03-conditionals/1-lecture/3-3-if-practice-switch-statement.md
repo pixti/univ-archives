@@ -1,6 +1,6 @@
 # 3-3. 조건문 3: if 문 실습 · switch 문
 
-[🏠 3주차 학습 가이드](../README.md)
+[🏠 3주차 학습 가이드](../README.md) · [◀ 3-2. 조건문 2: if 문 실습](3-2-if-statement-practice.md) · 다음 주차: [4주차 반복문 (while · do-while · for) ▶](../../week04-iteration/README.md)
 
 > 관련 코드: [`code/OddEven.java`](code/OddEven.java), [`code/FruitType.java`](code/FruitType.java), [`code/CalculatorSwitch.java`](code/CalculatorSwitch.java), [`code/Month.java`](code/Month.java), [`2-quiz/ConditionalQuiz.java`](../2-quiz/ConditionalQuiz.java)
 
