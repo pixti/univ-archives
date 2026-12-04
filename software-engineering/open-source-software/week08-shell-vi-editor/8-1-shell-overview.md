@@ -9,6 +9,15 @@
 - **쉘(Shell)** 은 커널과 사용자 사이의 **인터페이스** 역할을 한다.
 - 사용자로부터 명령을 받아 해석하고 프로그램을 실행한다.
 
+```mermaid
+flowchart LR
+    U["👤 사용자"] -->|명령 입력| SH["쉘<br/>(명령 해석)"]
+    SH -->|시스템 호출| K["커널"]
+    K --> HW["하드웨어"]
+    K -->|결과| SH
+    SH -->|출력| U
+```
+
 ### Shell의 기능
 
 | 기능 | 설명 |
@@ -70,9 +79,14 @@ oss@Ubuntu:~$ chsh -s /bin/sh oss      ← 성공
 - **로그인 쉘**: 로그인할 때 실행되는 쉘
 - **서브 쉘**: 쉘 안에서 다시 실행한 쉘. `exit` 또는 `Ctrl+D`로 끝내면 이전 쉘로 돌아간다.
 
-```text
-login ─▶ bash (login shell) ─▶ sh (sub shell) ─▶ dash (sub shell)
-logout ◀── exit, ^d ◀───────── exit, ^d ◀─────── exit, ^d
+```mermaid
+flowchart LR
+    LI(["login"]) --> BA["bash<br/>(login shell)"]
+    BA -->|sh| SH["sh<br/>(sub shell)"]
+    SH -->|dash| DA["dash<br/>(sub shell)"]
+    DA -.->|"exit, ^d"| SH
+    SH -.->|"exit, ^d"| BA
+    BA -.->|"exit, ^d"| LO(["logout"])
 ```
 
 ```text

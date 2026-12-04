@@ -123,6 +123,16 @@ Matcher 객체를 만든 뒤 `matches`, `lookingAt`, `find`로 검사한다. 세
 
 일치한 위치나 정보는 `start`, `end`, `group` 메소드로 얻는다.
 
+```mermaid
+flowchart LR
+    R["정규식 문자열<br/>&quot;(cat|dog)&quot;"] -->|"Pattern.compile()"| P["Pattern 객체"]
+    P -->|"p.matcher(input)"| M["Matcher 객체"]
+    M --> X{"matches() · lookingAt() · find()"}
+    X -->|true| G["start() · end() · group()<br/>위치와 내용 얻기"]
+    G -->|"find()를 다시 호출 → 다음 일치"| X
+    X -->|false| E["끝"]
+```
+
 | 메소드 | 의미 |
 |---|---|
 | `start()` | 일치한 부분의 시작 인덱스 |

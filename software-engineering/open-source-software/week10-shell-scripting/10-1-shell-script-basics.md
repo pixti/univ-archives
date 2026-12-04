@@ -36,6 +36,15 @@ fi
    - `-rw-rw-r--` → `-rwx--x--x`(711) 또는 `-rwxr-xr-x`(755)
 4. 쉘 스크립트를 실행하고 수정한다.
 
+```mermaid
+flowchart LR
+    A["① vi name.sh<br/>작성"] --> B["② .sh로 저장"]
+    B --> C["③ chmod 711 · 755<br/>실행 권한"]
+    C --> D["④ ./name.sh<br/>실행"]
+    D -->|오류 · 수정| A
+    B -.->|"bash name.sh<br/>(실행 권한 없어도 됨)"| D
+```
+
 ```text
 oss@Ubuntu:~$ vi name.sh
 oss@Ubuntu:~$ ls -l name.sh
