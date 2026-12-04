@@ -18,7 +18,7 @@
 | 14-2 | [다중 접속 프로토콜](14-2-multiple-access-protocols.md) | 점대점 · 브로드캐스트 링크, 충돌과 오류, 다중화 vs 다중 접속, TDMA · FDMA, Slotted · Pure ALOHA 효율, CSMA, CSMA/CD와 이진 지수 백오프, 폴링 · 토큰 패싱 |
 | 14-3 | [MAC 주소, ARP, 이더넷, 스위치](14-3-mac-arp-ethernet-switch.md) | 48비트 MAC 주소, ARP 테이블과 질의 · 응답, A → R → B 주소 변화, 이더넷 토폴로지와 프레임 구조, 비신뢰성, 스위치 자가 학습 · 필터링 · 포워딩, 다중 스위치 예제, 스위치 vs 라우터 |
 | 14-4 | [무선 MAC 프로토콜 (CSMA/CA)](14-4-wireless-mac-csma-ca.md) | LLC와 MAC, 무선의 특징, 숨은 단말 문제, DCF · PCF, DIFS와 백오프 타이머, ACK 재전송, AP와 802.11 프레임의 주소 4개 |
-| 14-5 | [VLAN과 L4 · L7 스위치](14-5-vlan-l4-l7-switch.md) | VLAN 개념과 도입 목적, 포트 기반 VLAN, 802.1Q 태그, Access · Trunk 포트, Inter-VLAN 라우팅(Router-on-a-stick, L3 스위치), L4 · L7 스위치의 부하 분산과 비교, 계층별 장비 정리 |
+| 14-5 | [VLAN과 L4 · L7 스위치](14-5-vlan-l4-l7-switch.md) | 5계층과 L2 · L3 · L4 · L7의 대응, VLAN 도입 목적, VLAN별 스위치 테이블, 802.1Q 태그, Access · Trunk 포트와 Native VLAN, Inter-VLAN 라우팅(Router-on-a-stick, L3 스위치 SVI), L4 부하 분산(NAT · DSR, 헬스 체크, SYN Flood 방어), L7 콘텐츠 분산 · 쿠키 세션 유지 · SSL 오프로드, L2 \~ L7 비교 |
 
 ## 핵심 정리
 
