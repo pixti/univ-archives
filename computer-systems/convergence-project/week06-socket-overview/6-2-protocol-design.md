@@ -122,7 +122,7 @@ Connection: keep-alive\r\n
 - 바이너리는 미리 "어디서 어디까지가 어떤 정보"라는 **양식에 대한 합의**가 필요하다. UDP는 헤더가 8바이트라고 합의했으므로 9바이트째부터는 무조건 데이터이다.
 - TCP는 헤더 길이가 가변(옵션)이다. 그래서 헤더 길이 정보가 또 필요하다. 그래야 헤더의 끝 지점을 파악할 수 있다.
 
-→ 컴퓨터네트워크 [6-2 UDP와 체크섬 - UDP 세그먼트 헤더](../../computer-network/week06-07-transport-layer/6-2-udp-and-checksum.md#2-udp-세그먼트-헤더), [9-1 TCP 세그먼트 구조](../../computer-network/week09-tcp-control/9-1-tcp-overview-and-segment.md#3-tcp-세그먼트-구조)
+→ 컴퓨터네트워크 [6-2 UDP와 체크섬 - UDP 세그먼트 헤더](../../computer-network/week06-transport-layer/6-2-udp-and-checksum.md#2-udp-세그먼트-헤더), [9-1 TCP 세그먼트 구조](../../computer-network/week09-tcp-control/9-1-tcp-overview-and-segment.md#3-tcp-세그먼트-구조)
 
 > 💡 **참고:** 1087을 2바이트로 쓰면 `04 3F`이다. 큰 자리 바이트(`04`)를 먼저 보내는 것이 **네트워크 바이트 순서**(빅 엔디안)이다([6-4](6-4-socket-basics.md#6-주의-사항-다른-언어로-만든-프로그램과-통신)). 자바의 `DataOutputStream.writeShort(1087)`도 `04 3F`를 쓴다(직접 확인).
 
