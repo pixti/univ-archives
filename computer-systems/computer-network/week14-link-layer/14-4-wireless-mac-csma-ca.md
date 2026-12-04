@@ -1,6 +1,6 @@
 # 14-4. 무선 MAC 프로토콜 (Wi-Fi, CSMA/CA)
 
-[🏠 14주차 학습 가이드](README.md) · [◀ 14-3. MAC 주소, ARP, 이더넷, 스위치](14-3-mac-arp-ethernet-switch.md)
+[🏠 14주차 학습 가이드](README.md) · [◀ 14-3. MAC 주소, ARP, 이더넷, 스위치](14-3-mac-arp-ethernet-switch.md) · 다음: [14-5. VLAN과 L4 · L7 스위치 ▶](14-5-vlan-l4-l7-switch.md)
 
 ---
 
@@ -293,4 +293,4 @@ sequenceDiagram
 
 ---
 
-[🏠 14주차 학습 가이드](README.md) · [◀ 14-3. MAC 주소, ARP, 이더넷, 스위치](14-3-mac-arp-ethernet-switch.md)
+[🏠 14주차 학습 가이드](README.md) · [◀ 14-3. MAC 주소, ARP, 이더넷, 스위치](14-3-mac-arp-ethernet-switch.md) · 다음: [14-5. VLAN과 L4 · L7 스위치 ▶](14-5-vlan-l4-l7-switch.md)
