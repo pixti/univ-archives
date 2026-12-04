@@ -224,6 +224,8 @@ user4 testgrp1
 
 ## 4. 소유자·소유 그룹 변경: `chown`, `chgrp`
 
+- 4주차 [4-3](../week04-file-process-commands/4-3-file-attribute-commands.md#5-소유자-변경-chown-소유-그룹-변경-chgrp)에서 처음 배운 명령이다. 소유자 · 그룹은 [4-3 권한 표기](../week04-file-process-commands/4-3-file-attribute-commands.md#2-파일의-접근-권한-표기-방식)의 9자리 중 소유자 · 그룹 자리가 **누구에게** 적용되는지를 정한다.
+
 ```text
 chown [옵션] 사용자계정 파일명또는디렉터리명
 chgrp [옵션] 그룹 파일명또는디렉터리명

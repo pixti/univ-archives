@@ -33,6 +33,8 @@ oss@Ubuntu:~$ ./a.out
 Hello, World.
 ```
 
+- 💡 디스크에 만들어진 실행 파일이 운영체제의 **프로그램**이고, `./a.out`으로 실행해 메모리에 올라간 것이 **프로세스**이다(운영체제 [4-1](../../../computer-systems/operating-systems/week04-process-thread/4-1-process.md#1-프로그램-program)). 자바는 `javac`로 기계어 대신 바이트코드(`.class`)를 만들고 `java` 명령(JVM)이 실행한다(자바프로그래밍 [7-6](../../../programming-and-algorithms/java-programming/week07-classes/1-lecture/7-6-packages.md#3-콘솔창에서-직접-컴파일-및-실행)).
+
 ---
 
 ## 2. 단일 모듈 프로그램

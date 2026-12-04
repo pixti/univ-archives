@@ -8,6 +8,7 @@
 
 - **쉘(Shell)** 은 커널과 사용자 사이의 **인터페이스** 역할을 한다.
 - 사용자로부터 명령을 받아 해석하고 프로그램을 실행한다.
+- 쉘이 커널에 일을 시키는 통로가 **시스템 호출**이다(운영체제 [2-3](../../../computer-systems/operating-systems/week02-os-introduction/2-3-kernel.md#2-커널의-역할)). 명령을 실행할 때 쉘은 `fork()`로 자식 프로세스를 만들고 `exec()`로 그 명령을 실행한다(운영체제 [4-3](../../../computer-systems/operating-systems/week04-process-thread/4-3-thread-unix.md#22-fork-프로세스-생성)).
 
 ```mermaid
 flowchart LR
@@ -43,6 +44,7 @@ flowchart LR
 ### 기본 쉘(로그인 쉘) 확인
 
 - `grep <사용자계정> /etc/passwd`로 확인한다. 해당 사용자 정보의 **가장 마지막 항목**이 로그인 쉘이다.
+  - `/etc/passwd`의 각 필드는 [6-1](../week06-user-filesystem-commands/6-1-user-management.md#2-사용자-계정-정보-파일-etcpasswd)에서 배웠다. 마지막 필드가 로그인 쉘이다.
 - 프롬프트 모양으로도 알 수 있다. `$`는 sh, bash, ksh이고 `%`는 csh이다.
 
 ---
@@ -78,6 +80,7 @@ oss@Ubuntu:~$ chsh -s /bin/sh oss      ← 성공
 
 - **로그인 쉘**: 로그인할 때 실행되는 쉘
 - **서브 쉘**: 쉘 안에서 다시 실행한 쉘. `exit` 또는 `Ctrl+D`로 끝내면 이전 쉘로 돌아간다.
+  - 서브 쉘은 지금 쉘의 **자식 프로세스**이다. 그래서 `exit`하면 부모 쉘로 돌아간다(운영체제 [4-1 프로세스 계층 구조](../../../computer-systems/operating-systems/week04-process-thread/4-1-process.md#5-프로세스-계층-구조)). `export`한 환경 변수만 자식에게 전달되는 것도 이 부모-자식 관계 때문이다([8-2](8-2-shell-environment.md#1-쉘-환경-변수-확인)).
 
 ```mermaid
 flowchart LR

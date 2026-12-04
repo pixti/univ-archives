@@ -20,10 +20,10 @@
 |---|---|
 | **메시지 전달** | **메시지 큐**: 운영체제가 제공하는 FIFO 데이터 구조로 메시지를 전달<br>**파이프**: 데이터를 직렬화하여 전달하는 **단방향** 통신 채널. **익명 파이프**(anonymous pipe)는 주로 부모-자식 프로세스 간, **네임드 파이프**(named pipe, FIFO)는 이름이 있어 관계없는 프로세스 간 통신에 사용<br>**소켓**: **양방향** 통신 |
 | **공유 메모리** | 프로세스들이 메모리의 특정 영역을 공유하여 데이터를 교환한다. **가장 빠른** IPC 방식으로 대량 데이터 처리에 적합하지만, 동시에 접근하면 데이터가 잘못되므로 **동기화**(세마포어, 뮤텍스)가 필요하다. |
-| **시그널** | 간단한 알림이나 이벤트(특정 이벤트 발생)를 전달한다. **데이터는 전달하지 않는다.** |
+| **시그널** | 간단한 알림이나 이벤트(특정 이벤트 발생)를 전달한다. **데이터는 전달하지 않는다.** 리눅스의 `kill`(SIGTERM), `kill -9`(SIGKILL)이 시그널을 보내는 명령이다(오픈소스소프트웨어 [4-4](../../../software-engineering/open-source-software/week04-file-process-commands/4-4-process-commands.md#4-linux-시그널signal)). |
 | **(공유) 파일** | 두 프로세스가 같은 파일을 읽고 쓰며 데이터를 교환한다. 간단하지만 디스크를 쓰므로 느리고 동기화 문제가 있다. |
 | **메모리 매핑** | 파일이나 장치 내용을 메모리에 매핑하여 공유한다(`mmap` 함수). 파일 내용을 효율적으로 공유한다. |
-| **소켓 통신** | TCP · UDP를 이용한 네트워크 기반 통신. 같은 컴퓨터 안(로컬 소켓, 127.0.0.1)과 다른 컴퓨터(네트워크 소켓) 모두 가능 |
+| **소켓 통신** | TCP · UDP를 이용한 네트워크 기반 통신(컴퓨터네트워크 [6-1](../../computer-network/week06-transport-layer/6-1-transport-services-and-multiplexing.md), 융합프로젝트 [6-4 소켓 기초](../../convergence-project/week06-socket-overview/6-4-socket-basics.md#1-소켓의-정의)). 같은 컴퓨터 안(로컬 소켓, 127.0.0.1)과 다른 컴퓨터(네트워크 소켓) 모두 가능 |
 | **메시지 브로커** | 중앙의 메시지 중계 시스템을 통해 간접적으로 데이터를 교환한다. |
 
 ```mermaid
@@ -134,6 +134,6 @@ sequenceDiagram
 | **소프트웨어 해결 방법** | 플래그 변수와 알고리즘 사용: **Dekker's 알고리즘**, **Peterson's 알고리즘** | 하드웨어 의존성 없음 | 구현 복잡, 성능 저하, 확장성 낮음 |
 | **하드웨어 해결 방법** | 원자적 명령어 사용: **Test-and-Set**, **Compare-and-Swap** | 빠르고 구현이 간단 | 특정 하드웨어에 종속 |
 | **운영체제 기반 해결** | **뮤텍스**, **세마포어**, **모니터**, **스핀락** | 효율적, 신뢰성 높음 | 운영체제마다 구현이 다를 수 있음 |
-| **언어 수준 동기화** | Java `synchronized`, Python `threading.Lock`, C# `lock` | 간단하고 읽기 쉬움 | 언어에 종속 |
+| **언어 수준 동기화** | Java `synchronized`(융합프로젝트 [12-2](../../convergence-project/week12-multithreading/12-2-thread-synchronization.md#3-synchronized)), Python `threading.Lock`, C# `lock` | 간단하고 읽기 쉬움 | 언어에 종속 |
 
 - 상세 → [8-2. 임계 구역 문제 해결 방법](8-2-critical-section-solutions.md)

@@ -86,6 +86,8 @@ oss@Ubuntu:~$ cat /etc/fstab
 | dump | 덤프 관련 설정. 0: dump 불가, 1: dump 가능 |
 | pass | 점검 옵션. 0: 부팅할 때 `fsck` 안 함, 1: 루트 파일 시스템, 2: 루트 이외의 파일 시스템 |
 
+- 운영체제 [14-2](../../../computer-systems/operating-systems/week14-file-system/14-2-partition-file-structure.md#11-파티션-partition)에서 파티션(디스크를 논리적으로 나눔) → 포맷(파티션에 파일 시스템을 만듦) → 마운트(디렉터리 트리에 연결)의 순서를 개념으로 배운다.
+
 ### 마운트 관련 명령: `mount`, `umount`
 
 ```text
