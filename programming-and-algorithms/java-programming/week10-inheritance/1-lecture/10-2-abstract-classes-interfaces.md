@@ -160,6 +160,11 @@ Java 8부터 인터페이스 안에 `static` 메서드를 선언하고 구현할
   그래서 "인터페이스에는 일반 메소드가 없다"는 Java 7까지의 설명이다. 시험은 수업 기준으로 답한다.
 - `x`는 `static final`이므로 `IShape.x`로 쓰고, 값을 바꿀 수 없다.
 
+- 인터페이스는 뒤에서 계속 쓰인다.
+  - 12주차 컬렉션은 `List`, `Set`, `Map` 같은 **인터페이스**와 그것을 구현한 클래스(`ArrayList`, `HashSet`, `HashMap`)로 이루어져 있다([12-2 컬렉션 계층 구조](../../week12-generics/1-lecture/12-2-collections-iterator-set.md#3-컬렉션-계층-구조)).
+  - `Comparable`을 구현하면 `compareTo()`를 반드시 재정의해야 한다는 것도 인터페이스의 규칙이다([12-2](../../week12-generics/1-lecture/12-2-collections-iterator-set.md#comparable-인터페이스와-compareto-자세히)).
+  - 💡 융합프로젝트의 MyBatis는 SQL과 짝지을 메소드만 선언한 **Mapper 인터페이스**를 쓰고([융합프로젝트 5-1](../../../../computer-systems/convergence-project/week05-mybatis/5-1-mybatis.md#7-mapper-인터페이스와-어노테이션)), 객체를 직렬화할 클래스는 `Serializable` 인터페이스를 구현한다([융합프로젝트 10-3](../../../../computer-systems/convergence-project/week10-socket-options/10-3-serialization-and-packet.md#2-자바-직렬화)). 쓰레드는 `Runnable` 인터페이스로 만들 수 있다([융합프로젝트 12-1](../../../../computer-systems/convergence-project/week12-multithreading/12-1-thread-basics.md#3-쓰레드-생성)).
+
 ---
 
 ## 3. 추상 클래스와 인터페이스의 공통점과 차이점

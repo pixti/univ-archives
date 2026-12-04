@@ -69,7 +69,7 @@ ServerSocket(int localPort, int queueLimit, InetAddress localAddr) throws IOExce
 
 - **`ServerSocket(포트번호)`** 가 가장 기본적인 방식이다. 왜 서버 IP를 넣지 않을까? "내 IP는 제공하지 않아도, 운영체제가 알아서 내 컴퓨터에 설정된 대로 해 주세요"라는 뜻이다.
 - 그다음으로 많이 쓰는 것이 빈 **`ServerSocket()`** 이다. `ServerSocket(포트번호)`는 TCP 옵션을 바꿀 수 없기 때문이다.
-- ★ TCP 옵션은 **`socket()`과 `bind()` 사이**, 즉 `bind()` 호출 전에 바꿔야 한다. (클라이언트는 `connect()` 호출 전에 바꿔야 한다고 7주차에 배웠다.)
+- ★ TCP 옵션은 **`socket()`과 `bind()` 사이**, 즉 `bind()` 호출 전에 바꿔야 한다. (클라이언트는 `connect()` 호출 전에 바꿔야 한다고 7주차에 배웠다, [7-2](../week07-tcp-client/7-2-socket-creation-and-connection.md).)
 
 ### ServerSocket 주요 메소드
 
@@ -431,7 +431,7 @@ Good bye
 📝 여러 클라이언트가 서버에 접속하면?
 
 - `accept()`는 운영체제의 핸드셰이크가 끝난 연결을 **하나 꺼내 오는** 메소드이다. 이 코드에서는 **한 번만** 호출된다. 즉 첫 번째 클라이언트만 서비스하고 두 번째 클라이언트부터는 안 된다.
-- 또 다른 문제: **동시에** 서비스할 수 없다. 멀티스레드를 적용해야 한다(아직 배우지 않았다, 12주차).
+- 또 다른 문제: **동시에** 서비스할 수 없다. 멀티스레드를 적용해야 한다(아직 배우지 않았다, [12-3 멀티 쓰레드 에코 서버](../week12-multithreading/12-3-multithreaded-servers.md#1-멀티-쓰레드-에코-서버)).
 - 멀티스레드 말고 쉽게 하려면 `while`문으로 순차적으로 반복하는 **반복 서버**를 구현할 수 있다. 현실적으로 쓰지는 않는다.
 
 > 💡 **참고:** 실제로 클라이언트 두 개를 동시에 접속시켜 보면, 두 번째 클라이언트도 `Connection successful`까지는 나온다. 연결은 운영체제가 맺어 accept 큐에 넣어 두기 때문이다. 하지만 서버가 꺼내 주지 않으므로 답을 받지 못하고, 서버가 끝나며 대기 소켓을 닫으면 `Connection reset`이 난다. → [실행 결과](code/README.md#에코-서버-echoserver_tcp--echoclient_tcp)

@@ -45,7 +45,7 @@ try {
 }
 ```
 
-📝 수업 중: 이렇게 매번 똑같이 반복해서 쓰는 코드를 **보일러플레이트(boilerplate) 코드**라고 한다. 자주 쓰이지만 가독성을 떨어뜨린다. 아래의 try-with-resources, 2-2의 DAO, 3주차의 커넥션 풀, 5주차의 MyBatis가 모두 이 반복을 줄이는 방법이다.
+📝 수업 중: 이렇게 매번 똑같이 반복해서 쓰는 코드를 **보일러플레이트(boilerplate) 코드**라고 한다. 자주 쓰이지만 가독성을 떨어뜨린다. 아래의 try-with-resources, [2-2의 DAO](2-2-mvc-dao-dto.md#2-dto와-dao-), [3주차의 커넥션 풀](../week03-dbcp-transaction/3-1-connection-pool.md#2-데이터베이스-커넥션-풀-dbcp-), [5주차의 MyBatis](../week05-mybatis/5-1-mybatis.md#2-jdbc와-mybatis-비교-)가 모두 이 반복을 줄이는 방법이다.
 
 📝 수업 중: MySQL을 3307 포트로 설치했다면 `jdbc:mysql://localhost:3307/mydb`처럼 포트를 적는다(기본은 3306).
 
@@ -125,6 +125,8 @@ while (rs.next()) {   // rs.next() → 읽어 올 레코드가 있으면 true, �
 ### try-with-resources (Java 7) ★
 
 `finally`에서 null 검사를 하며 일일이 닫는 코드는 길고 실수하기 쉽다(→ [1주차 예제의 `finally` 버그](../week01-db-overview/code/README.md#jdbc로-board-테이블-조회하기)). Java 7부터는 **try-with-resources**가 권장되며 실제 현업 코드도 이 방식을 쓴다.
+
+- `finally`는 "예외가 나도 나지 않아도 항상 실행되는 블록"이었다(자바프로그래밍 [11-1 finally 블록](../../../programming-and-algorithms/java-programming/week11-exceptions/1-lecture/11-1-exception-handling-basics-order.md#2-finally-블록)). try-with-resources는 그 자원 정리를 `close()`(`AutoCloseable`)로 자동화한 것이다(자바프로그래밍 [9-3 소멸자](../../../programming-and-algorithms/java-programming/week09-constructors/1-lecture/9-3-constructors-and-destructors.md#7-소멸자)의 `finalize()` 대신 쓰는 방법).
 
 ```java
 try (

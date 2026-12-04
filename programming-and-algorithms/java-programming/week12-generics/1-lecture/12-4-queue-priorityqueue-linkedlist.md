@@ -233,7 +233,7 @@ Queue<Cat> catPriorityQueue2 = new PriorityQueue<Cat>(3, idComparator);
 | 코드 | 뜻 |
 |---|---|
 | `final Comparator<Cat> idComparator` | `Comparator<Cat>` 타입의 변수이다. `final`은 다른 Comparator를 다시 대입하지 못하게 막을 뿐이라 없어도 동작한다 |
-| `= new Comparator<Cat>() {` | 인터페이스는 `new`로 객체를 만들 수 없으므로, **이름 없는 클래스를 그 자리에서 정의하면서 객체를 만든다**(익명 클래스, 10강) |
+| `= new Comparator<Cat>() {` | 인터페이스는 `new`로 객체를 만들 수 없으므로, **이름 없는 클래스를 그 자리에서 정의하면서 객체를 만든다**(익명 클래스, [10-3](../../week10-inheritance/1-lecture/10-3-binding-anonymous-classes-casting-wrapper-classes.md#2-익명-내부-클래스)) |
 | `public int compare(Cat c1, Cat c2)` | 매개변수가 **2개**이다. `<Cat>`을 붙였으므로 `Object`가 아니라 `Cat`으로 받고, 형변환이 필요 없다 |
 | `return c2.size - c1.size;` | c1이 크면 음수 → c1이 앞 → **큰 것이 우선**(내림차순) |
 | `};` | 변수에 대입하는 문장의 끝이라 **세미콜론**이 필요하다 |

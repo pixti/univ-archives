@@ -126,7 +126,7 @@ bmkim3, 2016003, 50, 60, 70
 ```
 
 - ⚠ **주의:** 클래스 선언에서 `class` 키워드를 빠뜨리기 쉽다. `public StudentScoreTest {`는 컴파일 오류이고 `public class StudentScoreTest {`가 맞다.
-- 7강 방식과 비교
+- 7강 방식([7-1 학생 성적 클래스](../../week07-classes/1-lecture/7-1-class-definition-fields-methods.md#4-실습-학생-성적-클래스-정의하기))과 비교
   ```java
   // 7강: 객체를 만든 뒤 메소드로 값을 넣음 (2단계)
   students[0] = new Student();
@@ -325,6 +325,8 @@ class MyRectangle {
 
 - 강의 코드는 `MyRectangle()`까지만 보여 준다. 나머지 `MyRectangle(int x, int y, int w, int h)`도 `this(new MyPoint(x, y), w, h);`로 바꿀 수 있다. 전체 코드는 [`code/MyRectangleThisTest.java`](code/MyRectangleThisTest.java)에 넣었다. 실행 결과는 4절과 같다.
 
+- 자식 클래스의 생성자에서 **부모의** 생성자를 부를 때는 `this(...)` 대신 `super(...)`를 쓴다. 둘 다 생성자의 첫 줄에만 쓸 수 있다는 규칙이 같다([10-1 상위 클래스 생성자 호출](../../week10-inheritance/1-lecture/10-1-inheritance-access-control-overriding.md#4-상위-클래스-생성자-호출-순서)).
+
 ---
 
 ## 6. 상수 필드 및 정적 필드 초기화
@@ -453,13 +455,13 @@ class Cat {
 - 위 코드를 실행해도 "고양이가 소멸됨"은 **출력되지 않는다**. `c = null;` 주석을 풀어도 마찬가지다. 프로그램이 너무 빨리 끝나서 GC가 돌 기회가 없고, 프로그램 종료 시에는 `finalize`를 호출해 주지 않기 때문이다. 이것이 "소멸 시기를 정확히 알 수 없다"는 말의 뜻이다.
   `System.gc();`로 GC를 **요청**하면 보통 호출되는 것을 볼 수 있지만 이것도 보장은 아니다. → [`code/FinalizeTest.java`](code/FinalizeTest.java)
 - 레퍼런스가 끊겨 **아무 변수도 가리키지 않는 객체**가 GC 대상이 된다. `null` 대입 외에도 다른 객체를 대입하거나(`c = new Cat();`) 지역 변수의 블록이 끝나는 경우에도 대상이 된다.
-- `throws Throwable`은 `Object`의 `finalize()`가 `throws Throwable`로 선언되어 있어서 붙인 것이다. 위 코드처럼 `finalize()`를 직접 호출하지 않으면 없어도 된다(예외 처리는 11강).
-- `Object`의 `finalize()`는 `protected`인데 여기서는 `public`으로 재정의했다. 재정의할 때 접근 범위를 **넓히는 것**은 허용된다(10강 상속).
+- `throws Throwable`은 `Object`의 `finalize()`가 `throws Throwable`로 선언되어 있어서 붙인 것이다. 위 코드처럼 `finalize()`를 직접 호출하지 않으면 없어도 된다(예외 처리는 [11강](../../week11-exceptions/1-lecture/11-1-exception-handling-basics-order.md)).
+- `Object`의 `finalize()`는 `protected`인데 여기서는 `public`으로 재정의했다. 재정의할 때 접근 범위를 **넓히는 것**은 허용된다([10-1 메소드 재정의](../../week10-inheritance/1-lecture/10-1-inheritance-access-control-overriding.md#2-메소드-재정의-method-overriding)).
 - ⚠ **`finalize()`는 Java 9부터 deprecated, Java 18부터 "삭제 예정(for removal)"** 이다(JEP 421). JDK 25로 컴파일하면 다음 경고가 나온다.
   ```
   warning: [removal] finalize() in Object has been deprecated and marked for removal
   ```
-  호출 시점을 알 수 없고 성능 문제도 있기 때문이다. 실무에서는 파일·네트워크 같은 자원을 정리할 때 `close()` 메소드 + `try-with-resources`(`AutoCloseable`)를 쓴다(13강 파일 입출력). 수업에서는 "자바의 소멸자 = `finalize`"로 개념만 이해하면 된다.
+  호출 시점을 알 수 없고 성능 문제도 있기 때문이다. 실무에서는 파일·네트워크 같은 자원을 정리할 때 `close()` 메소드 + `try-with-resources`(`AutoCloseable`)를 쓴다(13강 파일 입출력). 융합프로젝트에서 DB 연결을 닫을 때 바로 이 방식을 쓴다([융합프로젝트 2-1 try-with-resources](../../../../computer-systems/convergence-project/week02-jdbc-mvc/2-1-jdbc-programming.md#try-with-resources-java-7-)). 수업에서는 "자바의 소멸자 = `finalize`"로 개념만 이해하면 된다.
 
 | | C++ | Java |
 |---|---|---|

@@ -25,6 +25,8 @@ public class Test1 {
 - 클래스의 진짜 이름(완전한 이름)은 `패키지명.클래스명`이다. 예: `bmkim.java.Test1`, `java.util.Scanner`. `import java.util.Scanner;`는 "Scanner라고만 써도 `java.util.Scanner`로 알아들어라"라는 뜻이다.
 - `package`문은 파일의 **첫 문장**이어야 한다(주석은 앞에 와도 된다). `import`문은 그 다음에 온다.
 
+- [2-1](../../week02-basics/1-lecture/2-1-program-structure-console-io-import.md#4-import-문의-필요성)에서 `Scanner`를 쓰려면 `import java.util.Scanner;`가 필요했다. `java.util`이 자바가 제공하는 패키지이고, 이 절에서는 패키지를 직접 만든다.
+
 ---
 
 ## 2. 이클립스에서의 패키지

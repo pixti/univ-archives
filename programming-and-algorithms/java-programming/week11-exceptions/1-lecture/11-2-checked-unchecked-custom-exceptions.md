@@ -73,7 +73,7 @@ The specified file is not present at the given path        ← C:/test.txt 가 �
 
 → [`code/CheckedExceptionDemo.java`](code/CheckedExceptionDemo.java)
 
-- `FileInputStream`은 파일을 1바이트씩 읽는 클래스다(13강 파일 입출력). `read()`는 읽은 바이트를 `int`로 돌려주고, 파일 끝이면 `-1`을 돌려준다.
+- `FileInputStream`은 파일을 1바이트씩 읽는 클래스다(13강 파일 입출력, 융합프로젝트 [6-3 바이트 스트림](../../../../computer-systems/convergence-project/week06-socket-overview/6-3-java-io-streams.md#4-바이트-스트림)). `read()`는 읽은 바이트를 `int`로 돌려주고, 파일 끝이면 `-1`을 돌려준다.
 - ⚠ **주의:** `FileNotFoundException`은 `IOException`의 **자식**이다. 그래서 `catch (IOException e)`를 먼저 쓰면 `FileNotFoundException`의 `catch`에 도달할 수 없어 컴파일 오류가 난다(`exception FileNotFoundException has already been caught`).
 - 강의 코드는 `fis.close()`를 `try` 안에 두었다. 읽다가 예외가 나면 `close()`가 건너뛰어지므로, 원래는 `finally`에서 닫거나 Java 7의 **try-with-resources**를 쓰는 것이 안전하다.
   ```java
@@ -208,6 +208,8 @@ flowchart TD
 → [`2-quiz/ExceptionQuiz.java`](../2-quiz/ExceptionQuiz.java) 2번
 
 **실무 보너스 상식:** 자바의 원래 철학에서는 복구 가능한 예외에 `extends Exception`을 권장하지만, 현대 자바 실무(Spring 등)에서는 `throws`를 메서드마다 적어야 하는 번거로움 때문에 사용자 정의 예외를 `extends RuntimeException`으로 만드는 경우도 많다.
+
+- 💡 checked 예외는 융합프로젝트에서 자주 만난다. JDBC의 `SQLException`([융합프로젝트 3-2](../../../../computer-systems/convergence-project/week03-dbcp-transaction/3-2-transaction-and-sql-exception.md#6-sql-오류와-경고-관리)), 소켓 입출력의 `IOException`, 쓰레드 `join()`의 `InterruptedException`([융합프로젝트 12-1](../../../../computer-systems/convergence-project/week12-multithreading/12-1-thread-basics.md#4-쓰레드-종료))이 모두 checked 예외라서 `try-catch`나 `throws`가 필요하다.
 
 ---
 

@@ -105,7 +105,9 @@ Arrays.sort(b, Collections.reverseOrder());
 - `Collections`는 `java.util.Collections`이다. `import java.util.Collections;`가 필요하다.
 - `Collections.reverseOrder()`는 "**반대 순서로 비교**하는 규칙(Comparator)"을 만들어 준다. sort는 이 규칙에 따라 정렬한다.
 - `int[]`에는 이 방법을 쓸 수 없다. Comparator는 **객체**끼리 비교하는 규칙이라 기본형 `int`에는 적용되지 않는다. 그래서 2번처럼 뒤집거나, `Integer[]`(int를 감싼 객체 배열)로 만들어야 한다.
-- 문자열은 사전 순(정확히는 유니코드 순)으로 비교된다.
+- 문자열은 사전 순(정확히는 유니코드 순)으로 비교된다. `String`이 `compareTo()`로 크기를 비교할 수 있기 때문이다([6-1](../../week06-strings/1-lecture/6-1-string-creation-comparison-search-manipulation.md#4-문자열-비교-compareto)).
+- `Integer[]`의 `Integer`는 `int`를 감싼 **Wrapper 클래스**이다([10-3](../../week10-inheritance/1-lecture/10-3-binding-anonymous-classes-casting-wrapper-classes.md#6-wrapper-클래스)).
+- 직접 만든 클래스를 정렬하려면 그 클래스에 기본 순서를 정해 주는 **Comparable**([12-2](../../week12-generics/1-lecture/12-2-collections-iterator-set.md#comparable-인터페이스와-compareto-자세히))이나, 원하는 순서를 따로 넘기는 **Comparator**([12-4](../../week12-generics/1-lecture/12-4-queue-priorityqueue-linkedlist.md#comparator-인터페이스와-compare-자세히))를 쓴다. `Collections.reverseOrder()`가 돌려주는 것이 바로 Comparator이다.
 
 ---
 
