@@ -12,6 +12,7 @@ flowchart LR
 ```
 
 - Power ON → ROM BIOS까지는 **PC 부팅**, Boot Loader부터 login prompt까지는 **LINUX 부팅** 단계이다.
+- 부트 로더가 불러오는 커널이 운영체제의 핵심이다(운영체제 [2-3](../../../computer-systems/operating-systems/week02-os-introduction/2-3-kernel.md#1-커널이란)). 커널이 처음 실행하는 systemd(PID 1)가 모든 프로세스의 조상이 되고([운영체제 4-1](../../../computer-systems/operating-systems/week04-process-thread/4-1-process.md#5-프로세스-계층-구조)), 부팅 중에 `/etc/fstab`에 적힌 파일 시스템을 자동으로 마운트한다([6-3](6-3-filesystem.md#4-파일-시스템-마운트)).
 
 ### 1.1 ROM-BIOS (Basic Input/Output System) 단계
 

@@ -49,6 +49,8 @@ flowchart TB
 
 - 💡 **참고**: 힙도 프로세스의 메모리이므로 스레드들이 공유한다(강의 자료 그림은 코드 · 데이터 · 파일만 표시).
 
+- 💡 자바 쓰레드도 같은 구조이다. 쓰레드마다 스택을 따로 갖고, 힙과 데이터(static) 영역은 공유한다(융합프로젝트 [12-1 자바 메모리 구조](../../convergence-project/week12-multithreading/12-1-thread-basics.md#자바-메모리-구조)). 공유 영역 때문에 동기화가 필요해진다([융합프로젝트 12-2](../../convergence-project/week12-multithreading/12-2-thread-synchronization.md#1-임계-영역과-동기화-문제)).
+
 ### 1.2 프로세스와 스레드 비교
 
 | 비교 항목 | 프로세스 | 스레드 |
@@ -243,6 +245,9 @@ sequenceDiagram
     C-->>P: exit(0) → 부모를 깨움
     P->>P: 종료 상태 확인, 출력
 ```
+
+- 쉘이 명령을 실행하는 과정이 바로 이 세 호출이다. bash가 `fork()`로 자신을 복제하고, 자식이 `exec()`로 `ls` 같은 프로그램으로 바뀌며, bash는 `wait()`로 끝나기를 기다린다(포그라운드). 명령 뒤에 `&`를 붙이면 기다리지 않고 바로 다음 명령을 받는다(백그라운드, 오픈소스소프트웨어 [4-4 작업 제어](../../../software-engineering/open-source-software/week04-file-process-commands/4-4-process-commands.md#7-linux-프로세스-작업-제어)). 쉘 안에서 `sh`를 입력해 서브 쉘을 띄우는 것도 같은 원리이다([8-1](../../../software-engineering/open-source-software/week08-shell-vi-editor/8-1-shell-overview.md#32-로그인-쉘과-서브-쉘)).
+- 💡 자바에는 `fork()`처럼 프로세스를 복제하는 API가 없어서, 클라이언트마다 쓰레드를 만들어 동시에 서비스한다(융합프로젝트 [6-1](../../convergence-project/week06-socket-overview/6-1-network-programming-overview.md#3-서버-구현-기술), [12-3 멀티 쓰레드 에코 서버](../../convergence-project/week12-multithreading/12-3-multithreaded-servers.md#1-멀티-쓰레드-에코-서버)).
 
 ### 2.6 스레드 생성
 

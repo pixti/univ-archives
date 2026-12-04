@@ -101,6 +101,9 @@ oss@Ubuntu:~$ chmod 777 dir1/text1
 -rwxrwxrwx 2 oss oss 221 12월 31  2026 text1
 ```
 
+- 운영체제 [14-2 유닉스 chmod](../../../computer-systems/operating-systems/week14-file-system/14-2-partition-file-structure.md#3-유닉스-chmod)에서도 같은 권한 표기와 숫자 모드를 다룬다. 권한 정보는 파일의 inode에 저장된다([4-1](4-1-linux-files.md#5-linux-파일-시스템의-파일-구조)).
+- 이 권한은 10주차에 쉘 스크립트를 실행할 때 다시 쓴다. 스크립트를 `./name.sh`로 실행하려면 `chmod 711`이나 `755`로 실행 권한(x)을 줘야 한다([10-1](../week10-shell-scripting/10-1-shell-script-basics.md#2-쉘-스크립트-파일-생성-절차)).
+
 ---
 
 ## 4. 기본 접근 권한 확인 및 변경: `umask`
@@ -130,5 +133,7 @@ oss@Ubuntu:~$ ls -l masktest.txt
 ---
 
 ## 5. 소유자 변경: `chown`, 소유 그룹 변경: `chgrp`
+
+- 6주차 [6-2](../week06-user-filesystem-commands/6-2-user-group-commands.md#4-소유자소유-그룹-변경-chown-chgrp)에서 사용자와 그룹을 직접 만든 뒤 이 명령을 다시 쓴다.
 
 파일의 소유자와 그룹을 바꾸는 명령은 사용자 관리와 함께 [6주차 6-2](../week06-user-filesystem-commands/6-2-user-group-commands.md#4-소유자소유-그룹-변경-chown-chgrp)에서 다룬다.

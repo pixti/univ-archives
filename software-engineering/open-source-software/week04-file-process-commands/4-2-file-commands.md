@@ -229,6 +229,8 @@ lrwxrwxrwx 1 oss oss  10  9월 20 15:30 text1.sl -> dir1/text1
 
 ### 하드 링크와 심볼릭 링크의 차이
 
+- inode는 [4-1](4-1-linux-files.md#5-linux-파일-시스템의-파일-구조)에서 "파일 = 파일명 + inode + 데이터 블록"으로 배운 구조체이다. 하드 링크는 파일명만 하나 더 붙이고 같은 inode를 쓰기 때문에 inode 번호가 같다.
+
 ```mermaid
 flowchart LR
     subgraph H["하드 링크 (ln)"]
