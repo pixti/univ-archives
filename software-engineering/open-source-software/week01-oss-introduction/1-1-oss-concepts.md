@@ -35,10 +35,15 @@
 
 ### 소프트웨어의 분류
 
-```text
-┌───────────── 비공개 SW ─────────────┐   ┌──── 공개 SW ────┐
-│  상용 SW   Freeware   Shareware   ADware │   │ Open Source Software │
-└──────────────────────────────────────┘   └──────────────────┘
+```mermaid
+flowchart TD
+    SW["소프트웨어"] --> C["비공개 SW<br/>(소스 코드 비공개)"]
+    SW --> O["공개 SW"]
+    C --> C1["상용 SW"]
+    C --> C2["Freeware"]
+    C --> C3["Shareware"]
+    C --> C4["ADware"]
+    O --> O1["Open Source Software"]
 ```
 
 | 구분 | 설명 |
@@ -89,6 +94,15 @@
 | Apache license | ○ | ○ | ○ | ○ | X |
 
 - ★ 다섯 라이선스는 모두 무료 이용, 배포, 소스 코드 취득 · 수정을 허용한다. 차이는 **2차적 저작물을 다시 공개할 의무**에 있다. GPL, LGPL, MPL은 재공개 의무가 있고, BSD와 Apache는 없다.
+
+**2차적 저작물을 배포할 때 공개해야 하는 범위**를 그림으로 보면 아래와 같다. 위에서 아래로 갈수록 조건이 느슨하다.
+
+```mermaid
+flowchart TD
+    GPL["GPL<br/>GPL 코드를 일부라도 쓰면<br/>프로그램 전체 공개"] --> LGPL["LGPL<br/>라이브러리로 쓰기만 하면 공개 X (사용 사실만 명시)<br/>수정 · 파생 라이브러리는 공개"]
+    LGPL --> MPL["MPL<br/>파일 단위 공개<br/>(MPL 코드가 들어간 파일만)"]
+    MPL --> BA["BSD · Apache<br/>재공개 의무 없음"]
+```
 
 ### 4.1 GNU GPL (General Public License)
 
