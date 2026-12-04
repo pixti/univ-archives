@@ -26,9 +26,10 @@
 | 11 | [NAT, DHCP, IP 프로토콜 (Chapter 4)](week11-ip-protocol/README.md) | NAT 유형과 PAT, DHCP 메시지와 Relay Agent, IPv4 헤더, MTU·MSS, 단편화, IPv6, 터널링 | 기말 |
 | 12 | [라우팅 프로토콜 기본 개념](week12-routing-basics/README.md) | 라우팅 테이블, 정적·디폴트·동적 라우팅, IGP·EGP와 AS, 관리 거리, 메트릭 | 기말 |
 | 13 | [동적 라우팅 프로토콜](week13-dynamic-routing/README.md) | RIP, OSPF(Dijkstra, Area), BGP(AS-PATH, NEXT-HOP, 경로 선택) | 기말 |
+| 14 | [링크 계층 (Chapter 6)](week14-link-layer/README.md) | 패리티 · CRC, 다중 접속(TDMA · FDMA, ALOHA, CSMA/CD, 폴링 · 토큰), MAC 주소와 ARP, 이더넷 프레임, 스위치 자가 학습, 무선 CSMA/CA와 802.11 주소 | 기말 |
 
 - 8주차는 중간고사이다. 중간고사 범위는 Chapter 3의 3.4까지, 기말고사 범위는 3.5부터이다.
-- 14주차(Chapter 6, 링크 계층)는 수업이 끝난 뒤 추가할 예정이다.
+- 15주차(전송 매체)는 정리가 끝나면 추가할 예정이다.
 
 ## 📁 구조
 
