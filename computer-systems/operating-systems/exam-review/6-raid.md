@@ -79,6 +79,12 @@ N = 6, S = 1TB를 공식에 넣는다.
 | **RAID 60** | 최소 8개 필요 | **구성 불가** | - |
 
 ```mermaid
+---
+config:
+  themeVariables:
+    xyChart:
+      plotColorPalette: "#4C6EF5"
+---
 xychart-beta
     title "1TB × 6개: 모드별 사용 가능 용량 (TB)"
     x-axis ["RAID 0", "RAID 1", "RAID 5", "RAID 6", "RAID 01", "RAID 10", "RAID 50"]

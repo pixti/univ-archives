@@ -284,8 +284,8 @@ th.start();                                 // ④ 쓰레드 시작
 
 ```mermaid
 gantt
-    dateFormat X
-    axisFormat %s
+    dateFormat x
+    axisFormat %Q
     title 프로그램과 쓰레드의 종료 시점 (쓰레드는 서로 독립적으로 실행)
     section main 쓰레드
     main()            :0, 3

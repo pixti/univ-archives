@@ -49,8 +49,8 @@
 ```mermaid
 gantt
     title FCFS
-    dateFormat X
-    axisFormat %s
+    dateFormat x
+    axisFormat %Q
     section CPU
     A : 0, 7
     B : 7, 12
@@ -85,8 +85,8 @@ gantt
 ```mermaid
 gantt
     title SJF
-    dateFormat X
-    axisFormat %s
+    dateFormat x
+    axisFormat %Q
     section CPU
     A : 0, 7
     C : 7, 9
@@ -150,8 +150,8 @@ $$\text{우선순위(응답비)} = \frac{\text{대기 시간} + \text{작업 시
 ```mermaid
 gantt
     title RR (타임 퀀텀 = 4)
-    dateFormat X
-    axisFormat %s
+    dateFormat x
+    axisFormat %Q
     section CPU
     A : 0, 4
     B : 4, 8
@@ -213,8 +213,8 @@ gantt
 ```mermaid
 gantt
     title SRT (A 작업 시간 8)
-    dateFormat X
-    axisFormat %s
+    dateFormat x
+    axisFormat %Q
     section CPU
     A : 0, 5
     C : 5, 7
