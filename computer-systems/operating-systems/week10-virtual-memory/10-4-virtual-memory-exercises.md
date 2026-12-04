@@ -1,6 +1,6 @@
 # 10-4. 🧮 가상 메모리 예제 풀이
 
-[🏠 10주차 학습 가이드](README.md) · [◀ 10-3. 페이지 교체 알고리즘](10-3-page-replacement.md)
+[🏠 10주차 학습 가이드](README.md) · [◀ 10-3. 페이지 교체 알고리즘](10-3-page-replacement.md) · 다음 주차: [11주차 입출력 및 저장장치 ▶](../week11-io-storage/README.md)
 
 ---
 

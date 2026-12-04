@@ -1,6 +1,6 @@
 # 5-3. 배열 3: 배열 복사 · 다차원 배열
 
-[🏠 5주차 학습 가이드](../README.md)
+[🏠 5주차 학습 가이드](../README.md) · [◀ 5-2. 배열 2: 배열 정렬 · 배열 탐색](5-2-array-sorting-searching.md) · 다음 주차: [6주차 문자열 ▶](../../week06-strings/README.md)
 
 > 관련 코드: [`code/ArrayCopy.java`](code/ArrayCopy.java), [`code/MultiDimensionArray.java`](code/MultiDimensionArray.java), [`code/JaggedArray.java`](code/JaggedArray.java), [`code/MultiDimensionTest.java`](code/MultiDimensionTest.java), [`code/MatrixAdd.java`](code/MatrixAdd.java), [`2-quiz/ArrayQuiz.java`](../2-quiz/ArrayQuiz.java)
 

@@ -1,6 +1,6 @@
 # 6-2. 🧮 은행가 알고리즘 예제 풀이
 
-[🏠 6주차 학습 가이드](README.md) · [◀ 6-1. 교착 상태](6-1-deadlock-concepts.md)
+[🏠 6주차 학습 가이드](README.md) · [◀ 6-1. 교착 상태](6-1-deadlock-concepts.md) · 다음 주차: [8주차 프로세스 동기화 ▶](../week08-process-synchronization/README.md)
 
 ---
 

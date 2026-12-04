@@ -1,6 +1,6 @@
 # 2-4. 대표적인 운영체제
 
-[🏠 2주차 학습 가이드](README.md) · [◀ 2-3. 커널](2-3-kernel.md)
+[🏠 2주차 학습 가이드](README.md) · [◀ 2-3. 커널](2-3-kernel.md) · 다음 주차: [3주차 컴퓨터 하드웨어 및 동작 ▶](../week03-computer-hardware/README.md)
 
 ---
 

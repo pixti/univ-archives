@@ -1,6 +1,6 @@
 # 9-1. 날짜와 시간 다루기 (DateTime)
 
-[🏠 9주차 학습 가이드](../README.md)
+[🏠 9주차 학습 가이드](../README.md) · 다음: [9-2. 열거형 (Enumerations) ▶](9-2-enumeration.md)
 
 > 관련 코드: [`code/OldDateProblem.java`](code/OldDateProblem.java), [`code/InstantTest.java`](code/InstantTest.java), [`code/LocalDateTimeTest.java`](code/LocalDateTimeTest.java), [`code/ZonedDateTimeTest.java`](code/ZonedDateTimeTest.java), [`code/ElapsedTimeTest.java`](code/ElapsedTimeTest.java), [`3-practice/datetime-enum/`](../3-practice/datetime-enum/) (4\~7번)
 

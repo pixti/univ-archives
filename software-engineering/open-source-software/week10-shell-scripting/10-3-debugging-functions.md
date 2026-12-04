@@ -1,6 +1,6 @@
 # 10-3. Shell 프로그래밍 디버깅과 함수
 
-[🏠 10주차 학습 가이드](README.md) · [◀ 10-2. 흐름 제어](10-2-flow-control.md)
+[🏠 10주차 학습 가이드](README.md) · [◀ 10-2. 흐름 제어](10-2-flow-control.md) · 다음 주차: [12주차 LINUX 개발 환경 (3) — 패키지 관리, C 프로그래밍, 디버깅 ▶](../week12-package-build-debug/README.md)
 
 ---
 

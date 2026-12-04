@@ -23,6 +23,8 @@
 | **링크 계층 재전송** | 이웃 장치 간 신뢰성 | 순서 번호 없이 데이터마다 바로 응답한다. |
 | 네트워크 계층 | 신뢰성을 제공하지 **않는다**. | |
 
+- 링크 계층이 오류를 검출하는 방법(패리티, CRC)은 [14-1](../week14-link-layer/14-1-link-layer-services-error-detection.md)에서, 링크 계층 재전송을 실제로 하는 와이파이(CSMA/CA의 ACK)는 [14-4](../week14-link-layer/14-4-wireless-mac-csma-ca.md#5-데이터-재전송-ack)에서 다룬다. 유선 이더넷은 링크 계층 재전송 없이 TCP에 맡긴다.
+
 > ⚠ **주의:** ACK(응답)도 일종의 데이터이다. 따라서 ACK도 데이터를 보낼 때와 똑같은 과정(헤더 추가, 전달, 헤더 제거)을 거친다.
 
 ---
@@ -78,6 +80,8 @@ ACK도 데이터이므로 같은 과정을 거친다. 다만 방향이 반대이
 |---|---|---|
 | **LAN** | LLC: IEEE 802.2 LLC<br/>MAC: Ethernet, IEEE 802.3(CSMA/CD), IEEE 802.4(Token Bus), IEEE 802.5(Token Ring), FDDI, IEEE 802.11(WLAN) | 각 표준이 함께 규정 |
 | **WAN** | SDLC, HDLC, PPP, LAPB(X.25), Frame Relay, ATM | EIA/TIA-232, EIA/TIA-449, V.24, V.35, HSSI, G.703, EIA-530 |
+
+- LLC와 MAC 부계층, 이더넷의 CSMA/CD와 무선 랜의 CSMA/CA는 [14주차 링크 계층](../week14-link-layer/README.md)에서 자세히 다룬다.
 
 ### LAN과 WAN의 연결
 

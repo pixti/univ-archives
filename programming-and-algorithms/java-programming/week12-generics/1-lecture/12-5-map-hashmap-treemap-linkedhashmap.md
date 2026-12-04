@@ -1,6 +1,6 @@
 # 12-5. 지네릭과 컬렉션 5: Map 관련 클래스 (HashMap · TreeMap · LinkedHashMap)
 
-[🏠 12주차 학습 가이드](../README.md)
+[🏠 12주차 학습 가이드](../README.md) · [◀ 12-4. 지네릭과 컬렉션 4: Queue 관련 클래스 (PriorityQueue · LinkedList)](12-4-queue-priorityqueue-linkedlist.md)
 
 > 관련 코드: [`code/HashMapTest.java`](code/HashMapTest.java), [`code/TreeMapTest.java`](code/TreeMapTest.java), [`code/LinkedHashMapTest.java`](code/LinkedHashMapTest.java), [`2-quiz/GenericCollectionQuiz.java`](../2-quiz/GenericCollectionQuiz.java)
 

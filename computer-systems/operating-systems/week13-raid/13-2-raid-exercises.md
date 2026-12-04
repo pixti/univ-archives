@@ -1,6 +1,6 @@
 # 13-2. 🧮 RAID 예제 풀이
 
-[🏠 13주차 학습 가이드](README.md) · [◀ 13-1. RAID](13-1-raid.md)
+[🏠 13주차 학습 가이드](README.md) · [◀ 13-1. RAID](13-1-raid.md) · 다음 주차: [14주차 파일 시스템 ▶](../week14-file-system/README.md)
 
 ---
 
