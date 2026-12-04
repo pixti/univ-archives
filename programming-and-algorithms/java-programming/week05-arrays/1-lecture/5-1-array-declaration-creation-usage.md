@@ -17,7 +17,7 @@ score0, score1, score2, ... score99   ← 변수 100개
 score[0], score[1], ..., score[99]    ← 배열 1개 + 인덱스
 ```
 
-- 배열의 진짜 장점은 **인덱스에 변수를 쓸 수 있다**는 것이다. `score[i]`처럼 쓰면 4주차의 반복문으로 원소 전체를 한 번에 처리할 수 있다. 변수 100개로는 이렇게 할 수 없다.
+- 배열의 진짜 장점은 **인덱스에 변수를 쓸 수 있다**는 것이다. `score[i]`처럼 쓰면 4주차의 반복문([4-3 for 문](../../week04-iteration/1-lecture/4-3-for-loop.md))으로 원소 전체를 한 번에 처리할 수 있다. 변수 100개로는 이렇게 할 수 없다.
 - 배열의 원소는 모두 **같은 타입**이다. 크기는 만들 때 정해지고 **나중에 바꿀 수 없다.** (실습 배열(1) 3번 "원소 제거" 참고)
 
 ---
@@ -62,7 +62,7 @@ array ──▶ [ 1.0 | 2.0 | 3.0 ]
 
 - 인덱스는 **0부터** 시작한다. 크기가 3이면 사용할 수 있는 인덱스는 0, 1, 2이다.
 - 즉 인덱스는 0 \~ `array.length - 1`까지이다(퀴즈 2번).
-- 범위를 벗어난 인덱스(`array[3]`, `array[-1]`)를 쓰면 컴파일은 되지만 실행할 때 **`ArrayIndexOutOfBoundsException`** 이 발생한다. (퀴즈 2, 3번)
+- 범위를 벗어난 인덱스(`array[3]`, `array[-1]`)를 쓰면 컴파일은 되지만 실행할 때 **`ArrayIndexOutOfBoundsException`** 이 발생한다. (퀴즈 2, 3번) 이 예외를 `try-catch`로 잡아 처리하는 방법은 [11-1](../../week11-exceptions/1-lecture/11-1-exception-handling-basics-order.md#3-예외-처리-순서)에서 배운다.
 
 ---
 
@@ -108,7 +108,7 @@ array ──▶ [  ●  |  ●  |  ●  ]
              └──────────────▶ ( ExampleClass 객체 )
 ```
 
-- `new ExampleClass[3]` 직후에는 세 칸이 모두 `null`이다. 이 상태로 `array[0].메소드()`를 부르면 `NullPointerException`이 난다.
+- `new ExampleClass[3]` 직후에는 세 칸이 모두 `null`이다. 이 상태로 `array[0].메소드()`를 부르면 `NullPointerException`이 난다. 컴파일러가 미리 잡아 주지 않는 실행 중 예외(unchecked 예외)이다([11-2](../../week11-exceptions/1-lecture/11-2-checked-unchecked-custom-exceptions.md#2-unchecked-예외)).
 - 그래서 반복문으로 **각 칸마다 `new`로 객체를 하나씩** 만들어 넣어야 한다.
 - `String[] s = {"aa", "bb"};`처럼 쓰면 문자열 객체가 함께 만들어진다. 그래서 String 배열은 이 작업을 따로 할 필요가 없어 보인다. 직접 만든 클래스는 위 코드처럼 해야 한다. (클래스는 이후 주차에서 배움)
 

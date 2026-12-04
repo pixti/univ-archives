@@ -206,12 +206,15 @@ public class AnonymousTest {
   ob.display(() -> "반갑습니다");
   ```
 
+- 익명 클래스는 7주차의 내부 클래스([7-5](../../week07-classes/1-lecture/7-5-inner-classes.md#1-내부-클래스))에 이름을 붙이지 않은 형태이다. 12주차에는 `Comparator`를 익명 클래스로 만들어 정렬 순서를 넘긴다([12-4](../../week12-generics/1-lecture/12-4-queue-priorityqueue-linkedlist.md#comparator-인터페이스와-compare-자세히)).
+
 ---
 
 ## 3. 클래스 형변환 (Type Casting)
 
 - 하위 클래스에서 상위 클래스로의 변환은 **묵시적**이다.
 - 상위 클래스에서 하위 클래스로의 변환은 **명시적**(강제적)이다.
+- 기본형의 형변환([2-4](../../week02-basics/1-lecture/2-4-assignment-practice-type-casting-user-defined-types.md#2-자료형-변환-type-casting))과 같은 모양이다. 기본형은 범위가 넓은 쪽으로 자동, 좁은 쪽으로 강제였고, 클래스는 상위(더 일반적인) 쪽으로 자동, 하위 쪽으로 강제이다.
 - 필드에 대한 접근은 **객체 변수의 타입**에 의해 결정된다.
 - 메소드 호출은 **실제 저장된 인스턴스의 타입**에 의해 결정된다.
 
@@ -498,6 +501,8 @@ dObj.intValue() = 1
 Integer.parseInt("123") + 1 = 124
 equals : true
 ```
+
+- 지네릭과 컬렉션에는 **객체만** 넣을 수 있다. 그래서 `ArrayList<int>`가 아니라 `ArrayList<Integer>`로 쓰고, `int`를 넣고 꺼낼 때 자동 박싱 · 언박싱이 일어난다([12-1](../../week12-generics/1-lecture/12-1-generic-classes-methods-wildcards.md#1-지네릭-클래스)).
 
 ### [실습] boxing과 unboxing
 

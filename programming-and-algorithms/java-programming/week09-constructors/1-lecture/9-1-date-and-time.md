@@ -136,7 +136,7 @@ public final class LocalDateTime implements ... {
 ```
 
 - 모든 필드가 `private final`이다. 한 번 만들어진 객체의 값은 **바꿀 수 없다(불변)**. 9-3에서 배우는 상수 필드(`final`)가 여기서 쓰인다.
-- 클래스도 `final`이라 상속할 수 없다. (상속은 10강)
+- 클래스도 `final`이라 상속할 수 없다. (상속과 `final`의 세 가지 쓰임은 [10-1](../../week10-inheritance/1-lecture/10-1-inheritance-access-control-overriding.md#3-final-메소드-상속))
 - `LocalDateTime`은 `LocalDate`와 `LocalTime`을 **필드로 가진다**(포함 관계). 7강의 `MyRectangle`이 `MyPoint`를 필드로 가진 것과 같은 구조다.
 
 ### 5-1. 객체 생성: 팩토리 메소드

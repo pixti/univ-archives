@@ -117,6 +117,10 @@ public class Assignment {
 > ⚠ **주의:** `char c2 = i;`는 컴파일 에러이다(`possible lossy conversion from int to char`). int(4 byte)를 char(2 byte)에 넣으면 값이 잘릴 수 있기 때문이다. 변수 `i`의 값이 char 범위 안이어도 마찬가지다. `char c2 = (char) i;`처럼 강제 형변환해야 한다.
 > 반면 `char c3 = 0xd55d;`처럼 **상수**를 넣을 때는 값이 char 범위 안이면 형변환 없이 대입된다.
 
+- 여기서 배운 것은 **기본형끼리**의 형변환이다. 같은 규칙이 뒤에서 다시 나온다.
+  - 객체끼리의 형변환: 하위 클래스 → 상위 클래스는 **묵시적**, 상위 → 하위는 **명시적**이다([10-3 클래스 형변환](../../week10-inheritance/1-lecture/10-3-binding-anonymous-classes-casting-wrapper-classes.md#3-클래스-형변환-type-casting)). 범위가 좁은 쪽에서 넓은 쪽으로는 자동, 반대는 강제라는 이 절의 규칙과 같은 모양이다.
+  - 기본형과 객체 사이의 변환: `int` ↔ `Integer`처럼 Wrapper 클래스로 감싸고 푸는 **박싱 · 언박싱**([10-3 Wrapper 클래스](../../week10-inheritance/1-lecture/10-3-binding-anonymous-classes-casting-wrapper-classes.md#6-wrapper-클래스))
+
 ---
 
 ## 3. 사용자 정의 자료형

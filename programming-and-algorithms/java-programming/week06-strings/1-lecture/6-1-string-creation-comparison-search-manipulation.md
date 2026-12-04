@@ -94,6 +94,8 @@ Str3 ─────▶ [ "I Love You!!" ]     Str1 == Str3  → false (equals �
 ```
 
 - `equals()`는 실제 문자열 내용이 같은지를, `==`는 동일한 메모리 위치의 객체인지를 비교한다(퀴즈 3번).
+- 문자열은 참조 자료형이라([2-2](../../week02-basics/1-lecture/2-2-variables-and-data-types.md#3-참조-자료형-reference-type)) 변수에 문자열 객체의 참조가 들어 있다. 그래서 `==`는 참조(같은 객체인지)를 비교한다.
+- 직접 만든 클래스도 `equals()`를 재정의해야 내용으로 비교된다. `HashSet`에서 같은 내용의 객체를 중복으로 보게 하려면 `equals()`와 `hashCode()`를 함께 재정의한다([12-2](../../week12-generics/1-lecture/12-2-collections-iterator-set.md#6-실습-hashset-사용자-정의-객체-중복-제거)).
 - 문자열 내용을 비교할 때는 **항상 `equals`** 를 쓴다. 리터럴끼리는 상수 풀 덕분에 `==`가 우연히 true일 때가 있지만 믿으면 안 된다.
 - ⚠ **주의:** `String Str1`로 선언하고 `if(str1 == str2)`처럼 **소문자**로 비교하면 컴파일 에러가 난다. 자바는 대소문자를 구분한다.
 
@@ -129,6 +131,8 @@ else                               System.out.println("Equal");
   | `"apple"` vs `"APPLE"` | `32` | `'a'`(97) − `'A'`(65) |
   | `"apple".compareToIgnoreCase("APPLE")` | `0` | 대소문자 무시 |
 - ⚠ **주의:** "3번째 인덱스에서 차이"라고 세기 쉽지만, 인덱스로는 **2번**(세 번째 글자)이다.
+
+- `compareTo()`는 `String`이 **Comparable** 인터페이스를 구현해서 가진 메소드이다. 직접 만든 클래스에 `compareTo()`를 재정의하면 `TreeSet`, `Arrays.sort`가 그 순서로 정렬한다([12-2](../../week12-generics/1-lecture/12-2-collections-iterator-set.md#comparable-인터페이스와-compareto-자세히)).
 
 ---
 

@@ -36,6 +36,7 @@
 
 - `money = money + 2000`은 자바 코드로는 한 줄이지만, 실제 기계어로는 **읽기 → 더하기 → 저장** 세 단계이다.
 - 문맥 교환(context switching)은 이 기계어 명령 단위로 일어날 수 있다.
+  - 문맥 교환은 실행 중인 프로세스(쓰레드)의 레지스터 상태를 PCB에 저장하고 다른 것을 불러오는 일이다(운영체제 [4-2 문맥 교환](../../operating-systems/week04-process-thread/4-2-state-transition-context-switch.md#2-문맥-교환-context-switching)). `ECX`에 읽어 둔 값이 저장된 채 다른 쓰레드로 넘어가기 때문에 결과가 꼬인다.
 
 | 실행 순서 | 결과 |
 |---|---|
@@ -50,11 +51,15 @@
 - 공유 데이터를 접근하는 모든 쓰레드를 **한 줄로 세운다.**
 - 한 쓰레드가 공유 데이터에 대한 작업을 끝낼 때까지 다른 쓰레드가 **대기**하도록 한다.
 
-📝 운영체제에서 뮤텍스, 세마포어 등을 배웠을 것이다. Java에서 제일 많이 쓰이는 것은 `synchronized`이다. 운영체제의 lock / unlock과 같다.
+📝 운영체제에서 뮤텍스, 세마포어 등을 배웠을 것이다(운영체제 [8-2 운영체제 해결 방법](../../operating-systems/week08-process-synchronization/8-2-critical-section-solutions.md#31-뮤텍스-mutex-mutual-exclusion)). Java에서 제일 많이 쓰이는 것은 `synchronized`이다. 운영체제의 lock / unlock과 같다.
+
+- 임계 영역(임계 구역)과 그 조건(상호 배제, 진행의 융통성, 한정 대기)은 운영체제 [8-1 임계 구역](../../operating-systems/week08-process-synchronization/8-1-ipc-synchronization.md#3-임계-구역-critical-section)에서 배운 그대로이다.
 
 📝 내 코드에서 "이 영역은 같이 쓰면 문제가 될 부분이네" 하고 임계 영역을 찾는다. 이 부분을 **화장실**에 비유하면, 화장실 문을 잠그지 않으면 문제가 생길 여지가 있으니 들어가면서 **lock**을 건다. 나올 때는 풀고 나와야 한다(**unlock**). 문을 잠그면(lock) 다른 사람은 대기하게 되고, unlock하면 대기하던 사람이 들어간다. 뮤텍스, 세마포어도 이렇게 동작한다. 임계 영역의 시작에서 lock을 걸고 임계 영역의 끝에서 unlock을 하는데, 자바에서는 이것을 `synchronized`가 해 준다.
 
 📝 세마포어에서는 화장실이 여러 칸 있으면? 입구가 여러 군데면 어디를 잠글래? 용도에 따라 2칸, 3칸을 동시에 쓴다면? 공유 자원이 2개 이상일 때, 1명은 손 씻는 칸을 점유한 채 화장실 칸에 가려고 하고 다른 1명은 화장실 칸을 점유한 채 손 씻는 칸에 가려고 하면 서로 영원히 기다리게 된다. 이것이 **데드락**(교착 상태)이다.
+
+- 서로 자원을 하나씩 쥔 채 상대 자원을 기다리는 이 상황은 운영체제 [6-1 교착 상태](../../operating-systems/week06-deadlock/6-1-deadlock-concepts.md#2-교착-상태의-4가지-필요-조건-coffman-조건)의 4가지 조건(상호 배제, 점유와 대기, 비선점, 순환 대기)을 모두 만족한다. 여러 칸을 세어 관리하는 것이 [8-2 세마포어](../../operating-systems/week08-process-synchronization/8-2-critical-section-solutions.md#32-세마포어-semaphore)이다.
 
 ```mermaid
 flowchart LR
@@ -126,6 +131,7 @@ balance:-200
 - 하나의 쓰레드가 **Lock**을 얻어 일을 수행하고, Lock을 풀 때까지 다른 쓰레드들은 대기한다.
 - 사용 범위: **메소드 전체** 또는 **코드 블록**
 - synchronized 블록이 실행될 때 먼저 실행한 쓰레드가 **모니터**(monitor)를 소유한다. 모니터는 해당 객체를 독점적으로 사용할 수 있는 권한이다. 모니터를 소유한 쓰레드가 모니터를 내놓을 때까지 다른 쓰레드는 대기한다.
+  - 모니터는 운영체제 [8-2 모니터](../../operating-systems/week08-process-synchronization/8-2-critical-section-solutions.md#33-모니터-monitor)에서 배운 동기화 도구이다. 공유 자원과 그 자원을 다루는 연산을 하나로 묶고, 한 번에 한 쓰레드만 들어가게 한다.
 
 ```mermaid
 sequenceDiagram

@@ -43,7 +43,7 @@ o
 - `rnd.nextInt(n)`은 **0 이상 n 미만**의 정수를 돌려준다. `nextInt(100)`이면 0 \~ 99이다.
 - 1 \~ 100을 원하면 `rnd.nextInt(100) + 1`로 쓴다.
 - 다른 방법으로 `(int) (Math.random() * n)`이 있다. `Math.random()`은 0.0 이상 1.0 미만의 double이다. 이 방법은 [과제: 가위바위보](../4-assignment/conditionals2/RockPaperScissors.java)에서 썼다.
-- 정답 문자는 2주차에 배운 **조건 연산자 `?:`** 로 한 줄에 정했다.
+- 정답 문자는 2주차에 배운 **조건 연산자 `?:`**([2-7](../../week02-basics/1-lecture/2-7-logical-compound-assignment-conditional-operators.md))로 한 줄에 정했다.
 
 > ⚠ **주의:** 큰따옴표로 연 문자열 리터럴은 줄을 넘길 수 없다. 안내문을 두 줄에 걸쳐 쓰면 컴파일 에러(`unclosed string literal`)가 난다. 길면 `"..." + "..."`로 나눠 쓴다.
 
@@ -151,6 +151,7 @@ switch (s) {            // 여기
 ```
 
 - switch 식에 쓸 수 있는 자료형은 `byte`, `short`, `char`, `int`, 그리고 각각의 래퍼 클래스, `String`, `enum`이다.
+  - 래퍼 클래스(`Integer` 등)는 [10-3](../../week10-inheritance/1-lecture/10-3-binding-anonymous-classes-casting-wrapper-classes.md#6-wrapper-클래스), 열거형(`enum`)을 switch에 쓰는 예는 [9-2](../../week09-constructors/1-lecture/9-2-enumeration.md)에서 나온다.
 - **`long`, `float`, `double`, `boolean`은 쓸 수 없다.**
 - String switch는 내부적으로 `==`가 아니라 **`equals()`** 로 내용을 비교한다. 그래서 `sc.next()`로 입력받은 문자열도 제대로 비교된다. → [`4-assignment/conditionals2/DayToEnglish.java`](../4-assignment/conditionals2/DayToEnglish.java)
 - 예제: [`code/FruitType.java`](code/FruitType.java)
@@ -254,7 +255,7 @@ public class Month {
 
 - break 없이 case를 나열하면 **여러 값을 같은 동작으로 묶을** 수 있다(fall-through 활용).
 - `default`에서 `return;`으로 끝내기 때문에 `days`를 초기화하지 않아도 컴파일 에러가 나지 않는다(확정 대입).
-- 2월은 윤년이면 29일이다. 2주차에 배운 윤년식 `(year % 4 == 0 && year % 100 != 0) || year % 400 == 0`과 함께 쓰면 연도까지 고려할 수 있다.
+- 2월은 윤년이면 29일이다. 2주차에 배운 윤년식([2-7](../../week02-basics/1-lecture/2-7-logical-compound-assignment-conditional-operators.md)) `(year % 4 == 0 && year % 100 != 0) || year % 400 == 0`과 함께 쓰면 연도까지 고려할 수 있다.
 - 예제: [`code/Month.java`](code/Month.java)
 
 ---

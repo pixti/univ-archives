@@ -182,6 +182,8 @@ public class LoginMessage implements Serializable {
 - 강의 자료 실행 결과: 클라이언트를 세 번 실행해 ① ID `soft` / PWD `12` → 서버 `Wrong ID`, 클라이언트 `Login Failure: Wrong ID` ② `software` / `12` → `Wrong Password` ③ `software` / `1234` → `Login Success`가 나온다. 서버는 접속마다 `Client connected.`, `Login Message Received`, `ID: ..., PWD: ...`를 찍는다.
 - → 코드 [`LoginMessage` / `LoginServer_TCP` / `LoginClient_TCP`](code/README.md#자바-직렬화를-이용한-로그인-프로그램)
 
+- `Serializable`은 메소드가 하나도 없는 인터페이스이다. `implements Serializable`은 "이 클래스의 객체는 직렬화해도 된다"는 표시만 한다(인터페이스는 자바프로그래밍 [10-2](../../../programming-and-algorithms/java-programming/week10-inheritance/1-lecture/10-2-abstract-classes-interfaces.md#2-인터페이스)).
+
 ---
 
 ## 3. 패킷 직렬화

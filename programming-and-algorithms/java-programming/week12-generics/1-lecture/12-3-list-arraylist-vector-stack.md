@@ -71,7 +71,7 @@ al.remove(1);           // 인덱스 1 위치의 요소 삭제 → [8]
 
 > ⚠ **주의: 슬라이드 코드의 `a1`과 `removeRange`**
 > - 슬라이드의 `a1.add(0, 10);`, `a1.removeRange(0,3);`은 `al`(소문자 L)의 오타이다. 숫자 1과 소문자 l은 헷갈리기 쉬워서 변수 이름에는 잘 쓰지 않는다.
-> - `removeRange(from, to)`는 ArrayList의 **`protected` 메소드**라서 다른 클래스에서 `al.removeRange(0, 3)`처럼 호출하면 컴파일 오류이다(10강 접근 제어). 범위를 지우려면 `al.subList(0, 3).clear();`를 쓴다.
+> - `removeRange(from, to)`는 ArrayList의 **`protected` 메소드**라서 다른 클래스에서 `al.removeRange(0, 3)`처럼 호출하면 컴파일 오류이다([10-1 접근 제어](../../week10-inheritance/1-lecture/10-1-inheritance-access-control-overriding.md#접근자에-따른-접근-범위)). 범위를 지우려면 `al.subList(0, 3).clear();`를 쓴다.
 > - 또 범위는 "0부터 3까지"가 아니라 **시작 포함, 끝 미포함**이다. `subList(0, 3)`은 인덱스 0, 1, 2이다(과제 collections1 4-(e)).
 
 > ⚠ **주의: `Integer` 리스트의 `remove()`** — `al.remove(1)`의 `1`은 `int`이므로 **인덱스 1**을 지운다. 값 1을 지우려면 `al.remove(Integer.valueOf(1))`처럼 객체로 넘긴다(과제 collections1 4-(c)).
@@ -177,6 +177,8 @@ v.removeAllElements();     // 모든 요소 제거 (ArrayList에도 적용 → A
 | 속도 | 빠름 | 동기화 비용만큼 느림 |
 | 꽉 찼을 때 증가 | 50% (1.5배) | 100% (2배) |
 | `capacity()` | 없음 | 있음 |
+
+- 💡 "동기화"는 여러 쓰레드가 같은 객체를 동시에 고칠 때 한 번에 하나만 들어가게 하는 것이다. 융합프로젝트 [12-2 쓰레드 동기화](../../../../computer-systems/convergence-project/week12-multithreading/12-2-thread-synchronization.md#3-synchronized)의 `synchronized`가 그 방법이며, `Vector`의 메소드는 모두 `synchronized`로 되어 있다.
 
 ### [실습] Vector 사용
 

@@ -81,7 +81,7 @@ flowchart LR
 | **DTO** | Data Transfer Object | 여러 데이터를 하나로 묶고 getter · setter로 다루는 클래스(= **JavaBean**). 계층 사이에서 데이터를 옮긴다. |
 | **DAO** | Data Access Object | DB 연결 → 작업 → 연결 해제를 담당한다. DB에 연결해서 수행한 결과를 받아 오는 객체이다. |
 
-- 쿼리 결과는 DTO에 넣는다. 단, **자동으로 들어가는 것이 아니라** 우리가 setter나 생성자로 직접 넣는다(→ 5주차 MyBatis는 이것을 자동으로 해 준다).
+- 쿼리 결과는 DTO에 넣는다. 단, **자동으로 들어가는 것이 아니라** 우리가 setter나 생성자로 직접 넣는다(→ 5주차 MyBatis는 이것을 자동으로 해 준다, [5-1 resultType과 resultMap](../week05-mybatis/5-1-mybatis.md#4-resulttype과-resultmap)).
 - DTO가 테이블의 모든 열을 포함할 필요는 없다. 화면에 필요한 열만 담는 DTO를 따로 만들어도 된다.
 
 ### DTO와 Lombok
@@ -173,6 +173,8 @@ public class BoardDAO {
 
 📝 수업 중: `BoardDAO`는 여러 메서드를 가질 수 있고, 조회 결과는 `List`에 담아 준다.
 
+- `findAll()`이 돌려주는 `List<BoardDTO>`는 `BoardDTO` 객체만 담는 **지네릭 리스트**이고, 실제 객체는 `ArrayList`이다(자바프로그래밍 [12-1 지네릭](../../../programming-and-algorithms/java-programming/week12-generics/1-lecture/12-1-generic-classes-methods-wildcards.md#1-지네릭-클래스), [12-3 ArrayList](../../../programming-and-algorithms/java-programming/week12-generics/1-lecture/12-3-list-arraylist-vector-stack.md#2-arraylist)). 변수 타입을 인터페이스 `List`로 쓰는 것은 [10-2 인터페이스](../../../programming-and-algorithms/java-programming/week10-inheritance/1-lecture/10-2-abstract-classes-interfaces.md#2-인터페이스) 타입 변수에 구현 객체를 담는 것이다.
+
 ---
 
 ## 3. DAO와 싱글톤 패턴
@@ -198,6 +200,8 @@ public class BoardDAO {
 1. 클래스 밖에서 객체를 만들지 못하도록 생성자를 `private`으로 한다.
 2. 싱글톤 객체를 저장할, 자기와 같은 타입의 `static` 필드를 둔다.
 3. `getInstance()` 메서드로 그 `static` 필드에 저장해 둔 객체를 돌려준다.
+
+- 클래스당 하나만 만들어지고 객체 없이 `클래스명.`으로 부를 수 있다는 **static 필드 · 메소드**의 성질(자바프로그래밍 [7-2 정적 필드](../../../programming-and-algorithms/java-programming/week07-classes/1-lecture/7-2-this-static-fields-static-methods.md#3-정적-필드-static-field))을 그대로 이용한 것이다. 생성자를 `private`으로 막는 것은 [7-3 접근자](../../../programming-and-algorithms/java-programming/week07-classes/1-lecture/7-3-access-modifiers-scope-overloading.md#1-필드-접근자)에서 배운 접근 제어이다.
 
 ```java
 public class BoardDAO {

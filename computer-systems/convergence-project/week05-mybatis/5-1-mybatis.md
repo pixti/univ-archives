@@ -353,7 +353,7 @@ public class MyBatisConnectionFactory {
 ```
 
 - `build(reader, "development")`의 두 번째 인자는 사용할 **environment id**이다.
-- **static 블록**: 클래스가 로딩되고 클래스 변수가 준비된 뒤 자동으로 실행되는 블록이다. 한 클래스에 여러 개 넣을 수 있고, 주로 클래스 변수 초기화에 쓴다. → 3주차의 `PooledDataSource`와 같은 싱글톤 방식이다.
+- **static 블록**: 클래스가 로딩되고 클래스 변수가 준비된 뒤 자동으로 실행되는 블록이다. 한 클래스에 여러 개 넣을 수 있고, 주로 클래스 변수 초기화에 쓴다. → 3주차의 `PooledDataSource`([3-1](../week03-dbcp-transaction/3-1-connection-pool.md#6-pooleddatasource-커넥션-풀을-하나만-만들어-제공))와 같은 싱글톤 방식이다. static 블록 자체는 자바프로그래밍 [9-3 정적 필드 초기화](../../../programming-and-algorithms/java-programming/week09-constructors/1-lecture/9-3-constructors-and-destructors.md#6-2-정적-필드-초기화)에서 배웠다.
 
 ### DAO에서 쓰기: 순수 JDBC 방식을 MyBatis 방식으로
 
@@ -389,7 +389,7 @@ for (BoardDTO dto : boardDTOS) {
 }
 ```
 
-- 2주차의 `findAll()`(커넥션 얻기 → `PreparedStatement` → `while (rs.next())` → 자원 해제)이 `selectList` 한 줄로 줄었다.
+- 2주차의 `findAll()`([2-2](../week02-jdbc-mvc/2-2-mvc-dao-dto.md#2-dto와-dao-), 커넥션 얻기 → `PreparedStatement` → `while (rs.next())` → 자원 해제)이 `selectList` 한 줄로 줄었다.
 - 💡 **참고:** `SqlSession`은 `Closeable`이므로 `try (SqlSession session = sqlSessionFactory.openSession()) { … }`로 써도 된다.
 
 ---
@@ -504,6 +504,7 @@ flowchart TB
 - **타입 안전하지 않다**: `"mapper.BoardMapper.selectAll"` 같은 문자열 ID는 오타가 나도 컴파일러가 잡지 못한다.
 - IDE의 자동 완성이나 단위 테스트 지원을 받기 어렵다.
 - → 더 흔한 방법은 **Mapper 클래스**, 즉 `SqlSession` 메소드에 대응하는 메소드를 정의한 **인터페이스**를 쓰는 것이다.
+- 인터페이스에는 메소드 선언만 있고 몸체가 없다(자바프로그래밍 [10-2 인터페이스](../../../programming-and-algorithms/java-programming/week10-inheritance/1-lecture/10-2-abstract-classes-interfaces.md#2-인터페이스)). 몸체(실제 SQL 실행)는 MyBatis가 실행 중에 만들어 준다.
 
 ### 1단계: Mapper 인터페이스 정의 (`persistence.mapper` 패키지)
 
