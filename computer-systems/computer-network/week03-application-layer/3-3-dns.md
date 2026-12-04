@@ -52,7 +52,11 @@ DNS는 서버이기도 하고 프로토콜이기도 하다. 저장하는 쪽에 
 
 ### 부하 분산
 
+> 💡 **융합프로젝트 실습:** 자바의 `InetAddress.getAllByName()`으로 한 이름에 등록된 여러 IP를 직접 조회해 볼 수 있다([6-4 InetAddress 클래스](../../convergence-project/week06-socket-overview/6-4-socket-basics.md#5-inetaddress-클래스)).
+
 트래픽을 분산하려고 서버를 증설하면, 즉 같은 서버의 복사본을 여러 대로 늘리면 IP 주소도 여러 개가 된다. DNS는 이름과 IP를 쌍으로 가진 데이터베이스이므로 한 이름에 여러 IP를 등록하면 된다.
+
+- 같은 목적을 NAT로도 이룰 수 있다. 외부에는 공인 IP 하나만 보이고 NAT 장치가 사설 IP 서버들로 나눠 준다([11-1 NAT를 이용한 서버 트래픽 분산](../week11-ip-protocol/11-1-nat.md#5-nat를-이용한-서버-트래픽-분산)). 이것을 발전시킨 장비가 L4 · L7 스위치이다([14-5](../week14-link-layer/14-5-vlan-l4-l7-switch.md#5-layer-4--layer-7-스위치의-개념)).
 
 ```text
 (s.com, A의 IP)

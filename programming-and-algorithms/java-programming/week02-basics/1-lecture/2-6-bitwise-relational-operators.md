@@ -52,6 +52,8 @@ public class BitOperation {
 - **`(byte)` 캐스팅이 필요한 이유:** 자바는 byte/short끼리 연산해도 결과를 **int로 승격**한다. 그래서 byte 변수에 다시 넣으려면 강제 형변환을 해야 한다.
 - **`0xFF`를 그냥 출력하면 `-1`이 나오는 이유:** byte는 부호가 있는 자료형이라 `11111111`을 2의 보수로 해석하면 -1이 된다. `Byte.toUnsignedInt()`를 쓰면 부호 없는 값 255로 볼 수 있다.
 
+- 💡 비트 AND는 네트워크에서 IP 주소와 서브넷 마스크로 네트워크 주소를 구할 때 쓴다(컴퓨터네트워크 [10-1 서브넷 마스크](../../../../computer-systems/computer-network/week10-ip-addressing/10-1-ip-address-basics.md#4-서브넷-마스크-subnet-mask)). 예: `192.168.10.77 & 255.255.255.0` = `192.168.10.0`
+
 ---
 
 ## 2. 시프트(Shift) 연산자

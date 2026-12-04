@@ -24,7 +24,7 @@
 
 | 방식 | 동작 |
 |---|---|
-| Stop-and-Wait | 하나 보내고 확인(ACK)받고 다음 것을 보낸다. Wi-Fi(IEEE 802.11) MAC 계층이 사용한다. |
+| Stop-and-Wait | 하나 보내고 확인(ACK)받고 다음 것을 보낸다. Wi-Fi(IEEE 802.11) MAC 계층이 사용한다([14-4 데이터 재전송](../week14-link-layer/14-4-wireless-mac-csma-ca.md#5-데이터-재전송-ack)). |
 | Go-Back-N | 여러 개를 쭉 보내되, 중간에 하나라도 손실되면 그 시점부터 전부 다시 보낸다. 수신 측은 순서가 틀린 데이터를 버린다. |
 | Selective Repeat | 여러 개를 보내고, 손실된 데이터만 다시 보낸다. 수신 측은 순서가 틀린 데이터를 버퍼에 저장한다. |
 
@@ -58,6 +58,8 @@
 | **흐름 제어** | 송신자가 수신자를 압도하지 않는다. |
 
 ### 바이트 스트림과 메시지 경계
+
+> 💡 **융합프로젝트 실습:** 메시지 경계가 없어서 생기는 문제를 길이 정보 · TLV 형식, `readNBytes()`로 해결하는 코드는 [10-1 데이터 경계](../../convergence-project/week10-socket-options/10-1-data-boundary.md)에 있다.
 
 ```mermaid
 flowchart LR

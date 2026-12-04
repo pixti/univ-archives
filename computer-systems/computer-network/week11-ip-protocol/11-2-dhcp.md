@@ -38,6 +38,7 @@ sequenceDiagram
 
 - 단말이 DHCP 서버를 찾기 위한 메시지이다.
 - 브로드캐스트 메시지이다(Destination MAC = FF:FF:FF:FF:FF:FF). LAN(같은 서브넷)에 브로드캐스팅하여 DHCP 서버를 찾는다.
+  - 브로드캐스트는 같은 서브넷(브로드캐스트 도메인) 안의 모든 장치에 전달된다. 장치가 많아지면 이런 브로드캐스트가 부담이 되어, 스위치에서 LAN을 논리적으로 나누는 **VLAN**을 쓴다([14-5](../week14-link-layer/14-5-vlan-l4-l7-switch.md#1-vlan의-개념과-도입-목적)).
 - 주요 파라미터: Client MAC(단말의 MAC 주소)
 
 | | MAC | IP | Port |
