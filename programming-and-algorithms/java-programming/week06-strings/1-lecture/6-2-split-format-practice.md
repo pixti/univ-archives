@@ -1,6 +1,6 @@
 # 6-2. 문자열 2: 문자열 분리 (split) · 문자열 포맷 · String 실습
 
-[🏠 6주차 학습 가이드](../README.md)
+[🏠 6주차 학습 가이드](../README.md) · [◀ 6-1. 문자열 1: String 클래스 (생성 · 비교 · 검색 · 조작)](6-1-string-creation-comparison-search-manipulation.md) · 다음: [6-3. 문자열 3: StringBuilder 클래스 ▶](6-3-stringbuilder.md)
 
 > 관련 코드: [`code/SplitTest.java`](code/SplitTest.java), [`code/FormatTest.java`](code/FormatTest.java), [`code/IDPassword.java`](code/IDPassword.java), [`code/SearchReplace.java`](code/SearchReplace.java), [`code/VariableSum.java`](code/VariableSum.java), [`2-quiz/StringQuiz.java`](../2-quiz/StringQuiz.java)
 

@@ -1,6 +1,6 @@
 # 9-2. 열거형 (Enumerations)
 
-[🏠 9주차 학습 가이드](../README.md)
+[🏠 9주차 학습 가이드](../README.md) · [◀ 9-1. 날짜와 시간 다루기 (DateTime)](9-1-date-and-time.md) · 다음: [9-3. 생성자와 소멸자 ▶](9-3-constructors-and-destructors.md)
 
 > 관련 코드: [`code/SuitEnumTest.java`](code/SuitEnumTest.java), [`3-practice/datetime-enum/`](../3-practice/datetime-enum/) (1\~3번)
 

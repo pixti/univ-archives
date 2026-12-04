@@ -1,6 +1,6 @@
 # 11-1. 예외처리 1: 기본 예외 처리 · 예외 처리 순서
 
-[🏠 11주차 학습 가이드](../README.md)
+[🏠 11주차 학습 가이드](../README.md) · 다음: [11-2. 예외처리 2: checked 예외 · unchecked 예외 · 사용자 정의 예외 ▶](11-2-checked-unchecked-custom-exceptions.md)
 
 > 관련 코드: [`code/DivideExample.java`](code/DivideExample.java), [`code/FinallyTest.java`](code/FinallyTest.java), [`code/MultipleCatchTest.java`](code/MultipleCatchTest.java), [`code/RethrowTest.java`](code/RethrowTest.java), [`2-quiz/ExceptionQuiz.java`](../2-quiz/ExceptionQuiz.java)
 

@@ -209,7 +209,9 @@ DatagramPacket dp = new DatagramPacket(buffer, buffer.length);
 | `"안녕"` | 2 | 6 | 4 |
 | `"Hi 안녕"` | 5 | 9 | 10 |
 
-> ⚠ **주의:** 수업 필기에는 "자바의 `char`는 2바이트이므로 `abcd`를 `getBytes()`하면 8", "UTF에서 한글 3바이트, 영어 2바이트"라고 적혀 있다. 자바의 `char`가 2바이트(UTF-16)인 것은 맞지만, `getBytes()`는 기본 문자 집합(JDK 18부터 UTF-8)으로 바꾸므로 `"abcd".getBytes().length`는 **4**이다. UTF-8에서 영어는 **1바이트**, 한글은 3바이트이다. 위 표는 실제로 실행한 결과이다. → [StringBytesCheck](code/README.md#문자-수와-바이트-수-stringbytescheck)
+- 자바의 `char`는 2바이트(UTF-16)이지만, `getBytes()`는 문자열을 기본 문자 집합(JDK 18부터 UTF-8)으로 바꾼다. 그래서 `"abcd".getBytes().length`는 **4**이다.
+- UTF-8에서 영어는 **1바이트**, 한글은 **3바이트**이다. UTF-16에서는 영어와 한글 모두 2바이트이다.
+- 위 표는 실제로 실행한 결과이다. → [StringBytesCheck](code/README.md#문자-수와-바이트-수-stringbytescheck)
 
 ---
 

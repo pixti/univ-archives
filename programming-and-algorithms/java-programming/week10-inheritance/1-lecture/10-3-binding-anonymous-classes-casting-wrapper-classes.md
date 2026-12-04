@@ -1,6 +1,6 @@
 # 10-3. 상속 3: 상속과 바인딩 · 익명 내부 클래스 · 클래스 및 인터페이스 형변환 · Wrapper 클래스
 
-[🏠 10주차 학습 가이드](../README.md)
+[🏠 10주차 학습 가이드](../README.md) · [◀ 10-2. 상속 2: 추상 클래스 · 추상 메소드 · 인터페이스](10-2-abstract-classes-interfaces.md) · 다음 주차: [11주차 예외 처리 (try-catch-finally · checked / unchecked · 사용자 정의 예외) + 상속 추가 실습 ▶](../../week11-exceptions/README.md)
 
 > 관련 코드: [`code/BindingTest.java`](code/BindingTest.java), [`code/StaticBindingTest.java`](code/StaticBindingTest.java), [`code/AnonymousTest.java`](code/AnonymousTest.java), [`code/AnonymousArgumentTest.java`](code/AnonymousArgumentTest.java), [`code/TypeCastingTest.java`](code/TypeCastingTest.java), [`code/InterfaceCastingTest.java`](code/InterfaceCastingTest.java), [`code/IsTest.java`](code/IsTest.java), [`code/WrapperTest.java`](code/WrapperTest.java), [`code/BoxingUnBoxingTest.java`](code/BoxingUnBoxingTest.java), [`2-quiz/InheritanceQuiz.java`](../2-quiz/InheritanceQuiz.java)
 

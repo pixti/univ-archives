@@ -1,6 +1,6 @@
 # 3-2. Ubuntu LINUX와 명령 사용
 
-[🏠 3주차 학습 가이드](README.md) · [◀ 3-1. LINUX의 기초](3-1-linux-basics.md)
+[🏠 3주차 학습 가이드](README.md) · [◀ 3-1. LINUX의 기초](3-1-linux-basics.md) · 다음 주차: [4주차 LINUX 명령 (1) — 파일 · 프로세스 ▶](../week04-file-process-commands/README.md)
 
 ---
 

@@ -1,6 +1,6 @@
 # 2-1. LINUX 실습 환경 구축 (VirtualBox, Ubuntu)
 
-[🏠 2주차 학습 가이드](README.md)
+[🏠 2주차 학습 가이드](README.md) · 다음 주차: [3주차 LINUX 개요 ▶](../week03-linux-introduction/README.md)
 
 ---
 

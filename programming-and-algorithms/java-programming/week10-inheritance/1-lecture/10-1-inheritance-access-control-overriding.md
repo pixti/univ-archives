@@ -1,6 +1,6 @@
 # 10-1. 상속 1: 상속 및 접근 제어 · 메소드 재정의 · 상위 클래스 생성자 호출 순서
 
-[🏠 10주차 학습 가이드](../README.md)
+[🏠 10주차 학습 가이드](../README.md) · 다음: [10-2. 상속 2: 추상 클래스 · 추상 메소드 · 인터페이스 ▶](10-2-abstract-classes-interfaces.md)
 
 > 관련 코드: [`code/AccessControlTest.java`](code/AccessControlTest.java), [`code/OtherPackageAccessTest.java`](code/OtherPackageAccessTest.java), [`code/MethodOverridingTest.java`](code/MethodOverridingTest.java), [`code/FinalMethodTest.java`](code/FinalMethodTest.java), [`code/SportsCarTest.java`](code/SportsCarTest.java), [`code/ConstructorOrderTest.java`](code/ConstructorOrderTest.java), [`code/ConstructorChainTest.java`](code/ConstructorChainTest.java), [`2-quiz/InheritanceQuiz.java`](../2-quiz/InheritanceQuiz.java)
 

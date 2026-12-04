@@ -1,6 +1,6 @@
 # 11-2. 보조저장장치와 하드디스크
 
-[🏠 11주차 학습 가이드](README.md) · [◀ 11-1. 입출력 장치와 버스](11-1-io-devices-bus.md)
+[🏠 11주차 학습 가이드](README.md) · [◀ 11-1. 입출력 장치와 버스](11-1-io-devices-bus.md) · 다음 주차: [12주차 디스크 스케줄링 ▶](../week12-disk-scheduling/README.md)
 
 ---
 

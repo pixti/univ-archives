@@ -1,6 +1,6 @@
 # 7-5. 클래스 5: 내부 클래스
 
-[🏠 7주차 학습 가이드](../README.md)
+[🏠 7주차 학습 가이드](../README.md) · [◀ 7-4. 클래스 4: 메소드 인수 전달 · 배열 인수 · 명령행 인수](7-4-argument-passing-command-line-arguments.md) · 다음: [7-6. 클래스 6: 패키지 ▶](7-6-packages.md)
 
 > 관련 코드: [`code/InnerTest.java`](code/InnerTest.java), [`code/MethodLocalInnerTest.java`](code/MethodLocalInnerTest.java), [`code/MyRectangleInnerPoint.java`](code/MyRectangleInnerPoint.java), [`code/MyRectangleOuterPoint.java`](code/MyRectangleOuterPoint.java), [`2-quiz/ClassQuiz.java`](../2-quiz/ClassQuiz.java) (9번), [`3-practice/classes2/CircleInnerPointTest.java`](../3-practice/classes2/CircleInnerPointTest.java)
 

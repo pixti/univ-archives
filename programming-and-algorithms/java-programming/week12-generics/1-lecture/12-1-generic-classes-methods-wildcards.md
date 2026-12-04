@@ -1,6 +1,6 @@
 # 12-1. 지네릭과 컬렉션 1: 지네릭 클래스 · 지네릭 메소드 · 와일드카드
 
-[🏠 12주차 학습 가이드](../README.md)
+[🏠 12주차 학습 가이드](../README.md) · 다음: [12-2. 지네릭과 컬렉션 2: 컬렉션 · Iterator · Set 인터페이스와 관련 클래스 ▶](12-2-collections-iterator-set.md)
 
 > 관련 코드: [`code/GenericStackTest.java`](code/GenericStackTest.java), [`code/GenericMethodTest.java`](code/GenericMethodTest.java), [`code/WildcardTest.java`](code/WildcardTest.java), [`2-quiz/GenericCollectionQuiz.java`](../2-quiz/GenericCollectionQuiz.java)
 

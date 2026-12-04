@@ -1,6 +1,6 @@
 # 12-4. 지네릭과 컬렉션 4: Queue 관련 클래스 (PriorityQueue · LinkedList)
 
-[🏠 12주차 학습 가이드](../README.md)
+[🏠 12주차 학습 가이드](../README.md) · [◀ 12-3. 지네릭과 컬렉션 3: List 인터페이스와 관련 클래스 (ArrayList · Vector · Stack)](12-3-list-arraylist-vector-stack.md) · 다음: [12-5. 지네릭과 컬렉션 5: Map 관련 클래스 (HashMap · TreeMap · LinkedHashMap) ▶](12-5-map-hashmap-treemap-linkedhashmap.md)
 
 > 관련 코드: [`code/PriorityQueueTest.java`](code/PriorityQueueTest.java), [`code/CatPriorityTest.java`](code/CatPriorityTest.java), [`code/LinkedListTest.java`](code/LinkedListTest.java), [`2-quiz/GenericCollectionQuiz.java`](../2-quiz/GenericCollectionQuiz.java)
 

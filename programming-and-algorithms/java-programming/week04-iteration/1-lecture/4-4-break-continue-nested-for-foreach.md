@@ -1,6 +1,6 @@
 # 4-4. 반복문 4: break · continue · 이중 for · foreach
 
-[🏠 4주차 학습 가이드](../README.md)
+[🏠 4주차 학습 가이드](../README.md) · [◀ 4-3. 반복문 3: for 문](4-3-for-loop.md) · 다음 주차: [5주차 배열 ▶](../../week05-arrays/README.md)
 
 > 관련 코드: [`code/BreakExample.java`](code/BreakExample.java), [`code/PrimeCheck.java`](code/PrimeCheck.java), [`code/ContinueOddSum.java`](code/ContinueOddSum.java), [`code/StarPattern.java`](code/StarPattern.java), [`code/MultiplicationTableAll.java`](code/MultiplicationTableAll.java), [`code/PrimesBelowN.java`](code/PrimesBelowN.java), [`code/ForEach.java`](code/ForEach.java), [`2-quiz/IterationQuiz.java`](../2-quiz/IterationQuiz.java)
 

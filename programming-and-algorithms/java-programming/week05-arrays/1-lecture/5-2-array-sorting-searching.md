@@ -1,6 +1,6 @@
 # 5-2. 배열 2: 배열 정렬 · 배열 탐색
 
-[🏠 5주차 학습 가이드](../README.md)
+[🏠 5주차 학습 가이드](../README.md) · [◀ 5-1. 배열 1: 배열이란? · 배열 선언 및 생성 · 배열 사용](5-1-array-declaration-creation-usage.md) · 다음: [5-3. 배열 3: 배열 복사 · 다차원 배열 ▶](5-3-array-copy-multidimensional-arrays.md)
 
 > 관련 코드: [`code/ArraySort.java`](code/ArraySort.java), [`code/DescendingSort.java`](code/DescendingSort.java), [`code/ScoreSort.java`](code/ScoreSort.java), [`code/BinarySearchTest.java`](code/BinarySearchTest.java), [`code/ScoreSortSearch.java`](code/ScoreSortSearch.java)
 

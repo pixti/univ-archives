@@ -100,7 +100,6 @@ sequenceDiagram
     Note over A: ARP 테이블에 저장 (TTL 동안)
 ```
 
-- ⚠ **주의:** 슬라이드의 ARP Reply 문장에는 "The MAC address of **128.143.71.1**"로 적혀 있는데, 질의한 주소인 **128.143.137.1**의 오타이다.
 
 > 📝 **물어보는 것도 통신이다**
 >
