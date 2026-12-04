@@ -122,7 +122,7 @@ java.io.IOException
 - ★ 그래서 **수신자 IP, 수신자 Port, 송신자 IP, 송신자 Port 4가지**가 전부 있어야 TCP 소켓을 구분할 수 있다.
 - 즉 처음 만든 접속 담당 소켓에는 내 쪽 정보(포트)만 있고, 클라이언트 때문에 새로 만들어진 소켓에는 4가지 정보가 모두 들어 있다.
 
-→ 컴퓨터네트워크 [6-1 다중화와 역다중화](../../computer-network/week06-07-transport-layer/6-1-transport-services-and-multiplexing.md#3-다중화와-역다중화)(비연결형 · 연결 지향형 역다중화, 4-튜플)
+→ 컴퓨터네트워크 [6-1 다중화와 역다중화](../../computer-network/week06-transport-layer/6-1-transport-services-and-multiplexing.md#3-다중화와-역다중화)(비연결형 · 연결 지향형 역다중화, 4-튜플)
 
 ### 상대방 정보는 누가 채우나
 

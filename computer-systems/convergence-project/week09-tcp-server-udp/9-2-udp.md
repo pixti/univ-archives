@@ -177,7 +177,7 @@ DatagramPacket dp = new DatagramPacket(buffer, buffer.length);
 | 권장 | 안정적인 송수신을 위해 데이터 부분을 **512바이트 이하**로 유지 |
 
 - 📝 UDP 길이 정보는 16비트라 65,535바이트이지만 헤더 정보를 빼면 실제 한계는 운영체제마다 다르다.
-- → 컴퓨터네트워크 [6-2 UDP 세그먼트 헤더](../../computer-network/week06-07-transport-layer/6-2-udp-and-checksum.md#2-udp-세그먼트-헤더)
+- → 컴퓨터네트워크 [6-2 UDP 세그먼트 헤더](../../computer-network/week06-transport-layer/6-2-udp-and-checksum.md#2-udp-세그먼트-헤더)
 
 > ⚠ **주의:** 수업 필기에 "UDP 길이정보 16비트 65535**비트**"라고 적혀 있다. 16비트 필드로 나타낼 수 있는 최대값 65,535의 단위는 **바이트**이다.
 
@@ -368,7 +368,7 @@ flowchart LR
 ```
 
 - 📝 UDP는 1:N이므로 **삼각형** 형태로도 통신할 수 있다. 소켓 하나가 여러 상대와 주고받는다. TCP는 1:1이므로 안 된다(연결마다 소켓이 따로 있다).
-- → 컴퓨터네트워크 [6-1 비연결형 역다중화 (UDP)](../../computer-network/week06-07-transport-layer/6-1-transport-services-and-multiplexing.md#비연결형-역다중화-udp) · [UDP와 TCP의 역다중화 비교](../../computer-network/week06-07-transport-layer/6-1-transport-services-and-multiplexing.md#udp와-tcp의-역다중화-비교)
+- → 컴퓨터네트워크 [6-1 비연결형 역다중화 (UDP)](../../computer-network/week06-transport-layer/6-1-transport-services-and-multiplexing.md#비연결형-역다중화-udp) · [UDP와 TCP의 역다중화 비교](../../computer-network/week06-transport-layer/6-1-transport-services-and-multiplexing.md#udp와-tcp의-역다중화-비교)
 
 ---
 
@@ -537,4 +537,4 @@ After disconnect() ==> Socket Remote: null, -1
 | 상대가 끝났음을 아는 방법 | `read()`가 -1 (`readLine()`은 `null`) | 없음 (응용이 직접 약속해야 한다) |
 | 서버가 없을 때 클라이언트 | `ConnectException: Connection refused` | `send()`는 성공, `receive()`에서 계속 대기 |
 
-→ 컴퓨터네트워크 [6-2 UDP](../../computer-network/week06-07-transport-layer/6-2-udp-and-checksum.md#1-udp-user-datagram-protocol-rfc-768) · [9-1 바이트 스트림과 메시지 경계](../../computer-network/week09-tcp-control/9-1-tcp-overview-and-segment.md#바이트-스트림과-메시지-경계)
+→ 컴퓨터네트워크 [6-2 UDP](../../computer-network/week06-transport-layer/6-2-udp-and-checksum.md#1-udp-user-datagram-protocol-rfc-768) · [9-1 바이트 스트림과 메시지 경계](../../computer-network/week09-tcp-control/9-1-tcp-overview-and-segment.md#바이트-스트림과-메시지-경계)

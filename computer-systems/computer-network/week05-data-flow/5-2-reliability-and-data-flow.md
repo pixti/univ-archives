@@ -1,6 +1,6 @@
 # 5-2. 신뢰성과 데이터 흐름
 
-[🏠 5주차 학습 가이드](README.md) · [◀ 5-1. 상위 계층 식별 정보와 주소](5-1-layer-identifiers-and-addresses.md) · 다음 주차: [6\~7주차 전송 계층 (Chapter 3.1\~3.4) ▶](../week06-07-transport-layer/README.md)
+[🏠 5주차 학습 가이드](README.md) · [◀ 5-1. 상위 계층 식별 정보와 주소](5-1-layer-identifiers-and-addresses.md) · 다음 주차: [6\~7주차 전송 계층 (Chapter 3.1\~3.4) ▶](../week06-transport-layer/README.md)
 
 ---
 
