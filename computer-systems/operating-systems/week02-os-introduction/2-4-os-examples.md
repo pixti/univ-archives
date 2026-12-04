@@ -130,6 +130,7 @@ flowchart LR
 
 - **1991년** 핀란드의 컴퓨터 과학도 **리누스 토르발스**가 개인 프로젝트로 커널을 개발했다. GNU 프로젝트의 도구들과 함께 사용되며 오늘날의 Linux 운영체제가 되었다.
 - **오픈 소스**로, **GPL**(General Public License) 하에 배포되어 누구나 소스 코드를 자유롭게 수정 · 공유 · 배포할 수 있다.
+- 리눅스의 탄생과 배포판은 오픈소스소프트웨어 [3-1](../../../software-engineering/open-source-software/week03-linux-introduction/3-1-linux-basics.md#1-linux의-시작), GPL이 무엇을 허용하고 요구하는지는 [1-1 GNU GPL](../../../software-engineering/open-source-software/week01-oss-introduction/1-1-oss-concepts.md#41-gnu-gpl-general-public-license)에서 자세히 다룬다.
 - UNIX와 유사한 구조이며, 서버 · 데스크톱 · 모바일 · 임베디드 등 다양한 환경에서 쓰인다.
 - **배포판**: Ubuntu, Fedora, Debian, CentOS(기업 서버에서 많이 사용), SUSE, Arch Linux, Kali Linux, Raspberry Pi OS
 

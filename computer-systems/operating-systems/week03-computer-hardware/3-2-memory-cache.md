@@ -142,6 +142,7 @@ $$T_{average} = T_{cache} + (1 - \text{Hit Ratio}) \times T_{memory}$$
 - T<sub>cache</sub>: 캐시 메모리 접근 시간, T<sub>memory</sub>: 주기억장치 접근 시간
 - 의미: 접근할 때마다 **캐시는 항상 먼저** 확인하므로 T<sub>cache</sub>는 항상 더하고, **실패한 비율(1 − 적중률)만큼만** 주기억장치 접근 시간이 추가된다.
 - **참조의 지역성**(Locality of Reference): 짧은 시간 동안 접근하는 메모리 영역은 지역적으로 제한된다. 즉 프로그램은 최근에 접근한 곳 근처를 다시 접근하는 경향이 있으므로 캐시 적중률은 일반적으로 높다.
+  - 지역성은 가상 메모리에서 다시 나온다. 페이지 교체가 잘 동작하고 TLB가 효과를 내는 것도 지역성 덕분이다([10-1 지역성](../week10-virtual-memory/10-1-virtual-memory.md#3-지역성-locality), [10-2 TLB](../week10-virtual-memory/10-2-paging-segmentation.md#3-매핑-테이블-관리와-tlb)).
 
 #### 🧮 풀이 예
 

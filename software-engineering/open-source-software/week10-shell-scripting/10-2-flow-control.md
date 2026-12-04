@@ -115,6 +115,8 @@ elif [ $A -eq $B ]; then echo "$A = $B"
 else echo "error"; fi
 ```
 
+- 💡 자바의 `if` · `else if` · `else`(자바프로그래밍 [3-1](../../../programming-and-algorithms/java-programming/week03-conditionals/1-lecture/3-1-if-statement.md#3-else-if-문))와 같은 구조이다. 쉘은 조건식을 `[ ]` 안에 쓰고(괄호 안쪽에 공백 필수), `elif`로 이어 가며 `fi`로 닫는다.
+
 ---
 
 ## 2. 반복문 (1): `for`
@@ -172,6 +174,8 @@ for catalog in $(cat list.txt); do
 done
 ```
 
+- 💡 `for 변수 in 값_목록`은 목록의 원소를 하나씩 꺼내 쓰므로 자바의 foreach(자바프로그래밍 [4-4](../../../programming-and-algorithms/java-programming/week04-iteration/1-lecture/4-4-break-continue-nested-for-foreach.md#7-foreach-문))에 가깝다. 자바의 `for (초기식; 조건; 증감식)`과 같은 모양은 bash의 `for ((i=0; i<5; i++))`로 쓸 수 있다.
+
 ---
 
 ## 3. 반복문 (2): `while`
@@ -224,6 +228,8 @@ done
 ```
 
 - `echo -ne`: `-n`은 줄바꿈 없이 출력, `-e`는 `\t`(탭) 같은 이스케이프 문자를 해석한다.
+
+- 💡 조건이 참인 동안 반복하는 것은 자바의 `while`(자바프로그래밍 [4-1](../../../programming-and-algorithms/java-programming/week04-iteration/1-lecture/4-1-while-loop.md#1-while-문))과 같다. 자바에는 `until`이 없고, `while (!조건)`으로 쓴다.
 
 ---
 
@@ -325,6 +331,8 @@ case $1 in
     *) echo "invalid argument..";;
 esac
 ```
+
+- 💡 자바의 `switch`(자바프로그래밍 [3-3](../../../programming-and-algorithms/java-programming/week03-conditionals/1-lecture/3-3-if-practice-switch-statement.md#2-switch-문))와 비슷하다. 쉘의 `;;`는 그 패턴의 끝을 뜻해 자바의 `break`처럼 아래 패턴으로 넘어가지 않게 하고, `*)`는 `default`에 해당한다.
 
 ---
 

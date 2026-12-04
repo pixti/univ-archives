@@ -16,6 +16,8 @@
 
 - 프로그램의 구성: **명령어**(수행할 작업) + **데이터**(처리할 값과 정보) + **제어 구조**(조건 분기, 반복 같은 흐름 제어)
 
+- 💡 C 소스를 `gcc`로 컴파일 · 링크해 디스크에 실행 파일(프로그램)을 만드는 과정은 오픈소스소프트웨어 [12-2](../../../software-engineering/open-source-software/week12-package-build-debug/12-2-gcc-make.md)에서 실습한다. 그 실행 파일을 실행해 메모리에 올린 것이 다음 절의 프로세스이다.
+
 ---
 
 ## 2. 프로세스 (Process)
@@ -67,6 +69,8 @@ flowchart LR
 | **데이터 영역** | 프로세스가 처리할 데이터와 변수(전역 변수, 상수) |
 | **스택 영역** | 함수 호출 정보, **지역 변수**, 매개변수. 함수가 호출되면 늘어나고 끝나면 줄어든다. |
 | **힙 영역** | **동적 할당** 메모리(`new`, `malloc()`, `calloc()`). 요청할 때마다 늘어난다. |
+
+- 💡 자바프로그래밍 [2-2 참조 자료형](../../../programming-and-algorithms/java-programming/week02-basics/1-lecture/2-2-variables-and-data-types.md#3-참조-자료형-reference-type)에서 `new`로 만든 객체는 힙에, 그 참조를 담은 지역 변수는 스택에 있다고 그림으로 봤다. 힙에서 아무도 가리키지 않게 된 객체는 자바의 가비지 컬렉터가 회수한다([9-3 소멸자](../../../programming-and-algorithms/java-programming/week09-constructors/1-lecture/9-3-constructors-and-destructors.md#7-소멸자)).
 
 ```c
 int sum(int v1, int v2)    // v1, v2: 함수 호출 시 스택에 생겼다가 끝나면 사라짐
@@ -149,6 +153,7 @@ flowchart TB
 ```
 
 - UNIX의 예: 다중 사용자 OS이므로 사용자마다 login 프로세스가 있고, 그 부모는 **init**이다. login은 다시 쉘(csh, bash)을 자식으로 만든다.
+- 오늘날 리눅스에서는 init 대신 **systemd**(PID 1)가 최상위 부모이다. 오픈소스소프트웨어 [4-4](../../../software-engineering/open-source-software/week04-file-process-commands/4-4-process-commands.md#1-linux-프로세스-개념)에서 bash 쉘에서 `vi`, `ls`를 실행하면 그 명령이 bash의 자식 프로세스가 된다고 했고, `ps -f`의 **PPID**(부모 PID) 열로 부모를 확인했다([4-4 ps](../../../software-engineering/open-source-software/week04-file-process-commands/4-4-process-commands.md#2-프로세스-목록-보기-ps)).
 
 | 역할 | 설명 |
 |---|---|
@@ -165,6 +170,8 @@ flowchart TB
 | **좀비 프로세스**(Zombie) | **자식은 종료**되었는데 **부모가 종료 정보를 회수하지 않음** | 종료된 프로세스의 PCB와 메모리가 남아 자원을 계속 차지한다. 많아지면 새 프로세스를 실행하지 못할 수 있다. |
 
 - 예방: 부모가 `wait()`로 자식의 종료를 기다려 종료 상태를 회수하도록 코딩한다. 개발자의 실수로 좀비 프로세스가 쌓이면 시스템을 재부팅해야 할 수도 있다.
+
+- 오픈소스소프트웨어 [4-4](../../../software-engineering/open-source-software/week04-file-process-commands/4-4-process-commands.md#1-linux-프로세스-개념)의 프로세스 종류 표(일반 · 데몬 · 고아 · 좀비)에도 같은 정의가 나온다.
 
 ### 계층 구조의 중요성과 현대 운영체제
 

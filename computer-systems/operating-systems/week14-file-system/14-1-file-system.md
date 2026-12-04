@@ -135,6 +135,7 @@ flowchart LR
 - **i-node**는 파일 정보(메타데이터)를 담는 구조로, 각 파일의 **인덱스 블록 역할**을 한다. 유닉스 파일 시스템은 **인덱스 할당 방식** 기반이다.
 - i-node에 저장되는 정보: 파일 소유자, 그룹, 권한(읽기 · 쓰기 · 실행), 크기, 마지막 접근 · 수정 시간, **데이터 블록 주소**(포인터)
 - i-node의 포인터가 실제 데이터가 있는 **데이터 블록**을 가리킨다.
+- 오픈소스소프트웨어 [4-1](../../../software-engineering/open-source-software/week04-file-process-commands/4-1-linux-files.md#5-linux-파일-시스템의-파일-구조)에서 "파일 = 파일명 + inode + 데이터 블록"으로 정리하고 `ls -i`로 inode 번호를 직접 확인했다. **하드 링크**는 같은 inode를 가리키는 이름을 하나 더 만드는 것이고, **심볼릭 링크**는 원본 경로를 내용으로 가진 별도의 inode이다([4-2](../../../software-engineering/open-source-software/week04-file-process-commands/4-2-file-commands.md#하드-링크와-심볼릭-링크의-차이)).
 
 ### 4.3 i-node 다단계 인덱스 구조
 
