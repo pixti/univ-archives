@@ -164,6 +164,17 @@ Exception in thread "main" java.lang.ArrayIndexOutOfBoundsException
 
 #### 세 경우의 흐름 비교
 
+```mermaid
+flowchart TD
+    T["try 블록 실행"] --> Q{"예외 발생?"}
+    Q -->|아니오| F["finally"]
+    Q -->|예| C{"일치하는 catch?"}
+    C -->|예| CB["catch 블록"] --> F
+    C -->|아니오| F2["finally"]
+    F --> N["try-catch 다음 줄"]
+    F2 --> O["예외가 메소드 밖으로 전달<br/>(main이면 비정상 종료)"]
+```
+
 | 경우 | 실행 순서 | "try-catch 블락 밖" |
 |---|---|:-:|
 | 예외 없음 | `try` 끝까지 → (`catch` 건너뜀) → `finally` → 다음 줄 | 출력 |
@@ -289,14 +300,12 @@ try-catch 블락 밖...
 - 소프트웨어적으로 조치를 취할 수 있는 경우 → **`Exception`**
 - `Exception` 밑에는 또 **`RuntimeException`**이 있다.
 
-```
-        Object
-          ↑
-      Throwable
-       ↗      ↖
-   Error     Exception
-                ↑
-         RuntimeException
+```mermaid
+classDiagram
+    Object <|-- Throwable
+    Throwable <|-- Error
+    Throwable <|-- Exception
+    Exception <|-- RuntimeException
 ```
 
 | 클래스 | 설명 |

@@ -34,6 +34,19 @@ while (조건식) {
 
 #### while과 do-while의 차이
 
+```mermaid
+flowchart LR
+    subgraph W["while: 먼저 검사"]
+        wc{"조건식"} -->|true| wb["반복 내용"] --> wc
+        wc -->|false| we["종료"]
+    end
+    subgraph D["do-while: 먼저 실행"]
+        db["반복 내용"] --> dc{"조건식"}
+        dc -->|true| db
+        dc -->|false| de["종료"]
+    end
+```
+
 `x = 10; do { println(x); x--; } while (x < 6);`의 출력은 `10`이다(퀴즈 1-②).
 
 - do-while은 블록을 무조건 한 번 실행하고, 조건을 뒤에서 검사한다. 조건이 true이면 다시 실행하고, false이면 빠져나온다.

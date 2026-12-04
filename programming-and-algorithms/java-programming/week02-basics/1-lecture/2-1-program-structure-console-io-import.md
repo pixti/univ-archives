@@ -116,6 +116,13 @@ int i = sc.nextInt();   // int형 읽기
 
 ### 입력의 2단계 구조
 
+```mermaid
+flowchart LR
+    K["⌨️ 키보드"] -->|바이트| IN["System.in<br/>(InputStream, 로우 레벨)"]
+    IN -->|"new Scanner(System.in)"| SC["Scanner<br/>(하이 레벨)"]
+    SC -->|"nextInt() · nextDouble() · next() ..."| V["int · double · String 변수"]
+```
+
 | 단계 | 객체 | 설명 |
 |---|---|---|
 | 로우 레벨(Low-level) | `System.in` | 타입은 `java.io.InputStream`이다. 콘솔 입력을 가장 원초적인 형태인 **1바이트씩**만 읽을 수 있어 직접 쓰기에는 매우 불편하다. |

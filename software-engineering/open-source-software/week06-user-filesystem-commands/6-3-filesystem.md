@@ -62,6 +62,15 @@
 - **마운트 포인트(mount point)**: 파일 시스템이 연결되는 디렉터리
 - **`/etc/fstab`**: 파일 시스템 마운트 설정 파일. 리눅스가 부팅할 때 자동으로 마운트되게 하려면 여기에 설정한다.
 
+```mermaid
+flowchart TD
+    R["/ (루트 파일 시스템, ext4)"] --> home["/home"]
+    R --> etc["/etc"]
+    R --> mnt["/mnt"]
+    mnt --> usb["/mnt/usb<br/>마운트 포인트"]
+    dev[("/dev/sdb1<br/>다른 파일 시스템")] -.->|"mount /dev/sdb1 /mnt/usb"| usb
+```
+
 ```text
 oss@Ubuntu:~$ cat /etc/fstab
 <file system>                                         <mount point> <type> <options> <dump> <pass>

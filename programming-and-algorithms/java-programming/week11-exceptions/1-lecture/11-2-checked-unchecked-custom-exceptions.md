@@ -177,16 +177,22 @@ NullPointerException..
 
 ★) `RuntimeException`과 `Exception` 차이에 대해 주의할 것 (실습 3번)
 
+```mermaid
+flowchart TD
+    TH["Throwable"] --> ER["Error<br/>시스템의 치명적 오류<br/>(코드로 해결 불가)"]
+    TH --> EX["Exception<br/>코드로 처리 가능한 예외"]
+    ER --> ER2["OutOfMemoryError,<br/>StackOverflowError 등"]
+    EX --> CK["Checked Exception<br/>(Exception을 직접 상속)"]
+    EX --> RT["RuntimeException<br/>Unchecked Exception"]
+    CK --> CK2["IOException, FileNotFoundException,<br/>사용자 정의 예외 (extends Exception)"]
+    RT --> RT2["ArithmeticException,<br/>IllegalArgumentException,<br/>NullPointerException 등"]
+    classDef checked fill:#fde2e2,stroke:#c0392b,color:#000
+    classDef unchecked fill:#e2f0fd,stroke:#2471a3,color:#000
+    class CK,CK2 checked
+    class RT,RT2 unchecked
 ```
-Throwable
-├── Error (시스템의 치명적 오류 - 개발자가 코드로 해결 불가)
-│    └── OutOfMemoryError, StackOverflowError 등
-└── Exception (개발자가 코드로 처리 가능한 예외)
-     ├── [Checked Exception] Exception 을 직접 상속
-     │    └── IOException, FileNotFoundException, 사용자 정의 예외(extends Exception)
-     └── RuntimeException [Unchecked Exception]
-          └── ArithmeticException, IllegalArgumentException, NullPointerException 등
-```
+
+- 빨간색: **checked** (컴파일러가 `try-catch`/`throws`를 강제) · 파란색: **unchecked** (강제하지 않음)
 
 | 구분 | `extends Exception` (Checked / 검사 예외) | `extends RuntimeException` (Unchecked / 비검사 예외) |
 |---|---|---|
