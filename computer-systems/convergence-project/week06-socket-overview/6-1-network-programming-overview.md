@@ -47,7 +47,7 @@ flowchart TB
 - **동시 서비스**(여러 클라이언트를 한꺼번에)
 - **안정성**(오래 죽지 않고 동작)
 
-→ 컴퓨터네트워크 [3-1 네트워크 응용의 원리](../../computer-network/week03-04-application-layer/3-1-application-architectures.md) (클라이언트-서버 구조와 P2P 구조)
+→ 컴퓨터네트워크 [3-1 네트워크 응용의 원리](../../computer-network/week03-application-layer/3-1-application-architectures.md) (클라이언트-서버 구조와 P2P 구조)
 
 ---
 
@@ -100,7 +100,7 @@ flowchart LR
     d3["클라이언트 C"] --- u
 ```
 
-→ 컴퓨터네트워크 [6-1 전송 계층 서비스와 다중화 · 역다중화](../../computer-network/week06-07-transport-layer/6-1-transport-services-and-multiplexing.md) (UDP와 TCP의 역다중화 비교: UDP는 목적지 포트만으로, TCP는 4-튜플로 소켓을 찾는다)
+→ 컴퓨터네트워크 [6-1 전송 계층 서비스와 다중화 · 역다중화](../../computer-network/week06-transport-layer/6-1-transport-services-and-multiplexing.md) (UDP와 TCP의 역다중화 비교: UDP는 목적지 포트만으로, TCP는 4-튜플로 소켓을 찾는다)
 
 #### 데이터 경계: 놀이기구 비유 ★
 
@@ -129,7 +129,7 @@ UDP          : [Data 1][Data 2][Data 3][Data 4]          → 수신: [Data 1][Da
 
 > 💡 **참고:** 1500바이트는 이더넷의 MTU(한 프레임에 실을 수 있는 최대 크기)이다. IP 헤더(20바이트)와 UDP 헤더(8바이트)를 빼면 1472바이트이며, 이보다 크면 IP 단편화가 일어나 손실 확률이 커진다. 자바의 `DatagramSocket.receive()`는 받은 데이터그램이 수신 버퍼(`DatagramPacket`)보다 길면 **넘치는 부분을 잘라 버린다**(JDK 문서: "the message is truncated"). UDP는 9주차에서 다룬다.
 
-→ 컴퓨터네트워크 [9-1 TCP 개요와 세그먼트 구조 - 바이트 스트림과 메시지 경계](../../computer-network/week09-tcp-control/9-1-tcp-overview-and-segment.md#바이트-스트림과-메시지-경계), [6-2 UDP와 체크섬](../../computer-network/week06-07-transport-layer/6-2-udp-and-checksum.md)
+→ 컴퓨터네트워크 [9-1 TCP 개요와 세그먼트 구조 - 바이트 스트림과 메시지 경계](../../computer-network/week09-tcp-control/9-1-tcp-overview-and-segment.md#바이트-스트림과-메시지-경계), [6-2 UDP와 체크섬](../../computer-network/week06-transport-layer/6-2-udp-and-checksum.md)
 
 #### TCP와 UDP의 선택
 
@@ -143,7 +143,7 @@ UDP          : [Data 1][Data 2][Data 3][Data 4]          → 수신: [Data 1][Da
 
 - 손실이 있으면 안 되는 응용은 TCP, 조금 잃어도 되지만 늦으면 안 되는 응용은 UDP를 쓴다.
 
-→ 컴퓨터네트워크 [3-1 네트워크 응용의 원리 - 응용이 필요로 하는 전송 서비스](../../computer-network/week03-04-application-layer/3-1-application-architectures.md#4-응용이-필요로-하는-전송-서비스)
+→ 컴퓨터네트워크 [3-1 네트워크 응용의 원리 - 응용이 필요로 하는 전송 서비스](../../computer-network/week03-application-layer/3-1-application-architectures.md#4-응용이-필요로-하는-전송-서비스)
 
 ### 3.2 Stateful과 Stateless 서버
 
@@ -163,7 +163,7 @@ UDP          : [Data 1][Data 2][Data 3][Data 4]          → 수신: [Data 1][Da
 - Stateful은 서버와 클라이언트의 상태를 동기화해서 맞춰 줘야 한다. 동기화가 깨질 수 있는 환경에서는 Stateless를 쓸 수밖에 없다. 그래서 실제로는 9할 정도가 Stateless, 1할 정도가 Stateful로 구현되어 있다.
 - **HTTP는 Stateless**로 동작한다. 서버가 클라이언트의 상태 정보를 가지고 있지 않다. 구글 드라이브(동기화 서비스)는 Stateful의 예이다.
 
-> 💡 **참고:** HTTP 자체는 Stateless이므로, 로그인 상태처럼 기억해야 할 정보는 쿠키 · 세션 같은 별도 장치로 유지한다. 컴퓨터네트워크 [3-2 전자 메일](../../computer-network/week03-04-application-layer/3-2-electronic-mail.md)의 POP3(세션 사이에 상태를 유지하지 않음)와 IMAP(상태를 유지함) 비교도 같은 개념이다.
+> 💡 **참고:** HTTP 자체는 Stateless이므로, 로그인 상태처럼 기억해야 할 정보는 쿠키 · 세션 같은 별도 장치로 유지한다. 컴퓨터네트워크 [3-2 전자 메일](../../computer-network/week03-application-layer/3-2-electronic-mail.md)의 POP3(세션 사이에 상태를 유지하지 않음)와 IMAP(상태를 유지함) 비교도 같은 개념이다.
 
 ### 3.3 Iterative와 Concurrent 서버
 
