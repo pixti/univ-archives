@@ -77,8 +77,8 @@ stateDiagram-v2
 ```mermaid
 gantt
     title CPU 집중 프로세스 우선 → 15에 종료 (CPU 유휴 10~14)
-    dateFormat X
-    axisFormat %s
+    dateFormat x
+    axisFormat %Q
     section CPU 집중
     CPU : 0, 4
     I/O : 4, 5
@@ -96,8 +96,8 @@ gantt
 ```mermaid
 gantt
     title I/O 집중 프로세스 우선 → 11에 종료
-    dateFormat X
-    axisFormat %s
+    dateFormat x
+    axisFormat %Q
     section I/O 집중
     CPU : 0, 1
     I/O : 1, 5
