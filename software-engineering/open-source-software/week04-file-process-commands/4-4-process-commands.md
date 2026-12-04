@@ -1,6 +1,6 @@
 # 4-4. 프로세스 관리 명령
 
-[🏠 4주차 학습 가이드](README.md) · [◀ 4-3. 파일 속성 명령](4-3-file-attribute-commands.md)
+[🏠 4주차 학습 가이드](README.md) · [◀ 4-3. 파일 속성 명령](4-3-file-attribute-commands.md) · 다음 주차: [6주차 LINUX 명령 (2) — 사용자 · 파일 시스템 · 부팅 ▶](../week06-user-filesystem-commands/README.md)
 
 ---
 

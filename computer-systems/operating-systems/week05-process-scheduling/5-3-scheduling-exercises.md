@@ -1,6 +1,6 @@
 # 5-3. 🧮 CPU 스케줄링 예제 풀이
 
-[🏠 5주차 학습 가이드](README.md) · [◀ 5-2. CPU 스케줄링 알고리즘](5-2-scheduling-algorithms.md)
+[🏠 5주차 학습 가이드](README.md) · [◀ 5-2. CPU 스케줄링 알고리즘](5-2-scheduling-algorithms.md) · 다음 주차: [6주차 교착 상태 (Deadlock) ▶](../week06-deadlock/README.md)
 
 ---
 

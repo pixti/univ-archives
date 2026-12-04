@@ -1,6 +1,6 @@
 # 7-3. 클래스 3: 필드 접근자 · 변수의 유효 범위 · 메소드 중복정의
 
-[🏠 7주차 학습 가이드](../README.md)
+[🏠 7주차 학습 가이드](../README.md) · [◀ 7-2. 클래스 2: this 키워드 · 정적 필드 · 정적 메소드](7-2-this-static-fields-static-methods.md) · 다음: [7-4. 클래스 4: 메소드 인수 전달 · 배열 인수 · 명령행 인수 ▶](7-4-argument-passing-command-line-arguments.md)
 
 > 관련 코드: [`code/StudentScorePrivate.java`](code/StudentScorePrivate.java), [`code/MyRectangleTest.java`](code/MyRectangleTest.java), [`code/VariableScopeTest.java`](code/VariableScopeTest.java), [`code/MyIntegerTest.java`](code/MyIntegerTest.java), [`2-quiz/ClassQuiz.java`](../2-quiz/ClassQuiz.java) (2, 3, 4, 5번)
 

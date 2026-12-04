@@ -1,6 +1,6 @@
 # 6-4. LINUX 부팅과 종료
 
-[🏠 6주차 학습 가이드](README.md) · [◀ 6-3. 파일 시스템](6-3-filesystem.md)
+[🏠 6주차 학습 가이드](README.md) · [◀ 6-3. 파일 시스템](6-3-filesystem.md) · 다음 주차: [8주차 LINUX 개발 환경 (1) — Shell · vi 편집기 ▶](../week08-shell-vi-editor/README.md)
 
 ---
 

@@ -1,6 +1,6 @@
 # 8-2. 임계 구역 문제 해결 방법
 
-[🏠 8주차 학습 가이드](README.md) · [◀ 8-1. 프로세스 간 통신과 동기화](8-1-ipc-synchronization.md)
+[🏠 8주차 학습 가이드](README.md) · [◀ 8-1. 프로세스 간 통신과 동기화](8-1-ipc-synchronization.md) · 다음 주차: [9주차 물리 메모리 ▶](../week09-physical-memory/README.md)
 
 ---
 

@@ -1,6 +1,6 @@
 # 14-2. Git 기초
 
-[🏠 14주차 학습 가이드](README.md) · [◀ 14-1. 소스 코드 버전 관리](14-1-version-control.md)
+[🏠 14주차 학습 가이드](README.md) · [◀ 14-1. 소스 코드 버전 관리](14-1-version-control.md) · 다음 주차: [15주차 Git 개요 (2) — Git 활용 ▶](../week15-git-workflow/README.md)
 
 ---
 

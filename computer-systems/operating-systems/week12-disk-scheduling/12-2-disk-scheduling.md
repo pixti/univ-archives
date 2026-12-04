@@ -1,6 +1,6 @@
 # 12-2. 디스크 스케줄링 알고리즘
 
-[🏠 12주차 학습 가이드](README.md) · [◀ 12-1. 디스크 접근 시간](12-1-disk-access-time.md)
+[🏠 12주차 학습 가이드](README.md) · [◀ 12-1. 디스크 접근 시간](12-1-disk-access-time.md) · 다음 주차: [13주차 RAID ▶](../week13-raid/README.md)
 
 ---
 

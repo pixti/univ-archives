@@ -1,6 +1,6 @@
 # 12-2. 지네릭과 컬렉션 2: 컬렉션 · Iterator · Set 인터페이스와 관련 클래스
 
-[🏠 12주차 학습 가이드](../README.md)
+[🏠 12주차 학습 가이드](../README.md) · [◀ 12-1. 지네릭과 컬렉션 1: 지네릭 클래스 · 지네릭 메소드 · 와일드카드](12-1-generic-classes-methods-wildcards.md) · 다음: [12-3. 지네릭과 컬렉션 3: List 인터페이스와 관련 클래스 (ArrayList · Vector · Stack) ▶](12-3-list-arraylist-vector-stack.md)
 
 > 관련 코드: [`code/IteratorTest.java`](code/IteratorTest.java), [`code/HashSetCatTest.java`](code/HashSetCatTest.java), [`code/TreeSetCatTest.java`](code/TreeSetCatTest.java)
 

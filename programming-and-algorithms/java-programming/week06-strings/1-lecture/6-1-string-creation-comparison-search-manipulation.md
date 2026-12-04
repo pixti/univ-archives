@@ -1,6 +1,6 @@
 # 6-1. 문자열 1: String 클래스 (생성 · 비교 · 검색 · 조작)
 
-[🏠 6주차 학습 가이드](../README.md)
+[🏠 6주차 학습 가이드](../README.md) · 다음: [6-2. 문자열 2: 문자열 분리 (split) · 문자열 포맷 · String 실습 ▶](6-2-split-format-practice.md)
 
 > 관련 코드: [`code/StringCreate.java`](code/StringCreate.java), [`code/StringCompare.java`](code/StringCompare.java), [`code/StringSearch.java`](code/StringSearch.java), [`code/StringManipulation.java`](code/StringManipulation.java), [`2-quiz/StringQuiz.java`](../2-quiz/StringQuiz.java)
 

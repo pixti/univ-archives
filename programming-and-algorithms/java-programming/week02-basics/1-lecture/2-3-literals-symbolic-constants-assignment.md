@@ -1,6 +1,6 @@
 # 2-3. 변수와 자료형 3: 리터럴 · 기호 상수 · 대입문
 
-[🏠 2주차 학습 가이드](../README.md)
+[🏠 2주차 학습 가이드](../README.md) · [◀ 2-2. 변수와 자료형 2: 변수와 자료형](2-2-variables-and-data-types.md) · 다음: [2-4. 변수와 자료형 4: 대입문 실습 · 자료형 변환 · 사용자 정의 자료형 ▶](2-4-assignment-practice-type-casting-user-defined-types.md)
 
 > 관련 코드: [`3-practice/variables/Literal.java`](../3-practice/variables/Literal.java), [`3-practice/expressions/PyungToSquareMeter.java`](../3-practice/expressions/PyungToSquareMeter.java), [`2-quiz/VariableQuiz.java`](../2-quiz/VariableQuiz.java)
 

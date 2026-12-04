@@ -1,6 +1,6 @@
 # 3-3. 입출력 장치와 입출력 방식
 
-[🏠 3주차 학습 가이드](README.md) · [◀ 3-2. 기억장치와 캐시 메모리](3-2-memory-cache.md)
+[🏠 3주차 학습 가이드](README.md) · [◀ 3-2. 기억장치와 캐시 메모리](3-2-memory-cache.md) · 다음 주차: [4주차 프로세스 및 스레드 ▶](../week04-process-thread/README.md)
 
 ---
 

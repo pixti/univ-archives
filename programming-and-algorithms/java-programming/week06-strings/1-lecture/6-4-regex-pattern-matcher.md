@@ -1,6 +1,6 @@
 # 6-4. 문자열 4: 정규식 관련 클래스 (String.matches · Pattern · Matcher)
 
-[🏠 6주차 학습 가이드](../README.md)
+[🏠 6주차 학습 가이드](../README.md) · [◀ 6-3. 문자열 3: StringBuilder 클래스](6-3-stringbuilder.md) · 다음 주차: [7주차 클래스 ▶](../../week07-classes/README.md)
 
 > 관련 코드: [`code/RegexMatches.java`](code/RegexMatches.java), [`code/PatternMatcherFind.java`](code/PatternMatcherFind.java), [`code/RegularExpression.java`](code/RegularExpression.java), [`3-practice/strings1/RegexCatDog.java`](../3-practice/strings1/RegexCatDog.java), [`2-quiz/StringQuiz.java`](../2-quiz/StringQuiz.java) (5, 7, 10번)
 

@@ -1,6 +1,6 @@
 # 4-3. 반복문 3: for 문
 
-[🏠 4주차 학습 가이드](../README.md)
+[🏠 4주차 학습 가이드](../README.md) · [◀ 4-2. 반복문 2: do-while 문](4-2-do-while-loop.md) · 다음: [4-4. 반복문 4: break · continue · 이중 for · foreach ▶](4-4-break-continue-nested-for-foreach.md)
 
 > 관련 코드: [`code/ForSum.java`](code/ForSum.java), [`code/ForScope.java`](code/ForScope.java), [`code/MultiplicationTableFor.java`](code/MultiplicationTableFor.java), [`code/Factorial.java`](code/Factorial.java), [`code/MultipleSum.java`](code/MultipleSum.java), [`code/MenuCalculatorFor.java`](code/MenuCalculatorFor.java), [`2-quiz/IterationQuiz.java`](../2-quiz/IterationQuiz.java)
 
