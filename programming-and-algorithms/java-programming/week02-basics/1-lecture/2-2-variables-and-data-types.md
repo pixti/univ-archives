@@ -148,6 +148,7 @@ flowchart LR
     s --> o
 ```
 
+- 💡 그림의 스택과 힙은 운영체제 [4-1 프로세스의 구성 요소](../../../../computer-systems/operating-systems/week04-process-thread/4-1-process.md#21-프로세스의-구성-요소)에서 배우는 프로세스 메모리 영역이다. 지역 변수는 함수(메소드)가 호출될 때 스택에 생겼다가 끝나면 사라지고, `new`로 만든 객체는 힙에 만들어진다.
 - 참조 자료형은 뒤 주차에서 계속 나온다.
   - 배열 변수는 배열 객체를 **가리키는** 참조 변수이다([5-1](../../week05-arrays/1-lecture/5-1-array-declaration-creation-usage.md#2-배열-선언-및-생성)). 그래서 `b = a`로 대입하면 배열이 복사되지 않고 같은 배열을 공유한다([5-3](../../week05-arrays/1-lecture/5-3-array-copy-multidimensional-arrays.md#1-배열-복사-레퍼런스-복사-공유)).
   - 문자열을 `==`로 비교하면 **같은 객체인지**를, `equals()`로 비교하면 **내용이 같은지**를 본다([6-1](../../week06-strings/1-lecture/6-1-string-creation-comparison-search-manipulation.md#3-문자열-비교-equals-vs-)). 참조형이기 때문에 생기는 차이이다.

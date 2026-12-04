@@ -455,6 +455,7 @@ class Cat {
 - 위 코드를 실행해도 "고양이가 소멸됨"은 **출력되지 않는다**. `c = null;` 주석을 풀어도 마찬가지다. 프로그램이 너무 빨리 끝나서 GC가 돌 기회가 없고, 프로그램 종료 시에는 `finalize`를 호출해 주지 않기 때문이다. 이것이 "소멸 시기를 정확히 알 수 없다"는 말의 뜻이다.
   `System.gc();`로 GC를 **요청**하면 보통 호출되는 것을 볼 수 있지만 이것도 보장은 아니다. → [`code/FinalizeTest.java`](code/FinalizeTest.java)
 - 레퍼런스가 끊겨 **아무 변수도 가리키지 않는 객체**가 GC 대상이 된다. `null` 대입 외에도 다른 객체를 대입하거나(`c = new Cat();`) 지역 변수의 블록이 끝나는 경우에도 대상이 된다.
+  - 이 객체들은 프로세스 메모리의 **힙 영역**에 있다(운영체제 [4-1](../../../../computer-systems/operating-systems/week04-process-thread/4-1-process.md#21-프로세스의-구성-요소)). C는 `malloc()`으로 받은 힙 메모리를 `free()`로 직접 돌려줘야 하지만, 자바는 GC가 대신 회수한다.
 - `throws Throwable`은 `Object`의 `finalize()`가 `throws Throwable`로 선언되어 있어서 붙인 것이다. 위 코드처럼 `finalize()`를 직접 호출하지 않으면 없어도 된다(예외 처리는 [11강](../../week11-exceptions/1-lecture/11-1-exception-handling-basics-order.md)).
 - `Object`의 `finalize()`는 `protected`인데 여기서는 `public`으로 재정의했다. 재정의할 때 접근 범위를 **넓히는 것**은 허용된다([10-1 메소드 재정의](../../week10-inheritance/1-lecture/10-1-inheritance-access-control-overriding.md#2-메소드-재정의-method-overriding)).
 - ⚠ **`finalize()`는 Java 9부터 deprecated, Java 18부터 "삭제 예정(for removal)"** 이다(JEP 421). JDK 25로 컴파일하면 다음 경고가 나온다.

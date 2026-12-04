@@ -219,6 +219,7 @@ main.h:2:19: error: #include nested depth 200 exceeds maximum of 200
 - 헤더 파일, 소스 파일, 목적 파일, 실행 파일 등의 **모든 관계를 기억**해야 한다.
 - 모든 파일들의 **경로를 알고 있어야** 컴파일할 수 있다.
 - → 현실적으로 불가능하다.
+- 💡 자바 프로젝트에서 같은 일을 하는 빌드 도구가 **Gradle**이다. 융합프로젝트 [1-1 빌드 도구 Gradle](../../../computer-systems/convergence-project/week01-db-overview/1-1-db-programming-basics.md#빌드-도구-gradle)에서 컴파일 · 패키징을 맡기고, 필요한 라이브러리(jar)도 자동으로 내려받게 했다. make가 makefile에 규칙을 적듯 Gradle은 빌드 설정 파일에 적는다.
 
 ```c
 /* dir1/main.c */            /* dir2/first.c */              /* dir3/second.c */

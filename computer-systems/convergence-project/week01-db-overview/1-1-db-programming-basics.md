@@ -143,6 +143,8 @@ CREATE SCHEMA `mydb`;      -- MySQL에서 SCHEMA와 DATABASE는 같은 뜻이다
 
 **빌드 도구**(build tool)는 컴파일, 패키징, 테스트, 배포(deployment), 공개(publishing) 같은 개발 과정을 태스크(task) 단위로 관리한다. 개발할 때 가장 큰 장점은 **의존성(라이브러리) 관리**와 **버전 관리**이다. 대표적인 빌드 도구는 Maven과 **Gradle**이며, Gradle은 나중에 나온 만큼 장점이 더 많아서 최근에 많이 쓴다.
 
+- 💡 C 프로그램에서 같은 역할을 하는 도구가 `make`이다(오픈소스소프트웨어 [12-2 make 시스템](../../../software-engineering/open-source-software/week12-package-build-debug/12-2-gcc-make.md#4-make-시스템)). 필요한 라이브러리를 저장소에서 의존성까지 자동으로 받아 주는 것은 리눅스 `apt`가 패키지를 설치하며 의존성을 해결하는 것과 비슷하다([12-1 패키지 관리](../../../software-engineering/open-source-software/week12-package-build-debug/12-1-package-archive.md#1-패키지-관리-package-management)).
+
 | 빌드 도구를 쓰지 않으면 | Gradle을 쓰면 |
 |---|---|
 | 필요한 라이브러리(jar)를 일일이 내려받는다. 예: 오라클 JDBC 라이브러리(`ojdbc5`, `ojdbc6`, `ojdbc6_g`)는 `C:\oraclexe\app\oracle\product\11.2.0\server\jdbc\lib`에 있다. 슬라이드는 `ojdbc6`과 `mysql-connector-java-5.1.47` jar를 JDK 폴더(`C:\Program Files\Java\jdk-12.0.1\lib`)에 복사해 둔 화면도 보여 준다. | `build.gradle`의 `dependencies`에 한 줄 적으면 Gradle이 알아서 내려받는다. |
