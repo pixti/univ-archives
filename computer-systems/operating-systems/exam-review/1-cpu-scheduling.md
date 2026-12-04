@@ -81,8 +81,8 @@ $$\text{HRN 응답비(우선순위)} = \frac{\text{대기 시간} + \text{작업
 ```mermaid
 gantt
     title FCFS
-    dateFormat X
-    axisFormat %s
+    dateFormat x
+    axisFormat %Q
     section CPU
     A : 0, 7
     B : 7, 12
@@ -107,8 +107,8 @@ gantt
 ```mermaid
 gantt
     title SJF
-    dateFormat X
-    axisFormat %s
+    dateFormat x
+    axisFormat %Q
     section CPU
     A : 0, 7
     C : 7, 9
@@ -148,8 +148,8 @@ gantt
 ```mermaid
 gantt
     title RR (TQ = 4)
-    dateFormat X
-    axisFormat %s
+    dateFormat x
+    axisFormat %Q
     section CPU
     A : 0, 4
     B : 4, 8
@@ -190,8 +190,8 @@ gantt
 ```mermaid
 gantt
     title SRT (A 작업 시간 8)
-    dateFormat X
-    axisFormat %s
+    dateFormat x
+    axisFormat %Q
     section CPU
     A : 0, 5
     C : 5, 7
@@ -232,8 +232,8 @@ gantt
 ```mermaid
 gantt
     title 문제 2 간트 차트 비교
-    dateFormat X
-    axisFormat %s
+    dateFormat x
+    axisFormat %Q
     section FCFS
     A : 0, 9
     B : 9, 14
@@ -377,8 +377,8 @@ gantt
 ```mermaid
 gantt
     title 문제 3 간트 차트 비교
-    dateFormat X
-    axisFormat %s
+    dateFormat x
+    axisFormat %Q
     section FCFS
     A : 0, 12
     B : 12, 18
@@ -531,8 +531,8 @@ gantt
 ```mermaid
 gantt
     title 일괄 처리 vs 시분할 (TQ 1초)
-    dateFormat X
-    axisFormat %s
+    dateFormat x
+    axisFormat %Q
     section 일괄 처리
     P1 : 0, 5
     P2 : 5, 10

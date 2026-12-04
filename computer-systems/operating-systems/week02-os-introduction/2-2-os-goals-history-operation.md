@@ -72,8 +72,8 @@ timeline
 ```mermaid
 gantt
     title CPU 1개를 프로세스 3개가 시분할로 사용
-    dateFormat X
-    axisFormat %s
+    dateFormat x
+    axisFormat %Q
     section CPU
     P1 : 0, 2
     P2 : 2, 4

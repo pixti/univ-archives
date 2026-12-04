@@ -199,6 +199,12 @@ flowchart LR
 **스레싱**은 CPU 시간의 대부분을 계산이 아니라 **스왑 인 · 스왑 아웃에 과도하게 소비**하여 성능이 급격히 떨어지는 현상이다.
 
 ```mermaid
+---
+config:
+  themeVariables:
+    xyChart:
+      plotColorPalette: "#4C6EF5"
+---
 xychart-beta
     title "멀티프로그래밍 정도와 CPU 사용률 (개념도)"
     x-axis "멀티프로그래밍 정도 (동시에 실행하는 프로세스 수)" [1, 2, 3, 4, 5, 6, 7, 8, 9]
