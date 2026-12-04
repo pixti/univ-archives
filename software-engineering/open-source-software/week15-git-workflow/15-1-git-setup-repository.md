@@ -33,6 +33,13 @@
 
 - 💡 **참고**: 같은 항목이 여러 곳에 설정되어 있으면 범위가 좁은 설정이 우선한다(저장소 > 사용자 > 시스템).
 
+```mermaid
+flowchart LR
+    S["--system<br/>/etc/gitconfig<br/>모든 사용자"] -->|덮어씀| G["--global<br/>~/.gitconfig<br/>특정 사용자"]
+    G -->|덮어씀| L["--local<br/>.git/config<br/>특정 저장소"]
+    L --> E(["최종 적용 값"])
+```
+
 ### 2.2 사용자 정보와 편집기 설정
 
 ```text

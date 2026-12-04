@@ -229,6 +229,20 @@ lrwxrwxrwx 1 oss oss  10  9월 20 15:30 text1.sl -> dir1/text1
 
 ### 하드 링크와 심볼릭 링크의 차이
 
+```mermaid
+flowchart LR
+    subgraph H["하드 링크 (ln)"]
+        t1["text1"] --> I1["inode 302005"]
+        t1ln["text1.ln"] --> I1
+        I1 --> D1[("데이터 블록")]
+    end
+    subgraph S["심볼릭 링크 (ln -s)"]
+        sl["text1.sl"] --> I2["inode (별개)"]
+        I2 --> D2["내용: 원본 경로<br/>dir1/text1"]
+        D2 -.->|경로를 따라감| t1
+    end
+```
+
 | 구분 | 하드 링크 | 심볼릭 링크 |
 |---|---|---|
 | 만드는 방법 | `ln 원본 링크` | `ln -s 원본 링크` |

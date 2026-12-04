@@ -238,6 +238,18 @@ done
 
 - 조건식이 **거짓(FALSE)인 동안** 반복한다. 즉 조건이 참이 되면 멈춘다. `while`과 조건이 반대이다.
 
+```mermaid
+flowchart LR
+    subgraph W["while"]
+        wc{"조건식"} -->|참| wb["문장들"] --> wc
+        wc -->|거짓| we["done 다음"]
+    end
+    subgraph U["until"]
+        uc{"조건식"} -->|거짓| ub["문장들"] --> uc
+        uc -->|참| ue["done 다음"]
+    end
+```
+
 ```bash
 #!/bin/bash
 until false              # 조건이 항상 거짓 → 무한 반복

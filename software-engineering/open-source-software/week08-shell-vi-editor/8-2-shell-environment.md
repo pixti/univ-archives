@@ -192,6 +192,19 @@ oss@Ubuntu:~$ PS1='[$PWD]'
 | `~/.bash_aliases` | 사용자가 정의한 alias를 별도 파일로 저장한다. |
 | `~/.bash_logout` | 로그아웃할 때 실행할 필요가 있는 함수 등을 설정한다. |
 
+bash로 로그인할 때 설정 파일은 대략 다음 순서로 읽힌다. 시스템 파일이 먼저, 사용자 파일이 나중이다.
+
+```mermaid
+flowchart LR
+    L(["로그인"]) --> P["/etc/profile"]
+    P --> BB["/etc/bash.bashrc"]
+    P --> PD["/etc/profile.d/*.sh"]
+    P --> UP["~/.profile"]
+    UP --> UB["~/.bashrc"]
+    UB -.-> UA["~/.bash_aliases"]
+    O(["로그아웃"]) --> BL["~/.bash_logout"]
+```
+
 ### 6.3 다른 쉘의 환경 설정 파일
 
 | 쉘 | 시스템 초기화 파일 | 사용자 초기화 파일 | 로그인 | 서브 쉘 | 로그아웃 |

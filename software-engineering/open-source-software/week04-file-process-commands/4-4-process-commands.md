@@ -39,6 +39,14 @@
 | **고아 프로세스**(orphan process) | 자식 프로세스가 실행 중인데 부모 프로세스가 종료된 프로세스이다. |
 | **좀비 프로세스**(zombie process) | 자식 프로세스가 종료되었는데 프로세스 테이블 목록에 남아 있는 프로세스이다. |
 
+```mermaid
+flowchart TD
+    S["systemd (PID 1)"] --> B["bash (부모)"]
+    B -->|생성| V["vi (자식)"]
+    B -->|생성| L["ls (자식)"]
+    L -.->|"끝나면 결과를 돌려주고 종료"| B
+```
+
 ---
 
 ## 2. 프로세스 목록 보기: `ps`
@@ -216,6 +224,25 @@ oss@Ubuntu:~$ pgrep -x sh                       ← 종료 확인
 oss@Ubuntu:~$ sleep 100 &       ← 백그라운드 실행
 [1] 27736                       ← [작업번호] PID
 oss@Ubuntu:~$ sleep 100         ← 포그라운드 실행 (100초 동안 프롬프트가 나오지 않음)
+```
+
+작업 제어 명령에 따라 작업의 상태는 다음과 같이 바뀐다.
+
+```mermaid
+stateDiagram-v2
+    direction LR
+    state "포그라운드 실행" as FG
+    state "정지됨" as ST
+    state "백그라운드 실행" as BG
+    state "종료" as END
+    [*] --> FG: 명령
+    [*] --> BG: 명령 &
+    FG --> ST: Ctrl+Z
+    ST --> BG: bg %번호
+    ST --> FG: fg %번호
+    BG --> FG: fg %번호
+    FG --> END: Ctrl+C
+    BG --> END: kill %번호
 ```
 
 ### 7.1 백그라운드 작업 목록 보기: `jobs`
