@@ -19,7 +19,7 @@ public static final int SUIT_HEARTS = 2;
 public static final int SUIT_SPADES = 3;
 ```
 
-- `static final`은 "클래스당 하나 + 값 변경 불가", 즉 **상수**다. (7-2 `static final double PI`, 9-3 상수 필드 참고)
+- `static final`은 "클래스당 하나 + 값 변경 불가", 즉 **상수**다. ([7-2](../../week07-classes/1-lecture/7-2-this-static-fields-static-methods.md#3-정적-필드-static-field) `static final double PI`, [9-3 상수 필드](9-3-constructors-and-destructors.md#6-1-상수-필드-초기화) 참고)
 
 ---
 
@@ -175,7 +175,7 @@ switch (suit) {
 ```
 
 - `case`에는 `Suit.CLUBS`가 아니라 `CLUBS`처럼 **상수 이름만** 쓴다. (switch의 자료형이 이미 `Suit`라서)
-- `case CLUBS:` 다음에 `break`가 없으므로 `CLUBS`와 `SPADES`는 같은 코드를 실행한다(검은색 무늬). `HEARTS`와 `DIAMONDS`도 마찬가지(빨간색 무늬). 3강 switch의 fall-through와 같다.
+- `case CLUBS:` 다음에 `break`가 없으므로 `CLUBS`와 `SPADES`는 같은 코드를 실행한다(검은색 무늬). `HEARTS`와 `DIAMONDS`도 마찬가지(빨간색 무늬). 3강 switch의 fall-through([3-3](../../week03-conditionals/1-lecture/3-3-if-practice-switch-statement.md#break가-없으면-fall-through))와 같다.
 
 ---
 

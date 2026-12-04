@@ -21,7 +21,7 @@ for (r = 0; r < 10; r++) {
 
 - break를 만나면 **가장 가까운(자신을 감싼) 반복문 하나**만 빠져나온다. 이중 반복문 안쪽에서 break하면 바깥 반복은 계속된다. (아래 "n보다 작은 소수 찾기")
 - break로 빠져나오면 **증감식도 실행되지 않는다.** 그래서 위 코드에서 r은 4가 아니라 3이다.
-- 3주차 switch 문의 break와 같은 키워드다. switch 안에서는 switch를, 반복문 안에서는 반복문을 빠져나온다.
+- 3주차 switch 문의 break([3-3](../../week03-conditionals/1-lecture/3-3-if-practice-switch-statement.md#2-switch-문))와 같은 키워드다. switch 안에서는 switch를, 반복문 안에서는 반복문을 빠져나온다.
 
 `x = 0; for (;;) { if (x > 10) break; System.out.print(x + " "); x++; }`의 출력은 `0 1 2 3 4 5 6 7 8 9 10`이다(퀴즈 1-④). break 검사가 출력보다 **앞에** 있으므로, x가 11이 되는 순간 출력 전에 빠져나와 10까지 출력된다.
 
@@ -235,6 +235,7 @@ n의 값을 입력하시오.
 - 배열이나 컬렉션에 있는 **모든 요소에 대해 반복**하는 문장이다.
 - **인덱스를 사용해 직접 접근하지 않는다.**
 - 배열 요소의 개수에 딱 맞게 루프를 돌리는 작업이다.
+- 배열뿐 아니라 컬렉션(`ArrayList`, `HashSet` 등)에도 쓴다. 컴파일러가 foreach를 **Iterator**로 바꿔 주기 때문에, 인덱스가 없는 Set도 foreach로 돌 수 있다([12-2 반복자](../../week12-generics/1-lecture/12-2-collections-iterator-set.md#2-반복자-iterator)).
 
 ```java
 int[] array = {88, 67, 56, 77, 99, 90, 44};
@@ -258,7 +259,7 @@ System.out.println(total);  // 521
 | 요소 값 바꾸기 | 불가 (복사본이라 `number = 0`은 배열에 영향 X) | 가능 (`array[i] = 0`) |
 
 - 파이썬의 `for number in array:`와 같은 모양이다. 자바는 `:`를 "in"으로 읽으면 된다.
-- `array.length`는 배열의 요소 개수다(여기서는 7). 배열 인덱스는 0부터 `length - 1`까지다. 배열은 5주차에 자세히 배운다.
+- `array.length`는 배열의 요소 개수다(여기서는 7). 배열 인덱스는 0부터 `length - 1`까지다. 배열은 [5주차](../../week05-arrays/1-lecture/5-1-array-declaration-creation-usage.md)에 자세히 배운다.
 - 인덱스가 필요하거나(몇 번째인지 출력), 배열 값을 바꾸거나, 거꾸로 돌 때는 일반 for를 쓴다.
 
 > ⚠ **주의:** 같은 누적 변수로 다시 합을 구할 때는 두 번째 반복 전에 `total = 0;`으로 되돌려야 한다. 빠뜨리면 첫 번째 합에 이어서 더해져 두 번째 출력이 521이 아니라 1042가 된다.

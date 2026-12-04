@@ -52,6 +52,8 @@ This is an inner class : 10
 
 - 바깥 클래스와 내부 클래스는 서로의 private 멤버에 접근할 수 있다. private의 범위가 "가장 바깥 클래스의 `{ }` 전체"이기 때문이다.
 
+- 내부 클래스는 10주차에서 **이름 없는 내부 클래스**(익명 클래스)로 이어진다. 인터페이스를 구현하는 객체를 그 자리에서 한 번만 만들 때 쓴다([10-3 익명 내부 클래스](../../week10-inheritance/1-lecture/10-3-binding-anonymous-classes-casting-wrapper-classes.md#2-익명-내부-클래스)). 12주차의 `Comparator`([12-4](../../week12-generics/1-lecture/12-4-queue-priorityqueue-linkedlist.md)), 융합프로젝트의 쓰레드 `Runnable`([융합프로젝트 12-1](../../../../computer-systems/convergence-project/week12-multithreading/12-1-thread-basics.md))도 익명 클래스로 자주 만든다.
+
 ---
 
 ## 2. 다른 클래스에서 내부 클래스 객체 만들기

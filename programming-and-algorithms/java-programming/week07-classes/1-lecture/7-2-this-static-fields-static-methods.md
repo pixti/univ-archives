@@ -40,6 +40,8 @@ ob2.add(ob1)  →  this = ob2,  ob = ob1  →  ob2.val + ob1.val
   - getter(`return title;`)처럼 이름이 겹치지 않을 때는 보통 `this`를 생략한다.
 - ⚠ **주의:** 문서에서 복사한 `this.val – ob.val`의 `–`는 빼기 기호(`-`)가 아니라 en dash다. 그대로 쓰면 컴파일 오류가 난다.
 
+- `this`는 생성자에서 다시 나온다. 생성자 안에서 같은 클래스의 다른 생성자를 부르는 `this(...)`는 [9-3](../../week09-constructors/1-lecture/9-3-constructors-and-destructors.md#5-1-생성자-안에서-다른-생성자-호출-this)에서 배운다.
+
 ---
 
 ## 2. [실습] 앞 예제 this 키워드 사용하여 바꾸기
@@ -127,6 +129,9 @@ ob2 ──▶ [ instVal = 0 ]     ← 객체마다 따로 있음
   | 접근 | `클래스명.필드명` (권장) | `객체변수.필드명` |
 
 - **★ 기말고사 출제 유력 (퀴즈 7번):** `ob1.z = 3; ob2.z = 4; ob3.z = 5;` 뒤에 `ob1.z++; ob2.z++; ob3.z++;`를 하면 `z`는 하나뿐이다. 마지막에 대입된 5에서 시작해 ++가 3번 일어나 `8, 8, 8`이 출력된다. 같은 상황의 일반 필드 `x`는 `4, 5, 6`이다. 자세한 풀이는 [`2-quiz/ClassQuiz.java`](../2-quiz/ClassQuiz.java) `q7()`에 있다.
+
+- 정적 필드를 선언과 동시에 초기화하지 않고 `static { }` 블록에서 초기화하는 방법은 [9-3 정적 필드 초기화](../../week09-constructors/1-lecture/9-3-constructors-and-destructors.md#6-2-정적-필드-초기화)에서 다룬다.
+- 💡 정적 필드는 융합프로젝트에서 **싱글톤 패턴**으로 다시 나온다. DAO 객체를 `private static final` 필드에 하나만 만들어 두고 `getInstance()`로 같은 객체를 돌려준다([융합프로젝트 2-2](../../../../computer-systems/convergence-project/week02-jdbc-mvc/2-2-mvc-dao-dto.md#3-dao와-싱글톤-패턴)). 클래스당 하나만 존재한다는 static의 성질을 이용한 것이다.
 
 ---
 

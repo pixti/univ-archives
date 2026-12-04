@@ -130,6 +130,7 @@ flowchart LR
 
 - 그래서 스캐너를 만들 때 `System.in`을 반드시 넘겨야 한다. `new Scanner()`처럼 비워 두면 에러가 난다.
 - Scanner의 메소드를 호출해도 최종적으로는 `System.in`을 통해 로우 레벨에서 읽는다.
+- 💡 `System.in`의 타입인 `InputStream`은 **바이트 단위 입력 스트림**의 최상위 클래스이다. 융합프로젝트 [6-3 자바 IO 스트림](../../../../computer-systems/convergence-project/week06-socket-overview/6-3-java-io-streams.md#2-바이트-스트림과-문자-스트림-기반-스트림과-보조-스트림)에서 바이트를 읽는 **기반 스트림**에 편리한 기능을 주는 **보조 스트림**을 사슬처럼 연결해 쓴다고 배운다. `new Scanner(System.in)`도 로우 레벨 스트림을 하이 레벨 객체로 감싸는 같은 발상이다. 소켓에서 받은 `InputStream`도 똑같이 감싸서 쓴다.
 
 ### Scanner 닫기
 
@@ -178,6 +179,8 @@ import java.util.*;
 - 자바 컴파일러는 기본 패키지(`java.lang`) 밖에 있는 클래스나 유틸리티의 위치를 스스로 알지 못한다.
 - 이미 정의된 클래스라도 `import java.util.Scanner;`처럼 명시해야 컴파일러가 "이 클래스를 가져와서 쓴다"고 해석할 수 있다.
 - import하지 않으면 자바는 Scanner 클래스 정의를 알 수 없어 사용할 수 없다. 이클립스에서는 `Scanner cannot be resolved to a type` 에러가 난다.
+
+- 패키지를 직접 만들어 클래스를 묶고, `-d` 옵션으로 패키지 폴더 구조대로 컴파일하는 방법은 [7-6 패키지](../../week07-classes/1-lecture/7-6-packages.md)에서 다룬다.
 
 ---
 

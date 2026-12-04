@@ -51,7 +51,7 @@ stack2.Push(3.0);   double y = stack2.Pop();
 
 - 객체를 생성할 때 `<>` 안에 타입을 지정하여 사용한다. `Stack<Integer>`의 `T`는 `Integer`, `Stack<Double>`의 `T`는 `Double`이 된다.
 - ★ 타입 매개변수에는 **기본 자료형을 사용할 수 없다.** 대신 **wrapper 클래스**를 쓴다(`int` → `Integer`, `double` → `Double`, `char` → `Character`, `boolean` → `Boolean`). `Stack<int>`는 컴파일 오류이다.
-- `stack.Push(3)`처럼 `int`를 넘겨도 되는 것은 자동으로 `Integer`로 바뀌기 때문이다(**오토박싱**, 10강 Wrapper). 꺼낼 때도 `int x = stack.Pop();`처럼 자동으로 언박싱된다.
+- `stack.Push(3)`처럼 `int`를 넘겨도 되는 것은 자동으로 `Integer`로 바뀌기 때문이다(**오토박싱**, [10-3 Wrapper](../../week10-inheritance/1-lecture/10-3-binding-anonymous-classes-casting-wrapper-classes.md#boxing과-unboxing)). 꺼낼 때도 `int x = stack.Pop();`처럼 자동으로 언박싱된다.
 - 타입 매개변수 이름은 관례적으로 대문자 한 글자를 쓴다. `T`(Type), `E`(Element), `K`(Key), `V`(Value), `N`(Number) 등이다.
 
 > 💡 **참고: 다이아몬드 연산자 `<>`** — Java 7부터는 `Stack<Integer> stack = new Stack<>();`처럼 오른쪽 타입을 생략할 수 있다. 컴파일러가 왼쪽 변수의 타입을 보고 추론한다.
@@ -106,7 +106,7 @@ public class GenericStackTest {
 
 - `this(10)`은 같은 클래스의 다른 생성자 `Stack(int s)`를 호출한다(9강). 크기를 주지 않으면 10으로 만든다.
 - `top`은 마지막으로 넣은 요소의 인덱스이다. 비어 있으면 −1이다. `items[++top] = item`은 top을 먼저 1 늘리고 그 자리에 넣고, `return items[top--]`는 그 자리의 값을 돌려준 뒤 top을 1 줄인다(2강 증감 연산자).
-- `FullException`, `EmptyException`은 `RuntimeException`을 상속한 **사용자 정의 unchecked 예외**이다(11강). 그래서 `Push()`, `Pop()`에 `throws`를 쓰지 않아도 된다. 인수 없는 생성자는 `this("스택 꽉 참")`으로 기본 메시지를 넣는다.
+- `FullException`, `EmptyException`은 `RuntimeException`을 상속한 **사용자 정의 unchecked 예외**이다([11-2](../../week11-exceptions/1-lecture/11-2-checked-unchecked-custom-exceptions.md#4-사용자-정의-예외)). 그래서 `Push()`, `Pop()`에 `throws`를 쓰지 않아도 된다. 인수 없는 생성자는 `this("스택 꽉 참")`으로 기본 메시지를 넣는다.
 
 > ⚠ **주의: `new T[size]`는 안 된다** — 자바 지네릭은 컴파일이 끝나면 `T` 정보를 지우는 **타입 소거(type erasure)** 방식이다. 실행 중에는 `T`가 무슨 타입인지 모르기 때문에 `T` 배열을 만들 수 없다. 그래서 `Object` 배열을 만들고 `(T[])`로 형변환한다. 이 형변환은 컴파일러가 안전한지 확인할 수 없어 unchecked 경고가 난다(예제 코드에서는 `@SuppressWarnings("unchecked")`로 숨겼다). `ArrayList`도 내부적으로 `Object[]`를 쓴다.
 

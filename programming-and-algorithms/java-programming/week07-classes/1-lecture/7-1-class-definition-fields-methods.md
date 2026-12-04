@@ -48,6 +48,8 @@ class MySecondClass {                 // 외부에 공개할 필요가 없어 �
 
 - 이 저장소의 예제 파일도 public class(main이 있는 클래스) 하나와 public이 없는 보조 클래스들을 한 파일에 넣었다. 그래서 `java 파일명.java`로 바로 실행할 수 있다.
 
+- 클래스로 만든 객체는 **참조 자료형**이다([2-2](../../week02-basics/1-lecture/2-2-variables-and-data-types.md#3-참조-자료형-reference-type)). `Student s = new Student();`에서 변수 `s`에는 객체 자체가 아니라 객체의 참조가 들어간다. 객체를 배열에 담는 방법(객체 배열)은 [5-1](../../week05-arrays/1-lecture/5-1-array-declaration-creation-usage.md#5-레퍼런스형객체-배열)에서 봤다.
+
 ---
 
 ## 2. 필드 선언
