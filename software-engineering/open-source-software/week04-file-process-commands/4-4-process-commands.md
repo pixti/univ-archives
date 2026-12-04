@@ -31,6 +31,7 @@
   - 부모 프로세스가 자식 프로세스를 생성하고, 자식 프로세스는 할 일이 끝나면 부모 프로세스에 결과를 돌려준 뒤 종료한다(종료 및 복귀).
   - 예: 부모 프로세스 bash 쉘에서 `vi`, `ls` 등을 실행하면 그 명령이 자식 프로세스가 된다.
 - 각 프로세스는 고유 번호인 **PID**(Process ID)로 관리된다.
+- 운영체제 [4-1](../../../computer-systems/operating-systems/week04-process-thread/4-1-process.md#5-프로세스-계층-구조)에서 부모 · 자식 관계와 고아 · 좀비 프로세스를, [4-3](../../../computer-systems/operating-systems/week04-process-thread/4-3-thread-unix.md#22-fork-프로세스-생성)에서 부모가 `fork()`로 자식을 만들고 `exec()`로 다른 프로그램을 실행하며 `wait()`로 기다리는 과정을 배운다. PID와 상태 같은 프로세스 정보는 운영체제가 PCB에 저장한다([4-1 PCB](../../../computer-systems/operating-systems/week04-process-thread/4-1-process.md#3-프로세스-제어-블록-pcb-process-control-block)).
 
 | 구분 | 설명 |
 |---|---|
@@ -138,6 +139,8 @@ oss   11120   3626  0 04:03 pts/0  Ss+   0:00 bash
 | SIGALRM | 14 | 종료 | 알람에 의해 발생 |
 | SIGTERM | 15 | 종료 | **`kill` 명령이 보내는 기본 시그널** |
 
+- 시그널은 운영체제 [8-1 IPC](../../../computer-systems/operating-systems/week08-process-synchronization/8-1-ipc-synchronization.md#1-프로세스-간-통신-ipc-inter-process-communication)에서 배우는 프로세스 간 통신 방법 중 하나이다. 데이터는 전달하지 않고 사건만 알린다.
+
 ---
 
 ## 5. 프로세스 종료: `kill`, `pkill`
@@ -219,6 +222,8 @@ oss@Ubuntu:~$ pgrep -x sh                       ← 종료 확인
 |---|---|
 | **포그라운드 작업**(Foreground Task) | 입력한 명령의 실행 결과가 출력될 때까지 기다려야 하는 작업. 일반적인 명령들은 포그라운드 작업으로 진행된다. |
 | **백그라운드 작업**(Background Task) | 실행 결과가 출력되지 않아도 다른 작업을 할 수 있는 작업. 명령 뒤에 **`&`** 를 입력하면 백그라운드 작업으로 처리된다. |
+
+- 포그라운드는 쉘이 자식 프로세스가 끝날 때까지 `wait()`로 기다리는 것이고, 백그라운드는 기다리지 않고 바로 다음 명령을 받는 것이다(운영체제 [4-3 wait()](../../../computer-systems/operating-systems/week04-process-thread/4-3-thread-unix.md#25-wait-자식-종료-대기)). `&`는 [8-1 쉘 메타 문자](../week08-shell-vi-editor/8-1-shell-overview.md#4-쉘-메타-문자)에서 다시 나온다.
 
 ```text
 oss@Ubuntu:~$ sleep 100 &       ← 백그라운드 실행

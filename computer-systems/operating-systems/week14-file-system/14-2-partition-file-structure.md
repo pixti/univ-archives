@@ -42,6 +42,8 @@
 - **마운트**(mount): 파일 시스템(파티션, 장치)을 디렉터리 트리의 특정 디렉터리에 **연결**하여 사용할 수 있게 하는 것
 - **언마운트**(unmount): 연결을 해제하는 것
 
+- 리눅스 명령으로는 파티션 확인 · 생성은 `fdisk`, 마운트는 `mount` · `umount`, 부팅할 때 자동으로 마운트할 목록은 `/etc/fstab`, 파일 시스템 점검은 `fsck`로 한다(오픈소스소프트웨어 [6-3](../../../software-engineering/open-source-software/week06-user-filesystem-commands/6-3-filesystem.md#4-파일-시스템-마운트)).
+
 ---
 
 ## 2. 파일 구조 (접근 방식에 따른 구조)
@@ -78,6 +80,8 @@ flowchart LR
 -  rwx  rw-  r--
    소유자 그룹 기타 사용자
 ```
+
+- 오픈소스소프트웨어 [4-3](../../../software-engineering/open-source-software/week04-file-process-commands/4-3-file-attribute-commands.md#3-파일-접근-권한-변경-chmod)에서 실습한 명령이다. 쉘 스크립트를 `./name.sh`로 실행하려면 `chmod 755`처럼 실행 권한(x)을 주어야 했다([10-1](../../../software-engineering/open-source-software/week10-shell-scripting/10-1-shell-script-basics.md#2-쉘-스크립트-파일-생성-절차)).
 
 ### 3.1 숫자로 권한 표현
 

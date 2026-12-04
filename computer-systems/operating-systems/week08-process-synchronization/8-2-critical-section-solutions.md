@@ -298,6 +298,8 @@ public:
 - 장점: 동기화 코드가 간단하고, 교착 상태 · 기아를 방지하기 쉽다. 단점: 언어 · 라이브러리에 의존한다.
 - 💡 **참고**: 강의 자료의 모니터 코드는 원리를 보여 주는 간략한 예이다. 실제로는 작업이 끝나면 `busy = false`로 되돌린 뒤 `signal()`을 해야 다음 프로세스가 진입할 수 있다.
 
+- 💡 자바의 `synchronized`가 모니터 방식이다. 객체마다 lock(모니터)이 하나 있고, synchronized 블록에 먼저 들어간 쓰레드가 모니터를 가지며 나머지는 기다린다(융합프로젝트 [12-2 synchronized](../../convergence-project/week12-multithreading/12-2-thread-synchronization.md#3-synchronized)).
+
 ### 3.4 스핀락 (Spin-lock)
 
 - 임계 구역 진입을 기다리는 동안 **CPU를 계속 사용하며**(바쁜 대기) 잠금이 풀렸는지 반복 확인한다. 대기 시간이 매우 짧을 때는 문맥 교환이 없어 유리하지만, 길어지면 CPU를 낭비한다.

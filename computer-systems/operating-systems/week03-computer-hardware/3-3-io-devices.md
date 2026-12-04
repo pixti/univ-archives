@@ -85,6 +85,8 @@ sequenceDiagram
 
 **DMA 제어기**(DMA Controller)라는 전용 장치가 **CPU를 대신하여 입출력을 수행**한다. CPU는 데이터 전송의 **시작과 끝에만** 관여한다.
 
+- DMA와 인터럽트는 11주차 [11-1](../week11-io-storage/11-1-io-devices-bus.md#3-직접-메모리-접근-dma-direct-memory-access)에서 입출력 버스와 함께 다시 자세히 다룬다.
+
 ```mermaid
 sequenceDiagram
     participant CPU

@@ -14,6 +14,7 @@ flowchart LR
 ```
 
 - 하드웨어 자원은 **커널을 통해서만** 접근할 수 있다. 사용자와 응용 프로그램은 쉘이나 시스템 호출을 통해 커널에 요청한다.
+- 오픈소스소프트웨어 [3-1 LINUX의 구조](../../../software-engineering/open-source-software/week03-linux-introduction/3-1-linux-basics.md#7-linux의-구조)에서 리눅스를 하드웨어 바깥을 **커널 → 쉘 → 응용 프로그램**이 감싸는 구조로 봤고, [8-1](../../../software-engineering/open-source-software/week08-shell-vi-editor/8-1-shell-overview.md#1-shell이란)에서 쉘을 "사용자와 커널 사이의 인터페이스"라고 했다. 쉘도 결국 시스템 호출로 커널에 일을 시키는 프로그램이다.
 
 ---
 

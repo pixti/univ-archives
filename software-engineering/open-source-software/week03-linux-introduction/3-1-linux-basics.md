@@ -17,6 +17,8 @@
 >
 > 추신. MINIX 코드는 없으며 다중 스레드 파일 시스템이 있다. 이식성은 없으며(386 작업 전환 등을 사용함) 아마 AT 하드 디스크 이외의 것은 지원하지 않을 것이다.
 
+- 리눅스의 뿌리인 UNIX와, UNIX · Linux · Windows 같은 운영체제의 특징 비교는 운영체제 [2-4 대표적인 운영체제](../../../computer-systems/operating-systems/week02-os-introduction/2-4-os-examples.md#1-unix)에서도 다룬다.
+
 ---
 
 ## 2. LINUX의 발전 과정
@@ -109,6 +111,8 @@ flowchart LR
 | **커널(Kernel)** | 리눅스의 핵심. 프로세스 · 메모리 · 파일 · 장치를 관리하고, 모든 자원을 초기화하고 제어한다. |
 | **쉘(Shell)** | 사용자 인터페이스. 명령을 해석하고(bash(bourne-again shell), csh, ksh, sh, tcsh, zsh 등), 프로그래밍 라이브러리를 지원한다. |
 | **응용 프로그램(Application)** | 문서 편집, 네트워크 관리, 시스템 관리, 프로그래밍 개발 도구 |
+
+- 커널이 맡는 프로세스 · 메모리 · 파일 · 장치 관리는 운영체제 과목의 주제 그 자체이다(운영체제 [2-3 커널의 역할](../../../computer-systems/operating-systems/week02-os-introduction/2-3-kernel.md#2-커널의-역할)). 쉘은 사용자의 명령을 **시스템 호출**로 바꿔 커널에 전달한다.
 
 쉘 관련 명령:
 

@@ -39,6 +39,8 @@ flowchart LR
 | **자원의 특징** | 상호 배제, 비선점 |
 | **프로세스의 행위** | 점유와 대기, 순환 대기(원형 대기) |
 
+- 💡 융합프로젝트 [12-2](../../convergence-project/week12-multithreading/12-2-thread-synchronization.md#해결-방법)에서는 화장실 칸과 손 씻는 칸을 하나씩 쥔 채 서로 기다리는 비유로 자바 쓰레드의 데드락을 설명했다. 자바의 `suspend()` · `resume()`이 삭제된 것도 교착 상태를 일으키기 쉬워서이다([12-1](../../convergence-project/week12-multithreading/12-1-thread-basics.md#thread-클래스)).
+
 ---
 
 ## 3. 자원 할당 그래프 (RAG, Resource Allocation Graph)
