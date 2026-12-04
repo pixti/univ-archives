@@ -57,6 +57,8 @@ flowchart LR
 
 - ★ CVCS는 **저장소가 서버에만** 있고, DVCS는 **모든 클라이언트가 저장소 전체(히스토리 포함)를 복제**하여 가진다.
 
+- 💡 중앙 집중형은 컴퓨터네트워크 [3-1](../../../computer-systems/computer-network/week03-application-layer/3-1-application-architectures.md#클라이언트-서버-구조)의 **클라이언트-서버** 구조와 같다. 분산형은 참여자마다 저장소 전체를 가지고 서로 주고받는다는 점에서 **P2P** 구조와 닮았다(실제로는 GitHub 같은 원격 저장소를 중심에 두는 경우가 많다).
+
 ---
 
 ## 3. SVN(Subversion)과 Git 비교

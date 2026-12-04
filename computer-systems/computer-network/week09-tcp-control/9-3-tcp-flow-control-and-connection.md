@@ -291,6 +291,8 @@ sequenceDiagram
 
 ### 연결 종료
 
+> 💡 **융합프로젝트 실습:** 자바에서 `close()`로 양방향을 한꺼번에 닫는 것과, `shutdownOutput()`으로 보내는 쪽만 닫아 FIN을 보내는 Half-Close의 차이는 [10-2 소켓 종료](../../convergence-project/week10-socket-options/10-2-socket-close-and-half-close.md)에 있다.
+
 - 통신은 항상 클라이언트가 먼저 시작하지만, **종료는 누구든** 할 수 있다. 클라이언트든 서버든 더 이상 보낼 데이터가 없는 쪽이 먼저 종료한다.
 - 종료는 응용 계층이 판단한다. 파일 입출력에서 다 쓴 뒤 `fw.close()`를 호출하듯, 웹 브라우저도 X를 눌러 닫으면 내부적으로 `close()`가 실행된다.
 - 종료를 원하면 헤더의 **FIN** 비트를 1로 설정해 보낸다.
