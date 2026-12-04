@@ -58,7 +58,7 @@ public void run() {
 }
 ```
 
-- 메인 쓰레드가 `readLine()`에서 블로킹되지 않으므로, **한 클라이언트가 입력을 안 하고 있어도 다른 클라이언트가 접속하고 서비스받을 수 있다.** 10-1강의 반복(iterative) 서버는 앞 클라이언트가 끝나야 다음 클라이언트를 받았다.
+- 메인 쓰레드가 `readLine()`에서 블로킹되지 않으므로, **한 클라이언트가 입력을 안 하고 있어도 다른 클라이언트가 접속하고 서비스받을 수 있다.** 9주차의 반복(iterative) 서버([9-1](../week09-tcp-server-udp/9-1-tcp-server.md#8-반복iterative-서버))는 앞 클라이언트가 끝나야 다음 클라이언트를 받았다.
 - 실제 실행: 클라이언트 2개를 거의 동시에 붙이고, 1번이 접속해 있는 동안 2번이 메시지를 보내고 먼저 끝냈다. 서버 로그에 `Client #1`과 `Client #2`가 섞여 찍힌다. → [code/README 실행 결과](code/README.md#echoserver_multithread--echoclient_tcp-멀티-쓰레드-에코-서버)
 - 슬라이드의 실행 결과도 같다. 클라이언트 1(`Hello`, `This ia James`, `quit`)과 클라이언트 2(`Hi`, `I am Sun`, `Good bye`, `quit`)의 메시지가 서버 로그에 섞여 찍히고, 나중에 접속한 2번이 먼저 끝난다.
 

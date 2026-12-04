@@ -73,7 +73,7 @@ public class UserExceptionTest {           // ⚠ 11강 코드의 이름이 그�
 
 ## 3. 컬렉션 계층 구조
 
-컬렉션들은 **인터페이스**와 그것을 구현한 **클래스**로 이루어져 있다(10강 인터페이스).
+컬렉션들은 **인터페이스**와 그것을 구현한 **클래스**로 이루어져 있다([10-2 인터페이스](../../week10-inheritance/1-lecture/10-2-abstract-classes-interfaces.md#2-인터페이스)).
 
 ```mermaid
 flowchart TD
@@ -171,7 +171,7 @@ public class HashSetTest {
 
 → [`code/HashSetCatTest.java`](code/HashSetCatTest.java)
 
-- `toString()`을 재정의했기 때문에 `iterator.next() + " "`에서 Cat이 `"2"`처럼 크기로 출력된다(10강).
+- `toString()`을 재정의했기 때문에 `iterator.next() + " "`에서 Cat이 `"2"`처럼 크기로 출력된다([10-1 메소드 재정의](../../week10-inheritance/1-lecture/10-1-inheritance-access-control-overriding.md#2-메소드-재정의-method-overriding)).
 - ★ HashSet이 "같은 원소인가"를 판단하는 기준은 `hashCode()`와 `equals()`이다. Cat은 둘 다 재정의하지 않았으므로 `Object`의 메소드를 쓰고, `Object`의 `equals()`는 **같은 객체(주소)인지**만 비교한다. 그래서 ②의 `new Cat(2)`는 내용이 같아도 다른 객체라서 중복이 아니고, ③의 `c`는 같은 객체라서 중복이다.
 
 > ⚠ **주의: 출력 순서는 실행할 때마다 다를 수 있다** — Cat의 `hashCode()`는 `Object`의 것으로, JVM이 객체마다 정하는 값이다. 그래서 순서는 슬라이드의 `4 2 1 3 5`와 다를 수 있다(JDK 25에서 실행하면 `1 4 5 3 2`). **HashSet은 순서를 보장하지 않는다**는 것만 기억하면 된다.
@@ -215,6 +215,8 @@ class Cat {
 > ⚠ **주의: `equals()`의 매개변수는 `Object`** — `public boolean equals(Cat a)`로 쓰면 재정의가 아니라 **오버로딩**이 되어 HashSet이 호출하지 않는다. `@Override`를 붙이면 이런 실수를 컴파일러가 잡아 준다. 또 강의 코드처럼 `(Cat) a`로 바로 형변환하면 Cat이 아닌 객체와 비교할 때 `ClassCastException`이 나므로, `if (!(a instanceof Cat)) return false;`로 먼저 검사하는 것이 안전하다.
 
 > 💡 **참고:** `String`, `Integer` 같은 자바 클래스는 이미 내용 기준으로 `hashCode()`와 `equals()`가 구현되어 있다. 그래서 `HashSet<String>`에 같은 문자열을 두 번 넣으면 바로 중복이 걸러진다.
+
+- `equals()`는 6주차에 문자열을 내용으로 비교할 때 쓴 메소드이다([6-1](../../week06-strings/1-lecture/6-1-string-creation-comparison-search-manipulation.md#3-문자열-비교-equals-vs-)). String은 이미 `equals()`와 `hashCode()`를 내용 기준으로 재정의해 두었기 때문에 `HashSet<String>`은 같은 문자열을 중복으로 본다. 직접 만든 클래스는 이 두 메소드를 직접 재정의해야 한다.
 
 ---
 
@@ -265,6 +267,8 @@ class Cat implements Comparable {
 
 ### `Comparable` 인터페이스와 `compareTo()` 자세히
 
+- 6주차에 문자열 크기를 비교한 `"apple".compareTo("banana")`([6-1](../../week06-strings/1-lecture/6-1-string-creation-comparison-search-manipulation.md#4-문자열-비교-compareto))가 바로 `String`이 구현한 `Comparable`의 `compareTo()`이다. 5주차의 `Arrays.sort(문자열 배열)`([5-2](../../week05-arrays/1-lecture/5-2-array-sorting-searching.md))도 이 메소드로 순서를 정했다.
+
 `Comparable`은 "이 클래스의 객체끼리는 **크기(순서)를 비교할 수 있다**"고 알려 주는 인터페이스이다. `java.lang` 패키지에 있어서 import가 필요 없다. 추상 메소드는 `compareTo()` 하나뿐이다.
 
 ```java
@@ -273,7 +277,7 @@ public interface Comparable<T> {
 }
 ```
 
-`implements Comparable`이라고 쓰면 인터페이스의 규칙(10강)대로 `compareTo()`를 **반드시 재정의**해야 한다.
+`implements Comparable`이라고 쓰면 인터페이스의 규칙([10-2](../../week10-inheritance/1-lecture/10-2-abstract-classes-interfaces.md#2-인터페이스))대로 `compareTo()`를 **반드시 재정의**해야 한다.
 
 **강의 코드 한 줄씩 보기**
 

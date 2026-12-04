@@ -103,7 +103,7 @@ finally 블록 내 ...
 try-catch 블락 밖 ...
 ```
 
-> ⚠ **주의:** 강의 코드는 `int num = 3.14;`다. 이 줄은 컴파일 오류다(`possible lossy conversion from double to int`, 2강). "예외가 나지 않는 코드"의 예로 쓰려면 `int num = 3;`처럼 정수를 쓰거나 `(int) 3.14`로 형변환한다. 위 코드는 `int num = 3;`으로 고쳤다.
+> ⚠ **주의:** 강의 코드는 `int num = 3.14;`다. 이 줄은 컴파일 오류다(`possible lossy conversion from double to int`, [2-4 자료형 변환](../../week02-basics/1-lecture/2-4-assignment-practice-type-casting-user-defined-types.md#2-자료형-변환-type-casting)). "예외가 나지 않는 코드"의 예로 쓰려면 `int num = 3;`처럼 정수를 쓰거나 `(int) 3.14`로 형변환한다. 위 코드는 `int num = 3;`으로 고쳤다.
 
 ### [실습] finally 블록 – 예외가 발생한 경우
 
@@ -184,6 +184,8 @@ flowchart TD
 - 세 번째 경우 `main`에서 예외가 빠져나가면 프로그램이 비정상 종료된다. 그래도 **`finally`는 실행된다.**
 - `finally`는 `try`나 `catch` 안에서 `return`을 만나도 실행된다. 그래서 `Scanner`·파일 닫기 같은 자원 정리를 넣는다.
 - `throw new ArrayIndexOutOfBoundsException();`은 실제 배열 없이 예외를 직접 발생시킨 것이다(`throw`는 11-2).
+
+- 💡 융합프로젝트에서 DB 연결(`Connection`, `PreparedStatement`, `ResultSet`)을 닫는 코드를 `finally`에 두다가, 더 간단한 **try-with-resources**로 바꾸는 과정이 나온다([융합프로젝트 2-1 JDBC 자원 해제](../../../../computer-systems/convergence-project/week02-jdbc-mvc/2-1-jdbc-programming.md#3-jdbc-자원-해제)). "예외가 나도 반드시 실행"이라는 `finally`의 성질을 자원 정리에 쓴 것이다.
 
 ---
 
@@ -290,6 +292,8 @@ try-catch 블락 밖...
 > catch (Exception e)   { ... }   // 2. 상위(부모) 예외 클래스를 나중에 배치
 > ```
 > → [`2-quiz/ExceptionQuiz.java`](../2-quiz/ExceptionQuiz.java) 4번
+
+- `ArrayIndexOutOfBoundsException`은 배열에서 범위를 벗어난 인덱스를 쓸 때 나던 그 예외이다([5-1](../../week05-arrays/1-lecture/5-1-array-declaration-creation-usage.md#3-원소에-접근하기-첨자)).
 
 ---
 

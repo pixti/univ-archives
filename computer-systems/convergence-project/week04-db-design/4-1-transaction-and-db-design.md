@@ -55,7 +55,7 @@ try {
 
 ## 2. 문제: DAO마다 커넥션을 따로 얻으면
 
-게시글을 쓰면 작성자의 활동 점수를 10점 올리는 기능을 생각해 보자. 3주차 구조에서는 DAO가 `DataSource`에서 커넥션을 직접 얻는다.
+게시글을 쓰면 작성자의 활동 점수를 10점 올리는 기능을 생각해 보자. 3주차 구조([3-1 DAO에서 DataSource 사용](../week03-dbcp-transaction/3-1-connection-pool.md#7-dao에서-datasource-사용))에서는 DAO가 `DataSource`에서 커넥션을 직접 얻는다.
 
 ```java
 public class BoardDAO {

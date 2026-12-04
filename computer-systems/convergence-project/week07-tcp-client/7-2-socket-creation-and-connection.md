@@ -90,7 +90,7 @@ Socket(String remoteHost, int remotePort, InetAddress localAddr, int localPort) 
 
 - TCP에는 바꿀 수 있는 **옵션**(파라미터 값)이 있다. 이 옵션을 설정하는 위치가 `socket()`과 `connect()` **사이**이다.
 - `connect()`를 먼저 해 버리면(=`Socket(host, port)`) 옵션을 바꿀 기회가 없어 **운영체제가 제공하는 기본값**밖에 쓸 수 없다.
-- 그래서 자바도 옵션을 바꾸기 위해 두 방식을 모두 제공한다. 소켓 옵션은 10주차에서 다룬다.
+- 그래서 자바도 옵션을 바꾸기 위해 두 방식을 모두 제공한다. 소켓 옵션은 [10주차](../week10-socket-options/10-4-socket-options.md)에서 다룬다.
 
 ---
 

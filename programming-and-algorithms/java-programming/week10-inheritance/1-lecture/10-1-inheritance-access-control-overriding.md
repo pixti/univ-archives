@@ -73,6 +73,8 @@ classDiagram
 | 다른 패키지 내 하위 클래스 | | | O | O |
 | 다른 패키지 내 비하위 클래스 | | | | O |
 
+- 7주차에는 같은 패키지 안에서 `private`, `default`, `public`의 차이만 봤다([7-3 필드 접근자](../../week07-classes/1-lecture/7-3-access-modifiers-scope-overloading.md#1-필드-접근자)). 상속과 패키지가 들어오면서 `protected`의 의미가 생긴다.
+
 - `default`는 접근자를 **아무것도 쓰지 않은** 경우다. package-private이라고도 한다.
 - 같은 패키지 안에서는 `default`와 `protected`의 차이가 없다. 차이는 **다른 패키지의 하위 클래스**에서 생긴다.
   즉 `protected` = `default`(같은 패키지) + 다른 패키지의 하위 클래스.
@@ -375,6 +377,7 @@ error: cannot inherit from final Last
 - 자식 클래스는 부모 클래스로부터 상속받은 멤버들이 있다. 그것을 초기화하기 위해 **부모 클래스의 생성자도 자동으로 호출**된다.
 - C++에서 소멸자는 역순으로 호출되지만, Java의 경우 가비지 컬렉터에 따라 달라질 수 있다.
 - 자식 클래스에서 부모 클래스의 **특정 생성자**를 호출할 때는 `super` 키워드를 사용한다.
+  - 같은 클래스의 다른 생성자를 부르던 `this(...)`([9-3](../../week09-constructors/1-lecture/9-3-constructors-and-destructors.md#5-1-생성자-안에서-다른-생성자-호출-this))와 짝을 이룬다. `this(...)`는 내 다른 생성자, `super(...)`는 부모 생성자이다.
 - 부모 생성자 호출은 코드 **제일 앞**에 위치시켜야 한다.
 
 ### 상속에서의 생성자와 소멸자 순서
