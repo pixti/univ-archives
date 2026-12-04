@@ -111,8 +111,8 @@ stateDiagram-v2
 ```mermaid
 gantt
     title 일괄 처리 시스템
-    dateFormat X
-    axisFormat %s
+    dateFormat x
+    axisFormat %Q
     section CPU
     P1 : 0, 5
     P2 : 5, 10
@@ -121,8 +121,8 @@ gantt
 ```mermaid
 gantt
     title 시분할 시스템 (타임 퀀텀 1초, 칸 사이마다 문맥 교환)
-    dateFormat X
-    axisFormat %s
+    dateFormat x
+    axisFormat %Q
     section CPU
     P1 : 0, 1
     P2 : 1, 2
@@ -221,8 +221,8 @@ sequenceDiagram
 ```mermaid
 gantt
     title CPU 1개: 단일 프로세싱 vs 멀티프로그래밍
-    dateFormat X
-    axisFormat %s
+    dateFormat x
+    axisFormat %Q
     section 단일 프로세싱
     P1 실행 : 0, 2
     P1 입출력 (CPU 유휴) : crit, 2, 4

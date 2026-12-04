@@ -80,8 +80,8 @@ $$10 + 5 + 0.2 \times 5 = 10 + 5 + 1 = \textbf{16 ms}$$
 ```mermaid
 gantt
     title 임의 섹터 5개 vs 연속 섹터 5개 (단위 0.1ms)
-    dateFormat X
-    axisFormat %s
+    dateFormat x
+    axisFormat %Q
     section 임의 5개
     섹터1 탐색+회전+전송 : 0, 152
     섹터2 : 152, 304
@@ -126,6 +126,12 @@ gantt
 | C-LOOK | 5 → 6 → 9 → … → 24 → 3 | **40** |
 
 ```mermaid
+---
+config:
+  themeVariables:
+    xyChart:
+      plotColorPalette: "#4C6EF5"
+---
 xychart-beta
     title "알고리즘별 총 이동 거리"
     x-axis ["FCFS", "SSTF", "Block SSTF", "SCAN", "LOOK", "C-SCAN", "C-LOOK"]
@@ -143,6 +149,12 @@ xychart-beta
 - 4 + 9 + 15 + 9 + 2 + 10 + 18 + 16 = **83**
 
 ```mermaid
+---
+config:
+  themeVariables:
+    xyChart:
+      plotColorPalette: "#4C6EF5"
+---
 xychart-beta
     title "FCFS 헤드 위치"
     x-axis ["시작", "1", "2", "3", "4", "5", "6", "7", "8"]
@@ -168,6 +180,12 @@ xychart-beta
 - ⚠ "먼저 요청한 트랙" 정책이면 요청 순서상 9가 3보다 앞이므로 6 다음에 **9**를 처리한다: 5 → 6 → 9 → 12 → 14 → 18 → 22 → 24 → 3 = 1 + 3 + 3 + 2 + 4 + 4 + 2 + 21 = **40**
 
 ```mermaid
+---
+config:
+  themeVariables:
+    xyChart:
+      plotColorPalette: "#4C6EF5"
+---
 xychart-beta
     title "SSTF 헤드 위치"
     x-axis ["시작", "1", "2", "3", "4", "5", "6", "7", "8"]
@@ -186,6 +204,12 @@ xychart-beta
 - 4 + 9 + 4 + 2 + 9 + 3 + 16 + 2 = **49**
 
 ```mermaid
+---
+config:
+  themeVariables:
+    xyChart:
+      plotColorPalette: "#4C6EF5"
+---
 xychart-beta
     title "Block SSTF 헤드 위치"
     x-axis ["시작", "1", "2", "3", "4", "5", "6", "7", "8"]
@@ -203,6 +227,12 @@ xychart-beta
 - (29 − 5) + (29 − 3) = 24 + 26 = **50**
 
 ```mermaid
+---
+config:
+  themeVariables:
+    xyChart:
+      plotColorPalette: "#4C6EF5"
+---
 xychart-beta
     title "SCAN 헤드 위치"
     x-axis ["시작", "1", "2", "3", "4", "5", "6", "7", "끝 29", "8"]
@@ -220,6 +250,12 @@ xychart-beta
 - (24 − 5) + (24 − 3) = 19 + 21 = **40**
 
 ```mermaid
+---
+config:
+  themeVariables:
+    xyChart:
+      plotColorPalette: "#4C6EF5"
+---
 xychart-beta
     title "LOOK 헤드 위치"
     x-axis ["시작", "1", "2", "3", "4", "5", "6", "7", "8"]
@@ -238,6 +274,12 @@ xychart-beta
 - 29 → 0으로 돌아가는 동안에는 서비스하지 않는다.
 
 ```mermaid
+---
+config:
+  themeVariables:
+    xyChart:
+      plotColorPalette: "#4C6EF5"
+---
 xychart-beta
     title "C-SCAN 헤드 위치"
     x-axis ["시작", "1", "2", "3", "4", "5", "6", "7", "끝 29", "처음 0", "8"]
