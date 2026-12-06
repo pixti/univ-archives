@@ -18,7 +18,6 @@
 | 1.3 | [펄스 파형](1-3-pulse-waveforms.md) | 주기 · 비주기 펄스, 상승 · 하강 에지, 상승 · 하강 시간, 펄스 폭, 주기 · 주파수, 듀티 사이클 |
 | 1.4 | [디지털 집적회로](1-4-digital-ic.md) | 삽입 장착형(DIP)과 표면 실장형(SOIC, QFP, PLCC), SSI \~ ULSI, TTL · ECL · CMOS · NMOS |
 | 1.5 | [ADC와 DAC](1-5-adc-and-dac.md) | 표본화 정리, 양자화와 양자화 잡음, 분해능, 부호화, CD 오디오 시스템 |
-| 문제 | [연습문제 · 기출문제](1-6-exercises.md) | 단위 환산, 펄스 파형 계산, ADC · DAC 계산 |
 
 ## 핵심 정리
 

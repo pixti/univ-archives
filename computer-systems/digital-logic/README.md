@@ -2,7 +2,7 @@
 
 [🏠 컴퓨터 시스템](../README.md)
 
-2026학년도 2학기 논리회로 정리본이다. 교재의 본문, 예제, 연습문제, 기출문제를 장 · 절 순서대로 정리했다. 연습문제와 기출문제는 각 장의 마지막 주차에 모았고, 간소화 · 설계 문제의 답은 진리표로 다시 확인했다.
+2026학년도 2학기 논리회로 정리본이다. 교재의 본문, 예제, 연습문제, 기출문제를 장 · 절 순서대로 정리했다. 연습문제와 기출문제는 관련 개념 노트의 끝에 실었다.
 
 ## 표시
 
@@ -36,19 +36,24 @@
 
 ## 연습문제 · 기출문제
 
-| 장 | 노트 | 문항 |
-|---|---|---|
-| Chapter 1 | [1-6](week01-digital-overview/1-6-exercises.md) | 연습 15, 기출 34 |
-| Chapter 2 | [2-5](week02-number-systems/2-5-exercises.md) | 연습 20, 기출 90 |
-| Chapter 3 | [3-4](week03-digital-codes/3-4-exercises.md) | 연습 16, 기출 103 |
-| Chapter 4 | [5-4](week05-gate-characteristics/5-4-exercises.md) | 연습 22, 기출 95 |
-| Chapter 5 | [8-4](week08-karnaugh-map-basics/8-4-ch5-exercises.md) | 연습 23, 기출 120 |
-| Chapter 6 | [9-5](week09-kmap-and-gate-conversion/9-5-ch6-exercises.md) | 연습 20, 기출 94 |
-| Chapter 7 | [12-5](week12-mux-and-code-circuits/12-5-ch7-exercises.md) | 연습 34, 기출 125 |
-| Chapter 8 | [14-4](week14-jk-t-flipflops-async/14-4-ch8-exercises.md) | 연습 23, 기출 110 |
-| Chapter 9 | [9-5](extra/ch09-sequential-circuits/9-5-ch9-exercises.md) | 연습 22, 기출 31 |
-| Chapter 10 | [10-5](extra/ch10-counters-and-registers/10-5-ch10-exercises.md) | 연습 25, 기출 113 |
-| Chapter 11 | [11-6](extra/ch11-memory/11-6-ch11-exercises.md) | 연습 11, 기출 75 |
+교재의 연습문제와 기출문제를 장 끝에 따로 모으지 않고, 각 문제를 푸는 데 필요한 개념을 마지막으로 다루는 노트의 끝에 실었다. 여러 개념이 섞인 문제는 뒤의 개념까지 배운 노트에 있다. 간소화 · 설계 문제의 답은 진리표로 다시 확인했다.
+
+| 주차 | 문제가 있는 노트 | 연습 | 기출 |
+|---|---|--:|--:|
+| 1주차 | [1-1](week01-digital-overview/1-1-digital-and-analog.md#연습문제) · [1-2](week01-digital-overview/1-2-digital-information.md#연습문제) · [1-3](week01-digital-overview/1-3-pulse-waveforms.md#연습문제) · [1-4](week01-digital-overview/1-4-digital-ic.md#기출문제) · [1-5](week01-digital-overview/1-5-adc-and-dac.md#연습문제) | 15 | 34 |
+| 2주차 | [2-1](week02-number-systems/2-1-number-bases.md#연습문제) · [2-2](week02-number-systems/2-2-base-conversion.md#연습문제) · [2-3](week02-number-systems/2-3-binary-arithmetic-complements.md#연습문제) · [2-4](week02-number-systems/2-4-floating-point.md#연습문제) | 20 | 90 |
+| 3주차 | [3-1](week03-digital-codes/3-1-numeric-codes.md#연습문제) · [3-2](week03-digital-codes/3-2-error-detection-codes.md#연습문제) · [3-3](week03-digital-codes/3-3-character-codes.md#연습문제) | 16 | 100 |
+| 4주차 | [4-1](week04-logic-gates/4-1-logic-levels.md#기출문제) · [4-2](week04-logic-gates/4-2-basic-gates.md#연습문제) · [4-3](week04-logic-gates/4-3-universal-gates.md#연습문제) · [4-4](week04-logic-gates/4-4-exclusive-gates.md#연습문제) | 15 | 88 |
+| 5주차 | [5-1](week05-gate-characteristics/5-1-timing-power-noise.md#연습문제) · [5-2](week05-gate-characteristics/5-2-fan-current-resistors.md#연습문제) · [5-3](week05-gate-characteristics/5-3-ic-families.md#기출문제) | 7 | 7 |
+| 6주차 | [6-2](week06-boolean-algebra/6-2-boolean-laws.md#연습문제) · [6-3](week06-boolean-algebra/6-3-circuit-expression-conversion.md#연습문제) · [6-4](week06-boolean-algebra/6-4-sop-and-pos.md#연습문제) | 16 | 79 |
+| 8주차 | [8-1](week08-karnaugh-map-basics/8-1-boolean-simplification.md#연습문제) · [8-2](week08-karnaugh-map-basics/8-2-kmap-2-3-4-variables.md#연습문제) · [8-3](week08-karnaugh-map-basics/8-3-dont-care-kmap.md#연습문제) | 14 | 88 |
+| 9주차 | [9-1](week09-kmap-and-gate-conversion/9-1-kmap-from-expressions.md#연습문제) · [9-2](week09-kmap-and-gate-conversion/9-2-kmap-5-6-variables.md#연습문제) · [9-3](week09-kmap-and-gate-conversion/9-3-nand-nor-conversion.md#연습문제) · [9-4](week09-kmap-and-gate-conversion/9-4-xor-xnor-circuits.md#연습문제) | 13 | 47 |
+| 10주차 | [10-1](week10-arithmetic-circuits/10-1-half-and-full-adders.md#연습문제) · [10-2](week10-arithmetic-circuits/10-2-parallel-and-bcd-adders.md#연습문제) · [10-3](week10-arithmetic-circuits/10-3-comparators.md#연습문제) | 3 | 55 |
+| 11주차 | [11-1](week11-decoders-and-encoders/11-1-decoders.md#연습문제) · [11-2](week11-decoders-and-encoders/11-2-bcd-to-7segment.md#연습문제) · [11-3](week11-decoders-and-encoders/11-3-encoders.md#연습문제) | 13 | 34 |
+| 12주차 | [12-1](week12-mux-and-code-circuits/12-1-multiplexers.md#연습문제) · [12-2](week12-mux-and-code-circuits/12-2-demultiplexers.md#기출문제) · [12-3](week12-mux-and-code-circuits/12-3-code-converters.md#연습문제) · [12-4](week12-mux-and-code-circuits/12-4-parity-generator-checker.md#연습문제) | 18 | 39 |
+| 13주차 | [13-1](week13-latches-sr-d-flipflops/13-1-sr-latches.md#연습문제) · [13-2](week13-latches-sr-d-flipflops/13-2-sr-flipflop.md#연습문제) · [13-3](week13-latches-sr-d-flipflops/13-3-d-flipflop.md#연습문제) | 8 | 38 |
+| 14주차 | [14-1](week14-jk-t-flipflops-async/14-1-jk-flipflop.md#연습문제) · [14-2](week14-jk-t-flipflops-async/14-2-t-flipflop.md#연습문제) · [14-3](week14-jk-t-flipflops-async/14-3-asynchronous-inputs.md#연습문제) | 11 | 66 |
+| extra | [8-7](extra/8-7-flipflop-characteristics.md#연습문제) · [9-1](extra/ch09-sequential-circuits/9-1-sequential-circuit-analysis.md#연습문제) · [9-2](extra/ch09-sequential-circuits/9-2-excitation-tables.md#기출문제) · [9-3](extra/ch09-sequential-circuits/9-3-sequential-circuit-design.md#연습문제) · [9-4](extra/ch09-sequential-circuits/9-4-unused-states-and-equations.md#연습문제) · [10-1](extra/ch10-counters-and-registers/10-1-asynchronous-counters.md#연습문제) · [10-2](extra/ch10-counters-and-registers/10-2-synchronous-counters.md#연습문제) · [10-3](extra/ch10-counters-and-registers/10-3-registers.md#연습문제) · [10-4](extra/ch10-counters-and-registers/10-4-shift-register-counters.md#연습문제) · [11-1](extra/ch11-memory/11-1-memory-overview.md#연습문제) · [11-2](extra/ch11-memory/11-2-rom.md#연습문제) · [11-3](extra/ch11-memory/11-3-ram.md#기출문제) · [11-4](extra/ch11-memory/11-4-flash-memory.md#연습문제) · [11-5](extra/ch11-memory/11-5-memory-expansion.md#연습문제) | 62 | 225 |
 
 ## 한눈에 보기
 
@@ -68,8 +73,7 @@ digital-logic/
 ├── README.md                     과목 가이드 (이 문서)
 ├── week01-digital-overview/
 │   ├── README.md                 주차 가이드 (노트 목록, 핵심 정리)
-│   ├── 1-1-....md                노트 (절 단위)
-│   └── 1-6-exercises.md          연습문제 · 기출문제
+│   ├── 1-1-....md                노트 (절 단위, 끝에 연습문제 · 기출문제)
 ├── ...
 └── extra/                        기말고사 이후 범위
     ├── README.md

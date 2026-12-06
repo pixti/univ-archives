@@ -95,4 +95,24 @@ BC     ┌────┬────┬────┬────┐       BC 
 
 ---
 
+## 연습문제
+
+**15.** 5변수 카르노 맵
+
+| ① Σm(0, 1, 4, 5, 16, 17, 21, 25, 29) | A̅B̅D̅ + B̅C̅D̅ + AD̅E |
+| ② A̅B̅CE̅ + A̅B̅CD̅ + B̅D̅E̅ + B̅CD̅ + CDE̅ + BDE̅ | B̅CD̅ + B̅D̅E̅ + BDE̅ + B̅CE̅ (또는 CDE̅) |
+| ③ Σm(0, 5, 7, 9, 11, 13, 15, 18, 19, 22, 23, 25, 27, 28, 29, 31) | BE + A̅CE + AB̅D + ABCD̅ + A̅B̅C̅D̅E̅ |
+| ④ Σm(0, 2, 4, 7, 8, 10, 15, 17, 20, 21, 23, 25, 26, 27, 29, 31) | A̅C̅E̅ + CDE + AD̅E + ABC̅D + B̅CD̅E̅ |
+| ⑤ Σm(1, 3, 10, 14, 21, 26, 28, 30) + Σd(5, 12, 17, 29) | BCE̅ + BDE̅ + B̅D̅E + A̅B̅C̅E |
+| ⑥ Σm(0, 1, 2, 4, 5, 6, 10, 13, 14, 18, 21, 22, 24, 26, 29, 30) | DE̅ + CD̅E + A̅B̅D̅ + ABC̅E̅ |
+
+**16.** 6변수 카르노 맵 (최소항이 많아 결과만 적는다)
+
+- ① CF + A̅E̅F̅ + C̅DEF̅ + ABD̅E̅ + AB̅D̅F̅ + B̅C̅E̅F̅ 외 3가지
+- ② C̅D + A̅DF + A̅BEF̅ + ABDE̅ + AC̅E̅F + B̅CD̅F̅
+- ③ ABF + BC̅F + BD̅F + A̅B̅C̅E + AB̅C̅D̅ + B̅CE̅F̅ + CDEF̅ + A̅BCDE̅
+- ④ DF + ACD + C̅E̅F + A̅B̅C̅F̅ + A̅B̅E̅F + AB̅CF̅ + ABCF + A̅BCE + A̅BC̅F (또는 A̅BEF)
+
+---
+
 [🏠 9주차 학습 가이드](README.md) · [◀ 9-1. 논리식의 카르노 맵 작성](9-1-kmap-from-expressions.md) · 다음: [9-3. NAND와 NOR 게이트로의 변환 ▶](9-3-nand-nor-conversion.md)

@@ -1,6 +1,6 @@
 # 9-4. XOR와 XNOR 게이트 (6.8)
 
-[🏠 9주차 학습 가이드](README.md) · [◀ 9-3. NAND와 NOR 게이트로의 변환](9-3-nand-nor-conversion.md) · 다음: [9-5. 연습문제 · 기출문제 (Chapter 6) ▶](9-5-ch6-exercises.md)
+[🏠 9주차 학습 가이드](README.md) · [◀ 9-3. NAND와 NOR 게이트로의 변환](9-3-nand-nor-conversion.md)
 
 ---
 
@@ -132,4 +132,27 @@ F = (A + B) · ‾(AB) = A · ‾(AB) + B · ‾(AB)
 
 ---
 
-[🏠 9주차 학습 가이드](README.md) · [◀ 9-3. NAND와 NOR 게이트로의 변환](9-3-nand-nor-conversion.md) · 다음: [9-5. 연습문제 · 기출문제 (Chapter 6) ▶](9-5-ch6-exercises.md)
+## 연습문제
+
+**20.** F = AB̅CD̅ + A̅BCD̅ + AB̅C̅D + A̅BC̅D = (AB̅ + A̅B)(CD̅ + C̅D) = **(A ⊕ B)(C ⊕ D)** — XOR 2개와 AND 1개
+
+## 기출문제
+
+| 번호 | 문제 요지 | 정답 | 풀이 |
+|--:|---|:-:|---|
+| 33 | 체크무늬 | ① | A ⊕ B ⊕ C ⊕ D |
+| 34 | AB = 01 · 10행 | ④ | A ⊕ B, XOR 게이트 |
+| 52 | XOR 4개의 식 | ③ | A̅B + ABC̅ |
+| 86 | 다른 값 | ④ | ①②③은 XOR, ④는 A̅ |
+| 87 | XOR가 아닌 것 | ④ | ‾(A + B) · AB = 0 |
+| 88 | 틀린 변환 | ④ | (A̅B̅)(A + B) = 0 |
+| 89 | OR와 부정 입력 OR → AND | ④ | A̅B + AB̅ |
+| 90 | NOR(A̅, B), NOR(A, B̅) → NOR | ④ | AB + A̅B̅ |
+| 91 | XOR에 필요한 NAND 수 | ③ | 4개 |
+| 92 | NAND 4개 회로 | ③ | XOR |
+| 93 | 같은 회로의 출력 | ① | (A + B)(A̅ + B̅) |
+| 94 | NOT 2개 + NAND 3개 | ① | A ⊕ B |
+
+---
+
+[🏠 9주차 학습 가이드](README.md) · [◀ 9-3. NAND와 NOR 게이트로의 변환](9-3-nand-nor-conversion.md)

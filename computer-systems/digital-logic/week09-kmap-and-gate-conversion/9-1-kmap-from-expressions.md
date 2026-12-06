@@ -111,4 +111,53 @@ F = A̅ + B̅ + C̅
 
 ---
 
+## 연습문제
+
+**07.** 카르노 맵으로 간소화
+
+| ① XY + YZ + XY̅Z | m(3, 5, 6, 7) | XY + XZ + YZ |
+| ② Y̅Z + WXY̅ + WXZ̅ + W̅X̅Z | m(1, 3, 5, 9, 12, 13, 14) | Y̅Z + WXZ̅ + W̅X̅Z |
+| ③ ABC + B̅D̅ + A̅BD | m(0, 2, 5, 7, 8, 10, 14, 15) | B̅D̅ + ABC + A̅BD |
+| ④ A̅D + BD + B̅C + AB̅D | m(1, 2, 3, 5, 7, 9, 10, 11, 13, 15) | D + B̅C |
+| ⑤ X̅Z + W̅XY̅ + W(X̅Y + XY̅) | m(1, 3, 4, 5, 9, 10, 11, 12, 13) | X̅Z + XY̅ + WX̅Y |
+| ⑥ ABC + CD + BC̅D + B̅C | m(2, 3, 5, 7, 10, 11, 13, 14, 15) | B̅C + BD + AC |
+| ⑦ AB̅C + B̅C̅D̅ + BCD + ACD̅ + A̅B̅C + A̅BC̅D | m(0, 2, 3, 5, 7, 8, 10, 11, 14, 15) | B̅D̅ + A̅BD + AC + B̅C 또는 B̅D̅ + A̅BD + AC + CD |
+| ⑧ W̅YZ + XY̅Z + WY + WXY̅Z̅ + WZ + XYZ̅ | m(3, 5, 6, 7, 9\~15) | WX + WY + WZ + XY + XZ + YZ |
+
+**14.** 회로 → 논리식 → 간소화
+
+- ① ĀB + BD̅ + ‾(A + B̅)(ACD + ‾(CD)): ‾(A + B̅) = A̅B이므로 마지막 항은 A̅B에 흡수된다. **F = A̅B + BD̅**
+- ② 간소화하면 **F = AB + BC̅ + BD̅**
+- ③ **F = A̅B + AC**
+- ④ NOT 3개 → AND → NOT은 A + B + C이다. 이를 C와 AND한 값(= C)과 A + B + C, D를 OR하면 **F = A + B + C + D**
+
+## 기출문제
+
+| 번호 | 문제 요지 | 정답 | 풀이 |
+|--:|---|:-:|---|
+| 35 | A + A̅B | ① | A + B |
+| 36 | B(A + B) | ② | B |
+| 37 | A̅B + AB + A̅B̅ | ② | A̅ + B |
+| 38 | AB + AB̅ + A̅B | ① | A + B |
+| 39 | A̅ + B̅ + AB | ② | 1 |
+| 40 | AB̅ + B + AC | ① | A + B |
+| 41 | AB + AC + BC̅ | ① | AB는 합의항이므로 AC + BC̅ |
+| 42 | AB + AC + AB̅C̅ | ① | A |
+| 43 | x̅y̅z + x̅yz + xy̅ | ① | x̅z + xy̅ |
+| 44 | ABC + AB̅C + ABC̅ | ④ | A(B + C) |
+| 45 | | ③ | z̅ + xy̅ |
+| 46 | ABC + A̅BC + AB̅C + BC̅ | ② | AC + B |
+| 47 | A̅C + A̅B + AB̅C + BC | ② | C + A̅B |
+| 48 | (A + B)(A̅ + C) | ① | A̅B + AC |
+| 49 | (A + B)(C + A) + ABC | ③ | A + BC |
+| 50 | | ③ | B̅D̅ + B̅C̅ + A̅CD̅ |
+| 51 | | ① | AC̅ + AB̅ + A̅BD |
+| 60 | 성립하지 않는 것 | ④ | (A + B)(A̅B̅) = 0 |
+| 61 | 틀린 것 | ④ | A(A + B) = A |
+| 69 | NAND(A, B̅) → NAND(·, B̅) | ② | AB̅ + B = A + B |
+| 70 | AB̅ + A̅B + AB | ④ | A + B, OR |
+| 71 | | ③ | A + B + C |
+
+---
+
 [🏠 9주차 학습 가이드](README.md) · 다음: [9-2. 5변수 · 6변수 카르노 맵 ▶](9-2-kmap-5-6-variables.md)

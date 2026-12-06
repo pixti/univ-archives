@@ -18,7 +18,6 @@
 | 11.3 | [RAM](11-3-ram.md) | SRAM 셀(래치)과 4 × 4 SRAM, DRAM 셀(트랜지스터 + 커패시터)의 쓰기 · 읽기 · 재충전, SRAM vs DRAM, 캐시 메모리 |
 | 11.4 | [플래시 메모리](11-4-flash-memory.md) | FGMOS와 문턱전압, NAND vs NOR 플래시, 다른 메모리와 비교, SLC · MLC · TLC · QLC와 ECC · 수명, USB · CF · SD · MS · SSD |
 | 11.5 | [메모리 확장](11-5-memory-expansion.md) | CS̅ · R/W̅, 워드 길이 확장(데이터선 분리), 워드 용량 확장(상위 주소 디코딩), 4K × 8 주소 범위 |
-| 문제 | [연습문제 · 기출문제 (Chapter 11)](11-6-ch11-exercises.md) | 주소선 · 데이터선 계산, 칩 개수, ROM 진리표, 메모리 종류 고르기, 75문항 |
 
 ## 핵심 정리
 
