@@ -8,6 +8,9 @@ out/
 *.hwp
 *.pdf
 
+# 교재 사진 (정리본만 올린다)
+computer-systems/digital-logic/*_책캡쳐/
+
 # IDE 설정 (IntelliJ 모듈 · 프로젝트 설정은 각자 컴퓨터에만 둔다)
 .idea/
 *.iml
