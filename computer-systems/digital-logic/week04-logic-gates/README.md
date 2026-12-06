@@ -1,6 +1,6 @@
 # Week 4: 논리 게이트 (Chapter 4.1\~4.8)
 
-[🏠 디지털논리회로](../README.md)
+[🏠 논리회로](../README.md)
 
 교재 Chapter 4의 4.1\~4.8을 정리했다. 논리 레벨과 정논리 · 부논리, 그리고 NOT · 버퍼 · 3상태 버퍼 · AND · OR · NAND · NOR · XOR · XNOR 게이트의 진리표, 논리식, 회로 표현, IC 칩, 응용 예를 다룬다. 게이트의 전기적 특성(4.9)과 Chapter 4 연습문제는 [5주차](../week05-gate-characteristics/README.md)에 있다.
 
