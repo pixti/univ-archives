@@ -17,7 +17,6 @@
 | 10.2 | [동기식 카운터](10-2-synchronous-counters.md) | 2 · 3 · 4비트 동기식(하위 비트 AND), 지연 시간 비교, 상향/하향, BCD 카운터, 74161 모듈로-N, 그레이 코드 카운터, 주파수 분할 |
 | 10.3 | [레지스터](10-3-registers.md) | SISO · SIPO · PISO · PIPO, 3상태 버퍼, SH/LD̅, WR · RD̅, 양방향 시프트, 논리 · 회전 · 산술 시프트, 직렬 통신(T1 · E1), 디지털 금고, 시간 지연, 난수 발생 |
 | 10.4 | [시프트 레지스터 카운터](10-4-shift-register-counters.md) | 링 카운터(Q<sub>D</sub> → D<sub>A</sub>), 존슨 카운터(Q̅<sub>D</sub> → D<sub>A</sub>), 존슨 카운터의 Lockout 해결, 주파수와 듀티 사이클 |
-| 문제 | [연습문제 · 기출문제 (Chapter 10)](10-5-ch10-exercises.md) | m진 카운터 설계, IC 응용, 분주, 시프트 연산, 113문항 |
 
 ## 핵심 정리
 

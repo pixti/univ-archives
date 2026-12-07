@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="17.8 -12.0 532.5 128.0" width="532" height="128">
+<rect x="17.8" y="-12.0" width="532.5" height="128.0" fill="white"/>
+<path d="M90.0,30.0 L112.0,30.0 L112.0,0.0 L134.0,0.0 L134.0,30.0 L156.0,30.0 L156.0,0.0 L178.0,0.0 L178.0,30.0 L200.0,30.0 L200.0,0.0 L222.0,0.0 L222.0,30.0 L244.0,30.0 L244.0,0.0 L266.0,0.0 L266.0,30.0 L288.0,30.0 L288.0,0.0 L310.0,0.0 L310.0,30.0 L332.0,30.0 L332.0,0.0 L354.0,0.0 L354.0,30.0 L398.0,30.0" stroke="#1c7ed6" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<text x="80" y="15.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">T(클록)</text>
+<path d="M90.0,100.0 L112.0,100.0 L112.0,70.0 L156.0,70.0 L156.0,100.0 L200.0,100.0 L200.0,70.0 L244.0,70.0 L244.0,100.0 L288.0,100.0 L288.0,70.0 L332.0,70.0 L332.0,100.0 L398.0,100.0" stroke="#e8590c" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<text x="80" y="85.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">Q</text>
+<line x1="112" y1="0" x2="112" y2="104" stroke="#868e96" stroke-width="1" stroke-dasharray="2 3"/>
+<line x1="156" y1="0" x2="156" y2="104" stroke="#868e96" stroke-width="1" stroke-dasharray="2 3"/>
+<line x1="200" y1="0" x2="200" y2="104" stroke="#868e96" stroke-width="1" stroke-dasharray="2 3"/>
+<line x1="244" y1="0" x2="244" y2="104" stroke="#868e96" stroke-width="1" stroke-dasharray="2 3"/>
+<line x1="288" y1="0" x2="288" y2="104" stroke="#868e96" stroke-width="1" stroke-dasharray="2 3"/>
+<line x1="332" y1="0" x2="332" y2="104" stroke="#868e96" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="408" y="85" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">← 상승 에지마다 반전</text>
+</svg>

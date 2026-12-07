@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-19.0 -16.1 422.0 151.2" width="422" height="151">
+<rect x="-19.0" y="-16.1" width="422.0" height="151.2" fill="white"/>
+<rect x="0" y="60" width="48" height="36" rx="0" stroke="#212529" fill="#d0ebff" stroke-width="1.4"/>
+<text x="24.0" y="78.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">b7</text>
+<rect x="48" y="60" width="48" height="36" rx="0" stroke="#212529" fill="#d0ebff" stroke-width="1.4"/>
+<text x="72.0" y="78.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">b6</text>
+<rect x="96" y="60" width="48" height="36" rx="0" stroke="#212529" fill="#d0ebff" stroke-width="1.4"/>
+<text x="120.0" y="78.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">b5</text>
+<rect x="144" y="60" width="48" height="36" rx="0" stroke="#212529" fill="#d0ebff" stroke-width="1.4"/>
+<text x="168.0" y="78.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">b4</text>
+<rect x="192" y="60" width="48" height="36" rx="0" stroke="#212529" fill="#ffe8cc" stroke-width="1.4"/>
+<text x="216.0" y="78.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">b3</text>
+<rect x="240" y="60" width="48" height="36" rx="0" stroke="#212529" fill="#ffe8cc" stroke-width="1.4"/>
+<text x="264.0" y="78.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">b2</text>
+<rect x="288" y="60" width="48" height="36" rx="0" stroke="#212529" fill="#ffe8cc" stroke-width="1.4"/>
+<text x="312.0" y="78.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">b1</text>
+<rect x="336" y="60" width="48" height="36" rx="0" stroke="#212529" fill="#ffe8cc" stroke-width="1.4"/>
+<text x="360.0" y="78.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">b0</text>
+<line x1="0" y1="16" x2="384" y2="16" stroke="#212529" stroke-width="1.4"/>
+<path d="M384,16 L377.8,19.3 L377.8,12.7 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<path d="M0,16 L6.2,12.7 L6.2,19.3 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<text x="192.0" y="5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">바이트 (8비트)</text>
+<line x1="192" y1="44" x2="384" y2="44" stroke="#e8590c" stroke-width="1.4"/>
+<path d="M384,44 L377.8,47.3 L377.8,40.7 Z" stroke="#e8590c" stroke-width="1" fill="#e8590c" stroke-linejoin="round"/>
+<path d="M192,44 L198.2,40.7 L198.2,47.3 Z" stroke="#e8590c" stroke-width="1" fill="#e8590c" stroke-linejoin="round"/>
+<text x="288.0" y="32" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="normal">니블 (4비트)</text>
+<text x="24" y="114" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">MSB</text>
+<text x="360" y="114" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">LSB</text>
+</svg>

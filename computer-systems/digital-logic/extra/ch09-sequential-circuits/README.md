@@ -17,7 +17,6 @@
 | 9.3 | [플립플롭의 여기표](9-2-excitation-tables.md) | 특성표 vs 여기표, SR · JK · D · T 여기표 |
 | 9.4 | [동기 순서논리회로의 설계 과정](9-3-sequential-circuit-design.md) | 설계 8단계, 플립플롭 수 ⌈log₂m⌉, JK 설계 예, D 설계 예 |
 | 9.5\~9.6 | [미사용 상태와 상태 방정식을 이용한 설계](9-4-unused-states-and-equations.md) | 미사용 상태를 무관항으로, 미사용 상태의 다음 상태, Lockout, JK · D 상태 방정식으로 입력 함수 구하기 |
-| 문제 | [연습문제 · 기출문제 (Chapter 9)](9-5-ch9-exercises.md) | 직렬 가산기 해석, 존슨 카운터, JK · D · T · MN 설계, 시퀀스 검출기 |
 
 ## 핵심 정리
 

@@ -1,6 +1,6 @@
 # 9-4. 미사용 상태와 상태 방정식을 이용한 설계 (9.5\~9.6)
 
-[🏠 Ch.9 동기 순서논리회로](README.md) · [◀ 9-3. 동기 순서논리회로의 설계 과정](9-3-sequential-circuit-design.md) · 다음: [9-5. 연습문제 · 기출문제 (Chapter 9) ▶](9-5-ch9-exercises.md)
+[🏠 Ch.9 동기 순서논리회로](README.md) · [◀ 9-3. 동기 순서논리회로의 설계 과정](9-3-sequential-circuit-design.md)
 
 ---
 
@@ -149,4 +149,30 @@ B(t+1) = A̅Bx̅ + ABx̅ + AB̅x + ABx
 
 ---
 
-[🏠 Ch.9 동기 순서논리회로](README.md) · [◀ 9-3. 동기 순서논리회로의 설계 과정](9-3-sequential-circuit-design.md) · 다음: [9-5. 연습문제 · 기출문제 (Chapter 9) ▶](9-5-ch9-exercises.md)
+## 연습문제
+
+| 문제 | 결과 |
+|---|---|
+| 10 D, 상태도 5개 상태 (101 · 110 · 111 무관) | D<sub>A</sub> = A̅B̅x, D<sub>B</sub> = A + BCx + C̅x̅, D<sub>C</sub> = A̅B̅x̅ + Ax + Cx̅, F = A̅x |
+| 11 T, 000 → 001 → 010 → 011 → 100 → 101 → 110 → 100 (111 무관) | T<sub>A</sub> = BC, T<sub>B</sub> = AB + C, T<sub>C</sub> = A̅ + B̅, 출력 = AB̅ + C |
+| 15 JK, 상태 001 \~ 101 (000 · 110 · 111 무관) | J<sub>A</sub> = Bx, K<sub>A</sub> = Cx̅, J<sub>B</sub> = A̅x, K<sub>B</sub> = C + x, J<sub>C</sub> = x̅, K<sub>C</sub> = x, F = Ax |
+| 16 15와 같은 표를 D로 | D<sub>A</sub> = Ax + Bx + B̅C̅, D<sub>B</sub> = A̅B̅x + A̅C̅x̅, D<sub>C</sub> = x̅ |
+| 17 JK, 1 → 4 → 3 → 5 → 7 → 6 → 2 → 1 (0 무관) | J<sub>A</sub> = C, K<sub>A</sub> = C̅, J<sub>B</sub> = A, K<sub>B</sub> = A̅, J<sub>C</sub> = A̅ + B̅, K<sub>C</sub> = A ⊙ B |
+| 19 JK, 상태 방정식 3개 | J<sub>A</sub> = Cy + xy, K<sub>A</sub> = x̅ + B̅y̅, J<sub>B</sub> = ACx, K<sub>B</sub> = A̅C + C̅y + Cx̅, J<sub>C</sub> = AB̅y + Bx̅, K<sub>C</sub> = A̅B̅ + B̅y̅ + Bx |
+| 20 D, 상태 방정식 2개 | D<sub>A</sub> = A ⊕ B ⊕ x, D<sub>B</sub> = A̅B̅ + B̅x̅ + ABx |
+| 21 MN 플립플롭 | ① 여기표: 0 → 0은 M = 0 · N = ×, 0 → 1은 M = 1 · N = ×, 1 → 0은 M = × · N = 0, 1 → 1은 M = × · N = 1. 즉 M = J, N = K̅로 동작한다. ② 000 → 001 → 011 → 111 → 101 → 100 카운터는 JK 설계 J<sub>A</sub> = B, K<sub>A</sub> = C̅, J<sub>B</sub> = A̅C, K<sub>B</sub> = A, J<sub>C</sub> = A̅, K<sub>C</sub> = AB̅에서 N = K̅이므로 M<sub>A</sub> = B, N<sub>A</sub> = C, M<sub>B</sub> = A̅C, N<sub>B</sub> = A̅, M<sub>C</sub> = A̅, N<sub>C</sub> = A̅ + B |
+| 22 1이 3회 연속이면 z = 1 | ① S₀ --1/0--> S₁ --1/0--> S₂ --1/1--> S₂, 모든 상태에서 0/0이면 S₀ ② · ③ S₀ = 00, S₁ = 01, S₂ = 10 ④ J<sub>A</sub> = Bx, K<sub>A</sub> = x̅, J<sub>B</sub> = A̅x, K<sub>B</sub> = 1, z = Ax |
+
+- 22번은 출력이 상태와 입력의 함수이므로 밀리 머신이다([9-1](9-1-sequential-circuit-analysis.md#무어-머신과-밀리-머신)). 상태 11은 쓰지 않으므로 무관항으로 처리했다.
+
+## 기출문제
+
+| 번호 | 문제 요지 | 정답 | 풀이 |
+|--:|---|:-:|---|
+| 29 | A(t+1) = A̅BC̅ + A̅B̅C + ABC | ④ | J = B ⊕ C, K = ‾(BC) |
+| 30 | Q+ = A̅ | ④ | J = A̅, K = A |
+| 31 | 정상 루프로 복귀하지 않는 상태 | ② | Lockout |
+
+---
+
+[🏠 Ch.9 동기 순서논리회로](README.md) · [◀ 9-3. 동기 순서논리회로의 설계 과정](9-3-sequential-circuit-design.md)

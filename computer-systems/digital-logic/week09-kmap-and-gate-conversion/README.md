@@ -2,7 +2,7 @@
 
 [🏠 논리회로](../README.md)
 
-교재 Chapter 6의 6.5\~6.8을 정리했다. 이미 일부 간소화된 논리식을 카르노 맵으로 옮기는 방법, 5 · 6변수 카르노 맵, SOP를 NAND만으로 · POS를 NOR만으로 구현하는 방법, XOR · XNOR의 카르노 맵과 여러 회로 표현을 다룬다. Chapter 6 전체의 연습문제와 기출문제도 여기에 모았다.
+교재 Chapter 6의 6.5\~6.8을 정리했다. 이미 일부 간소화된 논리식을 카르노 맵으로 옮기는 방법, 5 · 6변수 카르노 맵, SOP를 NAND만으로 · POS를 NOR만으로 구현하는 방법, XOR · XNOR의 카르노 맵과 여러 회로 표현을 다룬다.
 
 | 표시 | 의미 |
 |---|---|
@@ -18,7 +18,6 @@
 | 6.6 | [5변수 · 6변수 카르노 맵](9-2-kmap-5-6-variables.md) | 4변수 맵 여러 장을 겹친 것으로 보기, A = 0 · 1 면, AB = 00 · 01 · 11 · 10 면, 단계별로 나누어 묶기 |
 | 6.7 | [NAND와 NOR 게이트로의 변환](9-3-nand-nor-conversion.md) | 만능 게이트, 기본 게이트의 NAND · NOR 회로, 버블 이동, SOP → NAND-NAND, POS → NOR-NOR, 0을 묶어 POS 만들기 |
 | 6.8 | [XOR와 XNOR 게이트](9-4-xor-xnor-circuits.md) | 체크무늬 카르노 맵, A ⊕ B ⊕ C ⊕ D, 2칸 묶음에서 XOR · XNOR 판별, XOR의 네 가지 회로 표현, NAND 4개 XOR, NOR 4개 XNOR |
-| 문제 | [연습문제 · 기출문제 (Chapter 6)](9-5-ch6-exercises.md) | 3 · 4 · 5 · 6변수 간소화, 무관항, SOP · POS, NAND · NOR 구현 개수, 94문항 |
 
 ## 핵심 정리
 
