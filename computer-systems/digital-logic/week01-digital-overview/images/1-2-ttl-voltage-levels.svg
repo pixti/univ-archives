@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="3.8 -24.5 368.2 245.6" width="368" height="246">
+<rect x="3.8" y="-24.5" width="368.2" height="245.6" fill="white"/>
+<line x1="60" y1="200" x2="60" y2="12.799999999999983" stroke="#212529" stroke-width="1.4"/>
+<line x1="55" y1="20" x2="360" y2="20" stroke="#ced4da" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="55" y1="20" x2="65" y2="20" stroke="#212529" stroke-width="1.4"/>
+<text x="48" y="20" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">5V</text>
+<line x1="55" y1="102.8" x2="360" y2="102.8" stroke="#ced4da" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="55" y1="102.8" x2="65" y2="102.8" stroke="#212529" stroke-width="1.4"/>
+<text x="48" y="102.8" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">2.7V</text>
+<line x1="55" y1="128.0" x2="360" y2="128.0" stroke="#ced4da" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="55" y1="128.0" x2="65" y2="128.0" stroke="#212529" stroke-width="1.4"/>
+<text x="48" y="128.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">2.0V</text>
+<line x1="55" y1="171.2" x2="360" y2="171.2" stroke="#ced4da" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="55" y1="171.2" x2="65" y2="171.2" stroke="#212529" stroke-width="1.4"/>
+<text x="48" y="171.2" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">0.8V</text>
+<line x1="55" y1="185.6" x2="360" y2="185.6" stroke="#ced4da" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="55" y1="185.6" x2="65" y2="185.6" stroke="#212529" stroke-width="1.4"/>
+<text x="48" y="185.6" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">0.4V</text>
+<line x1="55" y1="200" x2="360" y2="200" stroke="#ced4da" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="55" y1="200" x2="65" y2="200" stroke="#212529" stroke-width="1.4"/>
+<text x="48" y="200" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">0V</text>
+<text x="145" y="-2" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">출력 신호</text>
+<rect x="90" y="20" width="110" height="82.8" rx="0" stroke="#1c7ed6" fill="#d0ebff" stroke-width="1.4"/>
+<text x="145" y="61.4" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">High</text>
+<rect x="90" y="185.6" width="110" height="14.400000000000006" rx="0" stroke="#e8590c" fill="#ffe8cc" stroke-width="1.4"/>
+<text x="145" y="192.8" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">Low</text>
+<text x="285" y="-2" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">입력 신호</text>
+<rect x="230" y="20" width="110" height="108.0" rx="0" stroke="#1c7ed6" fill="#d0ebff" stroke-width="1.4"/>
+<text x="285" y="74.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">High</text>
+<rect x="230" y="171.2" width="110" height="28.80000000000001" rx="0" stroke="#e8590c" fill="#ffe8cc" stroke-width="1.4"/>
+<text x="285" y="185.6" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">Low</text>
+<text x="285" y="149.6" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">불확정 영역</text>
+</svg>

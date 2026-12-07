@@ -18,14 +18,7 @@
 | High | I<sub>OH</sub>(max) / I<sub>IH</sub>(max) = 0.4mA / 0.02mA | 20개 |
 | Low | I<sub>OL</sub>(max) / I<sub>IL</sub>(max) = 8mA / 0.4mA | 20개 |
 
-```text
-출력 High일 때                         출력 Low일 때
-IOH(max) = 0.4mA →                     IOL(max) = 8mA ←
-  NAND ──┬── H ──▷o                      NAND ──┬── L ──▷o
-         ├── H ──▷o   최대 20개                 ├── L ──▷o   최대 20개
-         ⋮                                      ⋮
-         └── H ──▷o   IIH(max) = 0.02mA         └── L ──▷o   IIL(max) = 0.4mA
-```
+![출력 High · Low일 때의 팬아웃과 전류](images/5-2-fan-out.svg)
 
 - 출력이 High이면 앞 게이트가 전류를 **내보내고**(소스), Low이면 뒤 게이트들의 전류를 **받아들인다**(싱크).
 
@@ -47,17 +40,7 @@ IOH(max) = 0.4mA →                     IOL(max) = 8mA ←
 | **싱크 전류** | 출력 **쪽으로** 전류가 흘러 들어간다. | 칩 출력과 **+전원** 사이 | 칩 출력이 **Low(0V)** 일 때 동작 |
 | **소스 전류** | 출력에서 **바깥으로** 전류가 흐른다. | 칩 출력과 **0V** 사이 | 칩 출력이 **High(+V<sub>CC</sub>)** 일 때 동작 |
 
-```text
-(a) 싱크 전류로 점등              (b) 소스 전류로 점등
-    +Vcc                            칩의 출력 ──→ 소스 전류
-     │                                   │
-    330Ω                                330Ω
-     │                                   │
-    LED ▽                               LED ▽
-     │                                   │
-칩의 출력 ←── 싱크 전류                   ⏚
-(출력이 Low일 때 LED 켜짐)         (출력이 High일 때 LED 켜짐)
-```
+![싱크 전류와 소스 전류로 LED를 켜는 회로](images/5-2-led-sink-source.svg)
 
 - **LED**(Light Emitting Diode, 발광 다이오드)는 순방향으로 전압을 걸었을 때 빛을 내는 반도체 소자이다.
 - 일반적으로 두 방법을 모두 쓸 수 있다. 다만 74계열 TTL은 대부분의 칩에서 **싱크 전류는 16mA까지**, **소스 전류는 0.25mA 이하**로 쓸 수 있다.

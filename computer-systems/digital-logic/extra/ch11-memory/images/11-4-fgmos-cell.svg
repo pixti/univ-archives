@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="48.0 -3.1 688.1 285.1" width="688" height="285">
+<rect x="48.0" y="-3.1" width="688.1" height="285.1" fill="white"/>
+<rect x="60" y="230" width="360" height="40" rx="0" stroke="#212529" fill="#e9ecef" stroke-width="1.2"/>
+<text x="240.0" y="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">P-substrate</text>
+<rect x="90" y="190" width="300" height="40" rx="0" stroke="#212529" fill="#d3f9d8" stroke-width="1.2"/>
+<text x="240.0" y="210" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">N</text>
+<rect x="110" y="140" width="260" height="50" rx="0" stroke="#212529" fill="#ffe3e3" stroke-width="1.2"/>
+<text x="240.0" y="176" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">P+</text>
+<rect x="110" y="140" width="80" height="28" rx="0" stroke="#212529" fill="#d0ebff" stroke-width="1.2"/>
+<text x="150" y="154" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">N+</text>
+<rect x="290" y="140" width="80" height="28" rx="0" stroke="#212529" fill="#d0ebff" stroke-width="1.2"/>
+<text x="330" y="154" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">N+</text>
+<text x="240.0" y="154" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">채널</text>
+<rect x="180" y="132" width="120" height="8" rx="0" stroke="#212529" fill="#fff3bf" stroke-width="1"/>
+<rect x="180" y="100" width="120" height="32" rx="0" stroke="#212529" fill="#ffd8a8" stroke-width="1.4"/>
+<text x="240.0" y="116" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">floating gate</text>
+<rect x="180" y="90" width="120" height="10" rx="0" stroke="#212529" fill="#fff3bf" stroke-width="1"/>
+<rect x="180" y="56" width="120" height="34" rx="0" stroke="#212529" fill="#b2f2bb" stroke-width="1.4"/>
+<text x="240.0" y="73" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">control gate</text>
+<line x1="240.0" y1="56" x2="240.0" y2="30" stroke="#212529" stroke-width="1.6"/>
+<text x="240.0" y="18" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">gate</text>
+<line x1="150" y1="140" x2="150" y2="104" stroke="#212529" stroke-width="1.6"/>
+<text x="150" y="92" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">source</text>
+<line x1="330" y1="140" x2="330" y2="104" stroke="#212529" stroke-width="1.6"/>
+<text x="330" y="92" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">drain</text>
+<line x1="300" y1="73" x2="450" y2="73" stroke="#868e96" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="456" y="73" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">제어 게이트: 워드라인(WL)을 겸함</text>
+<line x1="300" y1="95" x2="450" y2="95" stroke="#868e96" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="456" y="95" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">ONO(Oxide-Nitride-Oxide) 절연막</text>
+<line x1="300" y1="116" x2="450" y2="116" stroke="#868e96" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="456" y="116" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">플로팅 게이트: 주위가 모두 절연되어 떠 있음</text>
+<line x1="300" y1="136" x2="450" y2="136" stroke="#868e96" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="456" y="136" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">매우 얇은 산화막(oxide)</text>
+</svg>

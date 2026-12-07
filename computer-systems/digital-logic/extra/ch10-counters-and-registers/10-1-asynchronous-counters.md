@@ -40,13 +40,7 @@
 4. 2번째의 Q<sub>B</sub>를 3번째의 클록 입력에, 3번째의 Q<sub>C</sub>를 4번째의 클록 입력에 연결한다.
 5. 출력 Q<sub>D</sub>, Q<sub>C</sub>, Q<sub>B</sub>, Q<sub>A</sub>를 조합하면 상향 카운터가 된다.
 
-```text
- 1 ─┬────────┬────────┬────────┐
-   J K      J K      J K      J K
-CP→▷FF-A  QA→▷FF-B  QB→▷FF-C  QC→▷FF-D      (하강 에지 트리거)
-     │        │        │        │
-     QA(LSB)  QB       QC       QD(MSB)
-```
+![4비트 비동기식 상향 카운터](images/10-1-async-counter.svg)
 
 ### 동작
 

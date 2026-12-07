@@ -15,18 +15,7 @@
 
 플래시 메모리는 **FGMOS**(Floating Gate MOSFET)라는 특별한 구조의 MOSFET에 **전하**(electrical charge)를 축적하여 데이터를 기억한다.
 
-```text
-              gate
-         ┌──────────────┐
-         │ control gate │ ← 워드라인(WL)을 겸함
-         ├──────────────┤ ← ONO(Oxide-Nitride-Oxide) 절연막
-         │floating gate │ ← 주위가 모두 절연되어 떠 있는 게이트
-source ──┼──────────────┼── drain   ← 아래에 매우 얇은 산화막(oxide)
-   N+    │     채널     │   N+
-         └──── P+ ──────┘
-               N
-          P-substrate
-```
+![FGMOS 플래시 메모리 셀의 구조](images/11-4-fgmos-cell.svg)
 
 - FGMOS는 **제어 게이트**(control gate), **플로팅 게이트**(floating gate), **드레인**(drain), **소스**(source)로 구성된다. 2층 게이트의 위쪽이 제어 게이트, 아래쪽이 플로팅 게이트이다.
 - 제어 게이트와 플로팅 게이트 사이의 절연막은 ONO의 3층 구조이고, 플로팅 게이트 아래에는 매우 얇은 산화막이 있다.

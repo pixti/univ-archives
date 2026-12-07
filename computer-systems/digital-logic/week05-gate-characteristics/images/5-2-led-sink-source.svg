@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-28.1 -21.8 495.5 334.2" width="496" height="334">
+<rect x="-28.1" y="-21.8" width="495.5" height="334.2" fill="white"/>
+<text x="0" y="0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="bold">(a) 싱크 전류로 점등</text>
+<line x1="100" y1="50" x2="120" y2="50" stroke="#212529" stroke-width="1.8"/>
+<text x="110" y="38" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">+Vcc</text>
+<path d="M110.0,50.0 L110.0,67.5 L118.0,70.4 L102.0,76.2 L118.0,82.1 L102.0,87.9 L118.0,93.8 L102.0,99.6 L110.0,102.5 L110.0,120.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="124" y="85.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">330Ω</text>
+<line x1="110" y1="120" x2="110" y2="145.0" stroke="#212529" stroke-width="1.6"/>
+<path d="M99,145.0 L121,145.0 L110,163.0 Z" stroke="#212529" stroke-width="1.6" fill="white" stroke-linejoin="round"/>
+<line x1="99" y1="163.0" x2="121" y2="163.0" stroke="#212529" stroke-width="1.8"/>
+<line x1="110" y1="163.0" x2="110" y2="190" stroke="#212529" stroke-width="1.6"/>
+<line x1="124" y1="147.0" x2="136" y2="157.0" stroke="#212529" stroke-width="1.2"/>
+<path d="M136,157.0 L130.1,155.8 L133.7,151.4 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<line x1="124" y1="157.0" x2="136" y2="167.0" stroke="#212529" stroke-width="1.2"/>
+<path d="M136,167.0 L130.1,165.8 L133.7,161.4 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<text x="92" y="155.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">LED</text>
+<path d="M110.0,190.0 L110.0,230.0 L50.0,230.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="44" y="230" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">칩의 출력</text>
+<line x1="90" y1="246" x2="54" y2="246" stroke="#e8590c" stroke-width="1.4"/>
+<path d="M54,246 L59.3,243.2 L59.3,248.8 Z" stroke="#e8590c" stroke-width="1" fill="#e8590c" stroke-linejoin="round"/>
+<text x="72" y="262" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="normal">싱크 전류</text>
+<text x="90" y="292" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">(출력이 Low일 때 켜짐)</text>
+<text x="260" y="0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="bold">(b) 소스 전류로 점등</text>
+<path d="M340.0,50.0 L400.0,50.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="334" y="50" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">칩의 출력</text>
+<line x1="344" y1="36" x2="380" y2="36" stroke="#e8590c" stroke-width="1.4"/>
+<path d="M380,36 L374.7,38.8 L374.7,33.2 Z" stroke="#e8590c" stroke-width="1" fill="#e8590c" stroke-linejoin="round"/>
+<text x="362" y="22" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="normal">소스 전류</text>
+<path d="M400.0,50.0 L400.0,67.5 L408.0,70.4 L392.0,76.2 L408.0,82.1 L392.0,87.9 L408.0,93.8 L392.0,99.6 L400.0,102.5 L400.0,120.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="414" y="85.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">330Ω</text>
+<line x1="400" y1="120" x2="400" y2="145.0" stroke="#212529" stroke-width="1.6"/>
+<path d="M389,145.0 L411,145.0 L400,163.0 Z" stroke="#212529" stroke-width="1.6" fill="white" stroke-linejoin="round"/>
+<line x1="389" y1="163.0" x2="411" y2="163.0" stroke="#212529" stroke-width="1.8"/>
+<line x1="400" y1="163.0" x2="400" y2="190" stroke="#212529" stroke-width="1.6"/>
+<line x1="414" y1="147.0" x2="426" y2="157.0" stroke="#212529" stroke-width="1.2"/>
+<path d="M426,157.0 L420.1,155.8 L423.7,151.4 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<line x1="414" y1="157.0" x2="426" y2="167.0" stroke="#212529" stroke-width="1.2"/>
+<path d="M426,167.0 L420.1,165.8 L423.7,161.4 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<text x="382" y="155.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">LED</text>
+<path d="M400.0,190.0 L400.0,230.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<line x1="400" y1="230" x2="400" y2="238" stroke="#212529" stroke-width="1.6"/>
+<line x1="388" y1="238" x2="412" y2="238" stroke="#212529" stroke-width="1.6"/>
+<line x1="392" y1="242" x2="408" y2="242" stroke="#212529" stroke-width="1.6"/>
+<line x1="396" y1="246" x2="404" y2="246" stroke="#212529" stroke-width="1.6"/>
+<text x="380" y="292" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">(출력이 High일 때 켜짐)</text>
+</svg>

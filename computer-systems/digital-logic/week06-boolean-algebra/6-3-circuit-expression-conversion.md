@@ -12,17 +12,7 @@
 
 ### 예: F = (C + D)AB + B̅C
 
-```text
-C ─┐
-   OR ── C+D ─┐
-D ─┘          AND ── (C+D)AB ─┐
-A ─┐          │               OR ── F = (C+D)AB + B̅C
-   AND ── AB ─┘               │
-B ─┘                          │
-B̅ ─┐                          │
-   AND ── B̅C ─────────────────┘
-C ─┘
-```
+![회로에서 논리식 구하기](images/6-3-circuit-to-expr.svg)
 
 1. C, D가 OR 게이트로 연결되어 있으므로 C + D이다.
 2. A, B가 AND 게이트로 연결되어 있으므로 AB이다.
@@ -39,11 +29,7 @@ C ─┘
 
 > **예제 5-4.** 다음 회로의 논리식을 구하라. B, C는 AND로 묶이고, 그 출력과 A̅가 OR로 묶인다. A, B, C̅는 OR로 묶인다. 두 OR 출력이 마지막 AND로 들어간다.
 >
-> ```text
-> B, C ──AND── BC
-> BC, A̅ ──OR── BC + A̅            ─┐
-> A, B, C̅ ──OR── A + B + C̅        ─┴─ AND ── F = (BC + A̅)(A + B + C̅)
-> ```
+> ![예제 5-4 회로](images/6-3-ex5-4.svg)
 
 ---
 
