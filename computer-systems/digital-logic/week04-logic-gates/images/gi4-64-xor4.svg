@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="11.1 2.0 321.8 156.0" width="322" height="156">
+<rect x="11.1" y="2.0" width="321.8" height="156.0" fill="white"/>
+<path d="M83,14.0 Q98.6,40 83,66.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M90,14.0 Q120.0,14.0 140,40 Q120.0,66.0 90,66.0 Q105.6,40 90,14.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<line x1="75.93333333333334" y1="31.333333333333332" x2="89.93333333333334" y2="31.333333333333332" stroke="#212529" stroke-width="1.6"/>
+<line x1="75.93333333333334" y1="48.666666666666664" x2="89.93333333333334" y2="48.666666666666664" stroke="#212529" stroke-width="1.6"/>
+<line x1="140" y1="40" x2="154" y2="40" stroke="#212529" stroke-width="1.6"/>
+<path d="M83,94.0 Q98.6,120 83,146.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M90,94.0 Q120.0,94.0 140,120 Q120.0,146.0 90,146.0 Q105.6,120 90,94.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<line x1="75.93333333333334" y1="111.33333333333333" x2="89.93333333333334" y2="111.33333333333333" stroke="#212529" stroke-width="1.6"/>
+<line x1="75.93333333333334" y1="128.66666666666666" x2="89.93333333333334" y2="128.66666666666666" stroke="#212529" stroke-width="1.6"/>
+<line x1="140" y1="120" x2="154" y2="120" stroke="#212529" stroke-width="1.6"/>
+<path d="M213,54.0 Q228.6,80 213,106.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M220,54.0 Q250.0,54.0 270,80 Q250.0,106.0 220,106.0 Q235.6,80 220,54.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<line x1="205.93333333333334" y1="71.33333333333333" x2="219.93333333333334" y2="71.33333333333333" stroke="#212529" stroke-width="1.6"/>
+<line x1="205.93333333333334" y1="88.66666666666666" x2="219.93333333333334" y2="88.66666666666666" stroke="#212529" stroke-width="1.6"/>
+<line x1="270" y1="80" x2="284" y2="80" stroke="#212529" stroke-width="1.6"/>
+<path d="M40.0,31.3 L75.9,31.3" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="33" y="31.333333333333332" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">A</text>
+<path d="M40.0,48.7 L75.9,48.7" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="33" y="48.666666666666664" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">B</text>
+<path d="M40.0,111.3 L75.9,111.3" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="33" y="111.33333333333333" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">C</text>
+<path d="M40.0,128.7 L75.9,128.7" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="33" y="128.66666666666666" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">D</text>
+<path d="M154.0,40.0 L180.0,40.0 L180.0,71.3 L205.9,71.3" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M154.0,120.0 L180.0,120.0 L180.0,88.7 L205.9,88.7" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M284.0,80.0 L304.0,80.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="311" y="80" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">Y</text>
+</svg>
