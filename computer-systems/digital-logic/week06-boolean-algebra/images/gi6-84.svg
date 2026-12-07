@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.9 -12.0 173.8 84.0" width="174" height="84">
+<rect x="-2.9" y="-12.0" width="173.8" height="84.0" fill="white"/>
+<path d="M56,0.0 Q86.0,0.0 106,30.0 Q86.0,60.0 56,60.0 Q74.0,30.0 56,0.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<line x1="42" y1="20.0" x2="64.0" y2="20.0" stroke="#212529" stroke-width="1.6"/>
+<line x1="42" y1="40.0" x2="64.0" y2="40.0" stroke="#212529" stroke-width="1.6"/>
+<line x1="106" y1="30.0" x2="120" y2="30.0" stroke="#212529" stroke-width="1.6"/>
+<path d="M26.0,20.0 L42.0,20.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M26.0,40.0 L42.0,40.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="59.4" cy="20.0" r="4.6" stroke="#212529" fill="white" stroke-width="1.6"/>
+<text x="19" y="20.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">A</text>
+<text x="19" y="40.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">B</text>
+<path d="M120.0,30.0 L142.0,30.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="149" y="30.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">Y</text>
+</svg>

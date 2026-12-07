@@ -198,85 +198,523 @@ A + B · C = (A + B) · (A + C)는 일반 수학식과 헷갈려 잘못된 식�
 
 ## 연습문제
 
-**01.** 진리표로 두 함수가 일치하는지 확인
+**01.** 진리표를 이용해 다음 각 함수가 일치하는지 확인하라.
 
-| ① F = (ABC)̅, G = A̅ + B̅ + C̅ | m(0\~6) | m(0\~6) | 일치 (드모르간의 정리) |
-| ② F = XY̅ + YZ̅ + X̅Z, G = X̅Y + Y̅Z + XZ̅ | m(1\~6) | m(1\~6) | 일치 (셋이 모두 같을 때만 0) |
-| ③ F = A̅C̅ + A̅C + BC, G = (A̅ + C)(A̅ + B + C̅) | m(0, 1, 2, 3, 7) | m(0, 1, 2, 3, 7) | 일치 (둘 다 A̅ + BC) |
-| ④ F = A̅C̅ + BC + AB̅, G = B̅C̅ + AC + A̅B | m(0, 2, 3, 4, 5, 7) | m(0, 2, 3, 4, 5, 7) | 일치 |
-| ⑤ F = AB + AC + A̅BD, G = BD + AB̅C + ABD̅ | m(5, 7, 10\~15) | m(5, 7, 10\~15) | 일치 |
+① F = ‾(ABC), G = A̅ + B̅ + C̅ \
+② F = XY̅ + YZ̅ + X̅Z, G = X̅Y + Y̅Z + XZ̅ \
+③ F = A̅C̅ + A̅C + BC, G = (A̅ + C)(A̅ + B + C̅) \
+④ F = A̅C̅ + BC + AB̅, G = B̅C̅ + AC + A̅B \
+⑤ F = AB + AC + A̅BD, G = BD + AB̅C + ABD̅
 
-**02.** 불 대수 법칙으로 확인
+<details><summary>풀이</summary>
 
-- ① X̅Y̅ + XY + X̅Y = X̅(Y̅ + Y) + XY = X̅ + XY = X̅ + Y
-- ② X̅Y + XY̅ + XY + X̅Y̅ = X̅(Y + Y̅) + X(Y̅ + Y) = X̅ + X = 1
-- ③ X̅ + XY + XZ̅ + XY̅Z̅: X̅ + XY = X̅ + Y, X̅ + XZ̅ = X̅ + Z̅이고 XY̅Z̅는 Z̅에 흡수되므로 X̅ + Y + Z̅
-- ④ XY̅ + Y̅Z̅ + X̅Z̅에서 Y̅Z̅는 XY̅와 X̅Z̅의 합의항이므로 합의의 정리로 지워져 XY̅ + X̅Z̅
+진리표에서 출력이 1인 행(최소항 번호)을 모아 비교하면 다섯 쌍이 모두 **일치**한다([3. 진리표를 이용한 증명](#3-진리표를-이용한-증명)).
 
-**03.** F = XY + X̅Y̅ + Y̅Z
+| 함수 | F가 1인 행 | G가 1인 행 | 결과 |
+|:-:|:-:|:-:|---|
+| ① | 0\~6 | 0\~6 | 일치 (드모르간의 정리 ⓱) |
+| ② | 1\~6 | 1\~6 | 일치 (X, Y, Z가 모두 같을 때만 0) |
+| ③ | 0, 1, 2, 3, 7 | 0, 1, 2, 3, 7 | 일치 (둘 다 A̅ + BC) |
+| ④ | 0, 2, 3, 4, 5, 7 | 0, 2, 3, 4, 5, 7 | 일치 |
+| ⑤ | 5, 7, 10\~15 | 5, 7, 10\~15 | 일치 |
 
-- ① AND와 NOT만: F = ‾( ‾(XY) · ‾(X̅Y̅) · ‾(Y̅Z) )
-- ② OR와 NOT만: XY = ‾(X̅ + Y̅), X̅Y̅ = ‾(X + Y), Y̅Z = ‾(Y + Z̅)이므로 F = ‾(X̅ + Y̅) + ‾(X + Y) + ‾(Y + Z̅)
+</details>
 
-**04.** A ⊕ B = AB̅ + A̅B로 증명
+**02.** 다음 식이 성립함을 불 대수 법칙을 이용해 확인하라.
+
+① X̅Y̅ + XY + X̅Y = X̅ + Y \
+② X̅Y + XY̅ + XY + X̅Y̅ = 1 \
+③ X̅ + XY + XZ̅ + XY̅Z̅ = X̅ + Y + Z̅ \
+④ XY̅ + Y̅Z̅ + X̅Z̅ = XY̅ + X̅Z̅
+
+<details><summary>풀이</summary>
+
+[2. 불 대수의 기본 법칙](#2-불-대수의-기본-법칙)의 번호를 써서 정리한다.
+
+- ① X̅Y̅ + X̅Y + XY = X̅(Y̅ + Y) + XY = X̅ + XY = X̅ + Y (⓮, ❼, 그리고 A̅ + AB = A̅ + B)
+- ② X̅(Y + Y̅) + X(Y̅ + Y) = X̅ + X = 1 (❼)
+- ③ X̅ + XY = X̅ + Y이고 X̅ + XZ̅ = X̅ + Z̅이다. XY̅Z̅는 Z̅에 흡수되므로(⓲) 결과는 X̅ + Y + Z̅
+- ④ Y̅Z̅는 XY̅와 X̅Z̅의 합의항이므로 합의의 정리 ⓴로 지워져 XY̅ + X̅Z̅
+
+</details>
+
+**03.** 드모르간의 정리를 이용해 다음 식을 지정된 형태로 변환하라.
+
+F = XY + X̅Y̅ + Y̅Z
+
+① AND와 NOT만을 사용해 나타내라. \
+② OR와 NOT만을 사용해 나타내라.
+
+<details><summary>풀이</summary>
+
+- ① 전체를 두 번 부정하고 안쪽에 드모르간의 정리 ⓰을 쓰면 OR가 AND로 바뀐다.
+  F = ‾( ‾(XY) · ‾(X̅Y̅) · ‾(Y̅Z) )
+- ② 각 곱항에 드모르간의 정리 ⓱을 쓰면 AND가 OR로 바뀐다. XY = ‾(X̅ + Y̅), X̅Y̅ = ‾(X + Y), Y̅Z = ‾(Y + Z̅)이므로
+  F = ‾(X̅ + Y̅) + ‾(X + Y) + ‾(Y + Z̅)
+
+</details>
+
+**04.** XOR 동작에 대한 아래의 기본 정의를 증명하라.
+
+① A ⊕ 0 = A \
+② A ⊕ 1 = A̅ \
+③ A ⊕ A = 0 \
+④ A ⊕ A̅ = 1 \
+⑤ A ⊕ B̅ = A̅ ⊕ B = ‾(A ⊕ B)
+
+<details><summary>풀이</summary>
+
+XOR의 정의 A ⊕ B = AB̅ + A̅B([4-4 XOR 게이트](../week04-logic-gates/4-4-exclusive-gates.md#1-xor-게이트))에 대입한다.
 
 - ① A ⊕ 0 = A · 1 + A̅ · 0 = A
 - ② A ⊕ 1 = A · 0 + A̅ · 1 = A̅
 - ③ A ⊕ A = AA̅ + A̅A = 0
 - ④ A ⊕ A̅ = AA + A̅A̅ = A + A̅ = 1
-- ⑤ A ⊕ B̅ = AB + A̅B̅, A̅ ⊕ B = A̅B̅ + AB이고, 둘 다 XNOR이므로 ‾(A ⊕ B)와 같다.
+- ⑤ A ⊕ B̅ = AB + A̅B̅이고 A̅ ⊕ B = A̅B̅ + AB이다. 둘 다 XNOR, 곧 ‾(A ⊕ B)와 같다([4-4 XNOR 게이트](../week04-logic-gates/4-4-exclusive-gates.md#2-xnor-게이트)).
 
-**05.** A ⊕ BC = (A ⊕ B)(A ⊕ C)는 **성립하지 않는다.** A = 1, B = 0, C = 1이면 왼쪽은 1 ⊕ 0 = 1, 오른쪽은 (1)(0) = 0이다.
+</details>
 
-**06.** 부정(F̅)
+**05.** XOR에 대한 다음의 분배 법칙이 성립하는지 검토하라.
 
-| ① WX + YZ | (W̅ + X̅)(Y̅ + Z̅) |
-| ② XY̅ + X̅Y | XY + X̅Y̅ |
-| ③ (AB̅ + C)D̅ + E | ((A̅ + B)C̅ + D)E̅ |
-| ④ AB(C̅D + CD̅) + A̅B̅(C̅ + D)(C + D̅) | (A̅ + B̅ + CD + C̅D̅)(A + B + CD̅ + C̅D) |
-| ⑤ (A + B̅ + C)(A̅ + C̅)(A + B) | A̅BC̅ + AC + A̅B̅ |
-| ⑥ ABD̅ + B̅C̅ + A̅CD + A̅BC̅D | (A̅ + B̅ + D)(B + C)(A + C̅ + D̅)(A + B̅ + C + D̅) |
-| ⑦ (A + B̅ + C)(A̅ + B + C)(A + B̅ + C̅) | A̅BC̅ + AB̅C̅ + A̅BC |
-| ⑧ (A + B)(B̅ + C) + D̅(A̅B + C) | (A̅B̅ + BC̅)(D + (A + B̅)C̅) |
+A ⊕ BC = (A ⊕ B)(A ⊕ C)
 
-- 쌍대를 구한 뒤(AND ↔ OR) 각 변수를 부정하면 된다([6-2 예제 5-3](#)).
+<details><summary>풀이</summary>
 
-**13.** F = (A ⊕ 1) ⊕ 0 = A̅ ⊕ 0 = **A̅**
+**성립하지 않는다.** 반례 하나면 충분하다. A = 1, B = 0, C = 1이면 왼쪽은 1 ⊕ 0 = 1, 오른쪽은 (1 ⊕ 0)(1 ⊕ 1) = 1 · 0 = 0이다.
+
+</details>
+
+**06.** 다음 논리식의 부정(F̅)을 구하라.
+
+① F = WX + YZ \
+② F = XY̅ + X̅Y \
+③ F = (AB̅ + C)D̅ + E \
+④ F = AB(C̅D + CD̅) + A̅B̅(C̅ + D)(C + D̅) \
+⑤ F = (A + B̅ + C)(A̅ + C̅)(A + B) \
+⑥ F = ABD̅ + B̅C̅ + A̅CD + A̅BC̅D \
+⑦ F = (A + B̅ + C)(A̅ + B + C)(A + B̅ + C̅) \
+⑧ F = (A + B)(B̅ + C) + D̅(A̅B + C)
+
+<details><summary>풀이</summary>
+
+쌍대를 구한 뒤(AND ↔ OR) 각 변수를 부정하면 된다([예제 5-3](#드모르간-정리의-적용-예)).
+
+| | F̅ |
+|:-:|---|
+| ① | (W̅ + X̅)(Y̅ + Z̅) |
+| ② | XY + X̅Y̅ |
+| ③ | ((A̅ + B)C̅ + D)E̅ |
+| ④ | (A̅ + B̅ + CD + C̅D̅)(A + B + CD̅ + C̅D) |
+| ⑤ | A̅BC̅ + AC + A̅B̅ |
+| ⑥ | (A̅ + B̅ + D)(B + C)(A + C̅ + D̅)(A + B̅ + C + D̅) |
+| ⑦ | A̅BC̅ + AB̅C̅ + A̅BC |
+| ⑧ | (A̅B̅ + BC̅)(D + (A + B̅)C̅) |
+
+</details>
+
+**13.** 다음 논리회로의 출력 F를 구하라.
+
+![A와 1을 XOR한 결과를 다시 0과 XOR하는 회로](images/ex6-13-xor.svg)
+
+<details><summary>풀이</summary>
+
+연습문제 04의 ②, ①을 차례로 쓰면 F = (A ⊕ 1) ⊕ 0 = A̅ ⊕ 0 = **A̅**이다.
+
+</details>
 
 ## 기출문제
 
-| 번호 | 문제 요지 | 정답 | 풀이 |
-|--:|---|:-:|---|
-| 01 | 성립하지 않는 것 | ③ | A + A̅ = 1이다. |
-| 02 | 옳지 않은 것 | ④ | A · A̅ = 0이다. |
-| 03 | 옳은 것 | ③ | A + A̅ = 1 |
-| 04 | 옳지 않은 것 | ④ | A + A̅ = 1이다. |
-| 05 | 틀린 것 | ③ | A · 1 = A이다. |
-| 06 | 옳지 않은 것 | ① | A + A̅B = A + B이다. |
-| 07 | 옳지 않은 것 | ④ | A + A̅B̅ = A + B̅이다. |
-| 08 | 옳지 않은 것 | ② | AB + AB̅ = A이다. |
-| 09 | 법칙에 어긋나는 것 | ① | A̅B + AB̅는 XOR이다. |
-| 10 | 옳지 않은 것 | ④ | 드모르간의 정리를 잘못 적용했다. |
-| 11 | 옳지 않은 것 | ④ | A + A = A이다. |
-| 12 | 틀린 것 | ① | x(x + y) = x이다. |
-| 13 | 옳지 않은 것 | ④ | A · (A + AB) = A이다. |
-| 14 | 옳지 않은 것 | ④ | A(A̅ + AB) = AB이다. |
-| 15 | 항상 1인 것 | ③ | x + 1 |
-| 16 | (A + B)(A + C) = A + BC | ② | 분배 법칙 |
-| 17 | A + AB = A | ④ | 흡수 법칙 |
-| 18 | 잘못 연결된 것 | ② | A · (B + C) = AB + AC는 분배 법칙이다. |
-| 19 | 옳지 않은 것 | ③ | A̅B̅ + AB는 배타적 논리합이 아니라 XNOR이다. |
-| 20 | A̅ + B̅와 등가인 회로 | ① | NAND |
-| 21 | 드모르간의 정리 | ③ | ‾(A + B) = A̅ · B̅ |
-| 22 | 드모르간의 정리를 나타낸 회로 | ① | NOR = 입력을 부정한 AND |
-| 23 | C̅(AB)̅ = ‾(C + AB) | ② | 드모르간의 법칙 |
-| 24 | ‾(A + B) = A̅ · B̅의 쌍대 | ④ | ‾(A · B) = A̅ + B̅ |
-| 25 | A + A̅ = 1의 쌍대 | ① | A · A̅ = 0 |
-| 26 | AB̅ + C̅ = 1의 조건 | ③ | C = 0이면 C̅ = 1 |
-| 112 | ab̅ + a̅ + b의 부정 | ③ | ab̅ + a̅ + b = 1이므로 0 |
-| 113 | x̅y̅z + x̅yz̅의 보수 | ④ | x + yz + y̅z̅ |
-| 114 | Y = A̅BC̅ + AB̅C + A̅BC의 부정 | ① | (A + B̅ + C)(A̅ + B + C̅)(A + B̅ + C̅) |
-| 115 | (A̅ + B̅ + C̅)(A̅ + B + C̅)의 보수 | ① | ABC + AB̅C = AC |
+**01.** 논리식 중 성립되지 않는 것은?
+
+① A · A = A \
+② A = A̿ \
+③ A + A̅ = A \
+④ A · A̅ = 0
+
+<details><summary>정답과 풀이</summary>
+
+**③** — 보간 법칙 ❼에 따라 A + A̅ = 1이다.
+
+</details>
+
+**02.** 다음 논리식에서 옳지 않은 것은?
+
+① A + A = A \
+② A · A = A \
+③ A + A̅ = 1 \
+④ A · A̅ = 1
+
+<details><summary>정답과 풀이</summary>
+
+**④** — 보간 법칙 ❽에 따라 A · A̅ = 0이다.
+
+</details>
+
+**03.** 다음 논리식 중 옳은 것은?
+
+① A + A̅ = A \
+② A + A̅ = 0 \
+③ A + A̅ = 1 \
+④ A + A̅ = A̅
+
+<details><summary>정답과 풀이</summary>
+
+**③** — 보간 법칙 ❼이다.
+
+</details>
+
+**04.** 불 대수식 중 옳지 않은 것은?
+
+① A · 1 = A \
+② A + 1 = 1 \
+③ A · A̅ = 0 \
+④ A + A̅ = 0
+
+<details><summary>정답과 풀이</summary>
+
+**④** — A + A̅ = 1이다.
+
+</details>
+
+**05.** 다음 논리식 중 틀린 것은?
+
+① A + 0 = A \
+② A · 0 = 0 \
+③ A · 1 = 1 \
+④ A + 1 = 1
+
+<details><summary>정답과 풀이</summary>
+
+**③** — 항등 법칙 ❷에 따라 A · 1 = A이다.
+
+</details>
+
+**06.** 불 대수(Boolean algebra)가 옳지 않은 것은?
+
+① A + A̅B = A \
+② A · A = A \
+③ A + AB̅ = A \
+④ A(A + B) = A
+
+<details><summary>정답과 풀이</summary>
+
+**①** — A + A̅B = (A + A̅)(A + B) = A + B이다.
+
+</details>
+
+**07.** 불 대수에 관한 정리 중 옳지 않은 것은?
+
+① A + A = A \
+② AA̅ = 0 \
+③ A + AB = A \
+④ A + ‾(AB) = A + B
+
+<details><summary>정답과 풀이</summary>
+
+**④** — 드모르간의 정리로 A + ‾(AB) = A + A̅ + B̅ = 1이다.
+
+</details>
+
+**08.** 다음 중 불 대수 정리로 옳지 않은 것은?
+
+① B + B̅ = 1 \
+② AB + AB̅ = B \
+③ (A + B)(A + B̅) = A \
+④ A(A̅ + B) = AB
+
+<details><summary>정답과 풀이</summary>
+
+**②** — AB + AB̅ = A(B + B̅) = A이다.
+
+</details>
+
+**09.** 불 대수의 법칙에 어긋나는 것은?
+
+① A̅B + AB̅ = A + B \
+② A + AB = A \
+③ A + A̅B = A + B \
+④ (A + B) · (A + C) = A + B · C
+
+<details><summary>정답과 풀이</summary>
+
+**①** — A̅B + AB̅는 XOR(A ⊕ B)로, A = B = 1일 때 A + B와 값이 다르다.
+
+</details>
+
+**10.** 불 대수의 정리 중 옳지 않은 것은?
+
+① A + B = B + A \
+② A + B · C = (A + B)(A + C) \
+③ A + A̅ = 1 \
+④ A · B = ‾(A + B̅)
+
+<details><summary>정답과 풀이</summary>
+
+**④** — ‾(A + B̅) = A̅B이다. 드모르간의 정리로는 A · B = ‾(A̅ + B̅)이다.
+
+</details>
+
+**11.** 다음 중 불 대수가 옳지 않은 것은?
+
+① A + A̅B = A + B \
+② A(A̅ + B) = AB \
+③ A + AB = A \
+④ A + A = 1
+
+<details><summary>정답과 풀이</summary>
+
+**④** — 누승 법칙 ❺에 따라 A + A = A이다.
+
+</details>
+
+**12.** 다음 불 대수의 정리 중 틀린 것은?
+
+① x(x + y) = y \
+② ‾(x + y) = x̅ · y̅ \
+③ x + yz = (x + y)(x + z) \
+④ x + xy = x
+
+<details><summary>정답과 풀이</summary>
+
+**①** — 흡수 법칙 ⓳에 따라 x(x + y) = x이다.
+
+</details>
+
+**13.** 불 대수의 정리 중에서 옳지 않은 것은?
+
+① C + C · B = C \
+② A · (A + B) = A \
+③ A + AB + AD = A \
+④ A · (A + AB) = A + B
+
+<details><summary>정답과 풀이</summary>
+
+**④** — A + AB = A이므로 A · (A + AB) = A · A = A이다.
+
+</details>
+
+**14.** 불 대수의 정리 중 옳지 않은 것은?
+
+① ‾(A · B) = A̅ + B̅ \
+② A · (A + B) = A \
+③ A + A̅B = A + B \
+④ A(A̅ + AB) = A + B
+
+<details><summary>정답과 풀이</summary>
+
+**④** — A(A̅ + AB) = AA̅ + AAB = AB이다.
+
+</details>
+
+**15.** 다음 불 함수 중 그 결과값이 항상 1인 것은?
+
+① x + x \
+② x · x \
+③ x + 1 \
+④ x · 0
+
+<details><summary>정답과 풀이</summary>
+
+**③** — ❸에 따라 x + 1 = 1이다. ①②는 x, ④는 0이다.
+
+</details>
+
+**16.** 다음 불 대수의 정리는?
+
+(A + B)(A + C) = A + BC
+
+① 결합 법칙 \
+② 분배 법칙 \
+③ 교환 법칙 \
+④ 흡수 법칙
+
+<details><summary>정답과 풀이</summary>
+
+**②** — 분배 법칙 ⓯이다.
+
+</details>
+
+**17.** 논리식 A + AB = A의 불 대수 정리는?
+
+① 결합 법칙 \
+② 교환 법칙 \
+③ 분배 법칙 \
+④ 흡수 법칙
+
+<details><summary>정답과 풀이</summary>
+
+**④** — 흡수 법칙 ⓲이다.
+
+</details>
+
+**18.** 다음 논리회로 법칙 중 서로 잘못 연결된 것은?
+
+① 교환 법칙 : A + B = B + A \
+② 결합 법칙 : A · (B + C) = A · B + A · C \
+③ 분배 법칙 : A + (B · C) = (A + B) · (A + C) \
+④ 드모르간의 법칙 : ‾(A · B) = A̅ + B̅
+
+<details><summary>정답과 풀이</summary>
+
+**②** — A · (B + C) = A · B + A · C는 분배 법칙 ⓮이다.
+
+</details>
+
+**19.** 2개의 변수 A와 B로 표시된 것 중 옳지 않은 것은?
+
+① 논리합의 부정 : ‾(A + B) \
+② 논리곱의 부정 : ‾(A · B) \
+③ 배타적 논리합 : A̅ · B̅ + A · B \
+④ 논리합 : A + B
+
+<details><summary>정답과 풀이</summary>
+
+**③** — A̅B̅ + AB는 XNOR(일치)이다. 배타적 논리합은 A̅B + AB̅이다.
+
+</details>
+
+**20.** 다음 중 논리식 A̅ + B̅와 등가인 회로는?
+
+![① NAND ② NOR ③ AND ④ OR 게이트](images/gi6-20-choices.svg)
+
+<details><summary>정답과 풀이</summary>
+
+**①** — 드모르간의 정리 ⓱에 따라 A̅ + B̅ = ‾(AB)로, NAND 게이트다([4-3 NAND 게이트](../week04-logic-gates/4-3-universal-gates.md#1-nand-게이트)).
+
+</details>
+
+**21.** 드모르간(De Morgan)의 정리를 옳게 나타낸 것은?
+
+① ‾(A + B) = A + B \
+② ‾(A + B) = A · B \
+③ ‾(A + B) = A̅ · B̅ \
+④ ‾(A + B) = A̅ + B̅
+
+<details><summary>정답과 풀이</summary>
+
+**③** — 드모르간의 정리 ⓰이다.
+
+</details>
+
+**22.** 다음의 논리회로도에서 드모르간의 정리를 나타내는 것은 어느 것인가?
+
+![왼쪽 게이트와 오른쪽 회로를 등호로 잇는 네 쌍](images/gi6-22-choices.svg)
+
+<details><summary>정답과 풀이</summary>
+
+**①** — ‾(AB) = A̅ + B̅이므로, NAND는 입력을 각각 NOT한 뒤 OR한 회로와 같다.
+
+</details>
+
+**23.** 다음 논리식은 무슨 법칙을 활용하여 전개한 것인가?
+
+F = C̅(‾(AB)) = C̅(A̅ + B̅) = ‾(C + AB) = ‾(AB + C)
+
+① 보수와 병렬의 법칙 \
+② 드모르간(De Morgan)의 법칙 \
+③ 교차와 병렬의 법칙 \
+④ 적(積)과 화(和)의 분배의 법칙
+
+<details><summary>정답과 풀이</summary>
+
+**②** — ‾(AB) = A̅ + B̅(⓱)와 C̅ · ‾(AB) = ‾(C + AB)(⓰) 모두 드모르간의 법칙이다.
+
+</details>
+
+**24.** 다음 식을 쌍대(duality)식으로 표시한 것은?
+
+‾(A + B) = A̅ · B̅
+
+① A + B = A · B \
+② A · B = ‾(A + B) \
+③ A̅ · B̅ = ‾(A + B) \
+④ ‾(A · B) = A̅ + B̅
+
+<details><summary>정답과 풀이</summary>
+
+**④** — '+'와 '·'를 서로 바꾸면 ⓰의 쌍대인 ⓱이 된다([쌍대성](#쌍대성)).
+
+</details>
+
+**25.** A + A̅ = 1의 쌍대인 것을 표시한 식은?
+
+① A · A̅ = 0 \
+② A · A̅ = 1 \
+③ A + A̅ = A \
+④ A + A̅ = 0
+
+<details><summary>정답과 풀이</summary>
+
+**①** — '+'와 '·', 0과 1을 서로 바꾸면 ❽ A · A̅ = 0이 된다.
+
+</details>
+
+**26.** 다음 논리식의 조건이 옳은 것은?
+
+AB̅ + C̅ = 1
+
+① A = 0, B = 1, C = 1 \
+② A = 1, B = 1, C = 1 \
+③ A = 0, B = 1, C = 0 \
+④ A = 0, B = 0, C = 1
+
+<details><summary>정답과 풀이</summary>
+
+**③** — C = 0이면 C̅ = 1이므로 A, B에 관계없이 1이다. 나머지는 AB̅ = 0이고 C̅ = 0이다.
+
+</details>
+
+**112.** 논리 함수 f(a, b, c) = ab̅ + a̅ + b의 부정을 구한 것은?
+
+① ab̅ \
+② a̅ + b \
+③ 0 \
+④ 1
+
+<details><summary>정답과 풀이</summary>
+
+**③** — a̅ + b = ‾(ab̅)이므로 f = ab̅ + ‾(ab̅) = 1이고, 그 부정은 0이다.
+
+</details>
+
+**113.** 논리 함수 F = x̅y̅z + x̅yz̅의 보수는?
+
+① F̅ = x + y̅z + yz̅ \
+② F̅ = x̅y + xy̅ + z \
+③ F̅ = xy + x̅y̅ + z̅ \
+④ F̅ = x + yz + y̅z̅
+
+<details><summary>정답과 풀이</summary>
+
+**④** — F = x̅(y̅z + yz̅) = x̅(y ⊕ z)이므로 F̅ = x + ‾(y ⊕ z) = x + yz + y̅z̅이다.
+
+</details>
+
+**114.** 논리식 Y = A̅BC̅ + AB̅C + A̅BC의 부정식(Y̅)은?
+
+① (A + B̅ + C)(A̅ + B + C̅)(A + B̅ + C̅) \
+② (A + B + C)(A̅ + B + C)(A + B̅ + C̅) \
+③ (A + B̅ + C)(A̅ + B̅ + C)(A + B̅ + C̅) \
+④ (A + B̅ + C)(A̅ + B̅ + C)(A̅ + B + C̅)
+
+<details><summary>정답과 풀이</summary>
+
+**①** — 곱항마다 드모르간의 정리를 쓰면 ‾(A̅BC̅) = A + B̅ + C, ‾(AB̅C) = A̅ + B + C̅, ‾(A̅BC) = A + B̅ + C̅이다.
+
+</details>
+
+**115.** 논리 함수 F = (A̅ + B̅ + C̅)(A̅ + B + C̅)의 보수를 구한 결과식으로 옳은 것은?
+
+① F̅ = AC \
+② F̅ = A + C \
+③ F̅ = AB + B̅C \
+④ F̅ = ABC + ABC̅
+
+<details><summary>정답과 풀이</summary>
+
+**①** — F̅ = ABC + AB̅C = AC(B + B̅) = AC이다.
+
+</details>
 
 ---
 

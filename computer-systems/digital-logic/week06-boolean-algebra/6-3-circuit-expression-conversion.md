@@ -105,85 +105,648 @@ flowchart LR
 
 ## 연습문제
 
-**07.** 경고 버저: 전조등(H)이 켜지고 문(D)이 열려 있거나, 키(K)가 꽂혀 있고 문(D)이 열려 있을 때
+**07.** 자동차 경고 버저(buzzer)의 논리를 설계하려고 한다. 경고 버저는 전조등(H)이 켜지고 운전석 문(D)이 열려 있거나, 또는 시동장치에 키(K)가 꽂혀 있고 운전석 문(D)이 열려 있을 때 동작한다. 자동차 경고 버저의 논리식을 작성하라. 작성한 논리식을 AND 게이트 2개, OR 게이트 1개를 사용해 논리회로를 그려라. 또 AND 게이트 1개, OR 게이트 1개를 사용해 논리회로를 그려라.
 
-- Z = HD + KD → AND 2개(HD, KD)와 OR 1개
-- Z = D(H + K) → OR 1개(H + K)와 AND 1개
+<details><summary>풀이</summary>
 
-**08.** B = 1이면 X = A, Y = 0이고, B = 0이면 X = 0, Y = A
+"H이고 D" 또는 "K이고 D"이므로 **Z = HD + KD**이다. 분배 법칙으로 D를 묶으면 <b>Z = D(H + K)</b>가 된다.
 
-- **X = AB, Y = AB̅** (AND 2개와 B에 NOT 1개)
+- ① Z = HD + KD: AND 2개(HD, KD)의 출력을 OR 1개로 모은 AND-OR 회로([AND-OR 회로](#and-or-회로))
+- ② Z = D(H + K): OR 1개(H + K)의 출력과 D를 AND 1개로 묶은 회로
 
-**09.** 출력식과 High 조건
+
+![① AND 2개와 OR 1개, ② OR 1개와 AND 1개로 그린 경고 버저 회로](images/ex6-07-ans.svg)
+
+</details>
+
+**08.** 입력 신호 A, 제어 신호 B, 출력 X와 Y가 다음과 같이 동작하는 논리회로를 설계하라.
+
+- B = 1이면 출력 X는 입력 A를 따르고, 출력 Y는 0이 된다.
+- B = 0이면 출력 X는 0이 되고, 출력 Y는 입력 A를 따른다.
+
+<details><summary>풀이</summary>
+
+X는 B = 1일 때만 A를 내보내므로 **X = AB**, Y는 B = 0일 때만 A를 내보내므로 **Y = AB̅**이다. AND 게이트 2개와 B를 반전하는 NOT 게이트 1개로 만든다.
+
+
+![X = AB, Y = AB̅ 회로](images/ex6-08-ans.svg)
+
+</details>
+
+**09.** 다음 각 회로에 대한 출력식을 구하고 각 출력이 High가 되는 입력의 조건을 구하라.
+
+![회로 ①\~⑥](images/ex6-09-circuits.svg)
+
+<details><summary>풀이</summary>
+
+입력 쪽 게이트부터 출력을 차례로 적어 나간다([1. 논리회로 → 논리식](#1-논리회로--논리식-53)).
 
 | 회로 | 출력식 | High 조건 |
+|:-:|---|---|
 | ① | F = A̅ + B | A = 0 또는 B = 1 |
 | ② | F = AB + B = B | B = 1 |
 | ③ | F = (A + B) + AB = A + B | A = 1 또는 B = 1 |
 | ④ | F = (A + B)(B̅ + C) | (A = 1 또는 B = 1)이고 (B = 0 또는 C = 1) |
-| ⑤ | F = A̅B + A̅ + AC = A̅ + C | A = 0 또는 C = 1 |
-| ⑥ | F = ‾(A̅B + A̅CD + A̅BD̅) = ‾(A̅(B + CD)) = A + B̅(C̅ + D̅) | A = 1, 또는 B = 0이고 C · D 중 하나가 0 |
+| ⑤ | F = A̅ + A̅B + AC = A̅ + C | A = 0 또는 C = 1 |
+| ⑥ | F = ‾(A̅B + A̅CD + A̅BD̅) = ‾(A̅(B + CD)) = A + B̅(C̅ + D̅) | A = 1, 또는 B = 0이고 C와 D 중 하나 이상이 0 |
 
-**10.** 논리회로 그리기 (각 항을 게이트로 그리고 합친다)
+</details>
 
-- ① F = BC̅ + AB + ACD: AND 3개(BC̅, AB, ACD) → 3입력 OR
-- ② F = (A + B)(C + D)(A̅ + B + D): OR 3개 → 3입력 AND
-- ③ F = (AB + A̅B̅)(CD̅ + C̅D): AND 4개, OR 2개(각각 XNOR, XOR 모양) → AND
-- ④ F = A̅B̅ + AC + B̅C: AND 3개 → OR
-- ⑤ F = AB + C(A + B): OR(A + B) → AND(C), AND(AB) → OR
-- ⑥ F = WX̅(V + Y̅Z) + (W̅Y + V̅)‾(X + YZ): 앞단부터 Y̅Z, V + Y̅Z, WX̅(…), W̅Y, W̅Y + V̅, YZ, X + YZ의 NOR를 차례로 만들어 마지막 OR로 묶는다.
+**10.** 다음 불 대수식을 논리회로로 그려라.
 
-**11.** NAND 5개 회로의 타이밍도
+① F = BC̅ + AB + ACD \
+② F = (A + B)(C + D)(A̅ + B + D) \
+③ F = (AB + A̅B̅)(CD̅ + C̅D) \
+④ F = A̅B̅ + AC + B̅C \
+⑤ F = AB + C(A + B) \
+⑥ F = WX̅(V + Y̅Z) + (W̅Y + V̅)‾(X + YZ)
 
-- NAND(A, B) = ‾(AB), NAND(A, A) = A̅, NAND(B, B) = B̅, NAND(A̅, B̅) = A + B이다.
-- F = ‾( ‾(AB) · (A + B) ) = ‾(A ⊕ B) = **A ⊙ B**이므로, A와 B가 **같은 구간에서 High**, 다른 구간에서 Low이다.
+<details><summary>풀이</summary>
 
-**12.** NOR 회로: NOR(A, A) = A̅, NOR(A̅, A) = ‾(A̅ + A) = 0, NOR(0, 0) = 1
+각 항을 게이트 하나로 만들고 마지막 게이트로 합친다([2. 논리식 → 논리회로](#2-논리식--논리회로-54)).
 
-- **F = 1**이다. NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))로, NAND 게이트 2개로 만든다.
+- ① AND 3개(BC̅, AB, ACD) → 3입력 OR (AND-OR 회로)
+- ② OR 3개(A + B, C + D, A̅ + B + D) → 3입력 AND ([OR-AND 회로](#or-and-회로))
+- ③ AND 4개와 OR 2개로 AB + A̅B̅, CD̅ + C̅D를 만들고 AND로 묶는다.
+- ④ AND 3개(A̅B̅, AC, B̅C) → 3입력 OR
+- ⑤ AND(AB)와, OR(A + B) 뒤의 AND(C)를 OR로 묶는다.
+- ⑥ 안쪽부터 Y̅Z, V + Y̅Z, WX̅(V + Y̅Z), W̅Y + V̅, YZ, ‾(X + YZ)를 차례로 만들고 마지막 OR로 묶는다([다단계 회로](#다단계-회로)).
+
+
+![①\~⑤의 논리회로](images/ex6-10-ans.svg)
+
+
+![⑥의 논리회로](images/ex6-10-ans6.svg)
+
+</details>
+
+**11.** 다음 논리회로 (a)에서 입력 A, B는 시간의 경과에 따라 (b)와 같이 입력된다. 출력 F의 타이밍도를 그려라.
+
+![(a) NAND 5개 회로와 (b) 입력 파형](images/ex6-11-circuit-wave.svg)
+
+<details><summary>풀이</summary>
+
+NAND(A, B) = ‾(AB), NAND(A, A) = A̅, NAND(B, B) = B̅이고 NAND(A̅, B̅) = A + B이다([4-3 NAND 게이트](../week04-logic-gates/4-3-universal-gates.md#1-nand-게이트)). 따라서
+
+F = ‾( ‾(AB) · (A + B) ) = ‾(A ⊕ B) = **A ⊙ B**
+
+이므로 A와 B가 **같은 구간에서 High**, 다른 구간에서 Low이다.
+
+
+![출력 F의 타이밍도](images/ex6-11-wave-ans.svg)
+
+</details>
+
+**12.** 다음과 같은 NOR 회로의 출력 F를 구하라. 그리고 이를 NAND 회로로 변환하라.
+
+![NOR 게이트 3개로 된 회로](images/ex6-12-nor.svg)
+
+<details><summary>풀이</summary>
+
+NOR(A, A) = A̅, NOR(A̅, A) = ‾(A̅ + A) = 0, NOR(0, 0) = 1이므로 **F = 1**이다([4-3 NOR 게이트](../week04-logic-gates/4-3-universal-gates.md#2-nor-게이트)).
+
+NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAND 게이트 2개로 만든다.
+
+
+![NAND 게이트 2개로 바꾼 회로](images/ex6-12-nand-ans.svg)
+
+</details>
 
 ## 기출문제
 
-| 번호 | 문제 요지 | 정답 | 풀이 |
-|--:|---|:-:|---|
-| 56 | OR → AND(D) | ③ | (A + B + C)D |
-| 57 | AND 2개 → OR | ④ | AB + CD |
-| 58 | AND와 NOT C → OR | ④ | AB + C̅ |
-| 59 | NOR와 AND → OR | ③ | ‾(A + B) + AB |
-| 60 | NAND 2개 → OR | ① | ‾(AB) + ‾(CD) |
-| 61 | NAND-NAND | ④ | AB + CD |
-| 62 | NOR(A, B) → AND(B) | ④ | ‾(A + B) · B (= 0) |
-| 63 | AND 3개 → OR 회로의 식 | ① | X = A̅B̅C + A̅BC̅ + AB̅ |
-| 64 | NOT 2개, AND 2개, OR | ④ | AB̅ + A̅B |
-| 65 | NAND 3개 → OR | ④ | ‾(AB · CD · EF) |
-| 66 | NAND 출력을 A, B와 각각 AND → OR | ② | (AB)̅(A + B) |
-| 67 | OR와 NAND → AND | ④ | (A + B)(A̅ + B̅) |
-| 68 | NOT 2개 → NAND → NOT | ③ | A̅B̅ = NOR |
-| 69 | 기능이 다른 것 | ① | 입력 부정 NAND는 OR, 나머지는 NOR |
-| 70 | AND → NAND(C) | ② | ‾(AB) + C̅ |
-| 71 | NAND(A, A) → NAND(·, A) | ③ | ‾(A̅ · A) = 1 |
-| 72 | 입력 부정 NAND 2개 → AND | ④ | (A + B)(C + D) |
-| 73 | 입력 부정 NAND → NOR → 입력 부정 AND | ③ | (A + B + C)D̅ |
-| 74 | NOR 뒤에 NOR(인버터) | ② | OR |
-| 75 | NAND 인버터 2개 → NAND | ① | A + B = OR |
-| 76 | NOR와 NAND → NAND | ② | (A + B) + AB = A + B, OR |
-| 77 | 2입력 OR를 NAND로 | ③ | NAND 인버터 2개 + NAND 1개 = 3개 |
-| 78 | NOT 2개 → NAND | ② | A + B |
-| 79 | NOR 인버터 2개 → NOR | ④ | ‾(A̅ + B̅) = AB, AND |
-| 80 | NAND 인버터 → 입력 부정 OR | ① | X + Y |
-| 81 | Y가 0이 되는 입력 | ① | 회로는 OR이므로 A = 0, B = 0 |
-| 82 | NOT 2개 → OR | ② | A̅ + B̅ = NAND |
-| 83 | NOT 2개 → OR → NOT | ② | ‾(A̅ + B̅) = AB |
-| 84 | 등가 게이트 | ③ | A̅ + B = ‾(AB̅) |
-| 85 | 등가가 성립하지 않는 것 | ② | 입력 부정 AND는 OR가 아니라 NOR이다. |
-| 86 | OR(A, B) → AND(B) | ② | B(A + B) = B |
-| 87 | NOR 2개 → NOR | ④ | A + B |
-| 88 | AB + ‾(A̅B̅) | ② | A + B |
-| 89 | NOR 2개 → NAND | ④ | (A + B) + (B + C̅) = A + B + C̅ |
-| 90 | 출력이 다른 것 | ② | ①③④는 XOR, ②는 다르다. |
-| 103 | X = AB + CD의 회로 | ① | NAND-NAND |
-| 104 | F = ‾(ac) + ab̅로 잘못 설계한 것 | ③ | |
-| 105 | ‾((A + B) · (A ⊕ B)) + ‾(A · B)의 게이트 | ④ | OR 2개, XOR 1개, NAND 2개 |
+**56.** 그림과 같은 논리회로의 출력 F를 나타낸 논리식은?
+
+![3입력 OR 뒤에 D와 AND](images/gi6-56.svg)
+
+① (ABC)D \
+② (ABC) + D \
+③ (A + B + C)D \
+④ A + B + C + D
+
+<details><summary>정답과 풀이</summary>
+
+**③** — OR 게이트가 A + B + C를 만들고, AND 게이트가 이것과 D를 곱한다.
+
+</details>
+
+**57.** 그림과 같은 논리 게이트의 출력은?
+
+![AND 2개 뒤에 OR](images/gi6-57.svg)
+
+① A + B + C + D \
+② (A + B) + CD \
+③ AB + (C + D) \
+④ AB + CD
+
+<details><summary>정답과 풀이</summary>
+
+**④** — AND 게이트 2개가 AB와 CD를 만들고 OR가 이를 더하는 AND-OR 회로다.
+
+</details>
+
+**58.** 그림과 같은 논리회로의 출력 X는?
+
+![AND(A, B)와 NOT C를 OR](images/gi6-58.svg)
+
+① (A + B)C̅ \
+② ABC \
+③ ‾(AB) + C \
+④ AB + C̅
+
+<details><summary>정답과 풀이</summary>
+
+**④** — AND 출력 AB와 NOT 출력 C̅를 OR로 더한다.
+
+</details>
+
+**59.** 그림과 같은 논리회로의 출력 X는?
+
+![NOR와 AND를 OR](images/gi6-59.svg)
+
+① X = (‾(A + B)) · (‾(A · B)) \
+② X = (A + B) · (‾(A · B)) \
+③ X = (‾(A + B)) + (A · B) \
+④ X = (A + B) + (A · B)
+
+<details><summary>정답과 풀이</summary>
+
+**③** — 위 NOR가 ‾(A + B), 아래 AND가 AB를 만들고, 마지막이 OR이므로 두 값을 더한다.
+
+</details>
+
+**60.** 그림의 회로를 논리식으로 표시한 것 중 옳은 것은?
+
+![NAND 2개 뒤에 OR](images/gi6-60.svg)
+
+① Y = ‾(AB) + ‾(CD) \
+② Y = (A + B)(C + D) \
+③ Y = AB + CD \
+④ Y = ‾(A + B) + ‾(C + D)
+
+<details><summary>정답과 풀이</summary>
+
+**①** — NAND 출력 ‾(AB), ‾(CD)를 OR로 더한다.
+
+</details>
+
+**61.** 다음 논리회로의 출력 F는?
+
+![NAND-NAND 회로](images/gi6-61.svg)
+
+① ‾(AB + CD) \
+② (‾(A + B))(C + D) \
+③ (A + B)(C + D) \
+④ AB + CD
+
+<details><summary>정답과 풀이</summary>
+
+**④** — F = ‾( ‾(AB) · ‾(CD) ) = AB + CD이다. NAND-NAND 회로는 AND-OR 회로와 같다([4-3 NAND 게이트](../week04-logic-gates/4-3-universal-gates.md#1-nand-게이트)).
+
+</details>
+
+**62.** 그림과 같은 회로에서 출력 Y는?
+
+![OR 뒤 NOT과 B를 AND](images/gi6-62.svg)
+
+① Y = A · B + B \
+② Y = ‾(A · B) + B \
+③ Y = ‾(A + B) + B \
+④ Y = (‾(A + B)) · B
+
+<details><summary>정답과 풀이</summary>
+
+**④** — OR 뒤의 NOT이 ‾(A + B)를 만들고 이를 B와 AND한다. 정리하면 A̅B̅ · B = 0이다.
+
+</details>
+
+**63.** 다음과 같은 논리회로를 논리식으로 표시하면?
+
+![NOT 3개, AND 3개, OR 1개](images/gi6-63.svg)
+
+① X = A̅B̅C + A̅BC̅ + AB̅ \
+② X = ABC + ABC̅ + A̅B \
+③ X = A̅BC̅ + A̅BC̅ + AB̅ \
+④ X = A̅B̅C + AB̅C + AB̅
+
+<details><summary>정답과 풀이</summary>
+
+**①** — 세 AND 게이트가 각각 A̅B̅C, A̅BC̅, AB̅를 만들고 OR가 이를 더한다.
+
+</details>
+
+**64.** 다음 회로의 출력 Y의 논리식은?
+
+![NOT 2개, AND 2개, OR 1개](images/gi6-64.svg)
+
+① Y = AB + A̅B̅ \
+② Y = A̅B̅ + AB̅ \
+③ Y = AB̅ + AB \
+④ Y = AB̅ + A̅B
+
+<details><summary>정답과 풀이</summary>
+
+**④** — 위 AND는 A̅B, 아래 AND는 AB̅를 만든다. 합은 XOR이다([4-4 XOR 게이트](../week04-logic-gates/4-4-exclusive-gates.md#1-xor-게이트)).
+
+</details>
+
+**65.** 다음 논리회로의 출력식으로 옳은 것은?
+
+![NAND 3개 뒤에 3입력 OR](images/gi6-65.svg)
+
+① Y = ‾(AB) · ‾(CD) · ‾(EF) \
+② Y = ‾(AB + CD + EF) \
+③ Y = AB + CD + EF \
+④ Y = ‾(AB · CD · EF)
+
+<details><summary>정답과 풀이</summary>
+
+**④** — Y = ‾(AB) + ‾(CD) + ‾(EF)이고, 드모르간의 정리로 묶으면 ‾(AB · CD · EF)이다.
+
+</details>
+
+**66.** 그림과 같이 결선된 논리회로의 논리식은?
+
+![NAND 출력을 A, B와 각각 AND한 뒤 OR](images/gi6-66.svg)
+
+① Z = (A + B)AB \
+② Z = (‾(AB))(A + B) \
+③ Z = (‾(AB))(A̅ + B̅) \
+④ Z = (A + B)(‾(A + B))
+
+<details><summary>정답과 풀이</summary>
+
+**②** — N = ‾(AB)라 하면 Z = AN + NB = N(A + B) = ‾(AB)(A + B)이다. 이는 XOR와 같다.
+
+</details>
+
+**67.** 다음과 같은 논리회로의 출력 Y는?
+
+![OR와 NAND를 AND](images/gi6-67.svg)
+
+① AB + A̅B \
+② (A + B̅)A̅B̅ \
+③ AB(A̅ + B̅) \
+④ (A + B)(A̅ + B̅)
+
+<details><summary>정답과 풀이</summary>
+
+**④** — Y = (A + B) · ‾(AB) = (A + B)(A̅ + B̅)이다.
+
+</details>
+
+**68.** 다음 논리회로를 간단히 하면?
+
+![NOT 2개 뒤 NAND, 다시 NOT](images/gi6-68.svg)
+
+![① AND ② NAND ③ NOR ④ OR 게이트](images/gi6-68-choices.svg)
+
+<details><summary>정답과 풀이</summary>
+
+**③** — NAND 뒤에 NOT을 붙이면 AND이므로 X = A̅ · B̅ = ‾(A + B), 곧 NOR 게이트다.
+
+</details>
+
+**69.** 다음 논리회로 중 기능이 다른 것은?
+
+![네 회로](images/gi6-69-choices.svg)
+
+<details><summary>정답과 풀이</summary>
+
+**①** — 입력을 부정한 NAND는 ‾(A̅B̅) = A + B로 OR이다. ②는 NOR, ③은 A̅ · B̅ = ‾(A + B), ④는 OR 뒤 NOT이므로 셋 다 NOR이다.
+
+</details>
+
+**70.** 다음과 같은 논리회로의 출력은?
+
+![AND 뒤에 C와 NAND](images/gi6-70.svg)
+
+① A + BC̅ \
+② ‾(AB) + C̅ \
+③ ABC \
+④ A + B + C
+
+<details><summary>정답과 풀이</summary>
+
+**②** — F = ‾(AB · C)이고, 드모르간의 정리로 ‾(AB) + C̅이다.
+
+</details>
+
+**71.** 다음 논리회로의 출력식은?
+
+![NAND(A, A) 뒤에 A와 NAND](images/gi6-71.svg)
+
+① Y = A \
+② Y = A̅ \
+③ Y = 1 \
+④ Y = 0
+
+<details><summary>정답과 풀이</summary>
+
+**③** — NAND(A, A) = A̅이므로 Y = ‾(A̅ · A) = ‾0 = 1이다.
+
+</details>
+
+**72.** 다음 논리회로의 논리식은?
+
+![입력 부정 NAND 2개 뒤에 AND](images/gi6-72.svg)
+
+① A + B + C + D \
+② ‾(AB · CD) \
+③ AB + CD \
+④ (A + B)(C + D)
+
+<details><summary>정답과 풀이</summary>
+
+**④** — 입력을 부정한 NAND는 ‾(A̅B̅) = A + B이므로 X = (A + B)(C + D)이다.
+
+</details>
+
+**73.** 다음 논리회로의 출력(X)이 옳은 것은?
+
+![입력 부정 NAND, NOR, 입력 부정 AND](images/gi6-73.svg)
+
+① (AB + C)D̅ \
+② A + B + C + D̅ \
+③ (A + B + C)D̅ \
+④ (AB + CD)
+
+<details><summary>정답과 풀이</summary>
+
+**③** — 첫 게이트가 A + B, NOR가 ‾(A + B + C)를 만든다. 마지막 AND는 입력을 부정하므로 X = (A + B + C) · D̅이다.
+
+</details>
+
+**74.** 그림은 무슨 게이트를 나타낸 것인가?
+
+![NOR 뒤에 입력을 묶은 NOR](images/gi6-74.svg)
+
+① AND 게이트 \
+② OR 게이트 \
+③ NOR 게이트 \
+④ NAND 게이트
+
+<details><summary>정답과 풀이</summary>
+
+**②** — 입력을 묶은 NOR는 NOT이므로 F = ‾‾(X + Y) = X + Y, OR 게이트다([4-3 NOR 게이트](../week04-logic-gates/4-3-universal-gates.md#2-nor-게이트)).
+
+</details>
+
+**75.** 그림과 같이 NAND 게이트가 연결되어 있다. 이 회로와 등가인 게이트는?
+
+![NAND 인버터 2개 뒤에 NAND](images/gi6-75.svg)
+
+① OR 게이트 \
+② AND 게이트 \
+③ NOR 게이트 \
+④ NAND 게이트
+
+<details><summary>정답과 풀이</summary>
+
+**①** — X = ‾(A̅ · B̅) = A + B이므로 OR 게이트다.
+
+</details>
+
+**76.** 다음 논리회로의 출력 Y와 같은 게이트는?
+
+![NOR와 NAND 뒤에 NAND](images/gi6-76.svg)
+
+① XNOR 게이트 \
+② OR 게이트 \
+③ XOR 게이트 \
+④ NOR 게이트
+
+<details><summary>정답과 풀이</summary>
+
+**②** — Y = ‾( ‾(A + B) · ‾(AB) ) = (A + B) + AB = A + B이므로 OR 게이트다.
+
+</details>
+
+**77.** 2입력을 갖는 OR 게이트를 NAND 게이트로 구현하려면 최소한 몇 개의 NAND 게이트가 필요한가?
+
+① 1개 \
+② 2개 \
+③ 3개 \
+④ 4개
+
+<details><summary>정답과 풀이</summary>
+
+**③** — A + B = ‾(A̅ · B̅)이므로 A̅, B̅를 만드는 NAND 인버터 2개와 마지막 NAND 1개, 모두 3개가 필요하다.
+
+</details>
+
+**78.** 다음 논리회로의 출력 F는?
+
+![NOT 2개 뒤에 NAND](images/gi6-78.svg)
+
+① A · B \
+② A + B \
+③ ‾(A · B) \
+④ ‾(A + B)
+
+<details><summary>정답과 풀이</summary>
+
+**②** — F = ‾(A̅ · B̅) = A + B이다.
+
+</details>
+
+**79.** 그림은 어떤 논리 연산을 표시하는가?
+
+![NOR 인버터 2개 뒤에 NOR](images/gi6-79.svg)
+
+① NOR \
+② OR \
+③ NAND \
+④ AND
+
+<details><summary>정답과 풀이</summary>
+
+**④** — X = ‾(A̅ + B̅) = AB이므로 AND 연산이다.
+
+</details>
+
+**80.** 그림의 논리 다이어그램이 나타내는 논리식은?
+
+![NAND 인버터 2개 뒤에 입력 부정 OR](images/gi6-80.svg)
+
+① Z = X + Y \
+② Z = X · Y \
+③ Z = X̅ + Y̅ \
+④ Z = ‾(X + Y)
+
+<details><summary>정답과 풀이</summary>
+
+**①** — NAND 인버터가 X̅, Y̅를 만들고, OR 입력의 버블이 다시 부정하므로 Z = X + Y이다.
+
+</details>
+
+**81.** 다음 논리회로의 출력 Y가 0이 될 입력의 조합은?
+
+![NAND 인버터 2개 뒤에 NAND](images/gi6-81.svg)
+
+① A = 0, B = 0 \
+② A = 0, B = 1 \
+③ A = 1, B = 0 \
+④ A = 1, B = 1
+
+<details><summary>정답과 풀이</summary>
+
+**①** — Y = ‾(A̅ · B̅) = A + B이므로 A와 B가 모두 0일 때만 0이다.
+
+</details>
+
+**82.** 그림의 논리회로는 어떤 게이트 함수와 같은가?
+
+![NOT 2개 뒤에 OR](images/gi6-82.svg)
+
+① NOR \
+② NAND \
+③ XOR \
+④ AND
+
+<details><summary>정답과 풀이</summary>
+
+**②** — Y = A̅ + B̅ = ‾(AB)이므로 NAND다.
+
+</details>
+
+**83.** 다음 논리회로를 간소화하면?
+
+![NOT 2개 뒤 OR, 다시 NOT](images/gi6-83.svg)
+
+![① OR ② AND ③ NOR ④ NAND 게이트](images/gi6-83-choices.svg)
+
+<details><summary>정답과 풀이</summary>
+
+**②** — X = ‾(A̅ + B̅) = AB이므로 AND 게이트다.
+
+</details>
+
+**84.** 그림과 등가인 게이트는?
+
+![A 입력에 버블이 붙은 OR](images/gi6-84.svg)
+
+![① AND ② 입력 부정 NAND ③ B 입력 부정 NAND ④ A 입력 부정 NAND](images/gi6-84-choices.svg)
+
+<details><summary>정답과 풀이</summary>
+
+**③** — Y = A̅ + B = ‾(A · B̅)이므로 B 입력만 부정한 NAND와 같다.
+
+</details>
+
+**85.** 그림에서 회로의 등가가 성립되지 않는 것은?
+
+![왼쪽 회로와 오른쪽 회로를 등호로 잇는 네 쌍](images/gi6-85-choices.svg)
+
+<details><summary>정답과 풀이</summary>
+
+**②** — 입력을 부정한 AND는 x̅ · y̅ = ‾(x + y)로 NOR이지 OR가 아니다. ①은 ‾(x̅ + y̅) = xy, ③은 ‾(x̅ + y) = xy̅, ④는 ‾(xy + x̅y̅) = x ⊕ y로 모두 성립한다.
+
+</details>
+
+**86.** 다음 논리회로의 출력 F는?
+
+![OR 뒤에 B와 AND](images/gi6-86.svg)
+
+① A \
+② B \
+③ A + B \
+④ A · B
+
+<details><summary>정답과 풀이</summary>
+
+**②** — F = (A + B)B = B이다(흡수 법칙, [6-2 불 대수의 기본 법칙](6-2-boolean-laws.md#2-불-대수의-기본-법칙)).
+
+</details>
+
+**87.** 논리회로를 바르게 표시한 논리식은?
+
+![NOR 2개 뒤에 NOR](images/gi6-87.svg)
+
+① F = A · B \
+② F = A̅ + B̅ \
+③ F = A̅ · B̅ \
+④ F = A + B
+
+<details><summary>정답과 풀이</summary>
+
+**④** — F = ‾( ‾(A + B) + ‾(A + B) ) = ‾‾(A + B) = A + B이다.
+
+</details>
+
+**88.** 그림과 같은 회로의 논리식은?
+
+![AND(A, B)와 AND(A̅, B̅)의 NOT을 OR](images/gi6-88.svg)
+
+① AB \
+② A + B \
+③ A̅ + B̅ \
+④ A̅ · B̅
+
+<details><summary>정답과 풀이</summary>
+
+**②** — F = AB + ‾(A̅B̅) = AB + A + B = A + B이다.
+
+</details>
+
+**89.** 다음 회로에서 출력 X에 대한 불 대수식은?
+
+![NOR 2개 뒤에 NAND](images/gi6-89.svg)
+
+① X = A + B + C \
+② X = B + AC \
+③ X = A + BC \
+④ X = A + B + C̅
+
+<details><summary>정답과 풀이</summary>
+
+**④** — X = ‾( ‾(A + B) · ‾(B + C̅) ) = (A + B) + (B + C̅) = A + B + C̅이다.
+
+</details>
+
+**90.** 다음 논리회로 중 출력 Y가 논리적으로 같지 않은 것은?
+
+![네 회로](images/gi6-90-choices.svg)
+
+<details><summary>정답과 풀이</summary>
+
+**②** — ①은 (A + B)‾(AB), ③은 ‾(AB + A̅B̅), ④는 (A + B)(A̅ + B̅)로 모두 XOR이다. ②는 AB + A̅B̅로 XNOR이다.
+
+</details>
+
+**103.** X = AB + CD를 논리회로로 표현하면?
+
+![네 회로](images/gi6-103-choices.svg)
+
+<details><summary>정답과 풀이</summary>
+
+**①** — AND-OR 회로는 NAND-NAND 회로와 같다. ‾( ‾(AB) · ‾(CD) ) = AB + CD이다.
+
+</details>
+
+**104.** F = ‾(ac) + ab̅의 회로로 잘못 설계된 것은?
+
+![네 회로](images/gi6-104-choices.svg)
+
+<details><summary>정답과 풀이</summary>
+
+**③** — ①은 그대로 ‾(ac) + ab̅, ②는 ‾(ac) = a̅ + c̅를 쓴 것, ④는 ‾( ac · ‾(ab̅) ) = ‾(ac) + ab̅로 맞다. ③은 ‾( ‾(ac) + ‾(a̅ + b) ) = ac · (a̅ + b)로 원래 식과 다르다.
+
+</details>
+
+**105.** 다음의 논리식을 회로로 구성하기 위해 필요한 논리 게이트의 종류와 개수를 바르게 나타낸 것은?
+
+Y = ‾((A + B) · (A ⊕ B)) + ‾(A · B)
+
+① NOR 2개, XOR 1개, AND 2개 \
+② OR 2개, AND 1개, XOR 1개, NAND 1개 \
+③ OR 3개, AND 2개, NOT 2개 \
+④ OR 2개, XOR 1개, NAND 2개
+
+<details><summary>정답과 풀이</summary>
+
+**④** — A + B에 OR 1개, A ⊕ B에 XOR 1개, ‾((A + B) · (A ⊕ B))에 NAND 1개, ‾(A · B)에 NAND 1개, 마지막 합에 OR 1개가 든다.
+
+</details>
 
 ---
 
