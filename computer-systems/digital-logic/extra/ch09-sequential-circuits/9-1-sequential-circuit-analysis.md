@@ -126,10 +126,8 @@ stateDiagram-v2
 
 **상태 방정식**(state equation)은 플립플롭 상태 전이의 조건을 지정하는 대수식이며, 상태표에서 구한다. 다음 상태가 1인 행을 모으면
 
-```text
-A(t+1) = A̅B̅x + A̅Bx + AB̅x̅ + ABx̅ + ABx
+A(t+1) = A̅B̅x + A̅Bx + AB̅x̅ + ABx̅ + ABx \
 B(t+1) = A̅B̅x̅ + A̅B̅x + AB̅x + ABx̅
-```
 
 이고, 카르노 맵(행 A, 열 Bx)으로 간소화하면 다음과 같다.
 
@@ -139,10 +137,8 @@ $$
 
 이것을 JK 플립플롭의 특성 방정식 Q(t+1) = JQ̅ + K̅Q 꼴로 바꾸면 2단계에서 구한 입력식과 같아진다.
 
-```text
-A(t+1) = A̅x + AB + Ax̅ = xA̅ + (B + x̅)A = xA̅ + ‾(B̅x)·A        → JA = x, KA = B̅x
-B(t+1) = A̅B̅ + B̅x + ABx̅ = (A̅ + x)B̅ + Ax̅B = (A̅ + x)B̅ + ‾(A̅ + x)·B  → JB = KB = A̅ + x
-```
+A(t+1) = A̅x + AB + Ax̅ = xA̅ + (B + x̅)A = xA̅ + ‾(B̅x)·A → JA = x, KA = B̅x \
+B(t+1) = A̅B̅ + B̅x + ABx̅ = (A̅ + x)B̅ + Ax̅B = (A̅ + x)B̅ + ‾(A̅ + x)·B → JB = KB = A̅ + x
 
 ### 6단계: 동작 설명
 

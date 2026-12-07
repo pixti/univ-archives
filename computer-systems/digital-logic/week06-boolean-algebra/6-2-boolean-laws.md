@@ -117,21 +117,19 @@ A + B · C = (A + B) · (A + C)는 일반 수학식과 헷갈려 잘못된 식�
 
 아래에서 `‾( … )`는 괄호 전체에 걸린 부정을 뜻한다. 바깥 부정부터 하나씩 벗긴다.
 
-```text
 ① ‾(‾(A + B) + C) = ‾‾(A + B) · C̅ = (A + B)C̅ = AC̅ + BC̅
 
 ② ‾(‾(A̅ + B) + ‾(C·D)) = ‾‾(A̅ + B) · ‾‾(C·D) = (A̅ + B)CD = A̅CD + BCD
 
-③ ‾((A + B)·C̅·D + E + F̅) = ‾((A + B)·C̅·D) · E̅ · F
-                          = (‾(A + B) + C + D̅) · E̅ · F
-                          = (A̅B̅ + C + D̅) · E̅ · F = A̅B̅E̅F + CE̅F + D̅E̅F
+③ ‾((A + B)·C̅·D + E + F̅) = ‾((A + B)·C̅·D) · E̅ · F \
+= (‾(A + B) + C + D̅) · E̅ · F \
+= (A̅B̅ + C + D̅) · E̅ · F = A̅B̅E̅F + CE̅F + D̅E̅F
 
-④ ‾( ‾(AB) · (CD + E̅F̅) · (‾(AB) + ‾(CD)) )
-     = AB + ‾(CD + E̅F̅) + ‾(‾(AB) + ‾(CD))
-     = AB + ‾(CD)·‾(E̅F̅) + AB·CD
-     = AB + (C̅ + D̅)(E + F) + ABCD
-     = AB + C̅E + C̅F + D̅E + D̅F + ABCD
-```
+④ ‾( ‾(AB) · (CD + E̅F̅) · (‾(AB) + ‾(CD)) ) \
+= AB + ‾(CD + E̅F̅) + ‾(‾(AB) + ‾(CD)) \
+= AB + ‾(CD)·‾(E̅F̅) + AB·CD \
+= AB + (C̅ + D̅)(E + F) + ABCD \
+= AB + C̅E + C̅F + D̅E + D̅F + ABCD
 
 - ④의 ABCD는 흡수 법칙 ⓲(AB + AB·CD = AB)으로 더 지울 수 있다.
 
@@ -149,16 +147,14 @@ A + B · C = (A + B) · (A + C)는 일반 수학식과 헷갈려 잘못된 식�
 >
 > **불 대수 법칙으로 증명**
 >
-> ```text
-> AB + BC + A̅C = AB + (A + A̅)BC + A̅C = AB + ABC + A̅BC + A̅C
->              = AB(1 + C) + A̅C(1 + B)
->              = AB + A̅C
+> AB + BC + A̅C = AB + (A + A̅)BC + A̅C = AB + ABC + A̅BC + A̅C \
+> = AB(1 + C) + A̅C(1 + B) \
+> = AB + A̅C
 >
-> (A + B)(B + C)(A̅ + C) = (A + B)(AA̅ + B + C)(A̅ + C)
->                       = (A + B + 0)(A + B + C)(A̅ + B + C)(A̅ + 0 + C)
->                       = (A + B + 0·C)(A̅ + 0·B + C)
->                       = (A + B)(A̅ + C)
-> ```
+> (A + B)(B + C)(A̅ + C) = (A + B)(AA̅ + B + C)(A̅ + C) \
+> = (A + B + 0)(A + B + C)(A̅ + B + C)(A̅ + 0 + C) \
+> = (A + B + 0·C)(A̅ + 0·B + C) \
+> = (A + B)(A̅ + C)
 >
 > **진리표로 증명 (⓴)**
 >

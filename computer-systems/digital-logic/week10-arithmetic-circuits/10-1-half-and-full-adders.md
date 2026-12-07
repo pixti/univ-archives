@@ -77,16 +77,14 @@ $$
 
 진리표를 이용해 논리식을 정리한다. 회로를 간단하게 만들기 위해 S와 Cₒ가 **A ⊕ B를 공통으로** 쓰도록 바꾼다.
 
-```text
-S  = A̅B̅Cᵢ + A̅BC̅ᵢ + AB̅C̅ᵢ + ABCᵢ
-   = A̅(B̅Cᵢ + BC̅ᵢ) + A(B̅C̅ᵢ + BCᵢ)
-   = A̅(B ⊕ Cᵢ) + A · ‾(B ⊕ Cᵢ)
-   = A ⊕ (B ⊕ Cᵢ) = (A ⊕ B) ⊕ Cᵢ
+S = A̅B̅Cᵢ + A̅BC̅ᵢ + AB̅C̅ᵢ + ABCᵢ \
+= A̅(B̅Cᵢ + BC̅ᵢ) + A(B̅C̅ᵢ + BCᵢ) \
+= A̅(B ⊕ Cᵢ) + A · ‾(B ⊕ Cᵢ) \
+= A ⊕ (B ⊕ Cᵢ) = (A ⊕ B) ⊕ Cᵢ
 
-Cₒ = A̅BCᵢ + AB̅Cᵢ + ABC̅ᵢ + ABCᵢ
-   = Cᵢ(A̅B + AB̅) + AB(C̅ᵢ + Cᵢ)
-   = Cᵢ(A ⊕ B) + AB
-```
+Cₒ = A̅BCᵢ + AB̅Cᵢ + ABC̅ᵢ + ABCᵢ \
+= Cᵢ(A̅B + AB̅) + AB(C̅ᵢ + Cᵢ) \
+= Cᵢ(A ⊕ B) + AB
 
 - ★ 전가산기는 **반가산기 2개와 OR 게이트 1개**로 만든다.
   1. 첫 반가산기: A, B → 합 A ⊕ B, 캐리 AB

@@ -49,11 +49,9 @@ NOT 게이트를 간단하게 표현하는 동그라미 모양의 기호를 **�
 
 ![NAND 구현을 위한 카르노 맵](images/9-3-kmap-sop.svg)
 
-```text
-F = AB̅C̅ + A̅C̅D̅ + BD
-  = ‾‾(AB̅C̅ + A̅C̅D̅ + BD)
-  = ‾( ‾(AB̅C̅) · ‾(A̅C̅D̅) · ‾(BD) )
-```
+F = AB̅C̅ + A̅C̅D̅ + BD \
+= ‾‾(AB̅C̅ + A̅C̅D̅ + BD) \
+= ‾( ‾(AB̅C̅) · ‾(A̅C̅D̅) · ‾(BD) )
 
 - 이 식을 그대로 그리면 **1단의 AND를 NAND로, 2단의 OR를 NAND로** 바꾼 회로가 된다. AND-OR 2레벨 회로는 **NAND-NAND 2레벨 회로**와 같다.
 
@@ -66,11 +64,9 @@ F = AB̅C̅ + A̅C̅D̅ + BD
 
 > **예제 6-10.** F = C̅D̅ + ABC̅ + A̅C + B̅C를 NAND 게이트만 사용해 설계하라.
 >
-> ```text
-> F = C̅D̅ + ABC̅ + A̅C + B̅C
->   = ‾‾(C̅D̅ + ABC̅ + A̅C + B̅C)
->   = ‾( ‾(C̅D̅) · ‾(ABC̅) · ‾(A̅C) · ‾(B̅C) )
-> ```
+> F = C̅D̅ + ABC̅ + A̅C + B̅C \
+> = ‾‾(C̅D̅ + ABC̅ + A̅C + B̅C) \
+> = ‾( ‾(C̅D̅) · ‾(ABC̅) · ‾(A̅C) · ‾(B̅C) )
 >
 > - (a) 원래 논리식은 AND 4개(C̅D̅, ABC̅, A̅C, B̅C)와 4입력 OR이다.
 > - (b) AND 출력에 버블을 붙이고 OR 입력에도 버블을 붙이면, AND 4개는 NAND 4개가 되고 부정 입력 OR는 4입력 NAND가 된다.
@@ -89,20 +85,16 @@ F = AB̅C̅ + A̅C̅D̅ + BD
 
 또는 0을 묶어 F̅를 SOP로 나타낸 뒤 부정해 F를 만들 수 있다.
 
-```text
 F̅ = B̅C + CD̅ + A̅B̅D + ABD̅
 
-F = ‾F̅ = ‾(B̅C + CD̅ + A̅B̅D + ABD̅)
-  = ‾(B̅C) · ‾(CD̅) · ‾(A̅B̅D) · ‾(ABD̅)
-  = (B + C̅)(C̅ + D)(A + B + D̅)(A̅ + B̅ + D)        ← 같은 POS
-```
+F = ‾F̅ = ‾(B̅C + CD̅ + A̅B̅D + ABD̅) \
+= ‾(B̅C) · ‾(CD̅) · ‾(A̅B̅D) · ‾(ABD̅) \
+= (B + C̅)(C̅ + D)(A + B + D̅)(A̅ + B̅ + D) ← 같은 POS
 
 이 식으로 OR-AND 회로를 그린 뒤, NAND 때와 같은 방법으로 **OR 게이트 뒤에 이중부정**을 한다.
 
-```text
-F = ‾‾F = ‾‾( (B + C̅)(C̅ + D)(A + B + D̅)(A̅ + B̅ + D) )
-  = ‾( ‾(B + C̅) + ‾(C̅ + D) + ‾(A + B + D̅) + ‾(A̅ + B̅ + D) )
-```
+F = ‾‾F = ‾‾( (B + C̅)(C̅ + D)(A + B + D̅)(A̅ + B̅ + D) ) \
+= ‾( ‾(B + C̅) + ‾(C̅ + D) + ‾(A + B + D̅) + ‾(A̅ + B̅ + D) )
 
 1. OR 게이트 출력 쪽 버블 하나가 붙어 OR → **NOR**가 된다.
 2. AND 게이트 앞쪽에 모두 NOT이 붙은 "부정 입력 AND"가 되는데, 이는 **NOR**와 같다: A̅B̅C̅ = ‾(A + B + C)

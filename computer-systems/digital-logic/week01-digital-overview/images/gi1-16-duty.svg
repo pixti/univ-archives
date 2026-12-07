@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8.0 38.0 284.0 156.5" width="284" height="156">
+<rect x="8.0" y="38.0" width="284.0" height="156.5" fill="white"/>
+<path d="M20.0,130.0 L60.0,130.0 L60.0,50.0 L110.0,50.0 L110.0,130.0 L170.0,130.0 L170.0,50.0 L220.0,50.0 L220.0,130.0 L250.0,130.0" stroke="#212529" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<line x1="250" y1="130" x2="272" y2="130" stroke="#212529" stroke-width="1.4"/>
+<path d="M272,130 L264.9,133.8 L264.9,126.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<line x1="60" y1="80" x2="110" y2="80" stroke="#3b5bdb" stroke-width="1.4"/>
+<path d="M110,80 L103.8,83.3 L103.8,76.7 Z" stroke="#3b5bdb" stroke-width="1" fill="#3b5bdb" stroke-linejoin="round"/>
+<path d="M60,80 L66.2,76.7 L66.2,83.3 Z" stroke="#3b5bdb" stroke-width="1" fill="#3b5bdb" stroke-linejoin="round"/>
+<text x="85" y="66" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#3b5bdb" font-weight="normal" font-style="italic">τ</text>
+<line x1="60" y1="156" x2="170" y2="156" stroke="#3b5bdb" stroke-width="1.4"/>
+<path d="M170,156 L163.8,159.3 L163.8,152.7 Z" stroke="#3b5bdb" stroke-width="1" fill="#3b5bdb" stroke-linejoin="round"/>
+<path d="M60,156 L66.2,152.7 L66.2,159.3 Z" stroke="#3b5bdb" stroke-width="1" fill="#3b5bdb" stroke-linejoin="round"/>
+<text x="115" y="172" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#3b5bdb" font-weight="normal" font-style="italic">T</text>
+</svg>

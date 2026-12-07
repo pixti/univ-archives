@@ -13,23 +13,19 @@
 
 F(A, B, C) = ABC + A̅B + A̅B̅에서 변수가 빠진 A̅B와 A̅B̅를 세 변수가 모두 나타나도록 바꾼다. 불 대수 간소화 과정을 거꾸로 적용하면 빠진 부분을 찾을 수 있다([6-4 예제 5-6](../week06-boolean-algebra/6-4-sop-and-pos.md)).
 
-```text
-F = ABC + A̅B + A̅B̅
-  = ABC + A̅B(C̅ + C) + A̅B̅(C̅ + C)
-  = ABC + A̅BC̅ + A̅BC + A̅B̅C̅ + A̅B̅C
-  = Σm(0, 1, 2, 3, 7)
-```
+F = ABC + A̅B + A̅B̅ \
+= ABC + A̅B(C̅ + C) + A̅B̅(C̅ + C) \
+= ABC + A̅BC̅ + A̅BC + A̅B̅C̅ + A̅B̅C \
+= Σm(0, 1, 2, 3, 7)
 
 ![3변수 논리식의 카르노 맵](images/9-1-kmap-3var.svg)
 
 ## 2. 최소항으로 펼친 뒤 작성하기 (4변수)
 
-```text
-F(A, B, C, D) = AB + ABC + A̅CD + A̅C̅D + A̅BCD̅
-  = AB(C̅ + C)(D̅ + D) + ABC(D̅ + D) + A̅(B̅ + B)CD + A̅(B̅ + B)C̅D + A̅BCD̅
-  = ABC̅D̅ + ABC̅D + ABCD̅ + ABCD + A̅B̅CD + A̅BCD + A̅B̅C̅D + A̅BC̅D + A̅BCD̅
-  = Σm(1, 3, 5, 6, 7, 12, 13, 14, 15)
-```
+F(A, B, C, D) = AB + ABC + A̅CD + A̅C̅D + A̅BCD̅ \
+= AB(C̅ + C)(D̅ + D) + ABC(D̅ + D) + A̅(B̅ + B)CD + A̅(B̅ + B)C̅D + A̅BCD̅ \
+= ABC̅D̅ + ABC̅D + ABCD̅ + ABCD + A̅B̅CD + A̅BCD + A̅B̅C̅D + A̅BC̅D + A̅BCD̅ \
+= Σm(1, 3, 5, 6, 7, 12, 13, 14, 15)
 
 ![4변수 논리식의 카르노 맵](images/9-1-kmap-4var.svg)
 

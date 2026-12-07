@@ -14,36 +14,32 @@
 
 이 맵의 논리식은 다음과 같이 XOR 식으로 바꿀 수 있다. ‾(…)는 괄호 전체의 부정이다.
 
-```text
-[3변수]
-F = A̅B̅C + A̅BC̅ + AB̅C̅ + ABC
-  = A̅(B̅C + BC̅) + A(B̅C̅ + BC)
-  = A̅(B ⊕ C) + A · ‾(B ⊕ C)
-  = A ⊕ (B ⊕ C) = A ⊕ B ⊕ C
+**3변수** \
+F = A̅B̅C + A̅BC̅ + AB̅C̅ + ABC \
+= A̅(B̅C + BC̅) + A(B̅C̅ + BC) \
+= A̅(B ⊕ C) + A · ‾(B ⊕ C) \
+= A ⊕ (B ⊕ C) = A ⊕ B ⊕ C
 
-[4변수]
-F = A̅B̅(C̅D + CD̅) + A̅B(C̅D̅ + CD) + AB̅(C̅D̅ + CD) + AB(C̅D + CD̅)
-  = A̅B̅(C ⊕ D) + A̅B · ‾(C ⊕ D) + AB̅ · ‾(C ⊕ D) + AB(C ⊕ D)
-  = (A̅B̅ + AB)(C ⊕ D) + (A̅B + AB̅) · ‾(C ⊕ D)
-  = ‾(A ⊕ B)(C ⊕ D) + (A ⊕ B) · ‾(C ⊕ D)
-  = A ⊕ B ⊕ C ⊕ D
-```
+**4변수** \
+F = A̅B̅(C̅D + CD̅) + A̅B(C̅D̅ + CD) + AB̅(C̅D̅ + CD) + AB(C̅D + CD̅) \
+= A̅B̅(C ⊕ D) + A̅B · ‾(C ⊕ D) + AB̅ · ‾(C ⊕ D) + AB(C ⊕ D) \
+= (A̅B̅ + AB)(C ⊕ D) + (A̅B + AB̅) · ‾(C ⊕ D) \
+= ‾(A ⊕ B)(C ⊕ D) + (A ⊕ B) · ‾(C ⊕ D) \
+= A ⊕ B ⊕ C ⊕ D
 
 ## 2. XNOR의 카르노 맵
 
 XNOR는 XOR와 반대로 1의 개수가 짝수일 때 1이므로, 카르노 맵에서도 **XOR와 반대 칸**에 1이 배치된다.
 
-```text
-[3변수]
-F = A̅B̅C̅ + A̅BC + AB̅C + ABC̅
-  = A̅(B̅C̅ + BC) + A(B̅C + BC̅)
-  = A̅ · ‾(B ⊕ C) + A(B ⊕ C)
-  = ‾(A ⊕ B ⊕ C) = A ⊙ B ⊙ C
+**3변수** \
+F = A̅B̅C̅ + A̅BC + AB̅C + ABC̅ \
+= A̅(B̅C̅ + BC) + A(B̅C + BC̅) \
+= A̅ · ‾(B ⊕ C) + A(B ⊕ C) \
+= ‾(A ⊕ B ⊕ C) = A ⊙ B ⊙ C
 
-[4변수]
-F = A̅B̅(C̅D̅ + CD) + A̅B(C̅D + CD̅) + AB̅(C̅D + CD̅) + AB(C̅D̅ + CD)
-  = ‾(A ⊕ B ⊕ C ⊕ D) = A ⊙ B ⊙ C ⊙ D
-```
+**4변수** \
+F = A̅B̅(C̅D̅ + CD) + A̅B(C̅D + CD̅) + AB̅(C̅D + CD̅) + AB(C̅D̅ + CD) \
+= ‾(A ⊕ B ⊕ C ⊕ D) = A ⊙ B ⊙ C ⊙ D
 
 - ⚠ **주의:** 짝수 개 변수의 XNOR 연쇄는 성질이 다르다. 3변수에서는 A ⊙ B ⊙ C = A ⊕ B ⊕ C이고, ‾(A ⊕ B ⊕ C)와 다르다([4-4 예제 4-11](../week04-logic-gates/4-4-exclusive-gates.md#2-xnor-게이트)). 교재는 ‾(A ⊕ B ⊕ C)를 A ⊙ B ⊙ C로 표기했는데, 여기서 ⊙는 "XOR 전체의 부정"이라는 뜻으로 읽어야 한다.
 
@@ -102,14 +98,12 @@ F = (A + B) · ‾(AB) = A · ‾(AB) + B · ‾(AB)
 
 > **예제 6-13.** NOR 게이트 4개로 이루어진 다음 회로는 어떤 게이트와 같은가? 첫 NOR에 A, B를 넣고, 그 출력을 A, B와 각각 NOR한 뒤, 두 출력을 다시 NOR한다.
 >
-> ```text
-> F = ‾( ‾(A + ‾(A + B)) + ‾(B + ‾(A + B)) )
->   = ‾‾(A + ‾(A + B)) · ‾‾(B + ‾(A + B))
->   = (A + ‾(A + B)) · (B + ‾(A + B))
->   = (A + A̅B̅) · (B + A̅B̅)
->   = (A + B̅)(A̅ + B)          ← A + A̅B̅ = A + B̅
->   = AB + A̅B̅ = A ⊙ B
-> ```
+> F = ‾( ‾(A + ‾(A + B)) + ‾(B + ‾(A + B)) ) \
+> = ‾‾(A + ‾(A + B)) · ‾‾(B + ‾(A + B)) \
+> = (A + ‾(A + B)) · (B + ‾(A + B)) \
+> = (A + A̅B̅) · (B + A̅B̅) \
+> = (A + B̅)(A̅ + B) ← A + A̅B̅ = A + B̅ \
+> = AB + A̅B̅ = A ⊙ B
 >
 > **XNOR 게이트**와 같다. NAND 4개의 같은 구조는 XOR, NOR 4개는 XNOR가 된다.
 

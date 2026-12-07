@@ -97,21 +97,19 @@ stateDiagram-v2
 
 다음 상태가 1인 항을 최소항으로 하는 곱의 합(sum of product)으로 상태 방정식을 구한다.
 
-```text
-A(t+1) = A̅Bx̅ + AB̅x̅ + AB̅x + ABx
-       = (Bx̅)A̅ + (B̅x̅ + B̅x + Bx)A
-       = (Bx̅)A̅ + ‾‾(B̅x̅ + B̅x + Bx)·A
+A(t+1) = A̅Bx̅ + AB̅x̅ + AB̅x + ABx \
+= (Bx̅)A̅ + (B̅x̅ + B̅x + Bx)A \
+= (Bx̅)A̅ + ‾‾(B̅x̅ + B̅x + Bx)·A
 
-  → JA = Bx̅
-    KA = ‾(B̅x̅ + B̅x + Bx) = ‾(B̅(x̅ + x) + (B̅ + B)x) = ‾(B̅ + x) = Bx̅
+→ JA = Bx̅ \
+KA = ‾(B̅x̅ + B̅x + Bx) = ‾(B̅(x̅ + x) + (B̅ + B)x) = ‾(B̅ + x) = Bx̅
 
-B(t+1) = A̅B̅x̅ + AB̅x̅ + A̅Bx + ABx
-       = (A̅x̅ + Ax̅)B̅ + (A̅x + Ax)B
-       = (A̅x̅ + Ax̅)B̅ + ‾‾(A̅x + Ax)·B
+B(t+1) = A̅B̅x̅ + AB̅x̅ + A̅Bx + ABx \
+= (A̅x̅ + Ax̅)B̅ + (A̅x + Ax)B \
+= (A̅x̅ + Ax̅)B̅ + ‾‾(A̅x + Ax)·B
 
-  → JB = A̅x̅ + Ax̅ = (A̅ + A)x̅ = x̅
-    KB = ‾(A̅x + Ax) = ‾((A̅ + A)x) = x̅
-```
+→ JB = A̅x̅ + Ax̅ = (A̅ + A)x̅ = x̅ \
+KB = ‾(A̅x + Ax) = ‾((A̅ + A)x) = x̅
 
 출력 y는 상태표에서 논리 1이 되는 곱의 합형을 구한다.
 
@@ -137,13 +135,11 @@ D의 특성 방정식은 Q(t+1) = D([13-3](../../week13-latches-sr-d-flipflops/1
 | 1 1 | 0 | 0 1 |
 | 1 1 | 1 | 1 1 |
 
-```text
-A(t+1) = A̅B̅x̅ + AB̅x̅ + AB̅x + ABx
-       = (A̅ + A)B̅x̅ + (B̅ + B)Ax = B̅x̅ + Ax          → DA = B̅x̅ + Ax
+A(t+1) = A̅B̅x̅ + AB̅x̅ + AB̅x + ABx \
+= (A̅ + A)B̅x̅ + (B̅ + B)Ax = B̅x̅ + Ax → DA = B̅x̅ + Ax
 
-B(t+1) = A̅Bx̅ + ABx̅ + AB̅x + ABx
-       = (A̅ + A)Bx̅ + (B̅ + B)Ax = Bx̅ + Ax          → DB = Bx̅ + Ax
-```
+B(t+1) = A̅Bx̅ + ABx̅ + AB̅x + ABx \
+= (A̅ + A)Bx̅ + (B̅ + B)Ax = Bx̅ + Ax → DB = Bx̅ + Ax
 
 - 회로는 NOT 1개(x̅), AND 4개, OR 2개로 두 D 입력을 만든다.
 
