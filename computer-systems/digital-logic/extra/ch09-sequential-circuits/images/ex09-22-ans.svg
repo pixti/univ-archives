@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100.0 13.6 560.0 130.6" width="560" height="131">
+<rect x="-100.0" y="13.6" width="560.0" height="130.6" fill="white"/>
+<circle cx="0" cy="60" r="24" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="0" y="60" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">S₀</text>
+<circle cx="180" cy="60" r="24" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="180" y="60" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">S₁</text>
+<circle cx="360" cy="60" r="24" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="360" y="60" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">S₂</text>
+<path d="M-21.6,70.4 C-42.4,99.5 -42.4,20.5 -21.6,49.6" stroke="#1c7ed6" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<path d="M-21.610730456464246,49.560827181330474 L-29.7,45.6 L-22.8,40.6 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<text x="-75" y="60.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#343a40" font-weight="normal">0/0</text>
+<path d="M381.6,49.6 C402.4,20.5 402.4,99.5 381.6,70.4" stroke="#1c7ed6" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<path d="M381.61073045646424,70.43917281866953 L389.7,74.4 L382.8,79.4 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<text x="435" y="60.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#343a40" font-weight="normal">1/1</text>
+<path d="M23.4,54.8 Q90.0,40.0 156.6,54.8" stroke="#1c7ed6" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<path d="M156.57151055558512,54.793669012352254 L147.9,57.2 L149.7,48.9 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<text x="90.0" y="35.396834506176134" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#343a40" font-weight="normal">1/0</text>
+<path d="M204.0,60.0 Q270.0,60.0 336.0,60.0" stroke="#1c7ed6" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<path d="M336.0,60.0 L328.1,64.2 L328.1,55.8 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<text x="270.0" y="46.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#343a40" font-weight="normal">1/0</text>
+<path d="M156.6,65.2 Q90.0,80.0 23.4,65.2" stroke="#1c7ed6" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<path d="M23.428489444414865,65.20633098764775 L32.1,62.8 L30.3,71.1 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<text x="90.0" y="84.60316549382387" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#343a40" font-weight="normal">0/0</text>
+<path d="M338.5,70.7 Q180.0,150.0 21.5,70.7" stroke="#1c7ed6" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<path d="M21.46625258399798,70.73312629199899 L30.5,70.5 L26.7,78.1 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<text x="180.0" y="122.36656314599949" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#343a40" font-weight="normal">0/0</text>
+</svg>
