@@ -12,3 +12,15 @@
 | | [운영체제 (GA1009)](computer-systems/operating-systems/README.md) | 2026-2 | 프로세스 · 스레드, CPU 스케줄링, 교착 상태, 동기화, 메모리, 디스크 · RAID |
 | [Programming & Algorithms](programming-and-algorithms/README.md) | [자바프로그래밍 (GA1001)](programming-and-algorithms/java-programming/README.md) | 2026-2 | 기초 문법, 배열 · 문자열, 클래스 · 상속 · 인터페이스, 예외, 지네릭 · 컬렉션 |
 | [Software Engineering](software-engineering/README.md) | [오픈소스소프트웨어 (GA1012)](software-engineering/open-source-software/README.md) | 2026-2 | OSS 라이선스, 리눅스 명령, 쉘 · vi, 쉘 프로그래밍, gcc · make · gdb, Git |
+
+## 연계 프로젝트 아카이브 (2025-2)
+
+**Webkit640 7기** *(2025년 대학·기업 협력형 SW아카데미 사업, 풀스택 개발자 양성과정)* 연계 교과목으로 수행한 실전 프로젝트와 산출물은 별도 포트폴리오 저장소([pixti/webkit640-sw-academy-7th](https://github.com/pixti/webkit640-sw-academy-7th))에서 관리한다.
+
+| 과목 | 학수번호 | 학점 | 학기 | 연계 저장소 |
+|---|:-:|:-:|:-:|---|
+| 웹프론트엔드 | MR0002 | 3 | 2025-2 | [webkit640-sw-academy-7th](https://github.com/pixti/webkit640-sw-academy-7th) |
+| 웹백엔드 | MR0003 | 3 | 2025-2 | |
+| 웹프레임워크 | MR0004 | 3 | 2025-2 | |
+| 웹개발프로젝트 | MR0005 | 2 | 2025-2 | |
+| 산학연계웹개발프로젝트 | MR0006 | 2 | 2025-2 | |
