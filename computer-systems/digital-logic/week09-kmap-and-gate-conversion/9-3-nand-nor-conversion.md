@@ -125,87 +125,400 @@ F = ‾‾F = ‾‾( (B + C̅)(C̅ + D)(A + B + D̅)(A̅ + B̅ + D) ) \
 
 ## 연습문제
 
-**09.** POS로 간소화 (0을 묶는다)
+**09.** 다음 불 함수를 POS 형태로 간소화하라.
 
-| ① Σm(2, 3, 6, 7) | Y |
-| ② Σm(3, 5, 6, 7) | (X + Y)(X + Z)(Y + Z) |
-| ③ Σm(0, 2, 3, 4, 6) | (Y + Z̅)(X̅ + Z̅) |
-| ④ Σm(1, 3, 5, 7) | Z |
-| ⑤ ΠM(1, 3, 5, 7, 13, 15) | (A + D̅)(B̅ + D̅) |
-| ⑥ Σm(0, 2, 5, 6, 7, 8, 10) | (W̅ + X̅)(X + Z̅)(X̅ + Y + Z) |
-| ⑦ Σm(0, 2, 4, 5, 6, 7, 8, 10, 13, 15) | (B + D̅)(A̅ + B̅ + D) |
-| ⑧ Σm(0, 2, 3, 5, 7, 8, 10, 11, 14, 15) | (A + B̅ + D)(A̅ + B̅ + C)(B + C + D̅) |
-| ⑨ Σm(1, 3, 5, 10, 11, 12, 13, 14, 15) | (A + D)(A + B̅ + C̅)(A̅ + B + C) |
+① F(X, Y, Z) = Σm(2, 3, 6, 7) \
+② F(X, Y, Z) = Σm(3, 5, 6, 7) \
+③ F(X, Y, Z) = Σm(0, 2, 3, 4, 6) \
+④ F(X, Y, Z) = Σm(1, 3, 5, 7) \
+⑤ F(A, B, C, D) = ΠM(1, 3, 5, 7, 13, 15) \
+⑥ F(W, X, Y, Z) = Σm(0, 2, 5, 6, 7, 8, 10) \
+⑦ F(A, B, C, D) = Σm(0, 2, 4, 5, 6, 7, 8, 10, 13, 15) \
+⑧ F(A, B, C, D) = Σm(0, 2, 3, 5, 7, 8, 10, 11, 14, 15) \
+⑨ F(A, B, C, D) = Σm(1, 3, 5, 10, 11, 12, 13, 14, 15)
 
-**10.** SOP와 POS
+<details><summary>풀이</summary>
 
-| ① (AB + C)(B + C̅D) | AB + BC | B(A + C) |
-| ② X̅ + X(X + Y̅)(Y + Z̅) | X̅ + Y + Z̅ | (X̅ + Y + Z̅) |
-| ③ AC̅ + B̅D + A̅CD + ABCD | AC̅ + B̅D + CD | (A + B̅ + C)(A + D)(C̅ + D) |
-| ④ (A̅ + B̅ + D̅)(A + B̅ + C̅)(A̅ + B + D̅)(B + C̅ + D̅) | A̅C̅ + AD̅ + B̅D̅ | (A + B̅ + C̅)(A̅ + D̅)(C̅ + D̅) |
-| ⑤ (A̅ + B̅ + D)(A̅ + D̅)(A + B + D̅)(A + B̅ + C + D) | B̅D̅ + A̅BD + A̅BC (또는 A̅CD̅) | (A̅ + B̅)(B + D̅)(B̅ + C + D) |
+카르노 맵에서 0인 칸을 묶고, 묶음마다 값이 0인 변수는 그대로, 1인 변수는 NOT을 붙여 +로 잇는다([3. NOR 게이트만 이용한 회로](#3-nor-게이트만-이용한-회로)). 최대항을 만드는 규칙과 같다([6-4 최대항](../week06-boolean-algebra/6-4-sop-and-pos.md#최대항-maxterm)).
 
-**11.** SOP로 표현
+| 문제 | POS 간소화 결과 | 문제 | POS 간소화 결과 |
+|:-:|---|:-:|---|
+| ① | Y | ⑥ | (W̅ + X̅)(X + Z̅)(X̅ + Y + Z) |
+| ② | (X + Y)(X + Z)(Y + Z) | ⑦ | (B + D̅)(A̅ + B̅ + D) |
+| ③ | (X̅ + Z̅)(Y + Z̅) | ⑧ | (A̅ + B̅ + C)(A + B̅ + D)(B + C + D̅) |
+| ④ | Z | ⑨ | (A + D)(A̅ + B + C)(A + B̅ + C̅) |
+| ⑤ | (A + D̅)(B̅ + D̅) | | |
 
-| ① (A + B + C + D̅)(B + C̅ + D)(A + C) | AC̅ + BC + CD |
-| ② (A̅ + B + C̅)(B + C̅ + D)(B̅ + D̅) | B̅C̅ + BD̅ + A̅B̅D |
-| ③ (A̅ + B)(C + D)(A̅ + C)(B + C̅ + D) | A̅D + BC |
-| ④ (A + B + C)(B̅ + C + D)(A + B̅ + D)(B + C̅ + D̅) | BD + AB̅C̅ + B̅CD̅ + ABC (또는 ACD̅) |
+①과 ④는 0이 한 줄(4칸)로 모여 있어 변수 하나만 남는다. ⑤는 처음부터 0인 칸(M1, M3, M5, M7, M13, M15)이 주어진 경우이다.
 
-**12.** SOP → POS
+![연습문제 9 카르노 맵 풀이 (0을 묶음)](images/ex9-09-ans.svg)
 
-| ① AC + A̅D̅ | (A + D̅)(A̅ + C) |
-| ② A̅BC̅ + ABC + BD | B(A + C̅ + D)(A̅ + C + D) |
-| ③ BC̅D + A̅B̅D + B̅CD̅ | (C + D)(B̅ + C̅)(A̅ + B + D̅) |
+</details>
 
-**13.** SOP · POS의 개수 (괄호 안은 교재가 제시한 답의 개수이며, 직접 구한 개수와 모두 일치한다)
+**10.** 다음 불 함수를 SOP와 POS로 나타내라.
 
-| ① Σm(2, 3, 5, 7, 10, 13, 14, 15) (1, 1) | BD + A̅B̅C + ACD̅ | (B + C)(C + D)(A + B̅ + D)(A̅ + B + D̅) |
-| ② Σm(3, 4, 9, 13, 14, 15) + Σd(2, 5, 10, 12) (1, 2) | AB + BC̅ + A̅B̅C + AC̅D | (B + D)(A + B̅ + C̅)(A̅ + B + C̅)(A + B + C), 또는 (A + B + C) 대신 (A + C + D̅) |
-| ③ Σm(4, 6, 11, 12, 13) + Σd(3, 5, 7, 9, 10, 15) (2, 8) | A̅B + BC̅ + AD, A̅B + BC̅ + CD | 8가지, 예: (B + D)(A + D̅)(A̅ + B̅ + C̅) |
-| ④ Σm(1, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15) (1, 2) | AD̅ + BC + C̅D | (A + C + D)(B + C̅ + D̅)(A + B + C̅), 또는 (A + B + C̅) 대신 (A + B + D) |
-| ⑤ Σm(0, 2, 4, 6, 7, 9, 11, 12, 13, 14, 15) (2, 1) | A̅D̅ + AD + BC + BD̅, A̅D̅ + AD + AB + BC | (A + B + D̅)(A + C + D̅)(A̅ + B + D) |
-| ⑥ Σm(1, 4, 5, 6, 7, 9, 11, 13, 15) (1, 1) | A̅B + AD + C̅D | (B + D)(A̅ + D)(A + B + C̅) |
-| ⑦ Σm(2, 4, 5, 6, 7, 10, 11, 15) (1, 1) | A̅B + ACD + B̅CD̅ | (B + C)(A̅ + C)(A + B + D̅)(A̅ + B̅ + D) |
-| ⑧ Σm(0, 4, 6, 9, 10, 11, 14) + Σd(1, 3, 5, 7) (1, 1) | A̅B + A̅C̅ + B̅D + ACD̅ | (B̅ + D̅)(A + B + C̅)(A̅ + C + D) |
-| ⑨ Σm(4, 6, 9, 10, 11, 13) + Σd(2, 12, 15) (2, 2) | AD + A̅BD̅ + AB̅C, AD + A̅BD̅ + B̅CD̅ | (A + D̅)(B + C + D)(A̅ + B̅ + D), (A + D̅)(B + C + D)(A̅ + B̅ + C̅) |
-| ⑩ Σm(0, 1, 2, 5, 7, 9) + Σd(6, 8, 11, 13, 14, 15) (4, 2) | B̅C̅ + BD + A̅CD̅ 외 3가지 | (B̅ + D)(A̅ + C̅)(B + C̅ + D̅), (B̅ + D)(A̅ + D)(B + C̅ + D̅) |
-| ⑪ Σm(0, 1, 4, 6, 10, 14) + Σd(5, 7, 8, 9, 11, 12, 15) (13, 3) | 13가지, 예: AC + B̅C̅ + BD̅ | (A + B + C̅)(B̅ + D̅), (A + B + C̅)(A̅ + D̅), (A + B + C̅)(A̅ + C) |
-| ⑫ Σm(1, 3, 7, 11, 13, 14) + Σd(0, 2, 5, 8, 10, 12, 15) (6, 1) | 6가지, 예: A̅B̅ + AC + BD | (A + D)(A̅ + B + C) |
+① F = (AB + C)(B + C̅D) \
+② F = X̅ + X(X + Y̅)(Y + Z̅) \
+③ F = AC̅ + B̅D + A̅CD + ABCD \
+④ F = (A̅ + B̅ + D̅)(A + B̅ + C̅)(A̅ + B + D̅)(B + C̅ + D̅) \
+⑤ F = (A̅ + B̅ + D)(A̅ + D̅)(A + B + D̅)(A + B̅ + C + D)
 
-**17.** [9-1 연습문제 14](9-1-kmap-from-expressions.md#연습문제)의 결과를 NAND와 NOR로
+<details><summary>풀이</summary>
 
-- NAND: SOP를 이중부정하여 NAND-NAND로 그린다. 예: F = A̅B + BD̅ = ‾( ‾(A̅B) · ‾(BD̅) )
-- NOR: POS로 바꾼 뒤 NOR-NOR로 그린다. 예: F = A̅B + BD̅ = B(A̅ + D̅) = ‾( B̅ + ‾(A̅ + D̅) )
+식을 맵에 옮긴 뒤 1을 묶어 SOP, 0을 묶어 POS를 얻는다. 곱의 형태로 주어진 ④, ⑤는 각 합의 항이 0이 되는 칸을 0으로 표시하면 된다.
 
-**18.** 간소화 후 NAND만으로 (보수 입력 사용 가능)
+| 문제 | 최소항 | SOP | POS |
+|:-:|---|---|---|
+| ① | Σm(6, 7, 12, 13, 14, 15) | AB + BC | B(A + C) |
+| ② | Σm(0, 1, 2, 3, 4, 6, 7) | X̅ + Y + Z̅ | X̅ + Y + Z̅ |
+| ③ | Σm(1, 3, 7, 8, 9, 11, 12, 13, 15) | AC̅ + B̅D + CD | (A + D)(C̅ + D)(A + B̅ + C) |
+| ④ | Σm(0, 1, 2, 4, 5, 8, 10, 12, 14) | AD̅ + A̅C̅ + B̅D̅ | (A̅ + D̅)(C̅ + D̅)(A + B̅ + C̅) |
+| ⑤ | Σm(0, 2, 5, 6, 7, 8, 10) | B̅D̅ + A̅BC + A̅BD 또는 B̅D̅ + A̅BD + A̅CD̅ | (A̅ + B̅)(B + D̅)(B̅ + C + D) |
 
-- ① F = AB̅ + C̅D̅ + A̅CD̅ = **AB̅ + C̅D̅ + A̅D̅** = ‾( ‾(AB̅) · ‾(C̅D̅) · ‾(A̅D̅) )
-- ② F = A̅B + A(B̅ + CD) = **A̅B + AB̅ + ACD** = ‾( ‾(A̅B) · ‾(AB̅) · ‾(ACD) )
+- ① 전개하면 AB + ABC̅D + BC + CC̅D = AB + BC이다. 공통인 B를 묶으면 POS는 B(A + C)이다.
+- ② X(X + Y̅) = X이므로 X̅ + X(Y + Z̅) = X̅ + Y + Z̅이다([흡수 법칙](../week06-boolean-algebra/6-2-boolean-laws.md#드모르간의-정리--흡수-법칙--합의의-정리)). 0은 M5 하나뿐이므로 SOP와 POS가 같은 식이 된다.
 
-**19.** 간소화 후 NOR만으로 (POS로 바꾼다)
+</details>
 
-- ① F = **A + BC̅ + C̅D̅** = (A + C̅)(A + B + D̅) = ‾( ‾(A + C̅) + ‾(A + B + D̅) )
-- ② F = **BC + BD** = B(C + D) = ‾( B̅ + ‾(C + D) )
-- ③ F = **A̅D + B̅D̅** = (A̅ + D̅)(B̅ + D) = ‾( ‾(A̅ + D̅) + ‾(B̅ + D) )
+**11.** 다음 식을 SOP로 표현하라.
+
+① F = (A + B + C + D̅)(B + C̅ + D)(A + C) \
+② F = (A̅ + B + C̅)(B + C̅ + D)(B̅ + D̅) \
+③ F = (A̅ + B)(C + D)(A̅ + C)(B + C̅ + D) \
+④ F = (A + B + C)(B̅ + C + D)(A + B̅ + D)(B + C̅ + D̅)
+
+<details><summary>풀이</summary>
+
+각 합의 항이 0이 되는 칸에 0을 표시하고, 남은 1을 묶는다. 예를 들어 ①의 (A + C)는 A = 0, C = 0인 4칸(m0, m1, m4, m5)을 0으로 만든다.
+
+| 문제 | 1인 칸 | SOP |
+|:-:|---|---|
+| ① | Σm(3, 6, 7, 8, 9, 11, 12, 13, 14, 15) | AC̅ + BC + CD |
+| ② | Σm(0, 1, 3, 4, 6, 8, 9, 12, 14) | BD̅ + B̅C̅ + A̅B̅D |
+| ③ | Σm(1, 3, 5, 6, 7, 14, 15) | A̅D + BC |
+| ④ | Σm(2, 5, 7, 8, 9, 10, 13, 14, 15) | BD + ABC + AB̅C̅ + B̅CD̅ 또는 BD + AB̅C̅ + ACD̅ + B̅CD̅ |
+
+</details>
+
+**12.** 다음 SOP를 POS로 변환하라.
+
+① F = AC + A̅D̅ \
+② F = A̅BC̅ + ABC + BD \
+③ F = BC̅D + A̅B̅D + B̅CD̅
+
+<details><summary>풀이</summary>
+
+SOP를 맵에 옮긴 뒤 빈칸(0)을 묶는다.
+
+- ① **F = (A̅ + C)(A + D̅)**
+- ② **F = B(A̅ + C + D)(A + C̅ + D)**
+- ③ **F = (B̅ + C̅)(C + D)(A̅ + B + D̅)**
+
+①은 분배 법칙으로도 확인할 수 있다. (A̅ + C)(A + D̅) = A̅D̅ + AC + CD̅이고, CD̅는 AC와 A̅D̅의 합의항이므로 AC + A̅D̅로 돌아간다.
+
+![연습문제 12 카르노 맵 풀이 (0을 묶음)](images/ex9-12-ans.svg)
+
+</details>
+
+**13.** 다음 논리식에서 SOP 및 POS의 최소항과 최대항을 각각 구하라.
+
+① F(A, B, C, D) = Σm(2, 3, 5, 7, 10, 13, 14, 15) (답 : SOP 1개, POS 1개) \
+② F(A, B, C, D) = Σm(3, 4, 9, 13, 14, 15) + Σd(2, 5, 10, 12) (답 : SOP 1개, POS 2개) \
+③ F(A, B, C, D) = Σm(4, 6, 11, 12, 13) + Σd(3, 5, 7, 9, 10, 15) (답 : SOP 2개, POS 8개) \
+④ F(A, B, C, D) = Σm(1, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15) (답 : SOP 1개, POS 2개) \
+⑤ F(A, B, C, D) = Σm(0, 2, 4, 6, 7, 9, 11, 12, 13, 14, 15) (답 : SOP 2개, POS 1개) \
+⑥ F(A, B, C, D) = Σm(1, 4, 5, 6, 7, 9, 11, 13, 15) (답 : SOP 1개, POS 1개) \
+⑦ F(A, B, C, D) = Σm(2, 4, 5, 6, 7, 10, 11, 15) (답 : SOP 1개, POS 1개) \
+⑧ F(A, B, C, D) = Σm(0, 4, 6, 9, 10, 11, 14) + Σd(1, 3, 5, 7) (답 : SOP 1개, POS 1개) \
+⑨ F(A, B, C, D) = Σm(4, 6, 9, 10, 11, 13) + Σd(2, 12, 15) (답 : SOP 2개, POS 2개) \
+⑩ F(A, B, C, D) = Σm(0, 1, 2, 5, 7, 9) + Σd(6, 8, 11, 13, 14, 15) (답 : SOP 4개, POS 2개) \
+⑪ F(A, B, C, D) = Σm(0, 1, 4, 6, 10, 14) + Σd(5, 7, 8, 9, 11, 12, 15) (답 : SOP 13개, POS 3개) \
+⑫ F(A, B, C, D) = Σm(1, 3, 7, 11, 13, 14) + Σd(0, 2, 5, 8, 10, 12, 15) (답 : SOP 6개, POS 1개)
+
+<details><summary>풀이</summary>
+
+같은 맵에서 1(과 필요한 무관항)을 묶으면 SOP, 0(과 필요한 무관항)을 묶으면 POS가 된다. 무관항은 SOP와 POS에서 서로 다르게 써도 된다([8-3 무관항이 있을 때의 선택적 묶음](../week08-karnaugh-map-basics/8-3-dont-care-kmap.md#3-무관항이-있을-때의-선택적-묶음)). 구한 답의 개수는 문제에 제시된 개수와 모두 같다.
+
+| 문제 | SOP | POS |
+|:-:|---|---|
+| ① | BD + ACD̅ + A̅B̅C | (B + C)(C + D)(A̅ + B + D̅)(A + B̅ + D) |
+| ② | AB + BC̅ + AC̅D + A̅B̅C | (B + D)(A̅ + B + C̅)(A + B̅ + C̅)(A + B + C) 또는 (B + D)(A̅ + B + C̅)(A + B̅ + C̅)(A + C + D̅) |
+| ③ | AD + A̅B + BC̅ 또는 A̅B + BC̅ + CD | (A + B)(B + C)(A̅ + B̅ + C̅) 외 7가지 |
+| ④ | AD̅ + BC + C̅D | (A + B + C̅)(A + C + D)(B + C̅ + D̅) 또는 (A + B + D)(A + C + D)(B + C̅ + D̅) |
+| ⑤ | AB + AD + A̅D̅ + BC 또는 AD + A̅D̅ + BC + BD̅ | (A̅ + B + D)(A + B + D̅)(A + C + D̅) |
+| ⑥ | AD + A̅B + C̅D | (A̅ + D)(B + D)(A + B + C̅) |
+| ⑦ | A̅B + ACD + B̅CD̅ | (A̅ + C)(B + C)(A̅ + B̅ + D)(A + B + D̅) |
+| ⑧ | A̅B + A̅C̅ + B̅D + ACD̅ | (B̅ + D̅)(A̅ + C + D)(A + B + C̅) |
+| ⑨ | AD + AB̅C + A̅BD̅ 또는 AD + A̅BD̅ + B̅CD̅ | (A + D̅)(A̅ + B̅ + C̅)(B + C + D) 또는 (A + D̅)(A̅ + B̅ + D)(B + C + D) |
+| ⑩ | BD + B̅C̅ + A̅B̅D̅ 외 3가지 | (A̅ + C̅)(B̅ + D)(B + C̅ + D̅) 또는 (A̅ + D)(B̅ + D)(B + C̅ + D̅) |
+| ⑪ | AC + A̅B + A̅C̅ 외 12가지 | (A̅ + C)(A + B + C̅), (A̅ + D̅)(A + B + C̅), (B̅ + D̅)(A + B + C̅) |
+| ⑫ | AB + A̅B̅ + CD 외 5가지 | (A + D)(A̅ + B + C) |
+
+답이 여러 개인 문제의 나머지는 다음과 같다.
+
+- ③ POS: (A + B)(B + D)(A̅ + B̅ + C̅), (A + D̅)(B + D)(A̅ + B̅ + C̅), (B + C)(B + D)(A̅ + B̅ + C̅), (A + B)(B + C)(A̅ + C̅ + D), (A + B)(B + D)(A̅ + C̅ + D), (A + D̅)(B + D)(A̅ + C̅ + D), (B + C)(B + D)(A̅ + C̅ + D)
+- ⑩ SOP: BC + C̅D + A̅B̅D̅, BD + C̅D + A̅B̅D̅, BD + B̅C̅ + A̅CD̅
+- ⑪ SOP: AD̅ + A̅B + A̅C̅, AC + A̅B + B̅C̅, AD̅ + A̅B + B̅C̅, AB̅ + A̅C̅ + BC, AB̅ + A̅C̅ + BD̅, AB̅ + BD̅ + B̅C̅, AC + A̅C̅ + BC, AC + A̅C̅ + BD̅, AD̅ + A̅C̅ + BC, AD̅ + A̅C̅ + BD̅, AC + BD̅ + B̅C̅, AD̅ + BD̅ + B̅C̅
+- ⑫ SOP: AC + A̅B̅ + BD, AB + AC + A̅D, AB + A̅D + B̅C, AB + A̅D + CD, AC + A̅D + BD
+
+그림은 문제마다 왼쪽에 SOP, 오른쪽에 POS의 첫 번째 답을 나타냈다.
+
+![연습문제 13 ①\~⑥ SOP · POS 카르노 맵 풀이](images/ex9-13-ans1.svg)
+
+
+![연습문제 13 ⑦\~⑫ SOP · POS 카르노 맵 풀이](images/ex9-13-ans2.svg)
+
+</details>
+
+**17.** 연습문제 14번의 결과를 NAND와 NOR 게이트만으로 나타내라.
+
+<details><summary>풀이</summary>
+
+[9-1 연습문제 14](9-1-kmap-from-expressions.md#연습문제)의 간소화 결과는 ① A̅B + BD̅, ② AB + BC̅ + BD̅, ③ A̅B + AC, ④ A + B + C + D이다. 입력의 NOT은 입력을 묶은 NAND(또는 NOR) 게이트로 만든다.
+
+NAND만 쓸 때는 SOP를 이중부정해 AND-OR를 NAND-NAND로 바꾼다([2. NAND 게이트만 이용한 회로](#2-nand-게이트만-이용한-회로)).
+
+- ① F = ‾(‾(A̅B) · ‾(BD̅))
+- ② F = ‾(‾(AB) · ‾(BC̅) · ‾(BD̅))
+- ③ F = ‾(‾(A̅B) · ‾(AC))
+- ④ F = A + B + C + D = ‾(A̅ · B̅ · C̅ · D̅)
+
+![연습문제 17 NAND 게이트만으로 그린 회로](images/ex9-17-nand.svg)
+
+
+NOR만 쓸 때는 POS로 바꾼 뒤 이중부정해 OR-AND를 NOR-NOR로 바꾼다([3. NOR 게이트만 이용한 회로](#3-nor-게이트만-이용한-회로)).
+
+- ① F = B(A̅ + D̅) = ‾(B̅ + ‾(A̅ + D̅))
+- ② F = B(A + C̅ + D̅) = ‾(B̅ + ‾(A + C̅ + D̅))
+- ③ F = (A + B)(A̅ + C) = ‾(‾(A + B) + ‾(A̅ + C))
+- ④ F = ‾(‾(A + B + C + D)), 곧 4입력 NOR 뒤에 NOR 인버터를 붙인다.
+
+![연습문제 17 NOR 게이트만으로 그린 회로](images/ex9-17-nor.svg)
+
+</details>
+
+**18.** 다음 불 대수식을 간소화하고 NAND 게이트만으로 나타내라. 단, 입력으로서 A, B, C, D뿐만 아니라 그 반전도 이용 가능하다고 가정한다.
+
+① F = AB̅ + C̅D̅ + A̅CD̅ \
+② F = A̅B + A(B̅ + CD)
+
+<details><summary>풀이</summary>
+
+- ① A̅CD̅와 A̅C̅D̅(C̅D̅에 포함)를 묶으면 A̅D̅이므로 **F = AB̅ + A̅D̅ + C̅D̅**이고, F = ‾(‾(AB̅) · ‾(A̅D̅) · ‾(C̅D̅))이다. 맵에서 C̅D̅의 칸은 AB̅와 A̅D̅로 모두 덮이지 않으므로(m12) 세 항이 모두 필요하다.
+- ② 전개하면 A̅B + AB̅ + ACD이므로 F = ‾(‾(A̅B) · ‾(AB̅) · ‾(ACD))이다. ACD 대신 BCD를 써도 같은 함수가 된다.
+
+반전 입력을 쓸 수 있으므로 인버터 없이 2단 NAND로 그린다.
+
+![연습문제 18 NAND 게이트만으로 그린 회로](images/ex9-18-ans.svg)
+
+</details>
+
+**19.** 다음 불 대수식을 간소화하고 NOR 게이트만으로 나타내라. 단, 입력으로서 A, B, C, D뿐만 아니라 그 반전도 이용 가능하다고 가정한다.
+
+① F(A, B, C, D) = AB̅ + ABD + ABD̅ + A̅C̅D̅ + A̅BC̅ \
+② F(A, B, C, D) = BD + BCD̅ + ABC̅D \
+③ F(A, B, C, D) = Σm(0, 1, 2, 3, 7, 8, 10) + Σd(5, 6, 11, 15)
+
+<details><summary>풀이</summary>
+
+NOR로 그리려면 0을 묶어 POS를 구한 뒤 이중부정한다.
+
+- ① AB̅ + ABD + ABD̅ = A이므로 F = A + A̅C̅D̅ + A̅BC̅ = A + C̅D̅ + BC̅이다. POS는 <b>F = (A + C̅)(A + B + D̅)</b>이고, F = ‾(‾(A + C̅) + ‾(A + B + D̅))이다.
+- ② BD + BCD̅ = B(D + C)이고 ABC̅D는 BD에 포함되므로 F = BC + BD이다. POS는 <b>F = B(C + D)</b>이고, F = ‾(B̅ + ‾(C + D))이다.
+- ③ SOP는 A̅D + B̅D̅이고, 무관항 m5, m6, m11, m15를 활용해 0을 묶으면 <b>F = (A̅ + D̅)(B̅ + D)</b>이다. F = ‾(‾(A̅ + D̅) + ‾(B̅ + D))이다.
+
+![연습문제 19 NOR 게이트만으로 그린 회로](images/ex9-19-ans.svg)
+
+</details>
 
 ## 기출문제
 
-| 번호 | 문제 요지 | 정답 | 풀이 |
-|--:|---|:-:|---|
-| 59 | Σm(0, 1, 2, 5, 8, 9, 10)의 POS | ③ | (A̅ + B̅)(C̅ + D̅)(B̅ + D) |
-| 74 | 범용 게이트 | ③ | NOR |
-| 75 | 틀린 것 | ④ | XOR만으로는 모든 식을 만들 수 없다. |
-| 76 | NAND 인버터 2개 → NAND | ③ | OR |
-| 77 | (A̅ + B) · B̅를 부정 | ① | A + B를 NAND 3개로 |
-| 78 | (A + B)(C + D)의 NOR 수 | ② | NOR-NOR로 3개 |
-| 79 | F = C(A + B̅)의 2입력 NAND 수 | ③ | 4개 |
-| 80 | A(B + CD) + ‾(BC) | ② | 7개 |
-| 81 | F₁, F₂, F₃의 2입력 NAND 수 | ③ | 6개 |
-| 82 | ABC + AB̅C + A̅B̅ | ② | 2입력 3개, 3입력 3개 |
-| 83 | wx + x̅y + z의 NAND 식 | ① | ‾( ‾(wx) · ‾(x̅y) · z̅ ) |
-| 84 | | ② | AB̅ + A̅B̅ + A̅C |
-| 85 | (A̅ + B̅)… 회로의 NOR 변환 | ③ | |
+**59.** F(A, B, C, D) = Σm(0, 1, 2, 5, 8, 9, 10)을 maxterm(product of sums)으로 간소화한 것은?
+
+① F = B̅D̅ + B̅C̅ + A̅C̅D \
+② F = AB + CD + BD̅ \
+③ F = (A̅ + B̅)(C̅ + D̅)(B̅ + D) \
+④ F = (B + D)(B + C)(A + C + D̅)
+
+<details><summary>정답과 풀이</summary>
+
+**③** — 0인 칸은 m3, m4, m6, m7, m11, m12, m13, m14, m15이다. AB = 11 행은 (A̅ + B̅), CD = 11 열은 (C̅ + D̅), B = 1이고 D = 0인 m4, m6, m12, m14는 (B̅ + D)로 묶인다. ①은 같은 함수의 SOP이다.
+
+</details>
+
+**74.** 다음 중 모든 디지털 시스템을 설계할 수 있는 범용 게이트(universal gate)는?
+
+① AND 게이트 \
+② OR 게이트 \
+③ NOR 게이트 \
+④ XOR 게이트
+
+<details><summary>정답과 풀이</summary>
+
+**③** — NAND와 NOR는 각각 한 종류만으로 NOT, AND, OR를 모두 만들 수 있으므로 범용 게이트이다([4-3 범용 게이트](../week04-logic-gates/4-3-universal-gates.md)).
+
+</details>
+
+**75.** 다음 중 논리 게이트의 설명으로 틀린 것은?
+
+① 불 대수식은 AND, OR, NOT의 연산자로 이루어진다. \
+② 기본 논리회로는 AND, OR, NOT 게이트로 나타낼 수 있다. \
+③ 모든 불 대수식을 NAND 게이트로 나타낼 수 있다. \
+④ 모든 불 대수식을 XOR 게이트로 나타낼 수 있다.
+
+<details><summary>정답과 풀이</summary>
+
+**④** — XOR만으로는 AND나 OR를 만들 수 없으므로 모든 식을 나타낼 수 없다. 모든 식을 한 종류로 나타낼 수 있는 것은 NAND와 NOR뿐이다.
+
+</details>
+
+**76.** 다음 논리회로의 구성에 대한 설명으로 옳은 것은?
+
+![NAND 게이트 3개로 된 회로](images/gi9-76.svg)
+
+① NAND 게이트를 연결하여 NOR 게이트를 구성하였다. \
+② NAND 게이트를 연결하여 XOR 게이트를 구성하였다. \
+③ NAND 게이트를 연결하여 OR 게이트를 구성하였다. \
+④ NAND 게이트를 연결하여 AND 게이트를 구성하였다.
+
+<details><summary>정답과 풀이</summary>
+
+**③** — 앞의 두 NAND는 인버터이므로 Y = ‾(A̅ · B̅) = A + B이다([기본 게이트의 NAND · NOR 회로](#기본-게이트의-nand--nor-회로)).
+
+</details>
+
+**77.** 다음 회로를 NAND 게이트만을 사용해 구성하면?
+
+![NOT, OR, NAND 게이트로 된 회로](images/gi9-77.svg)
+
+![보기 ①\~④의 NAND 회로](images/gi9-77-choices.svg)
+
+<details><summary>정답과 풀이</summary>
+
+**①** — Y = ‾((A̅ + B) · B̅) = ‾(A̅B̅) = A + B이다. A + B는 인버터 NAND 2개 뒤에 NAND를 붙여 만들므로 ①이다.
+
+</details>
+
+**78.** 논리식 Y = (A + B)(C + D)를 NOR 게이트만을 사용해 표시할 때 몇 개의 NOR 게이트가 필요한가?
+
+① 2개 \
+② 3개 \
+③ 4개 \
+④ 5개
+
+<details><summary>정답과 풀이</summary>
+
+**②** — Y = ‾(‾(A + B) + ‾(C + D))이므로 NOR(A, B), NOR(C, D)와 이 둘을 받는 NOR로 3개가 필요하다.
+
+</details>
+
+**79.** 입력이 A, B, C인 다음 논리식을 입력이 2개인 NAND 게이트만으로 구성할 경우 최소 몇 개의 NAND 게이트가 필요한가?
+
+F = A̅B̅C + AB̅C + ABC
+
+① 6개 \
+② 5개 \
+③ 4개 \
+④ 3개
+
+<details><summary>정답과 풀이</summary>
+
+**③** — 간소화하면 F = B̅C + AC = C(A + B̅)이다. A + B̅ = ‾(A̅B)이므로 NAND(A, A)로 A̅를 만들고 NAND(A̅, B)로 A + B̅를 얻는다(2개). 여기에 C를 AND하려면 NAND와 인버터 NAND가 필요하므로(2개) 모두 4개이다.
+
+</details>
+
+**80.** 불 함수가 F = A(B + CD) + ‾(BC)일 때, NAND 게이트만을 사용해 조합논리회로를 구성한다면 필요한 게이트의 수는? 단, 모든 NAND 게이트는 2입력 NAND 게이트이다.
+
+① 6개 \
+② 7개 \
+③ 8개 \
+④ 9개
+
+<details><summary>정답과 풀이</summary>
+
+**②**
+
+식의 모양 그대로 2입력 NAND로 옮기면 다음 7개이다.
+
+- ‾(CD): NAND(C, D) 1개
+- B̅: NAND(B, B) 1개
+- B + CD = ‾(B̅ · ‾(CD)): 1개
+- ‾(A(B + CD)): 1개
+- ‾(BC): NAND(B, C) 1개
+- BC: ‾(BC)를 반전하는 NAND 1개
+- F = ‾(‾(A(B + CD)) · BC): 1개
+
+</details>
+
+**81.** 다음에 주어진 논리식 F₁, F₂, F₃을 2입력 NAND 게이트로 구현할 경우, 모두 몇 개의 게이트가 필요한가?
+
+F₁ = AB + CD  F₂ = AB  F₃ = ABC
+
+① 4개 \
+② 5개 \
+③ 6개 \
+④ 7개
+
+<details><summary>정답과 풀이</summary>
+
+**③** — F₁ = ‾(‾(AB) · ‾(CD))는 NAND 3개이다. F₂는 F₁에서 만든 ‾(AB)를 반전해 1개, F₃ = AB · C는 F₂와 C를 NAND한 뒤 반전해 2개이다. 게이트를 함께 쓰면 3 + 1 + 2 = 6개이다.
+
+</details>
+
+**82.** 다음의 논리식을 최소의 NAND 게이트만으로 구성하기 위해 필요로 하는 NAND 게이트의 종류와 개수가 옳은 것은? 단, 인버터는 2입력 NAND 게이트를 사용한다.
+
+Y = ABC + AB̅C + A̅B̅
+
+① 2입력 NAND 3개, 3입력 NAND 4개 \
+② 2입력 NAND 3개, 3입력 NAND 3개 \
+③ 2입력 NAND 4개, 3입력 NAND 3개 \
+④ 2입력 NAND 2개, 3입력 NAND 4개
+
+<details><summary>정답과 풀이</summary>
+
+**②** — 식을 그대로 NAND-NAND로 옮기면 A̅, B̅를 만드는 인버터 2개와 A̅B̅ 항에 2입력 NAND 1개, ABC와 AB̅C 항에 3입력 NAND 2개, 세 항을 모으는 출력에 3입력 NAND 1개가 필요하다. 2입력 3개, 3입력 3개이다.
+
+</details>
+
+**83.** 불 함수 f = wx + x̅y + z를 NAND 게이트로 구성하기 위한 식은?
+
+① f = ‾(‾(wx) · ‾(x̅y) · z̅) \
+② f = ‾(wx) · (x̅ · y̅) · z̅ \
+③ f = ‾(‾(wx) + (x̅ · y̅) + z̅) \
+④ f = ‾(wx) + (x̅ · y̅) + z̅
+
+<details><summary>정답과 풀이</summary>
+
+**①** — 이중부정한 뒤 드모르간의 정리를 적용하면 f = ‾(‾(wx + x̅y + z)) = ‾(‾(wx) · ‾(x̅y) · z̅)이다. 한 변수 항 z는 NAND를 거치지 않고 반전해 넣는다.
+
+</details>
+
+**84.** 다음과 같은 논리회로가 주어졌을 때 출력 F의 값으로 가장 옳은 것은?
+
+![NAND 게이트 6개로 된 회로](images/gi9-84.svg)
+
+① F = A̅B + AB̅ + ‾(AB) \
+② F = AB̅ + A̅B̅ + A̅C \
+③ F = AB + B̅C + AC̅ \
+④ F = ‾(AB) + BC̅ + A̅C
+
+<details><summary>정답과 풀이</summary>
+
+**②** — 앞의 두 NAND는 A̅, B̅를 만든다. 가운데 NAND 3개의 출력은 ‾(AB̅), ‾(B̅A̅), ‾(A̅C)이고, 이를 받는 3입력 NAND의 출력은 F = AB̅ + A̅B̅ + A̅C이다.
+
+</details>
+
+**85.** 다음 회로를 NOR 회로로 변경한 것으로 옳은 것은?
+
+![AND와 OR 게이트로 된 회로](images/gi9-85.svg)
+
+![보기 ①\~④의 NOR 회로](images/gi9-85-choices.svg)
+
+<details><summary>정답과 풀이</summary>
+
+**③** — Y = A̅B̅(C + D) = ‾(A + B) · (C + D)이다. ‾(A + B)는 NOR(A, B)이고, AND를 NOR로 바꾸려면 두 입력을 반전해야 하므로 Y = ‾((A + B) + ‾(C + D))이다. 따라서 NOR(A, B) 뒤에 인버터 NOR를 붙여 A + B를 만들고, NOR(C, D)와 함께 마지막 NOR에 넣은 ③이다.
+
+</details>
 
 ---
 
