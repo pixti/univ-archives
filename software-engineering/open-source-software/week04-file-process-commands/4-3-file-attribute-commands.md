@@ -31,16 +31,8 @@ oss@Ubuntu:~$ ls -l dir1
 - 접근 권한 9자리는 **소유자(owner, user) · 그룹(group) · 기타 사용자(others)** 순서로 3자리씩 나뉜다.
 - 각 자리는 **읽기(r) · 쓰기(w) · 실행(x)** 권한이며, 권한이 없으면 `-`로 표시한다.
 
-```mermaid
-flowchart LR
-    P["- rw- r-- r--"] --> T["-<br/>파일 종류<br/>(일반 파일)"]
-    P --> U["rw-<br/>소유자<br/>4+2+0 = 6"]
-    P --> G["r--<br/>그룹<br/>4+0+0 = 4"]
-    P --> O["r--<br/>기타 사용자<br/>4+0+0 = 4"]
-    U --> N["644"]
-    G --> N
-    O --> N
-```
+![접근 권한 rw-r--r--를 소유자 · 그룹 · 기타로 나누어 r=4, w=2, x=1을 더하면 644](images/permission-bits.svg)
+
 
 ### 기호 모드와 숫자 모드
 
@@ -130,10 +122,110 @@ oss@Ubuntu:~$ ls -l masktest.txt
 
 - 💡 **참고**: 일반 파일은 실행 권한 없이 만들어지므로 기본값이 666이다. 그래서 `umask 077`일 때 새 파일은 `rw-------`(600), 새 디렉터리는 `rwx------`(700)가 된다.
 
+![umask 077일 때 일반 파일은 666에서 600, 디렉터리는 777에서 700이 된다](images/umask-calc.svg)
+
 ---
 
 ## 5. 소유자 변경: `chown`, 소유 그룹 변경: `chgrp`
 
-- 6주차 [6-2](../week06-user-filesystem-commands/6-2-user-group-commands.md#4-소유자소유-그룹-변경-chown-chgrp)에서 사용자와 그룹을 직접 만든 뒤 이 명령을 다시 쓴다.
-
 파일의 소유자와 그룹을 바꾸는 명령은 사용자 관리와 함께 [6주차 6-2](../week06-user-filesystem-commands/6-2-user-group-commands.md#4-소유자소유-그룹-변경-chown-chgrp)에서 다룬다.
+
+---
+
+## 연습문제
+
+**01.** 다음 접근 권한을 숫자 모드로 바꾸시오.
+
+1. `rwxr-x---`
+2. `rw-r-----`
+3. `r-x------`
+4. `rwx--x--x`
+
+<details><summary>풀이</summary>
+
+r = 4, w = 2, x = 1을 소유자 · 그룹 · 기타 사용자별로 더한다.
+
+1. 7 · 5 · 0 → **750**
+2. 6 · 4 · 0 → **640**
+3. 5 · 0 · 0 → **500**
+4. 7 · 1 · 1 → **711**
+
+</details>
+
+**02.** 다음 숫자 모드를 기호 모드로 바꾸고 의미를 쓰시오.
+
+1. `755`
+2. `600`
+
+<details><summary>풀이</summary>
+
+1. `rwxr-xr-x`: 소유자는 읽기 · 쓰기 · 실행, 그룹과 기타 사용자는 읽기 · 실행
+2. `rw-------`: 소유자만 읽기 · 쓰기, 나머지는 권한 없음
+
+</details>
+
+**03.** `report.txt`의 현재 권한이 `rw-r--r--`이다. 다음 명령을 **차례로** 실행한 뒤의 권한을 각각 쓰시오.
+
+```bash
+$ chmod g+w report.txt
+$ chmod o-r report.txt
+$ chmod u+x,g-w report.txt
+$ chmod a=r report.txt
+```
+
+<details><summary>풀이</summary>
+
+1. `rw-rw-r--` (그룹에 쓰기 추가)
+2. `rw-rw----` (기타 사용자의 읽기 제거)
+3. `rwxr-----` (소유자에 실행 추가, 그룹의 쓰기 제거)
+4. `r--r--r--` (모두 읽기만으로 설정)
+
+</details>
+
+**04.** 다음 상황에 알맞은 명령을 쓰시오.
+
+1. 쉘 스크립트 `hello.sh`를 `./hello.sh`로 실행하려는데 `Permission denied`가 난다. 소유자는 모든 권한을, 나머지는 읽기 · 실행 권한을 갖도록 바꾼다(숫자 모드).
+2. 비밀번호를 적어 둔 `secret.txt`를 나만 읽고 쓸 수 있게 한다(숫자 모드).
+3. 모든 사용자에게서 `data.txt`의 쓰기 권한을 없앤다(기호 모드).
+
+<details><summary>풀이</summary>
+
+1. `chmod 755 hello.sh`
+2. `chmod 600 secret.txt`
+3. `chmod a-w data.txt`
+
+</details>
+
+**05.** umask 값이 `022`일 때 새로 만든 일반 파일과 디렉터리의 권한을 숫자와 기호로 쓰시오.
+
+<details><summary>풀이</summary>
+
+마스크값은 **주지 않을 권한**이다. 기본값에서 그룹 · 기타의 쓰기(w)를 뺀다.
+
+- 일반 파일: 666 → **644** (`rw-r--r--`)
+- 디렉터리: 777 → **755** (`rwxr-xr-x`)
+
+</details>
+
+**06.** 앞으로 만드는 파일과 디렉터리를 그룹과 기타 사용자가 전혀 접근할 수 없게 하려고 한다. 설정할 umask 명령을 쓰고, 그 뒤 `touch a.txt`와 `mkdir d`로 만든 항목의 권한을 쓰시오.
+
+<details><summary>풀이</summary>
+
+- `umask 077`
+- `a.txt`: `rw-------`(600), `d`: `rwx------`(700)
+
+</details>
+
+**07.** 다음 일을 하는 명령을 쓰시오.
+
+1. `/dev/tty0`가 어떤 종류의 파일인지 확인한다.
+2. 사용자 `oss`가 속한 그룹을 확인한다.
+3. 현재 umask를 기호(`u=…,g=…,o=…`)로 확인한다.
+
+<details><summary>풀이</summary>
+
+1. `file /dev/tty0`
+2. `groups oss`
+3. `umask -S`
+
+</details>

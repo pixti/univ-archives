@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="28.0 28.0 767.3 334.0" width="767" height="334">
+<rect x="28.0" y="28.0" width="767.3" height="334.0" fill="white"/>
+<rect x="40" y="300" width="520" height="50" rx="6" stroke="#212529" fill="#f1f3f5" stroke-width="1.5"/>
+<text x="300.0" y="325.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">호스트 컴퓨터 (물리적 하드웨어: CPU · 메모리 · 디스크)</text>
+<rect x="40" y="240" width="520" height="50" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="300.0" y="265.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">호스트 OS (Windows)</text>
+<rect x="190" y="180" width="370" height="50" rx="6" stroke="#7048e8" fill="#f3f0ff" stroke-width="1.5"/>
+<text x="375.0" y="205.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">VirtualBox (가상 머신 관리자)</text>
+<rect x="40" y="180" width="140" height="50" rx="6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="110.0" y="196.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">호스트 OS의</text>
+<text x="110.0" y="213.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">다른 프로그램</text>
+<rect x="200" y="40" width="170" height="132" rx="8" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="285" y="56" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">가상 머신 1</text>
+<rect x="212" y="72" width="146" height="36" rx="6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="285.0" y="90.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">터미널 · gcc · vi</text>
+<rect x="212" y="116" width="146" height="36" rx="6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="285.0" y="134.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">게스트 OS: Ubuntu</text>
+<text x="285" y="162" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">가상 CPU · 메모리 · 디스크(VDI)</text>
+<rect x="385" y="40" width="170" height="132" rx="8" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="470" y="56" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">가상 머신 2</text>
+<rect x="397" y="72" width="146" height="36" rx="6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="470.0" y="90.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">응용 프로그램</text>
+<rect x="397" y="116" width="146" height="36" rx="6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="470.0" y="134.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">게스트 OS</text>
+<text x="470" y="162" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">가상 CPU · 메모리 · 디스크(VDI)</text>
+<text x="574" y="325" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="normal">← BIOS에서 VT-x / AMD-V 켜기</text>
+<text x="574" y="265" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="normal">← Hyper-V는 끄기 (충돌)</text>
+<text x="574" y="106" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="normal">← 게스트 확장 설치</text>
+<text x="574" y="124" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="normal">   (화면 · 클립보드 · 공유 폴더)</text>
+</svg>

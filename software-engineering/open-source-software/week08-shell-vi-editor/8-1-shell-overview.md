@@ -10,14 +10,7 @@
 - 사용자로부터 명령을 받아 해석하고 프로그램을 실행한다.
 - 쉘이 커널에 일을 시키는 통로가 **시스템 호출**이다(운영체제 [2-3](../../../computer-systems/operating-systems/week02-os-introduction/2-3-kernel.md#2-커널의-역할)). 명령을 실행할 때 쉘은 `fork()`로 자식 프로세스를 만들고 `exec()`로 그 명령을 실행한다(운영체제 [4-3](../../../computer-systems/operating-systems/week04-process-thread/4-3-thread-unix.md#22-fork-프로세스-생성)).
 
-```mermaid
-flowchart LR
-    U["👤 사용자"] -->|명령 입력| SH["쉘<br/>(명령 해석)"]
-    SH -->|시스템 호출| K["커널"]
-    K --> HW["하드웨어"]
-    K -->|결과| SH
-    SH -->|출력| U
-```
+![사용자 - 쉘 - 커널 - 하드웨어 관계](images/shell-interface.svg)
 
 ### Shell의 기능
 
@@ -82,15 +75,7 @@ oss@Ubuntu:~$ chsh -s /bin/sh oss      ← 성공
 - **서브 쉘**: 쉘 안에서 다시 실행한 쉘. `exit` 또는 `Ctrl+D`로 끝내면 이전 쉘로 돌아간다.
   - 서브 쉘은 지금 쉘의 **자식 프로세스**이다. 그래서 `exit`하면 부모 쉘로 돌아간다(운영체제 [4-1 프로세스 계층 구조](../../../computer-systems/operating-systems/week04-process-thread/4-1-process.md#5-프로세스-계층-구조)). `export`한 환경 변수만 자식에게 전달되는 것도 이 부모-자식 관계 때문이다([8-2](8-2-shell-environment.md#1-쉘-환경-변수-확인)).
 
-```mermaid
-flowchart LR
-    LI(["login"]) --> BA["bash<br/>(login shell)"]
-    BA -->|sh| SH["sh<br/>(sub shell)"]
-    SH -->|dash| DA["dash<br/>(sub shell)"]
-    DA -.->|"exit, ^d"| SH
-    SH -.->|"exit, ^d"| BA
-    BA -.->|"exit, ^d"| LO(["logout"])
-```
+![로그인 쉘과 서브 쉘](images/login-subshell.svg)
 
 ```text
 oss@Ubuntu:~$ sh        ← 서브 쉘 sh 실행
@@ -167,3 +152,133 @@ interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=1eb41e66..., for GNU/Linu
 
 - `ls [0-9]*`는 숫자로 시작하는 모든 파일, `ls [A-Za-z]*[0-9]`는 **영문자로 시작하고 숫자로 끝나는** 모든 파일을 나열한다(과제 #5).
 - 💡 **참고**: 역따옴표(`` ` ``)나 `$( )`로 감싼 명령은 먼저 실행되고 그 결과로 바뀐다(**명령 치환**). ``echo "Today is `date`"``는 `date`의 실행 결과를 문자열 안에 넣어 출력한다.
+
+---
+
+## 연습문제
+
+**01.** 쉘의 기능 세 가지를 쓰고 각각 설명하시오.
+
+<details><summary>풀이</summary>
+
+- **명령어 해석기 기능**: 사용자가 입력한 명령을 해석하여 해당 프로그램에 전달한다.
+- **프로그래밍 기능**: 반복 작업을 쉘 스크립트라는 프로그램으로 작성할 수 있다.
+- **사용자 환경 설정 기능**: 초기화 파일로 사용자 환경을 설정한다.
+
+</details>
+
+**02.** 다음 설명에 해당하는 쉘의 이름을 쓰시오.
+
+1. 유닉스 V7에 등장한 최초의 쉘로, history · alias · 작업 제어 기능이 없다.
+2. 스크립트 구문 형식이 C 언어와 같고 history, alias를 처음 제공했다.
+3. 본 쉘을 기반으로 개발되었고 sh, csh, ksh의 기능을 포함하며 리눅스의 기본 쉘이다.
+4. 우분투에서 `/bin/sh`가 가리키는, POSIX 표준을 따르는 작은 쉘이다.
+
+<details><summary>풀이</summary>
+
+1. 본 쉘(`sh`)
+2. C 쉘(`csh`)
+3. 배시 쉘(`bash`)
+4. 대시 쉘(`dash`)
+
+</details>
+
+**03.** 다음 일을 하는 명령을 쓰시오.
+
+1. 사용자 `oss`의 로그인 쉘이 무엇인지 확인한다.
+2. 시스템에서 바꿀 수 있는 쉘의 목록을 본다.
+3. 현재 사용 중인 쉘을 확인한다.
+4. 사용자 `oss`의 로그인 쉘을 `sh`로 바꾼다.
+
+<details><summary>풀이</summary>
+
+1. `grep oss /etc/passwd` (마지막 항목이 로그인 쉘)
+2. `cat /etc/shells`
+3. `echo $SHELL`
+4. `chsh -s /bin/sh oss` (쉘은 반드시 **절대 경로**로 지정한다. `chsh -s sh oss`는 실패한다)
+
+</details>
+
+**04.** bash 로그인 쉘에서 다음을 차례로 입력했다. 입력할 때마다 지금 실행 중인 쉘이 무엇인지 쓰시오.
+
+```text
+$ sh
+$ dash
+$ exit
+$ exit
+```
+
+<details><summary>풀이</summary>
+
+1. `sh` → sh (bash의 서브 쉘)
+2. `dash` → dash (sh의 서브 쉘)
+3. `exit` → sh (dash가 끝나 부모로)
+4. `exit` → bash (sh가 끝나 로그인 쉘로)
+
+</details>
+
+**05.** 같은 이름의 명령이 여러 종류로 있을 때 쉘이 실행하는 우선순위를 높은 순서대로 쓰시오. 또 명령의 종류를 확인하는 명령과, 일반 명령 파일의 종류를 확인하는 명령을 쓰시오.
+
+<details><summary>풀이</summary>
+
+- alias → 쉘 예약어 → 함수 → 내장 명령 → 일반 명령
+- 명령 종류 확인: `type 명령` (예: `type cd` → shell builtin)
+- 파일 종류 확인: `file /usr/bin/man` (실행 파일은 바이너리라 `cat`으로 볼 수 없다)
+
+</details>
+
+**06.** 다음 일을 하는 명령을 메타 문자를 사용하여 쓰시오.
+
+1. `ls -l`의 결과를 `list.txt`에 저장한다(기존 내용은 지운다).
+2. `date`의 결과를 `list.txt`의 끝에 덧붙인다.
+3. 현재 디렉터리의 파일 개수를 센다.
+4. 숫자로 시작하는 모든 파일을 나열한다.
+5. 영문자로 시작하고 숫자로 끝나는 모든 파일을 나열한다.
+6. `dir` 디렉터리를 만들고, **만들기에 성공하면** 그 디렉터리로 이동한다.
+7. `dir`로 이동하고, **이동에 실패하면** `dir`을 만든다.
+8. `sleep 100`을 백그라운드로 실행한다.
+
+<details><summary>풀이</summary>
+
+1. `ls -l > list.txt`
+2. `date >> list.txt`
+3. `ls | wc -l`
+4. `ls [0-9]*`
+5. `ls [A-Za-z]*[0-9]`
+6. `mkdir dir && cd dir`
+7. `cd dir || mkdir dir`
+8. `sleep 100 &`
+
+</details>
+
+**07.** 현재 디렉터리에 `file1.c`, `file2.c`, `file10.c`, `filea.c`, `main.c`가 있다. 다음 명령의 출력을 쓰시오.
+
+1. `ls file?.c`
+2. `ls file*.c`
+3. `ls file[0-9].c`
+
+<details><summary>풀이</summary>
+
+1. `file1.c file2.c filea.c` (`?`는 정확히 한 글자)
+2. `file1.c file10.c file2.c filea.c` (`*`는 0개 이상의 아무 문자열)
+3. `file1.c file2.c` (`[0-9]`는 숫자 한 글자)
+
+</details>
+
+**08.** 다음 명령의 출력을 쓰시오. 오늘은 `2026년 12월 9일 수요일`이라고 가정한다(`date +%Y` 출력은 `2026`).
+
+```bash
+echo "This year is `date +%Y`"
+echo 'This year is $(date +%Y)'
+```
+
+<details><summary>풀이</summary>
+
+```text
+This year is 2026
+This year is $(date +%Y)
+```
+
+큰따옴표 안에서는 명령 치환이 일어나지만, 작은따옴표 안에서는 모든 문자가 글자 그대로 출력된다.
+
+</details>

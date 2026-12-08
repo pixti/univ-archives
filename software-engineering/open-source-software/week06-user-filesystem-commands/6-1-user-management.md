@@ -26,6 +26,8 @@
 
 한 줄이 한 계정이며, 7개 항목을 콜론(`:`)으로 구분한다.
 
+![/etc/passwd의 한 줄 oss:x:1000:1000:oss,,,:/home/oss:/bin/bash와 /etc/shadow의 한 줄을 항목별로 나눈 그림](images/passwd-shadow-fields.svg)
+
 ```text
 로그인ID : x : UID : GID : 설명 : 홈 디렉터리 : 로그인 셸
    ①      ②    ③     ④     ⑤        ⑥            ⑦
@@ -162,3 +164,80 @@ root@Ubuntu:~# pwd
 ```
 
 - ★ `sudo`는 명령 하나만 다른 권한으로 실행하고, `su`는 쉘 자체를 다른 사용자로 바꾼다. `sudo`는 **자기 암호**를, `su`는 **전환할 사용자의 암호**를 묻는다.
+
+---
+
+## 연습문제
+
+**01.** 사용자 계정과 관련된 다섯 파일 `/etc/passwd`, `/etc/shadow`, `/etc/group`, `/etc/gshadow`, `/etc/login.defs`가 각각 저장하는 내용을 쓰시오.
+
+<details><summary>풀이</summary>
+
+- `/etc/passwd`: 사용자 계정 정보
+- `/etc/shadow`: 사용자 암호(암호화된 형태)
+- `/etc/group`: 그룹 정보
+- `/etc/gshadow`: 그룹 암호
+- `/etc/login.defs`: 사용자 계정 설정의 기본값(UID 범위, 암호 사용 기간 등)
+
+</details>
+
+**02.** `/etc/passwd`의 다음 줄을 보고 물음에 답하시오.
+
+```text
+user3:x:2000:100::/home/user3:/bin/sh
+```
+
+1. 로그인 ID, UID, GID, 홈 디렉터리, 로그인 쉘을 쓰시오.
+2. 두 번째 항목이 `x`인 이유를 쓰시오.
+3. 이 사용자는 시스템 사용자인가, 일반 사용자인가?
+
+<details><summary>풀이</summary>
+
+1. 로그인 ID `user3`, UID `2000`, GID `100`, 홈 디렉터리 `/home/user3`, 로그인 쉘 `/bin/sh` (설명 항목은 비어 있다)
+2. 초기 유닉스는 이 자리에 암호를 저장했지만, 지금은 암호를 `/etc/shadow`에 따로 저장하므로 `x`로 표시한다.
+3. UID가 1000 이상이므로 **일반 사용자**이다(0\~999, 65534는 시스템 사용자).
+
+</details>
+
+**03.** 로그인 ID가 서로 다른 두 계정의 UID가 같으면 시스템은 이들을 어떻게 판단하는지 쓰시오.
+
+<details><summary>풀이</summary>
+
+시스템은 사용자를 이름이 아니라 **UID로 구별**하므로 **같은 사용자**로 판단한다.
+
+</details>
+
+**04.** `/etc/shadow`의 암호 항목이 `!`로 시작하면 무엇을 뜻하는지 쓰고, MAX · WARNING · INACTIVE 항목의 의미를 쓰시오.
+
+<details><summary>풀이</summary>
+
+- `!`로 시작하면 **암호가 잠긴 계정**이다.
+- **MAX**: 암호를 사용할 수 있는 최대 기간
+- **WARNING**: 암호가 만료되기 며칠 전부터 경고할지
+- **INACTIVE**: 암호가 만료된 뒤에도 로그인을 허용하는 날수
+
+</details>
+
+**05.** 일반 사용자 `oss`가 다음 일을 하려고 한다. 알맞은 명령을 쓰시오.
+
+1. root 권한으로 `/etc/sudoers` 파일의 내용을 본다.
+2. 로그아웃하지 않고 root의 환경(홈 디렉터리, 환경 변수)으로 전환한다.
+3. 2번에서 전환한 쉘을 끝내고 원래 사용자로 돌아온다.
+
+<details><summary>풀이</summary>
+
+1. `sudo cat /etc/sudoers`
+2. `su -`
+3. `exit`
+
+</details>
+
+**06.** `sudo`와 `su`의 차이를 "실행 범위"와 "묻는 암호"로 설명하시오. 또 `su`와 `su -`의 차이를 쓰시오.
+
+<details><summary>풀이</summary>
+
+- `sudo`는 **명령 하나만** 다른 계정(주로 root)의 권한으로 실행하고, **자기 암호**를 묻는다.
+- `su`는 **쉘 자체를** 다른 사용자로 바꾸고, **전환할 사용자의 암호**를 묻는다.
+- `su`는 현재 환경(작업 디렉터리 등)을 그대로 두고 전환하고, `su -`는 **전환할 사용자의 환경**(홈 디렉터리, 환경 변수)으로 쉘을 실행한다.
+
+</details>

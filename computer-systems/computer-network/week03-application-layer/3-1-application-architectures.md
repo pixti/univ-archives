@@ -67,7 +67,7 @@ flowchart LR
   - **자가 확장성(self scalability)**: 새로운 피어는 새로운 서비스 수요와 함께 새로운 서비스 용량도 가져온다.
 - 피어는 간헐적으로 연결되고 IP 주소도 바뀐다. 그래서 관리가 복잡하다.
 
-- 💡 같은 구분이 버전 관리 시스템에도 있다. 중앙 서버에 저장소를 두는 SVN은 클라이언트-서버, 모든 참여자가 저장소 전체를 가지는 Git은 P2P에 가까운 분산형이다(오픈소스소프트웨어 [14-1](../../../software-engineering/open-source-software/week14-git-basics/14-1-version-control.md#2-버전-관리-시스템vcs의-형태)).
+- 💡 같은 구분이 버전 관리 시스템에도 있다. 중앙 서버에 저장소를 두는 SVN은 클라이언트-서버, 모든 참여자가 저장소 전체를 가지는 Git은 P2P에 가까운 분산형이다(오픈소스소프트웨어 [14-1](../../../software-engineering/open-source-software/week14-git/14-1-version-control.md#2-버전-관리-시스템vcs의-형태)).
 
 ---
 

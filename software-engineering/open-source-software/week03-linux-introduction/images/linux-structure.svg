@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18.0 8.0 714.0 424.0" width="714" height="424">
+<rect x="18.0" y="8.0" width="714.0" height="424.0" fill="white"/>
+<circle cx="230" cy="220" r="200" stroke="#7048e8" fill="#f3f0ff" stroke-width="1.6"/>
+<text x="230" y="42" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#7048e8" font-weight="bold">응용 프로그램</text>
+<circle cx="230" cy="220" r="145" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.6"/>
+<text x="230" y="97" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">쉘 (bash, csh, ksh, sh, tcsh, zsh)</text>
+<circle cx="230" cy="220" r="92" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.6"/>
+<text x="230" y="150" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">리눅스 커널</text>
+<circle cx="230" cy="220" r="42" stroke="#212529" fill="#f1f3f5" stroke-width="1.6"/>
+<text x="230" y="220" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">하드웨어</text>
+<text x="230" y="172" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">프로세스 · 메모리</text>
+<text x="230" y="278" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">파일 · 장치 관리</text>
+<text x="230" y="332" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="normal">명령 해석</text>
+<text x="230" y="388" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#7048e8" font-weight="normal">편집기 · 개발 도구 · 관리 도구</text>
+<rect x="470" y="40" width="250" height="44" rx="6" stroke="#f08c00" fill="#fff9db" stroke-width="1.5"/>
+<text x="595.0" y="62.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">사용자: 명령 입력  ls -a</text>
+<text x="480" y="120" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="normal">① 쉘이 명령을 해석한다</text>
+<text x="480" y="150" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="normal">② 시스템 호출로 커널에 전달한다</text>
+<text x="480" y="180" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">③ 커널이 하드웨어를 제어한다</text>
+<text x="480" y="210" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="normal">④ 결과를 쉘이 화면에 출력한다</text>
+<line x1="460" y1="62" x2="380" y2="120" stroke="#f08c00" stroke-width="1.4"/>
+<path d="M380,120 L383.5,112.8 L387.9,118.9 Z" stroke="#f08c00" stroke-width="1" fill="#f08c00" stroke-linejoin="round"/>
+</svg>

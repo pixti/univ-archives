@@ -1,6 +1,6 @@
-# 2-1. LINUX 실습 환경 구축 (VirtualBox, Ubuntu)
+# 1-3. LINUX 실습 환경 구축 (VirtualBox, Ubuntu)
 
-[🏠 2주차 학습 가이드](README.md) · 다음 주차: [3주차 LINUX 개요 ▶](../week03-linux-introduction/README.md)
+[🏠 1주차 학습 가이드](README.md) · [◀ 1-2. 솔루션 맵, 기업, 커뮤니티](1-2-solution-map-companies-community.md) · 다음 주차: [3주차 LINUX 개요 ▶](../week03-linux-introduction/README.md)
 
 ---
 
@@ -33,6 +33,10 @@
 | **호스트 운영체제**(Host OS) | VirtualBox가 설치된 컴퓨터에서 사용 중인 운영체제 |
 | **가상 머신**(Virtual Machine) | VirtualBox가 게스트 운영체제를 위해 생성한 가상의 컴퓨터 |
 | **게스트 운영체제**(Guest OS) | VirtualBox로 생성한 가상 머신 안에서 동작하는 운영체제 |
+
+네 용어의 관계를 층으로 쌓아 보면 아래와 같다. 오른쪽은 각 층에서 해 둘 설정이다.
+
+![가상화 구조: 호스트 컴퓨터 위에 호스트 OS, 그 위에 VirtualBox, VirtualBox 위에 가상 머신과 게스트 OS](images/vm-stack.svg)
 
 ### 1.5 VirtualBox 설치
 
@@ -131,7 +135,7 @@ $ sudo ./autorun.sh
      $ sudo adduser oss vboxsf
      ```
   5. 게스트 OS를 재부팅하면 접근할 수 있다.
-- 💡 `vboxsf`는 공유 폴더에 접근할 수 있는 그룹이다. `adduser 사용자 그룹`은 사용자를 그룹에 추가한다(6주차).
+- 💡 `vboxsf`는 공유 폴더에 접근할 수 있는 그룹이다. `adduser 사용자 그룹`은 사용자를 그룹에 추가한다([6-2 계정 생성: `adduser`](../week06-user-filesystem-commands/6-2-user-group-commands.md#13-계정-생성-adduser)).
 
 ### 4.4 한글 입력 설정
 
@@ -159,3 +163,95 @@ $ sudo ./autorun.sh
 | `pwd` | 현재 작업 디렉터리 |
 | `date` | 현재 날짜와 시간 |
 | `who` | 현재 로그인한 사용자 |
+
+---
+
+## 연습문제
+
+**01.** 호스트 컴퓨터, 호스트 운영체제, 가상 머신, 게스트 운영체제를 각각 설명하시오.
+
+<details><summary>풀이</summary>
+
+- **호스트 컴퓨터**: VirtualBox가 설치되는 물리적인 하드웨어
+- **호스트 운영체제**: VirtualBox가 설치된 컴퓨터에서 사용 중인 운영체제(예: Windows)
+- **가상 머신**: VirtualBox가 게스트 운영체제를 위해 만든 가상의 컴퓨터
+- **게스트 운영체제**: 가상 머신 안에서 동작하는 운영체제(예: Ubuntu)
+
+</details>
+
+**02.** VirtualBox를 설치하기 전에 Windows와 BIOS에서 각각 해야 할 설정을 쓰고, 그 이유를 설명하시오.
+
+<details><summary>풀이</summary>
+
+- **Windows**: [Windows 기능 켜기/끄기]에서 **Hyper-V를 끈다**. Hyper-V는 Windows에 내장된 가상 머신 기능이라 VirtualBox와 충돌할 수 있다.
+- **BIOS**: **Intel VT-x 또는 AMD-V**를 `Enable`로 바꾼다. CPU 가상화 지원을 켜야 가상 머신에서 멀티코어 CPU 기능을 쓸 수 있다.
+
+</details>
+
+**03.** VDI, VHD, VMDK는 각각 어느 가상화 제품의 가상 하드 디스크 형식인지 쓰시오.
+
+<details><summary>풀이</summary>
+
+- **VDI**: VirtualBox
+- **VHD**: 마이크로소프트
+- **VMDK**: VMware
+
+</details>
+
+**04.** 가상 하드 디스크를 만들 때 "고정 크기"와 "동적 할당" 중 어느 것을 고르는 것이 좋은지 다음 상황별로 쓰시오.
+
+1. 디스크 접근 속도가 가장 중요하다.
+2. 앞으로 디스크에 얼마나 저장할지 모르고, 호스트의 디스크 공간을 아끼고 싶다.
+
+<details><summary>풀이</summary>
+
+1. **고정 크기**: 속도를 우선할 때 사용한다.
+2. **동적 할당**: 디스크 크기가 나중에 바뀔 수 있을 때 사용한다. 실제로 쓴 만큼만 호스트 디스크를 차지한다.
+
+</details>
+
+**05.** 가상 머신 설정의 "PAE/NX 사용하기"는 무엇을 위한 기능인지 쓰시오. 또 프로세서 개수는 어떻게 정하는 것이 좋은지 쓰시오.
+
+<details><summary>풀이</summary>
+
+- **PAE/NX**(Physical Address Extension): 32bit OS에서 4 GB 이상(최대 64 GB)의 메모리를 쓸 수 있게 한다. 게스트 OS가 4 GB 이상의 메모리를 쓰려면 체크한다.
+- **프로세서 개수**: 호스트 컴퓨터 코어 개수의 **절반 이하**로 정한다. 호스트 OS가 쓸 코어를 남겨 두기 위해서이다.
+
+</details>
+
+**06.** 게스트 확장(Guest Additions)이 제공하는 기능을 세 가지 쓰고, 설치 전에 `build-essential gcc make perl dkms` 패키지를 설치하는 이유를 쓰시오.
+
+<details><summary>풀이</summary>
+
+- **기능**: 화면 해상도 자동 조정, 클립보드 공유, 공유 폴더 등
+- **이유**: 게스트 확장은 드라이버 모음이며, 이 드라이버를 **게스트의 커널에 맞게 컴파일**해야 한다. 이 패키지들은 그 컴파일에 필요한 도구이다.
+
+</details>
+
+**07.** 사용자 `oss`가 호스트와 공유한 폴더에 접근하지 못하고 있다. 이를 해결하는 명령을 쓰고, 명령이 하는 일을 설명하시오.
+
+<details><summary>풀이</summary>
+
+```bash
+$ sudo adduser oss vboxsf
+```
+
+사용자 `oss`를 공유 폴더에 접근할 수 있는 그룹인 **`vboxsf`에 추가**한다. 관리자 권한이 필요하므로 `sudo`를 붙이며, 게스트 OS를 재부팅하면 접근할 수 있다.
+
+</details>
+
+**08.** 과제 #1에서 다음 정보를 화면에 보이려면 어떤 명령을 입력해야 하는지 쓰시오.
+
+1. 커널 이름, 커널 버전, 하드웨어 종류 등 시스템 정보 전체
+2. 현재 작업 디렉터리
+3. 현재 날짜와 시간
+4. 현재 로그인한 사용자
+
+<details><summary>풀이</summary>
+
+1. `uname -a`
+2. `pwd`
+3. `date`
+4. `who`
+
+</details>

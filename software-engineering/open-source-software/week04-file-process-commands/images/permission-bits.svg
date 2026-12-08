@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="33.9 -10.8 590.8 193.8" width="591" height="194">
+<rect x="33.9" y="-10.8" width="590.8" height="193.8" fill="white"/>
+<rect x="120" y="20" width="38" height="40" rx="0" stroke="#e8590c" fill="#fff4e6" stroke-width="1.3"/>
+<text x="139.0" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="20" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">-</text>
+<rect x="158" y="20" width="38" height="40" rx="0" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.3"/>
+<text x="177.0" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="20" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">r</text>
+<rect x="196" y="20" width="38" height="40" rx="0" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.3"/>
+<text x="215.0" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="20" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">w</text>
+<rect x="234" y="20" width="38" height="40" rx="0" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.3"/>
+<text x="253.0" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="20" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">-</text>
+<rect x="272" y="20" width="38" height="40" rx="0" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.3"/>
+<text x="291.0" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="20" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">r</text>
+<rect x="310" y="20" width="38" height="40" rx="0" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.3"/>
+<text x="329.0" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="20" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">-</text>
+<rect x="348" y="20" width="38" height="40" rx="0" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.3"/>
+<text x="367.0" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="20" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">-</text>
+<rect x="386" y="20" width="38" height="40" rx="0" stroke="#7048e8" fill="#f3f0ff" stroke-width="1.3"/>
+<text x="405.0" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="20" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">r</text>
+<rect x="424" y="20" width="38" height="40" rx="0" stroke="#7048e8" fill="#f3f0ff" stroke-width="1.3"/>
+<text x="443.0" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="20" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">-</text>
+<rect x="462" y="20" width="38" height="40" rx="0" stroke="#7048e8" fill="#f3f0ff" stroke-width="1.3"/>
+<text x="481.0" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="20" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">-</text>
+<text x="106" y="40" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="bold">권한</text>
+<text x="139.0" y="10" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">종류</text>
+<text x="215.0" y="10" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">소유자 (u)</text>
+<text x="329.0" y="10" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">그룹 (g)</text>
+<text x="443.0" y="10" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#7048e8" font-weight="bold">기타 (o)</text>
+<text x="106" y="84" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">가중치</text>
+<text x="177.0" y="84" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">4</text>
+<text x="215.0" y="84" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">2</text>
+<text x="253.0" y="84" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">1</text>
+<text x="291.0" y="84" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">4</text>
+<text x="329.0" y="84" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">2</text>
+<text x="367.0" y="84" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">1</text>
+<text x="405.0" y="84" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">4</text>
+<text x="443.0" y="84" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">2</text>
+<text x="481.0" y="84" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">1</text>
+<text x="512" y="84" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">r=4  w=2  x=1</text>
+<text x="106" y="114" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">2진수</text>
+<text x="177.0" y="114" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">1</text>
+<text x="215.0" y="114" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">1</text>
+<text x="253.0" y="114" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">0</text>
+<text x="291.0" y="114" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">1</text>
+<text x="329.0" y="114" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">0</text>
+<text x="367.0" y="114" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">0</text>
+<text x="405.0" y="114" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">1</text>
+<text x="443.0" y="114" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">0</text>
+<text x="481.0" y="114" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">0</text>
+<text x="106" y="154" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="bold">숫자 모드</text>
+<rect x="162" y="137" width="106" height="34" rx="5" stroke="#2f9e44" fill="white" stroke-width="1.4"/>
+<text x="215.0" y="154" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">4+2+0 = 6</text>
+<rect x="276" y="137" width="106" height="34" rx="5" stroke="#1c7ed6" fill="white" stroke-width="1.4"/>
+<text x="329.0" y="154" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">4+0+0 = 4</text>
+<rect x="390" y="137" width="106" height="34" rx="5" stroke="#7048e8" fill="white" stroke-width="1.4"/>
+<text x="443.0" y="154" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#7048e8" font-weight="bold">4+0+0 = 4</text>
+<text x="512" y="154" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="20" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="bold">→  644</text>
+</svg>

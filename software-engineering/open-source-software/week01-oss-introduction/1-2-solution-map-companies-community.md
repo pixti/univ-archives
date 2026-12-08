@@ -1,6 +1,6 @@
 # 1-2. 오픈 소스 소프트웨어 솔루션 맵, 기업, 커뮤니티
 
-[🏠 1주차 학습 가이드](README.md) · [◀ 1-1. 오픈 소스 소프트웨어 개념](1-1-oss-concepts.md) · 다음 주차: [2주차 LINUX 실습 환경 구축 ▶](../week02-linux-setup/README.md)
+[🏠 1주차 학습 가이드](README.md) · [◀ 1-1. 오픈 소스 소프트웨어 개념](1-1-oss-concepts.md) · 다음: [1-3. LINUX 실습 환경 구축 ▶](1-3-virtualbox-ubuntu-setup.md)
 
 ---
 
@@ -92,7 +92,47 @@ JCO 소속 커뮤니티: OKJSP(www.okjsp.pe.kr), 자바스터디(www.javastudy.c
 
 ## 4. 실습 준비: 가상 머신 관리자와 리눅스 설치 파일
 
-1주차 끝에서 다음 실습(2주차)을 위해 설치 파일을 준비한다. 자세한 설치 과정은 [2주차](../week02-linux-setup/README.md)에서 다룬다.
+1주차 끝에서 다음 실습을 위해 설치 파일을 준비한다. 자세한 설치 과정은 [1-3. LINUX 실습 환경 구축](1-3-virtualbox-ubuntu-setup.md)에서 다룬다.
 
 - **VirtualBox 다운로드**: https://www.virtualbox.org/wiki/Downloads 에서 platform package의 `Windows hosts`를 선택한다(`VirtualBox-7.2.14-174565-Win.exe`). extension pack은 내려받지 않는다.
 - **리눅스 배포판 ISO 이미지 다운로드**: Ubuntu 26.04 LTS(https://ubuntu.com/download/desktop, `ubuntu-26.04-desktop-amd64.iso`). LTS(Long Term Support) 정보는 https://wiki.ubuntu.com/Releases 에서 확인한다.
+
+---
+
+## 연습문제
+
+**01.** 오픈 소스 소프트웨어 솔루션 맵의 4개 SW 그룹을 쓰고, 그룹마다 솔루션 종류를 두 가지씩 쓰시오.
+
+<details><summary>풀이</summary>
+
+| SW 그룹 | 솔루션 종류 (예) |
+|---|---|
+| 시스템 SW (7) | 운영체제, 스토리지, 가상화, 보안, SW 공학 도구, 데이터 관리, 자원 관리 |
+| 미들웨어 (4) | 분산 시스템 SW, Web 서버, WAS 서버, 클라우드 서비스 |
+| 응용 SW (6) | 영상 처리, 콘텐츠 배포, 자연어 처리, 협업 관리, BI/OLAP, ERP |
+| 기타 (6) | GIS, AI, LMS, 수치 제어, 공학 CFD, 라이선스 및 보안 취약점 검증 시스템 |
+
+</details>
+
+**02.** 다음 제품이 솔루션 맵에서 어느 SW 그룹, 어느 솔루션 종류에 속하는지 쓰시오.
+
+> Ubuntu Linux, MariaDB, TensorFlow, Apache OFBiz
+
+<details><summary>풀이</summary>
+
+- Ubuntu Linux: 시스템 SW, 운영체제
+- MariaDB: 시스템 SW, 데이터 관리
+- TensorFlow: 기타, AI
+- Apache OFBiz: 응용 SW, ERP
+
+</details>
+
+**03.** KLDP가 하는 일과, KLDP가 운영하는 두 사이트(KLDPWiki, kldp.net)의 용도를 쓰시오.
+
+<details><summary>풀이</summary>
+
+- **KLDP**(Korean Linux Documentation Project): 자원봉사자들이 리눅스 문서를 한글화하는 프로젝트이다. 최근에는 Open Source, Free Software 문서도 한글화한다.
+- **KLDPWiki**: 문서화 결과를 검색하는 사이트
+- **kldp.net**: 오픈 소스 개발자를 위한 프로젝트 호스팅 사이트
+
+</details>

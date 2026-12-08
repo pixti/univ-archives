@@ -43,7 +43,6 @@ $ printenv PWD
 | `PATH` | 명령을 찾을 검색 경로 |
 | `UID` | 현재 사용자의 UID 값 |
 
-- ⚠ **주의**: 강의 자료는 `COLUMNS`를 "터미널의 행수(=80)"라고 적었다. `COLUMNS`는 한 줄에 들어가는 **열(칸) 수**이고, 행 수는 `LINES`이다.
 
 ### `set`과 `env`의 차이
 
@@ -59,7 +58,8 @@ oss@Ubuntu:~$                                ← env에는 나오지 않는다
 
 - `set`은 현재 쉘의 **모든 변수**를 보여 주므로, `export`하지 않은 지역 변수 `PROGDIR`도 나온다.
 - `env`는 자식 프로세스에 전달되는 **환경 변수만** 보여 주므로 `PROGDIR`이 나오지 않는다. `export PROGDIR` 하면 `env`에도 나온다.
-- ⚠ **주의**: 강의 자료에는 `set`을 "global 변수 확인", `env`를 "local 변수 확인"이라고 적었다. 위 실습 결과처럼 실제로는 **`set`이 지역 변수까지 모두**, **`env`가 export된 환경(전역) 변수만** 보여 준다.
+
+![지역 변수와 환경 변수의 전달 범위](images/variable-scope.svg)
 
 ---
 
@@ -196,16 +196,7 @@ oss@Ubuntu:~$ PS1='[$PWD]'
 
 bash로 로그인할 때 설정 파일은 대략 다음 순서로 읽힌다. 시스템 파일이 먼저, 사용자 파일이 나중이다.
 
-```mermaid
-flowchart LR
-    L(["로그인"]) --> P["/etc/profile"]
-    P --> BB["/etc/bash.bashrc"]
-    P --> PD["/etc/profile.d/*.sh"]
-    P --> UP["~/.profile"]
-    UP --> UB["~/.bashrc"]
-    UB -.-> UA["~/.bash_aliases"]
-    O(["로그아웃"]) --> BL["~/.bash_logout"]
-```
+![bash 환경 설정 파일 실행 순서](images/bash-startup-files.svg)
 
 ### 6.3 다른 쉘의 환경 설정 파일
 
@@ -219,3 +210,128 @@ flowchart LR
 | | | `$HOME/.logout` | | | ○ |
 
 - `rc` 파일(`.kshrc`, `.cshrc`)은 로그인할 때뿐 아니라 **서브 쉘을 실행할 때마다** 읽힌다.
+
+---
+
+## 연습문제
+
+**01.** `set`, `env`, `export`(인자 없이)의 출력 차이를 쓰시오.
+
+<details><summary>풀이</summary>
+
+- `set`: 지역 변수와 환경 변수, 함수까지 **모든 쉘 변수**
+- `env`: 자식 프로세스에 전달되는 **환경 변수만**
+- `export`: `export`된 환경 변수 목록 (`declare -x` 형식)
+
+</details>
+
+**02.** 다음을 차례로 실행했을 때 각 `echo`의 출력을 쓰시오.
+
+```bash
+$ A=hello
+$ export B=world
+$ bash
+$ echo $A
+$ echo $B
+$ exit
+$ echo $A
+```
+
+<details><summary>풀이</summary>
+
+1. 서브 쉘에서 `echo $A` → **빈 줄** (`A`는 export하지 않은 지역 변수라 자식에게 전달되지 않는다)
+2. 서브 쉘에서 `echo $B` → `world`
+3. 원래 쉘에서 `echo $A` → `hello`
+
+</details>
+
+**03.** 다음 일을 하는 명령을 쓰시오.
+
+1. 변수 `PGMDIR`에 `/home/oss/src`를 저장한다.
+2. 변수 `myvar`를 값 100인 환경 변수로 만든다.
+3. 변수 `myvar`를 삭제한다.
+4. 환경 변수 `HOME`의 값만 출력한다(두 가지 방법).
+5. 현재 터미널 한 줄의 칸 수와 줄 수를 출력한다.
+
+<details><summary>풀이</summary>
+
+1. `PGMDIR=/home/oss/src` (`=` 양쪽에 공백을 두지 않는다)
+2. `export myvar=100`
+3. `unset myvar`
+4. `echo $HOME`, `printenv HOME`
+5. `echo $COLUMNS $LINES`
+
+</details>
+
+**04.** `PGMDIR = /home/oss/src`라고 입력하면 어떻게 되는지 설명하시오.
+
+<details><summary>풀이</summary>
+
+`=` 양쪽에 공백이 있으면 쉘은 `PGMDIR`을 **명령 이름**으로, `=`와 `/home/oss/src`를 그 인자로 해석한다. 그런 명령이 없으므로 `PGMDIR: command not found` 오류가 난다.
+
+</details>
+
+**05.** 다음 상황에 알맞은 명령을 쓰시오.
+
+1. `ls -alF`를 `list`로 줄여 쓰고 싶다.
+2. `rm`을 쓸 때마다 삭제 여부를 확인받고 싶다.
+3. 1, 2에서 만든 별명을 한 번에 해제한다.
+4. 디렉터리로 이동한 다음 현재 위치를 출력하는 `mycd`를 만든다. 디렉터리는 인자로 받는다.
+
+<details><summary>풀이</summary>
+
+1. `alias list='ls -alF'`
+2. `alias rm='rm -i'`
+3. `unalias list rm`
+4. alias에는 인자를 줄 수 없으므로 함수로 만든다.
+
+```bash
+function mycd {
+    cd $1; pwd;
+}
+```
+
+</details>
+
+**06.** 히스토리 목록에서 다음을 실행하는 입력을 쓰시오.
+
+1. 바로 직전 명령
+2. 히스토리 번호 52번 명령
+3. `ls`로 시작하는 가장 최근 명령
+
+<details><summary>풀이</summary>
+
+1. `!!`
+2. `!52`
+3. `!ls`
+
+</details>
+
+**07.** 프롬프트가 `[사용자이름@호스트명 현재디렉터리전체경로]$ `처럼 보이도록 설정하는 명령을 쓰시오. 또 `PS1='[\u \T] (\!) $ '`로 설정했을 때 프롬프트에 나오는 정보를 쓰시오.
+
+<details><summary>풀이</summary>
+
+- `PS1='[\u@\h \w]$ '`
+- 사용자 이름, 12시간 형식의 현재 시각(HH:MM:SS), 히스토리 번호. 예: `[oss 02:38:01] (164) $ `
+
+</details>
+
+**08.** 다음 설정 파일의 용도를 쓰고, 시스템 공통 파일과 사용자 파일로 나누시오.
+
+> `/etc/profile`, `~/.bashrc`, `/etc/bash.bashrc`, `~/.bash_logout`, `~/.profile`
+
+<details><summary>풀이</summary>
+
+- **시스템 공통**: `/etc/profile`(모든 쉘에 공통 적용되는 환경), `/etc/bash.bashrc`(시스템 공통 `.bashrc`, 기본 프롬프트 설정)
+- **사용자**: `~/.profile`(경로 추가 등 사용자 환경, `.bashrc` 실행), `~/.bashrc`(히스토리 크기, alias, 함수 설정), `~/.bash_logout`(로그아웃할 때 실행)
+
+</details>
+
+**09.** 로그인할 때마다 `ll`을 `ls -alF`로 쓰고 싶다. 어느 파일에 무엇을 추가해야 하는지 쓰고, 다시 로그인하지 않고 바로 적용하는 명령을 쓰시오.
+
+<details><summary>풀이</summary>
+
+- `~/.bashrc`(또는 `~/.bash_aliases`)에 `alias ll='ls -alF'`를 추가한다.
+- 바로 적용: `source ~/.bashrc` (또는 `. ~/.bashrc`)
+
+</details>

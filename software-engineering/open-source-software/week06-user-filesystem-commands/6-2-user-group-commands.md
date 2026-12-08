@@ -245,3 +245,122 @@ oss@Ubuntu:~$ ls -l hosts
 
 - 파일의 소유자와 소유 그룹은 관리자 권한이 있어야 바꿀 수 있으므로 `sudo`를 붙인다.
 - 💡 `chown user4:user4 hosts`처럼 `사용자:그룹`으로 쓰면 소유자와 그룹을 한 번에 바꿀 수 있고, `-R`은 디렉터리 아래를 모두 바꾼다.
+
+---
+
+## 연습문제
+
+**01.** 다음 조건의 사용자 계정을 `useradd`로 만드는 명령을 쓰시오.
+
+> 로그인 ID `kim`, 홈 디렉터리 `/home/kim`을 만들어 사용, UID 2010, GID 100, 기본 쉘 `/bin/bash`
+
+<details><summary>풀이</summary>
+
+```bash
+$ sudo useradd -m -d /home/kim -u 2010 -g 100 -s /bin/bash kim
+```
+
+`-m`이 없으면 홈 디렉터리가 만들어지지 않는다. 계정 생성은 관리자 권한이 필요하므로 `sudo`를 붙인다.
+
+</details>
+
+**02.** `useradd`와 `adduser`의 차이를 쓰시오. 또 `useradd`의 기본값을 확인하는 명령과 그 기본값이 저장된 파일을 쓰시오.
+
+<details><summary>풀이</summary>
+
+- `useradd`는 옵션으로 지정한 것만 처리하는 저수준 명령이고, `adduser`는 홈 디렉터리 생성, 암호 설정, 사용자 정보 입력까지 **대화형으로** 진행한다.
+- 기본값 확인: `useradd -D`, 저장 파일: `/etc/default/useradd`
+
+</details>
+
+**03.** 다음 일을 하는 명령을 쓰시오.
+
+1. 사용자 `user1`의 UID를 1111로 바꾼다.
+2. 로그인 ID `user1`을 `user111`로 바꾼다.
+3. 사용자 `user2`의 비밀번호를 삭제한다.
+4. 사용자 `user2`의 암호 유효 기간 설정 상태를 확인한다.
+5. 사용자 `user2`의 암호 최대 사용 기간을 100일, 만료 전 경고를 5일로 설정한다.
+6. 사용자 `user3`을 홈 디렉터리까지 함께 삭제한다.
+
+<details><summary>풀이</summary>
+
+1. `sudo usermod -u 1111 user1`
+2. `sudo usermod -l user111 user1`
+3. `sudo passwd -d user2`
+4. `sudo chage -l user2`
+5. `sudo chage -M 100 -W 5 user2`
+6. `sudo userdel -r user3`
+
+</details>
+
+**04.** 계정 `user2`(UID 1002)를 `userdel user2`로 삭제했다. 시스템에 남아 있을 수 있는 것과, 그것을 정리하는 명령을 쓰시오.
+
+<details><summary>풀이</summary>
+
+- `-r` 없이 지웠으므로 **홈 디렉터리**가 남고, 홈 디렉터리 밖에 있는 **그 계정 소유의 파일**도 남는다.
+- 정리 명령:
+
+```bash
+$ sudo rm -r /home/user2
+$ sudo find / -user 1002 -exec rm -r {} \;
+```
+
+계정이 지워져 이름으로는 찾을 수 없으므로 UID(1002)로 찾는다.
+
+</details>
+
+**05.** 다음 일을 하는 명령을 쓰시오.
+
+1. GID 3000인 그룹 `dev`를 만든다.
+2. 그룹 `dev`의 이름을 `devteam`으로 바꾼다.
+3. 사용자 `kim`을 그룹 `devteam`에 추가한다.
+4. 사용자 `kim`을 그룹 `devteam`에서 뺀다.
+5. 그룹 `devteam`을 삭제한다.
+
+<details><summary>풀이</summary>
+
+1. `sudo groupadd -g 3000 dev`
+2. `sudo groupmod -n devteam dev`
+3. `sudo gpasswd -a kim devteam`
+4. `sudo gpasswd -d kim devteam`
+5. `sudo groupdel devteam`
+
+</details>
+
+**06.** 사용자 `user1`(UID 1000)로 로그인한 뒤 `su user2`(UID 1001)를 실행했다. 이때 UID와 EUID를 쓰고, `whoami`의 출력을 쓰시오.
+
+<details><summary>풀이</summary>
+
+- UID는 로그인할 때 쓴 계정의 UID인 **1000**, EUID는 지금 명령을 수행하는 주체의 UID인 **1001**이다.
+- `whoami`는 EUID의 이름을 출력하므로 `user2`가 나온다.
+
+</details>
+
+**07.** 다음 상황에 알맞은 명령을 쓰시오.
+
+1. 지금 로그인한 사용자들이 각각 무엇을 실행 중인지 본다.
+2. 시스템의 로그인 · 로그아웃 기록을 본다.
+3. 마지막으로 부팅한 시각을 확인한다.
+4. 현재 사용자의 UID, GID, 소속 그룹을 모두 본다.
+
+<details><summary>풀이</summary>
+
+1. `w`
+2. `last`
+3. `who -b`
+4. `id`
+
+</details>
+
+**08.** `hosts` 파일의 소유자를 `user4`로, 소유 그룹을 `user4`로 바꾸는 명령을 쓰시오. 두 명령으로 하는 방법과 한 명령으로 하는 방법을 모두 쓰시오.
+
+<details><summary>풀이</summary>
+
+```bash
+$ sudo chown user4 hosts
+$ sudo chgrp user4 hosts
+```
+
+한 번에 바꾸려면 `sudo chown user4:user4 hosts`라고 쓴다.
+
+</details>
