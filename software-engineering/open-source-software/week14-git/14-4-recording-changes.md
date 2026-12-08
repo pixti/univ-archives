@@ -1,6 +1,6 @@
-# 15-2. 수정하고 저장소에 저장하기
+# 14-4. 수정하고 저장소에 저장하기
 
-[🏠 15주차 학습 가이드](README.md) · [◀ 15-1. Git 설치 · 설정과 저장소 만들기](15-1-git-setup-repository.md) · 다음: [15-3. 커밋 히스토리 조회하기 ▶](15-3-commit-history.md)
+[🏠 14주차 학습 가이드](README.md) · [◀ 14-3. Git 설치 · 설정과 저장소 만들기](14-3-git-setup-repository.md) · 다음: [14-5. 커밋 히스토리 조회하기 ▶](14-5-commit-history.md)
 
 > 💡 Git 명령은 시험에 출제되지 않는다. 개념 학습용으로 정리한다.
 
@@ -218,7 +218,7 @@ oss@Ubuntu:~/libgit2$ git commit -a -m 'new version'
 
 - Tracked 파일을 Staging Area에 보관하고(`git add`) 다시 로컬 저장소에 보관하는(`git commit`) 두 번의 명령을 한 번으로 해결한다.
 - `-a` 옵션을 쓰면 수정된 모든 Tracked 파일이 자동으로 커밋에 포함된다. 커밋할 필요가 없는 파일도 함께 커밋될 수 있으므로 주의해야 한다(권장하지 않음).
-- ⚠ **주의**: 강의 자료에는 "`-a`는 `.gitignore`도 무시하고 전체를 커밋한다"고 되어 있으나, `-a`는 **이미 Tracked인 파일의 수정 · 삭제**만 자동으로 Stage한다. Untracked 파일(새 파일, `.gitignore`로 제외한 파일)은 포함되지 않으므로 새 파일은 먼저 `git add`해야 한다.
+- ⚠ **주의**: `-a`는 **이미 Tracked인 파일의 수정 · 삭제**만 자동으로 Stage한다. Untracked 파일(새 파일, `.gitignore`로 제외한 파일)은 포함되지 않으므로 새 파일은 먼저 `git add`해야 한다.
 
 ---
 

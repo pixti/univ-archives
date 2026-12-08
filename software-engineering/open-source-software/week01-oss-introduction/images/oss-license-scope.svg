@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8.0 -1.9 890.0 321.3" width="890" height="321">
+<rect x="8.0" y="-1.9" width="890.0" height="321.3" fill="white"/>
+<text x="120.0" y="22" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="17" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">GPL</text>
+<rect x="20" y="40" width="200" height="230" rx="8" stroke="#495057" fill="#f8f9fa" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="30" y="54" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">배포하는 프로그램</text>
+<text x="342.0" y="22" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="17" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">LGPL</text>
+<rect x="242" y="40" width="200" height="230" rx="8" stroke="#495057" fill="#f8f9fa" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="252" y="54" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">배포하는 프로그램</text>
+<text x="564.0" y="22" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="17" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">MPL</text>
+<rect x="464" y="40" width="200" height="230" rx="8" stroke="#495057" fill="#f8f9fa" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="474" y="54" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">배포하는 프로그램</text>
+<text x="786.0" y="22" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="17" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">BSD · Apache</text>
+<rect x="686" y="40" width="200" height="230" rx="8" stroke="#495057" fill="#f8f9fa" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="696" y="54" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">배포하는 프로그램</text>
+<rect x="40" y="72" width="160" height="70" rx="6" stroke="#e8590c" fill="#fff4e6" stroke-width="1.5"/>
+<text x="120.0" y="107.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">자체 개발 코드</text>
+<rect x="40" y="152" width="160" height="70" rx="6" stroke="#e8590c" fill="#fff4e6" stroke-width="1.5"/>
+<text x="120.0" y="187.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">GPL 코드 (일부라도)</text>
+<text x="120.0" y="248" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">→ 프로그램 전체 공개</text>
+<rect x="262" y="72" width="160" height="50" rx="6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="342.0" y="97.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">자체 개발 코드</text>
+<rect x="262" y="132" width="160" height="40" rx="6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="342.0" y="152.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">LGPL Lib. (그대로 사용)</text>
+<rect x="262" y="182" width="160" height="40" rx="6" stroke="#e8590c" fill="#fff4e6" stroke-width="1.5"/>
+<text x="342.0" y="202.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">수정 · 파생 LGPL Lib.</text>
+<text x="342.0" y="242" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">그대로 쓰면 사용 사실만 명시</text>
+<text x="342.0" y="258" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">→ 수정 · 파생 Lib.만 공개</text>
+<path d="M478,74 L516,74 L530,88 L530,144 L478,144 Z" stroke="#212529" stroke-width="1.4" fill="white" stroke-linejoin="round"/>
+<path d="M516,74 L516,88 L530,88" stroke="#212529" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+<text x="504.0" y="111.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">자체</text>
+<path d="M538,74 L576,74 L590,88 L590,144 L538,144 Z" stroke="#212529" stroke-width="1.4" fill="white" stroke-linejoin="round"/>
+<path d="M576,74 L576,88 L590,88" stroke="#212529" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+<text x="564.0" y="111.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">자체</text>
+<path d="M598,74 L636,74 L650,88 L650,144 L598,144 Z" stroke="#e8590c" stroke-width="1.4" fill="#fff4e6" stroke-linejoin="round"/>
+<path d="M636,74 L636,88 L650,88" stroke="#e8590c" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+<text x="624.0" y="111.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">MPL 원본</text>
+<path d="M478,156 L516,156 L530,170 L530,226 L478,226 Z" stroke="#e8590c" stroke-width="1.4" fill="#fff4e6" stroke-linejoin="round"/>
+<path d="M516,156 L516,170 L530,170" stroke="#e8590c" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+<text x="504.0" y="193.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">MPL 원본</text>
+<path d="M538,156 L576,156 L590,170 L590,226 L538,226 Z" stroke="#e8590c" stroke-width="1.4" fill="#fff4e6" stroke-linejoin="round"/>
+<path d="M576,156 L576,170 L590,170" stroke="#e8590c" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+<text x="564.0" y="193.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">자체+MPL</text>
+<path d="M598,156 L636,156 L650,170 L650,226 L598,226 Z" stroke="#212529" stroke-width="1.4" fill="white" stroke-linejoin="round"/>
+<path d="M636,156 L636,170 L650,170" stroke="#212529" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+<text x="624.0" y="193.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">자체</text>
+<text x="564.0" y="248" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">→ MPL 코드가 든 파일만 공개</text>
+<rect x="706" y="72" width="160" height="70" rx="6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="786.0" y="107.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">자체 개발 코드</text>
+<rect x="706" y="152" width="160" height="70" rx="6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="786.0" y="178.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">BSD · Apache 코드</text>
+<text x="786.0" y="196.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">(수정해도)</text>
+<text x="786.0" y="240" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">저작권 표시 · 라이선스 문장 유지</text>
+<text x="786.0" y="258" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">→ 공개 의무 없음</text>
+<rect x="300" y="292" width="18" height="14" rx="2" stroke="#e8590c" fill="#fff4e6" stroke-width="1.3"/>
+<text x="324" y="299" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">소스 코드를 공개해야 하는 부분</text>
+<rect x="540" y="292" width="18" height="14" rx="2" stroke="#212529" fill="white" stroke-width="1.3"/>
+<text x="564" y="299" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">공개하지 않아도 되는 부분</text>
+</svg>

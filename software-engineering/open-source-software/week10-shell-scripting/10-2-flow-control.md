@@ -244,17 +244,7 @@ done
 
 - 조건식이 **거짓(FALSE)인 동안** 반복한다. 즉 조건이 참이 되면 멈춘다. `while`과 조건이 반대이다.
 
-```mermaid
-flowchart LR
-    subgraph W["while"]
-        wc{"조건식"} -->|참| wb["문장들"] --> wc
-        wc -->|거짓| we["done 다음"]
-    end
-    subgraph U["until"]
-        uc{"조건식"} -->|거짓| ub["문장들"] --> uc
-        uc -->|참| ue["done 다음"]
-    end
-```
+![while과 until의 반복 조건](images/while-until.svg)
 
 ```bash
 #!/bin/bash
@@ -372,3 +362,207 @@ Select Command:
 4) quit
 #?                       ← 번호를 입력하는 프롬프트 (PS3)
 ```
+
+---
+
+## 연습문제
+
+**01.** 다음 조건식을 쉘의 조건식으로 쓰시오.
+
+1. `$A`가 `$B`보다 크거나 같다.
+2. `$n`이 0이 아니다.
+3. 문자열 `$str`이 비어 있다.
+4. `data.txt`가 존재하는 일반 파일이다.
+5. `backup`이 존재하는 디렉터리이다.
+
+<details><summary>풀이</summary>
+
+1. `[ $A -ge $B ]`
+2. `[ $n -ne 0 ]`
+3. `[ -z "$str" ]`
+4. `[ -f data.txt ]`
+5. `[ -d backup ]`
+
+</details>
+
+**02.** `if [$A -gt $B]; then echo big; fi`를 실행하면 오류가 난다. 이유를 쓰고 고치시오.
+
+<details><summary>풀이</summary>
+
+`[`도 명령이므로 대괄호와 조건식 사이에 **공백**이 있어야 한다. `[$A`를 한 단어로 읽어 명령을 찾지 못한다.
+
+```bash
+if [ $A -gt $B ]; then echo big; fi
+```
+
+</details>
+
+**03.** 다음 스크립트의 출력을 쓰시오.
+
+```bash
+#!/bin/bash
+for n in {1..10..3}
+do
+    echo -n "$n "
+done
+echo
+for ((i=5; i>0; i-=2)); do echo -n "$i "; done
+echo
+```
+
+<details><summary>풀이</summary>
+
+```text
+1 4 7 10 
+5 3 1 
+```
+
+</details>
+
+**04.** 다음 스크립트의 출력을 쓰시오.
+
+```bash
+#!/bin/bash
+cnt=0
+sum=0
+while [ $cnt -lt 5 ]
+do
+    cnt=`expr $cnt + 1`
+    sum=`expr $sum + $cnt`
+done
+echo "cnt=$cnt sum=$sum"
+```
+
+<details><summary>풀이</summary>
+
+```text
+cnt=5 sum=15
+```
+
+cnt가 1, 2, 3, 4, 5가 되면서 sum에 더해지고, cnt가 5가 되면 조건이 거짓이 되어 끝난다.
+
+</details>
+
+**05.** 4번 스크립트의 `while`을 `until`로 바꾸어 같은 결과를 내도록 조건식을 쓰시오.
+
+<details><summary>풀이</summary>
+
+```bash
+until [ $cnt -ge 5 ]
+```
+
+`while`은 계속할 조건(`-lt 5`)을, `until`은 멈출 조건(`-ge 5`)을 쓴다.
+
+</details>
+
+**06.** 다음 스크립트를 `./svc.sh stop`, `./svc.sh reload`로 실행했을 때 각각의 출력을 쓰시오.
+
+```bash
+#!/bin/bash
+case $1 in
+    start) echo "service start..";;
+    stop) echo "service stop..";;
+    restart) echo "service restart..";;
+    *) echo "invalid argument..";;
+esac
+```
+
+<details><summary>풀이</summary>
+
+- `./svc.sh stop` → `service stop..`
+- `./svc.sh reload` → `invalid argument..` (어느 패턴과도 일치하지 않아 `*)`가 실행된다)
+
+</details>
+
+**07.** 정수 하나를 입력받아 양수이면 `positive`, 음수이면 `negative`, 0이면 `zero`를 출력하는 스크립트를 작성하시오.
+
+<details><summary>풀이</summary>
+
+```bash
+#!/bin/bash
+echo -n "number: "; read n
+if [ $n -gt 0 ]; then
+    echo "positive"
+elif [ $n -lt 0 ]; then
+    echo "negative"
+else
+    echo "zero"
+fi
+```
+
+</details>
+
+**08.** 1부터 입력한 수 N까지의 합을 구해 출력하는 스크립트를 `while`을 사용하여 작성하시오.
+
+<details><summary>풀이</summary>
+
+```bash
+#!/bin/bash
+echo -n "N: "; read N
+i=1
+sum=0
+while [ $i -le $N ]
+do
+    sum=`expr $sum + $i`
+    i=`expr $i + 1`
+done
+echo "1부터 $N까지의 합: $sum"
+```
+
+</details>
+
+**09.** 현재 디렉터리의 `.sh` 파일마다 실행 권한을 주고 `파일명: done`을 출력하는 스크립트를 `for`를 사용하여 작성하시오.
+
+<details><summary>풀이</summary>
+
+```bash
+#!/bin/bash
+for f in `ls *.sh`
+do
+    chmod 755 $f
+    echo "$f: done"
+done
+```
+
+`for f in *.sh`처럼 메타 문자로 목록을 만들어도 된다.
+
+</details>
+
+**10.** 2단부터 9단까지, 각 단의 9개 식을 한 줄에 탭으로 구분하여 출력하는 구구단 스크립트를 중첩 `for`로 작성하시오.
+
+<details><summary>풀이</summary>
+
+```bash
+#!/bin/bash
+for i in {2..9}
+do
+    for j in {1..9}
+    do
+        echo -ne "$i x $j = `expr $i \* $j`\t"
+    done
+    echo
+done
+```
+
+`-n`은 줄바꿈을 하지 않고, `-e`는 `\t`를 탭으로 해석한다.
+
+</details>
+
+**11.** `select`와 `case`를 사용하여 `date`, `who`, `quit` 메뉴를 보여 주고, 고른 명령을 실행하며 `quit`을 고르면 끝나는 스크립트를 작성하시오.
+
+<details><summary>풀이</summary>
+
+```bash
+#!/bin/bash
+select cmd in date who quit
+do
+    case $cmd in
+        date) date;;
+        who) who;;
+        quit) break;;
+        *) echo "invalid..";;
+    esac
+done
+```
+
+</details>

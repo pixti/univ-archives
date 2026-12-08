@@ -159,6 +159,8 @@ void copy(char from[], char to[])
 | 링크만 진행 | `gcc -o main main.o copy.o` | 실행 파일 `main` 생성 |
 | 컴파일과 링크를 동시에 진행 | `gcc -o main *.c` | 실행 파일 `main` 생성 |
 
+![다중 모듈의 컴파일과 링크](images/gcc-build.svg)
+
 ### 다중 모듈 프로그램 작성 시 오류: 헤더 파일 중복 포함
 
 `main.h`가 `copy.h`를 포함하고, `copy.h`가 다시 `main.h`를 포함하면 서로를 끝없이 포함하게 된다.
@@ -269,15 +271,7 @@ copy.o: copy.c copy.h
 	gcc -c copy.c
 ```
 
-```mermaid
-flowchart BT
-    mc["main.c"] --> mo["main.o"]
-    mh["main.h"] --> mo
-    cc["copy.c"] --> co["copy.o"]
-    ch["copy.h"] --> co
-    mo --> m["main"]
-    co --> m
-```
+![makefile의 의존 관계와 부분 재빌드](images/make-deps.svg)
 
 - make는 대상 파일보다 의존 파일이 **더 최근에 수정되었을 때만** 그 명령을 다시 실행한다. 그래서 `copy.c`만 고치면 `copy.o`와 `main`만 다시 만든다.
 
@@ -327,3 +321,132 @@ $(TARGET): $(OBJS)
 | `all` | `make`만 입력했을 때 만드는 대상. 첫 번째 대상이 기본 대상이다. |
 | `clean` | `make clean`으로 실행하며, 빌드 산출물(`.o`, 실행 파일)을 지운다. |
 | `$@` | 현재 대상의 이름(여기서는 `$(TARGET)`) |
+
+---
+
+## 연습문제
+
+**01.** 다음 일을 하는 `gcc` 명령을 쓰시오.
+
+1. `hello.c`를 컴파일하고 링크하여 기본 이름의 실행 파일을 만든다.
+2. `long.c`를 컴파일만 하여 목적 파일을 만든다.
+3. 목적 파일 `long.o`를 링크하여 실행 파일 `long`을 만든다.
+4. `main.c`, `copy.c`를 한 번에 빌드하여 실행 파일 `main`을 만든다.
+
+<details><summary>풀이</summary>
+
+1. `gcc hello.c` (실행 파일 `a.out`, 실행은 `./a.out`)
+2. `gcc -c long.c` (`long.o` 생성)
+3. `gcc -o long long.o`
+4. `gcc -o main main.c copy.c` (또는 `gcc -o main *.c`)
+
+</details>
+
+**02.** 단일 모듈 프로그램의 단점과, 이를 다중 모듈 프로그램으로 나누었을 때의 장점을 쓰시오.
+
+<details><summary>풀이</summary>
+
+- 단점: 코드 재사용이 어렵고(함수를 쓰려면 코드를 복사해야 한다), 여러 사람이 함께 개발하기 어렵다.
+- 장점: 기능별로 파일을 나누어 다른 프로그램에서 재사용할 수 있고, 여러 사람이 파일을 나누어 개발할 수 있다. 바뀐 파일만 다시 컴파일하면 된다.
+
+</details>
+
+**03.** `main.h`가 `copy.h`를 포함하고 `copy.h`가 `main.h`를 포함하여 `#include nested depth 200 exceeds maximum` 오류가 났다. 해결 방법 두 가지를 쓰고, `copy.h`에 적용한 코드를 쓰시오.
+
+<details><summary>풀이</summary>
+
+1. 헤더 파일 맨 위에 `#pragma once`를 쓴다.
+2. `#ifndef` · `#define` · `#endif`로 감싼다(조건부 컴파일, include guard).
+
+```c
+/* copy.h */
+#ifndef __COPY_H__
+#define __COPY_H__
+#include "main.h"
+void copy(char from[], char to[]);
+#endif
+```
+
+처음 포함될 때 `__COPY_H__`가 정의되므로 두 번째부터는 `#ifndef`가 거짓이 되어 내용이 건너뛰어진다.
+
+</details>
+
+**04.** make가 필요한 이유를 쓰고, makefile의 기본 형식을 쓰시오. 또 명령 줄을 공백으로 들여쓰면 어떻게 되는지 쓰시오.
+
+<details><summary>풀이</summary>
+
+- 대규모 프로그램은 헤더 · 소스 · 목적 · 실행 파일의 모든 관계와 경로를 기억해야 해서 직접 컴파일하기 어렵다. make는 파일의 **상호 의존 관계를 파악**하여 실행 파일을 쉽게 만들어 준다.
+- 형식:
+
+```make
+대상리스트: 의존리스트
+	명령리스트
+```
+
+- 명령 줄은 반드시 **탭**으로 시작해야 하며, 공백으로 들여쓰면 `missing separator` 오류가 난다.
+
+</details>
+
+**05.** 다음 makefile로 `make`를 실행한 뒤 `copy.c`만 수정하고 다시 `make`를 실행했다. 두 번째 `make`에서 실행되는 명령을 순서대로 쓰시오.
+
+```make
+main: main.o copy.o
+	gcc -o main main.o copy.o
+main.o: main.c main.h
+	gcc -c main.c
+copy.o: copy.c copy.h
+	gcc -c copy.c
+```
+
+<details><summary>풀이</summary>
+
+```text
+gcc -c copy.c
+gcc -o main main.o copy.o
+```
+
+make는 의존 파일이 대상보다 최근에 수정된 경우에만 다시 만든다. `main.o`는 의존 파일이 바뀌지 않았으므로 다시 컴파일하지 않는다.
+
+</details>
+
+**06.** `main.c`, `first.c`, `second.c`로 이루어진 프로그램을 빌드하는 makefile을 다음 조건으로 작성하시오.
+
+- 변수 `CC`(gcc), `OBJS`(목적 파일 목록), `TARGET`(main)을 쓴다.
+- `make`만 입력하면 `main`을 만든다.
+- `make clean`으로 목적 파일과 실행 파일을 지운다.
+
+<details><summary>풀이</summary>
+
+```make
+CC=gcc
+OBJS=main.o first.o second.o
+TARGET=main
+
+all: $(TARGET)
+
+$(TARGET): $(OBJS)
+	$(CC) -o $@ $(OBJS)
+
+main.o: main.c
+	$(CC) -c main.c
+first.o: first.c
+	$(CC) -c first.c
+second.o: second.c
+	$(CC) -c second.c
+
+clean:
+	rm -f *.o
+	rm -f $(TARGET)
+```
+
+`$@`는 현재 대상의 이름(`main`)이다. 명령 줄은 탭으로 시작한다.
+
+</details>
+
+**07.** makefile 이름이 `mybuild.mak`일 때 빌드하는 명령을 쓰시오.
+
+<details><summary>풀이</summary>
+
+`make -f mybuild.mak`
+
+</details>

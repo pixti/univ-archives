@@ -120,13 +120,7 @@ tar 기능[옵션] [아카이브 파일] 파일명
 - 파일을 압축하면 **원본 파일의 이름이 바뀐다**(뒤에 확장자가 붙고 원본은 사라진다).
 - **디렉터리를 압축하려면** `tar`로 아카이브를 만든 뒤 압축한다.
 
-```mermaid
-flowchart LR
-    F["여러 파일 · 디렉터리"] -->|"tar cvf"| T["a.tar<br/>(묶기만)"]
-    T -->|"gzip"| G["a.tar.gz<br/>(압축)"]
-    F -->|"tar cvzf (한 번에)"| G
-    G -->|"tar xvzf"| F
-```
+![tar로 묶기와 gzip으로 압축하기](images/tar-gzip.svg)
 
 | 하는 일 | gzip | bzip2 |
 |---|---|---|
@@ -135,3 +129,91 @@ flowchart LR
 | 압축 해제 | `gunzip *.gz` | `bunzip2 *.bz2` |
 
 - ★ `tar`는 여러 파일을 **묶기만** 하고, `gzip` · `bzip2`는 **파일 하나를 압축**한다. 그래서 디렉터리는 `tar`로 묶은 뒤 압축한다.
+
+---
+
+## 연습문제
+
+**01.** 리눅스 패키지 관리의 핵심 역할을 쓰고, 패키지 관리 도구를 저수준 도구와 고수준 도구로 나누어 설명하시오.
+
+<details><summary>풀이</summary>
+
+- 핵심 역할: 하나의 패키지가 다른 패키지나 공유 라이브러리에 의존하는 **의존성 문제를 해결**하는 것
+- **저수준 도구**: 실제 패키지의 설치, 업데이트, 삭제를 수행한다(`dpkg`, `rpm`).
+- **고수준 도구**: 의존성 해결, 패키지 검색 등을 제공한다(`apt`, `apt-get`, `yum`, `dnf`, `zypper`).
+
+</details>
+
+**02.** 다음 빈칸을 채우시오.
+
+| 배포판 | 패키지 파일 | 저수준 도구 | 고수준 도구 |
+|---|---|---|---|
+| Debian 계열 (Ubuntu) | (1) | (2) | (3) |
+| RedHat 계열 (Fedora, CentOS) | (4) | (5) | (6) |
+
+<details><summary>풀이</summary>
+
+(1) `.deb` (2) `dpkg` (3) `apt-get` / `apt-cache` / `apt` (4) `.rpm` (5) `rpm` (6) `yum`, `dnf`
+
+</details>
+
+**03.** 우분투에서 다음 일을 하는 명령을 쓰시오.
+
+1. 저장소의 패키지 목록을 갱신한다.
+2. `gcc` 패키지를 설치한다.
+3. 내려받은 `app.deb` 파일을 직접 설치한다.
+4. 설치된 패키지를 모두 업그레이드한다.
+
+<details><summary>풀이</summary>
+
+1. `sudo apt update`
+2. `sudo apt install gcc`
+3. `sudo dpkg -i app.deb`
+4. `sudo apt upgrade`
+
+</details>
+
+**04.** 다음 일을 하는 `tar` 명령을 쓰시오.
+
+1. 현재 디렉터리의 `.txt` 파일들을 `text.tar`로 묶는다(처리 과정 출력).
+2. `text.tar`에 들어 있는 파일 목록을 본다.
+3. `text.tar`에 `.dat` 파일들을 추가한다.
+4. `text.tar`를 현재 디렉터리에 푼다.
+5. `project` 디렉터리를 gzip으로 압축한 `project.tar.gz`로 만든다.
+6. `project.tar.gz`를 푼다.
+
+<details><summary>풀이</summary>
+
+1. `tar cvf text.tar *.txt`
+2. `tar tvf text.tar`
+3. `tar rvf text.tar *.dat`
+4. `tar xvf text.tar`
+5. `tar cvzf project.tar.gz project`
+6. `tar xvzf project.tar.gz`
+
+</details>
+
+**05.** `gzip report` 디렉터리 압축이 되지 않는 이유를 쓰고, 디렉터리를 압축하는 방법을 쓰시오.
+
+<details><summary>풀이</summary>
+
+`gzip`은 **파일 하나씩** 압축하는 명령이라 디렉터리를 하나로 압축할 수 없다. `tar`로 디렉터리를 하나의 아카이브 파일로 묶은 뒤 압축한다.
+
+```bash
+$ tar cvf report.tar report
+$ gzip report.tar          # report.tar.gz
+```
+
+또는 `tar cvzf report.tar.gz report`로 한 번에 한다.
+
+</details>
+
+**06.** 현재 디렉터리에 `a.txt`, `b.txt`가 있다. `gzip a.txt`, `bzip2 b.txt`를 실행한 뒤 `ls`의 결과를 쓰고, 압축을 풀지 않고 `a.txt`의 내용을 보는 명령과 두 파일의 압축을 푸는 명령을 쓰시오.
+
+<details><summary>풀이</summary>
+
+- `ls` 결과: `a.txt.gz  b.txt.bz2` (압축하면 원본 이름 뒤에 확장자가 붙고 원본은 사라진다)
+- 내용 보기: `zcat a.txt.gz`
+- 압축 풀기: `gunzip a.txt.gz`, `bunzip2 b.txt.bz2`
+
+</details>

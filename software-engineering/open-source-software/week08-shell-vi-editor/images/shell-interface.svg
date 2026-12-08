@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8.0 26.6 814.0 132.2" width="814" height="132">
+<rect x="8.0" y="26.6" width="814.0" height="132.2" fill="white"/>
+<rect x="20" y="40" width="130" height="56" rx="6" stroke="#f08c00" fill="#fff9db" stroke-width="1.5"/>
+<text x="85.0" y="68.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">사용자</text>
+<rect x="240" y="40" width="130" height="56" rx="6" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="305.0" y="68.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">쉘 (bash)</text>
+<rect x="460" y="40" width="130" height="56" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="525.0" y="68.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">커널</text>
+<rect x="680" y="40" width="130" height="56" rx="6" stroke="#212529" fill="#f1f3f5" stroke-width="1.5"/>
+<text x="745.0" y="68.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">하드웨어</text>
+<line x1="150" y1="58" x2="240" y2="58" stroke="#f08c00" stroke-width="1.4"/>
+<path d="M240,58 L232.9,61.8 L232.9,54.2 Z" stroke="#f08c00" stroke-width="1" fill="#f08c00" stroke-linejoin="round"/>
+<text x="195.0" y="47" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#f08c00" font-weight="normal">명령 입력</text>
+<line x1="240" y1="80" x2="150" y2="80" stroke="#2f9e44" stroke-width="1.4"/>
+<path d="M150,80 L157.1,76.2 L157.1,83.8 Z" stroke="#2f9e44" stroke-width="1" fill="#2f9e44" stroke-linejoin="round"/>
+<text x="195" y="94" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="normal">결과 출력</text>
+<line x1="370" y1="58" x2="460" y2="58" stroke="#1c7ed6" stroke-width="1.4"/>
+<path d="M460,58 L452.9,61.8 L452.9,54.2 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<text x="415.0" y="47" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">시스템 호출</text>
+<line x1="460" y1="80" x2="370" y2="80" stroke="#1c7ed6" stroke-width="1.4"/>
+<path d="M370,80 L377.1,76.2 L377.1,83.8 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<text x="415" y="94" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">결과</text>
+<line x1="590" y1="68" x2="680" y2="68" stroke="#212529" stroke-width="1.4"/>
+<path d="M680,68 L672.9,71.8 L672.9,64.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<text x="635.0" y="57" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">제어</text>
+<text x="305" y="120" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="normal">명령 해석</text>
+<text x="305" y="138" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="normal">fork() → exec()</text>
+</svg>

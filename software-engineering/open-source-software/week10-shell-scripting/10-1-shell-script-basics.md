@@ -36,14 +36,7 @@ fi
    - `-rw-rw-r--` → `-rwx--x--x`(711) 또는 `-rwxr-xr-x`(755)
 4. 쉘 스크립트를 실행하고 수정한다.
 
-```mermaid
-flowchart LR
-    A["① vi name.sh<br/>작성"] --> B["② .sh로 저장"]
-    B --> C["③ chmod 711 · 755<br/>실행 권한"]
-    C --> D["④ ./name.sh<br/>실행"]
-    D -->|오류 · 수정| A
-    B -.->|"bash name.sh<br/>(실행 권한 없어도 됨)"| D
-```
+![쉘 스크립트 작성과 실행 절차](images/script-workflow.svg)
 
 ```text
 oss@Ubuntu:~$ vi name.sh
@@ -244,3 +237,152 @@ scale=10; 4*a(1)
   ```bash
   pi=$(echo "scale=10; 4*a(1)" | bc -l)    # 파이 값 얻기
   ```
+
+---
+
+## 연습문제
+
+**01.** `hello.sh`를 작성했더니 권한이 `-rw-rw-r--`이다. 이 스크립트를 실행하는 방법 두 가지를 명령으로 쓰고, 차이를 설명하시오.
+
+<details><summary>풀이</summary>
+
+1. `chmod 755 hello.sh` 다음 `./hello.sh` (실행 권한이 필요하다. 현재 디렉터리는 `PATH`에 없으므로 `./`를 붙인다)
+2. `bash hello.sh` (쉘에 파일을 인자로 넘기므로 실행 권한이 없어도 된다)
+
+</details>
+
+**02.** 스크립트 첫 줄의 `#!/bin/bash`가 하는 일을 쓰고, 첫 줄이 아닌 곳의 `#`은 무엇인지 쓰시오.
+
+<details><summary>풀이</summary>
+
+- `#!`(셔뱅) 뒤에 이 스크립트를 실행할 **인터프리터의 경로**를 지정한다. `#!/bin/bash`는 배시 쉘로 실행한다.
+- 첫 줄이 아닌 곳의 `#`은 **주석**이다.
+
+</details>
+
+**03.** 다음 스크립트의 출력을 쓰시오.
+
+```bash
+#!/bin/bash
+a="hello"
+b=10
+echo "$a ... $b"
+echo '$a ... $b'
+b=$a
+echo "$a ... $b"
+```
+
+<details><summary>풀이</summary>
+
+```text
+hello ... 10
+$a ... $b
+hello ... hello
+```
+
+작은따옴표 안의 `$a`는 값으로 바뀌지 않는다.
+
+</details>
+
+**04.** 다음 스크립트를 `./args.sh one two three`로 실행했을 때의 출력을 쓰시오.
+
+```bash
+#!/bin/bash
+echo $0
+echo $1 $3
+echo $#
+echo $@
+```
+
+<details><summary>풀이</summary>
+
+```text
+./args.sh
+one three
+3
+one two three
+```
+
+</details>
+
+**05.** 다음 스크립트의 출력을 쓰시오.
+
+```bash
+#!/bin/bash
+a=17
+b=5
+echo `expr $a + $b`
+echo `expr $a \* $b`
+echo `expr $a / $b`
+echo `expr $a % $b`
+echo `expr $a+$b`
+```
+
+<details><summary>풀이</summary>
+
+```text
+22
+85
+3
+2
+17+5
+```
+
+`expr`의 나눗셈은 정수 나눗셈이다. 마지막 줄은 공백이 없어 `17+5`를 문자열 하나로 보고 그대로 출력한다.
+
+</details>
+
+**06.** 다음 코드의 잘못된 곳을 모두 찾아 고치시오.
+
+```bash
+#!/bin/bash
+a = 10
+b=20
+c=`expr $a*$b`
+echo $c
+```
+
+<details><summary>풀이</summary>
+
+```bash
+#!/bin/bash
+a=10
+b=20
+c=`expr $a \* $b`
+echo $c
+```
+
+- `=` 양쪽에 공백을 두면 `a`를 명령으로 해석한다.
+- `expr`에서는 연산자 양쪽에 공백이 있어야 하고, 곱셈은 `\*`로 쓴다(`*`는 메타 문자).
+
+</details>
+
+**07.** 이름과 나이를 입력받아 `oss님은 내년에 21살입니다.`처럼 출력하는 스크립트를 작성하시오. 입력 안내 문구 뒤에서 줄을 바꾸지 않는다.
+
+<details><summary>풀이</summary>
+
+```bash
+#!/bin/bash
+echo -n "이름: "
+read name
+echo -n "나이: "
+read age
+next=`expr $age + 1`
+echo "${name}님은 내년에 ${next}살입니다."
+```
+
+변수 이름 바로 뒤에 글자가 붙을 때는 `${name}`처럼 중괄호로 변수 이름의 끝을 표시한다.
+
+</details>
+
+**08.** 다음을 `bc`로 계산하는 명령을 쓰시오.
+
+1. 1/3을 소수점 이하 4자리까지
+2. 원주율(`4*a(1)`)을 소수점 이하 10자리까지 구해 변수 `pi`에 저장
+
+<details><summary>풀이</summary>
+
+1. `echo "scale=4; 1/3" | bc` → `.3333`
+2. `pi=$(echo "scale=10; 4*a(1)" | bc -l)` (`a()`는 수학 라이브러리 함수라 `-l`이 필요하다)
+
+</details>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8.0 -1.8 644.0 244.2" width="644" height="244">
+<rect x="8.0" y="-1.8" width="644.0" height="244.2" fill="white"/>
+<text x="20" y="20" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="bold">방법 1: echo + 명령 치환</text>
+<rect x="20" y="36" width="250" height="54" rx="6" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="145.0" y="63.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">add() { echo `expr $1 + $2`; }</text>
+<line x1="270" y1="63" x2="400" y2="63" stroke="#2f9e44" stroke-width="1.4"/>
+<path d="M400,63 L392.9,66.8 L392.9,59.2 Z" stroke="#2f9e44" stroke-width="1" fill="#2f9e44" stroke-linejoin="round"/>
+<text x="335.0" y="52" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="normal">표준 출력 &quot;300&quot;</text>
+<rect x="400" y="36" width="240" height="54" rx="6" stroke="#2f9e44" fill="white" stroke-width="1.5"/>
+<text x="520.0" y="54.5" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">result=`add 100 200`</text>
+<text x="520.0" y="71.5" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">echo $result → 300</text>
+<text x="20" y="128" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="bold">방법 2: return + $?</text>
+<rect x="20" y="144" width="250" height="54" rx="6" stroke="#e8590c" fill="#fff4e6" stroke-width="1.5"/>
+<text x="145.0" y="171.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">add() { return `expr $1 + $2`; }</text>
+<line x1="270" y1="171" x2="400" y2="171" stroke="#e8590c" stroke-width="1.4"/>
+<path d="M400,171 L392.9,174.8 L392.9,167.2 Z" stroke="#e8590c" stroke-width="1" fill="#e8590c" stroke-linejoin="round"/>
+<text x="335.0" y="160" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="normal">종료 상태 (0~255)</text>
+<rect x="400" y="144" width="240" height="54" rx="6" stroke="#e8590c" fill="white" stroke-width="1.5"/>
+<text x="520.0" y="162.5" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">add 200 55; echo $? → 255</text>
+<text x="520.0" y="179.5" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">add 200 56; echo $? → 0</text>
+<text x="330" y="222" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">256 이상은 256으로 나눈 나머지가 된다 → 계산 결과는 echo로 돌려준다</text>
+</svg>

@@ -70,11 +70,7 @@ oss@Ubuntu:~$ ls -aF /
 
 ### 파일 상세 정보(`ls -l`)의 의미
 
-```text
-[종류][접근권한] [링크수] [소유자] [소속그룹] [크기] [수정시간]     [파일명]
--     rw-rw-r--  1        oss      oss        10     9월 14 16:31  readme.txt
-d     rwx------  5        oss      oss        4096   9월 12 21:51  snap
-```
+![ls -l 출력의 각 필드: 파일 종류, 접근 권한, 하드 링크 수, 소유자, 소속 그룹, 크기, 수정 시간, 파일명](images/ls-l-fields.svg)
 
 | 종류 기호 | 의미 |
 |---|---|
@@ -86,7 +82,6 @@ d     rwx------  5        oss      oss        4096   9월 12 21:51  snap
 | `p` | 파이프 파일 (프로세스 간 통신에 사용되는 특수 파일) |
 | `s` | 소켓 파일 (네트워크 통신에 사용되는 특수 파일) |
 
-- ⚠ **주의**: 강의 자료에는 `c`를 "섹터 단위로 읽고 쓰는 문자 장치 파일"이라고 적었다. 문자 장치(character device)는 데이터를 **문자(바이트) 단위**로 순차적으로 주고받는 장치이고, 섹터 · 블록 단위로 읽고 쓰는 것은 `b`(블록 장치)이다.
 
 ---
 
@@ -231,19 +226,8 @@ lrwxrwxrwx 1 oss oss  10  9월 20 15:30 text1.sl -> dir1/text1
 
 - inode는 [4-1](4-1-linux-files.md#5-linux-파일-시스템의-파일-구조)에서 "파일 = 파일명 + inode + 데이터 블록"으로 배운 구조체이다. 하드 링크는 파일명만 하나 더 붙이고 같은 inode를 쓰기 때문에 inode 번호가 같다.
 
-```mermaid
-flowchart LR
-    subgraph H["하드 링크 (ln)"]
-        t1["text1"] --> I1["inode 302005"]
-        t1ln["text1.ln"] --> I1
-        I1 --> D1[("데이터 블록")]
-    end
-    subgraph S["심볼릭 링크 (ln -s)"]
-        sl["text1.sl"] --> I2["inode (별개)"]
-        I2 --> D2["내용: 원본 경로<br/>dir1/text1"]
-        D2 -.->|경로를 따라감| t1
-    end
-```
+![하드 링크는 같은 inode를 공유하고, 심볼릭 링크는 원본 경로를 내용으로 가진 별개의 파일이다](images/hard-vs-symbolic-link.svg)
+
 
 | 구분 | 하드 링크 | 심볼릭 링크 |
 |---|---|---|
@@ -322,3 +306,153 @@ find [경로] [검색 조건] [동작]
 |---|---|---|
 | `whereis [옵션] 파일` | `/bin`, `/usr/bin`, `/etc`, `/usr/etc`, `/sbin`, `/usr/sbin`, `/usr/share/man` 등 **정해진 디렉터리**에서만 검색한다. 실행 파일, 소스, 매뉴얼 파일의 위치를 함께 보여 준다. | `whereis mv`<br>`whereis ls grep find firefox` |
 | `which 명령` | **PATH 환경 변수**로 지정된 경로에서 실행 파일을 검색한다. | `which mv`<br>`which ls grep find firefox` |
+
+---
+
+## 연습문제
+
+**01.** 다음 일을 하는 명령을 쓰시오.
+
+1. 현재 작업 디렉터리의 절대 경로를 출력한다.
+2. 어디에 있든 홈 디렉터리로 이동한다.
+3. 루트 디렉터리의 모든 파일을 숨김 파일과 종류 기호(`/`, `@`, `*`)를 붙여 나열한다.
+4. `/etc` 디렉터리 **자체**의 상세 정보를 출력한다(그 안의 파일 목록이 아니라).
+5. 현재 디렉터리 아래의 하위 디렉터리까지 모두 나열한다.
+
+<details><summary>풀이</summary>
+
+1. `pwd`
+2. `cd`
+3. `ls -aF /`
+4. `ls -ld /etc`
+5. `ls -R`
+
+</details>
+
+**02.** 다음 명령을 차례로 실행할 때 실패하는 명령을 고르고, 실패하지 않게 고치시오.
+
+```bash
+$ mkdir dir5/dir6/dir7
+$ rmdir dir5
+```
+
+<details><summary>풀이</summary>
+
+- `mkdir dir5/dir6/dir7`: 중간 디렉터리 `dir5`, `dir6`이 없으므로 실패한다. → `mkdir -p dir5/dir6/dir7`
+- `rmdir dir5`: `dir5`가 비어 있지 않으므로 실패한다. → `rmdir -p dir5/dir6/dir7` 또는 `rm -r dir5`
+
+</details>
+
+**03.** 다음 상황에 알맞은 명령을 쓰시오.
+
+1. `/etc/services`처럼 긴 파일을 앞뒤로 이동하면서 읽고 싶다.
+2. `/etc/hosts`의 내용을 행 번호를 붙여 출력하고 싶다.
+3. 계속 줄이 추가되는 로그 파일 `/var/log/syslog`를 실시간으로 지켜보고 싶다.
+4. `/etc/passwd`의 마지막 5행만 보고 싶다.
+
+<details><summary>풀이</summary>
+
+1. `less /etc/services`
+2. `cat -n /etc/hosts`
+3. `tail -f /var/log/syslog` (`Ctrl+C`로 끝낸다)
+4. `tail -5 /etc/passwd`
+
+</details>
+
+**04.** 현재 디렉터리에 파일 `text1`과 디렉터리 `dir1`, `dir2`가 있다. 다음 명령의 결과를 쓰시오.
+
+1. `cp text1 dir1`
+2. `cp text1 dir1/text2`
+3. `cp dir1 dir3`
+4. `cp -r dir1 dir3`
+5. `mv text1 data1`
+6. `mv dir2 dir4`
+
+<details><summary>풀이</summary>
+
+1. `dir1` 안에 같은 이름 `text1`으로 복사된다(`dir1/text1`).
+2. `dir1` 안에 `text2`라는 이름으로 복사된다.
+3. 디렉터리는 그냥 복사할 수 없어 **실패**한다.
+4. `dir1`과 그 안의 내용 전체가 `dir3`으로 복사된다.
+5. 같은 디렉터리 안에서 옮기므로 `text1`의 이름이 `data1`로 바뀐다.
+6. 디렉터리 이름이 `dir4`로 바뀐다(`mv`는 `-r`이 필요 없다).
+
+</details>
+
+**05.** 내용이 있는 디렉터리 `old`를 지우려고 한다. 항목마다 지울지 확인하면서 지우는 명령을 쓰시오. 또 리눅스에서 `rm`을 조심해서 써야 하는 이유를 쓰시오.
+
+<details><summary>풀이</summary>
+
+- `rm -ri old`
+- 리눅스에는 휴지통이 없어 `rm`으로 지운 파일은 복구하기 어렵다.
+
+</details>
+
+**06.** 다음 명령을 실행한 뒤 `ls -il`을 실행하였다. 물음에 답하시오.
+
+```bash
+$ ln data data.ln
+$ ln -s data data.sl
+```
+
+1. `data`와 inode 번호가 같은 파일은?
+2. `data`의 링크 수는 몇이 되는가? (처음에는 1)
+3. 파일 종류가 `l`로 표시되는 파일은?
+4. `rm data`를 실행한 뒤 `cat data.ln`과 `cat data.sl`의 결과는 각각 어떻게 되는가?
+
+<details><summary>풀이</summary>
+
+1. `data.ln` (하드 링크는 같은 inode를 쓴다)
+2. **2** (하드 링크를 만들면 링크 수가 늘고, 심볼릭 링크는 늘리지 않는다)
+3. `data.sl` (`data.sl -> data`로 표시된다)
+4. `cat data.ln`은 **원래 내용이 그대로 출력**된다. `cat data.sl`은 가리키던 경로 `data`가 없으므로 **파일이 없다는 오류**가 난다.
+
+</details>
+
+**07.** `touch` 명령이 하는 두 가지 일을 쓰고, `memo.txt`의 수정 시간을 12월 25일 18시 30분으로 바꾸는 명령을 쓰시오.
+
+<details><summary>풀이</summary>
+
+- 파일이 없으면 **빈 파일을 만들고**, 있으면 **수정 시간을 현재 시각으로** 바꾼다.
+- `touch -t 12251830 memo.txt`
+
+</details>
+
+**08.** 다음 일을 하는 명령을 쓰시오.
+
+1. `/etc/passwd`에서 `oss`가 들어 있는 행을 행 번호와 함께 출력한다.
+2. 현재 디렉터리의 `.txt` 파일 중 `HTTP`가 들어 있는 **파일 이름만** 출력한다.
+3. `ps -ef` 결과에서 `grep`이 들어 있지 않은 행만 출력한다.
+
+<details><summary>풀이</summary>
+
+1. `grep -n oss /etc/passwd`
+2. `grep -l HTTP *.txt`
+3. `ps -ef | grep -v grep`
+
+</details>
+
+**09.** 다음 일을 하는 `find` 명령을 쓰시오.
+
+1. `/bin` 아래에서 이름이 `ls`인 파일을 찾는다.
+2. `/home` 아래에서 `root`가 소유한 파일을 찾는다.
+3. 현재 디렉터리 아래에서 크기가 5 MB보다 큰 일반 파일을 찾는다.
+4. `/tmp` 아래에서 `root`가 소유한 파일을 찾아 하나씩 확인하면서 삭제한다.
+
+<details><summary>풀이</summary>
+
+1. `find /bin -name ls`
+2. `find /home -user root`
+3. `find . -type f -size +5M`
+4. `find /tmp -user root -ok rm {} \;` (확인 없이 지우려면 `-ok` 대신 `-exec`)
+
+</details>
+
+**10.** `whereis ls`와 `which ls`의 차이를 검색 위치와 출력 내용으로 설명하시오.
+
+<details><summary>풀이</summary>
+
+- `whereis`: `/bin`, `/usr/bin`, `/usr/share/man` 등 **정해진 디렉터리**에서 찾고, 실행 파일 · 소스 · 매뉴얼 파일의 위치를 함께 보여 준다.
+- `which`: **PATH 환경 변수**에 지정된 경로에서 찾고, 실제로 실행될 실행 파일의 경로만 보여 준다.
+
+</details>

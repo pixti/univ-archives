@@ -62,14 +62,7 @@
 - **마운트 포인트(mount point)**: 파일 시스템이 연결되는 디렉터리
 - **`/etc/fstab`**: 파일 시스템 마운트 설정 파일. 리눅스가 부팅할 때 자동으로 마운트되게 하려면 여기에 설정한다.
 
-```mermaid
-flowchart TD
-    R["/ (루트 파일 시스템, ext4)"] --> home["/home"]
-    R --> etc["/etc"]
-    R --> mnt["/mnt"]
-    mnt --> usb["/mnt/usb<br/>마운트 포인트"]
-    dev[("/dev/sdb1<br/>다른 파일 시스템")] -.->|"mount /dev/sdb1 /mnt/usb"| usb
-```
+![새 디스크 /dev/sdb1의 파일 시스템을 루트 파일 시스템의 /mnt/hdd1 디렉터리에 연결하는 마운트](images/mount.svg)
 
 ```text
 oss@Ubuntu:~$ cat /etc/fstab
@@ -168,3 +161,103 @@ oss@Ubuntu:~$ sudo badblocks /dev/sda1
 oss@Ubuntu:~$ sudo badblocks -v /dev/sda1        ← 자세히 출력
 oss@Ubuntu:~$ sudo badblocks -o bad.out /dev/sda1 ← 결과를 파일로 저장
 ```
+
+---
+
+## 연습문제
+
+**01.** ext2, ext3, ext4의 차이를 한 가지씩 쓰시오. 또 저널링이 무엇인지 설명하시오.
+
+<details><summary>풀이</summary>
+
+- **ext2**: ext의 문제(inode 갱신, 단편화 등)를 대부분 해결했다.
+- **ext3**: ext2와 호환되면서 **저널링**을 도입해 복구 기능을 강화했다.
+- **ext4**: ext2 · ext3와 호환되며 **블록 그룹**으로 관리하고, 1 EB 이상의 볼륨과 16 TB 이상의 파일을 지원한다.
+- **저널링**: 파일 시스템을 바꾸기 전에 바꿀 내용을 저널(로그)에 먼저 기록해 두는 방식이다. 갑자기 전원이 꺼져도 저널을 보고 빠르게 복구할 수 있다.
+
+</details>
+
+**02.** 다음 가상 파일 시스템의 용도를 쓰시오.
+
+1. proc
+2. tmpfs
+3. swap
+
+<details><summary>풀이</summary>
+
+1. 커널의 현재 상태를 나타내는 파일을 가진다(`/proc`).
+2. 메모리에 임시 파일을 저장하며, 재시작하면 내용이 없어진다(`/run`).
+3. 스왑 영역을 관리한다(우분투 17.04부터는 스왑 파일을 쓴다).
+
+</details>
+
+**03.** 마운트와 마운트 포인트를 설명하고, 부팅할 때 자동으로 마운트되게 하려면 어느 파일에 설정하는지 쓰시오.
+
+<details><summary>풀이</summary>
+
+- **마운트**: 파일 시스템을 디렉터리 계층 구조의 특정 디렉터리에 연결하는 것
+- **마운트 포인트**: 파일 시스템이 연결되는 디렉터리
+- 자동 마운트 설정 파일: `/etc/fstab`
+
+</details>
+
+**04.** 다음 일을 하는 명령을 쓰시오.
+
+1. 현재 마운트되어 있는 정보를 본다.
+2. USB 장치 `/dev/sdb1`을 `/mnt/usb`에 마운트한다.
+3. CD-ROM `/dev/cdrom`을 파일 시스템 종류를 iso9660으로 지정하여 `/mnt/cdrom`에 마운트한다.
+4. `/mnt/usb`의 마운트를 해제한다.
+
+<details><summary>풀이</summary>
+
+1. `mount`
+2. `sudo mount /dev/sdb1 /mnt/usb`
+3. `sudo mount -t iso9660 /dev/cdrom /mnt/cdrom`
+4. `sudo umount /mnt/usb` (또는 `sudo umount /dev/sdb1`)
+
+</details>
+
+**05.** `/etc/fstab`의 다음 줄에서 각 항목의 의미를 쓰시오.
+
+```text
+/dev/sdb1  /data  ext4  defaults  0  2
+```
+
+<details><summary>풀이</summary>
+
+- `/dev/sdb1`: 마운트할 장치
+- `/data`: 마운트 포인트
+- `ext4`: 파일 시스템 종류
+- `defaults`: 마운트 옵션
+- `0`: dump 불가
+- `2`: 부팅할 때 `fsck`로 점검하며, 루트가 아닌 파일 시스템이다(루트는 1, 점검하지 않으면 0).
+
+</details>
+
+**06.** `df`와 `du`의 차이를 쓰고, 다음 일을 하는 명령을 쓰시오.
+
+1. 파일 시스템별 사용량을 종류와 함께 알기 쉬운 단위로 출력한다.
+2. 사용자 `oss`의 홈 디렉터리 전체 사용량을 알기 쉬운 단위로 출력한다.
+
+<details><summary>풀이</summary>
+
+- `df`는 **파일 시스템 전체**의 사용량과 남은 공간을, `du`는 **특정 디렉터리**가 차지한 용량을 본다.
+
+1. `df -Th`
+2. `du -sh ~oss`
+
+</details>
+
+**07.** 다음 일을 하는 명령을 쓰시오.
+
+1. `/dev/sda1`의 파티션 정보를 출력한다.
+2. `/dev/sda1`의 파일 시스템을 강제로 점검하고 자동 복구한다.
+3. `/dev/sda1`의 배드 블록을 검사하여 결과를 `bad.out`에 저장한다.
+
+<details><summary>풀이</summary>
+
+1. `sudo fdisk -l /dev/sda1` (디스크 전체는 `sudo fdisk -l /dev/sda`)
+2. `sudo fsck -fa /dev/sda1`
+3. `sudo badblocks -o bad.out /dev/sda1`
+
+</details>

@@ -6,10 +6,7 @@
 
 ## 1. LINUX 시스템의 부팅 과정
 
-```mermaid
-flowchart LR
-    P["Power ON"] --> B["ROM BIOS"] --> L["Boot Loader"] --> K["Kernel<br>Initialization"] --> S["systemd<br>Service"] --> G["login<br>prompt"]
-```
+![부팅 과정: Power ON, ROM BIOS(PC 부팅), Boot Loader, Kernel 초기화, systemd, login(LINUX 부팅)](images/boot-sequence.svg)
 
 - Power ON → ROM BIOS까지는 **PC 부팅**, Boot Loader부터 login prompt까지는 **LINUX 부팅** 단계이다.
 - 부트 로더가 불러오는 커널이 운영체제의 핵심이다(운영체제 [2-3](../../../computer-systems/operating-systems/week02-os-introduction/2-3-kernel.md#1-커널이란)). 커널이 처음 실행하는 systemd(PID 1)가 모든 프로세스의 조상이 되고([운영체제 4-1](../../../computer-systems/operating-systems/week04-process-thread/4-1-process.md#5-프로세스-계층-구조)), 부팅 중에 `/etc/fstab`에 적힌 파일 시스템을 자동으로 마운트한다([6-3](6-3-filesystem.md#4-파일-시스템-마운트)).
@@ -131,3 +128,94 @@ oss@Ubuntu:~$ ls -lF /etc/init.d
 | in.telnetd | 원격 접속 서비스 제공 |
 
 - 💡 데몬 이름은 대부분 **`d`(daemon)** 로 끝난다.
+
+---
+
+## 연습문제
+
+**01.** 리눅스 시스템의 부팅 과정 여섯 단계를 순서대로 쓰고, PC 부팅과 LINUX 부팅으로 나누시오.
+
+<details><summary>풀이</summary>
+
+Power ON → ROM BIOS → Boot Loader → Kernel Initialization → systemd Service → login prompt
+
+- **PC 부팅**: Power ON \~ ROM BIOS
+- **LINUX 부팅**: Boot Loader \~ login prompt
+
+</details>
+
+**02.** ROM-BIOS 단계에서 하는 일을 순서대로 쓰고, MBR이 무엇인지 쓰시오.
+
+<details><summary>풀이</summary>
+
+1. 하드웨어 검사(메모리, 디스크, 키보드 등)
+2. CMOS에 지정된 부팅 순서에 따라 부팅 장치 선택
+3. 부팅 장치의 첫 섹터 512 B(MBR)를 읽어 메모리에 적재
+4. MBR에서 부트 로더의 위치를 찾아 메모리에 적재
+
+**MBR**(Master Boot Record)은 부트 로더의 위치를 저장한 부팅 장치의 첫 섹터이다.
+
+</details>
+
+**03.** 부트 로더가 하는 일 두 가지와 대표적인 부트 로더 두 가지를 쓰시오. 또 로딩되는 커널 파일의 위치를 쓰시오.
+
+<details><summary>풀이</summary>
+
+- 하는 일: 여러 운영체제가 설치되어 있으면 **선택 메뉴**를 보여 주고, **리눅스 커널을 메모리에 로딩**한다.
+- 대표 부트 로더: **GRUB**, **LILO**
+- 커널 파일: `/boot/vmlinuz-버전명` (`/boot/vmlinuz`는 실제 로드할 커널을 가리키는 링크)
+
+</details>
+
+**04.** 모든 프로세스와 데몬의 조상이 되는 두 프로세스의 이름과 PID를 쓰시오. 또 `ps -ef`에서 커널 스레드를 알아보는 방법을 쓰시오.
+
+<details><summary>풀이</summary>
+
+- **systemd**(PID 1), **kthreadd**(PID 2)
+- 커널 스레드는 PID가 낮고 이름이 **대괄호(`[]`)** 로 표시된다.
+
+</details>
+
+**05.** 런 레벨 0, 1, 5, 6의 의미를 쓰시오. 또 런 레벨별 스크립트 파일은 어떤 파일인지 쓰시오.
+
+<details><summary>풀이</summary>
+
+- 0: 시스템 종료
+- 1(S): 응급 복구 모드(단일 사용자 모드)
+- 5: 그래피컬 다중 사용자 모드
+- 6: 재시작
+
+런 레벨별 스크립트(`/etc/rcN.d`)는 `/etc/init.d`에 있는 스크립트를 가리키는 **심볼릭 링크**이다.
+
+</details>
+
+**06.** 리눅스를 종료하는 명령을 세 가지 쓰시오.
+
+<details><summary>풀이</summary>
+
+`sudo shutdown now`, `sudo init 0`, `systemctl isolate poweroff.target`, `poweroff -p`, `halt -p` 중 세 가지
+
+</details>
+
+**07.** 다음 데몬이 제공하는 서비스를 쓰시오.
+
+> crond, sshd, httpd, named, syslogd
+
+<details><summary>풀이</summary>
+
+- crond: 주기적으로 실행하도록 예약한 명령 실행
+- sshd: 원격 보안 접속
+- httpd: 웹 서비스
+- named: DNS 서비스
+- syslogd: 로그 기록
+
+</details>
+
+**08.** 부팅 중에 커널이 실행한 서비스 과정을 확인하는 방법과, 실행된 서비스 목록을 보는 명령을 쓰시오.
+
+<details><summary>풀이</summary>
+
+- 실행 과정: `dmesg` 명령 또는 `/var/log/bootstrap.log` 파일
+- 서비스 목록: `sudo systemctl -a`
+
+</details>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5.9 8.0 657.9 202.4" width="658" height="202">
+<rect x="-5.9" y="8.0" width="657.9" height="202.4" fill="white"/>
+<rect x="20" y="70" width="110" height="44" rx="6" stroke="#f08c00" fill="#fff9db" stroke-width="1.5"/>
+<text x="75.0" y="92.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">readme.txt</text>
+<text x="75" y="56" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">파일명 (디렉터리 항목)</text>
+<line x1="130" y1="92" x2="210" y2="92" stroke="#212529" stroke-width="1.4"/>
+<path d="M210,92 L202.9,95.8 L202.9,88.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<text x="170.0" y="81" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">inode 번호</text>
+<rect x="210" y="20" width="230" height="150" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="325" y="38" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">inode 302005</text>
+<rect x="222" y="52" width="206" height="24" rx="6" stroke="#1c7ed6" fill="white" stroke-width="1"/>
+<text x="325.0" y="64.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">파일 종류 · 크기</text>
+<rect x="222" y="80" width="206" height="24" rx="6" stroke="#1c7ed6" fill="white" stroke-width="1"/>
+<text x="325.0" y="92.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">소유자 · 그룹 · 접근 권한</text>
+<rect x="222" y="108" width="206" height="24" rx="6" stroke="#1c7ed6" fill="white" stroke-width="1"/>
+<text x="325.0" y="120.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">변경 시간 · 링크 수</text>
+<rect x="222" y="136" width="206" height="24" rx="6" stroke="#1c7ed6" fill="white" stroke-width="1"/>
+<text x="325.0" y="148.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">데이터 블록 주소 ─</text>
+<rect x="520" y="30" width="120" height="38" rx="6" stroke="#212529" fill="#f1f3f5" stroke-width="1.5"/>
+<text x="580.0" y="49.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">데이터 블록</text>
+<path d="M428,148 Q466.7,91.7 520,49" stroke="#212529" stroke-width="1.5" fill="none"/>
+<path d="M520,49 L516.8,56.3 L512.1,50.5 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<rect x="520" y="80" width="120" height="38" rx="6" stroke="#212529" fill="#f1f3f5" stroke-width="1.5"/>
+<text x="580.0" y="99.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">데이터 블록</text>
+<path d="M428,148 Q473.1,121.7 520,99" stroke="#212529" stroke-width="1.5" fill="none"/>
+<path d="M520,99 L515.3,105.5 L512.0,98.7 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<rect x="520" y="130" width="120" height="38" rx="6" stroke="#212529" fill="#f1f3f5" stroke-width="1.5"/>
+<text x="580.0" y="149.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">데이터 블록</text>
+<path d="M428,148 Q473.9,154.5 520,149" stroke="#212529" stroke-width="1.5" fill="none"/>
+<path d="M520,149 L513.4,153.6 L512.5,146.1 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<text x="580" y="190" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">실제 내용</text>
+</svg>
