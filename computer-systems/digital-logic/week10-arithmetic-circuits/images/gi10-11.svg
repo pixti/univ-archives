@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-44.7 -12.0 209.4 104.0" width="209" height="104">
+<rect x="-44.7" y="-12.0" width="209.4" height="104.0" fill="white"/>
+<rect x="0" y="0" width="120" height="80" rx="3" stroke="#212529" fill="#e7f5ff" stroke-width="1.6"/>
+<line x1="-18" y1="26.666666666666668" x2="0" y2="26.666666666666668" stroke="#212529" stroke-width="1.6"/>
+<line x1="-18" y1="53.333333333333336" x2="0" y2="53.333333333333336" stroke="#212529" stroke-width="1.6"/>
+<line x1="120" y1="26.666666666666668" x2="138" y2="26.666666666666668" stroke="#212529" stroke-width="1.6"/>
+<line x1="120" y1="53.333333333333336" x2="138" y2="53.333333333333336" stroke="#212529" stroke-width="1.6"/>
+<text x="60.0" y="40.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">반가산기</text>
+<text x="-24" y="26.666666666666668" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">X</text>
+<text x="-24" y="53.333333333333336" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">Y</text>
+<text x="144" y="26.666666666666668" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">S</text>
+<text x="144" y="53.333333333333336" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">C</text>
+</svg>

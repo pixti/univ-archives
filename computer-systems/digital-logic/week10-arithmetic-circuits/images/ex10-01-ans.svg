@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12.0 -53.2 576.7 451.2" width="577" height="451">
+<rect x="-12.0" y="-53.2" width="576.7" height="451.2" fill="white"/>
+<text x="0" y="-30" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">(a) 반감산기</text>
+<path d="M110,46.0 Q128.0,76.0 110,106.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M117,46.0 Q147.0,46.0 167,76.0 Q147.0,106.0 117,106.0 Q135.0,76.0 117,46.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<line x1="96" y1="66.0" x2="118.0" y2="66.0" stroke="#212529" stroke-width="1.6"/>
+<line x1="96" y1="86.0" x2="118.0" y2="86.0" stroke="#212529" stroke-width="1.6"/>
+<line x1="167" y1="76.0" x2="181" y2="76.0" stroke="#212529" stroke-width="1.6"/>
+<path d="M117,126.0 L137.0,126.0 A30.0,30.0 0 0 1 137.0,186.0 L117,186.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<line x1="103" y1="146.0" x2="117" y2="146.0" stroke="#212529" stroke-width="1.6"/>
+<line x1="103" y1="166.0" x2="117" y2="166.0" stroke="#212529" stroke-width="1.6"/>
+<line x1="167" y1="156.0" x2="181" y2="156.0" stroke="#212529" stroke-width="1.6"/>
+<path d="M36.0,66.0 L96.0,66.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M58.0,86.0 L96.0,86.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M36.0,146.0 L103.0,146.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M58.0,166.0 L103.0,166.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M36.0,24.0 L36.0,146.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M58.0,24.0 L58.0,166.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="112.4" cy="146.0" r="4.6" stroke="#212529" fill="white" stroke-width="1.6"/>
+<circle cx="58" cy="86.0" r="3.2" stroke="#212529" fill="#212529" stroke-width="1"/>
+<circle cx="36" cy="66.0" r="3.2" stroke="#212529" fill="#212529" stroke-width="1"/>
+<text x="36" y="12.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">A</text>
+<text x="58" y="12.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">B</text>
+<path d="M181.0,76.0 L203.0,76.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="210" y="76.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">D</text>
+<path d="M181.0,156.0 L203.0,156.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="210" y="156.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">K</text>
+<text x="0" y="216.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">(b) 반감산기 2개로 만든 전감산기</text>
+<rect x="70" y="246.0" width="100" height="70" rx="3" stroke="#212529" fill="#e7f5ff" stroke-width="1.6"/>
+<line x1="52" y1="269.3333333333333" x2="70" y2="269.3333333333333" stroke="#212529" stroke-width="1.6"/>
+<text x="76" y="269.3333333333333" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">A</text>
+<line x1="52" y1="292.6666666666667" x2="70" y2="292.6666666666667" stroke="#212529" stroke-width="1.6"/>
+<text x="76" y="292.6666666666667" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">B</text>
+<line x1="170" y1="269.3333333333333" x2="188" y2="269.3333333333333" stroke="#212529" stroke-width="1.6"/>
+<text x="164" y="269.3333333333333" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">K</text>
+<line x1="170" y1="292.6666666666667" x2="188" y2="292.6666666666667" stroke="#212529" stroke-width="1.6"/>
+<text x="164" y="292.6666666666667" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">D</text>
+<text x="120" y="281.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">반감산기</text>
+<text x="46" y="269.3333333333333" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">A</text>
+<text x="46" y="292.6666666666667" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">B</text>
+<rect x="250" y="316.0" width="100" height="70" rx="3" stroke="#212529" fill="#e7f5ff" stroke-width="1.6"/>
+<line x1="232" y1="339.3333333333333" x2="250" y2="339.3333333333333" stroke="#212529" stroke-width="1.6"/>
+<text x="256" y="339.3333333333333" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">A</text>
+<line x1="232" y1="362.6666666666667" x2="250" y2="362.6666666666667" stroke="#212529" stroke-width="1.6"/>
+<text x="256" y="362.6666666666667" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">B</text>
+<line x1="350" y1="339.3333333333333" x2="368" y2="339.3333333333333" stroke="#212529" stroke-width="1.6"/>
+<text x="344" y="339.3333333333333" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">D</text>
+<line x1="350" y1="362.6666666666667" x2="368" y2="362.6666666666667" stroke="#212529" stroke-width="1.6"/>
+<text x="344" y="362.6666666666667" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">K</text>
+<text x="300" y="351.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">반감산기</text>
+<path d="M188.0,292.7 L215.0,292.7 L215.0,339.3 L232.0,339.3" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="200" y="282.6666666666667" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">D₁</text>
+<path d="M40.0,362.7 L232.0,362.7" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="34" y="362.6666666666667" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">Kᵢ</text>
+<path d="M440,284.0 Q470.0,284.0 490,306.0 Q470.0,328.0 440,328.0 Q453.2,306.0 440,284.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<line x1="426" y1="298.6666666666667" x2="445.8666666666667" y2="298.6666666666667" stroke="#212529" stroke-width="1.6"/>
+<line x1="426" y1="313.3333333333333" x2="445.8666666666667" y2="313.3333333333333" stroke="#212529" stroke-width="1.6"/>
+<line x1="490" y1="306.0" x2="504" y2="306.0" stroke="#212529" stroke-width="1.6"/>
+<path d="M188.0,269.3 L410.0,269.3 L410.0,298.7 L426.0,298.7" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="200" y="259.3333333333333" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">K₁</text>
+<path d="M368.0,362.7 L398.0,362.7 L398.0,313.3 L426.0,313.3" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="385" y="374.6666666666667" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">K₂</text>
+<path d="M504.0,306.0 L524.0,306.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="530" y="306.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">Kₒ</text>
+<path d="M368.0,339.3 L380.0,339.3" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="386" y="339.3333333333333" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">D</text>
+</svg>

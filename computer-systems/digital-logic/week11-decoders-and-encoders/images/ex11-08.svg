@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-21.1 -20.4 328.1 163.5" width="328" height="164">
+<rect x="-21.1" y="-20.4" width="328.1" height="163.5" fill="white"/>
+<path d="M2,0 L7.0,-5.0 L43.0,-5.0 L48,0 L43.0,5.0 L7.0,5.0 Z" stroke="#ced4da" stroke-width="1.2" fill="#f8f9fa" stroke-linejoin="round"/>
+<text x="25.0" y="0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">a</text>
+<path d="M50,2 L55.0,7.0 L55.0,83.0 L50,88 L45.0,83.0 L45.0,7.0 Z" stroke="#ced4da" stroke-width="1.2" fill="#f8f9fa" stroke-linejoin="round"/>
+<text x="50" y="45.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">b</text>
+<path d="M2,90 L7.0,85.0 L43.0,85.0 L48,90 L43.0,95.0 L7.0,95.0 Z" stroke="#ced4da" stroke-width="1.2" fill="#f8f9fa" stroke-linejoin="round"/>
+<text x="25.0" y="90" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">c</text>
+<path d="M0,2 L5.0,7.0 L5.0,83.0 L0,88 L-5.0,83.0 L-5.0,7.0 Z" stroke="#ced4da" stroke-width="1.2" fill="#f8f9fa" stroke-linejoin="round"/>
+<text x="0" y="45.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">d</text>
+<path d="M2,45.0 L7.0,40.0 L43.0,40.0 L48,45.0 L43.0,50.0 L7.0,50.0 Z" stroke="#ced4da" stroke-width="1.2" fill="#f8f9fa" stroke-linejoin="round"/>
+<text x="25.0" y="45.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">e</text>
+<text x="25" y="122" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">5-세그먼트</text>
+<path d="M132,0 L137.0,-5.0 L173.0,-5.0 L178,0 L173.0,5.0 L137.0,5.0 Z" stroke="#c92a2a" stroke-width="1.2" fill="#ff8787" stroke-linejoin="round"/>
+<path d="M180,2 L185.0,7.0 L185.0,83.0 L180,88 L175.0,83.0 L175.0,7.0 Z" stroke="#ced4da" stroke-width="1.2" fill="#f8f9fa" stroke-linejoin="round"/>
+<path d="M132,90 L137.0,85.0 L173.0,85.0 L178,90 L173.0,95.0 L137.0,95.0 Z" stroke="#c92a2a" stroke-width="1.2" fill="#ff8787" stroke-linejoin="round"/>
+<path d="M130,2 L135.0,7.0 L135.0,83.0 L130,88 L125.0,83.0 L125.0,7.0 Z" stroke="#c92a2a" stroke-width="1.2" fill="#ff8787" stroke-linejoin="round"/>
+<path d="M132,45.0 L137.0,40.0 L173.0,40.0 L178,45.0 L173.0,50.0 L137.0,50.0 Z" stroke="#c92a2a" stroke-width="1.2" fill="#ff8787" stroke-linejoin="round"/>
+<text x="155" y="122" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">E (짝수)</text>
+<path d="M242,0 L247.0,-5.0 L283.0,-5.0 L288,0 L283.0,5.0 L247.0,5.0 Z" stroke="#c92a2a" stroke-width="1.2" fill="#ff8787" stroke-linejoin="round"/>
+<path d="M290,2 L295.0,7.0 L295.0,83.0 L290,88 L285.0,83.0 L285.0,7.0 Z" stroke="#c92a2a" stroke-width="1.2" fill="#ff8787" stroke-linejoin="round"/>
+<path d="M242,90 L247.0,85.0 L283.0,85.0 L288,90 L283.0,95.0 L247.0,95.0 Z" stroke="#c92a2a" stroke-width="1.2" fill="#ff8787" stroke-linejoin="round"/>
+<path d="M240,2 L245.0,7.0 L245.0,83.0 L240,88 L235.0,83.0 L235.0,7.0 Z" stroke="#c92a2a" stroke-width="1.2" fill="#ff8787" stroke-linejoin="round"/>
+<path d="M242,45.0 L247.0,40.0 L283.0,40.0 L288,45.0 L283.0,50.0 L247.0,50.0 Z" stroke="#ced4da" stroke-width="1.2" fill="#f8f9fa" stroke-linejoin="round"/>
+<text x="265" y="122" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">O (홀수)</text>
+</svg>
