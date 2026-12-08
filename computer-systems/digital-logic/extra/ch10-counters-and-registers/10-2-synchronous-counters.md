@@ -191,7 +191,7 @@ T 플립플롭의 출력은 입력 주파수의 1/2이므로([14-2](../../week14
 
 <details><summary>풀이</summary>
 
-[9-3 9-3 1. JK 플립플롭을 이용한 설계](../ch09-sequential-circuits/9-3-sequential-circuit-design.md#1-jk-플립플롭을-이용한-설계) 순서대로 한다. 플립플롭을 C, B, A(C가 MSB)라 하고 [9-2 JK 플립플롭의 여기표](../ch09-sequential-circuits/9-2-excitation-tables.md#2-jk-플립플롭의-여기표)로 상태 여기표를 만든다. 쓰지 않는 110, 111은 무관항(×)이다.
+[9-3 JK 플립플롭을 이용한 설계](../ch09-sequential-circuits/9-3-sequential-circuit-design.md#1-jk-플립플롭을-이용한-설계) 순서대로 한다. 플립플롭을 C, B, A(C가 MSB)라 하고 [9-2 JK 플립플롭의 여기표](../ch09-sequential-circuits/9-2-excitation-tables.md#2-jk-플립플롭의-여기표)로 상태 여기표를 만든다. 쓰지 않는 110, 111은 무관항(×)이다.
 
 | 현재 CBA | 다음 CBA | J<sub>C</sub> K<sub>C</sub> | J<sub>B</sub> K<sub>B</sub> | J<sub>A</sub> K<sub>A</sub> |
 |:-:|:-:|:-:|:-:|:-:|

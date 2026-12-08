@@ -163,7 +163,7 @@ B(t+1) = A̅B̅ + B̅x + ABx̅ = (A̅ + x)B̅ + Ax̅B = (A̅ + x)B̅ + ‾(A̅ +
 - T<sub>A</sub> = A + B
 - T<sub>B</sub> = A̅ + B
 
-이다. T 플립플롭은 T = 1이면 반전하고 T = 0이면 유지한다([14-2 14-2 1. 게이티드 T 플립플롭](../../week14-jk-t-flipflops-async/14-2-t-flipflop.md#1-게이티드-t-플립플롭)).
+이다. T 플립플롭은 T = 1이면 반전하고 T = 0이면 유지한다([14-2 게이티드 T 플립플롭](../../week14-jk-t-flipflops-async/14-2-t-flipflop.md#1-게이티드-t-플립플롭)).
 
 | 현재 A B | T<sub>A</sub> | T<sub>B</sub> | 다음 A B |
 |:-:|:-:|:-:|:-:|
@@ -187,7 +187,7 @@ B(t+1) = A̅B̅ + B̅x + ABx̅ = (A̅ + x)B̅ + Ax̅B = (A̅ + x)B̅ + ‾(A̅ +
 
 <details><summary>풀이</summary>
 
-z = Q이므로 전가산기([10-1 10-1 3. 전가산기](../../week10-arithmetic-circuits/10-1-half-and-full-adders.md#3-전가산기))의 식에 z 대신 Q를 넣으면 된다.
+z = Q이므로 전가산기([10-1 전가산기](../../week10-arithmetic-circuits/10-1-half-and-full-adders.md#3-전가산기))의 식에 z 대신 Q를 넣으면 된다.
 
 - S = x ⊕ y ⊕ Q
 - D = C = xy + xQ + yQ, 따라서 Q(t+1) = xy + xQ + yQ
@@ -235,7 +235,7 @@ z = Q이므로 전가산기([10-1 10-1 3. 전가산기](../../week10-arithmetic-
 | 1 1 | 0 | 1 0 | 0 0 | 1 1 | 0 |
 | 1 1 | 1 | 1 0 | 1 1 | 1 0 | 1 |
 
-JK 동작은 [14-1 14-1 진리표 · 특성표 · 특성 방정식](../../week14-jk-t-flipflops-async/14-1-jk-flipflop.md#진리표--특성표--특성-방정식)대로 읽었다. 화살표에는 "x/F"를 적는다.
+JK 동작은 [14-1 진리표 · 특성표 · 특성 방정식](../../week14-jk-t-flipflops-async/14-1-jk-flipflop.md#진리표--특성표--특성-방정식)대로 읽었다. 화살표에는 "x/F"를 적는다.
 
 ![연습문제 03 풀이 상태도. 00은 x = 0이면 01, 01은 x = 0이면 10 · x = 1이면 11, 10은 x = 0이면 00 · x = 1이면 01, 11은 x = 1이면 10으로 가고 나머지는 제자리이다.](images/ex09-03-ans.svg)
 
@@ -283,7 +283,7 @@ z<sub>2</sub> = Q는 상태 자체이므로 원 안의 값과 같다. Q(t+1)은 
 
 <details><summary>풀이</summary>
 
-D 플립플롭은 다음 상태가 D 입력과 같다([13-3 13-3 진리표 · 특성표 · 특성 방정식](../../week13-latches-sr-d-flipflops/13-3-d-flipflop.md#진리표--특성표--특성-방정식)).
+D 플립플롭은 다음 상태가 D 입력과 같다([13-3 진리표 · 특성표 · 특성 방정식](../../week13-latches-sr-d-flipflops/13-3-d-flipflop.md#진리표--특성표--특성-방정식)).
 
 - D<sub>A</sub> = ‾(Q<sub>B</sub>Q<sub>C</sub>), D<sub>B</sub> = Q<sub>A</sub>, D<sub>C</sub> = Q<sub>B</sub>
 
@@ -522,7 +522,7 @@ J<sub>B</sub> = x, K<sub>B</sub> = A
 
 <details><summary>정답과 풀이</summary>
 
-**③** — 두 회로를 가르는 기준은 기억 소자(메모리)의 유무이다([10-1 10-1 1. 조합논리회로](../../week10-arithmetic-circuits/10-1-half-and-full-adders.md#1-조합논리회로)). 궤환은 기억을 만드는 수단일 뿐이고, 어떤 게이트를 쓰는지와는 관계없다.
+**③** — 두 회로를 가르는 기준은 기억 소자(메모리)의 유무이다([10-1 조합논리회로](../../week10-arithmetic-circuits/10-1-half-and-full-adders.md#1-조합논리회로)). 궤환은 기억을 만드는 수단일 뿐이고, 어떤 게이트를 쓰는지와는 관계없다.
 
 </details>
 
@@ -604,7 +604,7 @@ J<sub>B</sub> = x, K<sub>B</sub> = A
 
 <details><summary>정답과 풀이</summary>
 
-**②** — 가산기는 입력만으로 합과 캐리가 정해지는 조합논리회로이다([10-1 10-1 3. 전가산기](../../week10-arithmetic-circuits/10-1-half-and-full-adders.md#3-전가산기)).
+**②** — 가산기는 입력만으로 합과 캐리가 정해지는 조합논리회로이다([10-1 전가산기](../../week10-arithmetic-circuits/10-1-half-and-full-adders.md#3-전가산기)).
 
 </details>
 

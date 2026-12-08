@@ -244,7 +244,7 @@ Q(t+1) = A · (B̅ + Q(t))이다.
 
 <details><summary>정답과 풀이</summary>
 
-**④** — 전가산기는 입력만으로 합과 캐리가 정해지는 조합논리회로이다([10-1 10-1 3. 전가산기](../week10-arithmetic-circuits/10-1-half-and-full-adders.md#3-전가산기)).
+**④** — 전가산기는 입력만으로 합과 캐리가 정해지는 조합논리회로이다([10-1 전가산기](../week10-arithmetic-circuits/10-1-half-and-full-adders.md#3-전가산기)).
 
 </details>
 
