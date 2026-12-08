@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4.4 10.0 254.5 71.2" width="255" height="71">
+<rect x="4.4" y="10.0" width="254.5" height="71.2" fill="white"/>
+<path d="M20.0,40.0 L40.0,40.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="20" cy="40" r="3.6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<circle cx="40" cy="40" r="3.6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<circle cx="100" cy="40" r="3.6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<line x1="43" y1="39" x2="104" y2="22" stroke="#212529" stroke-width="1.8"/>
+<text x="70.0" y="58" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">A</text>
+<path d="M100.0,40.0 L130.0,40.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="130" cy="40" r="3.6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<circle cx="190" cy="40" r="3.6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<line x1="133" y1="39" x2="194" y2="22" stroke="#212529" stroke-width="1.8"/>
+<text x="160.0" y="58" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">B</text>
+<path d="M190.0,40.0 L230.0,40.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="230" cy="40" r="3.6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="237" y="40" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">F</text>
+</svg>
