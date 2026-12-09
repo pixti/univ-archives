@@ -1,0 +1,3 @@
+this is a test
+score is good
+score is bad,   or   good?

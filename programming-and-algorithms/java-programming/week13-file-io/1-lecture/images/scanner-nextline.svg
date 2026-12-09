@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8.0 -5.8 833.8 160.6" width="834" height="161">
+<rect x="8.0" y="-5.8" width="833.8" height="160.6" fill="white"/>
+<text x="20" y="16" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="bold">파일 내용 : 77 ↵ hello ↵</text>
+<rect x="60" y="34" width="38" height="36" rx="6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="79.0" y="52.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">7</text>
+<rect x="100" y="34" width="38" height="36" rx="6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="119.0" y="52.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">7</text>
+<rect x="140" y="34" width="38" height="36" rx="6" stroke="#212529" fill="#fff4e6" stroke-width="1.5"/>
+<text x="159.0" y="52.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">↵</text>
+<rect x="180" y="34" width="38" height="36" rx="6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="199.0" y="52.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">h</text>
+<rect x="220" y="34" width="38" height="36" rx="6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="239.0" y="52.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">e</text>
+<rect x="260" y="34" width="38" height="36" rx="6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="279.0" y="52.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">l</text>
+<rect x="300" y="34" width="38" height="36" rx="6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="319.0" y="52.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">l</text>
+<rect x="340" y="34" width="38" height="36" rx="6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="359.0" y="52.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">o</text>
+<rect x="380" y="34" width="38" height="36" rx="6" stroke="#212529" fill="#fff4e6" stroke-width="1.5"/>
+<text x="399.0" y="52.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">↵</text>
+<path d="M62,76 L62,82 L136,82 L136,76" stroke="#1c7ed6" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="99.0" y="98" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">nextInt() → 77</text>
+<path d="M142,112 L142,118 L176,118 L176,112" stroke="#e8590c" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="159.0" y="134" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="normal">nextLine() → &quot;&quot;</text>
+<path d="M182,76 L182,82 L416,82 L416,76" stroke="#2f9e44" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="299.0" y="98" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="normal">next() → &quot;hello&quot;</text>
+<text x="470" y="52" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="normal">⚠ nextInt() 는 숫자만 읽고 ↵ 를 남긴다</text>
+<text x="470" y="72" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="normal">→ 바로 nextLine() 하면 남은 ↵ 까지만 읽어 빈 문자열</text>
+<text x="470" y="100" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="normal">해결 : next() 로 읽기,</text>
+<text x="470" y="120" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="normal">또는 nextLine() + Integer.parseInt()</text>
+</svg>

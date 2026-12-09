@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8.0 19.2 644.0 187.5" width="644" height="188">
+<rect x="8.0" y="19.2" width="644.0" height="187.5" fill="white"/>
+<rect x="20" y="40" width="150" height="110" rx="6" stroke="#212529" fill="#f1f3f5" stroke-width="1.5"/>
+<text x="95.0" y="85.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">파일</text>
+<text x="95.0" y="105.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">(디스크)</text>
+<rect x="470" y="40" width="170" height="110" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="555.0" y="85.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">자바 프로그램</text>
+<text x="555.0" y="105.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">(메모리)</text>
+<rect x="170" y="52" width="300" height="30" rx="14" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.4"/>
+<line x1="190" y1="67" x2="450" y2="67" stroke="#2f9e44" stroke-width="1.4"/>
+<path d="M450,67 L442.9,70.8 L442.9,63.2 Z" stroke="#2f9e44" stroke-width="1" fill="#2f9e44" stroke-linejoin="round"/>
+<text x="320" y="40" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="normal">입력 스트림 : InputStream / Reader  (read)</text>
+<rect x="170" y="108" width="300" height="30" rx="14" stroke="#e8590c" fill="#fff4e6" stroke-width="1.4"/>
+<line x1="450" y1="123" x2="190" y2="123" stroke="#e8590c" stroke-width="1.4"/>
+<path d="M190,123 L197.1,119.2 L197.1,126.8 Z" stroke="#e8590c" stroke-width="1" fill="#e8590c" stroke-linejoin="round"/>
+<text x="320" y="156" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="normal">출력 스트림 : OutputStream / Writer  (write)</text>
+<text x="330" y="186" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">스트림은 한 방향 통로 → 읽기와 쓰기에는 스트림을 따로 만든다</text>
+</svg>
