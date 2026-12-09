@@ -294,6 +294,43 @@ public static void main(String[] args) {
 
 ---
 
+## 더 알아보기: Map을 다루는 방법
+
+### 주요 메소드
+
+| 메소드 | 하는 일 | 돌려주는 값 |
+|---|---|---|
+| `put(k, v)` | 추가. 같은 키가 있으면 **값을 바꿈** | 이전 값 (없으면 `null`) |
+| `get(k)` | 값 조회 | 없으면 `null` |
+| `getOrDefault(k, d)` | 값 조회, 없으면 d | |
+| `containsKey(k)` / `containsValue(v)` | 키 / 값이 있는가 | `boolean` |
+| `remove(k)` | 삭제 | 지운 값 |
+| `keySet()` / `values()` / `entrySet()` | 키 집합 / 값 모음 / (키, 값) 쌍 집합 | |
+| `merge(k, 1, Integer::sum)` | 없으면 1, 있으면 기존 값 + 1 | |
+
+### 세 가지 반복 방법
+
+```java
+for (String k : map.keySet()) System.out.println(k + "=" + map.get(k));          // 키로 다시 찾음
+for (Map.Entry<String, Integer> e : map.entrySet())                            // 쌍을 한 번에 (권장)
+    System.out.println(e.getKey() + "=" + e.getValue());
+map.forEach((k, v) -> System.out.println(k + "=" + v));                        // 람다
+```
+
+### 단어 개수 세기 (가장 많이 나오는 Map 문제)
+
+```java
+Map<String, Integer> count = new HashMap<>();
+for (String w : words) count.put(w, count.getOrDefault(w, 0) + 1);
+// 또는 count.merge(w, 1, Integer::sum);
+```
+
+### TreeMap만의 메소드
+
+키가 정렬되어 있으므로 범위를 다룰 수 있다: `firstKey()`, `lastKey()`, `lastEntry()`, `headMap(k)`(k 미만), `tailMap(k)`(k 이상), `floorKey(k)`(k 이하 중 최대).
+
+---
+
 ## 연습문제
 
 **01.** 다음 코드의 실행 결과를 쓰시오.

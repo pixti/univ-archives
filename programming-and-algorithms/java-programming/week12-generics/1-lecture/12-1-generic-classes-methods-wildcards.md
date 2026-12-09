@@ -277,6 +277,55 @@ public class WildcardExample {
 
 ---
 
+## 더 알아보기: 지네릭을 쓰는 이유와 규칙
+
+### 지네릭이 없을 때의 문제
+
+```java
+ArrayList list = new ArrayList();      // raw 타입 : 무엇이든 Object 로 담는다
+list.add("hi");
+list.add(3);                            // 실수로 다른 타입을 넣어도 컴파일된다
+String s = (String) list.get(1);        // 실행 중 ClassCastException
+```
+
+지네릭 `ArrayList<String>`을 쓰면
+
+1. **타입 안전성**: `String`이 아닌 값을 넣으면 **컴파일 오류**로 미리 잡힌다.
+2. **형변환 불필요**: `get()`이 처음부터 `String`을 돌려준다.
+3. **코드 재사용**: 하나의 클래스 · 메소드로 여러 타입을 다룬다.
+
+### 이름 짓기 관례
+
+| 타입 변수 | 뜻 | 예 |
+|---|---|---|
+| `T` | Type | `Box<T>` |
+| `E` | Element | `List<E>` |
+| `K`, `V` | Key, Value | `Map<K, V>` |
+| `N` | Number | |
+
+### 지네릭의 제약
+
+| 할 수 없는 것 | 이유 · 대안 |
+|---|---|
+| 기본형 타입 인수 `List<int>` | 참조형만 된다 → `List<Integer>` (오토박싱) |
+| `new T()`, `new T[10]` | 실행 중에는 `T`의 정보가 지워진다(**타입 소거**) → `(T[]) new Object[10]` |
+| static 필드에 `T` 사용 | `T`는 객체마다 다를 수 있는데 static은 클래스에 하나뿐 |
+| `instanceof List<String>` | 실행 중에는 `List`인지만 알 수 있다 |
+
+### 불공변과 와일드카드
+
+`Integer`는 `Number`의 자식이지만 `List<Integer>`는 `List<Number>`의 자식이 **아니다**(불공변). `List<Number>`에는 `Double`도 넣을 수 있는데, 그 자리에 `List<Integer>`를 넘기면 안전하지 않기 때문이다.
+
+| 선언 | 받을 수 있는 것 | 꺼내기 (읽기) | 넣기 (쓰기) |
+|---|---|---|---|
+| `List<?>` | 모든 `List` | `Object`로 | `null`만 |
+| `List<? extends Number>` | `List<Number>`, `List<Integer>`, `List<Double>` … | `Number`로 ✅ | ❌ |
+| `List<? super Integer>` | `List<Integer>`, `List<Number>`, `List<Object>` | `Object`로 | `Integer` ✅ |
+
+외우기: **꺼내 쓰면 extends, 넣으면 super** (PECS: Producer-Extends, Consumer-Super)
+
+---
+
 ## 연습문제
 
 **01.** 다음 코드의 오류를 쓰시오.
@@ -323,5 +372,80 @@ public static <T extends Comparable<T>> T max(T a, T b) {
 <details><summary>풀이</summary>
 
 `? extends T`는 `T`와 그 자식 타입, `? super T`는 `T`와 그 부모 타입이다. 꺼내서 읽을 때는 `extends`, 넣을 때는 `super`를 쓴다.
+
+</details>
+
+**05.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+static double sum(List<? extends Number> l) {
+    double s = 0;
+    for (Number n : l) s += n.doubleValue();
+    return s;
+}
+static void addInts(List<? super Integer> l) { l.add(1); l.add(2); }
+
+System.out.println(sum(List.of(1, 2.5, 3L)));
+List<Number> nums = new ArrayList<>();
+addInts(nums);
+System.out.println(nums);
+```
+
+<details><summary>풀이</summary>
+
+```text
+6.5
+[1, 2]
+```
+
+</details>
+
+**06.** raw 타입 `ArrayList list = new ArrayList();`를 쓰면 생기는 문제를 지네릭과 비교해 쓰시오.
+
+<details><summary>풀이</summary>
+
+아무 타입이나 넣을 수 있어 잘못된 타입을 넣어도 컴파일 오류가 나지 않고, 꺼낼 때 형변환이 필요하며 실행 중 `ClassCastException`이 날 수 있다. 지네릭은 컴파일할 때 타입을 검사하고 형변환이 필요 없다.
+
+</details>
+
+**07.** 다음 중 컴파일 오류가 나는 것을 모두 고르시오.
+
+1. `List<Number> a = new ArrayList<Integer>();`
+2. `List<? extends Number> b = new ArrayList<Integer>();`
+3. `b.add(3);` (2번의 `b`)
+4. `List<? super Integer> c = new ArrayList<Number>();`
+5. `c.add(3);` (4번의 `c`)
+
+<details><summary>풀이</summary>
+
+1, 3 — 1은 지네릭이 불공변이라 안 된다. 3은 `? extends`로 받은 리스트에는 실제 타입을 몰라 넣을 수 없다. `? super Integer`에는 `Integer`를 넣을 수 있다.
+
+</details>
+
+**08.** 두 개의 값을 담는 지네릭 클래스 `Pair<K, V>`를 작성하고, `new Pair<>("a", 1)`을 출력하면 `a=1`이 나오게 하시오.
+
+<details><summary>풀이</summary>
+
+```java
+class Pair<K, V> {
+    K k;
+    V v;
+    Pair(K k, V v) { this.k = k; this.v = v; }
+    public String toString() { return k + "=" + v; }
+}
+```
+
+</details>
+
+**09.** 리스트의 첫 번째 원소를 돌려주는 지네릭 메소드 `first`를 작성하고, `first(List.of(7, 8))`의 결과를 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+static <T> T first(List<T> l) { return l.get(0); }
+// 7
+```
+
+`<T>`는 반환형 앞에 써서 이 메소드의 타입 변수임을 선언한다.
 
 </details>

@@ -304,6 +304,8 @@ class MyInteger {
 |---|---|---|---|---|---|
 | `f(int)`, `f(long)`, `f(double)`, `f(Integer)`, `f(int...)`가 있을 때 | `f(int)` | `f(int)` | `f(long)` | `f(double)` | `f(int...)` |
 
+![오버로딩된 메소드를 고르는 순서](images/overload-resolution.svg)
+
 - 가장 가까운(작은) 쪽으로 넓혀지는 메소드가 선택된다.
 
 ### 가변 인수 (varargs)

@@ -474,6 +474,54 @@ class Cat {
 
 ---
 
+## 더 알아보기: 객체가 초기화되는 순서
+
+`new`로 객체를 만들 때 필드는 다음 순서로 값이 정해진다.
+
+1. 필드가 **기본값**(0, `null` …)으로 초기화된다.
+2. 필드 선언에 쓴 **초기값**과 **인스턴스 초기화 블록** `{ … }`이 위에서부터 실행된다.
+3. **생성자**의 본문이 실행된다(`this(…)`가 있으면 그 생성자부터).
+
+```java
+class Init {
+    int a = 1;           // ② a = 1
+    int b;               // ① b = 0
+    { b = a * 10; }      // ② b = 10
+    Init() { a = 5; }    // ③ a = 5
+}
+// new Init() → a = 5, b = 10
+```
+
+![객체 필드가 초기화되는 순서](images/init-order.svg)
+
+정적(static) 필드는 객체와 상관없이 **클래스가 처음 쓰일 때 한 번** 초기화된다. 선언의 초기값과 **정적 초기화 블록** `static { … }`이 이때 실행된다.
+
+### 생성자 체이닝의 실행 순서
+
+`this(…)`로 다른 생성자를 부르면 **불려간 생성자가 먼저 끝난 뒤** 부른 생성자의 나머지가 실행된다.
+
+```java
+Box()        { this(1, 1); System.out.print("B() "); }
+Box(int s)   { this(s, s); System.out.print("B(s) "); }
+Box(int w, int h) { … System.out.print("B(w,h) "); }
+// new Box()  → B(w,h) B()
+// new Box(3) → B(w,h) B(s)
+```
+
+### 생성자와 메소드의 차이
+
+| 구분 | 생성자 | 메소드 |
+|---|---|---|
+| 이름 | 클래스 이름과 같다 | 자유 |
+| 반환형 | **없다** (`void`도 안 씀) | 반드시 있다 |
+| 호출 | `new` 할 때 자동으로 한 번 | 필요할 때 여러 번 |
+| 상속 | 상속되지 않는다 | 상속된다 |
+
+- `void Cat() { }`처럼 반환형을 쓰면 생성자가 아니라 **이름이 클래스와 같은 일반 메소드**가 된다(퀴즈 1번).
+- 생성자는 객체의 **처음 상태**를 정하고, setter는 만든 뒤에 **상태를 바꾼다**.
+
+---
+
 ## 연습문제
 
 **01.** 생성자의 특징을 세 가지 쓰시오.
@@ -537,5 +585,84 @@ public Plane(int id, String model, int passenger) {
 <details><summary>풀이</summary>
 
 자바는 쓰지 않는 객체를 **가비지 컬렉터**가 자동으로 정리한다. `finalize()`는 언제 호출될지, 호출될지조차 보장되지 않아 deprecated되었다. 파일 같은 자원은 `close()`나 try-with-resources로 직접 정리한다.
+
+</details>
+
+**06.** 다음 코드에서 `new Init()`의 `a`, `b` 값을 쓰시오.
+
+```java
+class Init {
+    int a = 1;
+    int b;
+    { b = a * 10; }
+    Init() { a = 5; }
+}
+```
+
+<details><summary>풀이</summary>
+
+`a = 5`, `b = 10` — 필드 초기값과 초기화 블록이 생성자보다 먼저 실행된다.
+
+</details>
+
+**07.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+class Box {
+    static int made;
+    final int id;
+    static { made = 100; }
+    Box()             { this(1, 1); System.out.print("B() "); }
+    Box(int s)        { this(s, s); System.out.print("B(s) "); }
+    Box(int w, int h) { id = ++made; System.out.print("B(w,h) "); }
+}
+
+new Box();
+System.out.println();
+new Box(3);
+System.out.println();
+System.out.println(Box.made);
+```
+
+<details><summary>풀이</summary>
+
+```text
+B(w,h) B()
+B(w,h) B(s)
+102
+```
+
+정적 블록이 처음에 한 번 `made = 100`으로 만들고, 객체를 만들 때마다 1씩 늘어난다.
+
+</details>
+
+**08.** `final` 인스턴스 필드 `id`를 선언만 하고 어느 생성자에서도 값을 넣지 않으면 어떻게 되는지 쓰시오.
+
+<details><summary>풀이</summary>
+
+컴파일 오류(`variable id might not have been initialized`)가 난다. `final` 필드는 선언할 때나 **모든 생성자**에서 반드시 한 번 값을 넣어야 한다.
+
+</details>
+
+**09.** `class Dog { String name; void Dog(String n) { name = n; } }`에서 `new Dog("바둑")`이 컴파일 오류인 이유를 쓰시오.
+
+<details><summary>풀이</summary>
+
+`void Dog(…)`는 반환형이 있어 생성자가 아니라 일반 메소드이다. 생성자가 하나도 없으므로 기본 생성자 `Dog()`만 있어 `Dog(String)`을 호출할 수 없다. `void`를 지워 생성자로 만든다.
+
+</details>
+
+**10.** 정사각형 `Square`를 생성자 체이닝으로 작성하시오. `Square()`는 한 변 1, `Square(int side)`는 주어진 길이로 만들고, 실제 대입은 한 생성자에서만 한다.
+
+<details><summary>풀이</summary>
+
+```java
+class Square {
+    private int side;
+    Square() { this(1); }
+    Square(int side) { this.side = side; }
+    int area() { return side * side; }
+}
+```
 
 </details>

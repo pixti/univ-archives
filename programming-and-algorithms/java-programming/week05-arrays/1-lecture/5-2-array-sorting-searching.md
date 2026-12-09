@@ -305,6 +305,8 @@ public class ScoreSortSearch {
 
 ### 직접 구현하는 정렬: 선택 정렬
 
+![선택 정렬의 과정](images/selection-sort.svg)
+
 `Arrays.sort`가 하는 일을 직접 구현하면 다음과 같다. 매 단계에서 남은 원소 중 가장 작은 것을 찾아 앞으로 보낸다.
 
 ```java

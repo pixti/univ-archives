@@ -178,6 +178,31 @@ public static void main(String[] args) throws IOException {
 
 ---
 
+## 더 알아보기: Scanner와 BufferedReader 비교
+
+| 구분 | `Scanner` | `BufferedReader` |
+|---|---|---|
+| 읽는 단위 | 토큰(`next`, `nextInt` …) 또는 줄(`nextLine`) | 줄(`readLine`) 또는 문자(`read`) |
+| 숫자 변환 | `nextInt()`가 바로 해 준다 | 직접 `Integer.parseInt()` |
+| 끝 판단 | `hasNext…()`가 `false` | `readLine()`이 `null` |
+| 속도 | 느리다 (정규식으로 토큰을 나눔) | 빠르다 (버퍼) |
+| 예외 | `IOException`을 던지지 않는다 | `IOException`을 처리해야 한다 |
+| 알맞은 곳 | 키보드 입력, 형식이 섞인 작은 파일 | 큰 텍스트 파일 |
+
+### 토큰 읽기와 줄 읽기를 섞을 때
+
+```text
+입력 : 3 4.5 hi↵next line↵7
+nextInt() → 3, nextDouble() → 4.5, next() → "hi"
+nextLine() → ""          ← hi 뒤에 남은 줄바꿈까지만
+nextLine() → "next line"
+hasNextInt() → true      ← 7
+```
+
+- 규칙: **토큰 메소드는 줄바꿈을 남기고, `nextLine()`은 줄바꿈까지 먹는다.** 토큰 다음에 줄 전체가 필요하면 `nextLine()`을 한 번 더 불러 비운다.
+
+---
+
 ## 연습문제
 
 **01.** `Scanner`로 읽을 수 있는 입력 소스 세 가지와 각각의 `Scanner` 객체 생성 코드를 쓰시오.
@@ -252,5 +277,60 @@ System.out.println("합 : " + sum + ", 개수 : " + cnt);
 <details><summary>풀이</summary>
 
 `nextInt()`는 `InputMismatchException`, `Integer.parseInt()`는 `NumberFormatException`이다. 둘 다 unchecked 예외이다.
+
+</details>
+
+**06.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+Scanner sc = new Scanner("3 4.5 hi\nnext line\n7");
+System.out.println(sc.nextInt() + sc.nextDouble() + sc.next() + "|" + sc.nextLine()
+        + "|" + sc.nextLine() + "|" + sc.hasNextInt());
+```
+
+<details><summary>풀이</summary>
+
+`7.5hi||next line|true` — `3 + 4.5`가 먼저 계산되어 7.5, 그 뒤로 문자열 연결이다. 첫 `nextLine()`은 `hi` 뒤의 줄바꿈만 읽는다.
+
+</details>
+
+**07.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+Scanner s2 = new Scanner("a,b;;c").useDelimiter("[,;]+");
+List<String> toks = new ArrayList<>();
+while (s2.hasNext()) toks.add(s2.next());
+System.out.println(toks);
+```
+
+<details><summary>풀이</summary>
+
+`[a, b, c]` — 쉼표나 세미콜론이 하나 이상 이어진 곳에서 자른다.
+
+</details>
+
+**08.** 1만 줄짜리 로그 파일을 읽을 때 `Scanner`보다 `BufferedReader`가 알맞은 이유를 쓰시오.
+
+<details><summary>풀이</summary>
+
+`BufferedReader`는 버퍼로 한 줄씩 빠르게 읽는다. `Scanner`는 정규식으로 토큰을 나누는 과정이 있어 큰 파일에서는 느리다.
+
+</details>
+
+**09.** 파일 `nums.txt`에 정수가 공백과 줄바꿈으로 섞여 있다. `BufferedReader`로 모든 정수의 합을 구하는 코드를 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+int sum = 0;
+try (BufferedReader br = new BufferedReader(new FileReader("nums.txt"))) {
+    String line;
+    while ((line = br.readLine()) != null) {
+        line = line.trim();
+        if (line.isEmpty()) continue;
+        for (String t : line.split("\\s+")) sum += Integer.parseInt(t);
+    }
+}
+```
 
 </details>

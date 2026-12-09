@@ -346,6 +346,32 @@ add(c) 한 번 더         2.compareTo(2) =  0    → 같은 원소 → add()가
 
 ---
 
+## 더 알아보기: 컬렉션 프레임워크 한눈에 보기
+
+| 인터페이스 | 특징 | 대표 구현 | 중복 | 순서 |
+|---|---|---|---|---|
+| `List` | 순서가 있는 목록, 첨자로 접근 | `ArrayList`, `LinkedList`, `Vector` | 허용 | 넣은 순서 |
+| `Set` | 집합 | `HashSet` / `LinkedHashSet` / `TreeSet` | **불가** | 없음 / 넣은 순서 / 정렬 |
+| `Queue` | 한쪽에서 넣고 다른 쪽에서 꺼냄 | `LinkedList`, `PriorityQueue` | 허용 | FIFO / 우선순위 |
+| `Map` | 키 → 값 (Collection이 아님) | `HashMap` / `LinkedHashMap` / `TreeMap` | 키 불가 | 없음 / 넣은 순서 / 키 정렬 |
+
+### Set이 "같은 원소"를 판단하는 방법
+
+| 구현 | 같다고 보는 기준 | 직접 만든 클래스에 필요한 것 |
+|---|---|---|
+| `HashSet`, `LinkedHashSet` | `hashCode()`가 같고 `equals()`가 `true` | `hashCode()` + `equals()` **함께** 재정의 |
+| `TreeSet` | `compareTo()`(또는 `compare()`)가 **0** | `Comparable` 구현 또는 `Comparator` 전달 |
+
+- `equals()`가 `true`인 두 객체는 반드시 `hashCode()`도 같아야 한다(**규약**). 하나만 재정의하면 `HashSet`이 중복을 걸러 내지 못한다.
+- `TreeSet`은 `equals()`를 보지 않는다. `compareTo()`가 0이면 내용이 달라도 같은 원소로 보고 추가하지 않는다.
+
+### Iterator와 반복 중 삭제
+
+- for-each는 내부적으로 `Iterator`를 쓴다. for-each로 도는 도중에 컬렉션의 `remove()`로 원소를 지우면 `ConcurrentModificationException`이 날 수 있다.
+- 반복하면서 지울 때는 `Iterator`의 `remove()`를 쓰거나, `list.removeIf(x -> x % 2 == 0)`을 쓴다.
+
+---
+
 ## 연습문제
 
 **01.** 다음 코드의 실행 결과를 쓰시오.

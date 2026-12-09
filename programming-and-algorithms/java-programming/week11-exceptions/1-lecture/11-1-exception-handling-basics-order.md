@@ -324,6 +324,49 @@ classDiagram
 
 ---
 
+## 더 알아보기: 예외 처리의 흐름 정확히 따라가기
+
+### 오류(Error)와 예외(Exception)
+
+| 구분 | 뜻 | 예 | 처리 |
+|---|---|---|---|
+| 컴파일 오류 | 문법이 틀려 실행 파일을 만들 수 없음 | `;` 빠짐, 타입 불일치 | 코드를 고친다 |
+| `Error` | JVM 수준의 심각한 문제 | `OutOfMemoryError`, `StackOverflowError` | 프로그램에서 처리하지 않는다 |
+| `Exception` | 실행 중 생기는, **코드로 대처할 수 있는** 문제 | 파일 없음, 0으로 나누기, 잘못된 입력 | `try-catch`로 처리 |
+
+### try-catch-finally의 실행 규칙
+
+1. `try` 블록을 실행하다 예외가 나면 **그 자리에서 멈추고** 아래 문장은 실행하지 않는다.
+2. 위에서부터 `catch`를 검사해 예외 타입이 **같거나 부모 타입인 첫 번째** `catch` 하나만 실행한다.
+3. `finally`는 예외가 나든 안 나든, `catch`에서 `return`을 하든 **항상** 실행된다(`System.exit()`은 예외).
+4. 맞는 `catch`가 없으면 `finally`를 실행한 뒤 예외가 **호출한 메소드로 전달**된다.
+
+### return과 finally
+
+| 코드 | 결과 | 이유 |
+|---|---|---|
+| `try { return x; } finally { x = 2; }` (x는 1) | `1` | `return`할 값은 `finally` 전에 이미 정해진다 |
+| `try { return 1; } finally { return 3; }` | `3` | `finally`의 `return`이 덮어쓴다 (나쁜 습관, 경고가 난다) |
+| 객체를 돌려줄 때 `finally`에서 그 객체 내용을 바꿈 | 바뀐 내용이 보일 수 있다 | 돌려주는 것은 참조이기 때문 |
+
+![finally와 return의 실행 순서](images/finally-return.svg)
+
+### 다중 catch와 멀티 catch
+
+- 여러 `catch`는 **자식 예외를 먼저**, 부모 예외를 나중에 쓴다. 부모가 먼저 오면 자식 `catch`에 도달할 수 없어 컴파일 오류이다.
+- Java 7부터는 처리 방법이 같은 예외를 `catch (NullPointerException | ArithmeticException e)`처럼 하나로 묶을 수 있다. 이때 묶는 예외끼리 부모 · 자식 관계이면 안 된다.
+
+### 예외 객체에서 정보 얻기
+
+| 메소드 | 돌려주는 것 |
+|---|---|
+| `getMessage()` | 예외 메시지 (`"/ by zero"`) |
+| `toString()` | `클래스이름: 메시지` |
+| `printStackTrace()` | 예외가 난 위치와 호출 경로 출력 |
+| `getCause()` | 이 예외를 일으킨 원인 예외 |
+
+---
+
 ## 연습문제
 
 **01.** 다음 코드의 실행 결과를 쓰시오.
@@ -393,5 +436,91 @@ catch (ArithmeticException e) { ... }
 <details><summary>풀이</summary>
 
 `Error`는 메모리 부족(`OutOfMemoryError`)처럼 프로그램이 처리할 수 없는 시스템의 심각한 오류이고, `Exception`은 코드로 처리할 수 있는 예외이다. 둘 다 `Throwable`의 자식이다.
+
+</details>
+
+**05.** 다음 메소드들의 반환값을 쓰시오.
+
+```java
+static String t1() {
+    StringBuilder sb = new StringBuilder();
+    try { sb.append("T"); throw new RuntimeException(); }
+    catch (RuntimeException e) { sb.append("C"); return sb.toString(); }
+    finally { sb.append("F"); }
+}
+static int t2() { int x = 1; try { return x; } finally { x = 2; } }
+static int t3() { try { return 1; } finally { return 3; } }
+```
+
+<details><summary>풀이</summary>
+
+`t1()` → `"TC"`, `t2()` → `1`, `t3()` → `3` — 돌려줄 값은 `finally` 전에 정해진다(`t1`은 `toString()`으로 이미 문자열을 만들었다). `finally`에 `return`이 있으면 그 값이 덮어쓴다.
+
+</details>
+
+**06.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+try {
+    try { int z = 1 / 0; }
+    finally { System.out.print("inner-finally "); }
+} catch (ArithmeticException e) {
+    System.out.println("outer " + e.getMessage());
+}
+```
+
+<details><summary>풀이</summary>
+
+`inner-finally outer / by zero` — 안쪽 `try`에 `catch`가 없어 `finally`만 실행된 뒤 예외가 바깥으로 전달된다.
+
+</details>
+
+**07.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+static void a() { b(); System.out.print("a-end "); }
+static void b() { int[] arr = new int[1]; arr[1] = 0; }
+
+try { a(); }
+catch (ArrayIndexOutOfBoundsException e) {
+    System.out.println("caught " + e.getClass().getSimpleName());
+}
+```
+
+<details><summary>풀이</summary>
+
+`caught ArrayIndexOutOfBoundsException` — `b()`에서 난 예외가 처리되지 않아 `a()`로, 다시 `main`의 `try`로 전달된다. `a-end`는 출력되지 않는다.
+
+</details>
+
+**08.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+static int parse(String s) {
+    try { return Integer.parseInt(s); }
+    catch (NumberFormatException e) { return -1; }
+}
+System.out.println(parse("12") + parse("x") + parse(""));
+```
+
+<details><summary>풀이</summary>
+
+`10` (12 + (-1) + (-1))
+
+</details>
+
+**09.** `catch (Exception e)` 하나로 모든 예외를 잡는 것의 문제점을 쓰시오.
+
+<details><summary>풀이</summary>
+
+어떤 예외인지 구별하지 못해 상황에 맞게 처리할 수 없고, 예상하지 못한 버그(예: `NullPointerException`)까지 조용히 삼켜 원인을 찾기 어려워진다. 처리할 수 있는 구체적인 예외만 잡는다.
+
+</details>
+
+**10.** `Exception e = new Exception("msg");`일 때 `e.getMessage()`와 `e.toString()`의 결과를 쓰시오.
+
+<details><summary>풀이</summary>
+
+`msg`, `java.lang.Exception: msg`
 
 </details>

@@ -437,6 +437,36 @@ List : [ggg, fff]
 
 ---
 
+## 더 알아보기: 스택 · 큐 · 덱과 우선순위 큐
+
+![스택(LIFO)과 큐(FIFO)](images/stack-vs-queue.svg)
+
+| 자료구조 | 규칙 | 넣기 | 꺼내기 | 보기 | 쓰는 곳 |
+|---|---|---|---|---|---|
+| 스택 | LIFO (나중에 넣은 것 먼저) | `push` | `pop` | `peek` | 되돌리기, 괄호 검사, 함수 호출 |
+| 큐 | FIFO (먼저 넣은 것 먼저) | `offer` | `poll` | `peek` | 대기열, 순서대로 처리 |
+| 덱 (Deque) | 양쪽 끝에서 넣고 꺼냄 | `offerFirst` · `offerLast` | `pollFirst` · `pollLast` | | 스택과 큐 모두 |
+| 우선순위 큐 | **우선순위가 높은 것** 먼저 | `offer` | `poll` | `peek` | 작업 스케줄링, 최솟값 반복 추출 |
+
+- `LinkedList`와 `ArrayDeque`는 `Deque`를 구현하므로 스택으로도 큐로도 쓸 수 있다. 이때 `push` / `pop`은 **맨 앞**에서 일어난다.
+- `Stack` 클래스는 `Vector`를 상속한 옛 클래스이다. 새로 짤 때는 `Deque<Integer> st = new ArrayDeque<>();`를 권장한다.
+
+### LinkedList의 구조
+
+### PriorityQueue의 정렬 기준
+
+| 만드는 법 | 먼저 나오는 것 |
+|---|---|
+| `new PriorityQueue<>()` | 작은 값 (`Comparable` 기준) |
+| `new PriorityQueue<>(Comparator.reverseOrder())` | 큰 값 |
+| `new PriorityQueue<>(Comparator.comparing(String::length))` | 길이가 짧은 것 |
+| `Comparator.comparing(…).thenComparing(…)` | 첫 기준이 같으면 두 번째 기준 |
+
+- 내부는 **힙**(완전 이진 트리)이라 맨 앞(루트)만 최우선이 보장된다. `println(pq)`나 for-each의 순서는 정렬 순서가 아니다. 우선순위 순서로 보려면 `poll()`을 반복한다.
+- `compare(a, b)`가 음수이면 a가 먼저, 양수이면 b가 먼저 나온다.
+
+---
+
 ## 연습문제
 
 **01.** 다음 코드의 실행 결과를 쓰시오.
@@ -491,5 +521,78 @@ System.out.println(ll + " " + ll.pop() + " " + ll.pollLast() + " " + ll);
 <details><summary>풀이</summary>
 
 내부가 힙(트리)이라 맨 앞(최우선) 원소만 정해져 있고 나머지는 정렬되어 있지 않다. 우선순위 순서로 보려면 `poll()`로 하나씩 꺼낸다.
+
+</details>
+
+**06.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+Deque<Integer> st = new ArrayDeque<>();
+st.push(1); st.push(2); st.push(3);
+System.out.println(st.pop() + " " + st.peek() + " " + st);
+Queue<String> q = new LinkedList<>();
+q.offer("a"); q.offer("b"); q.poll(); q.offer("c");
+System.out.println(q + " " + q.peek());
+```
+
+<details><summary>풀이</summary>
+
+```text
+3 2 [2, 1]
+[b, c] b
+```
+
+</details>
+
+**07.** `Stu`의 `compareTo`가 점수 내림차순, 같으면 이름 오름차순일 때 다음 코드의 결과를 쓰시오.
+
+```java
+PriorityQueue<Stu> pq = new PriorityQueue<>(List.of(new Stu("lee", 70), new Stu("kim", 95), new Stu("ahn", 70)));
+while (!pq.isEmpty()) System.out.print(pq.poll() + " ");
+```
+
+<details><summary>풀이</summary>
+
+`kim95 ahn70 lee70 `
+
+</details>
+
+**08.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+PriorityQueue<String> pqs = new PriorityQueue<>(
+    Comparator.comparing(String::length).thenComparing(Comparator.reverseOrder()));
+pqs.addAll(List.of("ccc", "b", "aa", "a"));
+while (!pqs.isEmpty()) System.out.print(pqs.poll() + " ");
+```
+
+<details><summary>풀이</summary>
+
+`b a aa ccc ` — 길이가 짧은 순, 길이가 같으면 사전 역순(`b`가 `a`보다 먼저)
+
+</details>
+
+**09.** 괄호 문자열 `s`(`(`, `)`만 있음)가 올바르게 짝지어졌는지 스택으로 검사하는 코드를 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+Deque<Character> st = new ArrayDeque<>();
+boolean ok = true;
+for (char c : s.toCharArray()) {
+    if (c == '(') st.push(c);
+    else if (st.isEmpty()) { ok = false; break; }
+    else st.pop();
+}
+ok = ok && st.isEmpty();
+```
+
+</details>
+
+**10.** 스택과 큐의 차이를 쓰고, 은행 번호표 대기와 웹 브라우저의 "뒤로 가기"에 각각 알맞은 것을 쓰시오.
+
+<details><summary>풀이</summary>
+
+스택은 나중에 넣은 것을 먼저 꺼내고(LIFO), 큐는 먼저 넣은 것을 먼저 꺼낸다(FIFO). 번호표 대기는 큐, 뒤로 가기는 가장 최근에 본 페이지부터 돌아가므로 스택이다.
 
 </details>

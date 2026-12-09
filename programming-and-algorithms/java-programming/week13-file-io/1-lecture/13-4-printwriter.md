@@ -142,6 +142,29 @@ public static void main(String[] args) {
 
 ---
 
+## 더 알아보기: 출력 스트림의 비교
+
+| 클래스 | 기본형 바로 출력 | 줄바꿈 | 형식 지정 | 예외 |
+|---|---|---|---|---|
+| `FileWriter` | ✗ (문자 · 문자열만) | `"\n"`을 직접 | ✗ | `IOException` |
+| `BufferedWriter` | ✗ | `newLine()` | ✗ | `IOException` |
+| `PrintWriter` | ✅ `print(3.5)` | `println()` | ✅ `printf` | **던지지 않는다** (`checkError()`로 확인) |
+| `PrintStream` (`System.out`) | ✅ | `println()` | ✅ | 던지지 않는다 |
+
+- `PrintWriter`는 생성자에 파일 이름, `File`, `Writer`, `OutputStream` 무엇이든 받을 수 있다.
+- `PrintWriter`의 출력 메소드는 `IOException`을 던지지 않아 편하지만, 쓰기에 실패해도 조용히 넘어간다. 중요한 데이터라면 `checkError()`로 확인한다.
+- `System.out`도 같은 계열(`PrintStream`)이라 사용법이 똑같다. 화면 출력 코드를 `pw.println`으로 바꾸기만 하면 파일 출력이 된다.
+
+### 이어 쓰기와 자동 flush
+
+| 생성자 | 뜻 |
+|---|---|
+| `new PrintWriter("a.txt")` | 새로 쓰기 (기존 내용 삭제) |
+| `new PrintWriter(new FileWriter("a.txt", true))` | **이어 쓰기** |
+| `new PrintWriter(new FileWriter("a.txt"), true)` | `println`할 때마다 자동 flush |
+
+---
+
 ## 연습문제
 
 **01.** `PrintWriter`가 `FileWriter`보다 편리한 점을 쓰고, `close()`를 빠뜨리면 생길 수 있는 문제를 쓰시오.
@@ -200,5 +223,56 @@ PrintWriter b = new PrintWriter(new FileWriter("log.txt"), true);
 
 - `a`: `FileWriter`의 `true` → **이어 쓰기** 모드. 기존 내용 뒤에 붙인다.
 - `b`: `FileWriter`는 덮어쓰기, `PrintWriter`의 `true` → `println`할 때마다 **자동 flush**.
+
+</details>
+
+**05.** 다음 코드에서 `sw`에 들어가는 내용을 쓰시오.
+
+```java
+StringWriter sw = new StringWriter();
+PrintWriter pw = new PrintWriter(sw);
+pw.printf("%d,%s%n", 3, "x");
+pw.print(2.5);
+pw.println(true);
+pw.flush();
+```
+
+<details><summary>풀이</summary>
+
+```text
+3,x
+2.5true
+```
+
+`print`는 줄을 바꾸지 않으므로 `2.5`와 `true`가 붙는다.
+
+</details>
+
+**06.** `FileWriter`, `BufferedWriter`, `PrintWriter` 중 `double` 값을 문자열로 바꾸지 않고 바로 쓸 수 있는 것과, 쓰기 메소드가 `IOException`을 던지지 않는 것을 쓰시오.
+
+<details><summary>풀이</summary>
+
+둘 다 `PrintWriter`이다.
+
+</details>
+
+**07.** 학생 이름과 점수 배열을 `report.txt`에 `이름   점수` 형식(이름 6칸 왼쪽 정렬, 점수 3칸)으로 저장하는 코드를 `PrintWriter`의 `printf`로 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+try (PrintWriter pw = new PrintWriter("report.txt")) {
+    for (int i = 0; i < names.length; i++)
+        pw.printf("%-6s%3d%n", names[i], scores[i]);
+}
+```
+
+</details>
+
+**08.** 기존 `log.txt`의 내용을 지우지 않고 한 줄을 추가하는 `PrintWriter` 생성 코드를 쓰시오.
+
+<details><summary>풀이</summary>
+
+`new PrintWriter(new FileWriter("log.txt", true))` — 이어 쓰기 여부는 `FileWriter`의 두 번째 인수로 정한다.
 
 </details>

@@ -506,6 +506,53 @@ Rectangle()
 
 ---
 
+## 더 알아보기: 상속에서 자식 객체가 만들어지는 과정
+
+자식 객체 안에는 **부모 부분과 자식 부분이 함께** 들어 있다. 그래서 부모 부분을 먼저 초기화해야 한다.
+
+1. `new Dog()` → `Dog()` 생성자 시작
+2. 첫 줄의 `super()`(없으면 컴파일러가 넣음) → `Animal()` 실행 (부모 필드 초기화)
+3. `Dog`의 필드 초기값(`String sound = "멍";`) 대입
+4. `Dog()` 생성자의 나머지 실행
+
+⚠ **부모 생성자에서 재정의된 메소드를 부르면** 자식의 메소드가 실행되지만(동적 바인딩), 그 시점에는 3번 전이라 **자식 필드가 아직 기본값**이다.
+
+```java
+class Animal { Animal() { System.out.print("A "); speak(); } void speak() { … } }
+class Dog extends Animal {
+    String sound = "멍";
+    Dog() { super(); System.out.print("D "); }
+    void speak() { System.out.print(sound + " "); }
+}
+new Dog();   // 출력 : A null D
+```
+
+### 재정의(overriding)의 규칙
+
+| 규칙 | 설명 |
+|---|---|
+| 시그니처 | 이름 · 매개변수 목록이 부모와 **같아야** 한다 (다르면 오버로딩이 된다) |
+| 반환형 | 같거나, 부모 반환형의 **자식 타입** |
+| 접근자 | 부모보다 **좁힐 수 없다** (`public` → `protected` ❌) |
+| 예외 | 부모보다 **넓은 checked 예외**를 던질 수 없다 |
+| 재정의 불가 | `final` 메소드, `private` 메소드(상속 안 됨), `static` 메소드(숨김일 뿐) |
+| `@Override` | 붙이면 재정의가 아닐 때 컴파일 오류로 알려 준다 (오타 방지) |
+
+### super의 두 가지 쓰임
+
+- `super(…)`: 자식 생성자의 **첫 문장**에서 부모 생성자 호출
+- `super.메소드()`: 재정의한 메소드 안에서 **부모의 원래 메소드**를 호출 (부모 동작 + 추가 동작)
+
+### 오버로딩 vs 오버라이딩
+
+| 구분 | 오버로딩 (중복정의) | 오버라이딩 (재정의) |
+|---|---|---|
+| 위치 | 같은 클래스 (또는 상속받은 것과 함께) | 부모 ↔ 자식 |
+| 매개변수 | **달라야** 함 | **같아야** 함 |
+| 결정 시점 | 컴파일할 때 (인자의 타입) | 실행할 때 (실제 객체) |
+
+---
+
 ## 연습문제
 
 **01.** 다음 코드의 실행 결과를 쓰시오.
@@ -567,5 +614,70 @@ new C(5);
 <details><summary>풀이</summary>
 
 `public` O, `protected` O, (default) X, `private` X
+
+</details>
+
+**06.** 다음 코드에서 `new Dog();`의 출력을 쓰고, 그런 결과가 나오는 이유를 쓰시오.
+
+```java
+class Animal {
+    Animal() { System.out.print("A "); speak(); }
+    void speak() { System.out.print("..."); }
+}
+class Dog extends Animal {
+    String sound = "멍";
+    Dog() { super(); System.out.print("D "); }
+    @Override void speak() { System.out.print(sound + " "); }
+}
+```
+
+<details><summary>풀이</summary>
+
+`A null D ` — 부모 생성자에서 호출한 `speak()`는 재정의된 `Dog`의 것이 실행되지만(동적 바인딩), 그때는 아직 `Dog`의 필드 초기화(`sound = "멍"`)가 실행되기 전이라 `sound`가 `null`이다.
+
+</details>
+
+**07.** 다음 중 재정의(overriding)로 올바른 것을 고르시오. 부모: `protected Number get() throws IOException`
+
+1. `public Integer get() throws IOException`
+2. `private Number get()`
+3. `protected Number get() throws Exception`
+4. `protected Number get(int x)`
+
+<details><summary>풀이</summary>
+
+1 — 반환형을 자식 타입(`Integer`)으로, 접근자를 넓게(`public`) 바꾸는 것은 된다. 2는 접근자를 좁혔고, 3은 더 넓은 checked 예외를 던진다. 4는 매개변수가 달라 오버로딩이다.
+
+</details>
+
+**08.** `@Override`를 붙이는 이유를 쓰시오. `public String tostring()`(소문자 s)에 붙이면 어떻게 되는지 쓰시오.
+
+<details><summary>풀이</summary>
+
+재정의할 의도임을 컴파일러에 알려, 부모에 같은 시그니처의 메소드가 없으면 컴파일 오류로 알려 준다. `tostring()`은 `Object`의 `toString()`과 이름이 달라 재정의가 아니므로 `@Override`를 붙이면 컴파일 오류가 난다(붙이지 않으면 새 메소드가 조용히 추가된다).
+
+</details>
+
+**09.** 부모 `Employee`의 `String info()`가 `"이름: 홍길동"`을 돌려줄 때, 자식 `Manager`가 부모의 결과 뒤에 `", 부서: 개발"`을 덧붙여 돌려주도록 재정의하시오.
+
+<details><summary>풀이</summary>
+
+```java
+class Manager extends Employee {
+    String dept = "개발";
+    @Override
+    String info() {
+        return super.info() + ", 부서: " + dept;
+    }
+}
+```
+
+</details>
+
+**10.** 자식 클래스에서 부모의 `private` 필드에 직접 접근할 수 없을 때 값을 쓰는 방법 두 가지를 쓰시오.
+
+<details><summary>풀이</summary>
+
+부모가 제공하는 `public` · `protected` getter / setter 메소드를 쓰거나, 자식 생성자에서 `super(값)`으로 부모 생성자에 넘겨 부모가 초기화하게 한다.
 
 </details>

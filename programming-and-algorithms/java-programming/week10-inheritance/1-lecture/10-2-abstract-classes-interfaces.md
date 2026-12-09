@@ -350,6 +350,55 @@ class Pickup ──────────────────────�
 
 ---
 
+## 더 알아보기: 추상 클래스와 인터페이스를 고르는 기준
+
+| 구분 | 추상 클래스 | 인터페이스 |
+|---|---|---|
+| 키워드 | `abstract class`, `extends` | `interface`, `implements` |
+| 상속 개수 | **하나만** | **여러 개** |
+| 필드 | 일반 필드 가능 | `public static final` 상수만 |
+| 생성자 | 있음 (자식이 `super()`로 호출) | 없음 |
+| 메소드 | 추상 메소드 + 일반 메소드 | 추상 메소드 + `default` · `static` 메소드 (Java 8+) |
+| 관계 | "~이다" (is-a): `Dog`는 `Animal`이다 | "~할 수 있다" (can-do): `Duck`은 `Flyable`하다 |
+| 쓰는 곳 | 공통 필드 · 코드를 물려주면서 일부만 자식이 완성 | 서로 다른 클래스들에 같은 기능 규격을 정할 때 |
+
+![추상 클래스와 인터페이스](images/abstract-vs-interface.svg)
+
+### 인터페이스의 default · static 메소드 (Java 8+)
+
+```java
+interface Shape {
+    double area();                                   // 추상 메소드 (구현 클래스가 반드시 작성)
+    default String info() { return "도형 " + area(); } // 기본 구현 (재정의 가능)
+    static Shape unit() { return () -> 1.0; }        // 인터페이스 이름으로 호출
+}
+```
+
+- `default` 메소드는 이미 많은 클래스가 구현한 인터페이스에 기능을 추가할 때, 기존 클래스를 고치지 않아도 되게 해 준다.
+
+### 추상 클래스와 인터페이스를 함께 쓰기
+
+```java
+abstract class Base implements Shape {               // area() 는 아직 구현하지 않아도 된다
+    abstract String name();
+    public String info() { return name() + ":" + area(); }
+}
+class Rect extends Base { … area(), name() 구현 … }
+```
+
+추상 클래스는 인터페이스의 메소드를 **일부만** 구현해도 된다. 남은 추상 메소드는 마지막 구체 클래스가 모두 구현해야 객체를 만들 수 있다.
+
+### 다형성: 상위 타입으로 다루기
+
+```java
+Shape[] shapes = { new Rect(2, 3), new Circle(1) };
+for (Shape s : shapes) System.out.println(s.area());   // 각 객체의 area() 가 실행된다
+```
+
+타입을 상위 타입(추상 클래스 · 인터페이스)으로 선언하면, 새 도형 클래스를 추가해도 이 반복문을 고칠 필요가 없다.
+
+---
+
 ## 연습문제
 
 **01.** 추상 클래스와 인터페이스의 공통점과 차이점을 쓰시오.
@@ -399,5 +448,84 @@ class Duck implements Flyable, Swimmable {
 <details><summary>풀이</summary>
 
 `public static final` — 인터페이스의 필드는 모두 상수이다.
+
+</details>
+
+**05.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+interface Shape {
+    double area();
+    default String info() { return "도형 " + area(); }
+}
+abstract class Base implements Shape {
+    abstract String name();
+    public String info() { return name() + ":" + area(); }
+}
+class Rect extends Base {
+    double w, h;
+    Rect(double w, double h) { this.w = w; this.h = h; }
+    public double area() { return w * h; }
+    String name() { return "Rect"; }
+}
+
+Shape s = new Rect(2, 3);
+System.out.println(s.area() + " " + s.info());
+```
+
+<details><summary>풀이</summary>
+
+`6.0 Rect:6.0` — `Base`가 인터페이스의 `default` 메소드 `info()`를 재정의했으므로 그 버전이 실행된다.
+
+</details>
+
+**06.** 추상 클래스와 인터페이스 중 어느 것을 쓰는 것이 알맞은지 쓰시오.
+
+1. `Dog`, `Cat`이 공통 필드 `name`, `age`와 공통 메소드 `sleep()`을 물려받고 `sound()`만 각자 만든다.
+2. 관계없는 `Bird`, `Airplane`, `Drone`이 모두 `fly()` 기능을 가져야 한다.
+
+<details><summary>풀이</summary>
+
+1. 추상 클래스 `Animal` — 공통 필드와 구현을 물려준다(is-a).
+2. 인터페이스 `Flyable` — 서로 다른 계층의 클래스에 같은 기능 규격을 정한다(can-do).
+
+</details>
+
+**07.** 인터페이스에 생성자를 둘 수 없는 이유를 쓰시오.
+
+<details><summary>풀이</summary>
+
+인터페이스는 객체를 만들 수 없고 인스턴스 필드도 없어 초기화할 상태가 없기 때문이다. 필드는 모두 `static final` 상수이다.
+
+</details>
+
+**08.** `Comparable<T>`처럼 이미 쓰고 있는 인터페이스에 `default` 메소드를 추가하면 좋은 점을 쓰시오.
+
+<details><summary>풀이</summary>
+
+기본 구현이 함께 제공되므로, 그 인터페이스를 이미 구현한 수많은 클래스를 고치지 않아도 새 메소드를 쓸 수 있다(하위 호환성).
+
+</details>
+
+**09.** `Shape` 인터페이스(`double area()`)를 구현하는 `Circle`(반지름)과 `Square`(한 변)를 작성하고, `Shape[]`에 담아 넓이의 합을 구하는 코드를 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+class Circle implements Shape {
+    double r;
+    Circle(double r) { this.r = r; }
+    public double area() { return Math.PI * r * r; }
+}
+class Square implements Shape {
+    double s;
+    Square(double s) { this.s = s; }
+    public double area() { return s * s; }
+}
+
+Shape[] shapes = { new Circle(1), new Square(2) };
+double sum = 0;
+for (Shape sh : shapes) sum += sh.area();
+```
 
 </details>

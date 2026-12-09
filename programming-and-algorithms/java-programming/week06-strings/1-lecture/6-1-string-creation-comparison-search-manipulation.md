@@ -255,6 +255,8 @@ String str4 = str0.replaceAll("\\s+$", "");  // rtrim 예제 → " this is a tes
 | `c + "va"` (`c = "Ja"` 변수) | `false` | 변수가 끼면 **실행 중에** 새 객체를 만든다 |
 | `new String("Java")` | `false` | 항상 새 객체 |
 
+![문자열 상수 풀과 힙](images/string-pool.svg)
+
 결론: **문자열 내용 비교는 항상 `equals()`**. `==`의 결과는 만든 방법에 따라 달라지므로 믿으면 안 된다.
 
 ### 불변(immutable)이라는 뜻

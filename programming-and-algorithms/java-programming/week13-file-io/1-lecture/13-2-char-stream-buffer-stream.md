@@ -270,6 +270,35 @@ FG
 
 ---
 
+## 더 알아보기: 인코딩별 바이트 수 비교
+
+같은 문자열도 인코딩에 따라 파일에 저장되는 바이트 수가 다르다.
+
+| 문자 | UTF-8 | MS949 | UTF-16 (`getBytes`) |
+|---|---|---|---|
+| `A`, `1` (영문 · 숫자) | 1 | 1 | 2 |
+| `가` (한글) | **3** | **2** | 2 |
+| 파일 맨 앞 표시(BOM) | 없음 | 없음 | 2 (자바의 `UTF-16`은 붙인다) |
+
+- `"가".getBytes(StandardCharsets.UTF_8).length` → 3, `"가".getBytes("MS949").length` → 2, `"가".getBytes(StandardCharsets.UTF_16).length` → 4(BOM 2 + 글자 2)
+- 인코딩 이름은 문자열(`"UTF-8"`)이나 상수(`StandardCharsets.UTF_8`)로 준다. 상수를 쓰면 오타로 인한 `UnsupportedEncodingException`을 피할 수 있다.
+
+### 바이트 스트림 → 문자 스트림 연결 그림
+
+![바이트 스트림 위에 문자 스트림을 쌓는 구조](images/char-stream-layers.svg)
+
+- 문자 스트림은 결국 **바이트 스트림 위에** 인코딩 변환을 얹은 것이다. `FileReader` / `FileWriter`는 이 조합을 기본 인코딩으로 미리 만들어 둔 것이다.
+
+### BufferedReader의 readLine 규칙
+
+| 상황 | `readLine()`의 결과 |
+|---|---|
+| 내용이 있는 줄 | 줄바꿈을 뺀 문자열 |
+| 빈 줄 | `""` (빈 문자열, `null` 아님) |
+| 파일 끝 | `null` |
+
+---
+
 ## 연습문제
 
 **01.** 빈칸을 채우시오.
@@ -352,5 +381,61 @@ try (BufferedReader br = new BufferedReader(new FileReader("data.txt"))) {
 <details><summary>풀이</summary>
 
 `new FileWriter("log.txt", true)` — 두 번째 인수 `true`가 이어 쓰기(append) 모드이다. 생략하거나 `false`이면 기존 내용을 지우고 새로 쓴다.
+
+</details>
+
+**07.** 다음 식의 값을 쓰시오.
+
+`"가".getBytes(StandardCharsets.UTF_8).length`, `"가".getBytes("MS949").length`, `"가".getBytes(StandardCharsets.UTF_16).length`, `"A1".getBytes(StandardCharsets.UTF_8).length`
+
+<details><summary>풀이</summary>
+
+`3`, `2`, `4`(BOM 2바이트 포함), `2`
+
+</details>
+
+**08.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+BufferedReader br = new BufferedReader(new StringReader("L1\n\nL3"));
+String line;
+int cnt = 0, empty = 0;
+while ((line = br.readLine()) != null) {
+    cnt++;
+    if (line.isEmpty()) empty++;
+}
+System.out.println(cnt + " " + empty);
+```
+
+<details><summary>풀이</summary>
+
+`3 1` — 빈 줄은 `null`이 아니라 빈 문자열이라 반복이 계속된다.
+
+</details>
+
+**09.** UTF-8로 저장된 `in.txt`를 한 줄씩 읽어 MS949로 `out.txt`에 저장하는 코드를 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+try (BufferedReader br = new BufferedReader(
+         new InputStreamReader(new FileInputStream("in.txt"), "UTF-8"));
+     BufferedWriter bw = new BufferedWriter(
+         new OutputStreamWriter(new FileOutputStream("out.txt"), "MS949"))) {
+    String line;
+    while ((line = br.readLine()) != null) {
+        bw.write(line);
+        bw.newLine();
+    }
+}
+```
+
+</details>
+
+**10.** `FileReader`와 `InputStreamReader`의 관계를 설명하시오.
+
+<details><summary>풀이</summary>
+
+`FileReader`는 `InputStreamReader`의 자식 클래스로, `new InputStreamReader(new FileInputStream(파일))`을 기본 인코딩으로 미리 묶어 둔 간편 클래스이다. 인코딩을 지정하려면 `InputStreamReader`를 직접 쓴다(JDK 11부터는 `FileReader`에도 인코딩을 줄 수 있다).
 
 </details>

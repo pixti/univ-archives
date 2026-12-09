@@ -169,6 +169,8 @@ byte e = 1;
 e += 2;                  // ✅ 복합 대입은 자동으로 (byte) 형변환된다
 ```
 
+![이항 연산을 할 때의 자동 형변환](images/operation-promotion.svg)
+
 - `int`끼리의 계산 결과가 범위를 넘으면, 결과를 `long` 변수에 넣어도 이미 넘친 뒤이다. `long x = Integer.MAX_VALUE + 1;` → -2147483648. 한쪽을 `long`으로 만들어야 한다: `Integer.MAX_VALUE + 1L`
 - 정수 나눗셈도 같은 원리이다. `7 / 2`는 `int`끼리라 3이고, `7 / 2.0`이나 `(double) 7 / 2`라야 3.5이다.
 
