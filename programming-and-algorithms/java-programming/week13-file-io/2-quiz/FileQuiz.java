@@ -39,7 +39,7 @@ public class FileQuiz {
     static void q5() {
         String input = "1 또는 2 또는 red 또는 blue";
         Scanner s = new Scanner(input);
-        s.useDelimiter("\s*또는\s*");
+        s.useDelimiter("\\s*또는\\s*");
         System.out.println(s.nextInt());
         System.out.println(s.nextInt());
         System.out.println(s.next());

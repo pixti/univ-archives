@@ -229,3 +229,44 @@ class MyPoint {
 - (2)에서 `corner.x`처럼 쓰면 `error: x has private access in MyPoint` 오류가 난다. MyPoint가 MyRectangle 밖의 별도 클래스이기 때문이다.
 - 두 경우 모두 MyRectangle이 MyPoint를 필드로 **가지고 있다**. 이런 구조를 **포함 관계**(Composition)라고 한다. (과제 클래스2 4번, 실습 클래스2 1번)
 - Circle 안에서 중심 좌표를 읽을 때 `this.center.getX()`, `center.getX()`, `this.getCenter().getX()`, `getCenter().getX()` 네 가지가 모두 같은 결과다. 마지막 두 개처럼 메소드를 이어 부르는 것을 **메서드 체이닝**이라고 한다(실습 클래스2 1번).
+
+---
+
+## 연습문제
+
+**01.** 내부 클래스를 쓰는 이유를 두 가지 쓰시오.
+
+<details><summary>풀이</summary>
+
+바깥 클래스의 필드와 메소드(`private` 포함)를 바로 쓸 수 있고, 바깥 클래스 안에서만 쓰는 클래스를 묶어 두어 코드를 정리하고 감출 수 있다.
+
+</details>
+
+**02.** `Outer` 안에 `class Inner`(static 아님)가 있다. 다른 클래스에서 `Inner` 객체를 만드는 코드를 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+Outer outer = new Outer();
+Outer.Inner inner = outer.new Inner();
+```
+
+인스턴스 내부 클래스의 객체는 바깥 클래스의 객체가 있어야 만들 수 있다.
+
+</details>
+
+**03.** 메소드 안에 선언한 클래스(메소드 내부 클래스)의 사용 범위를 쓰시오.
+
+<details><summary>풀이</summary>
+
+선언한 메소드 안에서만 쓸 수 있다. 지역 변수처럼 메소드 밖에서는 보이지 않는다.
+
+</details>
+
+**04.** 컴파일하면 `Outer` 안의 `Inner` 클래스는 어떤 이름의 `.class` 파일로 만들어지는지 쓰시오.
+
+<details><summary>풀이</summary>
+
+`Outer$Inner.class`
+
+</details>

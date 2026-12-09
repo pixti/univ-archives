@@ -31,13 +31,7 @@ array = new double[3];    // double 형 데이터 3개 저장 가능
 
 아래 그림은 일반 변수와 배열을 나란히 비교한다.
 
-```
-double real;              real  [   ]          ← 값이 들어갈 칸 1개
-
-double [] array;          array [ ●-]──┐       ← 배열을 "가리키는" 참조 변수
-array = new double[3];                 └─▶ [ 0.0 | 0.0 | 0.0 ]
-                                           array[0] array[1] array[2]
-```
+![일반 변수와 배열 변수](images/array-declare.svg)
 
 - 선언(`double [] array;`)은 **참조 변수만** 만든다. 실제 값을 담을 공간은 `new double[3]`으로 생성할 때 만들어진다.
 - `double array[]`는 C 언어 스타일이다. 자바에서도 되지만, `double[]` 전체가 "double 배열 타입"이라는 뜻이 잘 드러나도록 **`double[] array`** 를 권장한다.
@@ -101,12 +95,7 @@ for (int i = 0; i < 3; i++) {
 }
 ```
 
-```
-array ──▶ [  ●  |  ●  |  ●  ]
-             │     │     └──▶ ( ExampleClass 객체 )
-             │     └────────▶ ( ExampleClass 객체 )
-             └──────────────▶ ( ExampleClass 객체 )
-```
+![레퍼런스형 배열](images/array-of-objects.svg)
 
 - `new ExampleClass[3]` 직후에는 세 칸이 모두 `null`이다. 이 상태로 `array[0].메소드()`를 부르면 `NullPointerException`이 난다. 컴파일러가 미리 잡아 주지 않는 실행 중 예외(unchecked 예외)이다([11-2](../../week11-exceptions/1-lecture/11-2-checked-unchecked-custom-exceptions.md#2-unchecked-예외)).
 - 그래서 반복문으로 **각 칸마다 `new`로 객체를 하나씩** 만들어 넣어야 한다.
@@ -269,3 +258,76 @@ public class ScoreStatistics {
 > ⚠ **주의: if 문이 한 줄에만 걸리는 경우**
 > `if (cnt != 0)` 뒤에 중괄호 없이 평균만 쓰면, 처음부터 범위 밖 값을 넣었을 때(cnt = 0) 평균은 출력되지 않지만 최대값·최소값은 **0**으로 출력된다. 세 줄을 모두 `if (cnt != 0) { ... }` 안에 넣어야 한다.
 > → [`code/ScoreStatistics.java`](code/ScoreStatistics.java)
+
+---
+
+## 연습문제
+
+**01.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+int[] d = new int[3];
+double[] dd = new double[2];
+String[] ss = new String[2];
+boolean[] bb = new boolean[1];
+System.out.println(d[0] + " " + dd[1] + " " + ss[0] + " " + bb[0]);
+```
+
+<details><summary>풀이</summary>
+
+`0 0.0 null false` — `new`로 만든 배열의 원소는 기본값으로 초기화된다.
+
+</details>
+
+**02.** `int[] a = {10, 20, 30};`에서 `a[3]`에 접근하면 어떻게 되는지 쓰고, 배열의 마지막 원소를 나타내는 식을 쓰시오.
+
+<details><summary>풀이</summary>
+
+실행 중 `ArrayIndexOutOfBoundsException`이 난다(첨자는 0\~2). 마지막 원소는 `a[a.length - 1]`이다.
+
+</details>
+
+**03.** 정수 배열 `a`의 최대값과 그 위치를 구하는 코드를 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+int max = a[0], pos = 0;
+for (int i = 1; i < a.length; i++) {
+    if (a[i] > max) {
+        max = a[i];
+        pos = i;
+    }
+}
+```
+
+최대값의 초기값을 0으로 두면 모든 원소가 음수일 때 틀린다. 첫 원소로 둔다.
+
+</details>
+
+**04.** 다음 코드를 실행하면 어떻게 되는지 쓰고 고치시오.
+
+```java
+Student[] list = new Student[3];
+list[0].setName("홍길동");
+```
+
+<details><summary>풀이</summary>
+
+`new Student[3]`은 참조를 담을 칸만 만들고 객체는 만들지 않는다. `list[0]`이 `null`이라 `NullPointerException`이 난다. `list[0] = new Student();`로 객체를 먼저 만든다.
+
+</details>
+
+**05.** 배열 선언 중 옳은 것을 모두 고르시오.
+
+1. `int[] a = new int[3];`
+2. `int a[] = {1, 2};`
+3. `int[3] a;`
+4. `int[] a = new int[]{1, 2, 3};`
+5. `int[] a = new int[3]{1, 2, 3};`
+
+<details><summary>풀이</summary>
+
+1, 2, 4 — 선언에는 크기를 쓰지 않으며(3번 오류), 초기값을 주면서 크기를 함께 쓸 수 없다(5번 오류).
+
+</details>

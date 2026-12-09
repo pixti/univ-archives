@@ -12,18 +12,7 @@
 - `replace` 메소드로 다른 글자로 바꿀 수는 있지만, **새로운 객체를 생성하여 전달된다**는 점에 주의한다.
 - **변경 가능한** 문자열 객체를 만들려면 **StringBuilder**를 쓴다.
 
-```
-String s = "hello";
-s = s.replace("llo", "love");
-
-  s ──X──▶ [ "hello" ]        ← 원래 객체는 그대로 (버려짐)
-    └────▶ [ "helove" ]       ← 새 객체가 만들어지고 s 가 새 객체를 가리킴
-
-StringBuilder sb = new StringBuilder("hello");
-sb.replace(2, 5, "love");
-
-  sb ────▶ [ h e l o v e ]    ← 같은 객체의 내용이 직접 바뀜
-```
+![String은 새 객체, StringBuilder는 같은 객체를 바꾼다](images/string-vs-stringbuilder.svg)
 
 - `str1.replace("llo", "love");`만 쓰면 "재대입하지 않아서 그대로" `hello`가 나온다. StringBuilder의 `replace(2, 5, "love")`는 원본이 바뀌어 `helove`가 나온다(퀴즈 8번).
 - 퀴즈 8번의 두 replace를 비교하면 다음과 같다.
@@ -215,3 +204,70 @@ System.out.println(statement);
 - `start + sword.length()`는 찾은 단어 **바로 다음** 인덱스다. replace의 끝 인덱스는 포함하지 않으므로 단어만 정확히 바뀐다.
 - String 버전과 달리 정규식이 아니라 **글자 그대로** 찾는다. 그래서 `.`이나 `+`가 들어간 단어도 문제없다.
 - ⚠ 찾는 단어가 없으면 `indexOf`가 **-1**을 돌려준다. 그러면 `replace(-1, ...)`에서 `StringIndexOutOfBoundsException`이 발생한다. 예제 코드에는 `if (start != -1)` 검사를 추가했다.
+
+---
+
+## 연습문제
+
+**01.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+StringBuilder sb = new StringBuilder("Java");
+sb.append(25).insert(0, "Hi ").reverse();
+System.out.println(sb + " " + sb.length());
+```
+
+<details><summary>풀이</summary>
+
+`52avaJ iH 9` — `"Java"` → `"Java25"` → `"Hi Java25"` → 뒤집기. `StringBuilder`의 메소드는 자기 자신을 돌려주므로 이어서 호출할 수 있다.
+
+</details>
+
+**02.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+StringBuilder sb2 = new StringBuilder("abcdef");
+sb2.delete(1, 3).replace(0, 1, "XY");
+sb2.setCharAt(0, 'Z');
+System.out.println(sb2);
+```
+
+<details><summary>풀이</summary>
+
+`ZYdef` — `delete(1, 3)` → `"adef"`, `replace(0, 1, "XY")` → `"XYdef"`, `setCharAt(0, 'Z')` → `"ZYdef"`
+
+</details>
+
+**03.** `new StringBuilder("hi").capacity()`와 `new StringBuilder(50).capacity()`의 값을 쓰고, length와 capacity의 차이를 쓰시오.
+
+<details><summary>풀이</summary>
+
+`18`(16 + 문자열 길이 2), `50`. length는 들어 있는 글자 수, capacity는 다시 할당하지 않고 담을 수 있는 크기이다.
+
+</details>
+
+**04.** 다음 두 코드의 출력 차이와 그 이유를 쓰시오.
+
+```java
+String s = "hello";
+s.replace("llo", "love");
+System.out.println(s);
+
+StringBuilder b = new StringBuilder("hello");
+b.replace(2, 5, "love");
+System.out.println(b);
+```
+
+<details><summary>풀이</summary>
+
+`hello`, `helove` — `String`의 `replace`는 새 객체를 돌려주고 원본은 그대로이다. `StringBuilder`는 같은 객체의 내용을 직접 바꾼다.
+
+</details>
+
+**05.** 반복문 안에서 문자열을 계속 이어 붙일 때 `String` 대신 `StringBuilder`를 쓰는 이유를 쓰시오.
+
+<details><summary>풀이</summary>
+
+`String`의 `+`는 붙일 때마다 새 객체를 만들고 이전 내용을 복사하므로 느리다. `StringBuilder`는 하나의 객체에 덧붙여 훨씬 빠르다.
+
+</details>

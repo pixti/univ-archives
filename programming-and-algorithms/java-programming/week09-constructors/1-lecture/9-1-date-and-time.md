@@ -323,3 +323,54 @@ long timeElapsed = Duration.between(start, finish).toMillis();
 - `currentTimeMillis()`는 "지금이 몇 시인지"(벽시계)를 알려 준다. 그래서 컴퓨터 시계가 바뀌면 측정값이 틀어질 수 있다. `nanoTime()`은 **경과 시간 측정 전용**이라 이런 영향이 없어 더 정확하다. 단, `nanoTime()` 값 자체는 날짜와 관계없는 숫자라 차이(`finish - start`)만 의미가 있다.
 - `Duration.between(start, finish)`는 `toMillis()` 외에도 `toNanos()`, `toSeconds()`, `toMinutes()` 등으로 원하는 단위를 꺼낼 수 있다.
 - 세 방법을 한 번에 비교하는 코드는 [`code/ElapsedTimeTest.java`](code/ElapsedTimeTest.java)에 있다.
+
+---
+
+## 연습문제
+
+**01.** `LocalDate d = LocalDate.of(2026, 12, 9);`일 때 다음 식의 결과를 쓰시오.
+
+`d.plusDays(30)`, `d.getDayOfWeek()`, `d.getMonth()`, `d.isLeapYear()`, `d.withDayOfMonth(1)`
+
+<details><summary>풀이</summary>
+
+`2027-01-08`, `WEDNESDAY`, `DECEMBER`, `false`, `2026-12-01`
+
+`java.time`의 객체는 바뀌지 않으므로(immutable) `plusDays()`는 새 객체를 돌려준다. `d`는 그대로이다.
+
+</details>
+
+**02.** 기계용 시간과 인류용 시간을 나타내는 클래스를 각각 쓰고 차이를 설명하시오.
+
+<details><summary>풀이</summary>
+
+- 기계용: `Instant` — 1970-01-01T00:00:00Z부터 흐른 시간(초 · 나노초). 시간대 개념이 없다.
+- 인류용: `LocalDate` · `LocalTime` · `LocalDateTime`(시간대 없음), `ZonedDateTime`(시간대 포함) — 연 · 월 · 일 · 시 · 분처럼 사람이 쓰는 단위
+
+</details>
+
+**03.** `LocalDateTime`의 객체를 `new`가 아니라 `now()`, `of()`로 만드는 이유를 쓰시오.
+
+<details><summary>풀이</summary>
+
+생성자를 숨기고 **팩토리 메소드**로 객체를 만들게 했기 때문이다. `now()`는 현재 시각, `of(...)`는 지정한 날짜 · 시간으로 객체를 만든다.
+
+</details>
+
+**04.** 어떤 작업의 실행 시간을 밀리초 단위로 재는 코드를 두 가지 방법으로 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+long start = System.currentTimeMillis();
+작업();
+long end = System.currentTimeMillis();
+System.out.println(end - start + " ms");
+
+Instant s = Instant.now();
+작업();
+Instant e = Instant.now();
+System.out.println(Duration.between(s, e).toMillis() + " ms");
+```
+
+</details>

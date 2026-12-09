@@ -265,6 +265,8 @@ class Cat {
   }
   ```
   초기화 코드가 한 곳에 모이므로 중복이 없고, 고칠 때도 한 곳만 고치면 된다. 과제 4번의 `rectCount++`처럼 "객체가 만들어질 때마다 꼭 해야 하는 일"도 마지막 생성자 한 곳에만 쓰면 된다.
+![this(...)로 생성자 체이닝](images/this-chaining.svg)
+
 - ⚠ **JDK 25부터 바뀐 점 (Flexible Constructor Bodies, JEP 513):** 수업에서 배운 "첫 줄이 아니면 오류"는 **Java 24까지**의 규칙이다. 이 저장소에서 쓰는 **JDK 25**에서는 `this(...)` 앞에 `System.out.println("test");`처럼 **아직 만들어지지 않은 객체(`this`)를 건드리지 않는 문장**을 쓸 수 있다. 직접 컴파일해 보면 결과가 다르다.
 
   | 컴파일 | `System.out.println("test"); this("영순이", 50);` |
@@ -469,3 +471,71 @@ class Cat {
 | 소멸자 형태 | `~클래스명()` | `finalize()` (deprecated) |
 | 소멸 시점 | `delete` 또는 블록 끝 → **즉시** | GC가 결정 → **알 수 없음** |
 | 메모리 해제 | 개발자가 직접 | 가비지 컬렉터가 자동으로 |
+
+---
+
+## 연습문제
+
+**01.** 생성자의 특징을 세 가지 쓰시오.
+
+<details><summary>풀이</summary>
+
+1. 이름이 클래스 이름과 같다.
+2. 반환형이 없다(`void`도 쓰지 않는다).
+3. `new`로 객체를 만들 때 자동으로 한 번 호출된다.
+4. 생성자를 하나도 만들지 않으면 컴파일러가 매개변수 없는 기본 생성자를 넣어 준다.
+
+</details>
+
+**02.** 다음 코드의 오류를 쓰시오.
+
+```java
+class Cat {
+    String name;
+    Cat(String name) { this.name = name; }
+}
+
+Cat c = new Cat();
+```
+
+<details><summary>풀이</summary>
+
+생성자를 하나라도 만들면 기본 생성자가 자동으로 만들어지지 않는다. `Cat()`이 없으므로 `new Cat()`은 컴파일 오류이다. `Cat() { }`을 추가하거나 `new Cat("나비")`처럼 쓴다.
+
+</details>
+
+**03.** `Plane()`, `Plane(int id)`, `Plane(int id, String model)`이 모두 `Plane(int id, String model, int passenger)`를 호출하도록 `this(...)`를 사용해 작성하시오.
+
+<details><summary>풀이</summary>
+
+```java
+public Plane()                     { this(0, null, 0); }
+public Plane(int id)               { this(id, null, 0); }
+public Plane(int id, String model) { this(id, model, 0); }
+public Plane(int id, String model, int passenger) {
+    this.id = id;
+    this.model = model;
+    this.passenger = passenger;
+}
+```
+
+`this(...)`는 생성자의 **첫 문장**에 쓴다(수업 기준).
+
+</details>
+
+**04.** `final` 필드와 `static` 필드를 초기화할 수 있는 곳을 각각 쓰시오.
+
+<details><summary>풀이</summary>
+
+- `final` 인스턴스 필드: 선언할 때 또는 **생성자**에서 한 번만
+- `static` 필드: 선언할 때 또는 **정적 블록** `static { ... }`에서 (클래스가 처음 로드될 때 한 번 실행)
+
+</details>
+
+**05.** 자바에 C++ 같은 소멸자가 없는 이유와 `finalize()`를 쓰지 않는 이유를 쓰시오.
+
+<details><summary>풀이</summary>
+
+자바는 쓰지 않는 객체를 **가비지 컬렉터**가 자동으로 정리한다. `finalize()`는 언제 호출될지, 호출될지조차 보장되지 않아 deprecated되었다. 파일 같은 자원은 `close()`나 try-with-resources로 직접 정리한다.
+
+</details>

@@ -86,12 +86,7 @@ if (Str1 == Str3) System.out.println("true");   // false
 // 문자의 구성은 같지만, 다른 객체이기 때문
 ```
 
-```
-Str1 ──┐
-       ├──▶ [ "I Love You!!" ]     Str1 == Str2  → true
-Str2 ──┘
-Str3 ─────▶ [ "I Love You!!" ]     Str1 == Str3  → false (equals 는 true)
-```
+![== 와 equals()](images/string-equals.svg)
 
 - `equals()`는 실제 문자열 내용이 같은지를, `==`는 동일한 메모리 위치의 객체인지를 비교한다(퀴즈 3번).
 - 문자열은 참조 자료형이라([2-2](../../week02-basics/1-lecture/2-2-variables-and-data-types.md#3-참조-자료형-reference-type)) 변수에 문자열 객체의 참조가 들어 있다. 그래서 `==`는 참조(같은 객체인지)를 비교한다.
@@ -242,3 +237,78 @@ String str4 = str0.replaceAll("\\s+$", "");  // rtrim 예제 → " this is a tes
 - `^\\s+`는 맨 앞(`^`)의 공백(`\s`) 1개 이상(`+`)이고, `\\s+$`는 맨 뒤(`$`)의 공백 1개 이상이다.
 - 가운데 공백까지 모두 지우려면 `replaceAll("\\s", "")` 또는 `replace(" ", "")`를 쓴다. (실습 문자열1 2번 회문)
 - Java 11부터는 `strip()`, `stripLeading()`(ltrim), `stripTrailing()`(rtrim)도 있다.
+
+---
+
+## 연습문제
+
+**01.** `String str = "Hello, Java!";`일 때 다음 식의 값을 쓰시오.
+
+`str.length()`, `str.charAt(7)`, `str.indexOf('a')`, `str.lastIndexOf('a')`, `str.substring(7)`, `str.substring(0, 5)`, `str.indexOf("xyz")`
+
+<details><summary>풀이</summary>
+
+`12`, `'J'`, `8`, `10`, `"Java!"`, `"Hello"`, `-1`
+
+`substring(a, b)`는 a부터 b **앞**까지이다.
+
+</details>
+
+**02.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+String l1 = "java";
+String l2 = "java";
+String l3 = new String("java");
+System.out.println((l1 == l2) + " " + (l1 == l3) + " " + l1.equals(l3));
+```
+
+<details><summary>풀이</summary>
+
+`true false true` — 같은 리터럴은 상수 풀의 같은 객체를 공유하지만, `new String`은 새 객체를 만든다. 내용 비교는 항상 `equals()`로 한다.
+
+</details>
+
+**03.** 다음 식의 값을 쓰시오.
+
+`"apple".compareTo("banana")`, `"b".compareTo("a")`, `"abc".compareTo("abcd")`, `"Java".compareTo("java")`
+
+<details><summary>풀이</summary>
+
+`-1`, `1`, `-1`, `-32`
+
+처음으로 다른 글자의 코드 차이를 돌려준다('a' - 'b' = -1, 'J' - 'j' = -32). 앞부분이 모두 같으면 길이의 차이이다.
+
+</details>
+
+**04.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+String r = "  Hi Java  ";
+r.trim();
+System.out.println("[" + r + "]");
+System.out.println("banana".replace('a', 'o'));
+```
+
+<details><summary>풀이</summary>
+
+```text
+[  Hi Java  ]
+bonono
+```
+
+`String`은 바뀌지 않는다(immutable). `trim()`은 새 문자열을 돌려주므로 `r = r.trim();`처럼 다시 대입해야 한다.
+
+</details>
+
+**05.** 문자열 `s`에서 문자 `'a'`가 몇 번 나오는지 세는 코드를 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+int cnt = 0;
+for (int i = 0; i < s.length(); i++)
+    if (s.charAt(i) == 'a') cnt++;
+```
+
+</details>

@@ -24,11 +24,7 @@ public static void main(String[] args) {
 0
 ```
 
-```
-myArray1 ──┐
-           ├──▶ [ 1 | 0 | 3 ]     ← 배열 객체는 1개
-myArray2 ──┘
-```
+![레퍼런스 복사: 같은 배열을 공유](images/array-share.svg)
 
 - 배열 변수에는 배열 자체가 아니라 **배열이 있는 곳(레퍼런스)** 이 들어 있다. (5-1 2절 그림)
 - `myArray2 = myArray1`은 그 레퍼런스(주소)만 복사한다. 같은 배열을 가리키는 이름이 하나 더 생길 뿐이다.
@@ -57,10 +53,7 @@ public static void main(String[] args) {
 2
 ```
 
-```
-myArray1 ──▶ [ 1 | 2 | 3 ]     ← 원본 그대로
-myArray2 ──▶ [ 1 | 0 | 3 ]     ← 새로 만들어진 복사본
-```
+![clone(): 새 배열에 값 복사](images/array-clone.svg)
 
 - `clone()`은 **같은 크기의 새 배열**을 만들고 값을 하나씩 복사한 뒤, 새 배열의 레퍼런스를 돌려준다.
 - 퀴즈 5번에서 myarray1 → 레퍼런스 1 (3,1,2,3)일 때 `.clone()`을 하면 myarray2 → **레퍼런스 2** (3,1,2,3). 값을 바꾸면 myarray2 → 레퍼런스 2 (3,0,2,3)이고, myarray1 → 레퍼런스 1 (3,1,2,3) 값은 유지된다.
@@ -99,12 +92,7 @@ int x = myArray3d[1][2][0] + myArray2d[0][1];
 - 자바에서 다차원 배열은 **일차원 배열을 이용하여** 구현한다.
 - 자바는 **행 개수 크기의 1차원 배열**을 만들고, 그 배열의 원소에 **각 행에 해당하는 1차원 배열의 레퍼런스**를 저장한다.
 
-```
-myArray2d ──▶ [ ● ]──▶ [ 1 | 0 | 3  ]    ← 0행 (int[] 하나)
-              [ ● ]──▶ [ 6 | 9 | 12 ]    ← 1행 (int[] 하나)
-               ↑
-         "행 배열" : int[] 의 레퍼런스 2개를 담는 1차원 배열
-```
+![자바의 2차원 배열 구조](images/array-2d.svg)
 
 - 그래서 `myArray2d.length`는 **행 개수**(2)이고, `myArray2d[0]`은 **0행 전체(int[])** 이다. `myArray2d[0].length`는 0행의 **열 개수**(3)이다.
 
@@ -130,12 +118,7 @@ data의 각 원소는 r행이고, 그 값 하나하나가 1차원 배열에 매�
 myArray2d2 = myArray2d.clone();
 ```
 
-```
-myArray2d ──▶ [ ● ]──▶ [ 1 | 0 | 3  ] ◀──[ ● ] ◀── myArray2d2
-              [ ● ]──▶ [ 6 | 9 | 12 ] ◀──[ ● ]
-
-  행 배열(왼쪽, 오른쪽)은 2개로 복사됨  /  실제 행(int[])은 1벌을 공유
-```
+![2차원 배열의 clone(): 얕은 복사](images/array-2d-clone.svg)
 
 - 원소까지 복사하려면 **각 행의 배열도 일일이** 복사해 주어야 한다.
 
@@ -167,10 +150,7 @@ jagged[0] = new int[]{1, 0, 3};    // 첫 번째 행 배열 객체 생성
 jagged[1] = new int[]{6, 9};       // 두 번째 행 배열 객체 생성
 ```
 
-```
-jagged ──▶ [ ● ]──▶ [ 1 | 0 | 3 ]
-           [ ● ]──▶ [ 6 | 9 ]
-```
+![Jagged 배열](images/jagged-array.svg)
 
 - `new int[2][]`는 행 배열만 만든다. 이 시점에 `jagged[0]`, `jagged[1]`은 `null`이다. (5-1 5절 레퍼런스형 배열과 같은 이야기. 각 행은 `int[]` **객체**이기 때문)
 - 열 크기만 비우는 것은 되지만 **행 크기를 비우는 것은 안 된다.** `new int[][3]` ❌
@@ -287,3 +267,74 @@ public class MatrixAdd {
 - `rnd.nextInt(100)`은 **0 이상 100 미만**(0 \~ 99)의 정수이다.
 - 같은 "행렬 출력" 코드가 세 번 반복된다. 메소드로 빼면 `printMatrix(m1);`처럼 한 줄로 줄일 수 있다. (과제 배열(2) 3·4번의 리팩터링 코드가 이렇게 했다.)
 - 행렬 곱셈은 덧셈과 달리 **같은 위치끼리 곱하는 것이 아니다.** 과제 배열(2) 4번 참고.
+
+---
+
+## 연습문제
+
+**01.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+int[] a1 = {1, 2, 3};
+int[] a2 = a1;
+int[] a3 = a1.clone();
+a2[0] = 9;
+a3[1] = 8;
+System.out.println(Arrays.toString(a1) + Arrays.toString(a2) + Arrays.toString(a3));
+```
+
+<details><summary>풀이</summary>
+
+`[9, 2, 3][9, 2, 3][1, 8, 3]` — `a2`는 `a1`과 같은 배열을 공유하고, `a3`는 복사된 새 배열이다.
+
+</details>
+
+**02.** `int[][] t = {{1, 2, 3}, {4, 5}, {6}};`일 때 `t.length`, `t[1].length`, `t[2][0]`의 값을 쓰시오.
+
+<details><summary>풀이</summary>
+
+`3`, `2`, `6`
+
+</details>
+
+**03.** 2차원 배열 `m`의 모든 원소의 합을 구하는 코드를 쓰시오. 행마다 길이가 다를 수 있다.
+
+<details><summary>풀이</summary>
+
+```java
+int sum = 0;
+for (int i = 0; i < m.length; i++)
+    for (int j = 0; j < m[i].length; j++)
+        sum += m[i][j];
+```
+
+열 개수는 고정값 대신 `m[i].length`로 쓴다.
+
+</details>
+
+**04.** 2차원 배열 `src`를 원소까지 완전히 복사(깊은 복사)하는 코드를 쓰고, `src.clone()`만 하면 안 되는 이유를 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+int[][] copy = new int[src.length][];
+for (int i = 0; i < src.length; i++)
+    copy[i] = src[i].clone();
+```
+
+`src.clone()`은 행 배열(각 행의 참조)만 복사하므로 실제 행은 공유된다(얕은 복사).
+
+</details>
+
+**05.** 다음 중 옳은 선언을 모두 고르시오.
+
+1. `int[][] a = new int[2][3];`
+2. `int[][] a = new int[2][];`
+3. `int[][] a = new int[][3];`
+4. `int[][] a = {{1}, {2, 3}};`
+
+<details><summary>풀이</summary>
+
+1, 2, 4 — 행 크기는 생략할 수 없다(3번 오류). 열 크기만 비우면 행마다 따로 만드는 jagged 배열이 된다.
+
+</details>

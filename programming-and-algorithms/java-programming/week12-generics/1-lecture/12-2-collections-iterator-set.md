@@ -218,6 +218,8 @@ class Cat {
 
 - `equals()`는 6주차에 문자열을 내용으로 비교할 때 쓴 메소드이다([6-1](../../week06-strings/1-lecture/6-1-string-creation-comparison-search-manipulation.md#3-문자열-비교-equals-vs-)). String은 이미 `equals()`와 `hashCode()`를 내용 기준으로 재정의해 두었기 때문에 `HashSet<String>`은 같은 문자열을 중복으로 본다. 직접 만든 클래스는 이 두 메소드를 직접 재정의해야 한다.
 
+![HashSet이 중복을 판단하는 과정](images/hashset-buckets.svg)
+
 ---
 
 ## 7. [실습] TreeSet 예제
@@ -339,3 +341,68 @@ add(c) 한 번 더         2.compareTo(2) =  0    → 같은 원소 → add()가
 > | `size - (Cat) o.size` | `cannot find symbol: variable size` | `.`이 형변환보다 먼저 계산되어 `Object`인 `o`에서 `size`를 찾는다. `((Cat) o).size`로 쓴다 |
 
 > 💡 **참고: `size - o.size`의 함정** — 두 값의 차이가 `int` 범위를 넘으면 오버플로로 부호가 뒤집힐 수 있다(2강). 고양이 크기처럼 작은 값은 문제없지만, 일반적으로는 `Integer.compare(size, o.size)`를 쓰는 것이 안전하다.
+
+---
+
+## 연습문제
+
+**01.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+Set<String> hs = new TreeSet<>(List.of("pear", "apple", "fig", "apple"));
+System.out.println(hs + " " + hs.size());
+```
+
+<details><summary>풀이</summary>
+
+`[apple, fig, pear] 3` — Set은 중복을 허용하지 않고, `TreeSet`은 정렬 순서로 저장한다.
+
+</details>
+
+**02.** 직접 만든 `Cat` 객체를 `HashSet`에 넣을 때, 이름과 나이가 같으면 같은 객체로 보게 하려면 무엇을 해야 하는지 쓰시오.
+
+<details><summary>풀이</summary>
+
+`hashCode()`와 `equals()`를 **함께** 재정의한다. `HashSet`은 먼저 `hashCode()`로 칸을 찾고, 그 칸의 객체와 `equals()`로 비교한다. 하나만 재정의하면 중복을 걸러 내지 못한다.
+
+</details>
+
+**03.** `Iterator`로 리스트를 돌면서 짝수를 삭제하는 코드를 쓰고, for-each 안에서 `list.remove()`를 하면 안 되는 이유를 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+Iterator<Integer> it = list.iterator();
+while (it.hasNext()) {
+    if (it.next() % 2 == 0) it.remove();
+}
+```
+
+for-each로 도는 중에 컬렉션을 직접 바꾸면 `ConcurrentModificationException`이 난다. 반복 중 삭제는 `Iterator`의 `remove()`로 한다.
+
+</details>
+
+**04.** `compareTo()`의 반환값 규칙을 쓰고, 나이 오름차순으로 정렬되도록 `Cat`의 `compareTo`를 작성하시오.
+
+<details><summary>풀이</summary>
+
+자신이 작으면 음수, 같으면 0, 크면 양수를 돌려준다.
+
+```java
+class Cat implements Comparable<Cat> {
+    int age;
+    public int compareTo(Cat o) {
+        return Integer.compare(this.age, o.age);   // 또는 this.age - o.age
+    }
+}
+```
+
+</details>
+
+**05.** `HashSet`, `LinkedHashSet`, `TreeSet`의 저장(출력) 순서를 쓰시오.
+
+<details><summary>풀이</summary>
+
+`HashSet`: 순서 보장 안 됨, `LinkedHashSet`: 추가한 순서, `TreeSet`: 정렬 순서
+
+</details>

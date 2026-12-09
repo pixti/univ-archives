@@ -140,3 +140,39 @@ C:\Temp>dir
   ```
 - JDK 11부터는 `java packageTest.java`처럼 **소스 파일을 바로** 실행할 수도 있다. 이때는 메모리에서 컴파일하므로 폴더 구조를 신경 쓰지 않아도 된다. 이 저장소의 예제도 이렇게 실행한다. (README의 실행 방법 참고)
 - 자바 관례상 클래스 이름은 대문자로 시작한다(`PackageTest`). 강의 코드는 소문자 `packageTest`를 썼다.
+
+---
+
+## 연습문제
+
+**01.** 패키지를 사용하는 이유를 두 가지 쓰시오.
+
+<details><summary>풀이</summary>
+
+관련된 클래스를 묶어 관리할 수 있고, 다른 패키지에 같은 이름의 클래스가 있어도 충돌하지 않는다(이름 공간). 접근 제어의 단위도 된다.
+
+</details>
+
+**02.** `package com.univ.util;`로 선언한 클래스 `Calc`를 다른 패키지에서 쓰는 방법 두 가지를 쓰시오.
+
+<details><summary>풀이</summary>
+
+`import com.univ.util.Calc;` 후 `Calc`로 쓰거나, `com.univ.util.Calc c = new com.univ.util.Calc();`처럼 전체 이름으로 쓴다. `Calc`와 쓰려는 멤버가 `public`이어야 한다.
+
+</details>
+
+**03.** `javac -d . Calc.java`에서 `-d .`가 하는 일을 쓰시오.
+
+<details><summary>풀이</summary>
+
+현재 폴더(`.`)를 기준으로 패키지 이름에 맞는 폴더(`com/univ/util/`)를 만들고 그 안에 `.class` 파일을 넣는다.
+
+</details>
+
+**04.** `import java.util.*;`를 하면 `java.util.regex.Pattern`도 쓸 수 있는지 쓰시오.
+
+<details><summary>풀이</summary>
+
+쓸 수 없다. `*`는 그 패키지의 클래스만 가져오고 하위 패키지는 포함하지 않는다. `import java.util.regex.Pattern;`이 따로 필요하다.
+
+</details>

@@ -106,13 +106,7 @@ class StaticTest {
 0
 ```
 
-```
-          ┌──── StaticTest 클래스 (하나만) ────┐
-          │   static int value = 3             │ ◀── ob1, ob2가 함께 사용
-          └────────────────────────────────────┘
-ob1 ──▶ [ instVal = 5 ]
-ob2 ──▶ [ instVal = 0 ]     ← 객체마다 따로 있음
-```
+![정적 필드는 모든 객체가 공유한다](images/static-field.svg)
 
 - 일반 필드와 스태틱 필드의 할당 방식은 다음과 같다(퀴즈 6번).
   - 일반 필드는 객체를 생성할 때마다 **따로따로** 할당된다.
@@ -275,3 +269,77 @@ class MyMath {
 
 - `MyMath`에는 일반 필드가 없다. 모든 기능이 인수만으로 계산되므로 static 메소드로 만들기 딱 맞다. 자바의 `Math` 클래스(`Math.max`, `Math.round`, `Math.random` …)도 같은 방식이라 `new Math()` 없이 쓴다.
 - `static final`은 객체마다 가질 필요가 없는 **상수**다. 상수 이름은 보통 대문자와 밑줄로 짓는다. (`PI`, `KM_PER_MILE`)
+
+---
+
+## 연습문제
+
+**01.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+class Counter {
+    static int total = 0;
+    int count = 0;
+    Counter() { total++; count++; }
+}
+
+Counter a = new Counter();
+Counter b = new Counter();
+Counter c = new Counter();
+System.out.println(Counter.total + " " + c.count + " " + a.total);
+```
+
+<details><summary>풀이</summary>
+
+`3 1 3` — `static` 필드는 모든 객체가 하나를 공유하고, 일반 필드는 객체마다 따로 있다.
+
+</details>
+
+**02.** 다음 코드의 오류를 쓰시오.
+
+```java
+class A {
+    int value = 10;
+    static void print() {
+        System.out.println(value);
+        System.out.println(this.value);
+    }
+}
+```
+
+<details><summary>풀이</summary>
+
+`static` 메소드는 객체 없이 호출되므로 인스턴스 필드 `value`와 `this`를 쓸 수 없다. `non-static variable value cannot be referenced from a static context`
+
+</details>
+
+**03.** `this`가 꼭 필요한 경우를 예로 들어 설명하시오.
+
+<details><summary>풀이</summary>
+
+매개변수와 필드의 이름이 같을 때 필드를 가리키기 위해 쓴다.
+
+```java
+void setName(String name) {
+    this.name = name;     // this.name 은 필드, name 은 매개변수
+}
+```
+
+`this` 없이 `name = name;`이라 쓰면 매개변수에 자기 자신을 넣을 뿐 필드는 바뀌지 않는다.
+
+</details>
+
+**04.** 원주율을 이용해 원의 넓이를 구하는 `static` 메소드 `area(double r)`를 가진 `MyMath` 클래스를 쓰고, 객체 없이 호출하는 문장을 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+class MyMath {
+    static final double PI = 3.14159;
+    static double area(double r) { return PI * r * r; }
+}
+
+double a = MyMath.area(2.0);
+```
+
+</details>

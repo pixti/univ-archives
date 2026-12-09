@@ -181,3 +181,60 @@ public class VariableSum {
 
 - `Integer.parseInt(s)`는 문자열 `"12"`를 정수 `12`로 바꾼다. 숫자가 아닌 문자열이면 `NumberFormatException`이 발생한다.
 - ⚠ `split(" ")`은 공백이 **두 칸 이상**이거나 맨 앞에 공백이 있으면 빈 문자열 `""`이 생긴다. 그러면 `Integer.parseInt("")`에서 `NumberFormatException`이 발생한다. `statement.trim().split("\\s+")`로 쓰면 안전하다.
+
+---
+
+## 연습문제
+
+**01.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+String[] a = "a,b,,c".split(",");
+System.out.println(Arrays.toString(a) + " " + a.length);
+System.out.println(Arrays.toString("2026-12-09".split("-")));
+```
+
+<details><summary>풀이</summary>
+
+```text
+[a, b, , c] 4
+[2026, 12, 09]
+```
+
+이어진 구분자 사이에는 빈 문자열이 들어간다.
+
+</details>
+
+**02.** 다음 코드의 실행 결과를 쓰시오. 공백은 `␣`로 표시하시오.
+
+```java
+System.out.println(String.format("%-6s|%06.2f|%x", "ab", 3.14159, 255));
+```
+
+<details><summary>풀이</summary>
+
+`ab␣␣␣␣|003.14|ff`
+
+`%-6s`: 6칸 왼쪽 정렬, `%06.2f`: 전체 6칸에 빈자리는 0, 소수 2자리, `%x`: 16진수
+
+</details>
+
+**03.** `"10 20 30"`처럼 공백으로 구분된 정수 문자열 `line`의 합을 구하는 코드를 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+int sum = 0;
+for (String t : line.trim().split("\\s+"))
+    sum += Integer.parseInt(t);
+```
+
+</details>
+
+**04.** `printf`와 `String.format`의 차이를 쓰시오.
+
+<details><summary>풀이</summary>
+
+둘 다 같은 형식 문자열을 쓴다. `printf`는 화면에 바로 출력하고, `String.format`은 출력하지 않고 만든 **문자열을 돌려준다**.
+
+</details>

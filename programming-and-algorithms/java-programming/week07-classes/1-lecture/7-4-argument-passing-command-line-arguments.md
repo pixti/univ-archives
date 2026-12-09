@@ -28,13 +28,7 @@ public class SwapTest {
 }
 ```
 
-```
-main            swap(int a, int b)
-x [ 5 ] ──복사──▶ a [ 5 ] → [ 3 ]
-y [ 3 ] ──복사──▶ b [ 3 ] → [ 5 ]      tmp [ 5 ]
-                  ↑ 바뀌는 것은 복사본뿐
-결과: 5, 3 (그대로)
-```
+![기본형 인수와 배열 인수의 전달](images/argument-passing.svg)
 
 - **배열**은 call-by-reference 방식으로 호출된다.
 
@@ -53,13 +47,6 @@ public class SwapTest {
         arr[idx2] = tmp;
     }
 }
-```
-
-```
-main  arr ──┐
-            ├──▶ [ 5 | 3 ]  →  [ 3 | 5 ]
-swap  arr ──┘    (같은 배열 객체)
-결과: 3, 5 (바뀜)
 ```
 
 - ⚠ **주의:** 배열 swap을 `public void swap(...)`처럼 **static 없이** 만들고 static인 main에서 바로 호출하면 컴파일 오류가 난다. 위에서는 `static`을 붙였다. (퀴즈 8번과 같은 종류의 오류)
@@ -198,3 +185,71 @@ class CommandLineTest{
 - 명령행 인수는 항상 문자열이다. 숫자로 쓰려면 `Integer.parseInt(args[0])`처럼 변환한다.
 - ⚠ **주의:** 명령어는 소문자 `java`다. `Java xxx aaa bbb`처럼 대문자로 쓰지 않는다.
 - ⚠ 표지 제목이 `[ 클래스3 ]`으로 되어 있지만 파일 이름으로 보면 클래스4 자료다.
+
+---
+
+## 연습문제
+
+**01.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+static void change(int n, int[] arr) {
+    n = 100;
+    arr[0] = 100;
+}
+
+int n = 1;
+int[] arr = {1, 2};
+change(n, arr);
+System.out.println(n + " " + arr[0]);
+```
+
+<details><summary>풀이</summary>
+
+`1 100` — 기본형은 값이 복사되어 원본이 그대로이고, 배열은 참조가 복사되어 같은 배열을 바꾼다.
+
+</details>
+
+**02.** 다음 코드의 실행 결과를 쓰고 이유를 쓰시오.
+
+```java
+static void reset(int[] arr) {
+    arr = new int[]{0, 0};
+}
+
+int[] a = {5, 3};
+reset(a);
+System.out.println(a[0]);
+```
+
+<details><summary>풀이</summary>
+
+`5` — 메소드 안의 `arr`에 새 배열을 대입하면 메소드 안의 변수만 다른 배열을 가리킨다. main의 `a`는 원래 배열을 그대로 가리킨다.
+
+</details>
+
+**03.** `java Calc 3 + 5`로 실행했을 때 `args.length`와 `args[1]`의 값을 쓰고, 두 수의 합을 구하는 식을 쓰시오.
+
+<details><summary>풀이</summary>
+
+`args.length`는 3, `args[1]`은 `"+"`. 합은 `Integer.parseInt(args[0]) + Integer.parseInt(args[2])` (명령행 인수는 모두 `String`이다).
+
+</details>
+
+**04.** 배열의 원소를 거꾸로 뒤집는 `static void reverse(int[] a)` 메소드를 작성하시오.
+
+<details><summary>풀이</summary>
+
+```java
+static void reverse(int[] a) {
+    for (int i = 0, j = a.length - 1; i < j; i++, j--) {
+        int t = a[i];
+        a[i] = a[j];
+        a[j] = t;
+    }
+}
+```
+
+배열은 참조가 전달되므로 반환하지 않아도 호출한 쪽의 배열이 바뀐다.
+
+</details>

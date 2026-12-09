@@ -269,3 +269,80 @@ public class Month {
 | 여러 값 중 하나와 같은지 | 가능 (`==` 반복) | **깔끔함** (case 나열) |
 | 나머지 경우 | `else` | `default` |
 | 주의 | 조건 **순서** (위에서부터 검사) | **break** 누락 시 fall-through |
+
+---
+
+## 연습문제
+
+**01.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+int k = 2;
+switch (k) {
+    case 1: System.out.print("one ");
+    case 2: System.out.print("two ");
+    case 3: System.out.print("three "); break;
+    default: System.out.print("other");
+}
+```
+
+<details><summary>풀이</summary>
+
+`two three ` — case 2부터 실행하고 `break`가 없어 case 3까지 내려간다(fall-through). case 3의 `break`에서 멈춘다.
+
+</details>
+
+**02.** `switch`의 식으로 쓸 수 **없는** 자료형을 고르시오.
+
+`int`, `char`, `String`, `long`, `double`, `boolean`, `byte`, 열거형
+
+<details><summary>풀이</summary>
+
+`long`, `double`, `boolean` — `switch`에는 `byte` · `short` · `char` · `int`(와 Wrapper), `String`, 열거형만 쓸 수 있다.
+
+</details>
+
+**03.** 월(1\~12)을 입력받아 그 달의 일수(2월은 28일)를 출력하는 `switch` 문을 쓰시오. 같은 일수의 case는 묶는다.
+
+<details><summary>풀이</summary>
+
+```java
+switch (month) {
+    case 1: case 3: case 5: case 7: case 8: case 10: case 12:
+        System.out.println(31); break;
+    case 4: case 6: case 9: case 11:
+        System.out.println(30); break;
+    case 2:
+        System.out.println(28); break;
+    default:
+        System.out.println("잘못된 월");
+}
+```
+
+</details>
+
+**04.** `Random r = new Random();`일 때 1\~6의 주사위 값을 만드는 식을 쓰시오.
+
+<details><summary>풀이</summary>
+
+`r.nextInt(6) + 1` — `nextInt(6)`은 0\~5를 돌려준다.
+
+</details>
+
+**05.** 다음 `switch` 문의 오류를 쓰시오.
+
+```java
+int n = 1, m = 2;
+switch (n) {
+    case m: System.out.println("m"); break;
+    case 1: System.out.println("1"); break;
+    case 1: System.out.println("one"); break;
+}
+```
+
+<details><summary>풀이</summary>
+
+- `case m`: case에는 **상수**만 올 수 있다(변수 불가).
+- `case 1`이 두 번 나온다: 같은 값의 case는 중복될 수 없다.
+
+</details>
