@@ -183,6 +183,8 @@ str.concat("abcd");    // str 에 "abcd" 추가
 str + "abcd";          // concat 대신 + 연산자 사용 가능
 ```
 
+![문자열의 인덱스와 substring](images/substring-index.svg)
+
 - `substring(a, b)`에서 **끝 인덱스 b는 포함하지 않는다.** 길이는 `b - a`다.
 - 시작 인덱스가 문자열 길이보다 크면 `StringIndexOutOfBoundsException`이 발생한다. `substring(길이)`는 빈 문자열 `""`을 돌려준다. (퀴즈 5번 ⚠ 참고)
 - `concat`도 원본을 바꾸지 않고 **새 문자열**을 돌려준다. 결과를 쓰려면 `str = str.concat("abcd");`처럼 다시 대입한다.

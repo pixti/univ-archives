@@ -66,6 +66,8 @@ flowchart TD
     I -.->|"atZone(zoneId)"| ZDT
 ```
 
+![기계용 시간과 인류용 시간](images/instant-vs-local.svg)
+
 ---
 
 ## 3. 기계 시간 - Instant

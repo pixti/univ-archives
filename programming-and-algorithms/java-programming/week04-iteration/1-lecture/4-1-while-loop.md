@@ -107,6 +107,8 @@ while (i <= 5) {        // while (i < 6) { 와 같다
 System.out.println("합 : " + sum);   // 합 : 15
 ```
 
+![while 문으로 1~5의 합을 구하는 과정](images/while-sum-trace.svg)
+
 #### 누적 변수의 초기값
 
 - 합을 구할 때는 `sum = 0`에서 시작한다. 0은 덧셈의 항등원이다.

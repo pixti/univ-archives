@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="11.9 -7.8 789.5 250.2" width="789" height="250">
+<rect x="11.9" y="-7.8" width="789.5" height="250.2" fill="white"/>
+<text x="130" y="14" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">Stack (LIFO)</text>
+<path d="M60,40 L60,200 L200,200 L200,40" stroke="#1c7ed6" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<rect x="72" y="160" width="116" height="36" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="130.0" y="178.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">1</text>
+<rect x="72" y="118" width="116" height="36" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="130.0" y="136.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">2</text>
+<rect x="72" y="76" width="116" height="36" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="130.0" y="94.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">3</text>
+<path d="M250,60 Q213.7,51.0 190,80" stroke="#e8590c" stroke-width="1.5" fill="none"/>
+<path d="M190,80 L191.6,72.2 L197.4,76.9 Z" stroke="#e8590c" stroke-width="1" fill="#e8590c" stroke-linejoin="round"/>
+<text x="262" y="50" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="normal">push</text>
+<path d="M190,100 Q213.7,129.0 250,120" stroke="#2f9e44" stroke-width="1.5" fill="none"/>
+<path d="M250,120 L244.0,125.3 L242.2,118.0 Z" stroke="#2f9e44" stroke-width="1" fill="#2f9e44" stroke-linejoin="round"/>
+<text x="280" y="132" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="normal">pop / peek</text>
+<text x="130" y="222" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">pop() → 3 (나중에 넣은 것 먼저)</text>
+<text x="580" y="14" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">Queue (FIFO)</text>
+<line x1="400" y1="70" x2="760" y2="70" stroke="#2f9e44" stroke-width="2"/>
+<line x1="400" y1="130" x2="760" y2="130" stroke="#2f9e44" stroke-width="2"/>
+<rect x="470" y="82" width="70" height="36" rx="6" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="505.0" y="100.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">1</text>
+<rect x="550" y="82" width="70" height="36" rx="6" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="585.0" y="100.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">2</text>
+<rect x="630" y="82" width="70" height="36" rx="6" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="665.0" y="100.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">3</text>
+<line x1="465" y1="100" x2="405" y2="100" stroke="#2f9e44" stroke-width="1.4"/>
+<path d="M405,100 L412.1,96.2 L412.1,103.8 Z" stroke="#2f9e44" stroke-width="1" fill="#2f9e44" stroke-linejoin="round"/>
+<text x="425" y="88" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="normal">poll</text>
+<line x1="760" y1="100" x2="715" y2="100" stroke="#e8590c" stroke-width="1.4"/>
+<path d="M715,100 L722.1,96.2 L722.1,103.8 Z" stroke="#e8590c" stroke-width="1" fill="#e8590c" stroke-linejoin="round"/>
+<text x="745" y="88" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="normal">offer</text>
+<text x="580" y="160" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="normal">poll() → 1 (먼저 넣은 것 먼저)</text>
+<text x="580" y="222" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">LinkedList 는 둘 다 된다 : push / pop (맨 앞), offer / poll</text>
+</svg>
