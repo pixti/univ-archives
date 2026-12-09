@@ -216,18 +216,7 @@ error: cannot find symbol      ← y (method1의 지역 변수)
 error: cannot find symbol      ← z (for 문의 변수)
 ```
 
-```
-class VariableScope {
-    int x = 3; ─────────────────────────────┐  필드 : 클래스 전체
-    method1() {                             │
-        int y = 5; ──────┐ method1 안에서만  │
-    } ───────────────────┘                  │
-    method2() {                             │
-        for (int z ...) { ──┐ for 안에서만   │
-        } ──────────────────┘               │
-    }                                       │
-} ──────────────────────────────────────────┘
-```
+![변수의 유효 범위](images/variable-scope.svg)
 
 - 오류가 나는 두 줄을 고친 실행 가능한 버전은 [`code/VariableScopeTest.java`](code/VariableScopeTest.java)에 있다.
 - 지역 변수는 블록이 실행될 때 **Stack**에 생겼다가 블록을 벗어나면 사라진다. 자동 초기화되지 않으므로 사용하기 전에 꼭 값을 넣어야 한다. 필드는 기본값으로 자동 초기화된다(퀴즈 1번).
@@ -285,3 +274,57 @@ class MyInteger {
 
 - `val`은 필드라서 기본값 0으로 자동 초기화된다. 그래서 `ob.add(5)`는 `0 + 5 = 5`, `ob.add(3.5)`는 `0 + 3.5 = 3.5`다.
 - ⚠ **주의:** 자바는 대소문자를 구분한다. 매개변수가 `i`인데 `return this.val + I;`처럼 대문자로 쓰면 컴파일 오류가 난다(`cannot find symbol`).
+
+---
+
+## 연습문제
+
+**01.** 다음 중 같은 클래스 안에 함께 둘 수 **없는** 메소드 쌍을 고르고 이유를 쓰시오.
+
+1. `int add(int a, int b)` / `double add(double a, double b)`
+2. `int add(int a, int b)` / `int add(int a, int b, int c)`
+3. `int add(int a, int b)` / `double add(int x, int y)`
+4. `void f(int a, String s)` / `void f(String s, int a)`
+
+<details><summary>풀이</summary>
+
+3번 — 매개변수의 개수 · 타입 · 순서가 같고 **반환형만 다르면** 중복정의가 아니다(컴파일 오류). 매개변수 이름은 상관없다. 4번은 순서가 달라 가능하다.
+
+</details>
+
+**02.** `private` 필드에 다른 클래스에서 직접 접근하면 어떻게 되는지 쓰고, 값을 읽고 바꾸게 하는 방법을 쓰시오.
+
+<details><summary>풀이</summary>
+
+`has private access` 컴파일 오류가 난다. `public`인 getter / setter 메소드를 만들어 그 메소드로 접근하게 한다. setter 안에서 값이 올바른지 검사할 수 있다(정보 은닉).
+
+</details>
+
+**03.** 접근자 `public`, `protected`, (없음), `private`을 접근 범위가 넓은 순서로 쓰고, 각각 어디에서 접근할 수 있는지 쓰시오.
+
+<details><summary>풀이</summary>
+
+`public`(모든 곳) > `protected`(같은 패키지 + 다른 패키지의 자식 클래스) > (없음, default)(같은 패키지) > `private`(같은 클래스 안)
+
+</details>
+
+**04.** 다음 코드에서 컴파일 오류가 나는 줄을 쓰시오.
+
+```java
+void m() {
+    int a = 1;
+    if (a > 0) {
+        int b = 2;
+        a = a + b;
+    }
+    System.out.println(a + b);
+    for (int k = 0; k < 2; k++) { }
+    System.out.println(k);
+}
+```
+
+<details><summary>풀이</summary>
+
+`System.out.println(a + b);`와 `System.out.println(k);` — `b`는 if 블록 안, `k`는 for 문 안에서만 유효하다.
+
+</details>

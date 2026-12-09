@@ -437,3 +437,62 @@ List : [ggg, fff]
 - 리스트: `add(0, "ggg")`로 맨 앞에 끼워 넣어 `[ggg, eee, fff]`, `remove(1)`로 "eee"를 지우면 `[ggg, fff]`가 되고 `get(1)`은 "fff"이다.
 
 > ★ 과제 collections2 1번(LinkedList 과제 (a) \~ (e))과 4번(학생 정보 관리)이 LinkedList 문제이다. → [과제 collections2](../4-assignment/collections2/README.md)
+
+---
+
+## 연습문제
+
+**01.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+PriorityQueue<Integer> pq = new PriorityQueue<>(List.of(5, 1, 4, 2));
+while (!pq.isEmpty()) System.out.print(pq.poll() + " ");
+
+PriorityQueue<Integer> pq2 = new PriorityQueue<>(Comparator.reverseOrder());
+pq2.addAll(List.of(5, 1, 4, 2));
+System.out.println(pq2.poll() + " " + pq2.peek());
+```
+
+<details><summary>풀이</summary>
+
+`1 2 4 5 5 4` — 기본은 작은 값이 우선이고, `Comparator.reverseOrder()`를 주면 큰 값이 우선이다.
+
+</details>
+
+**02.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+LinkedList<String> ll = new LinkedList<>();
+ll.add("a"); ll.addFirst("b"); ll.push("c"); ll.addLast("d");
+System.out.println(ll + " " + ll.pop() + " " + ll.pollLast() + " " + ll);
+```
+
+<details><summary>풀이</summary>
+
+`[c, b, a, d] c d [b, a]` — `push` / `pop`은 **맨 앞**에서 넣고 뺀다.
+
+</details>
+
+**03.** 큐에서 `offer` / `poll` / `peek`과 `add` / `remove` / `element`의 차이를 쓰시오.
+
+<details><summary>풀이</summary>
+
+기능은 같지만 실패할 때 다르다. 비어 있는 큐에서 `poll()`, `peek()`은 `null`을 돌려주고, `remove()`, `element()`는 `NoSuchElementException`을 던진다.
+
+</details>
+
+**04.** `Comparable`과 `Comparator`의 차이를 쓰시오.
+
+<details><summary>풀이</summary>
+
+`Comparable`은 클래스 **자신**이 `compareTo(T o)`를 구현해 기본 정렬 기준을 정한다. `Comparator`는 **외부**의 비교 객체로 `compare(T a, T b)`를 구현해 필요할 때 다른 기준을 넘긴다(클래스를 고칠 수 없거나 기준이 여러 개일 때).
+
+</details>
+
+**05.** `PriorityQueue`를 `System.out.println(pq)`로 출력하면 정렬된 순서가 보장되지 않는 이유를 쓰시오.
+
+<details><summary>풀이</summary>
+
+내부가 힙(트리)이라 맨 앞(최우선) 원소만 정해져 있고 나머지는 정렬되어 있지 않다. 우선순위 순서로 보려면 `poll()`로 하나씩 꺼낸다.
+
+</details>

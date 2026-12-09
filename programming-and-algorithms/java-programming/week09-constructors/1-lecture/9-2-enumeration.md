@@ -179,6 +179,8 @@ switch (suit) {
 
 ---
 
+![열거형 상수와 ordinal](images/enum-values.svg)
+
 ## 6. 정리: 열거형에서 자주 쓰는 메소드
 
 강의에는 없지만 실습에서 쓰거나 알아 두면 좋은 메소드다.
@@ -200,3 +202,53 @@ switch (suit) {
       double getMass() { return mass; }
   }
   ```
+
+---
+
+## 연습문제
+
+**01.** `enum Day { MON, TUE, WED }`일 때 다음 식의 값을 쓰시오.
+
+`Day.valueOf("TUE").ordinal()`, `Day.values().length`, `Day.WED.compareTo(Day.MON)`, `Day.MON.name()`
+
+<details><summary>풀이</summary>
+
+`1`, `3`, `2`, `"MON"` — `ordinal()`은 선언 순서(0부터), `compareTo`는 ordinal의 차이이다.
+
+</details>
+
+**02.** `final static int` 상수(`static final int SPRING = 0;` 등) 대신 열거형을 쓰면 좋은 점을 세 가지 쓰시오.
+
+<details><summary>풀이</summary>
+
+1. 허용되는 값이 명확하다(열거한 상수만 쓸 수 있다).
+2. 유형 안전성: 잘못된 값(예: 정수 5)을 넣으면 컴파일 오류가 난다.
+3. 이름 공간: `Season.SPRING`처럼 열거형 이름이 붙어 충돌이 없다.
+4. 출력하면 숫자가 아니라 이름(`SPRING`)이 나온다.
+
+</details>
+
+**03.** 열거형 `Season`의 값에 따라 `"따뜻함"`, `"더움"`, `"선선함"`, `"추움"`을 출력하는 `switch` 문을 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+switch (s) {
+    case SPRING: System.out.println("따뜻함"); break;
+    case SUMMER: System.out.println("더움"); break;
+    case FALL:   System.out.println("선선함"); break;
+    case WINTER: System.out.println("추움"); break;
+}
+```
+
+`case` 뒤에는 `Season.SPRING`이 아니라 상수 이름 `SPRING`만 쓴다.
+
+</details>
+
+**04.** `Day.valueOf("FRI")`를 실행하면 어떻게 되는지 쓰시오.
+
+<details><summary>풀이</summary>
+
+열거형에 `FRI`가 없으므로 `IllegalArgumentException`이 난다.
+
+</details>

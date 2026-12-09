@@ -285,3 +285,74 @@ for (boolean cont = true; cont == true; ) {     // 증감문은 생략
 - 초기식에서 boolean 변수를 선언하고, 증감식은 비웠다. cont의 값은 블록 안에서 바뀐다.
 - `cont == true`는 `cont`와 같다. boolean 변수는 그대로 조건식에 쓸 수 있다.
 - 반복 횟수가 정해지지 않은 문제이므로 for보다 while/do-while이 더 자연스럽다. "for로도 쓸 수 있다"(표현력이 같다)는 것을 보여 주는 예제다.
+
+---
+
+## 연습문제
+
+**01.** 다음 반복문이 몇 번 반복되는지 쓰시오.
+
+```java
+for (int p = 0; p < 10; p += 3) cnt++;
+```
+
+<details><summary>풀이</summary>
+
+4번 (p = 0, 3, 6, 9)
+
+</details>
+
+**02.** 다음 `for` 문을 같은 일을 하는 `while` 문으로 바꾸시오.
+
+```java
+for (int i = 10; i > 0; i -= 2) System.out.print(i + " ");
+```
+
+<details><summary>풀이</summary>
+
+```java
+int i = 10;
+while (i > 0) {
+    System.out.print(i + " ");
+    i -= 2;
+}
+```
+
+출력은 `10 8 6 4 2 `이다.
+
+</details>
+
+**03.** 다음 코드의 오류를 쓰고 고치시오.
+
+```java
+for (int i = 0; i < 3; i++) { }
+System.out.println(i);
+```
+
+<details><summary>풀이</summary>
+
+`i`는 for 문의 초기식에서 선언했으므로 for 문 안에서만 쓸 수 있다. 밖에서 쓰려면 for 문 앞에 선언한다.
+
+```java
+int i;
+for (i = 0; i < 3; i++) { }
+System.out.println(i);     // 3
+```
+
+</details>
+
+**04.** 1부터 n까지의 수 중 3의 배수의 합을 구하는 `for` 문을 두 가지 방법(조건 검사 / 증감식)으로 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+int sum = 0;
+for (int i = 1; i <= n; i++)
+    if (i % 3 == 0) sum += i;
+
+int sum2 = 0;
+for (int i = 3; i <= n; i += 3)
+    sum2 += i;
+```
+
+</details>

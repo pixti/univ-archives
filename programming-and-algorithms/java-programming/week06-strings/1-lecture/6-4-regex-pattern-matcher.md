@@ -266,3 +266,49 @@ System.out.println("모든 자료를 형식에 맞게 입력하셨습니다.");
 - 핸드폰 번호 부분이 빈칸 채우기로 나왔다. 정답은 `"^01[01]-\\d{4}-\\d{4}$"`, `pattern.matcher(input)`, `!m.matches()`이다(퀴즈 10번).
 - ⚠ **주의:** 정규식이 길다고 문자열 리터럴 중간에서 줄을 바꾸면 컴파일되지 않는다. 자바 문자열 리터럴은 줄을 넘길 수 없으므로 `"..." + "..."`처럼 `+`로 잇는다. 메소드 이름도 `compiles`가 아니라 `compile`이다.
 - ⚠ **주의:** 앞의 정규식 표는 자바 코드가 아니라 정규식 그대로의 표기(`\s`, `\d`)다. 코드에서는 `\\s`, `\\d`로 쓴다.
+
+---
+
+## 연습문제
+
+**01.** 다음 식의 값을 쓰시오.
+
+`"abc123".matches("[a-z]+[0-9]+")`, `"ab".matches("[a-z]{3,}")`, `"hello".matches("h.*o")`, `"Hello".matches("[a-z]+")`
+
+<details><summary>풀이</summary>
+
+`true`, `false`, `true`, `false`
+
+`matches`는 문자열 **전체**가 정규식과 맞아야 `true`이다. `{3,}`는 3번 이상, `.*`는 아무 문자 0개 이상이다.
+
+</details>
+
+**02.** 휴대폰 번호 `010-1234-5678` 형식(3자리-4자리-4자리 숫자)을 검사하는 정규식을 쓰시오.
+
+<details><summary>풀이</summary>
+
+`"\\d{3}-\\d{4}-\\d{4}"` 또는 `"[0-9]{3}-[0-9]{4}-[0-9]{4}"` (자바 문자열에서는 `\`를 두 번 쓴다)
+
+</details>
+
+**03.** 수량자 `?`, `*`, `+`, `{n}`, `{n,m}`의 의미를 쓰시오.
+
+<details><summary>풀이</summary>
+
+`?`: 0 또는 1번, `*`: 0번 이상, `+`: 1번 이상, `{n}`: 정확히 n번, `{n,m}`: n번 이상 m번 이하
+
+</details>
+
+**04.** `Pattern`과 `Matcher`로 문자열 `text`에서 숫자 덩어리를 모두 찾아 출력하는 코드를 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+Pattern p = Pattern.compile("[0-9]+");
+Matcher m = p.matcher(text);
+while (m.find()) {
+    System.out.println(m.group() + " (위치 " + m.start() + ")");
+}
+```
+
+</details>

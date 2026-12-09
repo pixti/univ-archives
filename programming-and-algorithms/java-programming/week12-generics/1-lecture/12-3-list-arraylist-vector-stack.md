@@ -266,3 +266,53 @@ public class StackTest {
 - 강의 코드는 `Stack st = new Stack();`처럼 **raw 타입**이라 꺼낼 때 `(String)` 형변환이 필요하고 unchecked 경고가 난다. `Stack<String> st = new Stack<String>();`으로 쓰면 형변환이 필요 없다(예제 코드).
 
 > 💡 **참고: Stack 대신 Deque** — `Stack`은 `Vector`를 상속해서 `get(i)`, `add(i, x)`처럼 스택에 어울리지 않는 메소드까지 쓸 수 있다. 자바 문서는 스택이 필요하면 `Deque<String> stack = new ArrayDeque<>();`(또는 12-4의 LinkedList)를 쓰라고 권장한다. 메소드 이름(`push`, `pop`, `peek`)은 같다.
+
+---
+
+## 연습문제
+
+**01.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+ArrayList<Integer> list = new ArrayList<>(List.of(10, 20, 30, 40));
+list.remove(1);
+list.remove(Integer.valueOf(40));
+list.add(0, 5);
+System.out.println(list + " " + list.indexOf(30) + " " + list.contains(20));
+```
+
+<details><summary>풀이</summary>
+
+`[5, 10, 30] 2 false` — `remove(1)`은 **1번 위치**를, `remove(Integer.valueOf(40))`은 **값 40**을 지운다.
+
+</details>
+
+**02.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+Stack<Integer> st = new Stack<>();
+st.push(1); st.push(2); st.push(3);
+System.out.println(st.pop() + " " + st.peek() + " " + st + " " + st.search(1));
+```
+
+<details><summary>풀이</summary>
+
+`3 2 [1, 2] 2` — `pop()`은 꺼내고 지우고, `peek()`은 보기만 한다. `search()`는 맨 위에서부터 1로 시작하는 위치이다.
+
+</details>
+
+**03.** `ArrayList`와 `Vector`의 차이를 쓰시오.
+
+<details><summary>풀이</summary>
+
+`Vector`는 메소드가 동기화되어 여러 스레드에서 안전하지만 느리고, 용량이 부족하면 100% 늘린다. `ArrayList`는 동기화하지 않아 빠르고 50%씩 늘린다.
+
+</details>
+
+**04.** `list.set(1, 99)`와 `list.add(1, 99)`의 차이를 쓰시오.
+
+<details><summary>풀이</summary>
+
+`set`은 1번 위치의 값을 99로 **바꾸고**(크기 그대로), `add`는 1번 위치에 99를 **끼워 넣고** 뒤의 원소를 한 칸씩 민다(크기 1 증가).
+
+</details>

@@ -207,6 +207,8 @@ public class BinarySearchTest {   // int idx = Arrays.binarySearch(배열, 키) 
 -6
 ```
 
+![이진 탐색의 과정](images/binary-search.svg)
+
 - **이진 탐색(binary search)** 은 정렬된 배열에서 가운데 값과 비교해 절반씩 범위를 줄여 가며 찾는다. 그래서 **반드시 먼저 정렬**해야 한다. 정렬하지 않은 배열에 쓰면 결과를 믿을 수 없다.
 - 정렬 후 `a = [1, 2, 3, 4, 5]`이므로 3의 위치는 **2**이다.
 - **값이 없을 때 반환값 = `-(삽입 위치) - 1`**
@@ -273,3 +275,57 @@ public class ScoreSortSearch {
 - sort, binarySearch 모두 **범위 버전**이 있다. 배열을 "최대 크기로 만들고 개수는 따로 센다"(5-1 7절) 방식과 함께 쓸 때 꼭 필요하다.
 
 > ⚠ **주의:** 4절과 마찬가지로 `binarySearch(array, 0, cnt-1, val)`처럼 끝을 `cnt-1`로 주면 마지막 칸이 탐색에서 빠진다. 이 코드로는 **마지막(가장 큰) 성적 70을 검색하면 "존재하지 않습니다"** 가 나온다. 끝은 `cnt`로 준다.
+
+---
+
+## 연습문제
+
+**01.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+int[] so = {5, 2, 9, 1};
+Arrays.sort(so);
+System.out.println(Arrays.toString(so));
+System.out.println(Arrays.binarySearch(so, 5));
+System.out.println(Arrays.binarySearch(so, 3));
+System.out.println(Arrays.binarySearch(so, 10));
+```
+
+<details><summary>풀이</summary>
+
+```text
+[1, 2, 5, 9]
+2
+-3
+-5
+```
+
+없는 값은 `-(삽입 위치) - 1`이다. 3은 2번 자리에 들어가므로 -3, 10은 4번 자리이므로 -5
+
+</details>
+
+**02.** `int[]` 배열을 내림차순으로 정렬하는 방법을 쓰시오.
+
+<details><summary>풀이</summary>
+
+`Arrays.sort(a, Collections.reverseOrder())`는 객체 배열에만 쓸 수 있다. `int[]`는 오름차순으로 정렬한 뒤 직접 뒤집거나, `Integer[]`로 바꿔서 `Arrays.sort(b, Collections.reverseOrder())`를 쓴다.
+
+</details>
+
+**03.** `Arrays.binarySearch()`를 쓰기 전에 반드시 해야 하는 일과 그 이유를 쓰시오.
+
+<details><summary>풀이</summary>
+
+배열을 **정렬**해야 한다. 이진 탐색은 가운데 값과 비교해 절반을 버리는 방식이라 정렬되어 있지 않으면 결과를 믿을 수 없다.
+
+</details>
+
+**04.** 다음 중 `Arrays.sort()`로 정렬할 수 없는 것과 그 이유를 쓰시오.
+
+`int[]`, `String[]`, `double[]`, 직접 만든 `Student[]`
+
+<details><summary>풀이</summary>
+
+`Comparable`을 구현하지 않은 `Student[]`는 비교 기준이 없어 `ClassCastException`이 난다. `Student`가 `Comparable<Student>`를 구현하거나 `Comparator`를 넘겨야 한다([12-2](../../week12-generics/1-lecture/12-2-collections-iterator-set.md)).
+
+</details>

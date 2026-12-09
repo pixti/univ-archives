@@ -73,15 +73,7 @@ System.out.println("위치 : " + ob1.x + ", " + ob1.y + " 폭 : " + ob1.width + 
 System.out.println("위치 : " + ob2.x + ", " + ob2.y + " 폭 : " + ob2.width + " 높이 : " + ob2.height);
 ```
 
-```
- Stack           Heap
-┌─────┐     ┌──────────────────────────────┐
-│ ob1 │────▶│ x=0  y=0  width=10  height=10│
-├─────┤     └──────────────────────────────┘
-│ ob2 │────▶┌──────────────────────────────┐
-└─────┘     │ x=5  y=5  width=15  height=10│
-            └──────────────────────────────┘
-```
+![객체 두 개의 메모리 구조](images/objects-stack-heap.svg)
 
 ```
 위치 : 0, 0 폭 : 10 높이 : 10
@@ -219,3 +211,57 @@ bmkim3, 2016003, 50, 60, 70
 - `(kor + eng + math)/3`으로 쓰면 정수 나눗셈이라 소수점이 버려진다. `3.0`이나 `(double)`로 실수 나눗셈을 만든다.
 - ⚠ **주의:** public class 이름이 `StudentScore`이면 파일 이름도 `StudentScore.java`여야 한다. `StudentInfo.java`처럼 다른 이름으로 저장하면 컴파일 오류가 난다.
 - 이 예제는 7-2(this, static), 7-3(private + getter)에서 차례로 고쳐 나간다.
+
+---
+
+## 연습문제
+
+**01.** 클래스와 객체의 관계를 설명하고, `Rectangle r = new Rectangle();`에서 `new`가 하는 일을 쓰시오.
+
+<details><summary>풀이</summary>
+
+클래스는 객체를 만들기 위한 설계도이고, 객체는 클래스로 만든 실체(인스턴스)이다. `new`는 힙에 객체를 만들고 필드를 기본값으로 초기화한 뒤 그 참조를 돌려준다. `r`에는 그 참조가 저장된다.
+
+</details>
+
+**02.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+class Point { int x; int y; }
+
+Point p1 = new Point();
+Point p2 = p1;
+p2.x = 5;
+System.out.println(p1.x + " " + p1.y);
+```
+
+<details><summary>풀이</summary>
+
+`5 0` — `p2 = p1`은 참조를 복사하므로 같은 객체를 가리킨다. 필드는 기본값 0으로 초기화된다.
+
+</details>
+
+**03.** 필드와 지역 변수의 초기화 차이를 쓰시오.
+
+<details><summary>풀이</summary>
+
+필드는 객체가 만들어질 때 기본값(0, 0.0, `false`, `null`)으로 **자동 초기화**된다. 지역 변수는 자동으로 초기화되지 않아 값을 넣기 전에 쓰면 컴파일 오류이다.
+
+</details>
+
+**04.** 이름(`name`)과 국어 · 영어 · 수학 점수를 필드로 갖고, 평균을 돌려주는 `average()` 메소드가 있는 `Student` 클래스를 작성하시오.
+
+<details><summary>풀이</summary>
+
+```java
+class Student {
+    String name;
+    int kor, eng, math;
+
+    double average() {
+        return (kor + eng + math) / 3.0;
+    }
+}
+```
+
+</details>

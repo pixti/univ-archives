@@ -384,13 +384,7 @@ error: cannot inherit from final Last
 
 자식 클래스의 객체가 생성될 때에 당연히 자식 클래스의 생성자는 호출된다. 이때에 부모 클래스 생성자도 호출될까? → **호출된다. 부모가 먼저다.**
 
-```
-객체의 생성   [부모 클래스 생성자] ──▶ [자식 클래스 생성자]
-                                              │
-객체의 사용                                   …
-                                              │
-객체의 소멸   [부모 클래스 소멸자] ◀── [자식 클래스 소멸자]
-```
+![상속에서 생성자 호출 순서](images/constructor-order.svg)
 
 \* 위의 순서는 일반적인 얘기다. 소멸자의 실행 순서는 보장할 수 없다. 가비지 컬렉터에 따른다.
 
@@ -509,3 +503,69 @@ Rectangle()
   ```
 - JDK 25(JEP 513)부터는 `super(...)` / `this(...)` 앞에 `this`를 쓰지 않는 문장(인수 검사 등)을 쓸 수 있다. 시험은 수업 기준 "**생성자 호출은 첫 문장**"으로 답한다. (9-3)
 - 퀴즈 3번 (7): `super()`로 부모 클래스 생성자를 호출해 초기화한다. → `Student(String name, int age, String major) { super(name, age); this.major = major; }`
+
+---
+
+## 연습문제
+
+**01.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+class P {
+    P()      { System.out.print("P "); }
+    P(int x) { System.out.print("P" + x + " "); }
+}
+class C extends P {
+    C()      { System.out.print("C "); }
+    C(int x) { super(x); System.out.print("C" + x + " "); }
+}
+
+new C();
+new C(5);
+```
+
+<details><summary>풀이</summary>
+
+`P C P5 C5 ` — 자식 생성자에 `super(...)`가 없으면 컴파일러가 `super()`를 넣는다. 부모 생성자가 먼저 실행된다.
+
+</details>
+
+**02.** 부모 클래스 `P`에 매개변수가 있는 생성자 `P(int x)`만 있을 때, `class C extends P { C() { } }`가 컴파일 오류인 이유와 고치는 방법을 쓰시오.
+
+<details><summary>풀이</summary>
+
+`C()`의 첫 줄에 `super()`가 자동으로 들어가는데 `P()`가 없다. `C() { super(0); }`처럼 부모의 생성자를 직접 부르거나, `P`에 `P() { }`를 추가한다.
+
+</details>
+
+**03.** 메소드 오버로딩과 오버라이딩의 차이를 쓰시오.
+
+<details><summary>풀이</summary>
+
+- 오버로딩(중복정의): **같은 클래스**에서 이름은 같고 매개변수가 다른 메소드를 여러 개 만든다.
+- 오버라이딩(재정의): 자식 클래스가 부모의 메소드를 **이름 · 매개변수 · 반환형을 같게** 다시 정의한다. 접근 범위는 좁힐 수 없고, `@Override`로 확인한다.
+
+</details>
+
+**04.** 다음 중 자식 클래스에서 재정의할 수 **없는** 것을 고르시오.
+
+1. `public void f()`를 `public void f()`로
+2. `public void f()`를 `void f()`로
+3. `final void g()`를 `void g()`로
+4. `protected int h()`를 `public int h()`로
+
+<details><summary>풀이</summary>
+
+2, 3 — 2는 접근 범위를 좁혔고(public → default), 3은 `final` 메소드라 재정의할 수 없다. 4처럼 넓히는 것은 된다.
+
+</details>
+
+**05.** 접근자에 따라 다른 패키지의 **자식** 클래스에서 부모의 멤버에 접근할 수 있는지 O/X로 쓰시오.
+
+`public`, `protected`, (default), `private`
+
+<details><summary>풀이</summary>
+
+`public` O, `protected` O, (default) X, `private` X
+
+</details>

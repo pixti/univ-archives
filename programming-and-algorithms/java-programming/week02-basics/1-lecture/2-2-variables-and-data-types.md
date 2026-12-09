@@ -78,6 +78,8 @@ flowchart TD
 | `float` | 실수 | 4 byte | ±3.40282347E38 |
 | `double` | 실수 | 8 byte | ±1.79769313486231570E308 |
 
+![기본 자료형 8개의 크기](images/primitive-sizes.svg)
+
 - 크기가 같아도 `float`(4 byte)는 `int`(4 byte)보다 훨씬 큰 수를 표현한다. 대신 유효 숫자가 약 7자리라 정밀도가 낮다. `double`은 약 15자리이다.
 - 각 자료형의 최대·최소값은 `Integer.MAX_VALUE`, `Long.MIN_VALUE`, `Float.MAX_VALUE`처럼 상수로 확인할 수 있다.
 - `boolean`의 크기는 자바 명세에 정해져 있지 않다. 표의 1 byte는 보통 그렇게 다룬다는 뜻이다.
@@ -205,3 +207,72 @@ int class;                      // ✗ 예약어
 | while | | | | |
 
 > 💡 **참고:** `const`와 `goto`는 예약만 되어 있고 실제로는 쓰이지 않는다. `true`, `false`, `null`은 정확히는 리터럴이지만 식별자로 쓸 수 없다는 점은 같다.
+
+---
+
+## 연습문제
+
+**01.** 다음 값을 저장할 때 가장 알맞은 기본 자료형을 쓰시오.
+
+1. 학생 수
+2. 키(cm, 소수점 포함)
+3. 학점 `'A'`
+4. 합격 여부
+5. 지구에서 태양까지의 거리(m, 약 1500억)
+
+<details><summary>풀이</summary>
+
+1. `int`
+2. `double`
+3. `char`
+4. `boolean`
+5. `long` (`int`의 최대값은 약 21억이다. 리터럴에는 `L`을 붙인다: `150000000000L`)
+
+</details>
+
+**02.** 다음 중 변수 이름으로 쓸 수 **없는** 것을 모두 고르고 이유를 쓰시오.
+
+`2nd`, `_count`, `$money`, `class`, `my-name`, `myName`, `한글변수`
+
+<details><summary>풀이</summary>
+
+- `2nd`: 숫자로 시작할 수 없다.
+- `class`: 예약어이다.
+- `my-name`: `-`는 쓸 수 없다(`_`, `$`만 가능).
+
+`_count`, `$money`, `myName`, `한글변수`는 쓸 수 있다(한글도 문법상 가능하지만 권장하지 않는다).
+
+</details>
+
+**03.** 다음 코드를 컴파일하면 어떻게 되는지 쓰시오.
+
+```java
+int x;
+System.out.println(x);
+byte b = 128;
+```
+
+<details><summary>풀이</summary>
+
+두 곳에서 컴파일 오류가 난다.
+
+- `x`: 지역 변수는 자동으로 초기화되지 않는다. `variable x might not have been initialized`
+- `b`: `byte`의 범위는 -128\~127이므로 128은 넣을 수 없다. `incompatible types: possible lossy conversion from int to byte`
+
+</details>
+
+**04.** `int n = 10;`과 `String s = new String("hi");`에서 각 변수에 실제로 저장되는 것을 비교하여 쓰시오.
+
+<details><summary>풀이</summary>
+
+`n`에는 값 `10` 자체가 저장된다(기본 자료형). `s`에는 힙에 만들어진 `String` 객체의 **참조(주소)** 가 저장된다(참조 자료형).
+
+</details>
+
+**05.** `char`와 `short`는 둘 다 2바이트이다. 두 자료형이 표현하는 값의 범위를 쓰시오.
+
+<details><summary>풀이</summary>
+
+`char`: 0\~65535 (부호 없는 유니코드 문자), `short`: -32768\~32767 (부호 있는 정수)
+
+</details>

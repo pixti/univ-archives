@@ -123,6 +123,8 @@ c = a++ + b;   // c = a + b;  a = a + 1;   → c=4, a=5
 // 감소 연산자도 같은 방식
 ```
 
+![전위 증가와 후위 증가](images/pre-post-increment.svg)
+
 ### [실습] 증감 연산자
 
 ```java
@@ -219,3 +221,66 @@ public class ConditionOperation {
 절대값 합 : 8
 절대값 최대 : 5
 ```
+
+---
+
+## 연습문제
+
+**01.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+int a = 5;
+int b = a++ * 2 + --a;
+System.out.println("a=" + a + " b=" + b);
+```
+
+<details><summary>풀이</summary>
+
+`a=5 b=15`
+
+`a++`는 5를 쓰고 a를 6으로, `--a`는 a를 5로 줄인 뒤 5를 쓴다. b = 5 × 2 + 5 = 15
+
+</details>
+
+**02.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+int i = 10;
+int j = i-- - --i;
+System.out.println(i + " " + j);
+```
+
+<details><summary>풀이</summary>
+
+`8 2` — `i--`는 10을 쓰고 i는 9, `--i`는 8로 줄인 뒤 8을 쓴다. j = 10 - 8 = 2
+
+</details>
+
+**03.** `int x = 0;`일 때 다음 두 문장의 차이를 쓰시오.
+
+```java
+if (x != 0 && 10 / x > 1) System.out.println("A");
+if (x != 0 & 10 / x > 1) System.out.println("B");
+```
+
+<details><summary>풀이</summary>
+
+첫 줄은 `&&`의 **단축 평가**로 왼쪽이 `false`이면 오른쪽을 계산하지 않아 아무것도 출력하지 않는다. 둘째 줄의 `&`는 양쪽을 모두 계산하므로 `10 / 0`에서 `ArithmeticException`이 난다.
+
+</details>
+
+**04.** `int x = 1;`일 때 `x += 3.7;`과 `x = x + 3.7;`의 차이를 쓰시오.
+
+<details><summary>풀이</summary>
+
+`x += 3.7;`은 `x = (int) (x + 3.7);`로 자동 형변환되어 x는 4가 된다. `x = x + 3.7;`은 `double`을 `int`에 넣으므로 컴파일 오류이다.
+
+</details>
+
+**05.** 조건 연산자를 써서 정수 `n`이 짝수이면 `"짝수"`, 홀수이면 `"홀수"`를 변수 `s`에 넣는 문장을 쓰시오.
+
+<details><summary>풀이</summary>
+
+`String s = (n % 2 == 0) ? "짝수" : "홀수";`
+
+</details>

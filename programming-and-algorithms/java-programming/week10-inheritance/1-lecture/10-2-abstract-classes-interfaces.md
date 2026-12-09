@@ -347,3 +347,57 @@ class Pickup ──────────────────────�
 - `interface ITruck { … };`처럼 닫는 중괄호 뒤의 `;`는 무시되므로 오류는 아니지만 보통 쓰지 않는다.
 - `Pickup`의 `showInfo()`는 `getSeats()`(`PassengerCar`에게서 상속)와 `getPayload()`(`truck`에게 맡김)를 함께 쓴다. `seats`는 `PassengerCar`의 `private` 필드라서 `Pickup`에서 직접 쓸 수 없다.
 - `Car` 타입 배열 하나에 세 종류의 차를 모두 넣고 `showInfo()`를 부르면, 실제 객체의 `showInfo()`가 실행된다. 이것이 10-3의 **동적 바인딩**이다.
+
+---
+
+## 연습문제
+
+**01.** 추상 클래스와 인터페이스의 공통점과 차이점을 쓰시오.
+
+<details><summary>풀이</summary>
+
+- 공통점: 객체를 직접 만들 수 없고(`new` 불가), 자식(구현) 클래스가 추상 메소드를 모두 구현해야 객체를 만들 수 있다.
+- 차이점: 추상 클래스는 `extends`로 **하나만** 상속하고 필드와 일반 메소드 · 생성자를 가질 수 있다. 인터페이스는 `implements`로 **여러 개**를 구현할 수 있고, 필드는 모두 `public static final` 상수, 메소드는 기본적으로 `public abstract`이다.
+
+</details>
+
+**02.** 다음 코드의 오류를 모두 쓰시오.
+
+```java
+abstract class Shape {
+    abstract double area() { return 0; }
+}
+class Circle extends Shape { }
+Shape s = new Shape();
+```
+
+<details><summary>풀이</summary>
+
+1. 추상 메소드는 몸체(`{ }`)를 가질 수 없다: `abstract double area();`
+2. `Circle`이 `area()`를 구현하지 않았으므로 `Circle`도 `abstract`이어야 한다.
+3. 추상 클래스는 `new Shape()`로 객체를 만들 수 없다.
+
+</details>
+
+**03.** 인터페이스 `Flyable { void fly(); }`와 `Swimmable { void swim(); }`를 모두 구현하는 `Duck` 클래스를 작성하시오.
+
+<details><summary>풀이</summary>
+
+```java
+class Duck implements Flyable, Swimmable {
+    public void fly()  { System.out.println("날기"); }
+    public void swim() { System.out.println("헤엄"); }
+}
+```
+
+인터페이스의 메소드는 `public`이므로 구현할 때도 `public`을 붙여야 한다.
+
+</details>
+
+**04.** 인터페이스에 `int MAX = 10;`이라고 쓰면 이 필드에 자동으로 붙는 키워드를 쓰시오.
+
+<details><summary>풀이</summary>
+
+`public static final` — 인터페이스의 필드는 모두 상수이다.
+
+</details>

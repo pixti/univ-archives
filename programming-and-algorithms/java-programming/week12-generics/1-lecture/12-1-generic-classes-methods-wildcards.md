@@ -238,6 +238,8 @@ public class WildcardExample {
 
 > 💡 **참고: `? extends`에는 넣을 수 없다** — `List<? extends Number>`가 실제로 `List<Integer>`인지 `List<Double>`인지 모르기 때문에, `list.add(1)`도 `list.add(1.5)`도 컴파일 오류이다(`null`만 넣을 수 있다). `? extends`는 **꺼내서 읽을 때** 쓴다.
 
+![? extends와 ? super가 허용하는 타입](images/wildcard-bounds.svg)
+
 ---
 
 ## 6. `? super` — 하위 타입 제한
@@ -272,3 +274,54 @@ public class WildcardExample {
 | `<? super T>` | T와 T의 **상위** 타입 | **넣기** | `addNumbers(List<? super Integer>)` |
 
 > 💡 **참고: PECS** — 읽기(생산, Producer)에는 `extends`, 넣기(소비, Consumer)에는 `super`를 쓴다는 규칙을 "Producer Extends, Consumer Super"라고 한다. 자바 API에서도 `Collections.copy(List<? super T> dest, List<? extends T> src)`처럼 이 규칙을 따른다. 실습 collections2의 `addAll(Collection<? extends E> c)`도 같은 예이다.
+
+---
+
+## 연습문제
+
+**01.** 다음 코드의 오류를 쓰시오.
+
+```java
+ArrayList<int> list = new ArrayList<>();
+
+class Stack<T> {
+    T[] items = new T[10];
+}
+```
+
+<details><summary>풀이</summary>
+
+- 지네릭의 타입 인수로 기본형은 쓸 수 없다: `ArrayList<Integer>`
+- `new T[10]`은 만들 수 없다(실행 중에는 `T`의 타입 정보가 지워진다). `(T[]) new Object[10]`으로 만든다.
+
+</details>
+
+**02.** 두 값 중 큰 값을 돌려주는 지네릭 메소드 `max`를 작성하시오.
+
+<details><summary>풀이</summary>
+
+```java
+public static <T extends Comparable<T>> T max(T a, T b) {
+    return a.compareTo(b) >= 0 ? a : b;
+}
+```
+
+`<T>`는 반환형 앞에 쓰고, `compareTo`를 쓰려면 `T`를 `Comparable`로 제한한다.
+
+</details>
+
+**03.** `void printAll(List<Number> list)`에 `List<Integer>`를 넘기면 어떻게 되는지 쓰고, 넘길 수 있게 고치시오.
+
+<details><summary>풀이</summary>
+
+`Integer`가 `Number`의 자식이어도 `List<Integer>`는 `List<Number>`의 자식이 아니라서(지네릭은 불공변) 컴파일 오류이다. `void printAll(List<? extends Number> list)`로 고친다.
+
+</details>
+
+**04.** `? extends T`와 `? super T`가 허용하는 타입의 범위를 쓰시오.
+
+<details><summary>풀이</summary>
+
+`? extends T`는 `T`와 그 자식 타입, `? super T`는 `T`와 그 부모 타입이다. 꺼내서 읽을 때는 `extends`, 넣을 때는 `super`를 쓴다.
+
+</details>

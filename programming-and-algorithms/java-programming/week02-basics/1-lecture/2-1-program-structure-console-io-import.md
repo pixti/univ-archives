@@ -204,3 +204,83 @@ ArrayList ob = new ArrayList();                          // import 후 짧은 �
 import os.path        # 사용 시 os.path 로 사용
 from os import path   # 사용 시 path 로 사용
 ```
+
+---
+
+## 연습문제
+
+**01.** 다음 코드의 실행 결과를 쓰시오. 칸을 알 수 있도록 공백을 `␣`로 표시하시오.
+
+```java
+System.out.printf("[%5d|%-5d|%.2f]%n", 42, 42, 3.14159);
+```
+
+<details><summary>풀이</summary>
+
+`[␣␣␣42|42␣␣␣|3.14]`
+
+- `%5d`: 5칸에 오른쪽 정렬, `%-5d`: 5칸에 왼쪽 정렬, `%.2f`: 소수점 아래 2자리(반올림), `%n`: 줄바꿈
+
+</details>
+
+**02.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+System.out.print("A");
+System.out.println("B");
+System.out.print("C");
+System.out.println();
+System.out.println("D");
+```
+
+<details><summary>풀이</summary>
+
+```text
+AB
+C
+D
+```
+
+`print`는 줄을 바꾸지 않고, `println`은 출력한 뒤 줄을 바꾼다. 인자 없는 `println()`은 줄바꿈만 한다.
+
+</details>
+
+**03.** 자바 프로그램의 시작점이 되는 메소드의 선언을 정확히 쓰고, `static`이 필요한 이유를 쓰시오.
+
+<details><summary>풀이</summary>
+
+`public static void main(String[] args)`
+
+프로그램이 시작할 때는 아직 객체가 없으므로, 객체를 만들지 않고 클래스 이름으로 바로 호출할 수 있도록 `static`이어야 한다.
+
+</details>
+
+**04.** `import java.util.Scanner;`를 빼고 `Scanner sc = new Scanner(System.in);`을 쓰면 어떻게 되는지 쓰고, `import` 없이 쓰는 방법을 쓰시오.
+
+<details><summary>풀이</summary>
+
+`cannot find symbol` 컴파일 오류가 난다. `java.util.Scanner sc = new java.util.Scanner(System.in);`처럼 패키지 이름까지 붙인 전체 이름으로 쓰면 `import` 없이도 된다. `System`, `String`이 있는 `java.lang` 패키지는 자동으로 import된다.
+
+</details>
+
+**05.** 정수 두 개를 입력받아 합과 곱을 `합 = 7, 곱 = 12` 형식으로 출력하는 프로그램을 작성하시오.
+
+<details><summary>풀이</summary>
+
+```java
+import java.util.Scanner;
+
+public class SumProduct {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        System.out.println("합 = " + (a + b) + ", 곱 = " + (a * b));
+        sc.close();
+    }
+}
+```
+
+`"합 = " + a + b`로 쓰면 문자열 연결이 왼쪽부터 일어나 `34`처럼 붙으므로 `(a + b)`로 괄호를 친다.
+
+</details>

@@ -140,3 +140,74 @@ public class Assignment {
 // 예시: 지금까지 쓴 Scanner 도 이 형태이다
 Scanner sc = new Scanner(System.in);
 ```
+
+---
+
+## 연습문제
+
+**01.** 다음 식의 값을 쓰시오.
+
+1. `(int) 3.99`
+2. `(int) -3.99`
+3. `(double) 7 / 2`
+4. `(double) (7 / 2)`
+5. `(byte) 200`
+
+<details><summary>풀이</summary>
+
+1. `3` (소수점 아래를 버린다)
+2. `-3` (0 쪽으로 버린다)
+3. `3.5` (7을 먼저 `double`로 바꾼 뒤 나눈다)
+4. `3.0` (정수 나눗셈 3을 `double`로 바꾼다)
+5. `-56` (200 - 256. 맨 끝 1바이트만 남는다)
+
+</details>
+
+**02.** 다음 중 컴파일 오류가 나는 줄을 고르고, 오류가 없는 줄은 변수의 값을 쓰시오.
+
+```java
+int i = 3.5;
+double d = 3;
+long l = 100;
+int j = 100L;
+float f = 10;
+```
+
+<details><summary>풀이</summary>
+
+- `int i = 3.5;` 오류 (`double` → `int`는 강제 형변환이 필요하다)
+- `double d = 3;` → `3.0` (자동 형변환)
+- `long l = 100;` → `100`
+- `int j = 100L;` 오류 (`long` → `int`)
+- `float f = 10;` → `10.0`
+
+</details>
+
+**03.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+char c = 'a';
+System.out.println(c + 1);
+System.out.println((char) (c + 1));
+```
+
+<details><summary>풀이</summary>
+
+```text
+98
+b
+```
+
+`char + int`는 `int`로 계산된다(`'a'` = 97). 문자로 보려면 `(char)`로 다시 바꾼다.
+
+</details>
+
+**04.** 자동 형변환(promotion)이 일어나는 방향을 작은 자료형부터 순서대로 쓰시오.
+
+<details><summary>풀이</summary>
+
+`byte` → `short` → `int` → `long` → `float` → `double`, 그리고 `char` → `int`
+
+`long`(8바이트)에서 `float`(4바이트)로도 자동 변환된다. `float`이 표현하는 범위가 더 넓기 때문이다(정밀도는 떨어질 수 있다).
+
+</details>

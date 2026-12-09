@@ -180,3 +180,59 @@ B
 - `char - char`, `char + int`의 결과는 **int**이다(연산 시 int로 자동 형변환). 그래서 다시 char 변수에 넣으려면 `(char)`로 **강제 형변환**해야 한다.
 - 대문자와 소문자는 항상 **32**만큼 차이 난다(`'a' - 'A'` = 97 − 65 = 32). 그래서 `c + 32`로 써도 되지만, `'a' - 'A'`처럼 의미가 드러나게 쓰는 편이 읽기 좋다.
 - 예제: [`code/CaseConversion.java`](code/CaseConversion.java), [`3-practice/conditionals1/UpperToLower.java`](../3-practice/conditionals1/UpperToLower.java)
+
+---
+
+## 연습문제
+
+**01.** 점 `(x, y)`가 몇 사분면인지 출력하는 코드를 쓰시오. 축 위의 점은 `"축 위"`를 출력한다.
+
+<details><summary>풀이</summary>
+
+```java
+if (x == 0 || y == 0) System.out.println("축 위");
+else if (x > 0 && y > 0) System.out.println("1사분면");
+else if (x < 0 && y > 0) System.out.println("2사분면");
+else if (x < 0) System.out.println("3사분면");
+else System.out.println("4사분면");
+```
+
+</details>
+
+**02.** `char op = sc.next().charAt(0);`이 하는 일을 설명하시오.
+
+<details><summary>풀이</summary>
+
+`next()`로 공백 전까지 한 단어(`String`)를 읽고, `charAt(0)`으로 그 첫 글자를 `char`로 꺼낸다. `Scanner`에는 문자 하나를 읽는 `nextChar()`가 없기 때문이다.
+
+</details>
+
+**03.** `char ch`가 영어 대문자이면 소문자로, 소문자이면 대문자로 바꾸는 코드를 쓰시오(`Character` 메소드를 쓰지 않는다).
+
+<details><summary>풀이</summary>
+
+```java
+if (ch >= 'A' && ch <= 'Z') ch = (char) (ch - 'A' + 'a');
+else if (ch >= 'a' && ch <= 'z') ch = (char) (ch - 'a' + 'A');
+```
+
+대문자와 소문자의 코드 차이는 32(`'a' - 'A'`)이다.
+
+</details>
+
+**04.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+char c = 'D';
+System.out.println(c - 'A');
+System.out.println((char) ('a' + (c - 'A')));
+```
+
+<details><summary>풀이</summary>
+
+```text
+3
+d
+```
+
+</details>

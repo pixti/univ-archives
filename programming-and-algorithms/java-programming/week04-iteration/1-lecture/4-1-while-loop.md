@@ -331,3 +331,80 @@ public class NumberGuessing {
 - `(new Random()).nextInt(100)`은 0 \~ 99이므로 `+ 1`을 해서 1 \~ 100으로 만든다. (3주차 홀짝 맞히기에서 배운 방법)
 - 몇 번 만에 맞힐지 모르므로 **반복 횟수가 정해지지 않은 경우**다. 그래서 while이 어울린다.
 - 4-2에서 "게임을 계속할지"를 묻는 바깥 반복문(do-while)을 추가한다.
+
+---
+
+## 연습문제
+
+**01.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+int n = 0, s = 0;
+while (n < 5) {
+    n++;
+    if (n == 3) continue;
+    s += n;
+}
+System.out.println(n + " " + s);
+```
+
+<details><summary>풀이</summary>
+
+`5 12` — n이 1, 2, 4, 5일 때만 더한다(1 + 2 + 4 + 5 = 12).
+
+</details>
+
+**02.** 다음 코드가 끝나지 않는 이유를 쓰고 고치시오.
+
+```java
+int i = 1;
+while (i <= 10)
+    System.out.println(i);
+    i++;
+```
+
+<details><summary>풀이</summary>
+
+중괄호가 없어서 `println`만 반복되고 `i++`는 반복문 밖에 있다. i가 계속 1이라 무한 반복한다.
+
+```java
+while (i <= 10) {
+    System.out.println(i);
+    i++;
+}
+```
+
+</details>
+
+**03.** 0이 입력될 때까지 정수를 입력받아 합계를 출력하는 코드를 `while`로 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+int sum = 0;
+int n = sc.nextInt();
+while (n != 0) {
+    sum += n;
+    n = sc.nextInt();
+}
+System.out.println(sum);
+```
+
+</details>
+
+**04.** 1부터 n까지의 곱(n!)을 `while`로 구하는 코드를 쓰시오. 변수의 자료형도 생각하시오.
+
+<details><summary>풀이</summary>
+
+```java
+long fact = 1;
+int i = 1;
+while (i <= n) {
+    fact *= i;
+    i++;
+}
+```
+
+13!부터는 `int` 범위를 넘으므로 `long`을 쓴다. 곱을 구할 때는 초기값을 1로 둔다.
+
+</details>

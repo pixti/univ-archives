@@ -43,6 +43,8 @@ public class Test {
 hhh
 ```
 
+![필드는 정적 바인딩, 메소드는 동적 바인딩](images/dynamic-binding.svg)
+
 → [`code/BindingTest.java`](code/BindingTest.java)
 
 ### 상속과 바인딩 – static
@@ -541,3 +543,84 @@ public class BoxingUnBoxingTest {
 - `int n = dObj.intValue();`는 소수점 이하를 버려서 1이 된다.
 - 포장 클래스가 필요한 대표적인 곳: `ArrayList<Integer>`처럼 **객체만 담을 수 있는 컬렉션**, `null`이 필요한 값.
 - `Integer.parseInt("123")`처럼 문자열을 기본형으로 바꾸는 static 메소드도 포장 클래스에 있다.
+
+---
+
+## 연습문제
+
+**01.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+class A {
+    int v = 1;
+    void show() { System.out.print("A" + v + " "); }
+    static void s() { System.out.print("sA "); }
+}
+class B extends A {
+    int v = 2;
+    void show() { System.out.print("B" + v + " "); }
+    static void s() { System.out.print("sB "); }
+}
+
+A a = new B();
+a.show();
+System.out.print(a.v + " ");
+a.s();
+System.out.println(((B) a).v);
+```
+
+<details><summary>풀이</summary>
+
+`B2 1 sA 2` — 인스턴스 메소드는 실제 객체(B)로 정해지고(동적 바인딩), 필드와 static 메소드는 변수 타입(A)으로 정해진다(정적 바인딩).
+
+</details>
+
+**02.** 업캐스팅과 다운캐스팅을 설명하고, 다음 코드가 실행 중 어떻게 되는지 쓰시오.
+
+```java
+Object o = "hi";
+Integer i = (Integer) o;
+```
+
+<details><summary>풀이</summary>
+
+업캐스팅은 자식 객체를 부모 타입 변수에 넣는 것으로 자동으로 된다. 다운캐스팅은 부모 타입 변수를 자식 타입으로 바꾸는 것으로 `(자식타입)`을 명시해야 하며, 원래 그 타입의 객체였을 때만 성공한다. `o`는 실제로 `String`이므로 `ClassCastException`이 난다. 미리 `o instanceof Integer`로 검사한다.
+
+</details>
+
+**03.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+Integer i1 = 127, i2 = 127, i3 = 128, i4 = 128;
+System.out.println((i1 == i2) + " " + (i3 == i4) + " " + i3.equals(i4));
+```
+
+<details><summary>풀이</summary>
+
+`true false true` — 오토박싱은 -128\~127의 `Integer`를 캐시해서 같은 객체를 쓰지만, 128은 새 객체를 만든다. Wrapper 객체는 `equals()`로 비교한다.
+
+</details>
+
+**04.** 익명 클래스로 `Runnable`을 구현해 `"실행"`을 출력하는 객체를 만들고 실행하는 코드를 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+Runnable r = new Runnable() {
+    @Override
+    public void run() { System.out.println("실행"); }
+};
+r.run();
+```
+
+이름 없는 클래스를 선언과 동시에 객체로 만든다. 한 번만 쓰는 구현에 알맞다.
+
+</details>
+
+**05.** 박싱(boxing)과 언박싱(unboxing)을 예를 들어 설명하시오.
+
+<details><summary>풀이</summary>
+
+기본형을 Wrapper 객체로 바꾸는 것이 박싱(`Integer a = 10;` → `Integer.valueOf(10)`), Wrapper 객체를 기본형으로 바꾸는 것이 언박싱(`int b = a;` → `a.intValue()`)이다. 자바 5부터 자동으로 된다(오토박싱).
+
+</details>

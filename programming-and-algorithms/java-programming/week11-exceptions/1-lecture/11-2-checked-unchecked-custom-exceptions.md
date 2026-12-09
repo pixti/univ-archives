@@ -314,6 +314,8 @@ CountZeroException: hoho
 | `throw` | 메소드 내부 | 예외 객체를 생성해서 직접 발생시킴 | 한 번에 1개 (`throw new 예외();`) |
 | `throws` | 메소드 선언부(헤더) | "여기서 이런 예외가 나갈 수 있으니 호출한 쪽이 처리하라"고 선언 | 쉼표로 여러 개 (`throws A, B`) |
 
+![throws로 선언한 예외의 전파](images/exception-propagation.svg)
+
 > ⚠ **주의:**
 > - `else new NegativeSalary();`처럼 객체를 만들기만 하면 예외가 발생하지 않는다. 반드시 **`throw new ...`**로 던진다. (퀴즈 3번)
 > - `main`에 `throws`를 붙이면 컴파일은 되지만 예외를 JVM으로 떠넘기는 것이라, 예외가 나면 프로그램이 스택 트레이스를 출력하고 비정상 종료된다. 깔끔하게 처리하려면 `main` 안에서 `try-catch`를 쓴다.
@@ -366,3 +368,61 @@ Exception in thread "main" MyException: 사용자 정의 예외
   ```
 - 사용자 정의 예외 클래스에 매개변수 있는 생성자를 만들면 **기본 생성자는 자동으로 생기지 않는다.** `throw new MyException();`도 쓰려면 기본 생성자를 따로 적는다(실습 4번).
 - 이클립스는 사용자 정의 예외 클래스 줄에 `serialVersionUID` 노란 경고를 표시한다. 예외 클래스가 `Serializable`을 구현하기 때문인데, 직렬화(14강)를 쓰지 않으면 무시해도 된다.
+
+---
+
+## 연습문제
+
+**01.** 다음 예외를 checked와 unchecked로 나누시오.
+
+`IOException`, `NullPointerException`, `FileNotFoundException`, `ArithmeticException`, `ClassNotFoundException`, `ArrayIndexOutOfBoundsException`, `NumberFormatException`
+
+<details><summary>풀이</summary>
+
+- checked: `IOException`, `FileNotFoundException`, `ClassNotFoundException`
+- unchecked(`RuntimeException`의 자식): `NullPointerException`, `ArithmeticException`, `ArrayIndexOutOfBoundsException`, `NumberFormatException`
+
+</details>
+
+**02.** checked 예외와 unchecked 예외의 차이를 쓰시오.
+
+<details><summary>풀이</summary>
+
+checked 예외는 컴파일러가 처리 여부를 검사해서 `try-catch`나 `throws`가 없으면 컴파일 오류이다. unchecked 예외(`RuntimeException`과 그 자식)는 처리하지 않아도 컴파일되고, 실행 중에 발생한다.
+
+</details>
+
+**03.** `throw`와 `throws`의 차이를 쓰시오.
+
+<details><summary>풀이</summary>
+
+`throw`는 메소드 **몸체 안**에서 예외 객체를 직접 발생시킨다(`throw new MyException("...");`). `throws`는 메소드 **선언부**에서 이 메소드가 던질 수 있는 예외를 알려 호출한 쪽이 처리하게 한다(`void f() throws IOException`).
+
+</details>
+
+**04.** 급여가 음수이면 `NegativeSalaryException`(checked 예외)을 던지는 `setSalary(int s)` 메소드와 예외 클래스를 작성하시오.
+
+<details><summary>풀이</summary>
+
+```java
+class NegativeSalaryException extends Exception {
+    public NegativeSalaryException(String msg) { super(msg); }
+}
+
+void setSalary(int s) throws NegativeSalaryException {
+    if (s < 0) throw new NegativeSalaryException("급여는 음수일 수 없습니다 : " + s);
+    salary = s;
+}
+```
+
+`Exception`을 상속하면 checked, `RuntimeException`을 상속하면 unchecked 예외가 된다.
+
+</details>
+
+**05.** `main()`에서 b()가 던진 예외를 처리하지 않고 `main() throws Exception`으로 선언하면 예외가 났을 때 어떻게 되는지 쓰시오.
+
+<details><summary>풀이</summary>
+
+예외가 JVM까지 전달되어 스택 트레이스가 출력되고 프로그램이 비정상 종료된다.
+
+</details>

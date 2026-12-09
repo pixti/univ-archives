@@ -182,6 +182,8 @@ else
 
 `score < 90`처럼 **불필요한 조건은 생략할 수 있다!** 두 번째 조건까지 왔다는 것은 이미 `score >= 90`이 거짓이라는 뜻이다. 즉 `score < 90`은 항상 참이다.
 
+![점수 구간과 else if 검사 순서](images/grade-ranges.svg)
+
 ### else if 문 예 (수정)
 
 ```java
@@ -268,3 +270,85 @@ public class Median {
 - 먼저 `s1 > s2`로 둘의 대소를 정해 둔다. 그다음 s3가 어디에 끼어드는지(맨 위, 가운데, 맨 아래)만 따지면 된다.
 - `s1 > s2` 블록 안을 `if (s2 > s3) → s2`, `else if (s1 > s3) → s3`, `else → s1` 순서로 비교해도 된다. 비교 순서만 다르고 두 방식 모두 맞다.
 - 예제: [`code/Median.java`](code/Median.java)
+
+---
+
+## 연습문제
+
+**01.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+int x = 5;
+if (x > 3)
+    if (x > 10)
+        System.out.println("A");
+else
+    System.out.println("B");
+```
+
+<details><summary>풀이</summary>
+
+`B` — `else`는 들여쓰기와 상관없이 **가장 가까운 `if`**(`x > 10`)와 짝이 된다. 의도를 분명히 하려면 중괄호를 쓴다.
+
+</details>
+
+**02.** 다음 코드의 문제점을 쓰시오.
+
+```java
+int x = 3;
+if (x > 10);
+    System.out.println("big");
+if (x = 5) System.out.println("five");
+```
+
+<details><summary>풀이</summary>
+
+- `if (x > 10);`의 `;`가 빈 문장이 되어 `println("big")`은 조건과 상관없이 항상 실행된다.
+- `if (x = 5)`는 대입식이라 결과가 `int`이다. 자바의 조건식은 `boolean`이어야 하므로 컴파일 오류이다. `x == 5`로 쓴다.
+
+</details>
+
+**03.** 다음 코드는 점수가 95일 때 무엇을 출력하는지 쓰고, 올바르게 고치시오.
+
+```java
+if (score >= 60) System.out.println("D");
+else if (score >= 70) System.out.println("C");
+else if (score >= 80) System.out.println("B");
+else if (score >= 90) System.out.println("A");
+```
+
+<details><summary>풀이</summary>
+
+`D` — 위에서부터 검사하므로 95는 첫 조건 `>= 60`에서 걸린다. **큰 값부터** 검사한다.
+
+```java
+if (score >= 90) System.out.println("A");
+else if (score >= 80) System.out.println("B");
+else if (score >= 70) System.out.println("C");
+else if (score >= 60) System.out.println("D");
+else System.out.println("F");
+```
+
+</details>
+
+**04.** 세 정수 `a`, `b`, `c`의 중간값을 출력하는 코드를 `if`로 작성하시오.
+
+<details><summary>풀이</summary>
+
+```java
+int mid;
+if ((a >= b && a <= c) || (a <= b && a >= c)) mid = a;
+else if ((b >= a && b <= c) || (b <= a && b >= c)) mid = b;
+else mid = c;
+System.out.println(mid);
+```
+
+</details>
+
+**05.** 윤년은 4로 나누어떨어지고 100으로 나누어떨어지지 않거나, 400으로 나누어떨어지는 해이다. 정수 `year`가 윤년인지 검사하는 조건식을 쓰시오.
+
+<details><summary>풀이</summary>
+
+`(year % 4 == 0 && year % 100 != 0) || year % 400 == 0`
+
+</details>

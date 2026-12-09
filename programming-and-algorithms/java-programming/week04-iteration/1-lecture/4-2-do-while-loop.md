@@ -156,3 +156,53 @@ y
 - 새 판을 시작할 때마다 `cont = true;`로 **다시 초기화**해야 한다. 그렇지 않으면 직전 판에서 false가 된 cont 때문에 안쪽 while에 들어가지 못한다. (퀴즈 3번 Σ·Π에서 안쪽 누적 변수를 매번 초기화하는 것과 같은 이야기)
 
 > ⚠ **주의:** 4-1 코드처럼 answer를 **바깥 do 앞에서 한 번만** 만들면 두 번째 판부터 정답이 계속 같다. 새 판마다 다른 숫자가 나오게 하려면 `answer = rnd.nextInt(100) + 1;`을 do 블록 안(`cont = true;` 근처)에 둬야 한다. → [`code/NumberGuessingRepeat.java`](code/NumberGuessingRepeat.java)
+
+---
+
+## 연습문제
+
+**01.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+int m = 10;
+do {
+    m++;
+} while (m < 5);
+System.out.println(m);
+```
+
+<details><summary>풀이</summary>
+
+`11` — `do-while`은 조건을 나중에 검사하므로 조건이 처음부터 거짓이어도 **한 번은** 실행된다.
+
+</details>
+
+**02.** `while`과 `do-while`의 차이를 쓰고, `do-while`이 알맞은 상황의 예를 쓰시오.
+
+<details><summary>풀이</summary>
+
+`while`은 먼저 조건을 검사해 0번 실행될 수 있고, `do-while`은 먼저 실행한 뒤 검사해 최소 1번 실행된다. 메뉴를 먼저 보여 주고 사용자가 끝내기를 고를 때까지 반복하거나, 입력을 먼저 받고 올바른 값인지 검사할 때 알맞다.
+
+</details>
+
+**03.** `do-while` 문법에서 빠뜨리기 쉬운 것을 쓰시오.
+
+<details><summary>풀이</summary>
+
+`while (조건);` 끝의 **세미콜론**. `do { ... } while (조건);`
+
+</details>
+
+**04.** 1\~100 사이의 정수가 입력될 때까지 다시 입력받는 코드를 `do-while`로 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+int n;
+do {
+    System.out.print("1~100 입력 : ");
+    n = sc.nextInt();
+} while (n < 1 || n > 100);
+```
+
+</details>

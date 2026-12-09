@@ -140,6 +140,8 @@ for (r = 0; r < 5; r++) {
 *****
 ```
 
+![이중 for 문으로 삼각형 찍기](images/nested-loop-triangle.svg)
+
 #### 이중 반복문 읽는 법
 
 - **바깥 반복 = 행(row)**, **안쪽 반복 = 열**(column)로 생각하면 쉽다.
@@ -297,3 +299,84 @@ public class ForEach {
 - 4-1 "성적 처리"(while)와 같은 문제다. 이번에는 값을 입력받지 않고 배열에 들어 있는 값을 foreach로 돈다.
 - max는 점수의 최솟값인 0, min은 최댓값인 100으로 시작한다. 그래서 첫 요소가 무조건 max와 min을 갱신한다. (4-1에서는 -1, 101을 썼다. 둘 다 "나올 수 있는 값의 바깥"이라 같은 결과다.)
 - `((double) sum) / array.length`: sum을 double로 바꾼 뒤 나눠서 실수 결과를 얻는다.
+
+---
+
+## 연습문제
+
+**01.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+for (int p = 1; p <= 3; p++) {
+    for (int q = 1; q <= 3; q++) {
+        if (q == 2) break;
+        System.out.print(p + "" + q + " ");
+    }
+}
+```
+
+<details><summary>풀이</summary>
+
+`11 21 31 ` — `break`는 자신을 감싼 **안쪽** 반복문만 빠져나온다. 바깥 반복은 계속된다.
+
+</details>
+
+**02.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+int[] arr = {3, 1, 2};
+for (int v : arr) v *= 2;
+System.out.println(java.util.Arrays.toString(arr));
+```
+
+<details><summary>풀이</summary>
+
+`[3, 1, 2]` — for-each의 `v`는 원소 값을 **복사한 변수**이므로 바꿔도 배열은 그대로이다. 배열을 바꾸려면 `for (int i = 0; i < arr.length; i++) arr[i] *= 2;`
+
+</details>
+
+**03.** 다음 모양을 출력하는 이중 for 문을 쓰시오.
+
+```text
+*****
+****
+***
+**
+*
+```
+
+<details><summary>풀이</summary>
+
+```java
+for (int r = 0; r < 5; r++) {
+    for (int c = 0; c < 5 - r; c++)
+        System.out.print("*");
+    System.out.println();
+}
+```
+
+</details>
+
+**04.** 2부터 n까지의 소수를 모두 출력하는 코드를 `break`를 사용하여 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+for (int i = 2; i <= n; i++) {
+    boolean prime = true;
+    for (int j = 2; j * j <= i; j++) {
+        if (i % j == 0) { prime = false; break; }
+    }
+    if (prime) System.out.print(i + " ");
+}
+```
+
+</details>
+
+**05.** `break`와 `continue`의 차이를 쓰시오. `for` 문에서 `continue`를 만나면 다음에 실행되는 부분은 무엇인가?
+
+<details><summary>풀이</summary>
+
+`break`는 반복문을 끝내고, `continue`는 이번 회차의 남은 문장만 건너뛴다. `for` 문에서 `continue`를 만나면 **증감식**으로 가서 조건을 다시 검사한다.
+
+</details>

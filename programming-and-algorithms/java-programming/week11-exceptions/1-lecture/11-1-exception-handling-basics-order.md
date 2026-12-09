@@ -321,3 +321,77 @@ classDiagram
 
 > ⚠ **주의 (퀴즈 1번):** `throw "하드디스크가 가득 찼습니다.";`와 `catch (String s)`는 컴파일 오류다. `String`은 `Throwable`을 상속하지 않았기 때문이다(`error: incompatible types: String cannot be converted to Throwable`). C++은 아무 타입이나 던질 수 있어서 헷갈리기 쉽다. 자바에서는 `throw new Exception("하드디스크가 가득 찼습니다.");`처럼 예외 **객체**를 만들어 던진다.
 > → [`2-quiz/ExceptionQuiz.java`](../2-quiz/ExceptionQuiz.java) 1번
+
+---
+
+## 연습문제
+
+**01.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+static int f(int n) {
+    try {
+        if (n == 0) throw new ArithmeticException();
+        return 1;
+    } catch (ArithmeticException e) {
+        return 2;
+    } finally {
+        System.out.print("F ");
+    }
+}
+
+System.out.println(f(0) + " " + f(1));
+```
+
+<details><summary>풀이</summary>
+
+`F F 2 1` — `finally`는 `return`이 있어도 반드시 실행된다. `println`의 인자를 모두 계산하는 동안 두 번의 `F `가 먼저 출력된다.
+
+</details>
+
+**02.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+try {
+    int[] arr = new int[2];
+    arr[2] = 1;
+    System.out.println("x");
+} catch (ArrayIndexOutOfBoundsException e) {
+    System.out.println("AIOOBE");
+} finally {
+    System.out.println("fin");
+}
+```
+
+<details><summary>풀이</summary>
+
+```text
+AIOOBE
+fin
+```
+
+예외가 난 줄 다음 문장(`println("x")`)은 실행되지 않는다.
+
+</details>
+
+**03.** 다음 다중 catch 문의 오류를 쓰고 고치시오.
+
+```java
+try { ... }
+catch (Exception e) { ... }
+catch (ArithmeticException e) { ... }
+```
+
+<details><summary>풀이</summary>
+
+부모 예외 `Exception`이 먼저 오면 자식 예외 `ArithmeticException`의 catch에는 도달할 수 없어서 컴파일 오류이다. **자식 예외를 먼저**, 부모 예외를 나중에 쓴다.
+
+</details>
+
+**04.** `Error`와 `Exception`의 차이를 쓰시오.
+
+<details><summary>풀이</summary>
+
+`Error`는 메모리 부족(`OutOfMemoryError`)처럼 프로그램이 처리할 수 없는 시스템의 심각한 오류이고, `Exception`은 코드로 처리할 수 있는 예외이다. 둘 다 `Throwable`의 자식이다.
+
+</details>

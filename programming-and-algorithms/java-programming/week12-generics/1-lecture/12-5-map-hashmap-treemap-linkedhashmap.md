@@ -40,6 +40,8 @@ classDiagram
     SortedMap <|.. TreeMap
 ```
 
+![세 가지 Map의 키 순서](images/map-order.svg)
+
 > 💡 **참고:** 12-2의 Set과 짝을 이룬다. `HashSet`은 내부적으로 `HashMap`의 키 부분만 쓰고, `TreeSet`은 `TreeMap`, `LinkedHashSet`은 `LinkedHashMap`을 쓴다. 그래서 순서와 키 조건이 Set과 똑같다.
 
 ---
@@ -289,3 +291,56 @@ public static void main(String[] args) {
 - 넣은 순서대로 출력해야 한다 → **LinkedHashMap**
 
 > ★ 과제 collections2 3번(영어 사전)이 `HashMap<String, String>` 문제이다. → [과제 collections2](../4-assignment/collections2/README.md#3-영어-사전-dictionary)
+
+---
+
+## 연습문제
+
+**01.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+Map<String, Integer> tm = new TreeMap<>();
+tm.put("b", 2); tm.put("a", 1); tm.put("b", 3);
+System.out.println(tm + " " + tm.get("c") + " " + tm.getOrDefault("c", 0) + " " + tm.containsKey("a"));
+```
+
+<details><summary>풀이</summary>
+
+`{a=1, b=3} null 0 true` — 같은 키로 `put`하면 값이 바뀐다. 없는 키의 `get`은 `null`이다.
+
+</details>
+
+**02.** `HashMap<String, Integer> map`의 모든 키와 값을 `키 = 값`으로 출력하는 코드를 `entrySet()`으로 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+for (Map.Entry<String, Integer> e : map.entrySet()) {
+    System.out.println(e.getKey() + " = " + e.getValue());
+}
+```
+
+</details>
+
+**03.** 단어 배열 `words`의 단어별 개수를 `HashMap<String, Integer>`로 세는 코드를 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+Map<String, Integer> count = new HashMap<>();
+for (String w : words) {
+    count.put(w, count.getOrDefault(w, 0) + 1);
+}
+```
+
+</details>
+
+**04.** `HashMap`, `TreeMap`, `LinkedHashMap`의 키 순서와 키 객체의 조건을 쓰시오.
+
+<details><summary>풀이</summary>
+
+- `HashMap`: 순서 보장 안 됨, 키는 `hashCode()` · `equals()`
+- `TreeMap`: 키의 정렬 순서, 키는 `Comparable`(또는 `Comparator`)
+- `LinkedHashMap`: 추가한 순서, 키는 `hashCode()` · `equals()`
+
+</details>
