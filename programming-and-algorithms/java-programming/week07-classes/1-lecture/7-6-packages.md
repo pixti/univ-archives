@@ -143,6 +143,29 @@ C:\Temp>dir
 
 ---
 
+## 더 알아보기: 패키지와 클래스 이름
+
+### 패키지 = 폴더, 전체 이름 = 패키지 + 클래스
+
+- `package com.univ.util;`로 선언한 `Calc`의 **전체 이름**(fully qualified name)은 `com.univ.util.Calc`이다.
+- 컴파일된 파일은 패키지 이름과 같은 폴더 구조 `com/univ/util/Calc.class`에 있어야 한다. `javac -d .`가 이 폴더를 만들어 준다.
+- 실행할 때도 전체 이름을 쓴다: `java com.univ.util.Calc`
+
+### import의 규칙
+
+| 문장 | 뜻 |
+|---|---|
+| `import java.util.Scanner;` | 클래스 하나를 가져온다 |
+| `import java.util.*;` | `java.util`의 **클래스 전부** (하위 패키지 `java.util.regex`는 포함하지 않음) |
+| (import 없음) | `java.lang`(`String`, `System`, `Math`, `Integer` …)과 같은 패키지의 클래스는 자동으로 쓸 수 있다 |
+| `java.util.Scanner sc = …` | import 없이 전체 이름으로 쓴다 |
+
+- `import`는 이름을 줄여 쓰게 해 줄 뿐, 파일을 복사하거나 프로그램 크기를 늘리지 않는다.
+- 이름이 같은 클래스가 두 패키지에 있으면(예: `java.util.List`와 `java.awt.List`) 하나만 import하고 다른 하나는 전체 이름으로 쓴다.
+- `package` 문은 소스 파일의 **맨 첫 문장**(주석 제외)이어야 하고, `import`는 그 다음, 클래스 선언 앞에 쓴다.
+
+---
+
 ## 연습문제
 
 **01.** 패키지를 사용하는 이유를 두 가지 쓰시오.
@@ -174,5 +197,44 @@ C:\Temp>dir
 <details><summary>풀이</summary>
 
 쓸 수 없다. `*`는 그 패키지의 클래스만 가져오고 하위 패키지는 포함하지 않는다. `import java.util.regex.Pattern;`이 따로 필요하다.
+
+</details>
+
+**05.** 다음 소스 파일의 문장 순서가 올바르게 되도록 번호를 쓰시오.
+
+① `public class Calc { }`  ② `import java.util.Scanner;`  ③ `package com.univ.util;`
+
+<details><summary>풀이</summary>
+
+③ → ② → ① — `package`가 맨 처음, `import`가 그다음, 클래스 선언이 마지막이다.
+
+</details>
+
+**06.** `import` 없이 쓸 수 있는 클래스를 고르시오.
+
+`String`, `Scanner`, `Math`, `ArrayList`, `Integer`, `System`
+
+<details><summary>풀이</summary>
+
+`String`, `Math`, `Integer`, `System` — `java.lang` 패키지는 자동으로 import된다. `Scanner`, `ArrayList`는 `java.util`이라 import가 필요하다.
+
+</details>
+
+**07.** `com/univ/util/Calc.java`(패키지 `com.univ.util`)를 컴파일하고 실행하는 명령을 쓰시오. `main`은 `Calc`에 있다.
+
+<details><summary>풀이</summary>
+
+```text
+javac -d . com/univ/util/Calc.java
+java com.univ.util.Calc
+```
+
+</details>
+
+**08.** 두 패키지에 같은 이름 `Date` 클래스(`java.util.Date`, `java.sql.Date`)를 함께 써야 할 때의 방법을 쓰시오.
+
+<details><summary>풀이</summary>
+
+하나만 import하고(`import java.util.Date;`), 다른 하나는 `java.sql.Date d = …`처럼 전체 이름으로 쓴다. 둘 다 import하면 어느 `Date`인지 알 수 없어 컴파일 오류이다.
 
 </details>

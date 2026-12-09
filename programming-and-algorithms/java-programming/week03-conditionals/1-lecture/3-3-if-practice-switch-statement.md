@@ -272,6 +272,53 @@ public class Month {
 
 ---
 
+## 더 알아보기: switch 문의 동작 원리와 if와의 선택
+
+### switch는 "점프"한다
+
+`switch`는 식의 값을 **한 번만** 계산해서 같은 값의 `case`로 **바로 이동**한 뒤, 거기서부터 아래로 실행한다. `break`를 만나거나 switch가 끝나면 빠져나온다.
+
+- `break`가 없으면 다음 case의 문장도 계속 실행한다(fall-through). 이것을 이용해 여러 case를 묶는다.
+- 어떤 case와도 같지 않으면 `default`로 이동한다. `default`가 없으면 아무것도 실행하지 않는다.
+- `default`는 **어디에 써도** 맞는 case가 없을 때만 실행된다. 맨 위에 써도 마찬가지이며, 거기서도 `break`가 없으면 아래로 흘러간다.
+
+### case에 올 수 있는 것
+
+| 조건 | 예 |
+|---|---|
+| 식의 자료형: `byte`, `short`, `char`, `int`(과 Wrapper), `String`, 열거형 | `switch (grade)` |
+| case 값은 **컴파일할 때 정해지는 상수** | `case 1:`, `case 'A':`, `case "SAT":`, `final` 상수 |
+| case 값은 서로 **중복될 수 없다** | |
+| 범위나 조건식은 쓸 수 없다 | `case x > 90:` ❌ → 이런 경우는 if |
+
+### if와 switch의 선택
+
+| 상황 | 알맞은 문장 |
+|---|---|
+| 값의 **범위**로 나눔 (점수 → 학점) | if-else if |
+| 정해진 **값 몇 개** 중 하나 (메뉴 번호, 요일, 연산자) | switch |
+| 조건이 여러 변수에 걸침 | if |
+
+점수 → 학점도 `switch (score / 10)`처럼 범위를 값으로 바꾸면 switch로 쓸 수 있다(10, 9 → A, 8 → B …).
+
+### 💡 참고: 화살표 switch (Java 14 이상)
+
+수업 범위는 아니지만 최신 자바에는 `break`가 필요 없는 화살표 형식과, 값을 돌려주는 switch 식이 있다.
+
+```java
+int days = switch (month) {
+    case 2 -> 28;
+    case 4, 6, 9, 11 -> 30;
+    default -> 31;
+};
+```
+
+### 난수 범위 공식
+
+`Random r = new Random();`의 `r.nextInt(n)`은 0 \~ n-1을 돌려준다. a 이상 b 이하의 정수는 `r.nextInt(b - a + 1) + a`이다. `Math.random()`은 0.0 이상 1.0 미만의 실수를 돌려주므로 `(int) (Math.random() * (b - a + 1)) + a`로도 만든다.
+
+---
+
 ## 연습문제
 
 **01.** 다음 코드의 실행 결과를 쓰시오.
@@ -344,5 +391,100 @@ switch (n) {
 
 - `case m`: case에는 **상수**만 올 수 있다(변수 불가).
 - `case 1`이 두 번 나온다: 같은 값의 case는 중복될 수 없다.
+
+</details>
+
+**06.** 다음 두 switch 문의 실행 결과를 각각 쓰시오.
+
+```java
+int m = 3;
+switch (m) {
+    default: System.out.print("D ");
+    case 1: System.out.print("1 "); break;
+    case 2: System.out.print("2 ");
+}
+```
+
+`m = 2`일 때도 쓰시오.
+
+<details><summary>풀이</summary>
+
+- `m = 3`: `D 1 ` — 맞는 case가 없어 `default`로 가고, `break`가 없어 case 1까지 실행한다.
+- `m = 2`: `2 ` — `default`가 위에 있어도 맞는 case가 있으면 그 case로 간다.
+
+</details>
+
+**07.** 다음 코드를 실행한 뒤 `s`의 값을 쓰시오.
+
+```java
+int k = 1, s = 0;
+switch (k) {
+    case 1: s += 1;
+    case 2: s += 2;
+    case 3: s += 3;
+}
+```
+
+<details><summary>풀이</summary>
+
+`6` — `break`가 하나도 없어 case 1부터 끝까지 모두 실행한다(1 + 2 + 3).
+
+</details>
+
+**08.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+char g = 'B';
+switch (g) {
+    case 'A':
+    case 'B': System.out.print("good ");
+    case 'C': System.out.print("ok "); break;
+    case 'D': System.out.print("bad");
+}
+```
+
+<details><summary>풀이</summary>
+
+`good ok `
+
+</details>
+
+**09.** 점수 `score`(0 \~ 100)를 학점으로 바꾸는 코드를 `switch (score / 10)`을 이용해 쓰시오(90 이상 A, 80대 B, 70대 C, 60대 D, 그 밖에 F).
+
+<details><summary>풀이</summary>
+
+```java
+char grade;
+switch (score / 10) {
+    case 10: case 9: grade = 'A'; break;
+    case 8: grade = 'B'; break;
+    case 7: grade = 'C'; break;
+    case 6: grade = 'D'; break;
+    default: grade = 'F';
+}
+```
+
+</details>
+
+**10.** 요일 문자열 `day`(`"MON"` \~ `"SUN"`)가 주말이면 `주말`, 평일이면 `평일`을 출력하는 switch 문을 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+switch (day) {
+    case "SAT": case "SUN":
+        System.out.println("주말"); break;
+    default:
+        System.out.println("평일");
+}
+```
+
+</details>
+
+**11.** `Random r`로 10 이상 20 이하의 정수를 만드는 식을 쓰시오. `Math.random()`으로도 쓰시오.
+
+<details><summary>풀이</summary>
+
+`r.nextInt(11) + 10`, `(int) (Math.random() * 11) + 10` — 개수는 20 - 10 + 1 = 11개이다.
 
 </details>

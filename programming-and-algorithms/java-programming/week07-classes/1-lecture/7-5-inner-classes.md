@@ -232,6 +232,21 @@ class MyPoint {
 
 ---
 
+## 더 알아보기: 중첩 클래스의 종류
+
+| 종류 | 선언 위치 | 바깥 객체 필요? | 만드는 법 | 쓰는 곳 |
+|---|---|---|---|---|
+| 인스턴스 내부 클래스 | 클래스 안 (static 아님) | **필요** | `outer.new Inner()` | 바깥 객체의 필드를 함께 쓰는 보조 클래스 |
+| 정적 중첩 클래스 | 클래스 안, `static` | 필요 없음 | `new Outer.Nested()` | 바깥 클래스와 관련 있지만 객체와는 독립 |
+| 지역(메소드) 내부 클래스 | 메소드 안 | (메소드 실행 중) | 메소드 안에서만 `new` | 그 메소드에서만 쓰는 클래스 |
+| 익명 클래스 | 식 안 | | `new 부모() { … }` | 한 번만 쓰는 구현 ([10-3](../../week10-inheritance/1-lecture/10-3-binding-anonymous-classes-casting-wrapper-classes.md#2-익명-내부-클래스)) |
+
+- 인스턴스 내부 클래스는 바깥 객체의 필드와 메소드(`private` 포함)를 **이름만으로** 쓸 수 있다. 내부 클래스의 객체가 자신을 만든 바깥 객체를 기억하기 때문이다.
+- 정적 메소드인 `main`에서 인스턴스 내부 클래스의 객체를 바로 `new Inner()`할 수 없는 것도 같은 이유이다(바깥 객체가 없음).
+- 컴파일하면 `Outer$Inner.class`처럼 `$`가 들어간 별도의 클래스 파일이 만들어진다. 익명 클래스는 `Outer$1.class`이다.
+
+---
+
 ## 연습문제
 
 **01.** 내부 클래스를 쓰는 이유를 두 가지 쓰시오.
@@ -268,5 +283,53 @@ Outer.Inner inner = outer.new Inner();
 <details><summary>풀이</summary>
 
 `Outer$Inner.class`
+
+</details>
+
+**05.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+public class W7 {
+    static int x = 10;
+    class Inner { int get() { return x * 2; } }
+
+    public static void main(String[] args) {
+        W7 outer = new W7();
+        W7.Inner in = outer.new Inner();
+        System.out.println(in.get());
+    }
+}
+```
+
+<details><summary>풀이</summary>
+
+`20` — 내부 클래스는 바깥 클래스의 멤버를 이름만으로 쓴다.
+
+</details>
+
+**06.** `main`에서 `Inner in = new Inner();`(인스턴스 내부 클래스)가 컴파일 오류인 이유를 쓰고, 오류 없이 쓰는 방법 두 가지를 쓰시오.
+
+<details><summary>풀이</summary>
+
+인스턴스 내부 클래스의 객체는 바깥 객체가 있어야 만들 수 있는데 정적 메소드 `main`에는 바깥 객체(`this`)가 없다.
+
+1. `new Outer().new Inner()`처럼 바깥 객체를 먼저 만든다.
+2. 내부 클래스를 `static class Inner`로 선언한다(정적 중첩 클래스).
+
+</details>
+
+**07.** 인스턴스 내부 클래스와 정적 중첩 클래스의 차이를 쓰시오.
+
+<details><summary>풀이</summary>
+
+인스턴스 내부 클래스는 바깥 객체에 묶여 있어 바깥 객체의 인스턴스 필드를 쓸 수 있지만, 만들 때 바깥 객체가 필요하다. 정적 중첩 클래스는 바깥 객체와 독립이라 `new Outer.Nested()`로 바로 만들 수 있지만 바깥의 인스턴스 필드는 직접 쓸 수 없다.
+
+</details>
+
+**08.** `Outer` 안에 인스턴스 내부 클래스 `A`, 정적 중첩 클래스 `B`, 익명 클래스 하나가 있다. 컴파일하면 만들어지는 `.class` 파일을 모두 쓰시오.
+
+<details><summary>풀이</summary>
+
+`Outer.class`, `Outer$A.class`, `Outer$B.class`, `Outer$1.class`
 
 </details>

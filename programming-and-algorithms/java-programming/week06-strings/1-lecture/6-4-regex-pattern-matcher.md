@@ -269,6 +269,37 @@ System.out.println("모든 자료를 형식에 맞게 입력하셨습니다.");
 
 ---
 
+## 더 알아보기: 정규식 기호 총정리
+
+| 분류 | 기호 | 뜻 | 예 |
+|---|---|---|---|
+| 문자 | `.` | 아무 문자 하나 | `h.t` → hat, hot |
+| | `[abc]` | a, b, c 중 하나 | |
+| | `[^abc]` | a, b, c가 **아닌** 문자 하나 | |
+| | `[a-z]`, `[0-9]`, `[가-힣]` | 범위 안의 문자 하나 | |
+| 미리 정의된 클래스 | `\d` / `\D` | 숫자 / 숫자 아님 | `[0-9]`와 같다 |
+| | `\w` / `\W` | 단어 문자(영문 · 숫자 · `_`) / 아님 | |
+| | `\s` / `\S` | 공백 문자 / 공백 아님 | |
+| 수량자 | `?` | 0 또는 1번 | `colou?r` → color, colour |
+| | `*` | 0번 이상 | |
+| | `+` | 1번 이상 | |
+| | `{n}`, `{n,}`, `{n,m}` | n번, n번 이상, n\~m번 | `\d{3,4}` |
+| 위치 | `^` / `$` | 문자열의 시작 / 끝 | |
+| 묶음 | `( )` | 그룹. `group(1)`로 꺼낸다 | `(\d{3})-(\d{4})` |
+| | `a\|b` | a 또는 b | `cat\|dog` |
+
+- 자바 문자열 안에서는 `\`를 두 번 쓴다: `"\\d{3}"`, `"\\s+"`, `"\\."`
+- `matches()`는 문자열 **전체**가 정규식과 맞아야 `true`이다. 일부만 찾으려면 `Matcher.find()`를 쓴다.
+
+### matches와 find의 차이
+
+| 메소드 | 검사 범위 | 예 (`"tel 010-1234 ok"`, 정규식 `\d{3}-\d{4}`) |
+|---|---|---|
+| `String.matches` / `Matcher.matches()` | 전체가 맞아야 | `false` |
+| `Matcher.find()` | 일부만 있어도 | `true` (`group()` → `010-1234`, `start()` → 4) |
+
+---
+
 ## 연습문제
 
 **01.** 다음 식의 값을 쓰시오.
@@ -310,5 +341,59 @@ while (m.find()) {
     System.out.println(m.group() + " (위치 " + m.start() + ")");
 }
 ```
+
+</details>
+
+**05.** 다음 식의 값을 쓰시오.
+
+`"abc@test.com".matches("[a-z]+@[a-z]+\\.[a-z]+")`, `"2026-12-10".matches("\\d{4}-\\d{2}-\\d{2}")`, `"aaa".matches("a{2}")`, `"x y".matches("\\S+")`
+
+<details><summary>풀이</summary>
+
+`true`, `true`, `false`, `false` — `a{2}`는 정확히 2개라 `aaa` 전체와 맞지 않는다. `\S+`는 공백이 아닌 문자만 허용한다.
+
+</details>
+
+**06.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+Matcher m = Pattern.compile("[0-9]+").matcher("a12b345c6");
+int total = 0;
+while (m.find()) total += Integer.parseInt(m.group());
+System.out.println(total);
+```
+
+<details><summary>풀이</summary>
+
+`363` (12 + 345 + 6)
+
+</details>
+
+**07.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+Matcher m2 = Pattern.compile("(\\d{3})-(\\d{4})").matcher("tel 010-1234 ok");
+if (m2.find()) System.out.println(m2.group() + " " + m2.group(1) + " " + m2.start());
+```
+
+<details><summary>풀이</summary>
+
+`010-1234 010 4` — `group()`은 찾은 전체, `group(1)`은 첫 번째 괄호, `start()`는 시작 위치이다.
+
+</details>
+
+**08.** 영문 대문자로 시작하고, 영문 또는 숫자로 이루어진 6 \~ 12자의 아이디를 검사하는 정규식을 쓰시오.
+
+<details><summary>풀이</summary>
+
+`"[A-Z][A-Za-z0-9]{5,11}"` — 첫 글자 1자 + 나머지 5 \~ 11자 = 전체 6 \~ 12자
+
+</details>
+
+**09.** `matches`와 `find`의 차이를 설명하시오.
+
+<details><summary>풀이</summary>
+
+`matches`는 문자열 **전체**가 정규식과 맞을 때만 `true`이고, `Matcher.find()`는 문자열 안에서 정규식과 맞는 **부분**을 찾아 차례로 이동한다. 여러 개를 찾을 때는 `while (m.find())`로 반복한다.
 
 </details>

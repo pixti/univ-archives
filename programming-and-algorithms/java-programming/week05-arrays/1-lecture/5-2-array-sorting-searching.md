@@ -278,6 +278,46 @@ public class ScoreSortSearch {
 
 ---
 
+## 더 알아보기: 정렬과 탐색
+
+### Arrays 클래스의 주요 정적 메소드
+
+| 메소드 | 하는 일 | 예 |
+|---|---|---|
+| `Arrays.sort(a)` | 오름차순 정렬 (원본을 바꾼다) | `[4, 2, 7]` → `[2, 4, 7]` |
+| `Arrays.sort(a, Collections.reverseOrder())` | 내림차순 (**객체 배열만**) | `Integer[]`, `String[]` |
+| `Arrays.binarySearch(a, key)` | 정렬된 배열에서 위치 찾기 | 없으면 `-(삽입 위치) - 1` |
+| `Arrays.toString(a)` | 내용을 문자열로 | `"[2, 4, 7]"` |
+| `Arrays.equals(a, b)` | 내용이 같은지 | |
+| `Arrays.fill(a, v)` | 모든 원소를 v로 | |
+| `Arrays.copyOf(a, n)` | 앞에서 n개 복사 (길면 기본값으로 채움) | |
+
+- 문자열 배열은 **사전 순**(유니코드 순)으로 정렬되므로 대문자가 소문자보다 앞에 온다. `{"pear", "Apple", "banana"}` → `[Apple, banana, pear]`
+- 객체 배열을 정렬하려면 비교 기준이 있어야 한다(`Comparable` 또는 `Comparator`, [12-2](../../week12-generics/1-lecture/12-2-collections-iterator-set.md#comparable-인터페이스와-compareto-자세히)).
+
+### 순차 탐색과 이진 탐색
+
+| 구분 | 순차(선형) 탐색 | 이진 탐색 |
+|---|---|---|
+| 방법 | 처음부터 하나씩 비교 | 가운데와 비교해 절반씩 버림 |
+| 조건 | 없음 | **정렬되어 있어야** 함 |
+| 최악의 비교 횟수 (n = 1000) | 1000번 | 약 10번 (log₂ n) |
+
+### 직접 구현하는 정렬: 선택 정렬
+
+`Arrays.sort`가 하는 일을 직접 구현하면 다음과 같다. 매 단계에서 남은 원소 중 가장 작은 것을 찾아 앞으로 보낸다.
+
+```java
+for (int i = 0; i < a.length - 1; i++) {
+    int min = i;
+    for (int j = i + 1; j < a.length; j++)
+        if (a[j] < a[min]) min = j;
+    int t = a[i]; a[i] = a[min]; a[min] = t;     // 맞바꾸기
+}
+```
+
+---
+
 ## 연습문제
 
 **01.** 다음 코드의 실행 결과를 쓰시오.
@@ -327,5 +367,61 @@ System.out.println(Arrays.binarySearch(so, 10));
 <details><summary>풀이</summary>
 
 `Comparable`을 구현하지 않은 `Student[]`는 비교 기준이 없어 `ClassCastException`이 난다. `Student`가 `Comparable<Student>`를 구현하거나 `Comparator`를 넘겨야 한다([12-2](../../week12-generics/1-lecture/12-2-collections-iterator-set.md)).
+
+</details>
+
+**05.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+String[] s = {"pear", "Apple", "banana"};
+Arrays.sort(s);
+System.out.println(Arrays.toString(s));
+Integer[] desc = {3, 1, 2};
+Arrays.sort(desc, Collections.reverseOrder());
+System.out.println(Arrays.toString(desc));
+```
+
+<details><summary>풀이</summary>
+
+```text
+[Apple, banana, pear]
+[3, 2, 1]
+```
+
+대문자 `A`(65)가 소문자(97 이상)보다 앞이다.
+
+</details>
+
+**06.** `bs = {1, 3, 5, 7, 9, 11}`일 때 `Arrays.binarySearch(bs, 7)`, `binarySearch(bs, 4)`, `binarySearch(bs, 12)`의 값을 쓰시오.
+
+<details><summary>풀이</summary>
+
+`3`, `-3`, `-7` — 4는 2번 자리에 들어가므로 -(2) - 1, 12는 6번 자리이므로 -(6) - 1
+
+</details>
+
+**07.** `int[] a = {3, 1, 2}; Arrays.sort(a, Collections.reverseOrder());`가 컴파일 오류인 이유와 고치는 방법을 쓰시오.
+
+<details><summary>풀이</summary>
+
+`reverseOrder()`는 객체를 비교하는 `Comparator`라 기본형 배열(`int[]`)에는 쓸 수 없다. `Integer[] a = {3, 1, 2};`로 선언하거나, 오름차순 정렬 후 배열을 뒤집는다.
+
+</details>
+
+**08.** 선택 정렬로 `{5, 2, 4, 1}`을 정렬할 때 바깥 반복이 한 번 끝날 때마다 배열의 상태를 쓰시오.
+
+<details><summary>풀이</summary>
+
+- i = 0: 최솟값 1과 5를 바꿈 → `[1, 2, 4, 5]`
+- i = 1: 최솟값 2 (그대로) → `[1, 2, 4, 5]`
+- i = 2: 최솟값 4 (그대로) → `[1, 2, 4, 5]`
+
+</details>
+
+**09.** 크기 1024인 정렬된 배열에서 이진 탐색은 최악의 경우 약 몇 번 비교하는지 쓰고, 순차 탐색과 비교하시오.
+
+<details><summary>풀이</summary>
+
+약 10번(2¹⁰ = 1024이므로 절반씩 10번 줄이면 1개). 순차 탐색은 최악의 경우 1024번 비교한다.
 
 </details>

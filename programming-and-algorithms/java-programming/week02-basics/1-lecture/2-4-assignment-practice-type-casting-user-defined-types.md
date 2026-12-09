@@ -143,6 +143,41 @@ Scanner sc = new Scanner(System.in);
 
 ---
 
+## 더 알아보기: 형변환이 일어나는 세 가지 상황
+
+### 1. 대입할 때
+
+- **작은 범위 → 큰 범위**: 자동(묵시적) 형변환. 값이 손실되지 않는다. `double d = 3;` → `3.0`
+- **큰 범위 → 작은 범위**: 강제(명시적) 형변환 `(자료형)`이 필요하다. 값이 손실될 수 있다.
+  - 실수 → 정수: **소수점 아래를 버린다**(반올림 아님). `(int) 3.99` → 3, `(int) -2.5` → -2
+  - 큰 정수 → 작은 정수: **아래쪽 비트만 남긴다**. `(byte) 200` → -56 (200 - 256)
+  - 반올림이 필요하면 `Math.round(x)`를 쓴다. `Math.round(2.5)` → 3, `Math.round(-2.5)` → -2 (0.5를 더해 내림)
+- 단, **범위 안의 정수 상수**는 작은 정수형에 바로 넣을 수 있다. `byte b = 10;`은 되지만 `byte b = 200;`은 오류
+
+### 2. 연산할 때 (이항 연산의 승격 규칙)
+
+1. 두 피연산자 중 하나라도 `double`이면 → `double`
+2. 아니고 하나라도 `float`이면 → `float`
+3. 아니고 하나라도 `long`이면 → `long`
+4. 그 밖에는 **모두 `int`로** 바꿔 계산한다(`byte`, `short`, `char`도 `int`가 된다).
+
+```java
+byte a = 1, b = 2;
+byte c = a + b;         // ❌ a + b 는 int → byte 에 그냥 넣을 수 없다
+byte d = (byte) (a + b); // ✅
+byte e = 1;
+e += 2;                  // ✅ 복합 대입은 자동으로 (byte) 형변환된다
+```
+
+- `int`끼리의 계산 결과가 범위를 넘으면, 결과를 `long` 변수에 넣어도 이미 넘친 뒤이다. `long x = Integer.MAX_VALUE + 1;` → -2147483648. 한쪽을 `long`으로 만들어야 한다: `Integer.MAX_VALUE + 1L`
+- 정수 나눗셈도 같은 원리이다. `7 / 2`는 `int`끼리라 3이고, `7 / 2.0`이나 `(double) 7 / 2`라야 3.5이다.
+
+### 3. 문자열과 연결할 때
+
+`+`의 한쪽이 `String`이면 다른 쪽은 문자열로 바뀐다. 왼쪽부터 계산하므로 순서에 주의한다. `1 + 2 + "a"` → `"3a"`, `"a" + 1 + 2` → `"a12"`
+
+---
+
 ## 연습문제
 
 **01.** 다음 식의 값을 쓰시오.
@@ -209,5 +244,64 @@ b
 `byte` → `short` → `int` → `long` → `float` → `double`, 그리고 `char` → `int`
 
 `long`(8바이트)에서 `float`(4바이트)로도 자동 변환된다. `float`이 표현하는 범위가 더 넓기 때문이다(정밀도는 떨어질 수 있다).
+
+</details>
+
+**05.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+System.out.println((int) 3.7 + (int) -2.5 + " " + Math.round(2.5) + " " + Math.round(-2.5));
+```
+
+<details><summary>풀이</summary>
+
+`1 3 -2` — 강제 형변환은 0 쪽으로 버리고(3, -2), `Math.round`는 0.5를 더한 뒤 내림한다.
+
+</details>
+
+**06.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+long big = Integer.MAX_VALUE + 1;
+long big2 = Integer.MAX_VALUE + 1L;
+System.out.println(big + " " + big2);
+```
+
+<details><summary>풀이</summary>
+
+`-2147483648 2147483648` — 첫 줄은 `int`끼리 계산해 넘친 뒤에 `long`에 넣는다. 둘째 줄은 `1L` 때문에 `long`으로 계산한다.
+
+</details>
+
+**07.** 다음 중 컴파일 오류가 나는 줄을 모두 고르시오.
+
+```java
+byte b = 10;          // ①
+b = b + 5;            // ②
+b += 5;               // ③
+short s1 = 1, s2 = 2;
+short s3 = s1 + s2;   // ④
+int s4 = s1 + s2;     // ⑤
+```
+
+<details><summary>풀이</summary>
+
+②, ④ — `byte`, `short`끼리의 연산 결과는 `int`이다. ③의 복합 대입은 자동으로 형변환된다.
+
+</details>
+
+**08.** `double d = 7;`일 때 `d / 2`와 `(int) (d / 2)`, `(int) d / 2`의 값을 쓰시오.
+
+<details><summary>풀이</summary>
+
+`3.5`, `3`, `3` — `(int) d / 2`는 `d`를 먼저 7로 바꾼 뒤 정수 나눗셈을 한다(캐스트가 나눗셈보다 먼저).
+
+</details>
+
+**09.** `char ch = 'a';`를 대문자로 바꾸는 식을 형변환을 이용해 쓰고, `ch - 32`를 그대로 `char` 변수에 넣을 수 없는 이유를 쓰시오.
+
+<details><summary>풀이</summary>
+
+`char up = (char) (ch - 32);` 또는 `(char) (ch - 'a' + 'A')` — `char - int`의 결과는 `int`이므로 `char`에 넣으려면 강제 형변환이 필요하다.
 
 </details>

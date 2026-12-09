@@ -302,6 +302,52 @@ public class ForEach {
 
 ---
 
+## 더 알아보기: 반복 제어와 중첩 반복
+
+### break와 continue가 이동하는 곳
+
+| 문장 | while / do-while | for |
+|---|---|---|
+| `break` | 반복문 바로 다음 문장 | 반복문 바로 다음 문장 (증감식 실행 안 함) |
+| `continue` | **조건 검사**로 | **증감식**으로 → 조건 검사 |
+
+- `while`에서 `continue`를 쓸 때 변수를 바꾸는 문장이 `continue` 아래에 있으면 건너뛰어져 무한 반복이 될 수 있다.
+
+### 레이블이 붙은 break (이중 반복을 한 번에 빠져나오기)
+
+`break`는 자신을 감싼 **가장 안쪽** 반복문 하나만 빠져나온다. 바깥 반복까지 한 번에 끝내려면 바깥 반복문에 레이블을 붙인다.
+
+```java
+outer:
+for (int p = 1; p <= 3; p++) {
+    for (int q = 1; q <= 3; q++) {
+        if (p * q == 4) break outer;    // 바깥 for 까지 끝낸다
+        System.out.print(p * q + " ");
+    }
+}
+// 출력 : 1 2 3 2
+```
+
+- `continue 레이블;`은 바깥 반복의 다음 회차로 넘어간다.
+
+### 중첩 반복의 실행 횟수
+
+| 중첩 반복 | 안쪽 문장 실행 횟수 |
+|---|---|
+| `for (p = 0; p < n; p++) for (q = 0; q < m; q++)` | n × m |
+| `for (p = 0; p < n; p++) for (q = 0; q < p; q++)` | 0 + 1 + … + (n-1) = n(n-1)/2 |
+| `for (p = 0; p < n; p++) for (q = p; q < n; q++)` | n + (n-1) + … + 1 = n(n+1)/2 |
+
+### for-each(향상된 for)의 특징과 한계
+
+`for (자료형 변수 : 배열)`은 배열의 원소를 처음부터 끝까지 하나씩 **복사해서** 변수에 넣는다.
+
+- 첨자(i)가 없으므로 "몇 번째인지"가 필요하면 일반 for를 쓴다.
+- 변수에 다른 값을 넣어도 **배열은 바뀌지 않는다**(복사본이기 때문).
+- 거꾸로 돌거나 일부만 돌 수 없다.
+
+---
+
 ## 연습문제
 
 **01.** 다음 코드의 실행 결과를 쓰시오.
@@ -378,5 +424,90 @@ for (int i = 2; i <= n; i++) {
 <details><summary>풀이</summary>
 
 `break`는 반복문을 끝내고, `continue`는 이번 회차의 남은 문장만 건너뛴다. `for` 문에서 `continue`를 만나면 **증감식**으로 가서 조건을 다시 검사한다.
+
+</details>
+
+**06.** 다음 코드를 실행한 뒤 `sum`의 값을 쓰시오.
+
+```java
+int sum = 0;
+for (int k = 1; k <= 10; k++) {
+    if (k % 2 == 0) continue;
+    if (k > 7) break;
+    sum += k;
+}
+```
+
+<details><summary>풀이</summary>
+
+`16` — 홀수 1, 3, 5, 7을 더하고 k = 9에서 `break`
+
+</details>
+
+**07.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+outer:
+for (int p = 1; p <= 3; p++) {
+    for (int q = 1; q <= 3; q++) {
+        if (p * q == 4) break outer;
+        System.out.print(p * q + " ");
+    }
+}
+```
+
+<details><summary>풀이</summary>
+
+`1 2 3 2 ` — p = 2, q = 2에서 곱이 4가 되어 바깥 반복까지 끝난다.
+
+</details>
+
+**08.** 다음 코드를 실행한 뒤 `cnt`의 값을 쓰시오.
+
+```java
+int cnt = 0;
+for (int p = 0; p < 4; p++)
+    for (int q = p; q < 4; q++)
+        cnt++;
+```
+
+<details><summary>풀이</summary>
+
+`10` — 4 + 3 + 2 + 1
+
+</details>
+
+**09.** 다음 모양을 출력하는 이중 for 문을 쓰시오.
+
+```text
+  *
+ ***
+*****
+```
+
+<details><summary>풀이</summary>
+
+```java
+for (int r = 1; r <= 3; r++) {
+    for (int s = 0; s < 3 - r; s++) System.out.print(" ");
+    for (int s = 0; s < 2 * r - 1; s++) System.out.print("*");
+    System.out.println();
+}
+```
+
+r행의 공백은 3 - r개, 별은 2r - 1개이다.
+
+</details>
+
+**10.** for-each로 배열 `arr = {3, 8, 2, 9, 4}`의 최댓값을 구하는 코드를 쓰고, for-each로는 최댓값의 **위치**를 구하기 어려운 이유를 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+int max = arr[0];
+for (int v : arr) if (v > max) max = v;    // 9
+```
+
+for-each에는 첨자가 없어 몇 번째 원소인지 알 수 없다. 위치가 필요하면 일반 for 문(`for (int i = 0; i < arr.length; i++)`)을 쓴다.
 
 </details>
