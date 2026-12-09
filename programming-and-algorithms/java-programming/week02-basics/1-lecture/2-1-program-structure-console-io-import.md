@@ -112,6 +112,8 @@ int i = sc.nextInt();   // int형 읽기
 | `nextFloat()` | float |
 | `nextLine()` | 한 줄 전체 |
 
+![next · nextLine · nextInt가 읽는 범위](images/scanner-tokens.svg)
+
 - 입력받을 값의 자료형에 맞는 메소드를 써야 한다. 예를 들어 `double db = sc.next();`는 에러이다. `next()`는 String을 반환하므로 `sc.nextDouble()`을 써야 한다.
 
 ### 입력의 2단계 구조

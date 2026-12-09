@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8.0 -7.8 756.8 166.6" width="757" height="167">
+<rect x="8.0" y="-7.8" width="756.8" height="166.6" fill="white"/>
+<text x="20" y="14" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="bold">키보드 입력 :  홍 길동 ↵ 20 ↵</text>
+<rect x="60" y="34" width="42" height="36" rx="0" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="81.0" y="52.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">홍</text>
+<rect x="104" y="34" width="42" height="36" rx="0" stroke="#212529" fill="#fff4e6" stroke-width="1.5"/>
+<text x="125.0" y="52.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">␣</text>
+<rect x="148" y="34" width="42" height="36" rx="0" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="169.0" y="52.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">길</text>
+<rect x="192" y="34" width="42" height="36" rx="0" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="213.0" y="52.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">동</text>
+<rect x="236" y="34" width="42" height="36" rx="0" stroke="#212529" fill="#fff4e6" stroke-width="1.5"/>
+<text x="257.0" y="52.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">↵</text>
+<rect x="280" y="34" width="42" height="36" rx="0" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="301.0" y="52.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">2</text>
+<rect x="324" y="34" width="42" height="36" rx="0" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="345.0" y="52.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">0</text>
+<rect x="368" y="34" width="42" height="36" rx="0" stroke="#212529" fill="#fff4e6" stroke-width="1.5"/>
+<text x="389.0" y="52.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">↵</text>
+<path d="M62,76 L62,82 L100,82 L100,76" stroke="#1c7ed6" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="81.0" y="98" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">next()</text>
+<path d="M150,76 L150,82 L232,82 L232,76" stroke="#1c7ed6" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="191.0" y="98" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">next()</text>
+<path d="M62,116 L62,122 L276,122 L276,116" stroke="#2f9e44" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="169.0" y="138" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="normal">nextLine() → &quot;홍 길동&quot;</text>
+<path d="M282,76 L282,82 L364,82 L364,76" stroke="#f08c00" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="323.0" y="98" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#f08c00" font-weight="normal">nextInt()</text>
+<text x="440" y="52" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">next() : 공백 · 줄바꿈 전까지 한 단어</text>
+<text x="440" y="74" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="normal">nextLine() : 줄바꿈 전까지 한 줄 (↵ 는 버림)</text>
+<text x="440" y="96" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#f08c00" font-weight="normal">nextInt() : 숫자 하나 (뒤의 ↵ 는 남김)</text>
+</svg>

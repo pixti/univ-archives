@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8.0 28.0 708.4 154.8" width="708" height="155">
+<rect x="8.0" y="28.0" width="708.4" height="154.8" fill="white"/>
+<rect x="100" y="40" width="150" height="44" rx="4" stroke="#7048e8" fill="#f3f0ff" stroke-width="1.5"/>
+<line x1="140" y1="40" x2="140" y2="84" stroke="#7048e8" stroke-width="1.2"/>
+<line x1="210" y1="40" x2="210" y2="84" stroke="#7048e8" stroke-width="1.2"/>
+<text x="120" y="62" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">prev</text>
+<text x="175" y="62" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">aaa</text>
+<text x="230" y="62" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">next</text>
+<line x1="230" y1="54" x2="310" y2="54" stroke="#7048e8" stroke-width="1.4"/>
+<path d="M310,54 L302.9,57.8 L302.9,50.2 Z" stroke="#7048e8" stroke-width="1" fill="#7048e8" stroke-linejoin="round"/>
+<line x1="330" y1="72" x2="250" y2="72" stroke="#7048e8" stroke-width="1.4"/>
+<path d="M250,72 L257.1,68.2 L257.1,75.8 Z" stroke="#7048e8" stroke-width="1" fill="#7048e8" stroke-linejoin="round"/>
+<rect x="310" y="40" width="150" height="44" rx="4" stroke="#7048e8" fill="#f3f0ff" stroke-width="1.5"/>
+<line x1="350" y1="40" x2="350" y2="84" stroke="#7048e8" stroke-width="1.2"/>
+<line x1="420" y1="40" x2="420" y2="84" stroke="#7048e8" stroke-width="1.2"/>
+<text x="330" y="62" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">prev</text>
+<text x="385" y="62" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">bbb</text>
+<text x="440" y="62" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">next</text>
+<line x1="440" y1="54" x2="520" y2="54" stroke="#7048e8" stroke-width="1.4"/>
+<path d="M520,54 L512.9,57.8 L512.9,50.2 Z" stroke="#7048e8" stroke-width="1" fill="#7048e8" stroke-linejoin="round"/>
+<line x1="540" y1="72" x2="460" y2="72" stroke="#7048e8" stroke-width="1.4"/>
+<path d="M460,72 L467.1,68.2 L467.1,75.8 Z" stroke="#7048e8" stroke-width="1" fill="#7048e8" stroke-linejoin="round"/>
+<rect x="520" y="40" width="150" height="44" rx="4" stroke="#7048e8" fill="#f3f0ff" stroke-width="1.5"/>
+<line x1="560" y1="40" x2="560" y2="84" stroke="#7048e8" stroke-width="1.2"/>
+<line x1="630" y1="40" x2="630" y2="84" stroke="#7048e8" stroke-width="1.2"/>
+<text x="540" y="62" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">prev</text>
+<text x="595" y="62" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">ccc</text>
+<text x="650" y="62" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">next</text>
+<text x="60" y="66" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">null</text>
+<text x="690" y="66" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">null</text>
+<text x="175" y="104" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#7048e8" font-weight="normal">first (head)</text>
+<text x="595" y="104" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#7048e8" font-weight="normal">last (tail)</text>
+<text x="20" y="140" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="normal">중간에 추가 · 삭제 : 앞뒤 노드의 prev / next 만 바꾸면 된다 (원소를 옮기지 않음)</text>
+<text x="20" y="162" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="normal">get(i) : first 부터 i 번 따라가야 한다 (느림, O(n))</text>
+</svg>

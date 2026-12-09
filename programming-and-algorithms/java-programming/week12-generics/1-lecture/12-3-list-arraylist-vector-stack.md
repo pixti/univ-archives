@@ -76,6 +76,8 @@ al.remove(1);           // 인덱스 1 위치의 요소 삭제 → [8]
 
 > ⚠ **주의: `Integer` 리스트의 `remove()`** — `al.remove(1)`의 `1`은 `int`이므로 **인덱스 1**을 지운다. 값 1을 지우려면 `al.remove(Integer.valueOf(1))`처럼 객체로 넘긴다(과제 collections1 4-(c)).
 
+![ArrayList의 add · set · remove](images/arraylist-ops.svg)
+
 ---
 
 ## 3. [실습] ArrayList 주요 기능
@@ -229,7 +231,7 @@ public class VectorTest {
 | `E push(E element)` | 주어진 요소를 스택에 추가하고 그 요소를 반환한다. |
 | `int search(Object element)` | 주어진 요소를 스택에서 찾는다. 있을 경우 최상위 요소로부터의 offset 값(**1부터**)이 반환되며, 없을 경우는 −1을 반환한다. |
 
-(슬라이드는 반환형을 `Object`로 적었지만, 지네릭 `Stack<E>`에서는 `E`이다.)
+![스택(LIFO)과 큐(FIFO)](images/stack-vs-queue.svg)
 
 ### [실습] Stack 예
 

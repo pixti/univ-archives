@@ -39,6 +39,8 @@
 | `E next()` | 다음 요소를 반환한다. |
 | `void remove()` | 마지막으로 반환된 요소를 제거한다. |
 
+![Iterator의 커서](images/iterator-cursor.svg)
+
 ### [실습] 반복자를 이용한 데이터 순차적 접근
 
 ```java

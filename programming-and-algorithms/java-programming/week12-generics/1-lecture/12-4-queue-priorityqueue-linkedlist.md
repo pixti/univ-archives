@@ -316,10 +316,7 @@ TreeSet, TreeMap(12-5), `Collections.sort()`(실습 collections1 (g))도 생성�
 
 `LinkedList`는 **`List` 인터페이스와 `Queue` 인터페이스를 모두 구현**한 자료구조로, **연결 리스트** 형태로 자료를 저장한다. 각 요소(노드)가 앞뒤 요소의 위치(주소)를 기억해서 사슬처럼 연결되어 있다.
 
-```text
-null ← [aaa] ⇄ [bbb] ⇄ [ccc] → null
-        head          tail
-```
+![LinkedList의 노드 구조](images/linkedlist-nodes.svg)
 
 - 데이터가 많은 경우 **검색 시 처음 자료부터 순차적으로** 찾아가기 때문에 성능이 저하되는 단점이 있다. `get(i)`가 O(n)이다.
 - 반면 데이터의 **추가, 삭제는 위치 정보의 수정만으로** 가능하여 추가, 삭제의 처리가 빠르다는 장점이 있다. 특히 맨 앞, 맨 뒤의 추가·삭제는 O(1)이다.

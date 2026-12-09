@@ -17,7 +17,7 @@
 
 ## 📝 시험 대비
 
-- [시험 대비 정리](exam-review.md): 주차별 **실제 퀴즈**와 노트 연습문제를 모으고, 실행 결과 · 오류 찾기 · 빈칸 · 코드 작성 유형별로 정리했다. 시험 직전에 보는 **자주 틀리는 함정** 표가 있다.
+- [시험 대비 정리](exam-review.md): 주차별 **실제 퀴즈**와 노트 연습문제를 모으고, 실행 결과 · 오류 찾기 · 빈칸 · 코드 작성 유형별로 정리했다. 중간 · 기말 **모의고사**와 시험 직전에 보는 **자주 틀리는 함정** 표가 있다.
 
 ## 표시
 
@@ -30,22 +30,22 @@
 
 ## 주차별 정리
 
-| 주차 | 주제 | 내용 |
-|---|---|---|
-| 1 | [자바 소개 · 개발 환경](week01-introduction/README.md) | 자바의 역사와 특성, 객체지향 프로그래밍, JDK 설치, 이클립스 한글 깨짐 해결 |
-| 2 | [자바 기초](week02-basics/README.md) | 프로그램 구성, 콘솔 입출력, 변수와 자료형, 리터럴과 기호 상수, 형변환, 연산자 |
-| 3 | [조건문](week03-conditionals/README.md) | if, if-else, 중첩 if, switch |
-| 4 | [반복문](week04-iteration/README.md) | while, do-while, for, break · continue, 이중 for, foreach |
-| 5 | [배열](week05-arrays/README.md) | 배열 선언 · 생성, 정렬과 탐색(`Arrays.sort`, `binarySearch`), 배열 복사(`clone`), 다차원 · Jagged 배열 |
-| 6 | [문자열](week06-strings/README.md) | String 생성 · 비교 · 검색 · 조작, `split` · `format`, StringBuilder, 정규식과 Pattern / Matcher |
-| 7 | [클래스](week07-classes/README.md) | 클래스와 객체, `this`, 정적 필드 · 메소드, 접근자와 유효 범위, 오버로딩, 인수 전달, 내부 클래스, 패키지 |
-| 9 | [DateTime · 열거형 · 생성자](week09-constructors/README.md) | Instant · LocalDateTime · ZonedDateTime, enum, 생성자 오버로딩과 `this()`, final · static 필드 초기화, 소멸자 |
-| 10 | [상속](week10-inheritance/README.md) | 접근 제어, 메소드 재정의, 생성자 호출 순서, 추상 클래스, 인터페이스, 바인딩, 익명 클래스, 형변환, Wrapper |
-| 11 | [예외 처리](week11-exceptions/README.md) | try-catch-finally, 다중 catch, checked / unchecked, 사용자 정의 예외, throw · throws, 상속 추가 실습 |
-| 12 | [지네릭과 컬렉션](week12-generics/README.md) | 지네릭 클래스 · 메소드, 와일드카드(`?` · `? extends` · `? super`), Iterator, Set(HashSet · TreeSet), List(ArrayList · Vector · Stack), Queue(PriorityQueue · LinkedList), Map(HashMap · TreeMap · LinkedHashMap), `Comparable` · `Comparator` |
-| 13 | [파일 입출력](week13-file-io/README.md) | 스트림, 바이트 스트림(`FileInputStream` · `DataOutputStream`), 문자 스트림과 인코딩(`OutputStreamWriter` · `FileReader`), 버퍼 스트림, `Scanner` · `PrintWriter`, 토큰 분리(`split` · `useDelimiter`), 객체 직렬화, `File` 클래스 |
+| 주차 | 주제 | 내용 | 시험 범위 |
+|---|---|---|---|
+| 1 | [자바 소개 · 개발 환경](week01-introduction/README.md) | 자바의 역사와 특성, 객체지향 프로그래밍, JDK 설치, 이클립스 한글 깨짐 해결 | 중간 |
+| 2 | [자바 기초](week02-basics/README.md) | 프로그램 구성, 콘솔 입출력, 변수와 자료형, 리터럴과 기호 상수, 형변환, 연산자 | 중간 |
+| 3 | [조건문](week03-conditionals/README.md) | if, if-else, 중첩 if, switch | 중간 |
+| 4 | [반복문](week04-iteration/README.md) | while, do-while, for, break · continue, 이중 for, foreach | 중간 |
+| 5 | [배열](week05-arrays/README.md) | 배열 선언 · 생성, 정렬과 탐색(`Arrays.sort`, `binarySearch`), 배열 복사(`clone`), 다차원 · Jagged 배열 | 중간 |
+| 6 | [문자열](week06-strings/README.md) | String 생성 · 비교 · 검색 · 조작, `split` · `format`, StringBuilder, 정규식과 Pattern / Matcher | 중간 |
+| 7 | [클래스](week07-classes/README.md) | 클래스와 객체, `this`, 정적 필드 · 메소드, 접근자와 유효 범위, 오버로딩, 인수 전달, 내부 클래스, 패키지 | 기말 |
+| 9 | [DateTime · 열거형 · 생성자](week09-constructors/README.md) | Instant · LocalDateTime · ZonedDateTime, enum, 생성자 오버로딩과 `this()`, final · static 필드 초기화, 소멸자 | 기말 |
+| 10 | [상속](week10-inheritance/README.md) | 접근 제어, 메소드 재정의, 생성자 호출 순서, 추상 클래스, 인터페이스, 바인딩, 익명 클래스, 형변환, Wrapper | 기말 |
+| 11 | [예외 처리](week11-exceptions/README.md) | try-catch-finally, 다중 catch, checked / unchecked, 사용자 정의 예외, throw · throws, 상속 추가 실습 | 기말 |
+| 12 | [지네릭과 컬렉션](week12-generics/README.md) | 지네릭 클래스 · 메소드, 와일드카드(`?` · `? extends` · `? super`), Iterator, Set(HashSet · TreeSet), List(ArrayList · Vector · Stack), Queue(PriorityQueue · LinkedList), Map(HashMap · TreeMap · LinkedHashMap), `Comparable` · `Comparator` | 기말 |
+| 13 | [파일 입출력](week13-file-io/README.md) | 스트림, 바이트 스트림(`FileInputStream` · `DataOutputStream`), 문자 스트림과 인코딩(`OutputStreamWriter` · `FileReader`), 버퍼 스트림, `Scanner` · `PrintWriter`, 토큰 분리(`split` · `useDelimiter`), 객체 직렬화, `File` 클래스 | 기말 |
 
-8주차 정리는 따로 없다. 13주차는 13 · 14주차 수업의 파일 입출력(`파일1` \~ `파일7`)을 한 주차로 묶었다.
+- 중간고사 범위는 **1\~6주차**(자바 소개 \~ 문자열), 기말고사 범위는 **7\~13주차**(클래스 \~ 파일 입출력)이다.
 
 ## 코드 실행
 

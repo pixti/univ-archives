@@ -142,10 +142,7 @@ JDK ⊃ JRE ⊃ JVM
 
 ## 7. 자바 개발 과정 (명령 프롬프트)
 
-```
-HelloWorld.java  ──javac──▶  HelloWorld.class  ──java──▶  JVM 에서 실행
-  (소스코드)       컴파일        (바이트코드)       실행
-```
+![자바 프로그램의 컴파일과 실행](images/compile-run.svg)
 
 ```bash
 javac HelloWorld.java   # 컴파일 → 같은 폴더에 HelloWorld.class 생성
@@ -193,3 +190,56 @@ java HelloWorld         # 실행 (.java / .class 확장자를 붙이지 않는�
   ```
   -Dfile.encoding=UTF-8
   ```
+
+---
+
+## 연습문제
+
+**01.** JDK, JRE, JVM의 관계를 쓰고 각각의 역할을 설명하시오.
+
+<details><summary>풀이</summary>
+
+`JDK ⊃ JRE ⊃ JVM`
+
+- JVM: 바이트코드를 실행하는 가상 기계
+- JRE: JVM + 실행에 필요한 클래스 라이브러리 (실행 환경)
+- JDK: JRE + `javac` 같은 개발 도구 (개발 환경)
+
+</details>
+
+**02.** `HelloWorld.java`를 명령 프롬프트에서 컴파일하고 실행하는 명령을 쓰고, 컴파일하면 만들어지는 파일을 쓰시오.
+
+<details><summary>풀이</summary>
+
+```text
+javac HelloWorld.java
+java HelloWorld
+```
+
+컴파일하면 바이트코드 파일 `HelloWorld.class`가 만들어진다. 실행할 때는 `.class`를 붙이지 않는다.
+
+</details>
+
+**03.** 자바가 플랫폼 독립적인 이유를 쓰시오.
+
+<details><summary>풀이</summary>
+
+소스 코드를 특정 CPU의 기계어가 아니라 **바이트코드**로 컴파일하고, 각 운영체제에 맞는 **JVM**이 바이트코드를 실행하기 때문이다. JVM만 있으면 같은 `.class` 파일을 Windows, 리눅스, macOS에서 그대로 실행할 수 있다.
+
+</details>
+
+**04.** 자바가 인터프리트 방식의 느린 점을 보완하는 방법을 쓰시오.
+
+<details><summary>풀이</summary>
+
+**JIT(Just-In-Time) 컴파일** — 자주 실행되는 바이트코드를 실행 중에 기계어로 번역해 두고, 다음부터는 번역된 기계어를 바로 실행한다.
+
+</details>
+
+**05.** 객체지향 프로그래밍의 특징을 세 가지 쓰시오.
+
+<details><summary>풀이</summary>
+
+캡슐화(데이터와 메소드를 묶고 내부를 감춤), 상속(기존 클래스를 물려받아 확장), 다형성(같은 메시지에 객체마다 다르게 동작). 추상화도 함께 든다.
+
+</details>
