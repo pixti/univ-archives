@@ -1,6 +1,8 @@
 # 2주차 실습 · variables
 
-[🏠 2주차 학습 가이드](../../README.md)
+[🏠 2주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/2-1-program-structure-console-io-import.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · **[🧪 실습](../README.md)** · [📮 과제](../../4-assignment/README.md)
+
+[◀ 2주차 실습 · expressions](../expressions/README.md) · 다음: [2주차 과제 ▶](../../4-assignment/README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -154,4 +156,6 @@ System.out.printf("%s, %d, %.1f, %.2f\n", name, age, height, weight);
 
 ---
 
-[🏠 2주차 학습 가이드](../../README.md)
+[🏠 2주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/2-1-program-structure-console-io-import.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · **[🧪 실습](../README.md)** · [📮 과제](../../4-assignment/README.md)
+
+[◀ 2주차 실습 · expressions](../expressions/README.md) · 다음: [2주차 과제 ▶](../../4-assignment/README.md)

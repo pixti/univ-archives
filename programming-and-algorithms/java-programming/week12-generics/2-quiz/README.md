@@ -1,6 +1,8 @@
 # 12주차 퀴즈
 
-[🏠 12주차 학습 가이드](../README.md)
+[🏠 12주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/12-1-generic-classes-methods-wildcards.md) · [💻 예제 코드](../1-lecture/code/README.md) · **[📝 퀴즈](README.md)** · [🧪 실습](../3-practice/collections1/README.md) · [📮 과제](../4-assignment/collections1/README.md)
+
+[◀ 12주차 강의 예제 코드](../1-lecture/code/README.md) · 다음: [12주차 실습 · collections1 ▶](../3-practice/collections1/README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -582,4 +584,6 @@ public static void main(String[] args) {
 
 ---
 
-[🏠 12주차 학습 가이드](../README.md)
+[🏠 12주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/12-1-generic-classes-methods-wildcards.md) · [💻 예제 코드](../1-lecture/code/README.md) · **[📝 퀴즈](README.md)** · [🧪 실습](../3-practice/collections1/README.md) · [📮 과제](../4-assignment/collections1/README.md)
+
+[◀ 12주차 강의 예제 코드](../1-lecture/code/README.md) · 다음: [12주차 실습 · collections1 ▶](../3-practice/collections1/README.md)

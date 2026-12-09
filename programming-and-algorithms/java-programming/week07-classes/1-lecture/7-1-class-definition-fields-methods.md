@@ -1,6 +1,8 @@
 # 7-1. 클래스 1: 클래스 정의 · 필드 · 메소드
 
-[🏠 7주차 학습 가이드](../README.md) · 다음: [7-2. 클래스 2: this 키워드 · 정적 필드 · 정적 메소드 ▶](7-2-this-static-fields-static-methods.md)
+[🏠 7주차 학습 가이드](../README.md) · **[📖 강의 노트](7-1-class-definition-fields-methods.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 7주차 학습 가이드: 클래스](../README.md) · 다음: [7-2. 클래스 2: this 키워드 · 정적 필드 · 정적 메소드 ▶](7-2-this-static-fields-static-methods.md)
 
 > 관련 코드: [`code/FieldDeclaration.java`](code/FieldDeclaration.java), [`code/StudentScore.java`](code/StudentScore.java), [`2-quiz/ClassQuiz.java`](../2-quiz/ClassQuiz.java) (1, 4, 5번)
 
@@ -294,3 +296,9 @@ class Student {
 ```
 
 </details>
+
+---
+
+[🏠 7주차 학습 가이드](../README.md) · **[📖 강의 노트](7-1-class-definition-fields-methods.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 7주차 학습 가이드: 클래스](../README.md) · 다음: [7-2. 클래스 2: this 키워드 · 정적 필드 · 정적 메소드 ▶](7-2-this-static-fields-static-methods.md)

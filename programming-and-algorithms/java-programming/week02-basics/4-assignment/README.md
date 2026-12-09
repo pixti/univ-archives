@@ -1,6 +1,8 @@
 # 2주차 과제
 
-[🏠 2주차 학습 가이드](../README.md)
+[🏠 2주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/2-1-program-structure-console-io-import.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · **[📮 과제](README.md)**
+
+[◀ 2주차 실습 · variables](../3-practice/variables/README.md) · 다음: [2주차 과제 · expressions ▶](expressions/README.md)
 
 ## [expressions/](expressions/README.md) · 수식
 
@@ -19,3 +21,8 @@
 | [Test1.java](variables/README.md#1-오류-7개-찾아-고치기) | 1. 오류 7개 찾아 고치기 |
 | [StudentInfo.java](variables/README.md#2-학생-정보-입력-및-출력) | 2. 학생 정보 입력 및 출력 |
 
+---
+
+[🏠 2주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/2-1-program-structure-console-io-import.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · **[📮 과제](README.md)**
+
+[◀ 2주차 실습 · variables](../3-practice/variables/README.md) · 다음: [2주차 과제 · expressions ▶](expressions/README.md)

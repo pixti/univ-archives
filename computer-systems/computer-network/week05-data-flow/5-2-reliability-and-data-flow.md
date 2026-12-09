@@ -108,3 +108,7 @@ flowchart LR
 | **WAN 내부**: ISP 라우터 ↔ ISP 라우터 | 전용 회선, PPP, MPLS, Frame Relay 링크를 사용한다. MAC 대신 해당 기술의 주소 체계를 사용한다. 이더넷이나 Wi-Fi 링크를 쓰는 경우도 있다. | 기술에 따라 다르다(이더넷이면 필요). |
 | **WAN ↔ LAN**: 학교 라우터 ↔ ISP, 집 라우터(모뎀) ↔ ISP 라우터 | 대부분 이더넷이다. | 필요 |
 | **LAN 내부**: 장치들 사이 | 대부분 이더넷이나 Wi-Fi이다. | 필요 |
+
+---
+
+[🏠 5주차 학습 가이드](README.md) · [◀ 5-1. 상위 계층 식별 정보와 주소](5-1-layer-identifiers-and-addresses.md) · 다음 주차: [6\~7주차 전송 계층 (Chapter 3.1\~3.4) ▶](../week06-transport-layer/README.md)

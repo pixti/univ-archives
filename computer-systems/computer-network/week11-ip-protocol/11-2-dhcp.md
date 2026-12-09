@@ -146,3 +146,7 @@ flowchart LR
 |---|---|
 | **DHCP Relay Agent** | IP 주소 할당 절차에서만 중간에서 중계 기능을 한다. |
 | **DHCP Proxy Agent** | IP 주소 할당, IP 주소 임대 기간 연장, IP 주소 반납 절차에서 DHCP 서버와 DHCP 클라이언트 기능을 대신 수행한다. |
+
+---
+
+[🏠 11주차 학습 가이드](README.md) · [◀ 11-1. NAT](11-1-nat.md) · 다음: [11-3. IP 데이터그램과 IPv6 ▶](11-3-ip-datagram-and-ipv6.md)

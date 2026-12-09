@@ -356,3 +356,7 @@ $ export EXINIT
 ```
 
 </details>
+
+---
+
+[🏠 8주차 학습 가이드](README.md) · [◀ 8-2. Shell 환경](8-2-shell-environment.md) · 다음 주차: [10주차 LINUX 개발 환경 (2) — Shell 프로그래밍 ▶](../week10-shell-scripting/README.md)

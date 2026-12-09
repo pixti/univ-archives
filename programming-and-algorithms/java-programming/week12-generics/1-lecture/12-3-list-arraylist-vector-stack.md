@@ -1,6 +1,8 @@
 # 12-3. 지네릭과 컬렉션 3: List 인터페이스와 관련 클래스 (ArrayList · Vector · Stack)
 
-[🏠 12주차 학습 가이드](../README.md) · [◀ 12-2. 지네릭과 컬렉션 2: 컬렉션 · Iterator · Set 인터페이스와 관련 클래스](12-2-collections-iterator-set.md) · 다음: [12-4. 지네릭과 컬렉션 4: Queue 관련 클래스 (PriorityQueue · LinkedList) ▶](12-4-queue-priorityqueue-linkedlist.md)
+[🏠 12주차 학습 가이드](../README.md) · **[📖 강의 노트](12-1-generic-classes-methods-wildcards.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/collections1/README.md) · [📮 과제](../4-assignment/collections1/README.md)
+
+[◀ 12-2. 지네릭과 컬렉션 2: 컬렉션 · Iterator · Set 인터페이스와 관련 클래스](12-2-collections-iterator-set.md) · 다음: [12-4. 지네릭과 컬렉션 4: Queue 관련 클래스 (PriorityQueue · LinkedList) ▶](12-4-queue-priorityqueue-linkedlist.md)
 
 > 관련 코드: [`code/ArrayListTest.java`](code/ArrayListTest.java), [`code/VectorTest.java`](code/VectorTest.java), [`code/StackTest.java`](code/StackTest.java), [`2-quiz/GenericCollectionQuiz.java`](../2-quiz/GenericCollectionQuiz.java)
 
@@ -421,3 +423,9 @@ for (String s : names) if (s.equals("kim")) c2++;
 ```
 
 </details>
+
+---
+
+[🏠 12주차 학습 가이드](../README.md) · **[📖 강의 노트](12-1-generic-classes-methods-wildcards.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/collections1/README.md) · [📮 과제](../4-assignment/collections1/README.md)
+
+[◀ 12-2. 지네릭과 컬렉션 2: 컬렉션 · Iterator · Set 인터페이스와 관련 클래스](12-2-collections-iterator-set.md) · 다음: [12-4. 지네릭과 컬렉션 4: Queue 관련 클래스 (PriorityQueue · LinkedList) ▶](12-4-queue-priorityqueue-linkedlist.md)

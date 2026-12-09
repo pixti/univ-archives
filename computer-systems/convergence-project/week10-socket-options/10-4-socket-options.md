@@ -397,3 +397,7 @@ commSocket.setSoTimeout(5000);
 | OOBINLINE | 1바이트 긴급 데이터 | (드묾) |
 | SO_REUSEADDR | TIME_WAIT 중인 포트도 다시 bind 허용 | **서버 재시작** |
 | 설정 시점 | 클라이언트 `connect()` 전, 서버 `bind()` 전, 통신용 소켓 `accept()` 직후 | ★ |
+
+---
+
+[🏠 10주차 학습 가이드](README.md) · [◀ 10-3. 데이터 직렬화](10-3-serialization-and-packet.md) · 다음 주차: [12주차 멀티쓰레드 ▶](../week12-multithreading/README.md)

@@ -85,3 +85,7 @@ java EchoClientHalfClose_TCP.java     (터미널 2)
 - `TCPOption*`을 뺀 예제는 모두 5000번 포트를 쓰므로 서버는 한 번에 하나만 띄운다.
 
 → 컴퓨터네트워크 과목의 관련 노트: [9-1 바이트 스트림과 메시지 경계](../../computer-network/week09-tcp-control/9-1-tcp-overview-and-segment.md#바이트-스트림과-메시지-경계) · [9-2 지연 ACK](../../computer-network/week09-tcp-control/9-2-tcp-reliable-transfer.md#지연-ack-delayed-ack) · [9-3 흐름 제어와 연결 관리](../../computer-network/week09-tcp-control/9-3-tcp-flow-control-and-connection.md) (버퍼, 타이머, 연결 종료, TIME_WAIT, RST) · [9-4 혼잡 제어](../../computer-network/week09-tcp-control/9-4-congestion-control.md)
+
+---
+
+[🏠 융합프로젝트](../README.md)

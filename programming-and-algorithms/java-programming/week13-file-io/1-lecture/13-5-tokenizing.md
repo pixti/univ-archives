@@ -1,6 +1,8 @@
 # 13-5. 파일 5: 토큰 분리하기
 
-[🏠 13주차 학습 가이드](../README.md) · [◀ 13-4. 파일 4: PrintWriter 클래스](13-4-printwriter.md) · 다음: [13-6. 파일 6: 객체 직렬화 ▶](13-6-serialization.md)
+[🏠 13주차 학습 가이드](../README.md) · **[📖 강의 노트](13-1-stream-byte-stream.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/files1/README.md) · [📮 과제](../4-assignment/files1/README.md)
+
+[◀ 13-4. 파일 4: PrintWriter 클래스](13-4-printwriter.md) · 다음: [13-6. 파일 6: 객체 직렬화 ▶](13-6-serialization.md)
 
 > 관련 코드: [`code/SplitTokenTest.java`](code/SplitTokenTest.java), [`code/ScoreAverageTest.java`](code/ScoreAverageTest.java), [`code/DelimiterTest.java`](code/DelimiterTest.java), [`2-quiz/FileQuiz.java`](../2-quiz/FileQuiz.java)
 
@@ -310,3 +312,9 @@ try (BufferedReader br = new BufferedReader(new FileReader("scores.txt"))) {
 ```
 
 </details>
+
+---
+
+[🏠 13주차 학습 가이드](../README.md) · **[📖 강의 노트](13-1-stream-byte-stream.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/files1/README.md) · [📮 과제](../4-assignment/files1/README.md)
+
+[◀ 13-4. 파일 4: PrintWriter 클래스](13-4-printwriter.md) · 다음: [13-6. 파일 6: 객체 직렬화 ▶](13-6-serialization.md)

@@ -1,6 +1,8 @@
 # 2-7. 수식 3: 논리 연산자 · 축약 대입 연산자 · 조건 연산자
 
-[🏠 2주차 학습 가이드](../README.md) · [◀ 2-6. 수식 2: 비트 연산자 · 관계 연산자](2-6-bitwise-relational-operators.md) · 다음 주차: [3주차 조건문 (if · switch) ▶](../../week03-conditionals/README.md)
+[🏠 2주차 학습 가이드](../README.md) · **[📖 강의 노트](2-1-program-structure-console-io-import.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 2-6. 수식 2: 비트 연산자 · 관계 연산자](2-6-bitwise-relational-operators.md) · 다음: [2주차 강의 예제 코드 ▶](code/README.md)
 
 > 관련 코드: [`code/LogicOperation.java`](code/LogicOperation.java), [`code/IncDecOperation.java`](code/IncDecOperation.java), [`code/ConditionOperation.java`](code/ConditionOperation.java), [`4-assignment/expressions/Quadrant.java`](../4-assignment/expressions/Quadrant.java)
 
@@ -313,3 +315,9 @@ if (x != 0 & 10 / x > 1) System.out.println("B");
 `String s = (n % 2 == 0) ? "짝수" : "홀수";`
 
 </details>
+
+---
+
+[🏠 2주차 학습 가이드](../README.md) · **[📖 강의 노트](2-1-program-structure-console-io-import.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 2-6. 수식 2: 비트 연산자 · 관계 연산자](2-6-bitwise-relational-operators.md) · 다음: [2주차 강의 예제 코드 ▶](code/README.md)

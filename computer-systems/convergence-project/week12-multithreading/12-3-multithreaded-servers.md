@@ -326,3 +326,7 @@ for (ClientInfo aClient : cliList) {
 ```
 
 💡 **참고:** `sendDataToAllClients()`는 lock을 쥔 채로 모든 클라이언트에게 네트워크 쓰기를 한다. 받는 쪽이 느려 송신 버퍼가 꽉 차면 `write()`가 블로킹되고([12-1 1절](12-1-thread-basics.md#1-동시성-기술)), 그동안 다른 쓰레드는 입장 · 퇴장 · 전송을 모두 기다린다. 12-2에서 본 "synchronized를 최소화하라"는 말이 이런 경우이다. 클라이언트 수가 적은 수업 · 프로젝트 규모에서는 문제가 되지 않는다.
+
+---
+
+[🏠 12주차 학습 가이드](README.md) · [◀ 12-2. 쓰레드 동기화](12-2-thread-synchronization.md)

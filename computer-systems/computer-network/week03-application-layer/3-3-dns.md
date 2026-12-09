@@ -314,3 +314,7 @@ flowchart TB
 
 - kit.com을 kita.com으로 잘못 입력하면 DNS는 입력한 그대로 찾는다. 따라서 찾지 못한다.
 - www.naver.com 대신 naver.com으로 입력해도 접속된다. DNS는 어떤 서비스를 원하는지 모르는 상태이지만, 일반적으로 도메인 자체(naver.com)의 A 레코드에 **웹 서버의 IP**를 등록해 두기 때문이다(위 표의 `A kit.com 192.0.2.2`).
+
+---
+
+[🏠 3\~4주차 학습 가이드](README.md) · [◀ 3-2. 전자 메일](3-2-electronic-mail.md) · 다음 주차: [5주차 데이터 흐름 ▶](../week05-data-flow/README.md)

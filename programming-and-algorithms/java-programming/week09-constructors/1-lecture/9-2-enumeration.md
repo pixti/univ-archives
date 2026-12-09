@@ -1,6 +1,8 @@
 # 9-2. 열거형 (Enumerations)
 
-[🏠 9주차 학습 가이드](../README.md) · [◀ 9-1. 날짜와 시간 다루기 (DateTime)](9-1-date-and-time.md) · 다음: [9-3. 생성자와 소멸자 ▶](9-3-constructors-and-destructors.md)
+[🏠 9주차 학습 가이드](../README.md) · **[📖 강의 노트](9-1-date-and-time.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 9-1. 날짜와 시간 다루기 (DateTime)](9-1-date-and-time.md) · 다음: [9-3. 생성자와 소멸자 ▶](9-3-constructors-and-destructors.md)
 
 > 관련 코드: [`code/SuitEnumTest.java`](code/SuitEnumTest.java), [`3-practice/datetime-enum/`](../3-practice/datetime-enum/) (1\~3번)
 
@@ -351,3 +353,9 @@ enum Calc {
 `int` 상수를 쓰면 `setColor(7)`처럼 정해지지 않은 값이나 다른 종류의 상수를 넣어도 컴파일된다. 열거형 `Color`를 매개변수로 받으면 `Color`의 상수만 넣을 수 있어 잘못된 값은 컴파일 오류가 된다.
 
 </details>
+
+---
+
+[🏠 9주차 학습 가이드](../README.md) · **[📖 강의 노트](9-1-date-and-time.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 9-1. 날짜와 시간 다루기 (DateTime)](9-1-date-and-time.md) · 다음: [9-3. 생성자와 소멸자 ▶](9-3-constructors-and-destructors.md)

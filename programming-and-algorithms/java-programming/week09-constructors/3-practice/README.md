@@ -1,6 +1,8 @@
 # 9주차 실습
 
-[🏠 9주차 학습 가이드](../README.md)
+[🏠 9주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/9-1-date-and-time.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · **[🧪 실습](README.md)** · [📮 과제](../4-assignment/README.md)
+
+[◀ 9주차 퀴즈](../2-quiz/README.md) · 다음: [9주차 실습 · constructors ▶](constructors/README.md)
 
 ## [constructors/](constructors/README.md) · 생성자
 
@@ -24,3 +26,8 @@
 | [LastDayOfMonth.java](datetime-enum/README.md#6-이번-달의-마지막-날) | 6. 이번 달의 마지막 날 ("2026년 November 30"으로 문제 변경. ⚠ `getDisplayName`) |
 | [HundredDaysLater.java](datetime-enum/README.md#7-추가-문제-100일-뒤의-날짜-plusdays) | 7. 추가 문제: 100일 뒤의 날짜 (`plusDays`) |
 
+---
+
+[🏠 9주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/9-1-date-and-time.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · **[🧪 실습](README.md)** · [📮 과제](../4-assignment/README.md)
+
+[◀ 9주차 퀴즈](../2-quiz/README.md) · 다음: [9주차 실습 · constructors ▶](constructors/README.md)

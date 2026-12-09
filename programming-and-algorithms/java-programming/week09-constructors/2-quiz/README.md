@@ -1,6 +1,8 @@
 # 9주차 퀴즈
 
-[🏠 9주차 학습 가이드](../README.md)
+[🏠 9주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/9-1-date-and-time.md) · [💻 예제 코드](../1-lecture/code/README.md) · **[📝 퀴즈](README.md)** · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 9주차 강의 예제 코드](../1-lecture/code/README.md) · 다음: [9주차 실습 ▶](../3-practice/README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -674,4 +676,6 @@ class Cube {
 
 ---
 
-[🏠 9주차 학습 가이드](../README.md)
+[🏠 9주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/9-1-date-and-time.md) · [💻 예제 코드](../1-lecture/code/README.md) · **[📝 퀴즈](README.md)** · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 9주차 강의 예제 코드](../1-lecture/code/README.md) · 다음: [9주차 실습 ▶](../3-practice/README.md)

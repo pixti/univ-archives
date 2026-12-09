@@ -121,3 +121,7 @@ IEEE 802 표준 중 자주 쓰는 것은 다음과 같다.
 | IEEE 802.3 | 유선 LAN(이더넷) |
 | IEEE 802.11 | 무선 LAN(Wi-Fi) |
 | IEEE 802.15 | 무선 개인 영역 네트워크(WPAN). 블루투스(802.15.1)가 여기에 속한다. |
+
+---
+
+[🏠 2주차 학습 가이드](README.md) · [◀ 2-3. TCP/IP 모델과 계층별 장치](2-3-tcp-ip-model-and-devices.md) · 다음 주차: [3\~4주차 응용 계층 (Chapter 2) ▶](../week03-application-layer/README.md)

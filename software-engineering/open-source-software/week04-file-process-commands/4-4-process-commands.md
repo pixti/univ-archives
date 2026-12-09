@@ -432,3 +432,7 @@ $ nohup find / -name passwd > pw.dat 2>&1 &
 - **백그라운드 작업**: 명령 뒤에 `&`를 붙여 실행하며, 끝나기를 기다리지 않고 바로 다른 명령을 입력할 수 있다.
 
 </details>
+
+---
+
+[🏠 4주차 학습 가이드](README.md) · [◀ 4-3. 파일 속성 명령](4-3-file-attribute-commands.md) · 다음 주차: [6주차 LINUX 명령 (2) — 사용자 · 파일 시스템 · 부팅 ▶](../week06-user-filesystem-commands/README.md)

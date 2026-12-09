@@ -1,6 +1,8 @@
 # 7-4. 클래스 4: 메소드 인수 전달 · 배열 인수 · 명령행 인수
 
-[🏠 7주차 학습 가이드](../README.md) · [◀ 7-3. 클래스 3: 필드 접근자 · 변수의 유효 범위 · 메소드 중복정의](7-3-access-modifiers-scope-overloading.md) · 다음: [7-5. 클래스 5: 내부 클래스 ▶](7-5-inner-classes.md)
+[🏠 7주차 학습 가이드](../README.md) · **[📖 강의 노트](7-1-class-definition-fields-methods.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 7-3. 클래스 3: 필드 접근자 · 변수의 유효 범위 · 메소드 중복정의](7-3-access-modifiers-scope-overloading.md) · 다음: [7-5. 클래스 5: 내부 클래스 ▶](7-5-inner-classes.md)
 
 > 관련 코드: [`code/SwapTest.java`](code/SwapTest.java), [`code/ModifyArrayTest.java`](code/ModifyArrayTest.java), [`code/ArrayArgument.java`](code/ArrayArgument.java), [`code/CommandLineTest.java`](code/CommandLineTest.java)
 
@@ -367,3 +369,9 @@ public static void main(String[] args) {
 ```
 
 </details>
+
+---
+
+[🏠 7주차 학습 가이드](../README.md) · **[📖 강의 노트](7-1-class-definition-fields-methods.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 7-3. 클래스 3: 필드 접근자 · 변수의 유효 범위 · 메소드 중복정의](7-3-access-modifiers-scope-overloading.md) · 다음: [7-5. 클래스 5: 내부 클래스 ▶](7-5-inner-classes.md)

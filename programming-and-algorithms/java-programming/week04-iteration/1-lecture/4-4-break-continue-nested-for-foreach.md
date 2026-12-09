@@ -1,6 +1,8 @@
 # 4-4. 반복문 4: break · continue · 이중 for · foreach
 
-[🏠 4주차 학습 가이드](../README.md) · [◀ 4-3. 반복문 3: for 문](4-3-for-loop.md) · 다음 주차: [5주차 배열 ▶](../../week05-arrays/README.md)
+[🏠 4주차 학습 가이드](../README.md) · **[📖 강의 노트](4-1-while-loop.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 4-3. 반복문 3: for 문](4-3-for-loop.md) · 다음: [4주차 강의 예제 코드 ▶](code/README.md)
 
 > 관련 코드: [`code/BreakExample.java`](code/BreakExample.java), [`code/PrimeCheck.java`](code/PrimeCheck.java), [`code/ContinueOddSum.java`](code/ContinueOddSum.java), [`code/StarPattern.java`](code/StarPattern.java), [`code/MultiplicationTableAll.java`](code/MultiplicationTableAll.java), [`code/PrimesBelowN.java`](code/PrimesBelowN.java), [`code/ForEach.java`](code/ForEach.java), [`2-quiz/IterationQuiz.java`](../2-quiz/IterationQuiz.java)
 
@@ -511,3 +513,9 @@ for (int v : arr) if (v > max) max = v;    // 9
 for-each에는 첨자가 없어 몇 번째 원소인지 알 수 없다. 위치가 필요하면 일반 for 문(`for (int i = 0; i < arr.length; i++)`)을 쓴다.
 
 </details>
+
+---
+
+[🏠 4주차 학습 가이드](../README.md) · **[📖 강의 노트](4-1-while-loop.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 4-3. 반복문 3: for 문](4-3-for-loop.md) · 다음: [4주차 강의 예제 코드 ▶](code/README.md)

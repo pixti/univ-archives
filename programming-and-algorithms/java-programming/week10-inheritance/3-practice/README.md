@@ -1,6 +1,8 @@
 # 10주차 실습
 
-[🏠 10주차 학습 가이드](../README.md)
+[🏠 10주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/10-1-inheritance-access-control-overriding.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · **[🧪 실습](README.md)** · [📮 과제](../4-assignment/README.md)
+
+[◀ 10주차 퀴즈](../2-quiz/README.md) · 다음: [10주차 실습 · inheritance1 ▶](inheritance1/README.md)
 
 ## [inheritance1/](inheritance1/README.md) · 상속
 
@@ -21,3 +23,8 @@
 | [VehicleEngineTest.java](inheritance2/README.md#3-추상-vehicle--car--motorcycle-추상-메소드-2개) | 3. 추상 Vehicle / Car / Motorcycle: 추상 메소드 2개 (추상 메소드에 `private`를 못 쓰는 이유) |
 | [BirdTest.java](inheritance2/README.md#4-추상-bird--eagle--hawk) | 4. 추상 Bird / Eagle / Hawk (접근 제어자 정리) |
 
+---
+
+[🏠 10주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/10-1-inheritance-access-control-overriding.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · **[🧪 실습](README.md)** · [📮 과제](../4-assignment/README.md)
+
+[◀ 10주차 퀴즈](../2-quiz/README.md) · 다음: [10주차 실습 · inheritance1 ▶](inheritance1/README.md)

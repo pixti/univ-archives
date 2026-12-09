@@ -444,3 +444,7 @@ JDBMProgramming
 | 예 | `BoardDTO` | `new Money(1000, "KRW")` |
 
 💡 자바 16 이상의 `record`는 VO를 만들기 좋다(`record Money(long amount, String currency) {}` → 불변, `equals` · `hashCode` · `toString` 자동). 일부 책과 회사에서는 DTO를 VO라고 부르기도 해서 용어가 섞여 쓰인다.
+
+---
+
+[🏠 3주차 학습 가이드](README.md) · 다음: [3-2. 트랜잭션과 SQL 예외 처리 ▶](3-2-transaction-and-sql-exception.md)

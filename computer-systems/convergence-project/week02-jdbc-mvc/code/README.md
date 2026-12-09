@@ -410,3 +410,7 @@ Caused by: java.sql.SQLException: Access denied for user 'root'@'localhost' (usi
 > 💡 **확인 방법과 JDK 버전**
 > - 이 정리에서는 Gradle 대신 `javac`로 컴파일을 확인하였다(Gradle 캐시의 lombok 1.18.48, commons-dbcp2 2.14.0, commons-pool2 2.13.0을 클래스패스에 넣음). 6개 파일 모두 오류 없이 컴파일된다. `build.gradle`의 버전(lombok 1.18.36, dbcp2 2.13.0)과 조금 다르지만 쓰는 API는 같다.
 > - **Lombok 1.18.36은 JDK 25에서 어노테이션 처리 중 `ExceptionInInitializerError`로 실패**하는 것을 확인했다. 또 Gradle 공식 호환 표 기준으로 JDK 25 위에서 Gradle을 실행하려면 9.1 이상이 필요해서, Wrapper의 Gradle 8.10은 JDK 25로 실행할 수 없다. 수업 기준인 **JDK 17**(또는 21)을 IntelliJ의 Gradle JVM으로 지정해서 빌드한다. JDK 25로 빌드하려면 Lombok과 Gradle(Wrapper)의 버전을 함께 올려야 한다.
+
+---
+
+[🏠 2주차 학습 가이드](../README.md)

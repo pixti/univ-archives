@@ -1,6 +1,8 @@
 # 13-3. 파일 3: Scanner 클래스
 
-[🏠 13주차 학습 가이드](../README.md) · [◀ 13-2. 파일 2: 문자 스트림과 버퍼 스트림](13-2-char-stream-buffer-stream.md) · 다음: [13-4. 파일 4: PrintWriter 클래스 ▶](13-4-printwriter.md)
+[🏠 13주차 학습 가이드](../README.md) · **[📖 강의 노트](13-1-stream-byte-stream.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/files1/README.md) · [📮 과제](../4-assignment/files1/README.md)
+
+[◀ 13-2. 파일 2: 문자 스트림과 버퍼 스트림](13-2-char-stream-buffer-stream.md) · 다음: [13-4. 파일 4: PrintWriter 클래스 ▶](13-4-printwriter.md)
 
 > 관련 코드: [`code/ScannerConsoleTest.java`](code/ScannerConsoleTest.java), [`code/ScannerPitfallTest.java`](code/ScannerPitfallTest.java)
 
@@ -334,3 +336,9 @@ try (BufferedReader br = new BufferedReader(new FileReader("nums.txt"))) {
 ```
 
 </details>
+
+---
+
+[🏠 13주차 학습 가이드](../README.md) · **[📖 강의 노트](13-1-stream-byte-stream.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/files1/README.md) · [📮 과제](../4-assignment/files1/README.md)
+
+[◀ 13-2. 파일 2: 문자 스트림과 버퍼 스트림](13-2-char-stream-buffer-stream.md) · 다음: [13-4. 파일 4: PrintWriter 클래스 ▶](13-4-printwriter.md)

@@ -213,3 +213,7 @@ flowchart LR
 3. `chsh`
 
 </details>
+
+---
+
+[🏠 3주차 학습 가이드](README.md) · 다음: [3-2. Ubuntu LINUX와 명령 사용 ▶](3-2-ubuntu-and-commands.md)

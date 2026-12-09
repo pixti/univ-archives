@@ -185,3 +185,7 @@ cliSocket.connect(sAddr);
 | [SocketMethods_Example](code/README.md#소켓의-주소-정보-확인-socketmethods_example) | `getInetAddress()`, `getPort()`, `getLocalAddress()`, `getLocalPort()` | `Server: www.naver.com/23.207.176.194, 80` / `Client: /192.168.0.10, 59561` (실행할 때마다 다름) |
 
 - 세 예제 모두 `catch`를 `UnknownHostException` → `SocketException` → `IOException` 순서로 쓴다. 하위 클래스를 먼저 잡아야 한다(`IOException`을 먼저 쓰면 아래 `catch`가 도달할 수 없어 컴파일 오류).
+
+---
+
+[🏠 7주차 학습 가이드](README.md) · [◀ 7-1. 자바 네트워크 패키지와 소켓 프로그래밍 절차](7-1-java-net-and-socket-procedure.md) · 다음: [7-3. 스트림 입출력과 에코 클라이언트 ▶](7-3-stream-io-and-echo-client.md)

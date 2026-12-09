@@ -316,3 +316,7 @@ Both threads have finished execution.
 ```
 
 - 프로세스의 `wait()`처럼, 스레드를 만든 쪽은 `join()`으로 스레드가 끝날 때까지 기다린다.
+
+---
+
+[🏠 4주차 학습 가이드](README.md) · [◀ 4-2. 상태 전이도와 문맥 교환](4-2-state-transition-context-switch.md) · 다음 주차: [5주차 프로세스 스케줄링 ▶](../week05-process-scheduling/README.md)

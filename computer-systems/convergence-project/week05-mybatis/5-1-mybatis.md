@@ -679,3 +679,7 @@ WHERE (title LIKE CONCAT('%', #{title}, '%') AND writer = #{writer})
 - ⚠ **주의:** 슬라이드 28은 `WHERE BOARD_ID = #{id}`, 슬라이드 29는 `WHERE id = #{id}`로 같은 테이블의 PK 컬럼 이름이 다르다. 자기 테이블의 실제 컬럼 이름에 맞춰 쓴다.
 - ★ 팀 프로젝트에서는 **프로젝트 검색(카테고리 · 진행/마감 필터 + 정렬)의 동적 쿼리를 반드시 MyBatis로** 작성해야 한다(XML 기반 / 자바 API 기반은 팀이 결정).
 - 💡 **참고:** XML 매퍼에서는 `<where>`, `<if test="title != null">`, `<choose>`, `<foreach>` 태그로 같은 일을 한다.
+
+---
+
+[🏠 5주차 학습 가이드](README.md) · 다음 주차: [6주차 네트워크 프로그래밍 개요와 소켓 기초 ▶](../week06-socket-overview/README.md)

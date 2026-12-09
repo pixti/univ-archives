@@ -1,6 +1,8 @@
 # 6-4. 문자열 4: 정규식 관련 클래스 (String.matches · Pattern · Matcher)
 
-[🏠 6주차 학습 가이드](../README.md) · [◀ 6-3. 문자열 3: StringBuilder 클래스](6-3-stringbuilder.md) · 다음 주차: [7주차 클래스 ▶](../../week07-classes/README.md)
+[🏠 6주차 학습 가이드](../README.md) · **[📖 강의 노트](6-1-string-creation-comparison-search-manipulation.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 6-3. 문자열 3: StringBuilder 클래스](6-3-stringbuilder.md) · 다음: [6주차 강의 예제 코드 ▶](code/README.md)
 
 > 관련 코드: [`code/RegexMatches.java`](code/RegexMatches.java), [`code/PatternMatcherFind.java`](code/PatternMatcherFind.java), [`code/RegularExpression.java`](code/RegularExpression.java), [`3-practice/strings1/RegexCatDog.java`](../3-practice/strings1/RegexCatDog.java), [`2-quiz/StringQuiz.java`](../2-quiz/StringQuiz.java) (5, 7, 10번)
 
@@ -397,3 +399,9 @@ if (m2.find()) System.out.println(m2.group() + " " + m2.group(1) + " " + m2.star
 `matches`는 문자열 **전체**가 정규식과 맞을 때만 `true`이고, `Matcher.find()`는 문자열 안에서 정규식과 맞는 **부분**을 찾아 차례로 이동한다. 여러 개를 찾을 때는 `while (m.find())`로 반복한다.
 
 </details>
+
+---
+
+[🏠 6주차 학습 가이드](../README.md) · **[📖 강의 노트](6-1-string-creation-comparison-search-manipulation.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 6-3. 문자열 3: StringBuilder 클래스](6-3-stringbuilder.md) · 다음: [6주차 강의 예제 코드 ▶](code/README.md)

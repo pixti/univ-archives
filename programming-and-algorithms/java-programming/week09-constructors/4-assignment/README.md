@@ -1,6 +1,8 @@
 # 9주차 과제
 
-[🏠 9주차 학습 가이드](../README.md)
+[🏠 9주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/9-1-date-and-time.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · **[📮 과제](README.md)**
+
+[◀ 9주차 실습 · datetime-enum](../3-practice/datetime-enum/README.md) · 다음: [10주차 학습 가이드: 상속 ▶](../../week10-inheritance/README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -521,4 +523,6 @@ Song의 친구를 입력하세요 : Lee
 
 ---
 
-[🏠 9주차 학습 가이드](../README.md)
+[🏠 9주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/9-1-date-and-time.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · **[📮 과제](README.md)**
+
+[◀ 9주차 실습 · datetime-enum](../3-practice/datetime-enum/README.md) · 다음: [10주차 학습 가이드: 상속 ▶](../../week10-inheritance/README.md)

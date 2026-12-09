@@ -1,6 +1,8 @@
 # Week 02: 자바 기초 (변수와 자료형 · 수식)
 
-[🏠 자바프로그래밍](../README.md)
+[🏠 자바프로그래밍](../README.md) · **2주차 학습 가이드** · [📖 강의 노트](1-lecture/2-1-program-structure-console-io-import.md) · [💻 예제 코드](1-lecture/code/README.md) · [📝 퀴즈](2-quiz/README.md) · [🧪 실습](3-practice/README.md) · [📮 과제](4-assignment/README.md)
+
+[◀ 1주차 학습 가이드: 자바 소개 · 개발 환경](../week01-introduction/README.md) · 다음: [2-1. 변수와 자료형 1: 프로그램 구성 · 콘솔 입출력 · import ▶](1-lecture/2-1-program-structure-console-io-import.md)
 
 자바프로그래밍(GA1001) 2주차 정리이다.
 
@@ -110,3 +112,9 @@ java 3-practice/expressions/QuadraticEquation.java
 ```
 
 이클립스에서는 `src`의 default package에 파일을 넣고 실행하면 된다.
+
+---
+
+[🏠 자바프로그래밍](../README.md) · **2주차 학습 가이드** · [📖 강의 노트](1-lecture/2-1-program-structure-console-io-import.md) · [💻 예제 코드](1-lecture/code/README.md) · [📝 퀴즈](2-quiz/README.md) · [🧪 실습](3-practice/README.md) · [📮 과제](4-assignment/README.md)
+
+[◀ 1주차 학습 가이드: 자바 소개 · 개발 환경](../week01-introduction/README.md) · 다음: [2-1. 변수와 자료형 1: 프로그램 구성 · 콘솔 입출력 · import ▶](1-lecture/2-1-program-structure-console-io-import.md)

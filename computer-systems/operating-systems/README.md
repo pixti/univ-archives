@@ -70,3 +70,7 @@ operating-systems/
 ```
 
 - 그림은 Mermaid 다이어그램과 텍스트 도식으로 그렸다. Mermaid는 GitHub에서 바로 렌더링된다.
+
+---
+
+[🏠 컴퓨터 시스템](../README.md)

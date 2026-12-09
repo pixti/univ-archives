@@ -1,6 +1,8 @@
 # 13주차 퀴즈
 
-[🏠 13주차 학습 가이드](../README.md)
+[🏠 13주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/13-1-stream-byte-stream.md) · [💻 예제 코드](../1-lecture/code/README.md) · **[📝 퀴즈](README.md)** · [🧪 실습](../3-practice/files1/README.md) · [📮 과제](../4-assignment/files1/README.md)
+
+[◀ 13주차 강의 예제 코드](../1-lecture/code/README.md) · 다음: [13주차 실습 · files1 ▶](../3-practice/files1/README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -201,3 +203,9 @@ public class FileQuiz {
 red
 blue
 ```
+
+---
+
+[🏠 13주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/13-1-stream-byte-stream.md) · [💻 예제 코드](../1-lecture/code/README.md) · **[📝 퀴즈](README.md)** · [🧪 실습](../3-practice/files1/README.md) · [📮 과제](../4-assignment/files1/README.md)
+
+[◀ 13주차 강의 예제 코드](../1-lecture/code/README.md) · 다음: [13주차 실습 · files1 ▶](../3-practice/files1/README.md)

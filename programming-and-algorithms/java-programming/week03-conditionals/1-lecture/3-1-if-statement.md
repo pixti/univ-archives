@@ -1,6 +1,8 @@
 # 3-1. 조건문 1: if 문
 
-[🏠 3주차 학습 가이드](../README.md) · 다음: [3-2. 조건문 2: if 문 실습 ▶](3-2-if-statement-practice.md)
+[🏠 3주차 학습 가이드](../README.md) · **[📖 강의 노트](3-1-if-statement.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 3주차 학습 가이드: 조건문](../README.md) · 다음: [3-2. 조건문 2: if 문 실습 ▶](3-2-if-statement-practice.md)
 
 > 관련 코드: [`code/Qualification.java`](code/Qualification.java), [`code/Grade.java`](code/Grade.java), [`code/Median.java`](code/Median.java), [`2-quiz/ConditionalQuiz.java`](../2-quiz/ConditionalQuiz.java)
 
@@ -491,3 +493,9 @@ else fee = 2000;
 `0 < x`가 먼저 `boolean`이 되고 `boolean < int`를 비교하게 되어 컴파일 오류이다. `if (0 < x && x < 10)`으로 쓴다.
 
 </details>
+
+---
+
+[🏠 3주차 학습 가이드](../README.md) · **[📖 강의 노트](3-1-if-statement.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 3주차 학습 가이드: 조건문](../README.md) · 다음: [3-2. 조건문 2: if 문 실습 ▶](3-2-if-statement-practice.md)

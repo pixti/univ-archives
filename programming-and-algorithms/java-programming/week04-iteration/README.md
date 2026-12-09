@@ -1,6 +1,8 @@
 # Week 04: 반복문 (while · do-while · for)
 
-[🏠 자바프로그래밍](../README.md)
+[🏠 자바프로그래밍](../README.md) · **4주차 학습 가이드** · [📖 강의 노트](1-lecture/4-1-while-loop.md) · [💻 예제 코드](1-lecture/code/README.md) · [📝 퀴즈](2-quiz/README.md) · [🧪 실습](3-practice/README.md) · [📮 과제](4-assignment/README.md)
+
+[◀ 3주차 과제 · conditionals2](../week03-conditionals/4-assignment/conditionals2/README.md) · 다음: [4-1. 반복문 1: while 문 ▶](1-lecture/4-1-while-loop.md)
 
 자바프로그래밍(GA1001) 4주차 정리이다.
 
@@ -124,3 +126,9 @@ java 4-assignment/iteration2/FibonacciFor.java
 
 이클립스에서는 `src`의 default package에 파일을 넣고 실행하면 된다.
 실습·과제는 원래 이클립스에서 `Problem.java`, `Main.java`로 작성했던 코드이다. 여기서는 문제 내용에 맞게 클래스 이름을 바꾸었다.
+
+---
+
+[🏠 자바프로그래밍](../README.md) · **4주차 학습 가이드** · [📖 강의 노트](1-lecture/4-1-while-loop.md) · [💻 예제 코드](1-lecture/code/README.md) · [📝 퀴즈](2-quiz/README.md) · [🧪 실습](3-practice/README.md) · [📮 과제](4-assignment/README.md)
+
+[◀ 3주차 과제 · conditionals2](../week03-conditionals/4-assignment/conditionals2/README.md) · 다음: [4-1. 반복문 1: while 문 ▶](1-lecture/4-1-while-loop.md)

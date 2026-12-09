@@ -1,6 +1,8 @@
 # 11주차 과제
 
-[🏠 11주차 학습 가이드](../README.md)
+[🏠 11주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/11-1-exception-handling-basics-order.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · **[📮 과제](README.md)**
+
+[◀ 11주차 실습 · inheritance3](../3-practice/inheritance3/README.md) · 다음: [11주차 과제 · exceptions ▶](exceptions/README.md)
 
 ## [exceptions/](exceptions/README.md) · 예외 처리
 
@@ -19,3 +21,8 @@
 | [BankSystemTest.java](inheritance3/README.md#2-bank-account-인터페이스-savingsaccount이자--currentaccount마이너스-한도) | 2. `Bank`, `Account` 인터페이스, `SavingsAccount`(이자) · `CurrentAccount`(마이너스 한도) |
 | [TATest.java](inheritance3/README.md#3-faculty와-student의-특성을-모두-갖는-ta-a-컴포지션--b-컴포지션--인터페이스) | 3. `Faculty`와 `Student`의 특성을 모두 갖는 `TA`: (a) 컴포지션 / (b) 컴포지션 + 인터페이스 |
 
+---
+
+[🏠 11주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/11-1-exception-handling-basics-order.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · **[📮 과제](README.md)**
+
+[◀ 11주차 실습 · inheritance3](../3-practice/inheritance3/README.md) · 다음: [11주차 과제 · exceptions ▶](exceptions/README.md)

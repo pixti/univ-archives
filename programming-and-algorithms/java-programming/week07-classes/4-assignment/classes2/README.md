@@ -1,6 +1,8 @@
 # 7주차 과제 · classes2
 
-[🏠 7주차 학습 가이드](../../README.md)
+[🏠 7주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/7-1-class-definition-fields-methods.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · **[📮 과제](../README.md)**
+
+[◀ 7주차 과제 · classes1](../classes1/README.md) · 다음: [9주차 학습 가이드: DateTime · 열거형 · 생성자와 소멸자 ▶](../../../week09-constructors/README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -344,4 +346,6 @@ left >= right 또는 bottom >= top이면 겹치지 않으므로 null을 반환�
 
 ---
 
-[🏠 7주차 학습 가이드](../../README.md)
+[🏠 7주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/7-1-class-definition-fields-methods.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · **[📮 과제](../README.md)**
+
+[◀ 7주차 과제 · classes1](../classes1/README.md) · 다음: [9주차 학습 가이드: DateTime · 열거형 · 생성자와 소멸자 ▶](../../../week09-constructors/README.md)

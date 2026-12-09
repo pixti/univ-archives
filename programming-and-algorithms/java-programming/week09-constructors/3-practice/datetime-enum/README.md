@@ -1,6 +1,8 @@
 # 9주차 실습 · datetime-enum
 
-[🏠 9주차 학습 가이드](../../README.md)
+[🏠 9주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/9-1-date-and-time.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · **[🧪 실습](../README.md)** · [📮 과제](../../4-assignment/README.md)
+
+[◀ 9주차 실습 · constructors](../constructors/README.md) · 다음: [9주차 과제 ▶](../../4-assignment/README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -303,4 +305,6 @@ public class HundredDaysLater {
 
 ---
 
-[🏠 9주차 학습 가이드](../../README.md)
+[🏠 9주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/9-1-date-and-time.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · **[🧪 실습](../README.md)** · [📮 과제](../../4-assignment/README.md)
+
+[◀ 9주차 실습 · constructors](../constructors/README.md) · 다음: [9주차 과제 ▶](../../4-assignment/README.md)

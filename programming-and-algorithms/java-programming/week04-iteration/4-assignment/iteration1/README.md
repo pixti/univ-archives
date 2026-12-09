@@ -1,6 +1,8 @@
 # 4주차 과제 · iteration1
 
-[🏠 4주차 학습 가이드](../../README.md)
+[🏠 4주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/4-1-while-loop.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · **[📮 과제](../README.md)**
+
+[◀ 4주차 과제](../README.md) · 다음: [4주차 과제 · iteration2 ▶](../iteration2/README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -659,4 +661,6 @@ public class RockPaperScissorsRepeatRefactored {
 
 ---
 
-[🏠 4주차 학습 가이드](../../README.md)
+[🏠 4주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/4-1-while-loop.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · **[📮 과제](../README.md)**
+
+[◀ 4주차 과제](../README.md) · 다음: [4주차 과제 · iteration2 ▶](../iteration2/README.md)

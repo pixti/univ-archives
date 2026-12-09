@@ -1,6 +1,8 @@
 # 13-2. 파일 2: 문자 스트림과 버퍼 스트림
 
-[🏠 13주차 학습 가이드](../README.md) · [◀ 13-1. 파일 1: 스트림과 바이트 스트림 클래스](13-1-stream-byte-stream.md) · 다음: [13-3. 파일 3: Scanner 클래스 ▶](13-3-scanner.md)
+[🏠 13주차 학습 가이드](../README.md) · **[📖 강의 노트](13-1-stream-byte-stream.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/files1/README.md) · [📮 과제](../4-assignment/files1/README.md)
+
+[◀ 13-1. 파일 1: 스트림과 바이트 스트림 클래스](13-1-stream-byte-stream.md) · 다음: [13-3. 파일 3: Scanner 클래스 ▶](13-3-scanner.md)
 
 > 관련 코드: [`code/DefaultEncodingTest.java`](code/DefaultEncodingTest.java), [`code/StreamWriterReaderTest.java`](code/StreamWriterReaderTest.java), [`code/ConsoleToFileWriter.java`](code/ConsoleToFileWriter.java), [`code/BufferedOutputStreamTest.java`](code/BufferedOutputStreamTest.java), [`2-quiz/FileQuiz.java`](../2-quiz/FileQuiz.java)
 
@@ -439,3 +441,9 @@ try (BufferedReader br = new BufferedReader(
 `FileReader`는 `InputStreamReader`의 자식 클래스로, `new InputStreamReader(new FileInputStream(파일))`을 기본 인코딩으로 미리 묶어 둔 간편 클래스이다. 인코딩을 지정하려면 `InputStreamReader`를 직접 쓴다(JDK 11부터는 `FileReader`에도 인코딩을 줄 수 있다).
 
 </details>
+
+---
+
+[🏠 13주차 학습 가이드](../README.md) · **[📖 강의 노트](13-1-stream-byte-stream.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/files1/README.md) · [📮 과제](../4-assignment/files1/README.md)
+
+[◀ 13-1. 파일 1: 스트림과 바이트 스트림 클래스](13-1-stream-byte-stream.md) · 다음: [13-3. 파일 3: Scanner 클래스 ▶](13-3-scanner.md)

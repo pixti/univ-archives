@@ -1,6 +1,8 @@
 # 6주차 퀴즈
 
-[🏠 6주차 학습 가이드](../README.md)
+[🏠 6주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/6-1-string-creation-comparison-search-manipulation.md) · [💻 예제 코드](../1-lecture/code/README.md) · **[📝 퀴즈](README.md)** · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 6주차 강의 예제 코드](../1-lecture/code/README.md) · 다음: [6주차 실습 ▶](../3-practice/README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -584,4 +586,6 @@ public static void main(String[] args) {
 
 ---
 
-[🏠 6주차 학습 가이드](../README.md)
+[🏠 6주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/6-1-string-creation-comparison-search-manipulation.md) · [💻 예제 코드](../1-lecture/code/README.md) · **[📝 퀴즈](README.md)** · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 6주차 강의 예제 코드](../1-lecture/code/README.md) · 다음: [6주차 실습 ▶](../3-practice/README.md)

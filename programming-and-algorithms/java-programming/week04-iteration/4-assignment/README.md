@@ -1,6 +1,8 @@
 # 4주차 과제
 
-[🏠 4주차 학습 가이드](../README.md)
+[🏠 4주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/4-1-while-loop.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · **[📮 과제](README.md)**
+
+[◀ 4주차 실습 · iteration2](../3-practice/iteration2/README.md) · 다음: [4주차 과제 · iteration1 ▶](iteration1/README.md)
 
 ## [iteration1/](iteration1/README.md) · 반복문1 (while / do-while 만 사용)
 
@@ -28,3 +30,8 @@
 | [RockPaperScissorsFor.java](iteration2/README.md#반복문2---4번-문제) | 반복문2 - 4번 문제 |
 | [RockPaperScissorsForRefactored.java](iteration2/README.md#반복문2---4번-문제-리팩터링-버전) | 반복문2 - 4번 문제 (리팩터링 버전) |
 
+---
+
+[🏠 4주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/4-1-while-loop.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · **[📮 과제](README.md)**
+
+[◀ 4주차 실습 · iteration2](../3-practice/iteration2/README.md) · 다음: [4주차 과제 · iteration1 ▶](iteration1/README.md)

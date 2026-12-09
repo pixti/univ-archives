@@ -1,6 +1,8 @@
 # 13-4. 파일 4: PrintWriter 클래스
 
-[🏠 13주차 학습 가이드](../README.md) · [◀ 13-3. 파일 3: Scanner 클래스](13-3-scanner.md) · 다음: [13-5. 파일 5: 토큰 분리하기 ▶](13-5-tokenizing.md)
+[🏠 13주차 학습 가이드](../README.md) · **[📖 강의 노트](13-1-stream-byte-stream.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/files1/README.md) · [📮 과제](../4-assignment/files1/README.md)
+
+[◀ 13-3. 파일 3: Scanner 클래스](13-3-scanner.md) · 다음: [13-5. 파일 5: 토큰 분리하기 ▶](13-5-tokenizing.md)
 
 > 관련 코드: [`code/PrintWriterTest.java`](code/PrintWriterTest.java), [`code/LineNumberTest.java`](code/LineNumberTest.java)
 
@@ -276,3 +278,9 @@ try (PrintWriter pw = new PrintWriter("report.txt")) {
 `new PrintWriter(new FileWriter("log.txt", true))` — 이어 쓰기 여부는 `FileWriter`의 두 번째 인수로 정한다.
 
 </details>
+
+---
+
+[🏠 13주차 학습 가이드](../README.md) · **[📖 강의 노트](13-1-stream-byte-stream.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/files1/README.md) · [📮 과제](../4-assignment/files1/README.md)
+
+[◀ 13-3. 파일 3: Scanner 클래스](13-3-scanner.md) · 다음: [13-5. 파일 5: 토큰 분리하기 ▶](13-5-tokenizing.md)

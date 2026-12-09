@@ -1,6 +1,8 @@
 # 10주차 강의 예제 코드
 
-[🏠 10주차 학습 가이드](../../README.md)
+[🏠 10주차 학습 가이드](../../README.md) · [📖 강의 노트](../10-1-inheritance-access-control-overriding.md) · **[💻 예제 코드](README.md)** · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · [📮 과제](../../4-assignment/README.md)
+
+[◀ 10-3. 상속 3: 상속과 바인딩 · 익명 내부 클래스 · 클래스 및 인터페이스 형변환 · Wrapper 클래스](../10-3-binding-anonymous-classes-casting-wrapper-classes.md) · 다음: [10주차 퀴즈 ▶](../../2-quiz/README.md)
 
 강의 노트([`1-lecture/`](../))에 나온 코드를 실행할 수 있는 파일로 정리하였다. 노트로 개념을 먼저 익힌 뒤, 여기서 코드를 실행하며 결과를 확인한다.
 
@@ -1675,4 +1677,6 @@ public class A {
 
 ---
 
-[🏠 10주차 학습 가이드](../../README.md)
+[🏠 10주차 학습 가이드](../../README.md) · [📖 강의 노트](../10-1-inheritance-access-control-overriding.md) · **[💻 예제 코드](README.md)** · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · [📮 과제](../../4-assignment/README.md)
+
+[◀ 10-3. 상속 3: 상속과 바인딩 · 익명 내부 클래스 · 클래스 및 인터페이스 형변환 · Wrapper 클래스](../10-3-binding-anonymous-classes-casting-wrapper-classes.md) · 다음: [10주차 퀴즈 ▶](../../2-quiz/README.md)

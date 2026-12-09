@@ -450,3 +450,7 @@ clean:
 `make -f mybuild.mak`
 
 </details>
+
+---
+
+[🏠 12주차 학습 가이드](README.md) · [◀ 12-1. 패키지 관리와 아카이브](12-1-package-archive.md) · 다음: [12-3. gdb ▶](12-3-gdb.md)

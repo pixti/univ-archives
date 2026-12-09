@@ -1,6 +1,8 @@
 # Week 11: 예외 처리 (try-catch-finally · checked / unchecked · 사용자 정의 예외) + 상속 추가 실습
 
-[🏠 자바프로그래밍](../README.md)
+[🏠 자바프로그래밍](../README.md) · **11주차 학습 가이드** · [📖 강의 노트](1-lecture/11-1-exception-handling-basics-order.md) · [💻 예제 코드](1-lecture/code/README.md) · [📝 퀴즈](2-quiz/README.md) · [🧪 실습](3-practice/README.md) · [📮 과제](4-assignment/README.md)
+
+[◀ 10주차 과제 · inheritance2](../week10-inheritance/4-assignment/inheritance2/README.md) · 다음: [11-1. 예외처리 1: 기본 예외 처리 · 예외 처리 순서 ▶](1-lecture/11-1-exception-handling-basics-order.md)
 
 자바프로그래밍(GA1001) 11주차 정리이다.
 
@@ -126,3 +128,9 @@ java -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Dstdin.encoding=UTF-8 4-as
 
 이클립스에서는 `src`의 default package에 파일을 넣고 실행하면 된다. 단, 서로 다른 폴더(예: 실습과 과제)의 파일은 보조 클래스 이름이 겹칠 수 있으니 같은 프로젝트(패키지)에 함께 넣지 말고 하나씩 넣어서 실행한다.
 실습·과제는 원래 이클립스에서 `Main.java`, `Test2.java` 등으로 작성했던 코드이다. 여기서는 문제 내용에 맞게 클래스 이름을 바꾸었다(문제에 이름이 정해진 `Exception_Example`, `Exception_OddNumber`, `Vowel_Check`, `TestPerson`은 그대로 두었다).
+
+---
+
+[🏠 자바프로그래밍](../README.md) · **11주차 학습 가이드** · [📖 강의 노트](1-lecture/11-1-exception-handling-basics-order.md) · [💻 예제 코드](1-lecture/code/README.md) · [📝 퀴즈](2-quiz/README.md) · [🧪 실습](3-practice/README.md) · [📮 과제](4-assignment/README.md)
+
+[◀ 10주차 과제 · inheritance2](../week10-inheritance/4-assignment/inheritance2/README.md) · 다음: [11-1. 예외처리 1: 기본 예외 처리 · 예외 처리 순서 ▶](1-lecture/11-1-exception-handling-basics-order.md)

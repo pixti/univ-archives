@@ -1,6 +1,8 @@
 # Week 05: 배열
 
-[🏠 자바프로그래밍](../README.md)
+[🏠 자바프로그래밍](../README.md) · **5주차 학습 가이드** · [📖 강의 노트](1-lecture/5-1-array-declaration-creation-usage.md) · [💻 예제 코드](1-lecture/code/README.md) · [📝 퀴즈](2-quiz/README.md) · [🧪 실습](3-practice/README.md) · [📮 과제](4-assignment/README.md)
+
+[◀ 4주차 과제 · iteration2](../week04-iteration/4-assignment/iteration2/README.md) · 다음: [5-1. 배열 1: 배열이란? · 배열 선언 및 생성 · 배열 사용 ▶](1-lecture/5-1-array-declaration-creation-usage.md)
 
 자바프로그래밍(GA1001) 5주차 정리이다.
 
@@ -127,3 +129,9 @@ java 4-assignment/arrays2/MatrixMultiply.java
 
 이클립스에서는 `src`의 default package에 파일을 넣고 실행하면 된다.
 실습·과제는 원래 이클립스에서 `Problem.java`, `Main.java`로 작성했던 코드이다. 여기서는 문제 내용에 맞게 클래스 이름을 바꾸었다.
+
+---
+
+[🏠 자바프로그래밍](../README.md) · **5주차 학습 가이드** · [📖 강의 노트](1-lecture/5-1-array-declaration-creation-usage.md) · [💻 예제 코드](1-lecture/code/README.md) · [📝 퀴즈](2-quiz/README.md) · [🧪 실습](3-practice/README.md) · [📮 과제](4-assignment/README.md)
+
+[◀ 4주차 과제 · iteration2](../week04-iteration/4-assignment/iteration2/README.md) · 다음: [5-1. 배열 1: 배열이란? · 배열 선언 및 생성 · 배열 사용 ▶](1-lecture/5-1-array-declaration-creation-usage.md)

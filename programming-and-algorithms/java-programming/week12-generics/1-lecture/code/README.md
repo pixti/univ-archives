@@ -1,6 +1,8 @@
 # 12주차 강의 예제 코드
 
-[🏠 12주차 학습 가이드](../../README.md)
+[🏠 12주차 학습 가이드](../../README.md) · [📖 강의 노트](../12-1-generic-classes-methods-wildcards.md) · **[💻 예제 코드](README.md)** · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/collections1/README.md) · [📮 과제](../../4-assignment/collections1/README.md)
+
+[◀ 12-5. 지네릭과 컬렉션 5: Map 관련 클래스 (HashMap · TreeMap · LinkedHashMap)](../12-5-map-hashmap-treemap-linkedhashmap.md) · 다음: [12주차 퀴즈 ▶](../../2-quiz/README.md)
 
 강의 노트([`1-lecture/`](../))에 나온 코드를 실행할 수 있는 파일로 정리하였다. 노트로 개념을 먼저 익힌 뒤, 여기서 코드를 실행하며 결과를 확인한다.
 
@@ -1189,3 +1191,9 @@ b
 - 키 검색은 HashMap과 같은 해시 방식이라서 Cat 키에 `hashCode()`, `equals()`를 재정의했다. `equals()`의 `ob instanceof Cat other`는 검사와 형변환을 한 번에 하는 패턴 매칭(Java 16 이상)이다.
 
 [🏠 12주차 학습 가이드](../../README.md)
+
+---
+
+[🏠 12주차 학습 가이드](../../README.md) · [📖 강의 노트](../12-1-generic-classes-methods-wildcards.md) · **[💻 예제 코드](README.md)** · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/collections1/README.md) · [📮 과제](../../4-assignment/collections1/README.md)
+
+[◀ 12-5. 지네릭과 컬렉션 5: Map 관련 클래스 (HashMap · TreeMap · LinkedHashMap)](../12-5-map-hashmap-treemap-linkedhashmap.md) · 다음: [12주차 퀴즈 ▶](../../2-quiz/README.md)

@@ -1,6 +1,8 @@
 # 6주차 과제
 
-[🏠 6주차 학습 가이드](../README.md)
+[🏠 6주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/6-1-string-creation-comparison-search-manipulation.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · **[📮 과제](README.md)**
+
+[◀ 6주차 실습 · strings2](../3-practice/strings2/README.md) · 다음: [6주차 과제 · strings1 ▶](strings1/README.md)
 
 ## [strings1/](strings1/README.md) · 문자열(1)
 
@@ -22,3 +24,8 @@
 | [StartsWithFive.java](strings2/README.md#3-숫자-5로-시작하는지) | 3. 숫자 5로 시작하는지 |
 | [VowelCount.java](strings2/README.md#4-모음-개수-세기) | 4. 모음 개수 세기 (import가 필요한 이유, `replaceAll`로 세는 방법) |
 
+---
+
+[🏠 6주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/6-1-string-creation-comparison-search-manipulation.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · **[📮 과제](README.md)**
+
+[◀ 6주차 실습 · strings2](../3-practice/strings2/README.md) · 다음: [6주차 과제 · strings1 ▶](strings1/README.md)

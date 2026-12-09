@@ -29,3 +29,7 @@
 - **노드 지연** d<sub>nodal</sub> = d<sub>proc</sub> + d<sub>queue</sub> + d<sub>trans</sub> + d<sub>prop</sub>, 여기서 d<sub>trans</sub> = L/R, d<sub>prop</sub> = d/s 이다.
 - **트래픽 강도** La/R이 1에 가까워지면 큐잉 지연이 급격히 커진다.
 - **TCP/IP 5계층**은 응용, 전송, 네트워크, 링크, 물리이다. 각 계층의 데이터 단위는 메시지, 세그먼트, 데이터그램, 프레임, 비트이다.
+
+---
+
+[🏠 컴퓨터네트워크](../README.md)

@@ -280,3 +280,7 @@ $ mv README README.md
 $ git rm --cached README
 $ git add README.md
 ```
+
+---
+
+[🏠 14주차 학습 가이드](README.md) · [◀ 14-3. Git 설치 · 설정과 저장소 만들기](14-3-git-setup-repository.md) · 다음: [14-5. 커밋 히스토리 조회하기 ▶](14-5-commit-history.md)

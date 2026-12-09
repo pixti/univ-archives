@@ -226,3 +226,7 @@ UDP/TCP 체크섬은 IP 체크섬과 계산 범위가 다르다. 다음 세 부�
 > 💡 **참고:** 네트워크 계층에는 재전송이 없다. 오류를 검출하면 버릴 뿐이다. 재전송은 전송 계층(TCP)과 링크 계층에서 한다. 링크 계층은 체크섬 대신 더 강력한 **CRC**로 오류를 검출한다([14-1](../week14-link-layer/14-1-link-layer-services-error-detection.md#5-crc-cyclic-redundancy-check-순환-중복-검사)).
 
 > 💡 **융합프로젝트 실습:** UDP 소켓(`DatagramSocket` · `DatagramPacket`)과 데이터 경계 → [9-2 UDP](../../convergence-project/week09-tcp-server-udp/9-2-udp.md) · [10-1 데이터 경계](../../convergence-project/week10-socket-options/10-1-data-boundary.md)
+
+---
+
+[🏠 6\~7주차 학습 가이드](README.md) · [◀ 6-1. 전송 계층 서비스와 다중화](6-1-transport-services-and-multiplexing.md) · 다음: [6-3. 신뢰성 있는 데이터 전송의 원리 ▶](6-3-reliable-data-transfer.md)

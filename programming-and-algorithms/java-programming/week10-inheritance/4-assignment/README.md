@@ -1,6 +1,8 @@
 # 10주차 과제
 
-[🏠 10주차 학습 가이드](../README.md)
+[🏠 10주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/10-1-inheritance-access-control-overriding.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · **[📮 과제](README.md)**
+
+[◀ 10주차 실습 · inheritance2](../3-practice/inheritance2/README.md) · 다음: [10주차 과제 · inheritance1 ▶](inheritance1/README.md)
 
 ## [inheritance1/](inheritance1/README.md) · 상속
 
@@ -19,3 +21,8 @@
 | [PersonAbstractTest.java](inheritance2/README.md#1-추상-person--athlete--lazyperson) | 1. 추상 Person / Athlete / LazyPerson |
 | [GeometricShapeTest.java](inheritance2/README.md#2-추상-geometricshape--triangle--square) | 2. 추상 GeometricShape / Triangle / Square (헤론의 공식) |
 
+---
+
+[🏠 10주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/10-1-inheritance-access-control-overriding.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · **[📮 과제](README.md)**
+
+[◀ 10주차 실습 · inheritance2](../3-practice/inheritance2/README.md) · 다음: [10주차 과제 · inheritance1 ▶](inheritance1/README.md)

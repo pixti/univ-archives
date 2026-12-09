@@ -1,6 +1,8 @@
 # 9주차 강의 예제 코드
 
-[🏠 9주차 학습 가이드](../../README.md)
+[🏠 9주차 학습 가이드](../../README.md) · [📖 강의 노트](../9-1-date-and-time.md) · **[💻 예제 코드](README.md)** · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · [📮 과제](../../4-assignment/README.md)
+
+[◀ 9-3. 생성자와 소멸자](../9-3-constructors-and-destructors.md) · 다음: [9주차 퀴즈 ▶](../../2-quiz/README.md)
 
 강의 노트([`1-lecture/`](../))에 나온 코드를 실행할 수 있는 파일로 정리하였다. 노트로 개념을 먼저 익힌 뒤, 여기서 코드를 실행하며 결과를 확인한다.
 
@@ -1064,4 +1066,6 @@ class CatFinalize {
 
 ---
 
-[🏠 9주차 학습 가이드](../../README.md)
+[🏠 9주차 학습 가이드](../../README.md) · [📖 강의 노트](../9-1-date-and-time.md) · **[💻 예제 코드](README.md)** · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · [📮 과제](../../4-assignment/README.md)
+
+[◀ 9-3. 생성자와 소멸자](../9-3-constructors-and-destructors.md) · 다음: [9주차 퀴즈 ▶](../../2-quiz/README.md)

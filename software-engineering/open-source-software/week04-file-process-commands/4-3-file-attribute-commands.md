@@ -229,3 +229,7 @@ $ chmod a=r report.txt
 3. `umask -S`
 
 </details>
+
+---
+
+[🏠 4주차 학습 가이드](README.md) · [◀ 4-2. 파일 관련 명령](4-2-file-commands.md) · 다음: [4-4. 프로세스 관리 명령 ▶](4-4-process-commands.md)

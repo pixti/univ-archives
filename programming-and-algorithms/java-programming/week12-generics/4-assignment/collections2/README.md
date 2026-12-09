@@ -1,6 +1,8 @@
 # 12주차 과제 · collections2
 
-[🏠 12주차 학습 가이드](../../README.md)
+[🏠 12주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/12-1-generic-classes-methods-wildcards.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/collections1/README.md) · **[📮 과제](../collections1/README.md)**
+
+[◀ 12주차 과제 · collections1](../collections1/README.md) · 다음: [13주차 학습 가이드: 파일 입출력 ▶](../../../week13-file-io/README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -1119,3 +1121,9 @@ t.add(5);   // false (이미 있음 → 무시)
 > ```
 
 [🏠 12주차 학습 가이드](../../README.md)
+
+---
+
+[🏠 12주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/12-1-generic-classes-methods-wildcards.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/collections1/README.md) · **[📮 과제](../collections1/README.md)**
+
+[◀ 12주차 과제 · collections1](../collections1/README.md) · 다음: [13주차 학습 가이드: 파일 입출력 ▶](../../../week13-file-io/README.md)

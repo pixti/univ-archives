@@ -141,3 +141,7 @@ oss@Ubuntu:~/hw7-2$ ./test
  j is 6.000000
 bug is hi
 ```
+
+---
+
+[🏠 오픈소스소프트웨어](../README.md)

@@ -1,6 +1,8 @@
 # 10주차 과제 · inheritance2
 
-[🏠 10주차 학습 가이드](../../README.md)
+[🏠 10주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/10-1-inheritance-access-control-overriding.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · **[📮 과제](../README.md)**
+
+[◀ 10주차 과제 · inheritance1](../inheritance1/README.md) · 다음: [11주차 학습 가이드: 예외 처리 ▶](../../../week11-exceptions/README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -200,4 +202,6 @@ a = 4, b = 5, c = 6이면 s = 7.5이고, 넓이 = √(7.5 x 3.5 x 2.5 x 1.5) = �
 
 ---
 
-[🏠 10주차 학습 가이드](../../README.md)
+[🏠 10주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/10-1-inheritance-access-control-overriding.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · **[📮 과제](../README.md)**
+
+[◀ 10주차 과제 · inheritance1](../inheritance1/README.md) · 다음: [11주차 학습 가이드: 예외 처리 ▶](../../../week11-exceptions/README.md)

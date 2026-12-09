@@ -1,6 +1,8 @@
 # Week 13: 파일 입출력 (스트림 · 문자 스트림 · Scanner · PrintWriter · 토큰 분리 · 객체 직렬화 · File)
 
-[🏠 자바프로그래밍](../README.md)
+[🏠 자바프로그래밍](../README.md) · **13주차 학습 가이드** · [📖 강의 노트](1-lecture/13-1-stream-byte-stream.md) · [💻 예제 코드](1-lecture/code/README.md) · [📝 퀴즈](2-quiz/README.md) · [🧪 실습](3-practice/files1/README.md) · [📮 과제](4-assignment/files1/README.md)
+
+[◀ 12주차 과제 · collections2](../week12-generics/4-assignment/collections2/README.md) · 다음: [13-1. 파일 1: 스트림과 바이트 스트림 클래스 ▶](1-lecture/13-1-stream-byte-stream.md)
 
 자바프로그래밍(GA1001) 13주차 정리이다. 기말고사 범위의 마지막 주차이다.
 
@@ -163,3 +165,9 @@ printf 'ABCDEFG\n' | java BufferedOutputStreamTest.java
 Windows 콘솔에서 한글이 깨지면 `java -Dstdout.encoding=UTF-8 -Dstdin.encoding=UTF-8 파일.java`로 실행한다.
 
 > 💡 강의 코드는 `c:\Temp\...`, 실습 코드는 바탕화면이나 `d:\tmp\...`처럼 절대 경로를 썼다. 정리 코드는 어느 컴퓨터에서나 실행되도록 **실행한 폴더 기준의 상대 경로**로 바꾸었고, 원래 경로는 주석에 남겼다.
+
+---
+
+[🏠 자바프로그래밍](../README.md) · **13주차 학습 가이드** · [📖 강의 노트](1-lecture/13-1-stream-byte-stream.md) · [💻 예제 코드](1-lecture/code/README.md) · [📝 퀴즈](2-quiz/README.md) · [🧪 실습](3-practice/files1/README.md) · [📮 과제](4-assignment/files1/README.md)
+
+[◀ 12주차 과제 · collections2](../week12-generics/4-assignment/collections2/README.md) · 다음: [13-1. 파일 1: 스트림과 바이트 스트림 클래스 ▶](1-lecture/13-1-stream-byte-stream.md)

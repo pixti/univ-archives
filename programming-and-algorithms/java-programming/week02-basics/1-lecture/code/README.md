@@ -1,6 +1,8 @@
 # 2주차 강의 예제 코드
 
-[🏠 2주차 학습 가이드](../../README.md)
+[🏠 2주차 학습 가이드](../../README.md) · [📖 강의 노트](../2-1-program-structure-console-io-import.md) · **[💻 예제 코드](README.md)** · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · [📮 과제](../../4-assignment/README.md)
+
+[◀ 2-7. 수식 3: 논리 연산자 · 축약 대입 연산자 · 조건 연산자](../2-7-logical-compound-assignment-conditional-operators.md) · 다음: [2주차 퀴즈 ▶](../../2-quiz/README.md)
 
 강의 노트([`1-lecture/`](../))에 나온 코드를 실행할 수 있는 파일로 정리하였다. 노트로 개념을 먼저 익힌 뒤, 여기서 코드를 실행하며 결과를 확인한다.
 
@@ -631,4 +633,6 @@ abs = a > 0 ? a : -a;  // a 의 절대값
 
 ---
 
-[🏠 2주차 학습 가이드](../../README.md)
+[🏠 2주차 학습 가이드](../../README.md) · [📖 강의 노트](../2-1-program-structure-console-io-import.md) · **[💻 예제 코드](README.md)** · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · [📮 과제](../../4-assignment/README.md)
+
+[◀ 2-7. 수식 3: 논리 연산자 · 축약 대입 연산자 · 조건 연산자](../2-7-logical-compound-assignment-conditional-operators.md) · 다음: [2주차 퀴즈 ▶](../../2-quiz/README.md)

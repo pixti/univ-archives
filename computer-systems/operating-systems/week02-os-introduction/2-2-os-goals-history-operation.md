@@ -123,3 +123,7 @@ flowchart TB
 | **SaaS**(Software as a Service) | 소프트웨어를 서비스로 제공 |
 | **PaaS**(Platform as a Service) | 개발 · 실행 플랫폼을 서비스로 제공 |
 | **IaaS**(Infrastructure as a Service) | 서버, 스토리지, 네트워크 같은 인프라를 서비스로 제공 |
+
+---
+
+[🏠 2주차 학습 가이드](README.md) · [◀ 2-1. 컴퓨터 시스템과 운영체제](2-1-computer-system-and-os.md) · 다음: [2-3. 커널 ▶](2-3-kernel.md)

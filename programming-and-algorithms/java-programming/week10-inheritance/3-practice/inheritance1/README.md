@@ -1,6 +1,8 @@
 # 10주차 실습 · inheritance1
 
-[🏠 10주차 학습 가이드](../../README.md)
+[🏠 10주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/10-1-inheritance-access-control-overriding.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · **[🧪 실습](../README.md)** · [📮 과제](../../4-assignment/README.md)
+
+[◀ 10주차 실습](../README.md) · 다음: [10주차 실습 · inheritance2 ▶](../inheritance2/README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -520,4 +522,6 @@ Max Speed: 80.0 mph
 
 ---
 
-[🏠 10주차 학습 가이드](../../README.md)
+[🏠 10주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/10-1-inheritance-access-control-overriding.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · **[🧪 실습](../README.md)** · [📮 과제](../../4-assignment/README.md)
+
+[◀ 10주차 실습](../README.md) · 다음: [10주차 실습 · inheritance2 ▶](../inheritance2/README.md)

@@ -1,6 +1,8 @@
 # 3-2. 조건문 2: if 문 실습
 
-[🏠 3주차 학습 가이드](../README.md) · [◀ 3-1. 조건문 1: if 문](3-1-if-statement.md) · 다음: [3-3. 조건문 3: if 문 실습 · switch 문 ▶](3-3-if-practice-switch-statement.md)
+[🏠 3주차 학습 가이드](../README.md) · **[📖 강의 노트](3-1-if-statement.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 3-1. 조건문 1: if 문](3-1-if-statement.md) · 다음: [3-3. 조건문 3: if 문 실습 · switch 문 ▶](3-3-if-practice-switch-statement.md)
 
 > 관련 코드: [`code/Quadrant.java`](code/Quadrant.java), [`code/Calculator.java`](code/Calculator.java), [`code/CaseConversion.java`](code/CaseConversion.java), [`3-practice/conditionals1/`](../3-practice/conditionals1/)
 
@@ -328,3 +330,9 @@ else System.out.println("잘못된 연산자");
 ```
 
 </details>
+
+---
+
+[🏠 3주차 학습 가이드](../README.md) · **[📖 강의 노트](3-1-if-statement.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 3-1. 조건문 1: if 문](3-1-if-statement.md) · 다음: [3-3. 조건문 3: if 문 실습 · switch 문 ▶](3-3-if-practice-switch-statement.md)

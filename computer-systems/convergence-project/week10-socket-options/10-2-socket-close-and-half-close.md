@@ -261,3 +261,7 @@ Socket closing                        RX Message: Good bye
 - `shutdownInput()`: 입력만 종료. FIN을 보내지 않는다(내부 처리). 이후 도착한 데이터는 버린다.
 - 정상 종료(FIN)는 `read()`의 NULL/-1/EOF로, 비정상 종료(RST)는 `SocketException`으로 안다.
 - `isConnected()`, `isClosed()`는 **내 소켓**의 이력만 알려 준다. 상대와의 연결 상태 확인에 쓰면 안 된다.
+
+---
+
+[🏠 10주차 학습 가이드](README.md) · [◀ 10-1. 데이터 경계](10-1-data-boundary.md) · 다음: [10-3. 데이터 직렬화 ▶](10-3-serialization-and-packet.md)

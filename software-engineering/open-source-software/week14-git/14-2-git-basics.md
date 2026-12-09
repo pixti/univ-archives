@@ -259,3 +259,7 @@ flowchart TB
 4. **clone**은 원격 저장소 전체를 복제하여 새 로컬 저장소를 만드는 것이고, **checkout**은 이미 있는 저장소에서 특정 branch나 버전의 내용을 워킹 트리로 꺼내는 것이다.
 
 </details>
+
+---
+
+[🏠 14주차 학습 가이드](README.md) · [◀ 14-1. 소스 코드 버전 관리](14-1-version-control.md) · 다음: [14-3. Git 설치 · 설정과 저장소 만들기 ▶](14-3-git-setup-repository.md)

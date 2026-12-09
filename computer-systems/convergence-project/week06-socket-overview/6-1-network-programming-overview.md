@@ -232,3 +232,7 @@ flowchart LR
 - TCP 서버는 클라이언트마다 소켓이 하나씩 생긴다(1:1). UDP 서버는 소켓 하나로 여러 클라이언트와 통신한다(1:N).
 - 인터넷 환경에서는 Stateless가 일반적이다(HTTP). 거의 모든 서버는 Concurrent로 동작한다.
 - 프로젝트: 클라이언트 - 응용 서버(Socket, **TCP · Stateless · Concurrent**) - DB 서버(JDBC)의 3계층 구조.
+
+---
+
+[🏠 6주차 학습 가이드](README.md) · 다음: [6-2. 프로토콜 설계 ▶](6-2-protocol-design.md)

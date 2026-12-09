@@ -619,3 +619,7 @@ cp -r src dst
 `find`는 이름 · 소유자 · 크기 같은 조건으로 **파일 자체**를 찾고, `grep`은 파일 **안의 내용**에서 패턴이 든 행을 찾는다.
 
 </details>
+
+---
+
+[🏠 4주차 학습 가이드](README.md) · [◀ 4-1. LINUX 파일 개요](4-1-linux-files.md) · 다음: [4-3. 파일 속성 명령 ▶](4-3-file-attribute-commands.md)

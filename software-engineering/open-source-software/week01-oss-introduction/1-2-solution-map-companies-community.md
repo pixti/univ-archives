@@ -136,3 +136,7 @@ JCO 소속 커뮤니티: OKJSP(www.okjsp.pe.kr), 자바스터디(www.javastudy.c
 - **kldp.net**: 오픈 소스 개발자를 위한 프로젝트 호스팅 사이트
 
 </details>
+
+---
+
+[🏠 1주차 학습 가이드](README.md) · [◀ 1-1. 오픈 소스 소프트웨어 개념](1-1-oss-concepts.md) · 다음: [1-3. LINUX 실습 환경 구축 ▶](1-3-virtualbox-ubuntu-setup.md)

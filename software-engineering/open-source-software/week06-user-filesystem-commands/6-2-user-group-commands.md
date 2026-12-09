@@ -364,3 +364,7 @@ $ sudo chgrp user4 hosts
 한 번에 바꾸려면 `sudo chown user4:user4 hosts`라고 쓴다.
 
 </details>
+
+---
+
+[🏠 6주차 학습 가이드](README.md) · [◀ 6-1. 사용자 관리 개요](6-1-user-management.md) · 다음: [6-3. 파일 시스템 ▶](6-3-filesystem.md)

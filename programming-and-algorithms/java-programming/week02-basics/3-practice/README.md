@@ -1,6 +1,8 @@
 # 2주차 실습
 
-[🏠 2주차 학습 가이드](../README.md)
+[🏠 2주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/2-1-program-structure-console-io-import.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · **[🧪 실습](README.md)** · [📮 과제](../4-assignment/README.md)
+
+[◀ 2주차 퀴즈](../2-quiz/README.md) · 다음: [2주차 실습 · expressions ▶](expressions/README.md)
 
 ## [expressions/](expressions/README.md) · 수식
 
@@ -19,3 +21,8 @@
 | [Literal.java](variables/README.md#리터럴-지역-변수-초기화-scanner) | 리터럴, 지역 변수 초기화, Scanner, import |
 | [PersonInfo.java](variables/README.md#이름-나이-키-몸무게-입력-및-출력-printf) | 이름, 나이, 키, 몸무게 입력 및 출력 (`printf`) |
 
+---
+
+[🏠 2주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/2-1-program-structure-console-io-import.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · **[🧪 실습](README.md)** · [📮 과제](../4-assignment/README.md)
+
+[◀ 2주차 퀴즈](../2-quiz/README.md) · 다음: [2주차 실습 · expressions ▶](expressions/README.md)

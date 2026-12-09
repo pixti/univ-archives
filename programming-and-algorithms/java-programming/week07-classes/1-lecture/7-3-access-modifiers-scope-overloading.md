@@ -1,6 +1,8 @@
 # 7-3. 클래스 3: 필드 접근자 · 변수의 유효 범위 · 메소드 중복정의
 
-[🏠 7주차 학습 가이드](../README.md) · [◀ 7-2. 클래스 2: this 키워드 · 정적 필드 · 정적 메소드](7-2-this-static-fields-static-methods.md) · 다음: [7-4. 클래스 4: 메소드 인수 전달 · 배열 인수 · 명령행 인수 ▶](7-4-argument-passing-command-line-arguments.md)
+[🏠 7주차 학습 가이드](../README.md) · **[📖 강의 노트](7-1-class-definition-fields-methods.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 7-2. 클래스 2: this 키워드 · 정적 필드 · 정적 메소드](7-2-this-static-fields-static-methods.md) · 다음: [7-4. 클래스 4: 메소드 인수 전달 · 배열 인수 · 명령행 인수 ▶](7-4-argument-passing-command-line-arguments.md)
 
 > 관련 코드: [`code/StudentScorePrivate.java`](code/StudentScorePrivate.java), [`code/MyRectangleTest.java`](code/MyRectangleTest.java), [`code/VariableScopeTest.java`](code/VariableScopeTest.java), [`code/MyIntegerTest.java`](code/MyIntegerTest.java), [`2-quiz/ClassQuiz.java`](../2-quiz/ClassQuiz.java) (2, 3, 4, 5번)
 
@@ -448,3 +450,9 @@ System.out.println(sum() + " " + sum(1, 2, 3) + " " + sum(new int[]{4, 5}));
 `A`와 같은 패키지의 클래스, 그리고 다른 패키지에 있더라도 `A`를 **상속한 자식 클래스**이다.
 
 </details>
+
+---
+
+[🏠 7주차 학습 가이드](../README.md) · **[📖 강의 노트](7-1-class-definition-fields-methods.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 7-2. 클래스 2: this 키워드 · 정적 필드 · 정적 메소드](7-2-this-static-fields-static-methods.md) · 다음: [7-4. 클래스 4: 메소드 인수 전달 · 배열 인수 · 명령행 인수 ▶](7-4-argument-passing-command-line-arguments.md)

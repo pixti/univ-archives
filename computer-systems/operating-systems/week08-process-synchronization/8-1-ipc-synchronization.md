@@ -137,3 +137,7 @@ sequenceDiagram
 | **언어 수준 동기화** | Java `synchronized`(융합프로젝트 [12-2](../../convergence-project/week12-multithreading/12-2-thread-synchronization.md#3-synchronized)), Python `threading.Lock`, C# `lock` | 간단하고 읽기 쉬움 | 언어에 종속 |
 
 - 상세 → [8-2. 임계 구역 문제 해결 방법](8-2-critical-section-solutions.md)
+
+---
+
+[🏠 8주차 학습 가이드](README.md) · 다음: [8-2. 임계 구역 문제 해결 방법 ▶](8-2-critical-section-solutions.md)

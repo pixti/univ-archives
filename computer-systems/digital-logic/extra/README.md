@@ -33,3 +33,7 @@ flowchart LR
 - 8.7의 설정 · 유지 시간과 최대 클록 주파수는 Ch.10 카운터의 동작 속도 계산으로 이어진다.
 - Ch.9의 여기표와 설계 과정은 Ch.10의 동기식 카운터 설계에 그대로 쓰인다.
 - Ch.11의 ROM은 [11주차 디코더](../week11-decoders-and-encoders/11-1-decoders.md)와 OR 게이트, SRAM은 [13주차 래치](../week13-latches-sr-d-flipflops/13-1-sr-latches.md)로 만든다.
+
+---
+
+[🏠 논리회로](../README.md)

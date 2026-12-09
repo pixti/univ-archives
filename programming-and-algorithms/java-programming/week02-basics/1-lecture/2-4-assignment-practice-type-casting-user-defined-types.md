@@ -1,6 +1,8 @@
 # 2-4. 변수와 자료형 4: 대입문 실습 · 자료형 변환 · 사용자 정의 자료형
 
-[🏠 2주차 학습 가이드](../README.md) · [◀ 2-3. 변수와 자료형 3: 리터럴 · 기호 상수 · 대입문](2-3-literals-symbolic-constants-assignment.md) · 다음: [2-5. 수식 1: 수식 · 산술 연산자 ▶](2-5-expressions-arithmetic-operators.md)
+[🏠 2주차 학습 가이드](../README.md) · **[📖 강의 노트](2-1-program-structure-console-io-import.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 2-3. 변수와 자료형 3: 리터럴 · 기호 상수 · 대입문](2-3-literals-symbolic-constants-assignment.md) · 다음: [2-5. 수식 1: 수식 · 산술 연산자 ▶](2-5-expressions-arithmetic-operators.md)
 
 > 관련 코드: [`code/SayHello.java`](code/SayHello.java), [`code/Assignment.java`](code/Assignment.java), [`4-assignment/variables/Test1.java`](../4-assignment/variables/Test1.java)
 
@@ -307,3 +309,9 @@ int s4 = s1 + s2;     // ⑤
 `char up = (char) (ch - 32);` 또는 `(char) (ch - 'a' + 'A')` — `char - int`의 결과는 `int`이므로 `char`에 넣으려면 강제 형변환이 필요하다.
 
 </details>
+
+---
+
+[🏠 2주차 학습 가이드](../README.md) · **[📖 강의 노트](2-1-program-structure-console-io-import.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 2-3. 변수와 자료형 3: 리터럴 · 기호 상수 · 대입문](2-3-literals-symbolic-constants-assignment.md) · 다음: [2-5. 수식 1: 수식 · 산술 연산자 ▶](2-5-expressions-arithmetic-operators.md)

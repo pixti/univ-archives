@@ -335,3 +335,7 @@ function mycd {
 - 바로 적용: `source ~/.bashrc` (또는 `. ~/.bashrc`)
 
 </details>
+
+---
+
+[🏠 8주차 학습 가이드](README.md) · [◀ 8-1. Shell 개요](8-1-shell-overview.md) · 다음: [8-3. vi 편집기 ▶](8-3-vi-editor.md)

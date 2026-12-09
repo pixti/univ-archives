@@ -34,3 +34,7 @@
 ## 과제
 
 - **과제 #4: 페이지 교체 알고리즘 구현** — FIFO, OPT, LRU, LFU, Clock(+ 2차 기회)의 Hit · Fault 개수와 차트를 출력하는 Python 프로그램이다. → [Page-fault-algorithm](../assignment/Page-fault-algorithm/README.md)
+
+---
+
+[🏠 운영체제](../README.md)

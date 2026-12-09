@@ -54,3 +54,7 @@
 ## 과제 #1: LINUX 설치 확인
 
 - Ubuntu 설치 화면과 `uname -a`, `pwd`, `date`, `who` 실행 결과를 캡처해 제출한다. 자세한 내용은 [1-3의 과제 #1](1-3-virtualbox-ubuntu-setup.md#5-과제-1-linux-설치-확인)에 있다.
+
+---
+
+[🏠 오픈소스소프트웨어](../README.md)

@@ -54,3 +54,7 @@
 - 스위치가 스위치 테이블을 스스로 채우는 자가 학습과 필터링 · 포워딩은 [14-3 이더넷 스위치](../week14-link-layer/14-3-mac-arp-ethernet-switch.md#4-이더넷-스위치)에서 다룬다.
 
 - 가정에서 쓰는 **공유기**는 여러 장치를 연결하는 스위치 기능(1·2계층)에 더해 라우터와 NAT 기능(3계층), 무선 AP 기능을 함께 갖춘 장치이다.
+
+---
+
+[🏠 2주차 학습 가이드](README.md) · [◀ 2-2. OSI 7계층 모델](2-2-osi-7-layer-model.md) · 다음: [2-4. 네트워크 분류와 프로토콜 ▶](2-4-network-classification-and-protocols.md)

@@ -307,3 +307,7 @@ RX message(4): Good bye
 | `write()`/`send()` 1번 ↔ `read()`/`receive()` 1번 | 보장 안 됨 | 같다 |
 | 응용이 할 일 | 구분자, 길이 정보(TLV) 등으로 경계를 직접 구현 | 없음 (단, 버퍼보다 큰 데이터는 잘린다) |
 | 정해진 길이만큼 받기 | `read()` 반복, `readNBytes()`, `readFully()` | 해당 없음 |
+
+---
+
+[🏠 10주차 학습 가이드](README.md) · 다음: [10-2. TCP 소켓 종료 ▶](10-2-socket-close-and-half-close.md)

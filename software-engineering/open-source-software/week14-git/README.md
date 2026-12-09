@@ -49,3 +49,7 @@
   - Stage한 뒤 다시 수정한 파일은 Staged이면서 Modified인 상태가 된다.
   - `git diff`는 워킹 디렉터리와 Staging Area를, `git diff --staged`는 Staging Area와 마지막 커밋을 비교한다.
   - `git rm --cached`는 실제 파일은 남기고 관리 대상에서만 제외한다.
+
+---
+
+[🏠 오픈소스소프트웨어](../README.md)

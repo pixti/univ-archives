@@ -78,3 +78,7 @@ printf 'localhost\n' | java -Dstdout.encoding=UTF-8 InetAddress_Example.java
 
 - 복사 예제는 **`code/` 폴더에서** 실행해야 입력 파일 `test.txt`(같은 폴더, 5.4MB, MS949)를 찾는다. 실행하면 `copy.txt`가 생기며 지워도 된다.
 - 키보드로 직접 입력하려면 `printf … |` 없이 실행한다. `InetAddress_Example`에 실제 도메인을 넣으면 인터넷 연결이 필요하고 결과는 네트워크마다 다르다.
+
+---
+
+[🏠 융합프로젝트](../README.md)

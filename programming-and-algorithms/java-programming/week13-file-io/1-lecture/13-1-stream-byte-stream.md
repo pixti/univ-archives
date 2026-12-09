@@ -1,6 +1,8 @@
 # 13-1. 파일 1: 스트림과 바이트 스트림 클래스
 
-[🏠 13주차 학습 가이드](../README.md) · 다음: [13-2. 파일 2: 문자 스트림과 버퍼 스트림 ▶](13-2-char-stream-buffer-stream.md)
+[🏠 13주차 학습 가이드](../README.md) · **[📖 강의 노트](13-1-stream-byte-stream.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/files1/README.md) · [📮 과제](../4-assignment/files1/README.md)
+
+[◀ 13주차 학습 가이드: 파일 입출력](../README.md) · 다음: [13-2. 파일 2: 문자 스트림과 버퍼 스트림 ▶](13-2-char-stream-buffer-stream.md)
 
 > 관련 코드: [`code/FileInputStreamTest.java`](code/FileInputStreamTest.java), [`code/FileStreamTest.java`](code/FileStreamTest.java), [`code/DataStreamTest.java`](code/DataStreamTest.java)
 
@@ -424,3 +426,9 @@ try (DataInputStream d = new DataInputStream(new FileInputStream(f))) {
 2. `finally` 안에서 다시 `try-catch`로 `close()`를 감싸는 긴 코드가 필요 없어 짧고 읽기 쉽다.
 
 </details>
+
+---
+
+[🏠 13주차 학습 가이드](../README.md) · **[📖 강의 노트](13-1-stream-byte-stream.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/files1/README.md) · [📮 과제](../4-assignment/files1/README.md)
+
+[◀ 13주차 학습 가이드: 파일 입출력](../README.md) · 다음: [13-2. 파일 2: 문자 스트림과 버퍼 스트림 ▶](13-2-char-stream-buffer-stream.md)

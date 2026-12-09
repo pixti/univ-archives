@@ -1,6 +1,8 @@
 # 2주차 과제 · expressions
 
-[🏠 2주차 학습 가이드](../../README.md)
+[🏠 2주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/2-1-program-structure-console-io-import.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · **[📮 과제](../README.md)**
+
+[◀ 2주차 과제](../README.md) · 다음: [2주차 과제 · variables ▶](../variables/README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -248,4 +250,6 @@ public class DigitSplit {
 
 ---
 
-[🏠 2주차 학습 가이드](../../README.md)
+[🏠 2주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/2-1-program-structure-console-io-import.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · **[📮 과제](../README.md)**
+
+[◀ 2주차 과제](../README.md) · 다음: [2주차 과제 · variables ▶](../variables/README.md)

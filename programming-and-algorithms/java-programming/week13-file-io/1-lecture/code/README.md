@@ -1,6 +1,8 @@
 # 13주차 강의 예제 코드
 
-[🏠 13주차 학습 가이드](../../README.md)
+[🏠 13주차 학습 가이드](../../README.md) · [📖 강의 노트](../13-1-stream-byte-stream.md) · **[💻 예제 코드](README.md)** · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/files1/README.md) · [📮 과제](../../4-assignment/files1/README.md)
+
+[◀ 13-7. 파일 7: 파일 관리 (File 클래스)](../13-7-file-class.md) · 다음: [13주차 퀴즈 ▶](../../2-quiz/README.md)
 
 강의 노트([`1-lecture/`](../))에 나온 코드를 실행할 수 있는 파일로 정리하였다. 노트로 개념을 먼저 익힌 뒤, 여기서 코드를 실행하며 결과를 확인한다.
 
@@ -929,3 +931,9 @@ b.txt	파일 크기: 12	수정한 시간: 12월 09 수 09:56:35
 ```
 
 - 수정한 시간은 실행하는 컴퓨터와 시각에 따라 다르다.
+
+---
+
+[🏠 13주차 학습 가이드](../../README.md) · [📖 강의 노트](../13-1-stream-byte-stream.md) · **[💻 예제 코드](README.md)** · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/files1/README.md) · [📮 과제](../../4-assignment/files1/README.md)
+
+[◀ 13-7. 파일 7: 파일 관리 (File 클래스)](../13-7-file-class.md) · 다음: [13주차 퀴즈 ▶](../../2-quiz/README.md)

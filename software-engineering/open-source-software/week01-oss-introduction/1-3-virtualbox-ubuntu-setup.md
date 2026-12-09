@@ -255,3 +255,7 @@ $ sudo adduser oss vboxsf
 4. `who`
 
 </details>
+
+---
+
+[🏠 1주차 학습 가이드](README.md) · [◀ 1-2. 솔루션 맵, 기업, 커뮤니티](1-2-solution-map-companies-community.md) · 다음 주차: [3주차 LINUX 개요 ▶](../week03-linux-introduction/README.md)

@@ -1,6 +1,8 @@
 # 12주차 실습 · collections1
 
-[🏠 12주차 학습 가이드](../../README.md)
+[🏠 12주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/12-1-generic-classes-methods-wildcards.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · **[🧪 실습](README.md)** · [📮 과제](../../4-assignment/collections1/README.md)
+
+[◀ 12주차 퀴즈](../../2-quiz/README.md) · 다음: [12주차 실습 · collections2 ▶](../collections2/README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -1335,4 +1337,6 @@ return Integer.compare(this.price, other.price);  // 이 방식이 더 안전함
 
 ---
 
-[🏠 12주차 학습 가이드](../../README.md)
+[🏠 12주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/12-1-generic-classes-methods-wildcards.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · **[🧪 실습](README.md)** · [📮 과제](../../4-assignment/collections1/README.md)
+
+[◀ 12주차 퀴즈](../../2-quiz/README.md) · 다음: [12주차 실습 · collections2 ▶](../collections2/README.md)

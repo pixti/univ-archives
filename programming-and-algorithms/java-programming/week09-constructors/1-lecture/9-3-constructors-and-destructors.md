@@ -1,6 +1,8 @@
 # 9-3. 생성자와 소멸자
 
-[🏠 9주차 학습 가이드](../README.md) · [◀ 9-2. 열거형 (Enumerations)](9-2-enumeration.md) · 다음 주차: [10주차 상속 (접근 제어 · 재정의 · 추상 클래스 · 인터페이스 · 바인딩 · Wrapper) ▶](../../week10-inheritance/README.md)
+[🏠 9주차 학습 가이드](../README.md) · **[📖 강의 노트](9-1-date-and-time.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 9-2. 열거형 (Enumerations)](9-2-enumeration.md) · 다음: [9주차 강의 예제 코드 ▶](code/README.md)
 
 > 관련 코드: [`code/ConstructorExample.java`](code/ConstructorExample.java), [`code/StudentScoreTest.java`](code/StudentScoreTest.java), [`code/CatOverloading.java`](code/CatOverloading.java), [`code/MyRectangleTest.java`](code/MyRectangleTest.java), [`code/MyRectangleThisTest.java`](code/MyRectangleThisTest.java), [`code/FieldInitTest.java`](code/FieldInitTest.java), [`code/FinalizeTest.java`](code/FinalizeTest.java), [`2-quiz/ConstructorQuiz.java`](../2-quiz/ConstructorQuiz.java)
 
@@ -666,3 +668,9 @@ class Square {
 ```
 
 </details>
+
+---
+
+[🏠 9주차 학습 가이드](../README.md) · **[📖 강의 노트](9-1-date-and-time.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 9-2. 열거형 (Enumerations)](9-2-enumeration.md) · 다음: [9주차 강의 예제 코드 ▶](code/README.md)

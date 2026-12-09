@@ -1,6 +1,8 @@
 # 4-1. 반복문 1: while 문
 
-[🏠 4주차 학습 가이드](../README.md) · 다음: [4-2. 반복문 2: do-while 문 ▶](4-2-do-while-loop.md)
+[🏠 4주차 학습 가이드](../README.md) · **[📖 강의 노트](4-1-while-loop.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 4주차 학습 가이드: 반복문](../README.md) · 다음: [4-2. 반복문 2: do-while 문 ▶](4-2-do-while-loop.md)
 
 > 관련 코드: [`code/WhileTable.java`](code/WhileTable.java), [`code/WhileSum.java`](code/WhileSum.java), [`code/WhileProduct.java`](code/WhileProduct.java), [`code/MultiplicationTableWhile.java`](code/MultiplicationTableWhile.java), [`code/ContinueQuestion.java`](code/ContinueQuestion.java), [`code/ScoreProcessing.java`](code/ScoreProcessing.java), [`code/MenuCalculatorWhile.java`](code/MenuCalculatorWhile.java), [`code/NumberGuessing.java`](code/NumberGuessing.java)
 
@@ -520,3 +522,9 @@ if (cnt > 0) System.out.println(cnt + "개, 평균 " + (double) sum / cnt);
 개수가 0이면 0으로 나누게 되므로 따로 처리한다.
 
 </details>
+
+---
+
+[🏠 4주차 학습 가이드](../README.md) · **[📖 강의 노트](4-1-while-loop.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 4주차 학습 가이드: 반복문](../README.md) · 다음: [4-2. 반복문 2: do-while 문 ▶](4-2-do-while-loop.md)

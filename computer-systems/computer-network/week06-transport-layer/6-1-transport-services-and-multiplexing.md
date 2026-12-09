@@ -194,3 +194,7 @@ flowchart LR
 | 상대 정보 저장 | 저장하지 않는다. 그래서 응용 프로그램이 데이터를 보낼 때마다 목적지를 지정해야 한다. | 연결을 맺을 때 누구와 통신하는지 소켓에 저장한다. 그 뒤로는 데이터만 넘기면 된다. |
 
 > 💡 **융합프로젝트 실습:** 소켓(IP + 포트)으로 다중화 · 역다중화되는 모습을 자바 `Socket` · `ServerSocket`으로 확인한다 → [7-1 소켓 프로그래밍 절차](../../convergence-project/week07-tcp-client/7-1-java-net-and-socket-procedure.md) · [9-1 TCP 서버](../../convergence-project/week09-tcp-server-udp/9-1-tcp-server.md)
+
+---
+
+[🏠 6\~7주차 학습 가이드](README.md) · 다음: [6-2. UDP와 체크섬 ▶](6-2-udp-and-checksum.md)

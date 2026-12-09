@@ -212,3 +212,7 @@ flowchart LR
 | 아래 경로 | E1 + E1 + E1 + Fast Ethernet | 48 + 48 + 48 + 1 = **145** |
 
 - 홉 수는 아래 경로가 더 많지만, OSPF는 비용이 작은 **아래 경로**를 선택한다. RIP라면 홉 수가 적은 위 경로를 선택한다.
+
+---
+
+[🏠 12주차 학습 가이드](README.md) · [◀ 12-1. 라우팅 테이블과 정적·디폴트 라우팅](12-1-routing-table-and-static-default.md) · 다음 주차: [13주차 동적 라우팅 프로토콜 (RIP, OSPF, BGP) ▶](../week13-dynamic-routing/README.md)

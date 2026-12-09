@@ -1,6 +1,8 @@
 # 11주차 강의 예제 코드
 
-[🏠 11주차 학습 가이드](../../README.md)
+[🏠 11주차 학습 가이드](../../README.md) · [📖 강의 노트](../11-1-exception-handling-basics-order.md) · **[💻 예제 코드](README.md)** · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · [📮 과제](../../4-assignment/README.md)
+
+[◀ 11-2. 예외처리 2: checked 예외 · unchecked 예외 · 사용자 정의 예외](../11-2-checked-unchecked-custom-exceptions.md) · 다음: [11주차 퀴즈 ▶](../../2-quiz/README.md)
 
 강의 노트([`1-lecture/`](../))에 나온 코드를 실행할 수 있는 파일로 정리하였다. 노트로 개념을 먼저 익힌 뒤, 여기서 코드를 실행하며 결과를 확인한다.
 
@@ -626,4 +628,6 @@ Exception in thread "main" MyException: 사용자 정의 예외
 
 ---
 
-[🏠 11주차 학습 가이드](../../README.md)
+[🏠 11주차 학습 가이드](../../README.md) · [📖 강의 노트](../11-1-exception-handling-basics-order.md) · **[💻 예제 코드](README.md)** · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · [📮 과제](../../4-assignment/README.md)
+
+[◀ 11-2. 예외처리 2: checked 예외 · unchecked 예외 · 사용자 정의 예외](../11-2-checked-unchecked-custom-exceptions.md) · 다음: [11주차 퀴즈 ▶](../../2-quiz/README.md)

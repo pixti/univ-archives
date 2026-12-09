@@ -335,3 +335,7 @@ src/main/java/org/example/
 ```
 
 슬라이드는 `persistence.dao`처럼 `org.example` 없이 패키지를 적었고, 실제 프로젝트는 `org.example.persistence.dao`이다. 슬라이드 29의 프로젝트 트리에는 `java/` 바로 아래에 `DSConnection` 클래스도 보이고, 슬라이드 31 · 36의 트리에는 그 자리에 `persistence/PooledDataSource`가 있다. 둘 다 DB 연결을 맡는 클래스이다. 2주차 슬라이드의 DAO는 이것을 쓰지 않고 `DriverManager`로 직접 연결하며, `PooledDataSource`는 3주차 커넥션 풀에서 만든다. 3주차에 커넥션 풀(`persistence/PooledDataSource.java`)이 추가된 최종 프로젝트는 → [예제 코드 `code/`](code/README.md)
+
+---
+
+[🏠 2주차 학습 가이드](README.md) · [◀ 2-1. JDBC 프로그래밍](2-1-jdbc-programming.md) · 다음 주차: [3주차 커넥션 풀과 트랜잭션 ▶](../week03-dbcp-transaction/README.md)
