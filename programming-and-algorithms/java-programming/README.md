@@ -39,8 +39,9 @@
 | 10 | [상속](week10-inheritance/README.md) | 접근 제어, 메소드 재정의, 생성자 호출 순서, 추상 클래스, 인터페이스, 바인딩, 익명 클래스, 형변환, Wrapper |
 | 11 | [예외 처리](week11-exceptions/README.md) | try-catch-finally, 다중 catch, checked / unchecked, 사용자 정의 예외, throw · throws, 상속 추가 실습 |
 | 12 | [지네릭과 컬렉션](week12-generics/README.md) | 지네릭 클래스 · 메소드, 와일드카드(`?` · `? extends` · `? super`), Iterator, Set(HashSet · TreeSet), List(ArrayList · Vector · Stack), Queue(PriorityQueue · LinkedList), Map(HashMap · TreeMap · LinkedHashMap), `Comparable` · `Comparator` |
+| 13 | [파일 입출력](week13-file-io/README.md) | 스트림, 바이트 스트림(`FileInputStream` · `DataOutputStream`), 문자 스트림과 인코딩(`OutputStreamWriter` · `FileReader`), 버퍼 스트림, `Scanner` · `PrintWriter`, 토큰 분리(`split` · `useDelimiter`), 객체 직렬화, `File` 클래스 |
 
-8주차 정리는 따로 없다. 13주차(파일 입출력)는 강의 자료만 있고 아직 정리하지 않았다.
+8주차 정리는 따로 없다. 13주차는 13 · 14주차 수업의 파일 입출력(`파일1` \~ `파일7`)을 한 주차로 묶었다.
 
 ## 코드 실행
 

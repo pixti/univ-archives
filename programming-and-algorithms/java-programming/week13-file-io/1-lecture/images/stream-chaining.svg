@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-9.5 8.0 779.0 298.4" width="779" height="298">
+<rect x="-9.5" y="8.0" width="779.0" height="298.4" fill="white"/>
+<rect x="20" y="20" width="150" height="58" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.4"/>
+<text x="95.0" y="42" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">자바 프로그램</text>
+<text x="95.0" y="62" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">int · double · String</text>
+<rect x="190" y="20" width="190" height="58" rx="6" stroke="#f08c00" fill="#fff9db" stroke-width="1.4"/>
+<text x="285.0" y="42" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#f08c00" font-weight="bold">DataOutputStream</text>
+<text x="285.0" y="62" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">기본형 → 바이트 (고수준)</text>
+<rect x="400" y="20" width="190" height="58" rx="6" stroke="#e8590c" fill="#fff4e6" stroke-width="1.4"/>
+<text x="495.0" y="42" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">FileOutputStream</text>
+<text x="495.0" y="62" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">바이트 → 파일 (저수준)</text>
+<rect x="610" y="20" width="120" height="58" rx="6" stroke="#212529" fill="#f1f3f5" stroke-width="1.4"/>
+<text x="670.0" y="42" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">파일</text>
+<text x="670.0" y="62" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">test2.dat</text>
+<line x1="170" y1="49" x2="190" y2="49" stroke="#212529" stroke-width="1.4"/>
+<path d="M190,49 L182.9,52.8 L182.9,45.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<line x1="380" y1="49" x2="400" y2="49" stroke="#212529" stroke-width="1.4"/>
+<path d="M400,49 L392.9,52.8 L392.9,45.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<line x1="590" y1="49" x2="610" y2="49" stroke="#212529" stroke-width="1.4"/>
+<path d="M610,49 L602.9,52.8 L602.9,45.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<rect x="20" y="110" width="150" height="58" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.4"/>
+<text x="95.0" y="132" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">자바 프로그램</text>
+<text x="95.0" y="152" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">&quot;한글 32.3&quot;</text>
+<rect x="190" y="110" width="190" height="58" rx="6" stroke="#f08c00" fill="#fff9db" stroke-width="1.4"/>
+<text x="285.0" y="132" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#f08c00" font-weight="bold">OutputStreamWriter</text>
+<text x="285.0" y="152" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">문자 → 인코딩된 바이트</text>
+<rect x="400" y="110" width="190" height="58" rx="6" stroke="#e8590c" fill="#fff4e6" stroke-width="1.4"/>
+<text x="495.0" y="132" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">FileOutputStream</text>
+<text x="495.0" y="152" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">바이트 → 파일</text>
+<rect x="610" y="110" width="120" height="58" rx="6" stroke="#212529" fill="#f1f3f5" stroke-width="1.4"/>
+<text x="670.0" y="132" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">파일</text>
+<text x="670.0" y="152" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">hangul.txt</text>
+<line x1="170" y1="139" x2="190" y2="139" stroke="#212529" stroke-width="1.4"/>
+<path d="M190,139 L182.9,142.8 L182.9,135.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<line x1="380" y1="139" x2="400" y2="139" stroke="#212529" stroke-width="1.4"/>
+<path d="M400,139 L392.9,142.8 L392.9,135.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<line x1="590" y1="139" x2="610" y2="139" stroke="#212529" stroke-width="1.4"/>
+<path d="M610,139 L602.9,142.8 L602.9,135.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<rect x="20" y="200" width="150" height="58" rx="6" stroke="#212529" fill="#f1f3f5" stroke-width="1.4"/>
+<text x="95.0" y="222" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">파일</text>
+<text x="95.0" y="242" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">test.txt</text>
+<rect x="190" y="200" width="190" height="58" rx="6" stroke="#e8590c" fill="#fff4e6" stroke-width="1.4"/>
+<text x="285.0" y="222" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">FileReader</text>
+<text x="285.0" y="242" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">파일 → 문자 (저수준)</text>
+<rect x="400" y="200" width="190" height="58" rx="6" stroke="#f08c00" fill="#fff9db" stroke-width="1.4"/>
+<text x="495.0" y="222" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#f08c00" font-weight="bold">BufferedReader</text>
+<text x="495.0" y="242" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">readLine() 한 줄씩 (고수준)</text>
+<rect x="610" y="200" width="120" height="58" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.4"/>
+<text x="670.0" y="222" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">자바 프로그램</text>
+<text x="670.0" y="242" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">String line</text>
+<line x1="170" y1="229" x2="190" y2="229" stroke="#212529" stroke-width="1.4"/>
+<path d="M190,229 L182.9,232.8 L182.9,225.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<line x1="380" y1="229" x2="400" y2="229" stroke="#212529" stroke-width="1.4"/>
+<path d="M400,229 L392.9,232.8 L392.9,225.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<line x1="590" y1="229" x2="610" y2="229" stroke="#212529" stroke-width="1.4"/>
+<path d="M610,229 L602.9,232.8 L602.9,225.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<text x="380" y="286" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">new DataOutputStream(new FileOutputStream(&quot;test2.dat&quot;))  :  보조 스트림은 생성자 인수로 저수준 스트림을 감싼다</text>
+</svg>
