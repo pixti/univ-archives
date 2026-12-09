@@ -1,6 +1,8 @@
 # Week 12: 지네릭과 컬렉션 (지네릭 클래스 · 지네릭 메소드 · Set · List · Queue · Map)
 
-[🏠 자바프로그래밍](../README.md)
+[🏠 자바프로그래밍](../README.md) · **12주차 학습 가이드** · [📖 강의 노트](1-lecture/12-1-generic-classes-methods-wildcards.md) · [💻 예제 코드](1-lecture/code/README.md) · [📝 퀴즈](2-quiz/README.md) · [🧪 실습](3-practice/collections1/README.md) · [📮 과제](4-assignment/collections1/README.md)
+
+[◀ 11주차 과제 · inheritance3](../week11-exceptions/4-assignment/inheritance3/README.md) · 다음: [12-1. 지네릭과 컬렉션 1: 지네릭 클래스 · 지네릭 메소드 · 와일드카드 ▶](1-lecture/12-1-generic-classes-methods-wildcards.md)
 
 자바프로그래밍(GA1001) 12주차 정리이다.
 
@@ -135,3 +137,9 @@ java -Dstdout.encoding=UTF-8 -Dstdin.encoding=UTF-8 4-assignment/collections2/Di
 > 💡 **실행할 때마다 결과가 달라지는 파일**
 > - `1-lecture/code/PriorityQueueTest.java`, `3-practice/collections1/RandomListTest.java`, `3-practice/collections1/ArrayListPractice.java`(`shuffle`), `4-assignment/collections2/Lotto.java`는 난수를 쓴다.
 > - `1-lecture/code/HashSetCatTest.java`의 (1) \~ (3)은 `Object`의 `hashCode()`를 쓰므로 출력 순서가 실행 환경에 따라 달라질 수 있다.
+
+---
+
+[🏠 자바프로그래밍](../README.md) · **12주차 학습 가이드** · [📖 강의 노트](1-lecture/12-1-generic-classes-methods-wildcards.md) · [💻 예제 코드](1-lecture/code/README.md) · [📝 퀴즈](2-quiz/README.md) · [🧪 실습](3-practice/collections1/README.md) · [📮 과제](4-assignment/collections1/README.md)
+
+[◀ 11주차 과제 · inheritance3](../week11-exceptions/4-assignment/inheritance3/README.md) · 다음: [12-1. 지네릭과 컬렉션 1: 지네릭 클래스 · 지네릭 메소드 · 와일드카드 ▶](1-lecture/12-1-generic-classes-methods-wildcards.md)

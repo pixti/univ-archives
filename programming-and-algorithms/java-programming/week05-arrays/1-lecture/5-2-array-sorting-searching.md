@@ -1,6 +1,8 @@
 # 5-2. 배열 2: 배열 정렬 · 배열 탐색
 
-[🏠 5주차 학습 가이드](../README.md) · [◀ 5-1. 배열 1: 배열이란? · 배열 선언 및 생성 · 배열 사용](5-1-array-declaration-creation-usage.md) · 다음: [5-3. 배열 3: 배열 복사 · 다차원 배열 ▶](5-3-array-copy-multidimensional-arrays.md)
+[🏠 5주차 학습 가이드](../README.md) · **[📖 강의 노트](5-1-array-declaration-creation-usage.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 5-1. 배열 1: 배열이란? · 배열 선언 및 생성 · 배열 사용](5-1-array-declaration-creation-usage.md) · 다음: [5-3. 배열 3: 배열 복사 · 다차원 배열 ▶](5-3-array-copy-multidimensional-arrays.md)
 
 > 관련 코드: [`code/ArraySort.java`](code/ArraySort.java), [`code/DescendingSort.java`](code/DescendingSort.java), [`code/ScoreSort.java`](code/ScoreSort.java), [`code/BinarySearchTest.java`](code/BinarySearchTest.java), [`code/ScoreSortSearch.java`](code/ScoreSortSearch.java)
 
@@ -427,3 +429,9 @@ System.out.println(Arrays.toString(desc));
 약 10번(2¹⁰ = 1024이므로 절반씩 10번 줄이면 1개). 순차 탐색은 최악의 경우 1024번 비교한다.
 
 </details>
+
+---
+
+[🏠 5주차 학습 가이드](../README.md) · **[📖 강의 노트](5-1-array-declaration-creation-usage.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 5-1. 배열 1: 배열이란? · 배열 선언 및 생성 · 배열 사용](5-1-array-declaration-creation-usage.md) · 다음: [5-3. 배열 3: 배열 복사 · 다차원 배열 ▶](5-3-array-copy-multidimensional-arrays.md)

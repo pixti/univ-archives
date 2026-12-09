@@ -59,3 +59,7 @@ open-source-software/
 ```
 
 - 그림은 대부분 SVG로 그려 각 주차의 `images/`에 두었고, 일부는 Mermaid 다이어그램이다(GitHub에서 바로 렌더링된다).
+
+---
+
+[🏠 소프트웨어 공학](../README.md)

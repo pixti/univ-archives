@@ -60,3 +60,7 @@
 3주차의 최종 프로젝트(`PooledDataSource`, DataSource를 받는 `BoardDAO`, `db.properties`, shadow 플러그인)는 2주차 예제와 같은 프로젝트이다 → [2주차 예제 코드 `code/`](../week02-jdbc-mvc/code/README.md#pooleddatasource-커넥션-풀)
 
 트랜잭션 예제(`BoardService.write`, `MemberDAO`)는 슬라이드의 코드 조각이며 노트의 코드 블록으로 정리하였다.
+
+---
+
+[🏠 융합프로젝트](../README.md)

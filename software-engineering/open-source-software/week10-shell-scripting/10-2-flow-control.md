@@ -566,3 +566,7 @@ done
 ```
 
 </details>
+
+---
+
+[🏠 10주차 학습 가이드](README.md) · [◀ 10-1. 기초](10-1-shell-script-basics.md) · 다음: [10-3. 디버깅과 함수 ▶](10-3-debugging-functions.md)

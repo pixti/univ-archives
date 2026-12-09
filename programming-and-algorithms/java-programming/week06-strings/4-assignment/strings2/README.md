@@ -1,6 +1,8 @@
 # 6주차 과제 · strings2
 
-[🏠 6주차 학습 가이드](../../README.md)
+[🏠 6주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/6-1-string-creation-comparison-search-manipulation.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · **[📮 과제](../README.md)**
+
+[◀ 6주차 과제 · strings1](../strings1/README.md) · 다음: [7주차 학습 가이드: 클래스 ▶](../../../week07-classes/README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -240,4 +242,6 @@ String 클래스에는 "정규식에 일치하는 개수를 세는" 메소드가
 
 ---
 
-[🏠 6주차 학습 가이드](../../README.md)
+[🏠 6주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/6-1-string-creation-comparison-search-manipulation.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · **[📮 과제](../README.md)**
+
+[◀ 6주차 과제 · strings1](../strings1/README.md) · 다음: [7주차 학습 가이드: 클래스 ▶](../../../week07-classes/README.md)

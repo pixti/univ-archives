@@ -1,6 +1,8 @@
 # 7주차 강의 예제 코드
 
-[🏠 7주차 학습 가이드](../../README.md)
+[🏠 7주차 학습 가이드](../../README.md) · [📖 강의 노트](../7-1-class-definition-fields-methods.md) · **[💻 예제 코드](README.md)** · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · [📮 과제](../../4-assignment/README.md)
+
+[◀ 7-6. 클래스 6: 패키지](../7-6-packages.md) · 다음: [7주차 퀴즈 ▶](../../2-quiz/README.md)
 
 강의 노트([`1-lecture/`](../))에 나온 코드를 실행할 수 있는 파일로 정리하였다. 노트로 개념을 먼저 익힌 뒤, 여기서 코드를 실행하며 결과를 확인한다.
 
@@ -1095,4 +1097,6 @@ class MyPointOuter {
 
 ---
 
-[🏠 7주차 학습 가이드](../../README.md)
+[🏠 7주차 학습 가이드](../../README.md) · [📖 강의 노트](../7-1-class-definition-fields-methods.md) · **[💻 예제 코드](README.md)** · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · [📮 과제](../../4-assignment/README.md)
+
+[◀ 7-6. 클래스 6: 패키지](../7-6-packages.md) · 다음: [7주차 퀴즈 ▶](../../2-quiz/README.md)

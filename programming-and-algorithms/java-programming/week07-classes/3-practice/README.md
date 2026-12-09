@@ -1,6 +1,8 @@
 # 7주차 실습
 
-[🏠 7주차 학습 가이드](../README.md)
+[🏠 7주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/7-1-class-definition-fields-methods.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · **[🧪 실습](README.md)** · [📮 과제](../4-assignment/README.md)
+
+[◀ 7주차 퀴즈](../2-quiz/README.md) · 다음: [7주차 실습 · classes1 ▶](classes1/README.md)
 
 ## [classes1/](classes1/README.md) · 클래스(1)
 
@@ -22,3 +24,8 @@
 | [TheaterTest.java](classes2/README.md#3-영화관-좌석-예약-실행-클래스--좌석-관리-클래스) | 3. 영화관 좌석 예약: 실행 클래스 + 좌석 관리 클래스 (개념 정리 1\~5: 클래스와 객체, 필드와 메서드, `private`, `static`, 생성자) |
 | [TheaterSeatsSystem.java](classes2/README.md#4-영화관-좌석-예약-하나의-클래스로-통합) | 4. 영화관 좌석 예약: 하나의 클래스로 통합 (개념 정리 6\~10: 2차원 배열, `this`, 단축 평가, do-while · switch, 3번 vs 4번 설계 비교, ★ 시험 포인트) |
 
+---
+
+[🏠 7주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/7-1-class-definition-fields-methods.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · **[🧪 실습](README.md)** · [📮 과제](../4-assignment/README.md)
+
+[◀ 7주차 퀴즈](../2-quiz/README.md) · 다음: [7주차 실습 · classes1 ▶](classes1/README.md)

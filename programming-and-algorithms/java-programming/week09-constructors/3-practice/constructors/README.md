@@ -1,6 +1,8 @@
 # 9주차 실습 · constructors
 
-[🏠 9주차 학습 가이드](../../README.md)
+[🏠 9주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/9-1-date-and-time.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · **[🧪 실습](../README.md)** · [📮 과제](../../4-assignment/README.md)
+
+[◀ 9주차 실습](../README.md) · 다음: [9주차 실습 · datetime-enum ▶](../datetime-enum/README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -628,4 +630,6 @@ main 마지막 부분에서 arr1을 바꿔도 m1이 그대로인 것을 확인�
 
 ---
 
-[🏠 9주차 학습 가이드](../../README.md)
+[🏠 9주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/9-1-date-and-time.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · **[🧪 실습](../README.md)** · [📮 과제](../../4-assignment/README.md)
+
+[◀ 9주차 실습](../README.md) · 다음: [9주차 실습 · datetime-enum ▶](../datetime-enum/README.md)

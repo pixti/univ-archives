@@ -1,6 +1,8 @@
 # 7-2. 클래스 2: this 키워드 · 정적 필드 · 정적 메소드
 
-[🏠 7주차 학습 가이드](../README.md) · [◀ 7-1. 클래스 1: 클래스 정의 · 필드 · 메소드](7-1-class-definition-fields-methods.md) · 다음: [7-3. 클래스 3: 필드 접근자 · 변수의 유효 범위 · 메소드 중복정의 ▶](7-3-access-modifiers-scope-overloading.md)
+[🏠 7주차 학습 가이드](../README.md) · **[📖 강의 노트](7-1-class-definition-fields-methods.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 7-1. 클래스 1: 클래스 정의 · 필드 · 메소드](7-1-class-definition-fields-methods.md) · 다음: [7-3. 클래스 3: 필드 접근자 · 변수의 유효 범위 · 메소드 중복정의 ▶](7-3-access-modifiers-scope-overloading.md)
 
 > 관련 코드: [`code/MyIntegerThis.java`](code/MyIntegerThis.java), [`code/StaticFieldTest.java`](code/StaticFieldTest.java), [`code/StudentScoreStatic.java`](code/StudentScoreStatic.java), [`code/MyMathDemo.java`](code/MyMathDemo.java), [`2-quiz/ClassQuiz.java`](../2-quiz/ClassQuiz.java) (6, 7, 8번)
 
@@ -374,3 +376,9 @@ double a = MyMath.area(2.0);
 ```
 
 </details>
+
+---
+
+[🏠 7주차 학습 가이드](../README.md) · **[📖 강의 노트](7-1-class-definition-fields-methods.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 7-1. 클래스 1: 클래스 정의 · 필드 · 메소드](7-1-class-definition-fields-methods.md) · 다음: [7-3. 클래스 3: 필드 접근자 · 변수의 유효 범위 · 메소드 중복정의 ▶](7-3-access-modifiers-scope-overloading.md)

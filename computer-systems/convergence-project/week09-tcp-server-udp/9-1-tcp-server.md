@@ -546,3 +546,7 @@ Enter the equation: quit
 - `10 / 3`이 `3`인 것은 정수 나눗셈이기 때문이다.
 
 > ⚠ **주의:** 강의 코드의 계산기 서버는 `10 / 0`(`ArithmeticException`)이나 `a + 3`(`NumberFormatException`)을 받으면 예외를 처리하지 않아 **서버 전체가 종료된다**. 지원하지 않는 연산자(`10 % 3`)에는 `0`을 답한다. 예제 코드에서는 `calculate()`에 `try-catch`와 `default`를 넣어 `error`를 보내도록 고쳤다. → [실행 결과와 수정 내용](code/README.md#계산기-프로그램-calculatorserver_tcp--calculatorclient_tcp)
+
+---
+
+[🏠 9주차 학습 가이드](README.md) · 다음: [9-2. UDP ▶](9-2-udp.md)

@@ -326,3 +326,7 @@ java.net.ConnectException: Connection refused: connect
 ```
 
 > ⚠ **주의 (코드 수정):** 강의 코드의 `finally`는 `cliSocket.close()`를 바로 호출한다. 서버가 없어 `new Socket()`이 실패하면 `cliSocket`이 `null`이므로 `finally`에서 `NullPointerException`이 나서 프로그램이 비정상 종료한다. `if (cliSocket != null)`을 붙여 고쳤다.
+
+---
+
+[🏠 7주차 학습 가이드](../README.md)

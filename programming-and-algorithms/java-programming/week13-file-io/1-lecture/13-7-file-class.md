@@ -1,6 +1,8 @@
 # 13-7. 파일 7: 파일 관리 (File 클래스)
 
-[🏠 13주차 학습 가이드](../README.md) · [◀ 13-6. 파일 6: 객체 직렬화](13-6-serialization.md)
+[🏠 13주차 학습 가이드](../README.md) · **[📖 강의 노트](13-1-stream-byte-stream.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/files1/README.md) · [📮 과제](../4-assignment/files1/README.md)
+
+[◀ 13-6. 파일 6: 객체 직렬화](13-6-serialization.md) · 다음: [13주차 강의 예제 코드 ▶](code/README.md)
 
 > 관련 코드: [`code/FileClassTest.java`](code/FileClassTest.java), [`code/FileInfoTest.java`](code/FileInfoTest.java), [`3-practice/files2/FileClassPractice.java`](../3-practice/files2/FileClassPractice.java)
 
@@ -306,3 +308,9 @@ static long totalSize(File dir) {
 ```
 
 </details>
+
+---
+
+[🏠 13주차 학습 가이드](../README.md) · **[📖 강의 노트](13-1-stream-byte-stream.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/files1/README.md) · [📮 과제](../4-assignment/files1/README.md)
+
+[◀ 13-6. 파일 6: 객체 직렬화](13-6-serialization.md) · 다음: [13주차 강의 예제 코드 ▶](code/README.md)

@@ -1,6 +1,8 @@
 # 2-5. 수식 1: 수식 · 산술 연산자
 
-[🏠 2주차 학습 가이드](../README.md) · [◀ 2-4. 변수와 자료형 4: 대입문 실습 · 자료형 변환 · 사용자 정의 자료형](2-4-assignment-practice-type-casting-user-defined-types.md) · 다음: [2-6. 수식 2: 비트 연산자 · 관계 연산자 ▶](2-6-bitwise-relational-operators.md)
+[🏠 2주차 학습 가이드](../README.md) · **[📖 강의 노트](2-1-program-structure-console-io-import.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 2-4. 변수와 자료형 4: 대입문 실습 · 자료형 변환 · 사용자 정의 자료형](2-4-assignment-practice-type-casting-user-defined-types.md) · 다음: [2-6. 수식 2: 비트 연산자 · 관계 연산자 ▶](2-6-bitwise-relational-operators.md)
 
 > 관련 코드: [`code/IntegerToTime.java`](code/IntegerToTime.java), [`code/SumNAvg.java`](code/SumNAvg.java), [`code/Overflow.java`](code/Overflow.java), [`2-quiz/ExpressionQuiz.java`](../2-quiz/ExpressionQuiz.java)
 
@@ -397,3 +399,9 @@ while (n > 0) {
 `5 / 9`가 정수 나눗셈이라 0이 되기 때문이다. `5.0 / 9 * (f - 32)` 또는 `(f - 32) * 5 / 9.0`처럼 한쪽을 실수로 만든다.
 
 </details>
+
+---
+
+[🏠 2주차 학습 가이드](../README.md) · **[📖 강의 노트](2-1-program-structure-console-io-import.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 2-4. 변수와 자료형 4: 대입문 실습 · 자료형 변환 · 사용자 정의 자료형](2-4-assignment-practice-type-casting-user-defined-types.md) · 다음: [2-6. 수식 2: 비트 연산자 · 관계 연산자 ▶](2-6-bitwise-relational-operators.md)

@@ -1,6 +1,8 @@
 # 3주차 실습
 
-[🏠 3주차 학습 가이드](../README.md)
+[🏠 3주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/3-1-if-statement.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · **[🧪 실습](README.md)** · [📮 과제](../4-assignment/README.md)
+
+[◀ 3주차 퀴즈](../2-quiz/README.md) · 다음: [3주차 실습 · conditionals1 ▶](conditionals1/README.md)
 
 ## [conditionals1/](conditionals1/README.md) · 조건문1
 
@@ -21,3 +23,8 @@
 | [IncomeTax.java](conditionals2/README.md#3-소득세-계산-강제-형변환) | 3. 소득세 계산 (강제 형변환) |
 | [AreaCalculator.java](conditionals2/README.md#4-도형의-면적-switch-변수-범위) | 4. 도형의 면적 (switch, 변수 범위) |
 
+---
+
+[🏠 3주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/3-1-if-statement.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · **[🧪 실습](README.md)** · [📮 과제](../4-assignment/README.md)
+
+[◀ 3주차 퀴즈](../2-quiz/README.md) · 다음: [3주차 실습 · conditionals1 ▶](conditionals1/README.md)

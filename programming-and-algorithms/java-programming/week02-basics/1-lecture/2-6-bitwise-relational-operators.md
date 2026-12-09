@@ -1,6 +1,8 @@
 # 2-6. 수식 2: 비트 연산자 · 관계 연산자
 
-[🏠 2주차 학습 가이드](../README.md) · [◀ 2-5. 수식 1: 수식 · 산술 연산자](2-5-expressions-arithmetic-operators.md) · 다음: [2-7. 수식 3: 논리 연산자 · 축약 대입 연산자 · 조건 연산자 ▶](2-7-logical-compound-assignment-conditional-operators.md)
+[🏠 2주차 학습 가이드](../README.md) · **[📖 강의 노트](2-1-program-structure-console-io-import.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 2-5. 수식 1: 수식 · 산술 연산자](2-5-expressions-arithmetic-operators.md) · 다음: [2-7. 수식 3: 논리 연산자 · 축약 대입 연산자 · 조건 연산자 ▶](2-7-logical-compound-assignment-conditional-operators.md)
 
 > 관련 코드: [`code/BitOperation.java`](code/BitOperation.java), [`code/ShiftOperation.java`](code/ShiftOperation.java), [`code/RelationOperation.java`](code/RelationOperation.java)
 
@@ -272,3 +274,9 @@ m ^= 5;
 `true`, `true`, `true`, `true` — 문자는 유니코드 번호로 비교되고(65 < 97), 정수와 실수를 비교하면 정수가 실수로 바뀐다.
 
 </details>
+
+---
+
+[🏠 2주차 학습 가이드](../README.md) · **[📖 강의 노트](2-1-program-structure-console-io-import.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 2-5. 수식 1: 수식 · 산술 연산자](2-5-expressions-arithmetic-operators.md) · 다음: [2-7. 수식 3: 논리 연산자 · 축약 대입 연산자 · 조건 연산자 ▶](2-7-logical-compound-assignment-conditional-operators.md)

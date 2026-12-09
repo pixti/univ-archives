@@ -1,6 +1,8 @@
 # 9-1. 날짜와 시간 다루기 (DateTime)
 
-[🏠 9주차 학습 가이드](../README.md) · 다음: [9-2. 열거형 (Enumerations) ▶](9-2-enumeration.md)
+[🏠 9주차 학습 가이드](../README.md) · **[📖 강의 노트](9-1-date-and-time.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 9주차 학습 가이드: DateTime · 열거형 · 생성자와 소멸자](../README.md) · 다음: [9-2. 열거형 (Enumerations) ▶](9-2-enumeration.md)
 
 > 관련 코드: [`code/OldDateProblem.java`](code/OldDateProblem.java), [`code/InstantTest.java`](code/InstantTest.java), [`code/LocalDateTimeTest.java`](code/LocalDateTimeTest.java), [`code/ZonedDateTimeTest.java`](code/ZonedDateTimeTest.java), [`code/ElapsedTimeTest.java`](code/ElapsedTimeTest.java), [`3-practice/datetime-enum/`](../3-practice/datetime-enum/) (4\~7번)
 
@@ -408,3 +410,9 @@ System.out.println(Duration.between(s, e).toMillis() + " ms");
 ```
 
 </details>
+
+---
+
+[🏠 9주차 학습 가이드](../README.md) · **[📖 강의 노트](9-1-date-and-time.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 9주차 학습 가이드: DateTime · 열거형 · 생성자와 소멸자](../README.md) · 다음: [9-2. 열거형 (Enumerations) ▶](9-2-enumeration.md)

@@ -379,3 +379,7 @@ public static int bytesToInt(byte[] data) {
 | 길이 | 약 2\~10배 길다 | 필요한 만큼만 |
 | 다른 언어와 통신 | 불가 | 가능 (형식만 맞추면 된다) |
 | 주의 | `serialVersionUID` 일치, `ObjectOutputStream` 먼저 생성, `transient` 제외 | 바이트 순서, `byte`의 부호, 헤더 → 바디 두 번 수신 |
+
+---
+
+[🏠 10주차 학습 가이드](README.md) · [◀ 10-2. TCP 소켓 종료](10-2-socket-close-and-half-close.md) · 다음: [10-4. 소켓 옵션 ▶](10-4-socket-options.md)

@@ -1,6 +1,8 @@
 # 6-2. 문자열 2: 문자열 분리 (split) · 문자열 포맷 · String 실습
 
-[🏠 6주차 학습 가이드](../README.md) · [◀ 6-1. 문자열 1: String 클래스 (생성 · 비교 · 검색 · 조작)](6-1-string-creation-comparison-search-manipulation.md) · 다음: [6-3. 문자열 3: StringBuilder 클래스 ▶](6-3-stringbuilder.md)
+[🏠 6주차 학습 가이드](../README.md) · **[📖 강의 노트](6-1-string-creation-comparison-search-manipulation.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 6-1. 문자열 1: String 클래스 (생성 · 비교 · 검색 · 조작)](6-1-string-creation-comparison-search-manipulation.md) · 다음: [6-3. 문자열 3: StringBuilder 클래스 ▶](6-3-stringbuilder.md)
 
 > 관련 코드: [`code/SplitTest.java`](code/SplitTest.java), [`code/FormatTest.java`](code/FormatTest.java), [`code/IDPassword.java`](code/IDPassword.java), [`code/SearchReplace.java`](code/SearchReplace.java), [`code/VariableSum.java`](code/VariableSum.java), [`2-quiz/StringQuiz.java`](../2-quiz/StringQuiz.java)
 
@@ -274,3 +276,9 @@ for (String t : line.trim().split("\\s+"))
 둘 다 같은 형식 문자열을 쓴다. `printf`는 화면에 바로 출력하고, `String.format`은 출력하지 않고 만든 **문자열을 돌려준다**.
 
 </details>
+
+---
+
+[🏠 6주차 학습 가이드](../README.md) · **[📖 강의 노트](6-1-string-creation-comparison-search-manipulation.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 6-1. 문자열 1: String 클래스 (생성 · 비교 · 검색 · 조작)](6-1-string-creation-comparison-search-manipulation.md) · 다음: [6-3. 문자열 3: StringBuilder 클래스 ▶](6-3-stringbuilder.md)

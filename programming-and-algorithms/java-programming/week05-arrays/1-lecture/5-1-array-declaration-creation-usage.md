@@ -1,6 +1,8 @@
 # 5-1. 배열 1: 배열이란? · 배열 선언 및 생성 · 배열 사용
 
-[🏠 5주차 학습 가이드](../README.md) · 다음: [5-2. 배열 2: 배열 정렬 · 배열 탐색 ▶](5-2-array-sorting-searching.md)
+[🏠 5주차 학습 가이드](../README.md) · **[📖 강의 노트](5-1-array-declaration-creation-usage.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 5주차 학습 가이드: 배열](../README.md) · 다음: [5-2. 배열 2: 배열 정렬 · 배열 탐색 ▶](5-2-array-sorting-searching.md)
 
 > 관련 코드: [`code/ArrayBasics.java`](code/ArrayBasics.java), [`code/ReferenceArray.java`](code/ReferenceArray.java), [`code/ArrayTypicalUsage.java`](code/ArrayTypicalUsage.java), [`code/ReadIntoArray.java`](code/ReadIntoArray.java), [`code/ScoreStatistics.java`](code/ScoreStatistics.java), [`2-quiz/ArrayQuiz.java`](../2-quiz/ArrayQuiz.java)
 
@@ -368,3 +370,9 @@ list[0].setName("홍길동");
 1, 2, 4 — 선언에는 크기를 쓰지 않으며(3번 오류), 초기값을 주면서 크기를 함께 쓸 수 없다(5번 오류).
 
 </details>
+
+---
+
+[🏠 5주차 학습 가이드](../README.md) · **[📖 강의 노트](5-1-array-declaration-creation-usage.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 5주차 학습 가이드: 배열](../README.md) · 다음: [5-2. 배열 2: 배열 정렬 · 배열 탐색 ▶](5-2-array-sorting-searching.md)

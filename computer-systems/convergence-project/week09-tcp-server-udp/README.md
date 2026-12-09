@@ -87,3 +87,7 @@ java -Dstdout.encoding=UTF-8 -Dstdin.encoding=UTF-8 StringBytesCheck.java
   - UDP: `EchoServer_UDP` ↔ `EchoClient_UDP` 또는 `EchoClient_ConnectedUDP`
 - 모든 서버가 포트 5000을 쓰므로 서버는 하나씩만 실행한다. `BindException: Address already in use`가 나면 포트 5000을 쓰는 다른 프로그램을 끝내고 다시 실행한다.
 - 반복 서버 · 채팅 서버 · 계산기 서버 · UDP 서버는 `while (true)`로 계속 기다리므로 `Ctrl + C`로 끝낸다.
+
+---
+
+[🏠 융합프로젝트](../README.md)

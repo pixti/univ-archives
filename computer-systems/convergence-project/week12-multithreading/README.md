@@ -75,3 +75,7 @@ java -Dstdout.encoding=UTF-8 -cp out ThreadSync
 - 쓰레드 예제는 **실행할 때마다 출력 순서와 결과가 달라질 수 있다.** 동기화 전(ThreadNonSync)과 후(ThreadSync)를 여러 번 실행해 비교해 본다.
 - `TestThread`, `TestRunnable`은 무한 루프이므로 Ctrl+C로 끝낸다.
 - 서버 · 클라이언트 예제는 모두 `localhost:5000`을 쓴다. **서버를 먼저** 실행한 뒤 다른 터미널에서 클라이언트를 실행한다. 에코 서버와 다중 채팅 서버는 클라이언트를 여러 개 띄워 본다. 다른 서버가 5000번 포트를 쓰고 있으면 `BindException: Address already in use`가 나므로 먼저 끈다.
+
+---
+
+[🏠 융합프로젝트](../README.md)

@@ -36,3 +36,7 @@
 ## 과제
 
 - **과제 #3: CPU 스케줄링 알고리즘 시뮬레이터** — FCFS, SJF, HRN, RR, SRT를 수행하여 간트 차트, 프로세스별 대기 · 반환 시간, 평균을 출력하는 Java 프로그램이다. → [CPU Scheduling Algorithm](../assignment/CPU%20Scheduling%20Algorithm/README.md)
+
+---
+
+[🏠 운영체제](../README.md)

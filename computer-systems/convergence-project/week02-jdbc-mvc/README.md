@@ -82,3 +82,7 @@ java -jar build/libs/jdbc-board-1.0-SNAPSHOT-all.jar
 > 💡 **참고:** Lombok 1.18.36은 JDK 25에서 동작하지 않고(직접 확인), Gradle Wrapper(8.10)도 공식 호환 표 기준으로 JDK 25에서 실행할 수 없다(9.1 이상 필요). IntelliJ의 Gradle JVM을 JDK 17(수업 기준)이나 21로 지정한다. 자세한 내용은 [code/README.md](code/README.md#-실행-방법)에 있다.
 
 2-1의 단일 파일 예제(`DriverManager` 버전)는 1주차 [`JdbcSelectExample.java`](../week01-db-overview/code/README.md)를 참고한다.
+
+---
+
+[🏠 융합프로젝트](../README.md)

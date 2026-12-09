@@ -306,3 +306,7 @@ sequenceDiagram
   - 혼잡 제어
 - 인터넷에서의 구현: UDP, TCP
 - 다음 장: 네트워크 "엣지"(응용, 전송 계층)를 떠나 네트워크 "코어"로 들어간다. 네트워크 계층은 데이터 평면(data plane)과 제어 평면(control plane) 두 장으로 다룬다.
+
+---
+
+[🏠 9주차 학습 가이드](README.md) · [◀ 9-3. 흐름 제어와 연결 관리](9-3-tcp-flow-control-and-connection.md) · 다음 주차: [10주차 IP 주소 ▶](../week10-ip-addressing/README.md)

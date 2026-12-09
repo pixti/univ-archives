@@ -386,3 +386,7 @@ echo "${name}님은 내년에 ${next}살입니다."
 2. `pi=$(echo "scale=10; 4*a(1)" | bc -l)` (`a()`는 수학 라이브러리 함수라 `-l`이 필요하다)
 
 </details>
+
+---
+
+[🏠 10주차 학습 가이드](README.md) · 다음: [10-2. 흐름 제어 ▶](10-2-flow-control.md)

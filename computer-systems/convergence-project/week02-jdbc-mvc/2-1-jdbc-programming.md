@@ -529,3 +529,7 @@ rs.updateRow();                          // 이때 DB에 UPDATE가 실행된다
 > ```
 
 > 💡 **참고:** 어떤 타입을 지원하는지는 드라이버마다 다르다. `conn.getMetaData().supportsResultSetType(ResultSet.TYPE_SCROLL_SENSITIVE)`로 확인할 수 있고, 지원하지 않는 타입을 요청하면 드라이버가 다른 타입으로 바꾸고 `SQLWarning`을 남기기도 한다. 수업에서 쓰는 MySQL Connector/J는 `TYPE_FORWARD_ONLY`(1003)와 `TYPE_SCROLL_INSENSITIVE`(1004)만 지원한다(드라이버 jar의 `supportsResultSetType`을 `javap`로 확인). 그래서 MySQL에서는 `TYPE_SCROLL_SENSITIVE`를 요청해도 위 그림처럼 다른 트랜잭션의 변경이 보이지 않는다.
+
+---
+
+[🏠 2주차 학습 가이드](README.md) · 다음: [2-2. MVC 모델 (DAO · DTO · Service · View) ▶](2-2-mvc-dao-dto.md)

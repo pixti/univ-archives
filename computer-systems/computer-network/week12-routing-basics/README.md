@@ -25,3 +25,7 @@
 - Classful(RIPv1, IGRP)은 서브넷 마스크를 교환하지 않고, Classless(RIPv2, OSPF, EIGRP, IS-IS, BGP)는 교환한다.
 - 여러 프로토콜이 경로를 내면 **관리 거리**가 작은 것을 쓴다(Connected 0, Static 1, OSPF 110, RIP 120).
 - 메트릭: RIP는 **홉 수**(직접 연결 = 0), OSPF는 **대역폭**(10<sup>8</sup> / 인터페이스 bps, 소수점 버림, 1 미만은 1).
+
+---
+
+[🏠 컴퓨터네트워크](../README.md)

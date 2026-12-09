@@ -30,3 +30,7 @@
 - 흐름 제어는 수신 버퍼의 여유 공간(rwnd)으로, 혼잡 제어는 손실 추측(cwnd)으로 한다. 송신 윈도우 = min(rwnd, cwnd).
 - 연결 설정은 SYN → SYN+ACK → ACK의 3-way 핸드셰이크이다. 종료는 FIN/ACK를 양방향으로 주고받으며(4단계, 경우에 따라 3단계), 먼저 close한 쪽은 TIME_WAIT(2 × MSL) 동안 기다린다.
 - 슬로 스타트는 cwnd를 2배씩, 혼잡 회피는 1씩 늘린다. 손실 시 ssthresh = cwnd/2. 타임아웃이면 cwnd = 1(Tahoe·Reno 공통), 3중복 ACK이면 Tahoe는 cwnd = 1, Reno는 cwnd = ssthresh.
+
+---
+
+[🏠 컴퓨터네트워크](../README.md)

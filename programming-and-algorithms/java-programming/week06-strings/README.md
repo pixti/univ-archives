@@ -1,6 +1,8 @@
 # Week 06: 문자열
 
-[🏠 자바프로그래밍](../README.md)
+[🏠 자바프로그래밍](../README.md) · **6주차 학습 가이드** · [📖 강의 노트](1-lecture/6-1-string-creation-comparison-search-manipulation.md) · [💻 예제 코드](1-lecture/code/README.md) · [📝 퀴즈](2-quiz/README.md) · [🧪 실습](3-practice/README.md) · [📮 과제](4-assignment/README.md)
+
+[◀ 5주차 과제 · arrays2](../week05-arrays/4-assignment/arrays2/README.md) · 다음: [6-1. 문자열 1: String 클래스 (생성 · 비교 · 검색 · 조작) ▶](1-lecture/6-1-string-creation-comparison-search-manipulation.md)
 
 자바프로그래밍(GA1001) 6주차 정리이다. 중간고사 범위는 여기까지이다. 7주차 클래스부터는 [기말고사 범위](../week07-classes/README.md)이다.
 
@@ -125,3 +127,9 @@ java -Dstdout.encoding=UTF-8 -Dstdin.encoding=UTF-8 -Dfile.encoding=UTF-8 1-lect
 
 이클립스에서는 `src`의 default package에 파일을 넣고 실행하면 된다.
 실습·과제는 원래 이클립스에서 `Problem.java`, `Main.java`로 작성했던 코드이다. 여기서는 문제 내용에 맞게 클래스 이름을 바꾸었다.
+
+---
+
+[🏠 자바프로그래밍](../README.md) · **6주차 학습 가이드** · [📖 강의 노트](1-lecture/6-1-string-creation-comparison-search-manipulation.md) · [💻 예제 코드](1-lecture/code/README.md) · [📝 퀴즈](2-quiz/README.md) · [🧪 실습](3-practice/README.md) · [📮 과제](4-assignment/README.md)
+
+[◀ 5주차 과제 · arrays2](../week05-arrays/4-assignment/arrays2/README.md) · 다음: [6-1. 문자열 1: String 클래스 (생성 · 비교 · 검색 · 조작) ▶](1-lecture/6-1-string-creation-comparison-search-manipulation.md)

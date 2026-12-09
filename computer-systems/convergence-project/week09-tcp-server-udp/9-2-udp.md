@@ -540,3 +540,7 @@ After disconnect() ==> Socket Remote: null, -1
 | 서버가 없을 때 클라이언트 | `ConnectException: Connection refused` | `send()`는 성공, `receive()`에서 계속 대기 |
 
 → 컴퓨터네트워크 [6-2 UDP](../../computer-network/week06-transport-layer/6-2-udp-and-checksum.md#1-udp-user-datagram-protocol-rfc-768) · [9-1 바이트 스트림과 메시지 경계](../../computer-network/week09-tcp-control/9-1-tcp-overview-and-segment.md#바이트-스트림과-메시지-경계)
+
+---
+
+[🏠 9주차 학습 가이드](README.md) · [◀ 9-1. TCP 서버](9-1-tcp-server.md) · 다음 주차: [10주차 프로그램 구현 개선과 소켓 옵션 ▶](../week10-socket-options/README.md)

@@ -1,6 +1,8 @@
 # 12주차 과제 · collections1
 
-[🏠 12주차 학습 가이드](../../README.md)
+[🏠 12주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/12-1-generic-classes-methods-wildcards.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/collections1/README.md) · **[📮 과제](README.md)**
+
+[◀ 12주차 실습 · collections2](../../3-practice/collections2/README.md) · 다음: [12주차 과제 · collections2 ▶](../collections2/README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -1172,3 +1174,9 @@ LinkedHashSet 으로 합치기 : [Red, Green, Black, White, Pink]
 | (f) | 두 리스트 결합 | `addAll(c)` | O(c의 크기) |
 
 [🏠 12주차 학습 가이드](../../README.md)
+
+---
+
+[🏠 12주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/12-1-generic-classes-methods-wildcards.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/collections1/README.md) · **[📮 과제](README.md)**
+
+[◀ 12주차 실습 · collections2](../../3-practice/collections2/README.md) · 다음: [12주차 과제 · collections2 ▶](../collections2/README.md)

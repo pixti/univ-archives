@@ -254,3 +254,7 @@ echo "max = $m"
 결과가 255를 넘을 수 있으므로 `return` 대신 `echo` + 명령 치환으로 받는다.
 
 </details>
+
+---
+
+[🏠 10주차 학습 가이드](README.md) · [◀ 10-2. 흐름 제어](10-2-flow-control.md) · 다음 주차: [12주차 LINUX 개발 환경 (3) — 패키지 관리, C 프로그래밍, 디버깅 ▶](../week12-package-build-debug/README.md)

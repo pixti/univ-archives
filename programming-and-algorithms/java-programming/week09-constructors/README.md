@@ -1,6 +1,8 @@
 # Week 09: DateTime · 열거형 · 생성자와 소멸자
 
-[🏠 자바프로그래밍](../README.md)
+[🏠 자바프로그래밍](../README.md) · **9주차 학습 가이드** · [📖 강의 노트](1-lecture/9-1-date-and-time.md) · [💻 예제 코드](1-lecture/code/README.md) · [📝 퀴즈](2-quiz/README.md) · [🧪 실습](3-practice/README.md) · [📮 과제](4-assignment/README.md)
+
+[◀ 7주차 과제 · classes2](../week07-classes/4-assignment/classes2/README.md) · 다음: [9-1. 날짜와 시간 다루기 (DateTime) ▶](1-lecture/9-1-date-and-time.md)
 
 자바프로그래밍(GA1001) 9주차 정리이다.
 
@@ -130,3 +132,9 @@ java -Dstdout.encoding=UTF-8 -Dstdin.encoding=UTF-8 -Dfile.encoding=UTF-8 4-assi
 
 이클립스에서는 `src`의 default package에 파일을 넣고 실행하면 된다. 단, 서로 다른 폴더(예: 실습과 과제)의 파일은 보조 클래스 이름이 겹칠 수 있으니 같은 프로젝트(패키지)에 함께 넣지 말고 하나씩 넣어서 실행한다.
 실습·과제는 원래 이클립스에서 `Main.java` 등으로 작성했던 코드이다. 여기서는 문제 내용에 맞게 클래스 이름을 바꾸었다.
+
+---
+
+[🏠 자바프로그래밍](../README.md) · **9주차 학습 가이드** · [📖 강의 노트](1-lecture/9-1-date-and-time.md) · [💻 예제 코드](1-lecture/code/README.md) · [📝 퀴즈](2-quiz/README.md) · [🧪 실습](3-practice/README.md) · [📮 과제](4-assignment/README.md)
+
+[◀ 7주차 과제 · classes2](../week07-classes/4-assignment/classes2/README.md) · 다음: [9-1. 날짜와 시간 다루기 (DateTime) ▶](1-lecture/9-1-date-and-time.md)

@@ -1,6 +1,8 @@
 # 11-2. 예외처리 2: checked 예외 · unchecked 예외 · 사용자 정의 예외
 
-[🏠 11주차 학습 가이드](../README.md) · [◀ 11-1. 예외처리 1: 기본 예외 처리 · 예외 처리 순서](11-1-exception-handling-basics-order.md) · 다음 주차: [12주차 지네릭과 컬렉션 (지네릭 클래스 · 지네릭 메소드 · Set · List · Queue · Map) ▶](../../week12-generics/README.md)
+[🏠 11주차 학습 가이드](../README.md) · **[📖 강의 노트](11-1-exception-handling-basics-order.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 11-1. 예외처리 1: 기본 예외 처리 · 예외 처리 순서](11-1-exception-handling-basics-order.md) · 다음: [11주차 강의 예제 코드 ▶](code/README.md)
 
 > 관련 코드: [`code/CheckedExceptionDemo.java`](code/CheckedExceptionDemo.java), [`code/UncheckedExceptionTest.java`](code/UncheckedExceptionTest.java), [`code/UserDefinedExceptionTest.java`](code/UserDefinedExceptionTest.java), [`code/UserExceptionTest.java`](code/UserExceptionTest.java), [`2-quiz/ExceptionQuiz.java`](../2-quiz/ExceptionQuiz.java), [`3-practice/exceptions/`](../3-practice/exceptions), [`4-assignment/exceptions/`](../4-assignment/exceptions)
 
@@ -565,3 +567,9 @@ catch (Exception e) { System.out.println(e.getCause().getMessage()); }
 `근본` — 생성자의 두 번째 인수로 넘긴 원인 예외를 `getCause()`로 꺼낸다.
 
 </details>
+
+---
+
+[🏠 11주차 학습 가이드](../README.md) · **[📖 강의 노트](11-1-exception-handling-basics-order.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 11-1. 예외처리 1: 기본 예외 처리 · 예외 처리 순서](11-1-exception-handling-basics-order.md) · 다음: [11주차 강의 예제 코드 ▶](code/README.md)

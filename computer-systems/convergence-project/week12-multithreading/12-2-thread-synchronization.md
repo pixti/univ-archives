@@ -360,3 +360,7 @@ flowchart TD
 📝 크리티컬 섹션의 문제점은 한순간에 하나밖에 못 쓰니까 **기다리는 시간이 길어진다**는 것이다. 크리티컬 섹션이 많은 코드는 실행 시간이 길어지니 좋은 코드가 아니다. 필요한 곳에만, 필요한 만큼만 건다.
 
 💡 **참고:** 자바 컬렉션 중 `ArrayList`는 동기화되지 않고 `Vector`는 메소드가 synchronized로 동기화되어 있다(그만큼 느리다). → 자바프로그래밍 [12-3 Vector](../../../programming-and-algorithms/java-programming/week12-generics/1-lecture/12-3-list-arraylist-vector-stack.md#4-vector). [12-3](12-3-multithreaded-servers.md)의 채팅 서버는 `ArrayList`를 쓰는 대신, 목록을 다루는 메소드에 직접 synchronized를 건다.
+
+---
+
+[🏠 12주차 학습 가이드](README.md) · [◀ 12-1. 쓰레드 기초](12-1-thread-basics.md) · 다음: [12-3. 멀티쓰레드 서버 ▶](12-3-multithreaded-servers.md)

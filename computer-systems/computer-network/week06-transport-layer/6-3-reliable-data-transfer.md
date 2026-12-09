@@ -221,3 +221,7 @@ $$U_{sender} = \frac{3L/R}{RTT + L/R} = \frac{0.024}{30.008} \approx 0.0008$$
 |---|---|
 | Stop-and-wait | Wi-Fi(IEEE 802.11) MAC 계층. 무선은 충돌과 유실이 잦아 프레임마다 즉시 ACK를 받는다. |
 | Go-Back-N, Selective Repeat | 실제 TCP는 둘을 결합한 방식(SR의 변형)을 사용한다. |
+
+---
+
+[🏠 6\~7주차 학습 가이드](README.md) · [◀ 6-2. UDP와 체크섬](6-2-udp-and-checksum.md) · 다음: [6-4. Go-Back-N과 Selective Repeat ▶](6-4-go-back-n-and-selective-repeat.md)

@@ -1,6 +1,8 @@
 # 4-3. 반복문 3: for 문
 
-[🏠 4주차 학습 가이드](../README.md) · [◀ 4-2. 반복문 2: do-while 문](4-2-do-while-loop.md) · 다음: [4-4. 반복문 4: break · continue · 이중 for · foreach ▶](4-4-break-continue-nested-for-foreach.md)
+[🏠 4주차 학습 가이드](../README.md) · **[📖 강의 노트](4-1-while-loop.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 4-2. 반복문 2: do-while 문](4-2-do-while-loop.md) · 다음: [4-4. 반복문 4: break · continue · 이중 for · foreach ▶](4-4-break-continue-nested-for-foreach.md)
 
 > 관련 코드: [`code/ForSum.java`](code/ForSum.java), [`code/ForScope.java`](code/ForScope.java), [`code/MultiplicationTableFor.java`](code/MultiplicationTableFor.java), [`code/Factorial.java`](code/Factorial.java), [`code/MultipleSum.java`](code/MultipleSum.java), [`code/MenuCalculatorFor.java`](code/MenuCalculatorFor.java), [`2-quiz/IterationQuiz.java`](../2-quiz/IterationQuiz.java)
 
@@ -465,3 +467,9 @@ for (int k = 0; k < 10; k++) {
 20! = 2432902008176640000으로 `int`의 최댓값(약 21억)을 훨씬 넘는다. `long`으로 구하면 `2432902008176640000`이다(`long`도 21!부터는 넘친다).
 
 </details>
+
+---
+
+[🏠 4주차 학습 가이드](../README.md) · **[📖 강의 노트](4-1-while-loop.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 4-2. 반복문 2: do-while 문](4-2-do-while-loop.md) · 다음: [4-4. 반복문 4: break · continue · 이중 for · foreach ▶](4-4-break-continue-nested-for-foreach.md)

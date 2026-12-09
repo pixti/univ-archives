@@ -1,6 +1,8 @@
 # 13주차 과제 · files2
 
-[🏠 13주차 학습 가이드](../../README.md)
+[🏠 13주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/13-1-stream-byte-stream.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/files1/README.md) · **[📮 과제](../files1/README.md)**
+
+[◀ 13주차 과제 · files1](../files1/README.md) · 다음: [자바프로그래밍 시험 대비 정리 ▶](../../../exam-review.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -285,3 +287,9 @@ tmp/data2.txt can read.
 
 - 실습 6번의 `isFile()`, `isDirectory()`처럼 `canRead()`, `canWrite()`도 **실제로 존재해야** `true`이다. 없는 경로(`/home/students/abc.txt`)는 둘 다 `false`이다. 문제의 실행 결과는 그 경로에 파일이 있는 리눅스에서 실행한 것이다.
 - Windows 탐색기에서 파일 **속성 → 읽기 전용**을 체크하고 실행하면 `cannot write.` / `can read.`가 나온다. 리눅스에서는 `chmod`로 권한을 바꿔 확인할 수 있다.
+
+---
+
+[🏠 13주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/13-1-stream-byte-stream.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/files1/README.md) · **[📮 과제](../files1/README.md)**
+
+[◀ 13주차 과제 · files1](../files1/README.md) · 다음: [자바프로그래밍 시험 대비 정리 ▶](../../../exam-review.md)

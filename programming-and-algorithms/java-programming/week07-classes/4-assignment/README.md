@@ -1,6 +1,8 @@
 # 7주차 과제
 
-[🏠 7주차 학습 가이드](../README.md)
+[🏠 7주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/7-1-class-definition-fields-methods.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · **[📮 과제](README.md)**
+
+[◀ 7주차 실습 · classes2](../3-practice/classes2/README.md) · 다음: [7주차 과제 · classes1 ▶](classes1/README.md)
 
 ## [classes1/](classes1/README.md) · 클래스(1)
 
@@ -20,3 +22,8 @@
 | [TriangleTest.java](classes2/README.md#3-삼각형의-넓이) | 3. 삼각형의 넓이 (int vs double, 정수 나눗셈) |
 | [RectangleTest.java](classes2/README.md#4-사각형-면적-비교와-겹치는-영역-intersect) | 4. 사각형 면적 비교와 겹치는 영역 `intersect` (포함 관계, `Math.max` / `Math.min`. 겹치는 예시 추가) |
 
+---
+
+[🏠 7주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/7-1-class-definition-fields-methods.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · **[📮 과제](README.md)**
+
+[◀ 7주차 실습 · classes2](../3-practice/classes2/README.md) · 다음: [7주차 과제 · classes1 ▶](classes1/README.md)

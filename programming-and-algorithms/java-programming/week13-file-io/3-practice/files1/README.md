@@ -1,6 +1,8 @@
 # 13주차 실습 · files1
 
-[🏠 13주차 학습 가이드](../../README.md)
+[🏠 13주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/13-1-stream-byte-stream.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · **[🧪 실습](README.md)** · [📮 과제](../../4-assignment/files1/README.md)
+
+[◀ 13주차 퀴즈](../../2-quiz/README.md) · 다음: [13주차 실습 · files2 ▶](../files2/README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -573,3 +575,9 @@ Overwrite!
 - 로그 파일, 채팅 기록, 성적 · 매출 누적 기록처럼 **기존 데이터를 유지하면서 새 데이터를 뒤에 계속 추가**할 때 쓴다.
 - `"\n"`을 빼고 쓰면 `Append this text.Append this text.`처럼 한 줄에 이어 붙는다. 1번 문제의 `test.txt` 둘째 줄이 그렇게 만들어진 것이다.
 - 바이트 스트림은 `new FileOutputStream(fileName, true)`, `PrintWriter`는 `new PrintWriter(new FileWriter(fileName, true))`로 append 모드를 쓴다.
+
+---
+
+[🏠 13주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/13-1-stream-byte-stream.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · **[🧪 실습](README.md)** · [📮 과제](../../4-assignment/files1/README.md)
+
+[◀ 13주차 퀴즈](../../2-quiz/README.md) · 다음: [13주차 실습 · files2 ▶](../files2/README.md)

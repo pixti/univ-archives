@@ -637,3 +637,7 @@ clean:                            # make clean으로 산출물 삭제
 
 - **파일 라이프사이클**: 워킹 디렉터리의 파일은 **Untracked**(관리 대상 아님)와 **Tracked**(관리 대상)로 나뉘며, Tracked 파일은 **Unmodified → Modified → Staged → (Commit) → Unmodified** 순환을 반복한다.
 - **주요 Git 용어**: `branch`(독립된 작업 분기점), `checkout`(기존 저장소에서 특정 브랜치 · 버전 내용을 워킹 트리로 꺼냄, `clone`과 구별), `commit`(로컬 저장소에 기록), `push`(원격 저장소에 업로드), `fetch`(원격 최신 이력만 로컬 저장소로 가져오기), `merge`(다른 브랜치를 현재 브랜치에 병합), `fast-forward`(병합 커밋 없이 포인터만 앞으로 이동), **`pull`**(**`fetch + merge`**), `head`(브랜치의 최신 커밋 참조), `HEAD`(현재 작업 중인 브랜치 지칭), `index`(Staging Area), `rebase`(현재 브랜치를 다른 브랜치의 head로 이동).
+
+---
+
+[🏠 오픈소스소프트웨어](README.md)

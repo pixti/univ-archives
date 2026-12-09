@@ -548,3 +548,7 @@ CREATE TABLE image_file (
 - 📝 첨부 파일을 따로 테이블로 둔다면, 첨부 파일 쪽(다)에 FK가 있어야 한다.
 - 💡 **참고:** JDBC에서는 `pstmt.setBytes(i, bytes)` 또는 `setBinaryStream(i, in)`으로 저장하고, `rs.getBytes("image_data")`로 꺼내 `Files.write(경로, bytes)`로 로컬 디렉터리에 저장하면 "다운로드"가 된다.
 - 이 요구사항은 9강에서 "리워드 등록 시 대표 이미지 1개도 함께 등록, 원본과 다른 로컬 디렉터리에 다운로드되는지 검사"로 확정되었다.
+
+---
+
+[🏠 4주차 학습 가이드](README.md) · 다음 주차: [5주차 SQL 매퍼 MyBatis ▶](../week05-mybatis/README.md)

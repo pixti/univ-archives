@@ -217,3 +217,7 @@ $ gzip report.tar          # report.tar.gz
 - 압축 풀기: `gunzip a.txt.gz`, `bunzip2 b.txt.bz2`
 
 </details>
+
+---
+
+[🏠 12주차 학습 가이드](README.md) · 다음: [12-2. GNU C 프로그래밍과 make ▶](12-2-gcc-make.md)

@@ -175,3 +175,7 @@ flowchart LR
 | | 3 | 5 |
 
 - 🧮 유효 메모리 접근 시간 계산 → [10-4. 문제 3](10-4-virtual-memory-exercises.md#문제-3-tlb-유효-메모리-접근-시간)
+
+---
+
+[🏠 10주차 학습 가이드](README.md) · [◀ 10-1. 가상 메모리](10-1-virtual-memory.md) · 다음: [10-3. 페이지 교체 알고리즘 ▶](10-3-page-replacement.md)

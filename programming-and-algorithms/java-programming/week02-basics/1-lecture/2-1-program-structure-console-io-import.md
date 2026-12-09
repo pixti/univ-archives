@@ -1,6 +1,8 @@
 # 2-1. 변수와 자료형 1: 프로그램 구성 · 콘솔 입출력 · import
 
-[🏠 2주차 학습 가이드](../README.md) · 다음: [2-2. 변수와 자료형 2: 변수와 자료형 ▶](2-2-variables-and-data-types.md)
+[🏠 2주차 학습 가이드](../README.md) · **[📖 강의 노트](2-1-program-structure-console-io-import.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 2주차 학습 가이드: 자바 기초](../README.md) · 다음: [2-2. 변수와 자료형 2: 변수와 자료형 ▶](2-2-variables-and-data-types.md)
 
 > 관련 코드: [`code/ProgramBasic.java`](code/ProgramBasic.java), [`3-practice/variables/Literal.java`](../3-practice/variables/Literal.java)
 
@@ -414,3 +416,9 @@ System.out.printf("%s님(%d세) 환영합니다%n", name, age);
 ```
 
 </details>
+
+---
+
+[🏠 2주차 학습 가이드](../README.md) · **[📖 강의 노트](2-1-program-structure-console-io-import.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 2주차 학습 가이드: 자바 기초](../README.md) · 다음: [2-2. 변수와 자료형 2: 변수와 자료형 ▶](2-2-variables-and-data-types.md)

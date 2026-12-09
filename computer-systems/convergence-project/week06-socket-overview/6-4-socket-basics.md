@@ -307,3 +307,7 @@ s.getBytes("MS949").length                     // 10  (한글 1자 = 2바이트)
 - ★ 포트 구분: 잘 알려진 **0\~1023**, 등록된 **1024\~49151**, 동적 **49152\~65535**.
 - `InetAddress`는 호스트 이름 + IP(포트 없음, 포트까지는 `InetSocketAddress`). `getByName` · `getAllByName` · `getLocalHost`로 얻고, 실패하면 `UnknownHostException`.
 - 다른 언어와 통신할 때 주의할 점: **바이트 순서**(네트워크는 빅 엔디안, 자바는 변환 불필요, C/C++는 `htons` · `ntohl` 등으로 변환), **고유 형식**(자바 객체 직렬화는 자바끼리만), **자료형 길이**(C/C++는 환경마다 다름, 자바 String은 문자 수 ≠ 바이트 수).
+
+---
+
+[🏠 6주차 학습 가이드](README.md) · [◀ 6-3. 자바 IO 스트림](6-3-java-io-streams.md) · 다음 주차: [7주차 TCP 클라이언트 ▶](../week07-tcp-client/README.md)

@@ -1709,3 +1709,7 @@ Received 1000 bytes
 
 - 바꾼 점: 강의 코드의 읽기 반복은 `read += read(...)`이므로 클라이언트가 1000바이트를 채우기 전에 끊으면 `read()`가 −1을 반환해 `read`가 줄어들며 **무한 반복**한다. −1이면 멈추도록 고쳤고, 받은 만큼만 돌려주도록 `write(dataReceived, 0, read)`로 바꾸었다. 확인용 출력(`Listening on`, `Received ... bytes`)을 추가하였다.
 - 주석으로 남긴 "bind() 사용하지 않는 경우"처럼 `new ServerSocket(8800)`으로 만들면 생성자에서 이미 bind되므로, 그 뒤의 `setReuseAddress(true)`는 효과가 보장되지 않는다.
+
+---
+
+[🏠 10주차 학습 가이드](../README.md)

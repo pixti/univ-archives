@@ -145,3 +145,7 @@ java.lang.ClassNotFoundException: com.mysql.cj.jdbc.Driver
 > java -cp mysql-connector-j-8.4.0.jar JdbcSelectExample.java
 > ```
 > jar는 [Maven Central](https://central.sonatype.com/artifact/com.mysql/mysql-connector-j)에서 받거나, IntelliJ Gradle 프로젝트의 `build.gradle`에 `implementation("com.mysql:mysql-connector-j:8.4.0")`를 넣어 받는다.
+
+---
+
+[🏠 1주차 학습 가이드](../README.md)

@@ -1,6 +1,8 @@
 # 13주차 과제 · files1
 
-[🏠 13주차 학습 가이드](../../README.md)
+[🏠 13주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/13-1-stream-byte-stream.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/files1/README.md) · **[📮 과제](README.md)**
+
+[◀ 13주차 실습 · files2](../../3-practice/files2/README.md) · 다음: [13주차 과제 · files2 ▶](../files2/README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -325,3 +327,9 @@ $ java WordCount.java test1.txt
   - `trimmed.split("\\s+")`(정규식, 공백 1칸 이상): 연속된 공백을 하나로 보고 자르므로 실제 단어만 센다. 4 + 3 + 5 = **12**. 정확한 단어 수는 12이다.
 - `if (!trimmed.isEmpty())`: 빈 줄에서 `"".split("\\s+")`를 하면 길이 0이 아니라 **1**(`[""]`)이 나와 빈 줄을 단어 1개로 세게 된다. `trim()` 후 비어 있으면 건너뛴다.
 - 💡 정리 코드는 두 방식의 결과를 모두 출력한다.
+
+---
+
+[🏠 13주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/13-1-stream-byte-stream.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/files1/README.md) · **[📮 과제](README.md)**
+
+[◀ 13주차 실습 · files2](../../3-practice/files2/README.md) · 다음: [13주차 과제 · files2 ▶](../files2/README.md)

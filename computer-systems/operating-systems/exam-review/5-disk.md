@@ -301,3 +301,7 @@ xychart-beta
 |---|---|
 | LOOK | 24 → **3 → 1** |
 | C-LOOK | 24 → **1 → 3** |
+
+---
+
+[🏠 시험 대비 문제 풀이](README.md) · [◀ 4. 페이지 교체 알고리즘 문제](4-page-replacement.md) · 다음: [6. RAID 문제 ▶](6-raid.md)

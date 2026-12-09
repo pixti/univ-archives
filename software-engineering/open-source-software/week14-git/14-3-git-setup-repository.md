@@ -139,3 +139,7 @@ branches/  description  index   logs/  packed-refs
 - 이 명령은 `libgit2`라는 디렉터리를 만들고 그 안에 `.git` 디렉터리를 만든다.
 - 저장소의 데이터를 모두 가져와서 자동으로 **가장 최신 버전을 checkout**해 놓는다. 따라서 디렉터리로 이동하면 바로 파일을 보고 작업을 시작할 수 있다.
 - 디렉터리 이름을 지정하면(`mylibgit`) 그 이름으로 만든다.
+
+---
+
+[🏠 14주차 학습 가이드](README.md) · [◀ 14-2. Git 기초](14-2-git-basics.md) · 다음: [14-4. 수정하고 저장소에 저장하기 ▶](14-4-recording-changes.md)

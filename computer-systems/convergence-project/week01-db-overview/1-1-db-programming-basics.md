@@ -364,3 +364,7 @@ String url = "jdbc:mysql://localhost/mydb?characterEncoding=utf8&serverTimezone=
 | `Communications link failure` | MySQL 서버가 꺼져 있거나 포트가 다르다. |
 | `Unknown database 'mydb'` | 데이터베이스 이름이 다르거나 만들지 않았다. |
 | `Table 'mydb.board' doesn't exist` | 테이블을 만들지 않았다. |
+
+---
+
+[🏠 1주차 학습 가이드](README.md) · 다음 주차: [2주차 JDBC 프로그래밍과 MVC 모델 ▶](../week02-jdbc-mvc/README.md)

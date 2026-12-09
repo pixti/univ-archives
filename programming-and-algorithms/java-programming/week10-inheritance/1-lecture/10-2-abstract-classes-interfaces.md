@@ -1,6 +1,8 @@
 # 10-2. 상속 2: 추상 클래스 · 추상 메소드 · 인터페이스
 
-[🏠 10주차 학습 가이드](../README.md) · [◀ 10-1. 상속 1: 상속 및 접근 제어 · 메소드 재정의 · 상위 클래스 생성자 호출 순서](10-1-inheritance-access-control-overriding.md) · 다음: [10-3. 상속 3: 상속과 바인딩 · 익명 내부 클래스 · 클래스 및 인터페이스 형변환 · Wrapper 클래스 ▶](10-3-binding-anonymous-classes-casting-wrapper-classes.md)
+[🏠 10주차 학습 가이드](../README.md) · **[📖 강의 노트](10-1-inheritance-access-control-overriding.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 10-1. 상속 1: 상속 및 접근 제어 · 메소드 재정의 · 상위 클래스 생성자 호출 순서](10-1-inheritance-access-control-overriding.md) · 다음: [10-3. 상속 3: 상속과 바인딩 · 익명 내부 클래스 · 클래스 및 인터페이스 형변환 · Wrapper 클래스 ▶](10-3-binding-anonymous-classes-casting-wrapper-classes.md)
 
 > 관련 코드: [`code/AbstractShapeTest.java`](code/AbstractShapeTest.java), [`code/InterfaceTest.java`](code/InterfaceTest.java), [`code/InterfaceMultipleInheritance.java`](code/InterfaceMultipleInheritance.java), [`code/MultipleInheritanceTest.java`](code/MultipleInheritanceTest.java), [`3-practice/inheritance2/`](../3-practice/inheritance2), [`4-assignment/inheritance2/`](../4-assignment/inheritance2), [`2-quiz/InheritanceQuiz.java`](../2-quiz/InheritanceQuiz.java)
 
@@ -529,3 +531,9 @@ for (Shape sh : shapes) sum += sh.area();
 ```
 
 </details>
+
+---
+
+[🏠 10주차 학습 가이드](../README.md) · **[📖 강의 노트](10-1-inheritance-access-control-overriding.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 10-1. 상속 1: 상속 및 접근 제어 · 메소드 재정의 · 상위 클래스 생성자 호출 순서](10-1-inheritance-access-control-overriding.md) · 다음: [10-3. 상속 3: 상속과 바인딩 · 익명 내부 클래스 · 클래스 및 인터페이스 형변환 · Wrapper 클래스 ▶](10-3-binding-anonymous-classes-casting-wrapper-classes.md)

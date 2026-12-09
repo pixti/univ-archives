@@ -1,6 +1,8 @@
 # 12주차 실습 · collections2
 
-[🏠 12주차 학습 가이드](../../README.md)
+[🏠 12주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/12-1-generic-classes-methods-wildcards.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · **[🧪 실습](../collections1/README.md)** · [📮 과제](../../4-assignment/collections1/README.md)
+
+[◀ 12주차 실습 · collections1](../collections1/README.md) · 다음: [12주차 과제 · collections1 ▶](../../4-assignment/collections1/README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -874,4 +876,6 @@ PriorityQueue는 "가장 작은 것"을 먼저 꺼낸다. String이나 Integer�
 
 ---
 
-[🏠 12주차 학습 가이드](../../README.md)
+[🏠 12주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/12-1-generic-classes-methods-wildcards.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · **[🧪 실습](../collections1/README.md)** · [📮 과제](../../4-assignment/collections1/README.md)
+
+[◀ 12주차 실습 · collections1](../collections1/README.md) · 다음: [12주차 과제 · collections1 ▶](../../4-assignment/collections1/README.md)

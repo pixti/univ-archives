@@ -227,3 +227,7 @@ Input Message: This is James.
 RX Message: This is James.
 Input Message: quit
 ```
+
+---
+
+[🏠 7주차 학습 가이드](README.md) · [◀ 7-2. Socket 생성과 연결](7-2-socket-creation-and-connection.md) · 다음 주차: [9주차 TCP 서버와 UDP ▶](../week09-tcp-server-udp/README.md)

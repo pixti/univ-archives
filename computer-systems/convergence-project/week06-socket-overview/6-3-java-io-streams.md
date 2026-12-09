@@ -525,3 +525,7 @@ while ((data = br.readLine()) != null) {   // 끝이면 null
 - `DataInput/OutputStream`은 기본 자료형을 **빅 엔디안**으로 읽고 쓴다. 끝은 `EOFException`으로 알린다. `readFully`로 정해진 길이만큼 읽는다.
 - `InputStreamReader` / `OutputStreamWriter`는 바이트 ↔ 문자 변환 다리이며 인코딩을 지정할 수 있다. JDK 18부터 기본 인코딩은 UTF-8이다.
 - `BufferedReader.readLine()`은 줄 구분자를 빼고 돌려주며 끝이면 `null`이다.
+
+---
+
+[🏠 6주차 학습 가이드](README.md) · [◀ 6-2. 프로토콜 설계](6-2-protocol-design.md) · 다음: [6-4. 소켓 기초 ▶](6-4-socket-basics.md)

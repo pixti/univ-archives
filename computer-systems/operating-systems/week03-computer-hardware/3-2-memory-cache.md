@@ -261,3 +261,7 @@ $$T_{average} = T_{cache} + (1 - \text{Hit Ratio}) \times T_{memory}$$
 | **자기 저장장치** | 자석의 극성(N극, S극) | HDD, FDD, 자기 테이프(DAT) |
 | **광학 저장장치** | 레이저 빛의 반사 | CD, CD-RW, DVD, DVD-RW |
 | **반도체 저장장치** | 반도체(플래시 메모리) | SSD, USB 메모리, microSD |
+
+---
+
+[🏠 3주차 학습 가이드](README.md) · [◀ 3-1. 하드웨어 구성과 CPU](3-1-hardware-cpu.md) · 다음: [3-3. 입출력 장치 ▶](3-3-io-devices.md)

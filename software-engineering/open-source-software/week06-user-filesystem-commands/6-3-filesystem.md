@@ -261,3 +261,7 @@ oss@Ubuntu:~$ sudo badblocks -o bad.out /dev/sda1 ← 결과를 파일로 저장
 3. `sudo badblocks -o bad.out /dev/sda1`
 
 </details>
+
+---
+
+[🏠 6주차 학습 가이드](README.md) · [◀ 6-2. 사용자 · 그룹 관리 명령](6-2-user-group-commands.md) · 다음: [6-4. 부팅과 종료 ▶](6-4-boot-shutdown.md)

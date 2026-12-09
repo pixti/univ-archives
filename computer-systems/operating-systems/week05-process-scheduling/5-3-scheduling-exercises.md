@@ -311,3 +311,7 @@
 | HRN | 14.0 | 8.0 |
 | RR (TQ = 4) | 17.2 | 11.2 |
 | **SRT** | **12.2** | **6.2** |
+
+---
+
+[🏠 5주차 학습 가이드](README.md) · [◀ 5-2. CPU 스케줄링 알고리즘](5-2-scheduling-algorithms.md) · 다음 주차: [6주차 교착 상태 (Deadlock) ▶](../week06-deadlock/README.md)

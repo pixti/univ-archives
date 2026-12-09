@@ -55,3 +55,7 @@ java -Dstdout.encoding=UTF-8 -cp mysql-connector-j-8.4.0.jar code/JdbcSelectExam
 IntelliJ에서는 Gradle 프로젝트의 `src/main/java`에 파일을 넣고(`build.gradle`에 Connector/J 의존성 추가) 실행하면 된다.
 
 > ⚠ **비밀번호를 바꾼 파일은 커밋하지 않는다.** 실행이 끝나면 `"your_password"`로 되돌린다.
+
+---
+
+[🏠 융합프로젝트](../README.md)

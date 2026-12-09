@@ -1,6 +1,8 @@
 # 6-3. 문자열 3: StringBuilder 클래스
 
-[🏠 6주차 학습 가이드](../README.md) · [◀ 6-2. 문자열 2: 문자열 분리 (split) · 문자열 포맷 · String 실습](6-2-split-format-practice.md) · 다음: [6-4. 문자열 4: 정규식 관련 클래스 (String.matches · Pattern · Matcher) ▶](6-4-regex-pattern-matcher.md)
+[🏠 6주차 학습 가이드](../README.md) · **[📖 강의 노트](6-1-string-creation-comparison-search-manipulation.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 6-2. 문자열 2: 문자열 분리 (split) · 문자열 포맷 · String 실습](6-2-split-format-practice.md) · 다음: [6-4. 문자열 4: 정규식 관련 클래스 (String.matches · Pattern · Matcher) ▶](6-4-regex-pattern-matcher.md)
 
 > 관련 코드: [`code/StringBuilderCapacity.java`](code/StringBuilderCapacity.java), [`code/StringBuilderMethods.java`](code/StringBuilderMethods.java), [`code/SearchReplaceBuilder.java`](code/SearchReplaceBuilder.java), [`2-quiz/StringQuiz.java`](../2-quiz/StringQuiz.java) (8, 9, 11번)
 
@@ -299,3 +301,9 @@ System.out.println(b);
 `String`의 `+`는 붙일 때마다 새 객체를 만들고 이전 내용을 복사하므로 느리다. `StringBuilder`는 하나의 객체에 덧붙여 훨씬 빠르다.
 
 </details>
+
+---
+
+[🏠 6주차 학습 가이드](../README.md) · **[📖 강의 노트](6-1-string-creation-comparison-search-manipulation.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 6-2. 문자열 2: 문자열 분리 (split) · 문자열 포맷 · String 실습](6-2-split-format-practice.md) · 다음: [6-4. 문자열 4: 정규식 관련 클래스 (String.matches · Pattern · Matcher) ▶](6-4-regex-pattern-matcher.md)

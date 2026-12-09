@@ -1,6 +1,8 @@
 # 4주차 실습
 
-[🏠 4주차 학습 가이드](../README.md)
+[🏠 4주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/4-1-while-loop.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · **[🧪 실습](README.md)** · [📮 과제](../4-assignment/README.md)
+
+[◀ 4주차 퀴즈](../2-quiz/README.md) · 다음: [4주차 실습 · iteration1 ▶](iteration1/README.md)
 
 ## [iteration1/](iteration1/README.md) · 반복문1 (while / do-while 만 사용)
 
@@ -20,3 +22,8 @@
 | [PermutationFor.java](iteration2/README.md#3-순열-npr-for) | 3. 순열 nPr (for) |
 | [PyramidFor.java](iteration2/README.md#4-피라미드-출력-for--쌍둥이-피라미드) | 4. 피라미드 출력 (for) + 쌍둥이 피라미드 |
 
+---
+
+[🏠 4주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/4-1-while-loop.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · **[🧪 실습](README.md)** · [📮 과제](../4-assignment/README.md)
+
+[◀ 4주차 퀴즈](../2-quiz/README.md) · 다음: [4주차 실습 · iteration1 ▶](iteration1/README.md)

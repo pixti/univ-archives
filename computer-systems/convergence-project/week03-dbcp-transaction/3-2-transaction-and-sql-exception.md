@@ -515,3 +515,7 @@ java.lang.Object                  java.lang.Object             java.lang.Object
 > ⚠ **주의: 슬라이드 표의 오타**
 > - "Exeption" → `Exception`, "IndexOutOfBoundException" → **`IndexOutOfBoundsException`**(Bounds).
 > - 표의 "SystemException"은 표준 자바(`java.lang`)의 예외가 아니다. 대신 `ArithmeticException`(0으로 나누기), `NumberFormatException` 같은 예가 맞다.
+
+---
+
+[🏠 3주차 학습 가이드](README.md) · [◀ 3-1. 커넥션 풀](3-1-connection-pool.md) · 다음 주차: [4주차 트랜잭션 관리와 DB 설계 기초 ▶](../week04-db-design/README.md)

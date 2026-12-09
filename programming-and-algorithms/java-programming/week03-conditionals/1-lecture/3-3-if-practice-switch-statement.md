@@ -1,6 +1,8 @@
 # 3-3. 조건문 3: if 문 실습 · switch 문
 
-[🏠 3주차 학습 가이드](../README.md) · [◀ 3-2. 조건문 2: if 문 실습](3-2-if-statement-practice.md) · 다음 주차: [4주차 반복문 (while · do-while · for) ▶](../../week04-iteration/README.md)
+[🏠 3주차 학습 가이드](../README.md) · **[📖 강의 노트](3-1-if-statement.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 3-2. 조건문 2: if 문 실습](3-2-if-statement-practice.md) · 다음: [3주차 강의 예제 코드 ▶](code/README.md)
 
 > 관련 코드: [`code/OddEven.java`](code/OddEven.java), [`code/FruitType.java`](code/FruitType.java), [`code/CalculatorSwitch.java`](code/CalculatorSwitch.java), [`code/Month.java`](code/Month.java), [`2-quiz/ConditionalQuiz.java`](../2-quiz/ConditionalQuiz.java)
 
@@ -488,3 +490,9 @@ switch (day) {
 `r.nextInt(11) + 10`, `(int) (Math.random() * 11) + 10` — 개수는 20 - 10 + 1 = 11개이다.
 
 </details>
+
+---
+
+[🏠 3주차 학습 가이드](../README.md) · **[📖 강의 노트](3-1-if-statement.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 3-2. 조건문 2: if 문 실습](3-2-if-statement-practice.md) · 다음: [3주차 강의 예제 코드 ▶](code/README.md)

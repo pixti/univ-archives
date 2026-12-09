@@ -378,3 +378,7 @@ byte[] d = new byte[len]; in.readFully(d);              // LENGTH만큼 바디�
 - 로그인 예: TYPE(요청 · 응답 · 결과) + CODE(ID · PWD / 성공 · 실패) + LENGTH(2B) + DATA. 데이터가 없으면 LENGTH = 0. 재전송 횟수를 제한한다.
 - 그룹 채팅 예: Version + CMD(JOIN 1, MSG 2, QUIT 3, ERR 4) + LENGTH + USER ID(8B 고정, 남는 자리는 0) + DATA. LENGTH는 **바디의 길이**이다.
 - 가변 길이 값에는 길이 정보가 꼭 필요하다. TCP는 경계가 없으므로 길이 필드로 메시지를 구분한다.
+
+---
+
+[🏠 6주차 학습 가이드](README.md) · [◀ 6-1. 네트워크 프로그래밍 개요](6-1-network-programming-overview.md) · 다음: [6-3. 자바 IO 스트림 ▶](6-3-java-io-streams.md)

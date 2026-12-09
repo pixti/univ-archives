@@ -45,3 +45,7 @@ computer-network/
 
 - 그림은 SVG 파일과 Mermaid 다이어그램으로 그렸다. Mermaid는 GitHub에서 바로 렌더링된다.
 - 원본 강의 자료(PDF)는 `.gitignore`로 제외했다.
+
+---
+
+[🏠 컴퓨터 시스템](../README.md)

@@ -198,3 +198,7 @@ flowchart TD
 서브넷마다 호스트 개수의 편차가 너무 크면 서브넷팅으로는 문제가 생긴다.
 
 > 💡 IP Subnet Calculator(예: http://jodies.de/ipcalc)에 네트워크 주소, 서브넷 마스크(Prefix), 새로운 서브넷 마스크(Prefix)를 입력하면 서브넷팅 결과를 확인할 수 있다.
+
+---
+
+[🏠 10주차 학습 가이드](README.md) · [◀ 10-1. IP 주소의 개념](10-1-ip-address-basics.md) · 다음: [10-3. VLSM과 IP 할당 ▶](10-3-vlsm-and-ip-assignment.md)

@@ -1,6 +1,8 @@
 # 5주차 실습 · arrays1
 
-[🏠 5주차 학습 가이드](../../README.md)
+[🏠 5주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/5-1-array-declaration-creation-usage.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · **[🧪 실습](../README.md)** · [📮 과제](../../4-assignment/README.md)
+
+[◀ 5주차 실습](../README.md) · 다음: [5주차 실습 · arrays2 ▶](../arrays2/README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -865,4 +867,6 @@ i=6   9 : 오른쪽 없음 → 리더
 
 ---
 
-[🏠 5주차 학습 가이드](../../README.md)
+[🏠 5주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/5-1-array-declaration-creation-usage.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · **[🧪 실습](../README.md)** · [📮 과제](../../4-assignment/README.md)
+
+[◀ 5주차 실습](../README.md) · 다음: [5주차 실습 · arrays2 ▶](../arrays2/README.md)

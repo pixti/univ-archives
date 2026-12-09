@@ -1,6 +1,8 @@
 # 2-2. 변수와 자료형 2: 변수와 자료형
 
-[🏠 2주차 학습 가이드](../README.md) · [◀ 2-1. 변수와 자료형 1: 프로그램 구성 · 콘솔 입출력 · import](2-1-program-structure-console-io-import.md) · 다음: [2-3. 변수와 자료형 3: 리터럴 · 기호 상수 · 대입문 ▶](2-3-literals-symbolic-constants-assignment.md)
+[🏠 2주차 학습 가이드](../README.md) · **[📖 강의 노트](2-1-program-structure-console-io-import.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 2-1. 변수와 자료형 1: 프로그램 구성 · 콘솔 입출력 · import](2-1-program-structure-console-io-import.md) · 다음: [2-3. 변수와 자료형 3: 리터럴 · 기호 상수 · 대입문 ▶](2-3-literals-symbolic-constants-assignment.md)
 
 > 관련 코드: [`code/VariablesTest.java`](code/VariablesTest.java), [`3-practice/variables/PersonInfo.java`](../3-practice/variables/PersonInfo.java), [`2-quiz/VariableQuiz.java`](../2-quiz/VariableQuiz.java)
 
@@ -381,3 +383,9 @@ System.out.println(a + " " + x[0]);
 `s`가 가리키는 객체가 없으므로 실행 중 `NullPointerException`이 난다.
 
 </details>
+
+---
+
+[🏠 2주차 학습 가이드](../README.md) · **[📖 강의 노트](2-1-program-structure-console-io-import.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 2-1. 변수와 자료형 1: 프로그램 구성 · 콘솔 입출력 · import](2-1-program-structure-console-io-import.md) · 다음: [2-3. 변수와 자료형 3: 리터럴 · 기호 상수 · 대입문 ▶](2-3-literals-symbolic-constants-assignment.md)

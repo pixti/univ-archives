@@ -1,6 +1,8 @@
 # 7-6. 클래스 6: 패키지
 
-[🏠 7주차 학습 가이드](../README.md) · [◀ 7-5. 클래스 5: 내부 클래스](7-5-inner-classes.md) · 다음 주차: [9주차 DateTime · 열거형 · 생성자와 소멸자 ▶](../../week09-constructors/README.md)
+[🏠 7주차 학습 가이드](../README.md) · **[📖 강의 노트](7-1-class-definition-fields-methods.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 7-5. 클래스 5: 내부 클래스](7-5-inner-classes.md) · 다음: [7주차 강의 예제 코드 ▶](code/README.md)
 
 > 관련 코드: 없음 (콘솔 실습). 이 저장소의 코드는 모두 package 선언이 없는 "이름 없는 패키지"다.
 
@@ -238,3 +240,9 @@ java com.univ.util.Calc
 하나만 import하고(`import java.util.Date;`), 다른 하나는 `java.sql.Date d = …`처럼 전체 이름으로 쓴다. 둘 다 import하면 어느 `Date`인지 알 수 없어 컴파일 오류이다.
 
 </details>
+
+---
+
+[🏠 7주차 학습 가이드](../README.md) · **[📖 강의 노트](7-1-class-definition-fields-methods.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 7-5. 클래스 5: 내부 클래스](7-5-inner-classes.md) · 다음: [7주차 강의 예제 코드 ▶](code/README.md)

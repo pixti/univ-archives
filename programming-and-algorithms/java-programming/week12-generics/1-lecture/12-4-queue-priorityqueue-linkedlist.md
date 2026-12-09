@@ -1,6 +1,8 @@
 # 12-4. 지네릭과 컬렉션 4: Queue 관련 클래스 (PriorityQueue · LinkedList)
 
-[🏠 12주차 학습 가이드](../README.md) · [◀ 12-3. 지네릭과 컬렉션 3: List 인터페이스와 관련 클래스 (ArrayList · Vector · Stack)](12-3-list-arraylist-vector-stack.md) · 다음: [12-5. 지네릭과 컬렉션 5: Map 관련 클래스 (HashMap · TreeMap · LinkedHashMap) ▶](12-5-map-hashmap-treemap-linkedhashmap.md)
+[🏠 12주차 학습 가이드](../README.md) · **[📖 강의 노트](12-1-generic-classes-methods-wildcards.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/collections1/README.md) · [📮 과제](../4-assignment/collections1/README.md)
+
+[◀ 12-3. 지네릭과 컬렉션 3: List 인터페이스와 관련 클래스 (ArrayList · Vector · Stack)](12-3-list-arraylist-vector-stack.md) · 다음: [12-5. 지네릭과 컬렉션 5: Map 관련 클래스 (HashMap · TreeMap · LinkedHashMap) ▶](12-5-map-hashmap-treemap-linkedhashmap.md)
 
 > 관련 코드: [`code/PriorityQueueTest.java`](code/PriorityQueueTest.java), [`code/CatPriorityTest.java`](code/CatPriorityTest.java), [`code/LinkedListTest.java`](code/LinkedListTest.java), [`2-quiz/GenericCollectionQuiz.java`](../2-quiz/GenericCollectionQuiz.java)
 
@@ -596,3 +598,9 @@ ok = ok && st.isEmpty();
 스택은 나중에 넣은 것을 먼저 꺼내고(LIFO), 큐는 먼저 넣은 것을 먼저 꺼낸다(FIFO). 번호표 대기는 큐, 뒤로 가기는 가장 최근에 본 페이지부터 돌아가므로 스택이다.
 
 </details>
+
+---
+
+[🏠 12주차 학습 가이드](../README.md) · **[📖 강의 노트](12-1-generic-classes-methods-wildcards.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/collections1/README.md) · [📮 과제](../4-assignment/collections1/README.md)
+
+[◀ 12-3. 지네릭과 컬렉션 3: List 인터페이스와 관련 클래스 (ArrayList · Vector · Stack)](12-3-list-arraylist-vector-stack.md) · 다음: [12-5. 지네릭과 컬렉션 5: Map 관련 클래스 (HashMap · TreeMap · LinkedHashMap) ▶](12-5-map-hashmap-treemap-linkedhashmap.md)

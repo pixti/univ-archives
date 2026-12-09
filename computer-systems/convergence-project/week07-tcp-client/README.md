@@ -73,3 +73,7 @@ java -Dstdout.encoding=UTF-8 -Dstdin.encoding=UTF-8 MakeSocket_Example.java
 - `MakeSocket_Example`, `CheckPorts_Example`, `SocketMethods_Example`은 인터넷 연결이 필요하다.
 - 에코 예제는 터미널 두 개가 필요하다. 터미널 1에서 `java EchoServer_TCP.java`를 **먼저** 실행하고, `Waiting for connection...`이 보이면 터미널 2에서 `java EchoClient_TCP.java`를 실행한다. 클라이언트에서 `quit`을 입력하면 둘 다 끝난다.
 - 서버가 `java.net.BindException: Address already in use`로 끝나면 포트 5000을 다른 프로그램이 쓰고 있는 것이다. 그 프로그램을 끝내거나 잠시 뒤 다시 실행한다.
+
+---
+
+[🏠 융합프로젝트](../README.md)

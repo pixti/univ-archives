@@ -1,6 +1,8 @@
 # 3주차 과제 · conditionals2
 
-[🏠 3주차 학습 가이드](../../README.md)
+[🏠 3주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/3-1-if-statement.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · **[📮 과제](../README.md)**
+
+[◀ 3주차 과제 · conditionals1](../conditionals1/README.md) · 다음: [4주차 학습 가이드: 반복문 ▶](../../../week04-iteration/README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -420,4 +422,6 @@ public class DayToEnglish {
 
 ---
 
-[🏠 3주차 학습 가이드](../../README.md)
+[🏠 3주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/3-1-if-statement.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · **[📮 과제](../README.md)**
+
+[◀ 3주차 과제 · conditionals1](../conditionals1/README.md) · 다음: [4주차 학습 가이드: 반복문 ▶](../../../week04-iteration/README.md)

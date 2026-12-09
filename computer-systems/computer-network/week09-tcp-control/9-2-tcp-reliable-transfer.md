@@ -268,3 +268,7 @@ event: ACK 필드 값이 y인 ACK 수신
             순서 번호 y인 세그먼트 재전송   /* 빠른 재전송 */
     }
 ```
+
+---
+
+[🏠 9주차 학습 가이드](README.md) · [◀ 9-1. TCP 개요와 세그먼트 구조](9-1-tcp-overview-and-segment.md) · 다음: [9-3. 흐름 제어와 연결 관리 ▶](9-3-tcp-flow-control-and-connection.md)

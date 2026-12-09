@@ -292,3 +292,7 @@ flowchart LR
 | Multilevel Feedback Queue | 주로 선점 | 높음 | 중간 | 높음 | 없음 |
 
 - 💡 **참고**: 강의 자료의 비교표에는 실시간 스케줄링 용도의 **EDF**(Earliest Deadline First, 마감 시간이 가장 빠른 작업 먼저)도 포함되어 있다.
+
+---
+
+[🏠 5주차 학습 가이드](README.md) · [◀ 5-1. 프로세스 스케줄링 개요](5-1-scheduling-concepts.md) · 다음: [5-3. 스케줄링 예제 풀이 ▶](5-3-scheduling-exercises.md)

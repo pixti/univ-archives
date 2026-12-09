@@ -282,3 +282,7 @@ This year is $(date +%Y)
 큰따옴표 안에서는 명령 치환이 일어나지만, 작은따옴표 안에서는 모든 문자가 글자 그대로 출력된다.
 
 </details>
+
+---
+
+[🏠 8주차 학습 가이드](README.md) · 다음: [8-2. Shell 환경 ▶](8-2-shell-environment.md)

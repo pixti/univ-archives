@@ -1,6 +1,8 @@
 # 5주차 과제 · arrays1
 
-[🏠 5주차 학습 가이드](../../README.md)
+[🏠 5주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/5-1-array-declaration-creation-usage.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · **[📮 과제](../README.md)**
+
+[◀ 5주차 과제](../README.md) · 다음: [5주차 과제 · arrays2 ▶](../arrays2/README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -634,4 +636,6 @@ public class ReverseInputRefactored {
 
 ---
 
-[🏠 5주차 학습 가이드](../../README.md)
+[🏠 5주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/5-1-array-declaration-creation-usage.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · **[📮 과제](../README.md)**
+
+[◀ 5주차 과제](../README.md) · 다음: [5주차 과제 · arrays2 ▶](../arrays2/README.md)

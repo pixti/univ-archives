@@ -33,3 +33,7 @@
 - RIP의 Next Hop은 **그 정보를 보내 준 이웃 인터페이스의 IP**이다. 같은 Next Hop이면 무조건 교체하고, 다른 Next Hop이면 홉 수가 더 작을 때만 교체한다.
 - OSPF는 링크 상태를 모아 토폴로지 DB를 만들고 **Dijkstra**로 최단 경로를 계산한다. 여러 Area로 나눌 때 **Area 0**이 반드시 있어야 하고, 다른 Area는 Area 0에 직접 붙어야 한다.
 - BGP는 네트워크 주소·마스크와 **AS-PATH**, **NEXT-HOP**(다음 AS의 경계 인터페이스 IP)을 전달한다. 비용은 전달하지 않는다. NEXT-HOP은 eBGP에서만 바뀌고 iBGP에서는 그대로이며, 내부 라우터는 IGP 테이블로 NEXT-HOP까지 가는 Next Hop을 찾아 엔트리를 만든다.
+
+---
+
+[🏠 컴퓨터네트워크](../README.md)

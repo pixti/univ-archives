@@ -107,3 +107,7 @@ flowchart LR
 | | `chmod g-w file` | 그룹(g)의 쓰기 권한 제거 |
 | | `chmod o=r file` | 기타 사용자(o)의 권한을 읽기만으로 설정 |
 | | `chmod a+r file` | 모두(a)에게 읽기 권한 추가 |
+
+---
+
+[🏠 14주차 학습 가이드](README.md) · [◀ 14-1. 파일과 파일 시스템](14-1-file-system.md)

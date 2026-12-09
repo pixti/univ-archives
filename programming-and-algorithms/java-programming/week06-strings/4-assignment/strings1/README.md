@@ -1,6 +1,8 @@
 # 6주차 과제 · strings1
 
-[🏠 6주차 학습 가이드](../../README.md)
+[🏠 6주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/6-1-string-creation-comparison-search-manipulation.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · **[📮 과제](../README.md)**
+
+[◀ 6주차 과제](../README.md) · 다음: [6주차 과제 · strings2 ▶](../strings2/README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -426,4 +428,6 @@ public class CaesarCipher {
 
 ---
 
-[🏠 6주차 학습 가이드](../../README.md)
+[🏠 6주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/6-1-string-creation-comparison-search-manipulation.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · **[📮 과제](../README.md)**
+
+[◀ 6주차 과제](../README.md) · 다음: [6주차 과제 · strings2 ▶](../strings2/README.md)

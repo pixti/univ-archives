@@ -1,6 +1,8 @@
 # Week 10: 상속 (접근 제어 · 재정의 · 추상 클래스 · 인터페이스 · 바인딩 · Wrapper)
 
-[🏠 자바프로그래밍](../README.md)
+[🏠 자바프로그래밍](../README.md) · **10주차 학습 가이드** · [📖 강의 노트](1-lecture/10-1-inheritance-access-control-overriding.md) · [💻 예제 코드](1-lecture/code/README.md) · [📝 퀴즈](2-quiz/README.md) · [🧪 실습](3-practice/README.md) · [📮 과제](4-assignment/README.md)
+
+[◀ 9주차 과제](../week09-constructors/4-assignment/README.md) · 다음: [10-1. 상속 1: 상속 및 접근 제어 · 메소드 재정의 · 상위 클래스 생성자 호출 순서 ▶](1-lecture/10-1-inheritance-access-control-overriding.md)
 
 자바프로그래밍(GA1001) 10주차 정리이다.
 
@@ -146,3 +148,9 @@ java -Dstdout.encoding=UTF-8 -Dstdin.encoding=UTF-8 -Dfile.encoding=UTF-8 2-quiz
 > - 인터페이스의 `default` · `static` 메소드는 Java 8부터 가능하다. 수업의 "인터페이스에는 일반 메소드가 없다"는 그 이전 기준의 설명이다.
 
 이클립스에서는 `src`의 default package에 파일을 넣고 실행하면 된다. 단, 서로 다른 폴더(예: 실습 `inheritance1`과 `inheritance2`)의 파일은 보조 클래스 이름이 겹칠 수 있으니 같은 프로젝트(패키지)에 함께 넣지 말고 하나씩 넣어서 실행한다.
+
+---
+
+[🏠 자바프로그래밍](../README.md) · **10주차 학습 가이드** · [📖 강의 노트](1-lecture/10-1-inheritance-access-control-overriding.md) · [💻 예제 코드](1-lecture/code/README.md) · [📝 퀴즈](2-quiz/README.md) · [🧪 실습](3-practice/README.md) · [📮 과제](4-assignment/README.md)
+
+[◀ 9주차 과제](../week09-constructors/4-assignment/README.md) · 다음: [10-1. 상속 1: 상속 및 접근 제어 · 메소드 재정의 · 상위 클래스 생성자 호출 순서 ▶](1-lecture/10-1-inheritance-access-control-overriding.md)

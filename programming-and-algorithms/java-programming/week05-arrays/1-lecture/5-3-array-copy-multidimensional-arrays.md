@@ -1,6 +1,8 @@
 # 5-3. 배열 3: 배열 복사 · 다차원 배열
 
-[🏠 5주차 학습 가이드](../README.md) · [◀ 5-2. 배열 2: 배열 정렬 · 배열 탐색](5-2-array-sorting-searching.md) · 다음 주차: [6주차 문자열 ▶](../../week06-strings/README.md)
+[🏠 5주차 학습 가이드](../README.md) · **[📖 강의 노트](5-1-array-declaration-creation-usage.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 5-2. 배열 2: 배열 정렬 · 배열 탐색](5-2-array-sorting-searching.md) · 다음: [5주차 강의 예제 코드 ▶](code/README.md)
 
 > 관련 코드: [`code/ArrayCopy.java`](code/ArrayCopy.java), [`code/MultiDimensionArray.java`](code/MultiDimensionArray.java), [`code/JaggedArray.java`](code/JaggedArray.java), [`code/MultiDimensionTest.java`](code/MultiDimensionTest.java), [`code/MatrixAdd.java`](code/MatrixAdd.java), [`2-quiz/ArrayQuiz.java`](../2-quiz/ArrayQuiz.java)
 
@@ -367,3 +369,9 @@ for (int i = 0; i < src.length; i++)
 1, 2, 4 — 행 크기는 생략할 수 없다(3번 오류). 열 크기만 비우면 행마다 따로 만드는 jagged 배열이 된다.
 
 </details>
+
+---
+
+[🏠 5주차 학습 가이드](../README.md) · **[📖 강의 노트](5-1-array-declaration-creation-usage.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 5-2. 배열 2: 배열 정렬 · 배열 탐색](5-2-array-sorting-searching.md) · 다음: [5주차 강의 예제 코드 ▶](code/README.md)

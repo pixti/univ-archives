@@ -1,6 +1,8 @@
 # 4-2. 반복문 2: do-while 문
 
-[🏠 4주차 학습 가이드](../README.md) · [◀ 4-1. 반복문 1: while 문](4-1-while-loop.md) · 다음: [4-3. 반복문 3: for 문 ▶](4-3-for-loop.md)
+[🏠 4주차 학습 가이드](../README.md) · **[📖 강의 노트](4-1-while-loop.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 4-1. 반복문 1: while 문](4-1-while-loop.md) · 다음: [4-3. 반복문 3: for 문 ▶](4-3-for-loop.md)
 
 > 관련 코드: [`code/ContinueQuestion.java`](code/ContinueQuestion.java), [`code/MenuCalculatorDoWhile.java`](code/MenuCalculatorDoWhile.java), [`code/NumberGuessingRepeat.java`](code/NumberGuessingRepeat.java), [`3-practice/iteration1/FuelEfficiency.java`](../3-practice/iteration1/FuelEfficiency.java), [`2-quiz/IterationQuiz.java`](../2-quiz/IterationQuiz.java)
 
@@ -230,3 +232,9 @@ do {
 ```
 
 </details>
+
+---
+
+[🏠 4주차 학습 가이드](../README.md) · **[📖 강의 노트](4-1-while-loop.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
+
+[◀ 4-1. 반복문 1: while 문](4-1-while-loop.md) · 다음: [4-3. 반복문 3: for 문 ▶](4-3-for-loop.md)

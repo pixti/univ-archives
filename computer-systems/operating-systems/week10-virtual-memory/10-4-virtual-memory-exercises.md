@@ -367,3 +367,6 @@ $$\text{평균 접근 시간} = 0.95 \times 110 + 0.05 \times 310 = 104.5 + 15.5
 - Page Faults **12회**, Page Hits **8회**, Hit Ratio = 8/20 = 40%, Miss Ratio = 12/20 = 60%
 - 15번째 요청 후 프레임의 페이지 번호: **1 2 6 7**
 
+---
+
+[🏠 10주차 학습 가이드](README.md) · [◀ 10-3. 페이지 교체 알고리즘](10-3-page-replacement.md) · 다음 주차: [11주차 입출력 및 저장장치 ▶](../week11-io-storage/README.md)

@@ -94,3 +94,7 @@ flowchart LR
         b["같은 시간 → 같은 면적<br>안쪽을 읽을 때 빨리, 바깥쪽을 읽을 때 천천히 회전"]
     end
 ```
+
+---
+
+[🏠 11주차 학습 가이드](README.md) · [◀ 11-1. 입출력 장치와 버스](11-1-io-devices-bus.md) · 다음 주차: [12주차 디스크 스케줄링 ▶](../week12-disk-scheduling/README.md)

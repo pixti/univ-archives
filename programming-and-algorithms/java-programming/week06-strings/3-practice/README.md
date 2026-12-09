@@ -1,6 +1,8 @@
 # 6주차 실습
 
-[🏠 6주차 학습 가이드](../README.md)
+[🏠 6주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/6-1-string-creation-comparison-search-manipulation.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · **[🧪 실습](README.md)** · [📮 과제](../4-assignment/README.md)
+
+[◀ 6주차 퀴즈](../2-quiz/README.md) · 다음: [6주차 실습 · strings1 ▶](strings1/README.md)
 
 ## [strings1/](strings1/README.md) · 문자열(1)
 
@@ -23,3 +25,8 @@
 | [ReplaceWords.java](strings2/README.md#3-python--java-code--coding-바꾸기) | 3. Python → Java, code → coding 바꾸기 |
 | [PinValidation.java](strings2/README.md#4-pin-번호-검사-숫자-4--6--8자리) | 4. PIN 번호 검사 (숫자 4 · 6 · 8자리) |
 
+---
+
+[🏠 6주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/6-1-string-creation-comparison-search-manipulation.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · **[🧪 실습](README.md)** · [📮 과제](../4-assignment/README.md)
+
+[◀ 6주차 퀴즈](../2-quiz/README.md) · 다음: [6주차 실습 · strings1 ▶](strings1/README.md)

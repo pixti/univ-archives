@@ -112,3 +112,7 @@ flowchart LR
 ```
 
 $$\text{처리율} = \min(R_s, R_c)$$
+
+---
+
+[🏠 1주차 학습 가이드](README.md) · [◀ 1-3. 네트워크 코어](1-3-network-core.md) · 다음: [1-5. 프로토콜 계층과 캡슐화 ▶](1-5-protocol-layers.md)

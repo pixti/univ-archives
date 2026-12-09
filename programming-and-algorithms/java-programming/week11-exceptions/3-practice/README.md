@@ -1,6 +1,8 @@
 # 11주차 실습
 
-[🏠 11주차 학습 가이드](../README.md)
+[🏠 11주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/11-1-exception-handling-basics-order.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · **[🧪 실습](README.md)** · [📮 과제](../4-assignment/README.md)
+
+[◀ 11주차 퀴즈](../2-quiz/README.md) · 다음: [11주차 실습 · exceptions ▶](exceptions/README.md)
 
 ## [exceptions/](exceptions/README.md) · 예외 처리
 
@@ -20,3 +22,8 @@
 | [TestPerson.java](inheritance3/README.md#3-person-has-a-job-컴포지션) | 3. `Person` has-a `Job` 컴포지션 (객체 생성 메커니즘, 상속 vs 포함의 메모리 구조) |
 | [MultipleInheritanceABC.java](inheritance3/README.md#4-a-b를-모두-상속받는-c-다중-상속불가--컴포지션--인터페이스--컴포지션) | 4. `A`, `B`를 모두 상속받는 `C`: 다중 상속(불가) / 컴포지션 / 인터페이스 + 컴포지션 (다이아몬드 문제) |
 
+---
+
+[🏠 11주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/11-1-exception-handling-basics-order.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · **[🧪 실습](README.md)** · [📮 과제](../4-assignment/README.md)
+
+[◀ 11주차 퀴즈](../2-quiz/README.md) · 다음: [11주차 실습 · exceptions ▶](exceptions/README.md)

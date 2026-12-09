@@ -1,6 +1,8 @@
 # 13주차 실습 · files2
 
-[🏠 13주차 학습 가이드](../../README.md)
+[🏠 13주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/13-1-stream-byte-stream.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · **[🧪 실습](../files1/README.md)** · [📮 과제](../../4-assignment/files1/README.md)
+
+[◀ 13주차 실습 · files1](../files1/README.md) · 다음: [13주차 과제 · files1 ▶](../../4-assignment/files1/README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -524,3 +526,9 @@ The file was last modified on: Thu Jan 01 09:00:00 KST 1970
   - ⚠ `bytes / 1024`처럼 정수끼리 나누면 소수점이 버려져 151 / 1024 = **0**이 된다. **`1024.0`** 으로 나누거나 `(double)`로 바꿔 실수 나눗셈을 한다.
   - `7.72...E-5`는 ×10⁻⁵이라는 지수 표기이다. `double`은 아주 작은 값을 지수 표기로 출력한다. `System.out.printf("%.6f mb%n", mb)`로 쓰면 소수로 나온다.
   - 정리 코드의 `data2.csv`는 81바이트이다(Windows 줄바꿈 `\r\n` 기준, 리눅스에서는 76바이트).
+
+---
+
+[🏠 13주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/13-1-stream-byte-stream.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · **[🧪 실습](../files1/README.md)** · [📮 과제](../../4-assignment/files1/README.md)
+
+[◀ 13주차 실습 · files1](../files1/README.md) · 다음: [13주차 과제 · files1 ▶](../../4-assignment/files1/README.md)

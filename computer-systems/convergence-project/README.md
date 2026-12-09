@@ -61,3 +61,6 @@ java -Dstdout.encoding=UTF-8 ../../programming-and-algorithms/java-programming/t
 java -Dstdout.encoding=UTF-8 ../../programming-and-algorithms/java-programming/tools/SyncCode.java --check  # 확인만
 ```
 
+---
+
+[🏠 컴퓨터 시스템](../README.md)

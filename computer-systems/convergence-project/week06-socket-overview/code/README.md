@@ -326,3 +326,7 @@ Local IP address: 202.31.202.165
 - 이름을 찾지 못하면 `UnknownHostException`이 발생한다. 오류 메시지는 운영체제 언어를 따른다(한국어 Windows에서는 "알려진 호스트가 없습니다"). 예외가 같은 `try` 안에서 나므로 그 뒤의 `getLocalHost()` 출력도 건너뛴다.
 - 실제 도메인(예: `www.kumoh.ac.kr`)을 넣으면 인터넷 연결과 DNS가 필요하다. DNS의 부하 분산 때문에 실행할 때마다 IP 개수와 순서가 달라질 수 있다(강의 자료에서 www.naver.com은 IP 2개).
 - `InputStreamReader(System.in)` → `BufferedReader`로 감싸 `readLine()`으로 한 줄을 읽는다([6-3](../6-3-java-io-streams.md)의 스트림 체인). 입력 없이 EOF가 오면 `readLine()`이 `null`이므로 조회를 건너뛰고 `getLocalHost()`만 출력한다.
+
+---
+
+[🏠 6주차 학습 가이드](../README.md)

@@ -2,6 +2,8 @@
 
 [🏠 자바프로그래밍](README.md)
 
+[◀ 13주차 과제 · files2](week13-file-io/4-assignment/files2/README.md)
+
 중간고사 범위는 **1\~6주차**, 기말고사 범위는 **7\~13주차**이다. 수업에서 실제로 풀었던 **퀴즈**를 주차별로 모으고, 강의 노트 끝의 **연습문제**와 함께 시험 유형별로 정리하였다. 퀴즈는 강의 자료의 문장과 실습 코드가 그대로 나오는 경우가 많아서 시험에도 비슷하게 나올 가능성이 높다.
 
 ## 📚 공부 방법
@@ -531,3 +533,9 @@ System.out.println("합계 : " + sum + ", 평균 : " + (cnt == 0 ? 0 : (double) 
 | 11 | 기말 | 자식 예외를 먼저 catch. `finally`는 `return`이 있어도 실행. `RuntimeException` 계열만 unchecked |
 | 12 | 기말 | 지네릭에 기본형 불가, 지네릭은 불공변. `remove(1)`은 위치, `remove(Integer.valueOf(1))`은 값. `PriorityQueue` 출력은 정렬 순서가 아님. `hashCode()`와 `equals()`는 함께 재정의 |
 | 13 | 기말 | `write(int)`는 맨 끝 1바이트. `readChars()`는 없다. 인코딩 ≠ 디코딩이면 깨짐. `getEncoding()`은 `UTF8`. `nextInt()` 뒤 `nextLine()`은 빈 문자열. `close()`를 안 하면 버퍼가 저장되지 않는다. 없는 경로는 `isFile()` · `isDirectory()` 모두 `false` |
+
+---
+
+[🏠 자바프로그래밍](README.md)
+
+[◀ 13주차 과제 · files2](week13-file-io/4-assignment/files2/README.md)

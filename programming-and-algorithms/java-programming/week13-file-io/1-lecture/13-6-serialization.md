@@ -1,6 +1,8 @@
 # 13-6. 파일 6: 객체 직렬화
 
-[🏠 13주차 학습 가이드](../README.md) · [◀ 13-5. 파일 5: 토큰 분리하기](13-5-tokenizing.md) · 다음: [13-7. 파일 7: 파일 관리 (File 클래스) ▶](13-7-file-class.md)
+[🏠 13주차 학습 가이드](../README.md) · **[📖 강의 노트](13-1-stream-byte-stream.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/files1/README.md) · [📮 과제](../4-assignment/files1/README.md)
+
+[◀ 13-5. 파일 5: 토큰 분리하기](13-5-tokenizing.md) · 다음: [13-7. 파일 7: 파일 관리 (File 클래스) ▶](13-7-file-class.md)
 
 > 관련 코드: [`code/SerializationTest.java`](code/SerializationTest.java), [`3-practice/files2/SerializeStudentsTest.java`](../3-practice/files2/SerializeStudentsTest.java)
 
@@ -257,3 +259,9 @@ try (ObjectInputStream oi = new ObjectInputStream(new ByteArrayInputStream(bo.to
 클래스가 바뀌어 자동으로 계산되는 `serialVersionUID`가 달라졌기 때문이다. 처음부터 `private static final long serialVersionUID = 1L;`처럼 직접 정해 두면, 필드를 추가해도 같은 버전으로 보고 읽을 수 있다(추가된 필드는 기본값).
 
 </details>
+
+---
+
+[🏠 13주차 학습 가이드](../README.md) · **[📖 강의 노트](13-1-stream-byte-stream.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/files1/README.md) · [📮 과제](../4-assignment/files1/README.md)
+
+[◀ 13-5. 파일 5: 토큰 분리하기](13-5-tokenizing.md) · 다음: [13-7. 파일 7: 파일 관리 (File 클래스) ▶](13-7-file-class.md)

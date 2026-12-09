@@ -176,3 +176,7 @@ flowchart LR
 - 동영상과 인터넷 전화는 전통적으로 UDP를 사용했다. 인터넷이 빨라지면서 TCP로도 개발하는 추세이다.
 
 > 💡 **융합프로젝트 실습:** 클라이언트-서버 모델과 소켓을 자바로 직접 다룬다 → [6-1 네트워크 프로그래밍 개요](../../convergence-project/week06-socket-overview/6-1-network-programming-overview.md) · [6-4 소켓 기초](../../convergence-project/week06-socket-overview/6-4-socket-basics.md)
+
+---
+
+[🏠 3\~4주차 학습 가이드](README.md) · 다음: [3-2. 전자 메일 ▶](3-2-electronic-mail.md)

@@ -1,6 +1,8 @@
 # 3주차 과제
 
-[🏠 3주차 학습 가이드](../README.md)
+[🏠 3주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/3-1-if-statement.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · **[📮 과제](README.md)**
+
+[◀ 3주차 실습 · conditionals2](../3-practice/conditionals2/README.md) · 다음: [3주차 과제 · conditionals1 ▶](conditionals1/README.md)
 
 ## [conditionals1/](conditionals1/README.md) · 조건문1
 
@@ -20,3 +22,8 @@
 | [Weekday.java](conditionals2/README.md#4-숫자--요일-switch) | 4. 숫자 → 요일 (switch) |
 | [DayToEnglish.java](conditionals2/README.md#5-한글-요일--영어-요일-string-switch) | 5. 한글 요일 → 영어 요일 (String switch) |
 
+---
+
+[🏠 3주차 학습 가이드](../README.md) · [📖 강의 노트](../1-lecture/3-1-if-statement.md) · [💻 예제 코드](../1-lecture/code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · **[📮 과제](README.md)**
+
+[◀ 3주차 실습 · conditionals2](../3-practice/conditionals2/README.md) · 다음: [3주차 과제 · conditionals1 ▶](conditionals1/README.md)

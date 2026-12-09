@@ -1,6 +1,8 @@
 # 3주차 강의 예제 코드
 
-[🏠 3주차 학습 가이드](../../README.md)
+[🏠 3주차 학습 가이드](../../README.md) · [📖 강의 노트](../3-1-if-statement.md) · **[💻 예제 코드](README.md)** · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · [📮 과제](../../4-assignment/README.md)
+
+[◀ 3-3. 조건문 3: if 문 실습 · switch 문](../3-3-if-practice-switch-statement.md) · 다음: [3주차 퀴즈 ▶](../../2-quiz/README.md)
 
 강의 노트([`1-lecture/`](../))에 나온 코드를 실행할 수 있는 파일로 정리하였다. 노트로 개념을 먼저 익힌 뒤, 여기서 코드를 실행하며 결과를 확인한다.
 
@@ -577,4 +579,6 @@ public class Month {
 
 ---
 
-[🏠 3주차 학습 가이드](../../README.md)
+[🏠 3주차 학습 가이드](../../README.md) · [📖 강의 노트](../3-1-if-statement.md) · **[💻 예제 코드](README.md)** · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/README.md) · [📮 과제](../../4-assignment/README.md)
+
+[◀ 3-3. 조건문 3: if 문 실습 · switch 문](../3-3-if-practice-switch-statement.md) · 다음: [3주차 퀴즈 ▶](../../2-quiz/README.md)
