@@ -546,6 +546,53 @@ public class BoxingUnBoxingTest {
 
 ---
 
+## 더 알아보기: 컴파일 타입과 실행 타입
+
+`Animal a = new Dog();`에서
+
+- **컴파일 타입(선언 타입)** = `Animal`: 컴파일러는 이것만 보고 **어떤 멤버를 쓸 수 있는지** 검사한다. `a.fetch()`는 `Animal`에 없으므로 컴파일 오류이다.
+- **실행 타입(실제 객체)** = `Dog`: 실행할 때 **어떤 메소드 몸체가 실행될지**는 이것으로 정해진다.
+
+| 멤버 | 무엇으로 결정 | `Animal a = new Dog();`에서 |
+|---|---|---|
+| 인스턴스 메소드 | **실행 타입** (동적 바인딩) | `a.speak()` → `Dog`의 것 |
+| 필드 | 컴파일 타입 (정적 바인딩) | `a.name` → `Animal`의 필드 |
+| static 메소드 | 컴파일 타입 | `a.kind()` → `Animal.kind()` |
+| 오버로딩 선택 | 인자의 **컴파일 타입** | 아래 예 |
+
+```java
+class P { void f(Object o) {…"P.obj"…}  void f(String s) {…"P.str"…} }
+class C extends P { @Override void f(Object o) {…"C.obj"…} }
+P p = new C();
+Object o = "x";
+p.f("x");   // P.str : 인자가 String → f(String) 선택, C 는 재정의 안 함
+p.f(o);     // C.obj : 인자의 컴파일 타입이 Object → f(Object) 선택 → 실행은 C 의 것
+```
+
+### 형변환과 instanceof
+
+| 방향 | 쓰는 법 | 실패 |
+|---|---|---|
+| 업캐스팅 (자식 → 부모) | 자동 | 없음 |
+| 다운캐스팅 (부모 → 자식) | `(Dog) a` 명시 | 실제 객체가 `Dog`가 아니면 **실행 중** `ClassCastException` |
+| 관계없는 클래스 사이 | | **컴파일 오류** |
+
+- 다운캐스팅 전에는 `a instanceof Dog`로 확인한다. Java 16부터는 `if (a instanceof Dog d) d.fetch();`처럼 검사와 형변환을 한 번에 쓸 수 있다.
+
+### Wrapper 클래스 정리
+
+| 기본형 | Wrapper | 문자열 → 값 |
+|---|---|---|
+| `int` | `Integer` | `Integer.parseInt("20")`, `Integer.valueOf("20")` |
+| `double` | `Double` | `Double.parseDouble("2.5")` |
+| `char` | `Character` | |
+| `boolean` | `Boolean` | `Boolean.parseBoolean("true")` |
+
+- 오토박싱 / 언박싱은 자동이지만, `null`인 Wrapper를 언박싱하면 `NullPointerException`이 난다(`Integer i = null; int x = i;`).
+- 컬렉션에는 기본형을 넣을 수 없어 Wrapper가 필요하다([12-1](../../week12-generics/1-lecture/12-1-generic-classes-methods-wildcards.md#1-지네릭-클래스)).
+
+---
+
 ## 연습문제
 
 **01.** 다음 코드의 실행 결과를 쓰시오.
@@ -622,5 +669,89 @@ r.run();
 <details><summary>풀이</summary>
 
 기본형을 Wrapper 객체로 바꾸는 것이 박싱(`Integer a = 10;` → `Integer.valueOf(10)`), Wrapper 객체를 기본형으로 바꾸는 것이 언박싱(`int b = a;` → `a.intValue()`)이다. 자바 5부터 자동으로 된다(오토박싱).
+
+</details>
+
+**06.** 다음 코드의 실행 결과를 쓰시오(10-1 연습문제의 `Animal`, `Dog`에 `String name` 필드가 각각 `"animal"`, `"dog"`로 있고, static 메소드 `kind()`가 `"Animal"`, `"Dog"`를 돌려준다).
+
+```java
+Animal a = new Dog();
+System.out.println(a.name + " " + ((Dog) a).name + " " + a.kind() + " " + Dog.kind());
+```
+
+<details><summary>풀이</summary>
+
+`animal dog Animal Dog` (생성자의 출력 `A null D `는 앞에 따로 나온다) — 필드와 static 메소드는 변수의 컴파일 타입으로 정해진다.
+
+</details>
+
+**07.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+class P {
+    void f(Object o) { System.out.print("P.obj "); }
+    void f(String s) { System.out.print("P.str "); }
+}
+class C extends P {
+    @Override void f(Object o) { System.out.print("C.obj "); }
+}
+
+P p = new C();
+Object o = "x";
+p.f("x");
+p.f(o);
+p.f(1);
+```
+
+<details><summary>풀이</summary>
+
+`P.str C.obj C.obj ` — 어떤 오버로딩을 쓸지는 인자의 컴파일 타입으로 정하고(`o`는 `Object`), 그 메소드의 어느 버전을 실행할지는 실제 객체로 정한다. `1`은 `Integer`로 박싱되어 `f(Object)`가 선택된다.
+
+</details>
+
+**08.** 다음 중 컴파일 오류, 실행 중 예외, 정상을 구분하시오(`Dog extends Animal`, `Cat extends Animal`).
+
+1. `Animal a = new Dog(); Dog d = (Dog) a;`
+2. `Animal a = new Cat(); Dog d = (Dog) a;`
+3. `Dog d = new Dog(); Cat c = (Cat) d;`
+4. `Animal a = new Dog(); a.fetch();` (`fetch`는 `Dog`에만 있음)
+
+<details><summary>풀이</summary>
+
+1. 정상
+2. 실행 중 `ClassCastException` (실제 객체가 `Cat`)
+3. 컴파일 오류 (`Dog`와 `Cat`은 서로 형변환할 수 없는 관계)
+4. 컴파일 오류 (컴파일 타입 `Animal`에 `fetch`가 없음)
+
+</details>
+
+**09.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+Integer i1 = 10;
+int i2 = i1 + 5;
+System.out.println(i2 + " " + Integer.toBinaryString(10) + " " + Double.valueOf(2.5).intValue());
+Integer i3 = null;
+int bad = i3;
+```
+
+<details><summary>풀이</summary>
+
+첫 줄은 `15 1010 2`를 출력하고, 마지막 줄에서 `null`을 언박싱하므로 `NullPointerException`이 난다.
+
+</details>
+
+**10.** 문자열 길이 순으로 정렬하는 `Comparator<String>`을 익명 클래스로 만들어 `{"ccc", "a", "bb"}`를 정렬하는 코드와 결과를 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+Comparator<String> byLen = new Comparator<String>() {
+    public int compare(String x, String y) { return x.length() - y.length(); }
+};
+String[] arr = {"ccc", "a", "bb"};
+Arrays.sort(arr, byLen);
+// [a, bb, ccc]
+```
 
 </details>

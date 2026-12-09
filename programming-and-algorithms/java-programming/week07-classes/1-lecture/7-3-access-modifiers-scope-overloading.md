@@ -277,6 +277,65 @@ class MyInteger {
 
 ---
 
+## 더 알아보기: 오버로딩 해석 규칙과 가변 인수
+
+### 오버로딩(중복정의)의 조건
+
+이름이 같은 메소드는 **매개변수 목록**(개수 · 타입 · 순서)이 달라야 한다.
+
+| 다른 점 | 오버로딩? |
+|---|---|
+| 매개변수 개수 | ✅ |
+| 매개변수 타입 | ✅ |
+| 매개변수 타입의 순서 | ✅ |
+| 반환형만 | ❌ 컴파일 오류 |
+| 매개변수 이름만 | ❌ 컴파일 오류 |
+| 접근자만 (`public` / `private`) | ❌ 컴파일 오류 |
+
+### 어떤 메소드가 호출될까
+
+인자의 타입과 **정확히 같은** 메소드가 없으면 컴파일러는 다음 순서로 찾는다.
+
+1. **자동 형변환**(확대)으로 맞는 메소드 — `byte` → `short` → `int` → `long` → `float` → `double`, `char` → `int`
+2. **박싱**으로 맞는 메소드 — `int` → `Integer`
+3. **가변 인수** 메소드 — `int...`
+
+| 메소드 | `f(byte)` | `f(char)` | `f(5L)` | `f(5f)` | `f()` |
+|---|---|---|---|---|---|
+| `f(int)`, `f(long)`, `f(double)`, `f(Integer)`, `f(int...)`가 있을 때 | `f(int)` | `f(int)` | `f(long)` | `f(double)` | `f(int...)` |
+
+![오버로딩된 메소드를 고르는 순서](images/overload-resolution.svg)
+
+- 가장 가까운(작은) 쪽으로 넓혀지는 메소드가 선택된다.
+
+### 가변 인수 (varargs)
+
+`int... v`는 0개 이상의 `int`를 받아 메소드 안에서 **배열**로 쓴다.
+
+```java
+static int sum(int... v) {
+    int s = 0;
+    for (int i : v) s += i;
+    return s;
+}
+sum();               // 0
+sum(1, 2, 3);        // 6
+sum(new int[]{4, 5}); // 9 (배열을 직접 넘겨도 된다)
+```
+
+- 가변 인수는 매개변수 목록의 **맨 마지막에 하나만** 쓸 수 있다. `printf(String format, Object... args)`가 대표적인 예이다.
+
+### 접근자 범위 다시 보기
+
+| 접근자 | 같은 클래스 | 같은 패키지 | 다른 패키지의 자식 | 그 밖 |
+|---|---|---|---|---|
+| `public` | ✅ | ✅ | ✅ | ✅ |
+| `protected` | ✅ | ✅ | ✅ | ❌ |
+| (default, 생략) | ✅ | ✅ | ❌ | ❌ |
+| `private` | ✅ | ❌ | ❌ | ❌ |
+
+---
+
 ## 연습문제
 
 **01.** 다음 중 같은 클래스 안에 함께 둘 수 **없는** 메소드 쌍을 고르고 이유를 쓰시오.
@@ -326,5 +385,66 @@ void m() {
 <details><summary>풀이</summary>
 
 `System.out.println(a + b);`와 `System.out.println(k);` — `b`는 if 블록 안, `k`는 for 문 안에서만 유효하다.
+
+</details>
+
+**05.** 다음 메소드들이 있을 때 각 호출이 어느 메소드를 부르는지 쓰시오.
+
+```java
+static String f(int a)     { return "int"; }
+static String f(long a)    { return "long"; }
+static String f(double a)  { return "double"; }
+static String f(Integer a) { return "Integer"; }
+static String f(int... a)  { return "varargs"; }
+```
+
+`f((byte) 1)`, `f('a')`, `f(5L)`, `f(5f)`, `f(5)`, `f()`
+
+<details><summary>풀이</summary>
+
+`int`, `int`, `long`, `double`, `int`, `varargs` — 정확히 맞는 것 → 확대 형변환 → 박싱 → 가변 인수 순서로 찾는다. `char`도 `int`로 확대된다.
+
+</details>
+
+**06.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+static int sum(int... v) { int s = 0; for (int i : v) s += i; return s; }
+
+System.out.println(sum() + " " + sum(1, 2, 3) + " " + sum(new int[]{4, 5}));
+```
+
+<details><summary>풀이</summary>
+
+`0 6 9`
+
+</details>
+
+**07.** 다음 중 같은 클래스에 함께 둘 수 없는 메소드 쌍을 모두 고르시오.
+
+1. `void f(int a)` / `private void f(int b)`
+2. `int g(String s)` / `void g(String s, int n)`
+3. `void h(int... a)` / `void h(int[] a)`
+4. `void k(int a, double b)` / `void k(double a, int b)`
+
+<details><summary>풀이</summary>
+
+1, 3 — 1은 접근자와 매개변수 이름만 다르다. 3은 가변 인수가 내부적으로 배열이라 매개변수 타입이 같다. 4는 순서가 달라 가능하다.
+
+</details>
+
+**08.** 가변 인수를 `void f(int... a, String s)`처럼 앞에 두면 안 되는 이유를 쓰시오.
+
+<details><summary>풀이</summary>
+
+가변 인수는 개수가 정해지지 않아 어디까지가 가변 인수인지 알 수 없으므로 **맨 마지막에 하나만** 쓸 수 있다. `void f(String s, int... a)`로 쓴다.
+
+</details>
+
+**09.** 다른 패키지에 있는 클래스 `A`의 `protected` 필드에 접근할 수 있는 클래스를 쓰시오.
+
+<details><summary>풀이</summary>
+
+`A`와 같은 패키지의 클래스, 그리고 다른 패키지에 있더라도 `A`를 **상속한 자식 클래스**이다.
 
 </details>

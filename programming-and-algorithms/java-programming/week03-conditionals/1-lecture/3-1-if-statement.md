@@ -273,6 +273,59 @@ public class Median {
 
 ---
 
+## 더 알아보기: if 문을 정확하게 쓰는 법
+
+### 1. 블록과 중괄호
+
+`if`, `else` 뒤에는 **문장 하나**가 온다. 여러 문장을 실행하려면 중괄호 `{ }`로 묶어 하나의 블록으로 만든다.
+
+```java
+if (x > 0)
+    System.out.println("양수");
+    count++;                      // ⚠ 들여쓰기와 상관없이 if 와 무관하게 항상 실행된다
+
+if (x > 0) {
+    System.out.println("양수");
+    count++;                      // ✅ 둘 다 조건이 참일 때만
+}
+```
+
+- 자바는 파이썬과 달리 **들여쓰기가 문법이 아니다**. 실수를 막으려면 문장이 하나여도 중괄호를 쓰는 습관이 좋다.
+- `if (x > 0);`처럼 조건 뒤에 `;`를 붙이면 빈 문장이 if의 본문이 되어, 다음 블록은 항상 실행된다.
+
+### 2. else는 가장 가까운 if와 짝을 이룬다 (dangling else)
+
+```java
+if (a > 0)
+    if (b > 0) System.out.println("둘 다 양수");
+else                              // 들여쓰기는 바깥 if 처럼 보이지만
+    System.out.println("?");      // 실제로는 안쪽 if (b > 0) 의 else
+```
+
+바깥 if와 짝을 지으려면 안쪽 if를 중괄호로 감싼다.
+
+### 3. 연속된 if와 else if는 다르다
+
+| 구조 | 검사 방식 | 실행되는 블록 |
+|---|---|---|
+| `if … if … if` (따로따로) | 모든 조건을 **각각** 검사 | 참인 것 **모두** |
+| `if … else if … else` | 위에서부터 검사하다 참을 만나면 **나머지는 건너뜀** | 많아야 **하나** |
+
+![따로 쓴 if와 else if의 차이](images/if-vs-elseif.svg)
+
+- 점수 → 학점처럼 **구간이 겹치지 않게 하나만 골라야 할 때**는 `else if`를 쓰고, 조건을 큰 값부터(또는 작은 값부터) 한 방향으로 나열한다.
+- 서로 관계없는 조건을 각각 검사할 때는 따로 쓴 `if`를 쓴다.
+
+### 4. 조건식은 boolean이어야 한다
+
+C 언어에서는 0이 거짓, 0이 아닌 값이 참이지만 자바의 조건식은 반드시 `boolean`이다. `if (x)` (x가 `int`)와 `if (x = 5)`는 컴파일 오류이다. 단, `boolean f;`에 대해 `if (f = true)`는 대입식의 결과가 `boolean`이라 **컴파일되고 항상 참**이 되므로 더 찾기 어려운 실수이다.
+
+### 5. 범위 조건은 논리 연산자로 나눈다
+
+수학의 `60 ≤ score < 70`은 자바에서 `60 <= score && score < 70`으로 쓴다. `60 <= score < 70`은 앞쪽 `60 <= score`가 `boolean`이 되어 `boolean < int` 비교가 되므로 컴파일 오류이다.
+
+---
+
 ## 연습문제
 
 **01.** 다음 코드의 실행 결과를 쓰시오.
@@ -350,5 +403,91 @@ System.out.println(mid);
 <details><summary>풀이</summary>
 
 `(year % 4 == 0 && year % 100 != 0) || year % 400 == 0`
+
+</details>
+
+**06.** 다음 코드의 실행 결과를 쓰시오(`x = 15`).
+
+```java
+if (x > 10) System.out.print("A");
+if (x > 20) System.out.print("B");
+else System.out.print("C");
+System.out.println();
+if (x > 10) System.out.print("A");
+else if (x > 5) System.out.print("B");
+else System.out.print("C");
+```
+
+<details><summary>풀이</summary>
+
+```text
+AC
+A
+```
+
+첫 묶음은 따로 쓴 `if` 두 개라 각각 검사하고, 둘째 묶음은 `else if`라 첫 조건이 참이면 나머지를 건너뛴다.
+
+</details>
+
+**07.** 다음 코드를 실행한 뒤 `a`의 값을 쓰시오.
+
+```java
+int a = 0;
+if (a == 0)
+    a++;
+    a++;
+```
+
+<details><summary>풀이</summary>
+
+`2` — 두 번째 `a++`는 들여쓰기와 상관없이 if 밖의 문장이라 항상 실행된다. 조건이 참이므로 첫 번째도 실행되어 2
+
+</details>
+
+**08.** `boolean f = false;`일 때 `if (f = true) System.out.println("assigned");`는 어떻게 되는지 쓰시오. `int`일 때와 비교하시오.
+
+<details><summary>풀이</summary>
+
+컴파일되고 `assigned`가 출력된다. `f = true`는 대입식이고 그 결과가 `boolean`인 `true`이므로 조건이 항상 참이다. `int x`에 대한 `if (x = 5)`는 결과가 `int`라 컴파일 오류이다. 비교는 `==`로 쓴다.
+
+</details>
+
+**09.** 다음 코드의 실행 결과를 쓰시오(`y = 7`).
+
+```java
+String r;
+if (y % 2 == 0 && y > 5) r = "big even";
+else if (y % 2 == 0) r = "even";
+else if (y > 5) r = "big odd";
+else r = "odd";
+System.out.println(r);
+```
+
+<details><summary>풀이</summary>
+
+`big odd`
+
+</details>
+
+**10.** 나이 `age`에 따라 요금을 정하는 코드를 쓰시오. 8세 미만 무료, 8세 이상 20세 미만 1000원, 20세 이상 65세 미만 2000원, 65세 이상 무료
+
+<details><summary>풀이</summary>
+
+```java
+int fee;
+if (age < 8 || age >= 65) fee = 0;
+else if (age < 20) fee = 1000;
+else fee = 2000;
+```
+
+앞 조건에서 걸러진 범위는 다시 쓰지 않는다(두 번째 조건에서 이미 `age >= 8`이다).
+
+</details>
+
+**11.** 수학식 `0 < x < 10`을 자바로 `if (0 < x < 10)`이라고 쓰면 어떻게 되는지 쓰고 고치시오.
+
+<details><summary>풀이</summary>
+
+`0 < x`가 먼저 `boolean`이 되고 `boolean < int`를 비교하게 되어 컴파일 오류이다. `if (0 < x && x < 10)`으로 쓴다.
 
 </details>

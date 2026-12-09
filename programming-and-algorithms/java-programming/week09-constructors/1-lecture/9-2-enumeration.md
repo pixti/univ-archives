@@ -205,6 +205,44 @@ switch (suit) {
 
 ---
 
+## 더 알아보기: 열거형은 클래스이다
+
+`enum`으로 선언한 상수 하나하나는 그 열거형 클래스의 **유일한 객체**이다. 그래서 필드, 생성자, 메소드를 가질 수 있다.
+
+```java
+enum Size {
+    SMALL(100), MEDIUM(200), LARGE(300);    // 상수마다 생성자 인수
+    private final int ml;
+    Size(int ml) { this.ml = ml; }          // 생성자는 항상 private
+    int getMl() { return ml; }
+}
+Size.MEDIUM.getMl();   // 200
+```
+
+| 성질 | 설명 |
+|---|---|
+| 상수 목록 | 맨 앞에 쉼표로 나열하고, 필드 · 메소드가 있으면 `;`로 끝낸다 |
+| 생성자 | 항상 `private`. 밖에서 `new Size(…)`로 새 값을 만들 수 없다 |
+| 비교 | 상수마다 객체가 하나뿐이라 `==`로 비교해도 안전하다 |
+| 순서 | `ordinal()`(0부터), `compareTo()`(ordinal의 차이) |
+| 변환 | `values()`(전체 배열), `valueOf("이름")`(없으면 `IllegalArgumentException`), `name()` |
+| switch | `case SMALL:`처럼 상수 이름만 쓴다 |
+
+### 상수마다 다른 동작
+
+메소드를 추상으로 선언하고 상수마다 몸체를 붙이면 상수별로 다르게 동작한다.
+
+```java
+enum Op {
+    PLUS  { int apply(int a, int b) { return a + b; } },
+    TIMES { int apply(int a, int b) { return a * b; } };
+    abstract int apply(int a, int b);
+}
+Op.TIMES.apply(3, 4);   // 12
+```
+
+---
+
 ## 연습문제
 
 **01.** `enum Day { MON, TUE, WED }`일 때 다음 식의 값을 쓰시오.
@@ -250,5 +288,66 @@ switch (s) {
 <details><summary>풀이</summary>
 
 열거형에 `FRI`가 없으므로 `IllegalArgumentException`이 난다.
+
+</details>
+
+**05.** 다음 열거형에 대해 식의 값을 쓰시오.
+
+```java
+enum Size {
+    SMALL(100), MEDIUM(200), LARGE(300);
+    private final int ml;
+    Size(int ml) { this.ml = ml; }
+    int getMl() { return ml; }
+}
+```
+
+`Size.MEDIUM.getMl()`, `Size.valueOf("LARGE").ordinal()`, `Size.SMALL.compareTo(Size.LARGE)`, `Size.SMALL == Size.valueOf("SMALL")`
+
+<details><summary>풀이</summary>
+
+`200`, `2`, `-2`, `true`
+
+</details>
+
+**06.** 위 `Size`의 모든 상수를 `SMALL:100 MEDIUM:200 LARGE:300 `처럼 출력하는 코드를 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+for (Size s : Size.values())
+    System.out.print(s + ":" + s.getMl() + " ");
+```
+
+</details>
+
+**07.** 열거형의 생성자가 `private`인 이유를 쓰시오.
+
+<details><summary>풀이</summary>
+
+열거형의 값은 선언할 때 나열한 상수로만 정해져야 한다. 밖에서 `new`로 새 값을 만들 수 있으면 허용되지 않은 값이 생기므로 생성자를 `private`으로 막는다.
+
+</details>
+
+**08.** 두 정수에 대한 연산 `PLUS`, `MINUS`를 상수마다 다르게 구현한 열거형 `Calc`를 작성하시오.
+
+<details><summary>풀이</summary>
+
+```java
+enum Calc {
+    PLUS  { int apply(int a, int b) { return a + b; } },
+    MINUS { int apply(int a, int b) { return a - b; } };
+    abstract int apply(int a, int b);
+}
+// Calc.MINUS.apply(5, 3) → 2
+```
+
+</details>
+
+**09.** `int` 상수(`static final int RED = 0;`) 대신 열거형을 쓰면 컴파일러가 잡아 줄 수 있는 실수의 예를 쓰시오.
+
+<details><summary>풀이</summary>
+
+`int` 상수를 쓰면 `setColor(7)`처럼 정해지지 않은 값이나 다른 종류의 상수를 넣어도 컴파일된다. 열거형 `Color`를 매개변수로 받으면 `Color`의 상수만 넣을 수 있어 잘못된 값은 컴파일 오류가 된다.
 
 </details>

@@ -183,6 +183,42 @@ B
 
 ---
 
+## 더 알아보기: 문자(char)를 다루는 방법
+
+### 문자는 유니코드 번호이다
+
+`char`는 문자를 **유니코드 번호(정수)** 로 저장한다. 그래서 비교 · 덧셈 · 뺄셈을 정수처럼 할 수 있다.
+
+| 문자 | 코드 | 문자 | 코드 |
+|---|---|---|---|
+| `'0'` | 48 | `'9'` | 57 |
+| `'A'` | 65 | `'Z'` | 90 |
+| `'a'` | 97 | `'z'` | 122 |
+| `' '` (공백) | 32 | `'가'` | 44032 |
+
+- 같은 종류의 문자는 **번호가 연속**이다. 그래서 `ch >= 'A' && ch <= 'Z'`로 대문자인지 검사할 수 있다.
+- 숫자 문자 → 정수: `ch - '0'` (`'7' - '0'` = 7)
+- 알파벳 순서: `ch - 'a'` (`'d' - 'a'` = 3), 반대로 `(char) ('a' + 3)` = `'d'`
+- 대문자 ↔ 소문자: 차이가 32(`'a' - 'A'`)이다. `(char) (ch + 32)`, `(char) (ch - 32)`
+
+### Character 클래스의 메소드
+
+직접 범위를 비교하는 대신 `Character`의 정적 메소드를 쓸 수 있다.
+
+| 메소드 | 뜻 | 예 |
+|---|---|---|
+| `Character.isDigit(c)` | 숫자인가 | `isDigit('7')` → `true` |
+| `Character.isLetter(c)` | 글자(한글 포함)인가 | `isLetter('가')` → `true` |
+| `Character.isUpperCase(c)` / `isLowerCase(c)` | 대문자 / 소문자인가 | |
+| `Character.isWhitespace(c)` | 공백 문자인가 | |
+| `Character.toUpperCase(c)` / `toLowerCase(c)` | 대문자 / 소문자로 | `toUpperCase('q')` → `'Q'` |
+
+### 문자 하나 입력받기
+
+`Scanner`에는 `nextChar()`가 없다. `sc.next().charAt(0)`으로 단어를 읽고 첫 글자를 꺼낸다([6-1 charAt](../../week06-strings/1-lecture/6-1-string-creation-comparison-search-manipulation.md#2-문자열에서-문자-다루기)).
+
+---
+
 ## 연습문제
 
 **01.** 점 `(x, y)`가 몇 사분면인지 출력하는 코드를 쓰시오. 축 위의 점은 `"축 위"`를 출력한다.
@@ -233,6 +269,62 @@ System.out.println((char) ('a' + (c - 'A')));
 ```text
 3
 d
+```
+
+</details>
+
+**05.** 다음 식의 값을 쓰시오.
+
+`'7' - '0'`, `(int) '0'`, `(int) 'Z'`, `(char) ('a' + 25)`, `'z' - 'a'`
+
+<details><summary>풀이</summary>
+
+`7`, `48`, `90`, `'z'`, `25`
+
+</details>
+
+**06.** 다음 식의 값을 쓰시오.
+
+`Character.isDigit('7')`, `Character.isLetter('가')`, `Character.toUpperCase('q')`
+
+<details><summary>풀이</summary>
+
+`true`, `true`, `'Q'`
+
+</details>
+
+**07.** 문자 `ch`가 영어 모음(a, e, i, o, u, 대소문자 모두)인지 검사하는 조건식을 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+char c = Character.toLowerCase(ch);
+boolean vowel = c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u';
+```
+
+</details>
+
+**08.** 두 자리 수를 문자열 `s`(예: `"47"`)로 받았을 때 `charAt`과 문자 연산만으로 정수 47을 만드는 식을 쓰시오.
+
+<details><summary>풀이</summary>
+
+`(s.charAt(0) - '0') * 10 + (s.charAt(1) - '0')`
+
+</details>
+
+**09.** 연산자 문자 `op`(`+`, `-`, `*`, `/`)와 정수 `a`, `b`를 받아 계산 결과를 출력하는 코드를 `if-else if`로 쓰시오. 0으로 나누는 경우와 잘못된 연산자도 처리하시오.
+
+<details><summary>풀이</summary>
+
+```java
+if (op == '+') System.out.println(a + b);
+else if (op == '-') System.out.println(a - b);
+else if (op == '*') System.out.println(a * b);
+else if (op == '/') {
+    if (b == 0) System.out.println("0으로 나눌 수 없습니다");
+    else System.out.println((double) a / b);
+}
+else System.out.println("잘못된 연산자");
 ```
 
 </details>

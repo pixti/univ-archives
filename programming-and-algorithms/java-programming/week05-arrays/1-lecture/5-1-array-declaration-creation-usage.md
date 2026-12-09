@@ -261,6 +261,43 @@ public class ScoreStatistics {
 
 ---
 
+## 더 알아보기: 배열의 성질과 메모리
+
+### 배열의 다섯 가지 성질
+
+1. **같은 자료형**의 값만 담는다. `int[]`에는 `int`만 들어간다.
+2. **크기가 고정**된다. 만든 뒤에는 늘리거나 줄일 수 없다. 크기를 바꾸려면 새 배열을 만들어 복사한다(`Arrays.copyOf`). 크기가 변해야 하면 `ArrayList`를 쓴다([12-3](../../week12-generics/1-lecture/12-3-list-arraylist-vector-stack.md#2-arraylist)).
+3. 원소는 **첨자(index) 0부터** `length - 1`까지이다. 범위를 벗어나면 실행 중 `ArrayIndexOutOfBoundsException`이 난다(컴파일 오류가 아니다).
+4. `배열.length`는 **필드**이다(괄호 없음). 문자열의 `length()`는 메소드라 괄호가 있다.
+5. 배열은 **객체**이다. 배열 변수에는 배열의 참조가 저장되고, 원소는 힙에 연속으로 놓인다.
+
+### 원소의 기본값
+
+| 원소의 자료형 | 기본값 |
+|---|---|
+| `byte`, `short`, `int`, `long` | `0` |
+| `float`, `double` | `0.0` |
+| `char` | `'\u0000'` (빈 문자) |
+| `boolean` | `false` |
+| 참조형 (`String`, 클래스) | `null` |
+
+### 배열과 메소드
+
+- 배열을 메소드에 넘기면 **참조가 복사**된다. 메소드 안에서 원소를 바꾸면 호출한 쪽의 배열도 바뀐다([7-4](../../week07-classes/1-lecture/7-4-argument-passing-command-line-arguments.md#2-배열-인수)).
+- 배열 두 개의 내용을 비교할 때 `==`와 `a.equals(b)`는 **같은 배열 객체인지**를 본다. 내용 비교는 `Arrays.equals(a, b)`를 쓴다.
+- 배열을 출력할 때 `System.out.println(a)`는 `[I@1b6d3586` 같은 참조 정보가 나온다. 내용은 `Arrays.toString(a)`로 출력한다.
+
+### 배열에서 자주 쓰는 알고리즘
+
+| 하고 싶은 일 | 방법 |
+|---|---|
+| 뒤집기 | 앞 `i`와 뒤 `length - 1 - i`를 `length / 2`번 맞바꾼다 |
+| 개수 세기 (도수) | 값을 첨자로 쓰는 배열: `cnt[v]++` |
+| 최댓값 · 최솟값 | 첫 원소로 초기화하고 비교 |
+| 평균 | 합 / `length` (실수 나눗셈) |
+
+---
+
 ## 연습문제
 
 **01.** 다음 코드의 실행 결과를 쓰시오.

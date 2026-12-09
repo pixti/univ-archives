@@ -142,6 +142,25 @@ public static void main(String[] args) {
 
 ---
 
+## 더 알아보기: 직렬화의 규칙 정리
+
+| 규칙 | 설명 |
+|---|---|
+| 직렬화 가능 조건 | 클래스가 `Serializable`을 구현해야 한다. 아니면 `NotSerializableException`(`IOException`의 자식) |
+| 필드도 직렬화 가능해야 | 필드의 타입이 직렬화할 수 없는 클래스이면 역시 예외. 그 필드에 `transient`를 붙여 제외할 수 있다 |
+| 저장되지 않는 것 | `transient` 필드, `static` 필드 (static은 객체가 아니라 클래스에 속하므로) |
+| 복원 시 제외된 필드 | 기본값 (`0`, `null`, `false`) |
+| 컬렉션 · 배열 | `ArrayList`, `HashMap`, 배열은 직렬화를 지원하므로 안의 원소가 직렬화 가능하면 통째로 저장된다 |
+| 읽는 순서 | 쓴 순서대로 `readObject()`, `readInt()` … |
+| `serialVersionUID` | 클래스의 버전 번호. 저장할 때와 읽을 때 다르면 `InvalidClassException` |
+
+### 객체 직렬화 vs 텍스트 저장
+
+- 직렬화: 코드가 짧고 객체 구조를 그대로 복원한다. 하지만 **자바 프로그램끼리만** 읽을 수 있고, 클래스가 바뀌면 읽지 못할 수 있다.
+- 텍스트(CSV · JSON): 사람이 읽을 수 있고 다른 언어 프로그램과도 주고받을 수 있다. 대신 저장 · 파싱 코드를 직접 짜야 한다.
+
+---
+
 ## 연습문제
 
 **01.** 객체 직렬화가 무엇인지 쓰고, 직렬화할 수 있는 클래스의 조건과 직렬화 · 복원에 쓰는 클래스와 메소드를 쓰시오.
@@ -192,5 +211,49 @@ try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream("list.ser
     e.printStackTrace();
 }
 ```
+
+</details>
+
+**05.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+ByteArrayOutputStream bo = new ByteArrayOutputStream();
+try (ObjectOutputStream oo = new ObjectOutputStream(bo)) {
+    oo.writeObject(new ArrayList<>(List.of("a", "b")));
+    oo.writeInt(5);
+}
+try (ObjectInputStream oi = new ObjectInputStream(new ByteArrayInputStream(bo.toByteArray()))) {
+    List<String> back = (List<String>) oi.readObject();
+    System.out.println(back + " " + oi.readInt());
+}
+```
+
+<details><summary>풀이</summary>
+
+`[a, b] 5` — 쓴 순서대로 읽는다. `ArrayList`와 `String`은 직렬화를 지원한다.
+
+</details>
+
+**06.** `static int count`와 `transient int temp` 필드가 있는 객체를 직렬화한 뒤 복원했을 때 두 필드의 값이 어떻게 되는지 쓰시오.
+
+<details><summary>풀이</summary>
+
+`transient` 필드는 저장되지 않아 기본값 0이 된다. `static` 필드도 객체와 함께 저장되지 않으며, 복원한 뒤에는 그때 클래스에 있는 static 값을 그대로 쓴다.
+
+</details>
+
+**07.** `Serializable`을 구현하지 않은 클래스의 객체를 `writeObject`하면 어떤 예외가 나는지 쓰고, 그 예외가 checked인지 쓰시오.
+
+<details><summary>풀이</summary>
+
+`NotSerializableException` — `IOException`의 자식이라 checked 예외이다.
+
+</details>
+
+**08.** 직렬화한 뒤 클래스에 필드를 하나 추가했더니 저장해 둔 파일을 읽을 때 `InvalidClassException`이 났다. 원인과 대처 방법을 쓰시오.
+
+<details><summary>풀이</summary>
+
+클래스가 바뀌어 자동으로 계산되는 `serialVersionUID`가 달라졌기 때문이다. 처음부터 `private static final long serialVersionUID = 1L;`처럼 직접 정해 두면, 필드를 추가해도 같은 버전으로 보고 읽을 수 있다(추가된 필드는 기본값).
 
 </details>

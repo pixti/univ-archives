@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8.0 8.0 804.0 226.8" width="804" height="227">
+<rect x="8.0" y="8.0" width="804.0" height="226.8" fill="white"/>
+<rect x="330" y="20" width="220" height="160" rx="8" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="440" y="38" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">문자열 상수 풀</text>
+<rect x="380" y="60" width="120" height="34" rx="6" stroke="#2f9e44" fill="white" stroke-width="1.5"/>
+<text x="440.0" y="77.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">&quot;Java&quot;</text>
+<rect x="380" y="120" width="120" height="34" rx="6" stroke="#2f9e44" fill="white" stroke-width="1.5"/>
+<text x="440.0" y="137.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">&quot;Ja&quot;</text>
+<rect x="600" y="20" width="200" height="160" rx="8" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="700" y="38" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">힙 (실행 중 생성)</text>
+<rect x="640" y="60" width="120" height="34" rx="6" stroke="#1c7ed6" fill="white" stroke-width="1.5"/>
+<text x="700.0" y="77.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">&quot;Java&quot;</text>
+<rect x="640" y="120" width="120" height="34" rx="6" stroke="#1c7ed6" fill="white" stroke-width="1.5"/>
+<text x="700.0" y="137.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">&quot;Java&quot;</text>
+<rect x="20" y="20" width="200" height="28" rx="6" stroke="#2f9e44" fill="white" stroke-width="1.5"/>
+<text x="120.0" y="34.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">a = &quot;Java&quot;</text>
+<circle cx="220" cy="34" r="4" stroke="#2f9e44" fill="#2f9e44" stroke-width="1"/>
+<line x1="220" y1="34" x2="380" y2="77" stroke="#2f9e44" stroke-width="1.4"/>
+<path d="M380,77 L372.2,78.8 L374.2,71.5 Z" stroke="#2f9e44" stroke-width="1" fill="#2f9e44" stroke-linejoin="round"/>
+<rect x="20" y="56" width="200" height="28" rx="6" stroke="#2f9e44" fill="white" stroke-width="1.5"/>
+<text x="120.0" y="70.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">b = &quot;Ja&quot; + &quot;va&quot;</text>
+<circle cx="220" cy="70" r="4" stroke="#2f9e44" fill="#2f9e44" stroke-width="1"/>
+<line x1="220" y1="70" x2="380" y2="77" stroke="#2f9e44" stroke-width="1.4"/>
+<path d="M380,77 L372.8,80.4 L373.1,72.9 Z" stroke="#2f9e44" stroke-width="1" fill="#2f9e44" stroke-linejoin="round"/>
+<rect x="20" y="92" width="200" height="28" rx="6" stroke="#2f9e44" fill="white" stroke-width="1.5"/>
+<text x="120.0" y="106.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">c = &quot;Ja&quot;</text>
+<circle cx="220" cy="106" r="4" stroke="#2f9e44" fill="#2f9e44" stroke-width="1"/>
+<line x1="220" y1="106" x2="380" y2="137" stroke="#2f9e44" stroke-width="1.4"/>
+<path d="M380,137 L372.4,139.3 L373.8,132.0 Z" stroke="#2f9e44" stroke-width="1" fill="#2f9e44" stroke-linejoin="round"/>
+<rect x="20" y="128" width="200" height="28" rx="6" stroke="#1c7ed6" fill="white" stroke-width="1.5"/>
+<text x="120.0" y="142.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">d = c + &quot;va&quot;</text>
+<circle cx="220" cy="142" r="4" stroke="#1c7ed6" fill="#1c7ed6" stroke-width="1"/>
+<line x1="220" y1="142" x2="640" y2="77" stroke="#1c7ed6" stroke-width="1.4"/>
+<path d="M640,77 L633.6,81.8 L632.4,74.4 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<rect x="20" y="164" width="200" height="28" rx="6" stroke="#1c7ed6" fill="white" stroke-width="1.5"/>
+<text x="120.0" y="178.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">e = new String(&quot;Java&quot;)</text>
+<circle cx="220" cy="178" r="4" stroke="#1c7ed6" fill="#1c7ed6" stroke-width="1"/>
+<line x1="220" y1="178" x2="640" y2="137" stroke="#1c7ed6" stroke-width="1.4"/>
+<path d="M640,137 L633.3,141.4 L632.6,133.9 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<text x="20" y="214" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">a == b → true (컴파일할 때 &quot;Java&quot; 로 합쳐짐),  a == d → false,  a == e → false,  a.equals(d) → true</text>
+</svg>

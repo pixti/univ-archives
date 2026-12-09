@@ -207,6 +207,34 @@ System.out.println(statement);
 
 ---
 
+## 더 알아보기: String과 StringBuilder의 선택
+
+| 구분 | `String` | `StringBuilder` |
+|---|---|---|
+| 내용 변경 | 불가 (불변) | 가능 (가변) |
+| 수정 메소드의 결과 | **새 객체**를 돌려줌 | **같은 객체**를 바꾸고 자기 자신을 돌려줌 |
+| `+` 연산 | 됨 | 안 됨 (`append` 사용) |
+| `equals` | 내용 비교 | **같은 객체인지** 비교 (재정의 안 됨) |
+| 쓰는 곳 | 값이 거의 바뀌지 않는 문자열 | 반복문에서 계속 붙이거나 고칠 때 |
+
+### 메소드 연쇄 (method chaining)
+
+`append`, `insert`, `delete`, `replace`, `reverse`는 바뀐 **자기 자신**을 돌려주므로 점(`.`)으로 이어서 쓸 수 있다. 단, `setCharAt`은 `void`라 뒤에 이을 수 없다.
+
+```java
+sb.append(25).insert(0, "Hi ").reverse();
+```
+
+### 왜 반복문에서는 StringBuilder인가
+
+`String`의 `s = s + i;`는 매번 새 문자열을 만들고 이전 내용을 전부 복사한다. n번 반복하면 복사량이 1 + 2 + … + n에 비례해 커진다. `StringBuilder`는 하나의 버퍼(capacity)에 덧붙이고, 부족할 때만 크게 늘리므로 훨씬 빠르다.
+
+### StringBuilder끼리 비교하기
+
+`StringBuilder`는 `equals`를 재정의하지 않아 `==`와 같다. 내용 비교는 `sb1.toString().equals(sb2.toString())` 또는 `sb1.compareTo(sb2) == 0`으로 한다.
+
+---
+
 ## 연습문제
 
 **01.** 다음 코드의 실행 결과를 쓰시오.

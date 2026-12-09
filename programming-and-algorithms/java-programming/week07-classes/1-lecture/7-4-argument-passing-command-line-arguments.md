@@ -188,6 +188,31 @@ class CommandLineTest{
 
 ---
 
+## 더 알아보기: 자바는 항상 값으로 전달한다
+
+자바의 인수 전달은 **언제나 call-by-value**(값 복사)이다. 다만 복사되는 "값"이 무엇인지가 자료형에 따라 다르다.
+
+| 인수의 자료형 | 복사되는 값 | 메소드 안에서 매개변수에 새 값 대입 | 메소드 안에서 객체의 내용 변경 |
+|---|---|---|---|
+| 기본형 (`int` 등) | 값 자체 | 호출한 쪽에 영향 **없음** | (해당 없음) |
+| 참조형 (배열, 객체) | **참조(주소)** | 호출한 쪽에 영향 **없음** | 호출한 쪽에도 **보인다** (같은 객체) |
+
+```java
+static void swapP(Point a, Point b) { Point t = a; a = b; b = t; }   // 참조를 바꿈 → 효과 없음
+static void swapXY(Point p) { int t = p.x; p.x = p.y; p.y = t; }      // 내용을 바꿈 → 효과 있음
+static void setNull(Point p) { p = null; }                             // 매개변수만 null → 효과 없음
+```
+
+- `swapP`는 메소드 안의 `a`, `b`가 가리키는 대상만 바꿀 뿐, 호출한 쪽의 변수는 그대로이다.
+- `swapXY`는 같은 객체의 필드를 바꾸므로 호출한 쪽에서도 바뀐 값이 보인다.
+- `String`은 참조형이지만 불변이라 메소드 안에서 내용을 바꿀 수 없다. `s += "b"`는 새 문자열을 매개변수에 대입할 뿐이다.
+
+### 메소드에서 여러 값을 돌려받는 방법
+
+`return`은 값 하나만 돌려준다. 여러 값이 필요하면 배열이나 객체에 담아 돌려주거나, 인수로 받은 배열 · 객체의 내용을 바꾼다.
+
+---
+
 ## 연습문제
 
 **01.** 다음 코드의 실행 결과를 쓰시오.
@@ -251,5 +276,94 @@ static void reverse(int[] a) {
 ```
 
 배열은 참조가 전달되므로 반환하지 않아도 호출한 쪽의 배열이 바뀐다.
+
+</details>
+
+**05.** 다음 코드의 실행 결과를 쓰시오(`Point`의 `toString()`은 `(x,y)`).
+
+```java
+static void swapP(Point a, Point b) { Point t = a; a = b; b = t; }
+static void swapXY(Point p) { int t = p.x; p.x = p.y; p.y = t; }
+static void setNull(Point p) { p = null; }
+
+Point m = new Point(1, 2), n = new Point(3, 4);
+swapP(m, n);
+System.out.println(m + " " + n);
+swapXY(m);
+System.out.println(m);
+setNull(m);
+System.out.println(m);
+```
+
+<details><summary>풀이</summary>
+
+```text
+(1,2) (3,4)
+(2,1)
+(2,1)
+```
+
+참조 자체를 바꾸는 것(`swapP`, `setNull`)은 호출한 쪽에 영향이 없고, 객체의 내용을 바꾸는 것(`swapXY`)만 보인다.
+
+</details>
+
+**06.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+String s = "a";
+String t = s;
+t += "b";
+System.out.println(s + " " + t);
+```
+
+<details><summary>풀이</summary>
+
+`a ab` — `String`은 불변이라 `t += "b"`는 새 문자열을 `t`에 대입할 뿐 `s`가 가리키는 객체는 그대로이다.
+
+</details>
+
+**07.** "자바의 배열 인수는 call-by-reference이다"라는 말이 엄밀하게는 틀린 이유를 쓰시오.
+
+<details><summary>풀이</summary>
+
+자바는 항상 값을 복사해 전달한다. 배열 인수는 배열의 **참조 값**이 복사되어 전달되므로 같은 배열을 공유하게 되어 결과적으로 call-by-reference처럼 보일 뿐이다. 메소드 안에서 매개변수에 새 배열을 대입하면 호출한 쪽은 바뀌지 않는 것이 그 증거이다.
+
+</details>
+
+**08.** 정수 배열을 받아 최솟값과 최댓값을 함께 돌려주는 메소드를 작성하시오.
+
+<details><summary>풀이</summary>
+
+```java
+static int[] minMax(int[] a) {
+    int min = a[0], max = a[0];
+    for (int v : a) {
+        if (v < min) min = v;
+        if (v > max) max = v;
+    }
+    return new int[]{min, max};   // 값 두 개를 배열에 담아 돌려준다
+}
+```
+
+</details>
+
+**09.** `java Calc 10 3`으로 실행했을 때 두 수의 합 · 차 · 곱 · 몫을 출력하는 `main`을 작성하시오. 인수가 2개가 아니면 사용법을 출력하고 끝낸다.
+
+<details><summary>풀이</summary>
+
+```java
+public static void main(String[] args) {
+    if (args.length != 2) {
+        System.out.println("사용법: java Calc 수1 수2");
+        return;
+    }
+    int a = Integer.parseInt(args[0]);
+    int b = Integer.parseInt(args[1]);
+    System.out.println(a + b);
+    System.out.println(a - b);
+    System.out.println(a * b);
+    System.out.println(a / b);
+}
+```
 
 </details>

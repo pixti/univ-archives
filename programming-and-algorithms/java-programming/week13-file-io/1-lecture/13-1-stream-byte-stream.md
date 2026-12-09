@@ -239,6 +239,55 @@ This is a test.
 
 ---
 
+## 더 알아보기: 스트림을 안전하게 닫기 (try-with-resources)
+
+파일 스트림은 운영체제의 자원(파일 핸들)을 쓴다. 다 쓰면 반드시 `close()`해야 하며, 예외가 나도 닫혀야 한다.
+
+### 옛 방식: finally에서 닫기
+
+```java
+FileInputStream in = null;
+try {
+    in = new FileInputStream("a.txt");
+    …
+} catch (IOException e) {
+    …
+} finally {
+    if (in != null) try { in.close(); } catch (IOException e) { }
+}
+```
+
+### try-with-resources (Java 7+)
+
+```java
+try (FileInputStream in = new FileInputStream("a.txt");
+     FileOutputStream out = new FileOutputStream("b.txt")) {
+    …
+}   // 블록이 끝나면 (예외가 나도) out → in 순서로 자동 close()
+```
+
+| 규칙 | 설명 |
+|---|---|
+| 대상 | `AutoCloseable`(`Closeable`)을 구현한 객체. 모든 스트림 · `Scanner` · `PrintWriter`가 해당 |
+| 닫는 시점 | `try` 블록이 끝날 때, **예외가 나도** |
+| 닫는 순서 | 연 순서의 **반대** (나중에 연 것을 먼저) |
+| catch와의 순서 | 자원을 **먼저 닫은 뒤** `catch`가 실행된다 |
+
+![try-with-resources의 실행 순서](images/try-with-resources.svg)
+
+### 바이트 단위 크기 정리
+
+`DataOutputStream`으로 쓸 때 파일에 기록되는 크기는 자료형의 크기와 같다.
+
+| 메소드 | 크기 | 메소드 | 크기 |
+|---|---|---|---|
+| `writeBoolean` / `writeByte` | 1 | `writeChar` | 2 |
+| `writeShort` | 2 | `writeChars(s)` | 2 × 글자 수 |
+| `writeInt` / `writeFloat` | 4 | `writeUTF(s)` | 2 + UTF-8 바이트 수 |
+| `writeLong` / `writeDouble` | 8 | | |
+
+---
+
 ## 연습문제
 
 **01.** 바이트 스트림과 문자 스트림의 최상위 추상 클래스를 각각 쓰고, 정수 `255`를 각 방식으로 저장할 때 몇 바이트가 되는지 쓰시오.
@@ -314,5 +363,64 @@ dis.close();
 <details><summary>풀이</summary>
 
 `FileInputStream` 생성자, `read()`, `write()`, `close()`가 **checked 예외**인 `IOException`(`FileNotFoundException`)을 던지기 때문이다. `try-catch`로 감싸거나, 메소드 선언에 `throws IOException`을 붙인다.
+
+</details>
+
+**07.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+class R implements AutoCloseable {
+    String n;
+    R(String n) { this.n = n; System.out.print("open-" + n + " "); }
+    public void close() { System.out.print("close-" + n + " "); }
+}
+
+try (R a = new R("a"); R b = new R("b")) { System.out.print("body "); }
+System.out.println();
+try (R a = new R("x")) { throw new IllegalStateException(); }
+catch (IllegalStateException e) { System.out.println("catch"); }
+```
+
+<details><summary>풀이</summary>
+
+```text
+open-a open-b body close-b close-a
+open-x close-x catch
+```
+
+자원은 연 순서의 반대로 닫히고, 예외가 나면 자원을 먼저 닫은 뒤 `catch`가 실행된다.
+
+</details>
+
+**08.** `DataOutputStream`으로 `writeShort(1)`, `writeLong(2)`, `writeChars("AB")`, `writeUTF("AB")`, `writeFloat(1f)`를 쓴 파일의 크기를 구하시오.
+
+<details><summary>풀이</summary>
+
+`22바이트` — 2 + 8 + 4 + (2 + 2) + 4
+
+</details>
+
+**09.** 위 파일을 다시 읽는 코드를 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+try (DataInputStream d = new DataInputStream(new FileInputStream(f))) {
+    short s = d.readShort();
+    long l = d.readLong();
+    String ab = "" + d.readChar() + d.readChar();   // readChars() 는 없다
+    String u = d.readUTF();
+    float x = d.readFloat();
+}
+```
+
+</details>
+
+**10.** try-with-resources를 쓰면 좋은 점을 두 가지 쓰시오.
+
+<details><summary>풀이</summary>
+
+1. `close()`를 깜빡해도 블록이 끝나면 자동으로 닫힌다(예외가 나도).
+2. `finally` 안에서 다시 `try-catch`로 `close()`를 감싸는 긴 코드가 필요 없어 짧고 읽기 쉽다.
 
 </details>

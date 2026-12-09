@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8.0 -7.8 900.2 238.6" width="900" height="239">
+<rect x="8.0" y="-7.8" width="900.2" height="238.6" fill="white"/>
+<text x="20" y="14" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">읽기</text>
+<rect x="20" y="30" width="100" height="50" rx="6" stroke="#212529" fill="#f1f3f5" stroke-width="1.5"/>
+<text x="70.0" y="46.75" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">파일</text>
+<text x="70.0" y="63.25" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">바이트</text>
+<line x1="120" y1="55" x2="142" y2="55" stroke="#212529" stroke-width="1.4"/>
+<path d="M142,55 L134.9,58.8 L134.9,51.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<rect x="142" y="30" width="140" height="50" rx="6" stroke="#e8590c" fill="#fff4e6" stroke-width="1.5"/>
+<text x="212.0" y="46.75" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">FileInputStream</text>
+<text x="212.0" y="63.25" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">바이트</text>
+<line x1="282" y1="55" x2="304" y2="55" stroke="#212529" stroke-width="1.4"/>
+<path d="M304,55 L296.9,58.8 L296.9,51.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<rect x="304" y="30" width="140" height="50" rx="6" stroke="#f08c00" fill="#fff9db" stroke-width="1.5"/>
+<text x="374.0" y="46.75" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">InputStreamReader</text>
+<text x="374.0" y="63.25" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">인코딩 → 문자</text>
+<line x1="444" y1="55" x2="466" y2="55" stroke="#212529" stroke-width="1.4"/>
+<path d="M466,55 L458.9,58.8 L458.9,51.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<rect x="466" y="30" width="140" height="50" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="536.0" y="46.75" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">BufferedReader</text>
+<text x="536.0" y="63.25" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">readLine() 줄 단위</text>
+<line x1="606" y1="55" x2="628" y2="55" stroke="#212529" stroke-width="1.4"/>
+<path d="M628,55 L620.9,58.8 L620.9,51.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<rect x="628" y="30" width="100" height="50" rx="6" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="678.0" y="46.75" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">프로그램</text>
+<text x="678.0" y="63.25" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">String</text>
+<text x="20" y="112" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="bold">쓰기</text>
+<rect x="20" y="128" width="100" height="50" rx="6" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="70.0" y="144.75" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">프로그램</text>
+<text x="70.0" y="161.25" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">String</text>
+<line x1="120" y1="153" x2="142" y2="153" stroke="#212529" stroke-width="1.4"/>
+<path d="M142,153 L134.9,156.8 L134.9,149.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<rect x="142" y="128" width="140" height="50" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="212.0" y="144.75" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">BufferedWriter</text>
+<text x="212.0" y="161.25" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">newLine()</text>
+<line x1="282" y1="153" x2="304" y2="153" stroke="#212529" stroke-width="1.4"/>
+<path d="M304,153 L296.9,156.8 L296.9,149.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<rect x="304" y="128" width="140" height="50" rx="6" stroke="#f08c00" fill="#fff9db" stroke-width="1.5"/>
+<text x="374.0" y="144.75" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">OutputStreamWriter</text>
+<text x="374.0" y="161.25" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">문자 → 인코딩</text>
+<line x1="444" y1="153" x2="466" y2="153" stroke="#212529" stroke-width="1.4"/>
+<path d="M466,153 L458.9,156.8 L458.9,149.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<rect x="466" y="128" width="140" height="50" rx="6" stroke="#e8590c" fill="#fff4e6" stroke-width="1.5"/>
+<text x="536.0" y="144.75" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">FileOutputStream</text>
+<text x="536.0" y="161.25" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">바이트</text>
+<line x1="606" y1="153" x2="628" y2="153" stroke="#212529" stroke-width="1.4"/>
+<path d="M628,153 L620.9,156.8 L620.9,149.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<rect x="628" y="128" width="100" height="50" rx="6" stroke="#212529" fill="#f1f3f5" stroke-width="1.5"/>
+<text x="678.0" y="144.75" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">파일</text>
+<text x="678.0" y="161.25" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">바이트</text>
+<text x="20" y="210" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">FileReader = InputStreamReader + FileInputStream (기본 인코딩),  FileWriter = OutputStreamWriter + FileOutputStream</text>
+</svg>

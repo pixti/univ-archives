@@ -167,6 +167,34 @@ b.txt	파일 크기: 12	수정한 시간: 12월 09 수 09:56:35
 
 ---
 
+## 더 알아보기: 경로를 다루는 메소드
+
+| 메소드 | 뜻 | `new File("data/a.txt")` |
+|---|---|---|
+| `getName()` | 마지막 이름 | `a.txt` |
+| `getPath()` | 만들 때 준 경로 그대로 | `data/a.txt` |
+| `getAbsolutePath()` | 현재 작업 폴더를 붙인 절대 경로 | `D:\…\data\a.txt` |
+| `getParent()` | 부모 경로 (없으면 `null`) | `data` |
+| `isAbsolute()` | 절대 경로인가 | `false` |
+
+- **상대 경로의 기준은 실행한 폴더**(작업 디렉터리, `System.getProperty("user.dir")`)이다. IDE에서는 프로젝트 폴더이다.
+- 경로 구분자는 Windows `\`, 리눅스 `/`이지만, 자바에서는 `/`를 써도 Windows에서 동작한다. `File.separator`로 운영체제에 맞는 구분자를 얻을 수 있다.
+
+### 만들기 · 지우기 · 바꾸기는 boolean을 돌려준다
+
+| 메소드 | 성공 | 실패하는 경우 (`false`) |
+|---|---|---|
+| `mkdir()` | 디렉터리 하나 생성 | 이미 있음, **부모 디렉터리가 없음** |
+| `mkdirs()` | 중간 디렉터리까지 생성 | 이미 있음 |
+| `delete()` | 파일 · **빈** 디렉터리 삭제 | 없음, 디렉터리가 비어 있지 않음 |
+| `renameTo(dest)` | 이름 변경 · 이동 | 대상이 이미 있음 등 |
+| `createNewFile()` | 빈 파일 생성 | 이미 있음 (`IOException`을 던질 수 있다) |
+
+- 예외를 던지지 않고 `false`로 실패를 알리므로, 반환값을 확인하지 않으면 실패를 모르고 지나간다.
+- `File`은 **파일 내용을 읽고 쓰지 않는다**. 내용은 스트림으로 다룬다.
+
+---
+
 ## 연습문제
 
 **01.** 다음 코드의 실행 결과를 쓰시오. `data.txt`는 없는 파일이다.
@@ -223,6 +251,58 @@ if (files != null) {
 ```java
 new File("backup/2026/12").mkdirs();               // mkdir() 은 마지막 한 단계만 만든다
 new File("a.txt").renameTo(new File("b.txt"));
+```
+
+</details>
+
+**06.** `File dir = new File("no/such/dir");`(존재하지 않음)일 때 다음 식의 값을 쓰시오.
+
+`dir.exists()`, `dir.getName()`, `dir.isAbsolute()`, `dir.mkdir()`
+
+<details><summary>풀이</summary>
+
+`false`, `"dir"`, `false`, `false` — 부모 디렉터리(`no/such`)가 없어 `mkdir()`은 실패한다. `mkdirs()`라면 만든다.
+
+</details>
+
+**07.** 다음 코드를 실행했을 때 출력을 쓰시오.
+
+```java
+File g = new File("w13x.txt");
+try (FileWriter fw = new FileWriter(g)) { fw.write("abc"); }
+try (FileWriter fw = new FileWriter(g, true)) { fw.write("de"); }
+System.out.println(g.length() + " " + g.delete() + " " + g.exists());
+```
+
+<details><summary>풀이</summary>
+
+`5 true false` — 이어 쓰기로 5바이트가 되고, 지운 뒤에는 존재하지 않는다.
+
+</details>
+
+**08.** 디렉터리 `backup`을 지우려고 `new File("backup").delete()`를 했더니 `false`가 나왔다. 가능한 원인 두 가지를 쓰시오.
+
+<details><summary>풀이</summary>
+
+디렉터리 안에 파일이 남아 있거나(비어 있어야 지울 수 있다), 그런 디렉터리가 없을 때이다. 권한이 없어도 실패한다.
+
+</details>
+
+**09.** 디렉터리 `dir` 아래의 파일 크기 합계를 하위 디렉터리까지 포함해 구하는 재귀 메소드를 작성하시오.
+
+<details><summary>풀이</summary>
+
+```java
+static long totalSize(File dir) {
+    long sum = 0;
+    File[] files = dir.listFiles();
+    if (files == null) return 0;
+    for (File f : files) {
+        if (f.isFile()) sum += f.length();
+        else if (f.isDirectory()) sum += totalSize(f);   // 하위 디렉터리
+    }
+    return sum;
+}
 ```
 
 </details>

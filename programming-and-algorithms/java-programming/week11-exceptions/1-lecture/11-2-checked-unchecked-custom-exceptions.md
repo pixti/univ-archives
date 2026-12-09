@@ -371,6 +371,53 @@ Exception in thread "main" MyException: 사용자 정의 예외
 
 ---
 
+## 더 알아보기: 예외를 설계하는 방법
+
+### checked와 unchecked를 나누는 기준
+
+| 구분 | checked | unchecked |
+|---|---|---|
+| 클래스 | `Exception`의 자식 (`RuntimeException` 제외) | `RuntimeException`과 그 자식 |
+| 처리 강제 | `try-catch` 또는 `throws` **필수** (없으면 컴파일 오류) | 선택 |
+| 원인 | 프로그램 밖의 상황 (파일 없음, 네트워크 끊김) | 대부분 **프로그래머의 실수** (null, 인덱스, 0 나누기) |
+| 대처 | 미리 대비해 복구한다 | 코드를 고쳐 애초에 나지 않게 한다 |
+
+### 사용자 정의 예외 만들기
+
+```java
+class InsufficientException extends Exception {     // checked 로 만들려면 Exception
+    int need;                                         // 추가 정보를 필드로
+    InsufficientException(String msg, int need) {
+        super(msg);                                   // 메시지는 부모에게 넘긴다 → getMessage()
+        this.need = need;
+    }
+}
+
+static void withdraw(int a) throws InsufficientException {
+    if (a > bal) throw new InsufficientException("잔액 부족", a - bal);
+    bal -= a;
+}
+```
+
+- 이름은 관례상 `~Exception`으로 끝낸다.
+- 호출한 쪽이 반드시 대처해야 하면 `Exception`을, 잘못된 사용을 알리는 것이면 `RuntimeException`을 상속한다.
+- 메시지는 `super(msg)`로 부모 생성자에 넘겨야 `getMessage()`로 꺼낼 수 있다.
+
+### throw와 throws
+
+| 키워드 | 위치 | 뒤에 오는 것 | 개수 |
+|---|---|---|---|
+| `throw` | 메소드 **몸체 안** | 예외 **객체** (`new …`) | 한 번에 하나 |
+| `throws` | 메소드 **선언부** | 예외 **클래스 이름** | 쉼표로 여러 개 |
+
+### 예외를 처리하는 세 가지 선택
+
+1. **직접 처리**: `try-catch`로 잡아 그 자리에서 대처한다.
+2. **떠넘기기**: `throws`로 선언해 호출한 쪽이 처리하게 한다.
+3. **바꿔서 던지기**: 잡은 예외를 더 알맞은 예외로 감싸 다시 던진다. `throw new MyException("설명", e);` — 원래 예외는 `getCause()`로 꺼낸다.
+
+---
+
 ## 연습문제
 
 **01.** 다음 예외를 checked와 unchecked로 나누시오.
@@ -424,5 +471,97 @@ void setSalary(int s) throws NegativeSalaryException {
 <details><summary>풀이</summary>
 
 예외가 JVM까지 전달되어 스택 트레이스가 출력되고 프로그램이 비정상 종료된다.
+
+</details>
+
+**06.** 다음 코드의 실행 결과를 쓰시오(`bal`은 처음에 100).
+
+```java
+class InsufficientException extends Exception {
+    int need;
+    InsufficientException(String m, int need) { super(m); this.need = need; }
+}
+static void withdraw(int a) throws InsufficientException {
+    if (a > bal) throw new InsufficientException("잔액 부족", a - bal);
+    bal -= a;
+}
+
+try {
+    withdraw(30);
+    withdraw(100);
+} catch (InsufficientException e) {
+    System.out.println(e.getMessage() + " " + e.need + " " + bal);
+}
+```
+
+<details><summary>풀이</summary>
+
+`잔액 부족 30 70` — 첫 출금 후 잔액 70, 두 번째에서 30이 모자라 예외가 난다.
+
+</details>
+
+**07.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+try { throw new IllegalStateException("상태"); }
+catch (RuntimeException e) {
+    System.out.println(e.getMessage() + " " + (e instanceof IllegalArgumentException));
+}
+```
+
+<details><summary>풀이</summary>
+
+`상태 false` — `IllegalStateException`은 `RuntimeException`의 자식이라 잡히지만 `IllegalArgumentException`과는 다른 클래스이다.
+
+</details>
+
+**08.** 다음 코드를 컴파일하면 어떤 경고 또는 오류가 나는지 쓰시오.
+
+```java
+try { new FileReader("a.txt"); }
+catch (IOException e) { }
+catch (FileNotFoundException e) { }
+```
+
+<details><summary>풀이</summary>
+
+`FileNotFoundException`은 `IOException`의 자식이라 이미 앞에서 잡혀 두 번째 `catch`에 도달할 수 없다. 컴파일 오류(`exception FileNotFoundException has already been caught`)이다. 자식 예외를 먼저 쓴다.
+
+</details>
+
+**09.** 사용자 정의 예외를 `RuntimeException`으로 만들 때와 `Exception`으로 만들 때의 차이를 쓰시오.
+
+<details><summary>풀이</summary>
+
+`RuntimeException`을 상속하면 unchecked 예외라 호출하는 쪽에 `try-catch`나 `throws`가 없어도 컴파일된다. `Exception`을 상속하면 checked 예외라 반드시 처리하거나 선언해야 한다.
+
+</details>
+
+**10.** 나이가 0 미만이거나 150 초과이면 `IllegalArgumentException`을 던지는 `setAge(int age)`를 작성하시오. 이 메소드에 `throws`가 필요한지 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+void setAge(int age) {
+    if (age < 0 || age > 150)
+        throw new IllegalArgumentException("잘못된 나이 : " + age);
+    this.age = age;
+}
+```
+
+`IllegalArgumentException`은 unchecked 예외라 `throws`가 필요 없다.
+
+</details>
+
+**11.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+try { throw new Exception("원인", new ArithmeticException("근본")); }
+catch (Exception e) { System.out.println(e.getCause().getMessage()); }
+```
+
+<details><summary>풀이</summary>
+
+`근본` — 생성자의 두 번째 인수로 넘긴 원인 예외를 `getCause()`로 꺼낸다.
 
 </details>

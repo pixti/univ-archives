@@ -271,6 +271,42 @@ public class StackTest {
 
 ---
 
+## 더 알아보기: List 구현 클래스의 선택
+
+| 구분 | `ArrayList` | `LinkedList` | `Vector` |
+|---|---|---|---|
+| 내부 구조 | 배열 | 노드를 잇는 연결 리스트 | 배열 |
+| `get(i)` | **빠르다** O(1) | 느리다 O(n) | 빠르다 |
+| 맨 앞 · 중간에 추가 · 삭제 | 느리다 (원소 이동) | 위치를 알면 빠르다 | 느리다 |
+| 맨 끝에 추가 | 빠르다 | 빠르다 | 빠르다 |
+| 동기화 (여러 스레드) | ✗ | ✗ | ✅ (그만큼 느림) |
+| 용량 증가 | 50% | (필요 없음) | 100% |
+
+### 헷갈리는 메소드 쌍
+
+| 메소드 | 뜻 |
+|---|---|
+| `add(e)` / `add(i, e)` | 맨 끝에 추가 / i번에 끼워 넣기 (뒤는 밀림) |
+| `set(i, e)` | i번을 바꾸기 (크기 그대로, 이전 값을 돌려줌) |
+| `remove(int i)` / `remove(Object o)` | **i번 위치** 삭제 / **값** o를 찾아 처음 것 하나 삭제 |
+| `indexOf(o)` / `lastIndexOf(o)` | 처음 / 마지막 위치, 없으면 -1 |
+| `size()` | 원소 개수 (배열은 `length`, 문자열은 `length()`) |
+
+- `List<Integer>`에서 `list.remove(3)`은 **3번 위치**를 지운다. 값 3을 지우려면 `list.remove(Integer.valueOf(3))`
+- `subList(a, b)`는 복사본이 아니라 원본의 **일부를 보여 주는 창**이다. 창을 바꾸면 원본도 바뀐다.
+- `List.of(…)`로 만든 리스트는 **변경할 수 없다**. `add`하면 `UnsupportedOperationException`. 바꾸려면 `new ArrayList<>(List.of(…))`로 복사한다.
+
+### Collections 유틸리티
+
+| 메소드 | 하는 일 |
+|---|---|
+| `Collections.sort(list)` | 오름차순 정렬 (`Comparable`) |
+| `Collections.reverse(list)`, `shuffle(list)` | 뒤집기, 섞기 |
+| `Collections.max(list)`, `min(list)` | 최댓값, 최솟값 |
+| `Collections.frequency(list, o)` | o의 개수 |
+
+---
+
 ## 연습문제
 
 **01.** 다음 코드의 실행 결과를 쓰시오.
@@ -316,5 +352,72 @@ System.out.println(st.pop() + " " + st.peek() + " " + st + " " + st.search(1));
 <details><summary>풀이</summary>
 
 `set`은 1번 위치의 값을 99로 **바꾸고**(크기 그대로), `add`는 1번 위치에 99를 **끼워 넣고** 뒤의 원소를 한 칸씩 민다(크기 1 증가).
+
+</details>
+
+**05.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+List<Integer> al = new ArrayList<>(List.of(5, 3, 8, 3));
+al.add(1, 9);
+al.set(0, 0);
+al.remove(Integer.valueOf(3));
+System.out.println(al + " " + al.size() + " " + al.indexOf(8) + " " + al.lastIndexOf(3));
+Collections.sort(al);
+System.out.println(al + " " + Collections.max(al) + " " + al.contains(9));
+```
+
+<details><summary>풀이</summary>
+
+```text
+[0, 9, 8, 3] 4 2 3
+[0, 3, 8, 9] 9 true
+```
+
+`[5, 3, 8, 3]` → `add(1, 9)` `[5, 9, 3, 8, 3]` → `set(0, 0)` `[0, 9, 3, 8, 3]` → 처음 나오는 3 삭제
+
+</details>
+
+**06.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+List<Integer> sub = new ArrayList<>(List.of(1, 2, 3, 4, 5));
+List<Integer> view = sub.subList(1, 3);
+view.set(0, 20);
+System.out.println(sub + " " + view);
+```
+
+<details><summary>풀이</summary>
+
+`[1, 20, 3, 4, 5] [20, 3]` — `subList`는 원본의 창이라 창을 바꾸면 원본도 바뀐다.
+
+</details>
+
+**07.** `List<Integer> fixed = List.of(1, 2); fixed.add(3);`의 결과를 쓰고, 원소를 추가할 수 있게 고치시오.
+
+<details><summary>풀이</summary>
+
+`UnsupportedOperationException`이 난다(`List.of`는 변경할 수 없는 리스트). `List<Integer> list = new ArrayList<>(List.of(1, 2));`로 복사해서 쓴다.
+
+</details>
+
+**08.** 10만 개의 원소에서 `get(i)`로 무작위 위치를 자주 읽어야 할 때와, 맨 앞에 원소를 자주 끼워 넣어야 할 때 각각 어떤 List가 알맞은지 쓰시오.
+
+<details><summary>풀이</summary>
+
+무작위 읽기는 `ArrayList`(배열이라 `get(i)`가 바로 된다), 맨 앞 삽입은 `LinkedList`(노드 연결만 바꾸면 된다).
+
+</details>
+
+**09.** `ArrayList<String> names`에서 `"kim"`이 몇 번 나오는지 세는 방법 두 가지를 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+int c1 = Collections.frequency(names, "kim");
+
+int c2 = 0;
+for (String s : names) if (s.equals("kim")) c2++;
+```
 
 </details>

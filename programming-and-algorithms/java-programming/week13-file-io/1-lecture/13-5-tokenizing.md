@@ -182,6 +182,29 @@ blue
 
 ---
 
+## 더 알아보기: 토큰 분리 방법 세 가지
+
+| 방법 | 쓰는 법 | 결과 | 특징 |
+|---|---|---|---|
+| `String.split(정규식)` | `line.split(",")` | `String[]` | 개수를 `length`로 바로 안다. 빈 토큰이 생길 수 있다 |
+| `Scanner.useDelimiter(정규식)` | `new Scanner(line).useDelimiter(",")` | `next()` · `nextInt()`로 하나씩 | 숫자로 바로 읽는다 |
+| `StringTokenizer` (옛 방식) | `new StringTokenizer(line, ",")` | `nextToken()` | 정규식이 아니라 **문자 목록**, 빈 토큰을 만들지 않는다 |
+
+### CSV 한 줄을 객체로 만들기 (파싱)
+
+```java
+String line = "kim,90,85";
+String[] t = line.split(",");
+String name = t[0];
+int kor = Integer.parseInt(t[1].trim());   // 공백이 섞일 수 있으면 trim
+int eng = Integer.parseInt(t[2].trim());
+```
+
+- 칸 수가 모자라면 `ArrayIndexOutOfBoundsException`, 숫자가 아니면 `NumberFormatException`이 난다. 실제 파일을 읽을 때는 `t.length`를 확인하고 `try-catch`로 감싼다.
+- 값 안에 쉼표가 들어 있는 CSV(`"Seoul, Korea"`)는 단순 `split(",")`으로는 나눌 수 없다.
+
+---
+
 ## 연습문제
 
 **01.** 다음 코드의 실행 결과를 쓰시오.
@@ -247,5 +270,43 @@ sc.close();
 <details><summary>풀이</summary>
 
 `useDelimiter("\\s*,\\s*")` (강의 예처럼 양쪽에 공백이 꼭 있으면 `"\\s+,\\s+"`도 된다)
+
+</details>
+
+**06.** `"kim, 90 ,85"`를 `split(",")`으로 나눈 뒤 두 번째 값을 `Integer.parseInt`하면 어떻게 되는지 쓰고 고치시오.
+
+<details><summary>풀이</summary>
+
+두 번째 토큰이 `" 90 "`(공백 포함)이라 `NumberFormatException`이 난다. `Integer.parseInt(t[1].trim())`처럼 공백을 지우거나, `split("\\s*,\\s*")`으로 공백까지 구분자에 넣는다.
+
+</details>
+
+**07.** `"10:20:30"`의 합을 `Scanner`의 `useDelimiter`로 구하는 코드를 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+Scanner s = new Scanner("10:20:30").useDelimiter(":");
+int sum = 0;
+while (s.hasNextInt()) sum += s.nextInt();   // 60
+```
+
+</details>
+
+**08.** `scores.txt`의 각 줄이 `이름,점수1,점수2,...`(점수 개수는 줄마다 다름)이다. 각 학생의 이름과 평균을 소수 첫째 자리까지 출력하는 코드를 쓰시오.
+
+<details><summary>풀이</summary>
+
+```java
+try (BufferedReader br = new BufferedReader(new FileReader("scores.txt"))) {
+    String line;
+    while ((line = br.readLine()) != null) {
+        String[] t = line.split(",");
+        double sum = 0;
+        for (int i = 1; i < t.length; i++) sum += Integer.parseInt(t[i].trim());
+        System.out.printf("%s %.1f%n", t[0], sum / (t.length - 1));
+    }
+}
+```
 
 </details>

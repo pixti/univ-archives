@@ -242,6 +242,57 @@ String str4 = str0.replaceAll("\\s+$", "");  // rtrim 예제 → " this is a tes
 
 ---
 
+## 더 알아보기: String은 바뀌지 않는다 (불변 객체)
+
+### 문자열 상수 풀
+
+문자열 리터럴(`"Java"`)은 JVM의 **문자열 상수 풀**에 한 번만 만들어지고, 같은 리터럴은 같은 객체를 공유한다. `new String("Java")`는 풀과 상관없이 힙에 **새 객체**를 만든다.
+
+| 코드 | `a == ?` (`a = "Java"`) | 이유 |
+|---|---|---|
+| `"Java"` | `true` | 같은 리터럴 → 풀의 같은 객체 |
+| `"Ja" + "va"` | `true` | 리터럴끼리의 연결은 **컴파일할 때** `"Java"`로 바뀐다 |
+| `c + "va"` (`c = "Ja"` 변수) | `false` | 변수가 끼면 **실행 중에** 새 객체를 만든다 |
+| `new String("Java")` | `false` | 항상 새 객체 |
+
+![문자열 상수 풀과 힙](images/string-pool.svg)
+
+결론: **문자열 내용 비교는 항상 `equals()`**. `==`의 결과는 만든 방법에 따라 달라지므로 믿으면 안 된다.
+
+### 불변(immutable)이라는 뜻
+
+`String` 객체는 한 번 만들어지면 내용이 **절대 바뀌지 않는다**. `toUpperCase()`, `replace()`, `trim()`, `concat()`, `substring()`은 모두 원본을 그대로 두고 **새 문자열을 돌려준다**.
+
+```java
+String t = "banana";
+t.toUpperCase();          // 결과를 버림 → t 는 여전히 "banana"
+t = t.toUpperCase();      // ✅ 새 문자열을 다시 대입 → "BANANA"
+```
+
+불변이라서 여러 변수가 같은 문자열 객체를 안전하게 공유할 수 있다(상수 풀이 가능한 이유).
+
+### 검색 메소드 정리
+
+| 메소드 | 돌려주는 값 | 예 (`"banana"`) |
+|---|---|---|
+| `indexOf(str)` | 처음 나오는 위치, 없으면 **-1** | `indexOf("an")` → 1 |
+| `indexOf(str, from)` | from부터 찾은 위치 | `indexOf("an", 2)` → 3 |
+| `lastIndexOf(str)` | 마지막 위치 | `lastIndexOf("an")` → 3 |
+| `contains(str)` | 들어 있는가 | `contains("nan")` → true |
+| `startsWith` / `endsWith` | 시작 / 끝이 같은가 | |
+| `charAt(i)` | i번째 문자 (범위 밖이면 예외) | `charAt(0)` → `'b'` |
+
+### 비교 메소드 정리
+
+| 메소드 | 대소문자 | 돌려주는 값 |
+|---|---|---|
+| `equals` | 구별 | `boolean` |
+| `equalsIgnoreCase` | 무시 | `boolean` |
+| `compareTo` | 구별 | 사전 순 차이 (음수 · 0 · 양수) |
+| `compareToIgnoreCase` | 무시 | 사전 순 차이 |
+
+---
+
 ## 연습문제
 
 **01.** `String str = "Hello, Java!";`일 때 다음 식의 값을 쓰시오.
