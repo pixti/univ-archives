@@ -1,6 +1,8 @@
 # Week 14: JK · T 플립플롭과 비동기 입력 (Chapter 8.4\~8.6)
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **14주차 학습 가이드** · 📑 [14-1](14-1-jk-flipflop.md) · [14-2](14-2-t-flipflop.md) · [14-3](14-3-asynchronous-inputs.md)
+
+[◀ 13-3. D 플립플롭 (8.3)](../week13-latches-sr-d-flipflops/13-3-d-flipflop.md) · 다음: [14-1. JK 플립플롭 (8.4) ▶](14-1-jk-flipflop.md)
 
 교재 Chapter 8의 8.4\~8.6을 정리했다. SR 플립플롭의 S = R = 1 문제를 되먹임으로 해결한 JK 플립플롭(게이티드 · 에지 트리거 · 주종형)과 레이스 현상, JK의 두 입력을 묶은 T 플립플롭과 주파수 분할, 클록과 관계없이 동작하는 비동기 입력 PR̅ · CLR̅를 다룬다. 기말고사 범위는 여기까지이다.
 
@@ -41,4 +43,6 @@
 
 ---
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **14주차 학습 가이드** · 📑 [14-1](14-1-jk-flipflop.md) · [14-2](14-2-t-flipflop.md) · [14-3](14-3-asynchronous-inputs.md)
+
+[◀ 13-3. D 플립플롭 (8.3)](../week13-latches-sr-d-flipflops/13-3-d-flipflop.md) · 다음: [14-1. JK 플립플롭 (8.4) ▶](14-1-jk-flipflop.md)

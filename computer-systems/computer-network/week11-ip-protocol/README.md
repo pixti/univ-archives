@@ -1,6 +1,8 @@
 # Week 11: NAT, DHCP, IP 프로토콜
 
-[🏠 컴퓨터네트워크](../README.md)
+[🏠 컴퓨터네트워크](../README.md) · **11주차 학습 가이드** · 📑 [11-1](11-1-nat.md) · [11-2](11-2-dhcp.md) · [11-3](11-3-ip-datagram-and-ipv6.md)
+
+[◀ 10-4. 수퍼넷팅 (Supernetting)](../week10-ip-addressing/10-4-supernetting.md) · 다음: [11-1. NAT (Network Address Translation) ▶](11-1-nat.md)
 
 컴퓨터네트워크(GA1010) 11주차 정리이다. 11-1강은 IPv4 주소 부족에 대한 대책인 NAT와 DHCP를, 11-2강은 교재 Chapter 4(Network Layer: Data Plane)의 IP 데이터그램, 단편화, IPv6을 다룬다.
 
@@ -29,4 +31,6 @@
 
 ---
 
-[🏠 컴퓨터네트워크](../README.md)
+[🏠 컴퓨터네트워크](../README.md) · **11주차 학습 가이드** · 📑 [11-1](11-1-nat.md) · [11-2](11-2-dhcp.md) · [11-3](11-3-ip-datagram-and-ipv6.md)
+
+[◀ 10-4. 수퍼넷팅 (Supernetting)](../week10-ip-addressing/10-4-supernetting.md) · 다음: [11-1. NAT (Network Address Translation) ▶](11-1-nat.md)

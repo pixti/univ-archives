@@ -1,6 +1,8 @@
 # Week 05: 데이터 흐름
 
-[🏠 컴퓨터네트워크](../README.md)
+[🏠 컴퓨터네트워크](../README.md) · **5주차 학습 가이드** · 📑 [5-1](5-1-layer-identifiers-and-addresses.md) · [5-2](5-2-reliability-and-data-flow.md)
+
+[◀ 3-3. DNS (Domain Name System)](../week03-application-layer/3-3-dns.md) · 다음: [5-1. 상위 계층 식별 정보와 주소 ▶](5-1-layer-identifiers-and-addresses.md)
 
 컴퓨터네트워크(GA1010) 5주차 정리이다. 계층별 상위 계층 식별 정보, IP 주소와 MAC 주소, 신뢰성, 송신에서 수신까지의 데이터 흐름을 다룬다.
 
@@ -27,4 +29,6 @@
 
 ---
 
-[🏠 컴퓨터네트워크](../README.md)
+[🏠 컴퓨터네트워크](../README.md) · **5주차 학습 가이드** · 📑 [5-1](5-1-layer-identifiers-and-addresses.md) · [5-2](5-2-reliability-and-data-flow.md)
+
+[◀ 3-3. DNS (Domain Name System)](../week03-application-layer/3-3-dns.md) · 다음: [5-1. 상위 계층 식별 정보와 주소 ▶](5-1-layer-identifiers-and-addresses.md)

@@ -1,6 +1,8 @@
 # Week 12: LINUX 개발 환경 (3) — 패키지 관리, C 프로그래밍, 디버깅
 
-[🏠 오픈소스소프트웨어](../README.md)
+[🏠 오픈소스소프트웨어](../README.md) · **12주차 학습 가이드** · 📑 [12-1](12-1-package-archive.md) · [12-2](12-2-gcc-make.md) · [12-3](12-3-gdb.md)
+
+[◀ 10-3. Shell 프로그래밍 디버깅과 함수](../week10-shell-scripting/10-3-debugging-functions.md) · 다음: [12-1. LINUX 패키지 관리와 파일 아카이브 · 압축 ▶](12-1-package-archive.md)
 
 오픈소스소프트웨어 12주차 정리이다. 리눅스 패키지 관리 도구, 파일 아카이브와 압축, GNU C 컴파일러(gcc)를 이용한 단일 · 다중 모듈 프로그래밍, make를 이용한 빌드, gdb를 이용한 소스 코드 디버깅을 다룬다.
 
@@ -144,4 +146,6 @@ bug is hi
 
 ---
 
-[🏠 오픈소스소프트웨어](../README.md)
+[🏠 오픈소스소프트웨어](../README.md) · **12주차 학습 가이드** · 📑 [12-1](12-1-package-archive.md) · [12-2](12-2-gcc-make.md) · [12-3](12-3-gdb.md)
+
+[◀ 10-3. Shell 프로그래밍 디버깅과 함수](../week10-shell-scripting/10-3-debugging-functions.md) · 다음: [12-1. LINUX 패키지 관리와 파일 아카이브 · 압축 ▶](12-1-package-archive.md)

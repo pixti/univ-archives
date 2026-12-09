@@ -1,6 +1,8 @@
 # Week 09: TCP 서버와 UDP (ServerSocket · accept · 반복 서버 · DatagramSocket · Connected UDP)
 
-[🏠 융합프로젝트](../README.md)
+[🏠 융합프로젝트](../README.md) · **9주차 학습 가이드** · 📑 [9-1](9-1-tcp-server.md) · [9-2](9-2-udp.md) · [💻 예제 코드](code/README.md)
+
+[◀ 7-3. 스트림 입출력과 에코 클라이언트](../week07-tcp-client/7-3-stream-io-and-echo-client.md) · 다음: [9-1. TCP 서버 (ServerSocket · accept · 반복 서버) ▶](9-1-tcp-server.md)
 
 융합프로젝트(GA1011) 9주차 정리이다. 강의 자료 `5-TCP 서버` · `6-UDP`와 수업 필기를 합쳐 정리하였다.
 
@@ -90,4 +92,6 @@ java -Dstdout.encoding=UTF-8 -Dstdin.encoding=UTF-8 StringBytesCheck.java
 
 ---
 
-[🏠 융합프로젝트](../README.md)
+[🏠 융합프로젝트](../README.md) · **9주차 학습 가이드** · 📑 [9-1](9-1-tcp-server.md) · [9-2](9-2-udp.md) · [💻 예제 코드](code/README.md)
+
+[◀ 7-3. 스트림 입출력과 에코 클라이언트](../week07-tcp-client/7-3-stream-io-and-echo-client.md) · 다음: [9-1. TCP 서버 (ServerSocket · accept · 반복 서버) ▶](9-1-tcp-server.md)

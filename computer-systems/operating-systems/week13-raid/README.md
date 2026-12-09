@@ -1,6 +1,8 @@
 # Week 13: RAID
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **13주차 학습 가이드** · 📑 [13-1](13-1-raid.md) · [13-2](13-2-raid-exercises.md)
+
+[◀ 12-2. 디스크 스케줄링 알고리즘](../week12-disk-scheduling/12-2-disk-scheduling.md) · 다음: [13-1. RAID ▶](13-1-raid.md)
 
 운영체제(GA1009) 13주차(13강)와 14-2강(RAID 문제 풀이) 정리이다. 스트라이핑 · 미러링 · 패리티, RAID 0\~6, 중첩 RAID(01, 10, 50, 60), 용량 계산 공식, 고장 허용성과 예제 풀이를 다룬다.
 
@@ -25,4 +27,6 @@
 
 ---
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **13주차 학습 가이드** · 📑 [13-1](13-1-raid.md) · [13-2](13-2-raid-exercises.md)
+
+[◀ 12-2. 디스크 스케줄링 알고리즘](../week12-disk-scheduling/12-2-disk-scheduling.md) · 다음: [13-1. RAID ▶](13-1-raid.md)

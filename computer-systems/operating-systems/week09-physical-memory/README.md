@@ -1,6 +1,8 @@
 # Week 09: 물리 메모리
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **9주차 학습 가이드** · 📑 [9-1](9-1-memory-address-protection.md) · [9-2](9-2-memory-partitioning.md) · [9-3](9-3-physical-memory-exercises.md)
+
+[◀ 8-2. 임계 구역 문제 해결 방법](../week08-process-synchronization/8-2-critical-section-solutions.md) · 다음: [9-1. 물리 메모리, 메모리 주소, 메모리 보호 · 오버레이 · 스왑 ▶](9-1-memory-address-protection.md)
 
 운영체제(GA1009) 9주차(9강) 정리이다. 메모리 주소와 주소 공간, 논리 주소와 물리 주소, MMU, 단순 메모리 보호(기준 · 한계 레지스터), 메모리 오버레이, 스왑과 스레싱, 고정 · 동적 분할과 단편화, 최초 · 최적 · 최악 적합, 버디 시스템을 다루고, 12-1강에서 푼 물리 메모리 문제를 함께 정리한다.
 
@@ -32,4 +34,6 @@
 
 ---
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **9주차 학습 가이드** · 📑 [9-1](9-1-memory-address-protection.md) · [9-2](9-2-memory-partitioning.md) · [9-3](9-3-physical-memory-exercises.md)
+
+[◀ 8-2. 임계 구역 문제 해결 방법](../week08-process-synchronization/8-2-critical-section-solutions.md) · 다음: [9-1. 물리 메모리, 메모리 주소, 메모리 보호 · 오버레이 · 스왑 ▶](9-1-memory-address-protection.md)

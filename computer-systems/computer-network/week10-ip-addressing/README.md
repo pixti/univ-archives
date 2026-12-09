@@ -1,6 +1,8 @@
 # Week 10: IP 주소
 
-[🏠 컴퓨터네트워크](../README.md)
+[🏠 컴퓨터네트워크](../README.md) · **10주차 학습 가이드** · 📑 [10-1](10-1-ip-address-basics.md) · [10-2](10-2-subnetting.md) · [10-3](10-3-vlsm-and-ip-assignment.md) · [10-4](10-4-supernetting.md)
+
+[◀ 9-4. 혼잡 제어 (3.6\~3.7)](../week09-tcp-control/9-4-congestion-control.md) · 다음: [10-1. IP 주소의 개념 ▶](10-1-ip-address-basics.md)
 
 컴퓨터네트워크(GA1010) 10주차(10\~11강) 정리이다. IP 주소의 구조와 클래스, 서브넷팅, VLSM, 수퍼넷팅을 다룬다.
 
@@ -32,4 +34,6 @@
 
 ---
 
-[🏠 컴퓨터네트워크](../README.md)
+[🏠 컴퓨터네트워크](../README.md) · **10주차 학습 가이드** · 📑 [10-1](10-1-ip-address-basics.md) · [10-2](10-2-subnetting.md) · [10-3](10-3-vlsm-and-ip-assignment.md) · [10-4](10-4-supernetting.md)
+
+[◀ 9-4. 혼잡 제어 (3.6\~3.7)](../week09-tcp-control/9-4-congestion-control.md) · 다음: [10-1. IP 주소의 개념 ▶](10-1-ip-address-basics.md)

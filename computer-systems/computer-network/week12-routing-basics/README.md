@@ -1,6 +1,8 @@
 # Week 12: 라우팅 프로토콜 기본 개념
 
-[🏠 컴퓨터네트워크](../README.md)
+[🏠 컴퓨터네트워크](../README.md) · **12주차 학습 가이드** · 📑 [12-1](12-1-routing-table-and-static-default.md) · [12-2](12-2-dynamic-routing-overview.md)
+
+[◀ 11-3. IP 데이터그램과 IPv6 (Chapter 4)](../week11-ip-protocol/11-3-ip-datagram-and-ipv6.md) · 다음: [12-1. 라우팅 테이블과 정적·디폴트 라우팅 ▶](12-1-routing-table-and-static-default.md)
 
 컴퓨터네트워크(GA1010) 12주차(12-1강) 정리이다. 라우팅 테이블, 정적·디폴트·동적 라우팅, IGP·EGP와 AS, 관리 거리, 메트릭을 다룬다. 동적 라우팅 프로토콜(RIP, OSPF, BGP)의 동작은 [13주차](../week13-dynamic-routing/README.md)에서 이어진다.
 
@@ -28,4 +30,6 @@
 
 ---
 
-[🏠 컴퓨터네트워크](../README.md)
+[🏠 컴퓨터네트워크](../README.md) · **12주차 학습 가이드** · 📑 [12-1](12-1-routing-table-and-static-default.md) · [12-2](12-2-dynamic-routing-overview.md)
+
+[◀ 11-3. IP 데이터그램과 IPv6 (Chapter 4)](../week11-ip-protocol/11-3-ip-datagram-and-ipv6.md) · 다음: [12-1. 라우팅 테이블과 정적·디폴트 라우팅 ▶](12-1-routing-table-and-static-default.md)

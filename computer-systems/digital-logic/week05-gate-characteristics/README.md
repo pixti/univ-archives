@@ -1,6 +1,8 @@
 # Week 5: 게이트의 전기적 특성 (Chapter 4.9)
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **5주차 학습 가이드** · 📑 [5-1](5-1-timing-power-noise.md) · [5-2](5-2-fan-current-resistors.md) · [5-3](5-3-ic-families.md)
+
+[◀ 4-4. XOR · XNOR 게이트 (4.7\~4.8)](../week04-logic-gates/4-4-exclusive-gates.md) · 다음: [5-1. 전파 지연 시간 · 전력 소모 · 잡음 여유도 (4.9.1\~4.9.3) ▶](5-1-timing-power-noise.md)
 
 교재 Chapter 4의 4.9를 정리했다. 게이트를 평가하는 전기적 특성인 전파 지연 시간, 전력 소모, 잡음 여유도, 팬-인 · 팬-아웃과, 실제 회로에서 필요한 싱크 · 소스 전류, 풀-업 · 풀-다운 저항, TTL과 CMOS의 비교를 다룬다.
 
@@ -50,4 +52,6 @@ flowchart LR
 
 ---
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **5주차 학습 가이드** · 📑 [5-1](5-1-timing-power-noise.md) · [5-2](5-2-fan-current-resistors.md) · [5-3](5-3-ic-families.md)
+
+[◀ 4-4. XOR · XNOR 게이트 (4.7\~4.8)](../week04-logic-gates/4-4-exclusive-gates.md) · 다음: [5-1. 전파 지연 시간 · 전력 소모 · 잡음 여유도 (4.9.1\~4.9.3) ▶](5-1-timing-power-noise.md)

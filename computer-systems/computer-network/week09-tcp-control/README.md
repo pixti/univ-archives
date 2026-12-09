@@ -1,6 +1,8 @@
 # Week 09: TCP와 혼잡 제어 (Chapter 3.5\~3.7)
 
-[🏠 컴퓨터네트워크](../README.md)
+[🏠 컴퓨터네트워크](../README.md) · **9주차 학습 가이드** · 📑 [9-1](9-1-tcp-overview-and-segment.md) · [9-2](9-2-tcp-reliable-transfer.md) · [9-3](9-3-tcp-flow-control-and-connection.md) · [9-4](9-4-congestion-control.md)
+
+[◀ 6-4. Go-Back-N과 Selective Repeat (3.4)](../week06-transport-layer/6-4-go-back-n-and-selective-repeat.md) · 다음: [9-1. TCP 개요와 세그먼트 구조 (3.5) ▶](9-1-tcp-overview-and-segment.md)
 
 컴퓨터네트워크(GA1010) 9주차 정리이다. 교재 Chapter 3(Transport Layer)의 3.5\~3.7을 다룬다. 3.1\~3.4는 [6\~7주차](../week06-transport-layer/README.md)에 있다.
 
@@ -33,4 +35,6 @@
 
 ---
 
-[🏠 컴퓨터네트워크](../README.md)
+[🏠 컴퓨터네트워크](../README.md) · **9주차 학습 가이드** · 📑 [9-1](9-1-tcp-overview-and-segment.md) · [9-2](9-2-tcp-reliable-transfer.md) · [9-3](9-3-tcp-flow-control-and-connection.md) · [9-4](9-4-congestion-control.md)
+
+[◀ 6-4. Go-Back-N과 Selective Repeat (3.4)](../week06-transport-layer/6-4-go-back-n-and-selective-repeat.md) · 다음: [9-1. TCP 개요와 세그먼트 구조 (3.5) ▶](9-1-tcp-overview-and-segment.md)

@@ -1,6 +1,8 @@
 # Week 03: LINUX 개요
 
-[🏠 오픈소스소프트웨어](../README.md)
+[🏠 오픈소스소프트웨어](../README.md) · **3주차 학습 가이드** · 📑 [3-1](3-1-linux-basics.md) · [3-2](3-2-ubuntu-and-commands.md)
+
+[◀ 1-3. LINUX 실습 환경 구축 (VirtualBox, Ubuntu)](../week01-oss-introduction/1-3-virtualbox-ubuntu-setup.md) · 다음: [3-1. LINUX의 기초 ▶](3-1-linux-basics.md)
 
 오픈소스소프트웨어 3주차 정리이다. 리눅스의 역사와 특징, 구조, Ubuntu의 사용법, 명령의 구조를 다룬다.
 
@@ -35,4 +37,6 @@
 
 ---
 
-[🏠 오픈소스소프트웨어](../README.md)
+[🏠 오픈소스소프트웨어](../README.md) · **3주차 학습 가이드** · 📑 [3-1](3-1-linux-basics.md) · [3-2](3-2-ubuntu-and-commands.md)
+
+[◀ 1-3. LINUX 실습 환경 구축 (VirtualBox, Ubuntu)](../week01-oss-introduction/1-3-virtualbox-ubuntu-setup.md) · 다음: [3-1. LINUX의 기초 ▶](3-1-linux-basics.md)

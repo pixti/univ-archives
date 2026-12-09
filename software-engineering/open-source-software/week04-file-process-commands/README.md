@@ -1,6 +1,8 @@
 # Week 04: LINUX 명령 (1) — 파일 · 프로세스
 
-[🏠 오픈소스소프트웨어](../README.md)
+[🏠 오픈소스소프트웨어](../README.md) · **4주차 학습 가이드** · 📑 [4-1](4-1-linux-files.md) · [4-2](4-2-file-commands.md) · [4-3](4-3-file-attribute-commands.md) · [4-4](4-4-process-commands.md)
+
+[◀ 3-2. Ubuntu LINUX와 명령 사용](../week03-linux-introduction/3-2-ubuntu-and-commands.md) · 다음: [4-1. LINUX 파일 개요 ▶](4-1-linux-files.md)
 
 오픈소스소프트웨어 4주차 정리이다. 리눅스 파일의 종류와 디렉터리 구조, 파일 관련 명령, 접근 권한, 프로세스 관리 명령을 다룬다.
 
@@ -57,4 +59,6 @@
 
 ---
 
-[🏠 오픈소스소프트웨어](../README.md)
+[🏠 오픈소스소프트웨어](../README.md) · **4주차 학습 가이드** · 📑 [4-1](4-1-linux-files.md) · [4-2](4-2-file-commands.md) · [4-3](4-3-file-attribute-commands.md) · [4-4](4-4-process-commands.md)
+
+[◀ 3-2. Ubuntu LINUX와 명령 사용](../week03-linux-introduction/3-2-ubuntu-and-commands.md) · 다음: [4-1. LINUX 파일 개요 ▶](4-1-linux-files.md)

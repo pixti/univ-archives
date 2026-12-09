@@ -1,6 +1,8 @@
 # Week 03: 컴퓨터 하드웨어 및 동작
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **3주차 학습 가이드** · 📑 [3-1](3-1-hardware-cpu.md) · [3-2](3-2-memory-cache.md) · [3-3](3-3-io-devices.md)
+
+[◀ 2-4. 대표적인 운영체제](../week02-os-introduction/2-4-os-examples.md) · 다음: [3-1. 컴퓨터 하드웨어 구성과 중앙처리장치(CPU) ▶](3-1-hardware-cpu.md)
 
 운영체제(GA1009) 3주차(3강) 정리이다. 운영체제의 동작을 이해하는 데 필요한 하드웨어 지식으로 시스템 버스, CPU의 구성과 레지스터, 명령어 사이클, 기억장치 계층, 주기억장치 분할, 캐시 메모리(적중률, 매핑, 교체, 쓰기 정책), 보조기억장치, 입출력 방식을 다룬다.
 
@@ -34,4 +36,6 @@
 
 ---
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **3주차 학습 가이드** · 📑 [3-1](3-1-hardware-cpu.md) · [3-2](3-2-memory-cache.md) · [3-3](3-3-io-devices.md)
+
+[◀ 2-4. 대표적인 운영체제](../week02-os-introduction/2-4-os-examples.md) · 다음: [3-1. 컴퓨터 하드웨어 구성과 중앙처리장치(CPU) ▶](3-1-hardware-cpu.md)

@@ -1,6 +1,8 @@
 # Week 14: 링크 계층 (Chapter 6)
 
-[🏠 컴퓨터네트워크](../README.md)
+[🏠 컴퓨터네트워크](../README.md) · **14주차 학습 가이드** · 📑 [14-1](14-1-link-layer-services-error-detection.md) · [14-2](14-2-multiple-access-protocols.md) · [14-3](14-3-mac-arp-ethernet-switch.md) · [14-4](14-4-wireless-mac-csma-ca.md) · [14-5](14-5-vlan-l4-l7-switch.md)
+
+[◀ 13-3. BGP (Border Gateway Protocol)](../week13-dynamic-routing/13-3-bgp.md) · 다음: [14-1. 링크 계층 서비스와 오류 검출 (Chapter 6.1\~6.2) ▶](14-1-link-layer-services-error-detection.md)
 
 컴퓨터네트워크(GA1010) 14주차(13\~14강, 14-2강) 정리이다. 교재 Chapter 6(The Link Layer and LANs)의 6.1\~6.4와 추가 강의 자료(무선 MAC 프로토콜), 그리고 스위치와 이어지는 VLAN · L4/L7 스위치를 다룬다. 이웃한 두 장치 사이에서 프레임을 주고받는 방법, 즉 오류 검출, 다중 접속, MAC 주소와 ARP, 이더넷과 스위치, 와이파이의 CSMA/CA를 정리했다.
 
@@ -75,4 +77,6 @@ flowchart TD
 
 ---
 
-[🏠 컴퓨터네트워크](../README.md)
+[🏠 컴퓨터네트워크](../README.md) · **14주차 학습 가이드** · 📑 [14-1](14-1-link-layer-services-error-detection.md) · [14-2](14-2-multiple-access-protocols.md) · [14-3](14-3-mac-arp-ethernet-switch.md) · [14-4](14-4-wireless-mac-csma-ca.md) · [14-5](14-5-vlan-l4-l7-switch.md)
+
+[◀ 13-3. BGP (Border Gateway Protocol)](../week13-dynamic-routing/13-3-bgp.md) · 다음: [14-1. 링크 계층 서비스와 오류 검출 (Chapter 6.1\~6.2) ▶](14-1-link-layer-services-error-detection.md)

@@ -1,6 +1,8 @@
 # Week 01: 인터넷 개요 (Chapter 1)
 
-[🏠 컴퓨터네트워크](../README.md)
+[🏠 컴퓨터네트워크](../README.md) · **1주차 학습 가이드** · 📑 [1-1](1-1-what-is-the-internet.md) · [1-2](1-2-network-edge.md) · [1-3](1-3-network-core.md) · [1-4](1-4-delay-loss-throughput.md) · [1-5](1-5-protocol-layers.md)
+
+다음: [1-1. 인터넷이란 무엇인가 ▶](1-1-what-is-the-internet.md)
 
 컴퓨터네트워크(GA1010) 1주차 정리이다. 교재 Chapter 1(Introduction)의 1.1\~1.5를 다룬다.
 
@@ -32,4 +34,6 @@
 
 ---
 
-[🏠 컴퓨터네트워크](../README.md)
+[🏠 컴퓨터네트워크](../README.md) · **1주차 학습 가이드** · 📑 [1-1](1-1-what-is-the-internet.md) · [1-2](1-2-network-edge.md) · [1-3](1-3-network-core.md) · [1-4](1-4-delay-loss-throughput.md) · [1-5](1-5-protocol-layers.md)
+
+다음: [1-1. 인터넷이란 무엇인가 ▶](1-1-what-is-the-internet.md)

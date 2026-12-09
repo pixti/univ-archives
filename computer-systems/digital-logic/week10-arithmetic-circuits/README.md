@@ -1,6 +1,8 @@
 # Week 10: 가산기와 비교기 (Chapter 7.1\~7.2)
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **10주차 학습 가이드** · 📑 [10-1](10-1-half-and-full-adders.md) · [10-2](10-2-parallel-and-bcd-adders.md) · [10-3](10-3-comparators.md)
+
+[◀ 9-4. XOR와 XNOR 게이트 (6.8)](../week09-kmap-and-gate-conversion/9-4-xor-xnor-circuits.md) · 다음: [10-1. 반가산기와 전가산기 (7.1.1\~7.1.2) ▶](10-1-half-and-full-adders.md)
 
 교재 Chapter 7의 7.1\~7.2를 정리했다. 조합논리회로의 개념에서 출발해, 한 자리 덧셈을 하는 반가산기 · 전가산기, 이를 이어 만든 병렬 가감산기와 리플 캐리 문제, BCD 가산기의 +6 보정, 1 · 2 · 4비트 비교기와 IC 7485의 다단 연결을 다룬다.
 
@@ -45,4 +47,6 @@ flowchart LR
 
 ---
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **10주차 학습 가이드** · 📑 [10-1](10-1-half-and-full-adders.md) · [10-2](10-2-parallel-and-bcd-adders.md) · [10-3](10-3-comparators.md)
+
+[◀ 9-4. XOR와 XNOR 게이트 (6.8)](../week09-kmap-and-gate-conversion/9-4-xor-xnor-circuits.md) · 다음: [10-1. 반가산기와 전가산기 (7.1.1\~7.1.2) ▶](10-1-half-and-full-adders.md)

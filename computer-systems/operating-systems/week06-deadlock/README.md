@@ -1,6 +1,8 @@
 # Week 06: 교착 상태 (Deadlock)
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **6주차 학습 가이드** · 📑 [6-1](6-1-deadlock-concepts.md) · [6-2](6-2-bankers-algorithm.md)
+
+[◀ 5-3. 🧮 CPU 스케줄링 예제 풀이](../week05-process-scheduling/5-3-scheduling-exercises.md) · 다음: [6-1. 교착 상태 (Deadlock) ▶](6-1-deadlock-concepts.md)
 
 운영체제(GA1009) 6주차(6-1, 6-2, 6-3, 6-4강) 정리이다. 교착 상태의 정의와 4가지 필요 조건, 자원 할당 그래프, 식사하는 철학자 문제, 예방 · 회피 · 탐지 · 복구, 은행가 알고리즘과 예제 풀이를 다룬다.
 
@@ -30,4 +32,6 @@
 
 ---
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **6주차 학습 가이드** · 📑 [6-1](6-1-deadlock-concepts.md) · [6-2](6-2-bankers-algorithm.md)
+
+[◀ 5-3. 🧮 CPU 스케줄링 예제 풀이](../week05-process-scheduling/5-3-scheduling-exercises.md) · 다음: [6-1. 교착 상태 (Deadlock) ▶](6-1-deadlock-concepts.md)

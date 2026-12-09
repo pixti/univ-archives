@@ -1,6 +1,8 @@
 # Week 10: LINUX 개발 환경 (2) — Shell 프로그래밍
 
-[🏠 오픈소스소프트웨어](../README.md)
+[🏠 오픈소스소프트웨어](../README.md) · **10주차 학습 가이드** · 📑 [10-1](10-1-shell-script-basics.md) · [10-2](10-2-flow-control.md) · [10-3](10-3-debugging-functions.md)
+
+[◀ 8-3. LINUX 텍스트 편집기 (vi)](../week08-shell-vi-editor/8-3-vi-editor.md) · 다음: [10-1. Shell 프로그래밍 기초 (스크립트, 변수, 표준 입력, 연산) ▶](10-1-shell-script-basics.md)
 
 오픈소스소프트웨어 10주차 정리이다. 쉘 스크립트의 작성과 실행, 변수, 표준 입력, 정수 · 실수 연산, 조건문, 반복문, 패턴 검색, 디버깅, 함수를 다룬다.
 
@@ -147,4 +149,6 @@ done
 
 ---
 
-[🏠 오픈소스소프트웨어](../README.md)
+[🏠 오픈소스소프트웨어](../README.md) · **10주차 학습 가이드** · 📑 [10-1](10-1-shell-script-basics.md) · [10-2](10-2-flow-control.md) · [10-3](10-3-debugging-functions.md)
+
+[◀ 8-3. LINUX 텍스트 편집기 (vi)](../week08-shell-vi-editor/8-3-vi-editor.md) · 다음: [10-1. Shell 프로그래밍 기초 (스크립트, 변수, 표준 입력, 연산) ▶](10-1-shell-script-basics.md)

@@ -1,6 +1,8 @@
 # Week 05: 프로세스 스케줄링
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **5주차 학습 가이드** · 📑 [5-1](5-1-scheduling-concepts.md) · [5-2](5-2-scheduling-algorithms.md) · [5-3](5-3-scheduling-exercises.md)
+
+[◀ 4-3. 스레드와 UNIX 프로세스 시스템 호출](../week04-process-thread/4-3-thread-unix.md) · 다음: [5-1. 프로세스 스케줄링 개요 ▶](5-1-scheduling-concepts.md)
 
 운영체제(GA1009) 5주차(5-1, 5-2, 5-3강) 정리이다. 장기 · 중기 · 단기 스케줄링, 스케줄링의 목적, CPU · I/O 집중 프로세스와 전면 · 후면 프로세스, 선점형 · 비선점형, 성능 평가 기준, FCFS · SJF · Priority · HRN · RR · SRT · 다단계 큐 · 다단계 피드백 큐 알고리즘과 예제 풀이를 다룬다.
 
@@ -39,4 +41,6 @@
 
 ---
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **5주차 학습 가이드** · 📑 [5-1](5-1-scheduling-concepts.md) · [5-2](5-2-scheduling-algorithms.md) · [5-3](5-3-scheduling-exercises.md)
+
+[◀ 4-3. 스레드와 UNIX 프로세스 시스템 호출](../week04-process-thread/4-3-thread-unix.md) · 다음: [5-1. 프로세스 스케줄링 개요 ▶](5-1-scheduling-concepts.md)

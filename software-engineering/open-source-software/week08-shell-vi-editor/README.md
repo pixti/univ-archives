@@ -1,6 +1,8 @@
 # Week 08: LINUX 개발 환경 (1) — Shell · vi 편집기
 
-[🏠 오픈소스소프트웨어](../README.md)
+[🏠 오픈소스소프트웨어](../README.md) · **8주차 학습 가이드** · 📑 [8-1](8-1-shell-overview.md) · [8-2](8-2-shell-environment.md) · [8-3](8-3-vi-editor.md)
+
+[◀ 6-4. LINUX 부팅과 종료](../week06-user-filesystem-commands/6-4-boot-shutdown.md) · 다음: [8-1. LINUX Shell 개요 ▶](8-1-shell-overview.md)
 
 오픈소스소프트웨어 8주차 정리이다. 쉘의 기능과 종류, 쉘 명령의 종류, 메타 문자, 환경 변수와 alias · history · 프롬프트, 환경 설정 파일, vi 편집기를 다룬다.
 
@@ -68,4 +70,6 @@
 
 ---
 
-[🏠 오픈소스소프트웨어](../README.md)
+[🏠 오픈소스소프트웨어](../README.md) · **8주차 학습 가이드** · 📑 [8-1](8-1-shell-overview.md) · [8-2](8-2-shell-environment.md) · [8-3](8-3-vi-editor.md)
+
+[◀ 6-4. LINUX 부팅과 종료](../week06-user-filesystem-commands/6-4-boot-shutdown.md) · 다음: [8-1. LINUX Shell 개요 ▶](8-1-shell-overview.md)

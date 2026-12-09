@@ -1,6 +1,8 @@
 # Week 02: JDBC 프로그래밍과 MVC 모델
 
-[🏠 융합프로젝트](../README.md)
+[🏠 융합프로젝트](../README.md) · **2주차 학습 가이드** · 📑 [2-1](2-1-jdbc-programming.md) · [2-2](2-2-mvc-dao-dto.md) · [💻 예제 코드](code/README.md)
+
+[◀ 1-1. DB 프로그래밍 기초 (DBMS · MySQL · 개발 환경 · JDBC)](../week01-db-overview/1-1-db-programming-basics.md) · 다음: [2-1. JDBC 프로그래밍 (절차 · 자원 해제 · PreparedStatement · ResultSet) ▶](2-1-jdbc-programming.md)
 
 융합프로젝트(GA1011) 2주차 정리이다. JDBC 프로그래밍의 절차와 자원 해제, `Statement`와 `PreparedStatement`, `ResultSet`을 익히고, 게시판 예제를 MVC 계층(View · Service · DAO · DTO)으로 나눈다.
 
@@ -85,4 +87,6 @@ java -jar build/libs/jdbc-board-1.0-SNAPSHOT-all.jar
 
 ---
 
-[🏠 융합프로젝트](../README.md)
+[🏠 융합프로젝트](../README.md) · **2주차 학습 가이드** · 📑 [2-1](2-1-jdbc-programming.md) · [2-2](2-2-mvc-dao-dto.md) · [💻 예제 코드](code/README.md)
+
+[◀ 1-1. DB 프로그래밍 기초 (DBMS · MySQL · 개발 환경 · JDBC)](../week01-db-overview/1-1-db-programming-basics.md) · 다음: [2-1. JDBC 프로그래밍 (절차 · 자원 해제 · PreparedStatement · ResultSet) ▶](2-1-jdbc-programming.md)

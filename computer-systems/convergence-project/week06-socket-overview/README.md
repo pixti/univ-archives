@@ -1,6 +1,8 @@
 # Week 06: 네트워크 프로그래밍 개요와 소켓 기초
 
-[🏠 융합프로젝트](../README.md)
+[🏠 융합프로젝트](../README.md) · **6주차 학습 가이드** · 📑 [6-1](6-1-network-programming-overview.md) · [6-2](6-2-protocol-design.md) · [6-3](6-3-java-io-streams.md) · [6-4](6-4-socket-basics.md) · [💻 예제 코드](code/README.md)
+
+[◀ 5-1. SQL 매퍼 MyBatis](../week05-mybatis/5-1-mybatis.md) · 다음: [6-1. 네트워크 프로그래밍 개요 ▶](6-1-network-programming-overview.md)
 
 융합프로젝트(GA1011) 6주차 정리이다. 5주차까지의 DB 프로그래밍에 이어, 자바 소켓 네트워크 프로그래밍을 시작한다. 네트워크 프로그래밍의 분류와 서버 구현 기술, 응용 프로토콜 설계 방법, 소켓 입출력의 바탕이 되는 자바 IO 스트림, 소켓과 인터넷 주소의 기초를 다룬다. 소켓 기초는 7주차 첫 시간에 배웠지만 6주차 슬라이드 묶음에 들어 있어 이 주차에 넣었다.
 
@@ -81,4 +83,6 @@ printf 'localhost\n' | java -Dstdout.encoding=UTF-8 InetAddress_Example.java
 
 ---
 
-[🏠 융합프로젝트](../README.md)
+[🏠 융합프로젝트](../README.md) · **6주차 학습 가이드** · 📑 [6-1](6-1-network-programming-overview.md) · [6-2](6-2-protocol-design.md) · [6-3](6-3-java-io-streams.md) · [6-4](6-4-socket-basics.md) · [💻 예제 코드](code/README.md)
+
+[◀ 5-1. SQL 매퍼 MyBatis](../week05-mybatis/5-1-mybatis.md) · 다음: [6-1. 네트워크 프로그래밍 개요 ▶](6-1-network-programming-overview.md)

@@ -1,6 +1,8 @@
 # Week 11: 입출력 및 저장장치
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **11주차 학습 가이드** · 📑 [11-1](11-1-io-devices-bus.md) · [11-2](11-2-secondary-storage-hdd.md)
+
+[◀ 10-4. 🧮 가상 메모리 예제 풀이](../week10-virtual-memory/10-4-virtual-memory-exercises.md) · 다음: [11-1. 입출력 장치, 입출력 버스, DMA, 인터럽트 ▶](11-1-io-devices-bus.md)
 
 운영체제(GA1009) 11주차(11강) 정리이다. 입출력 장치와 인터페이스, 속도 차이 해결 기법(버퍼링, 스풀링), 직렬 · 병렬 통신, 입출력 버스 구조, DMA 운영 방식, 인터럽트, 보조저장장치의 분류, 하드디스크의 구조, 등각 · 등선 속도를 다룬다.
 
@@ -30,4 +32,6 @@
 
 ---
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **11주차 학습 가이드** · 📑 [11-1](11-1-io-devices-bus.md) · [11-2](11-2-secondary-storage-hdd.md)
+
+[◀ 10-4. 🧮 가상 메모리 예제 풀이](../week10-virtual-memory/10-4-virtual-memory-exercises.md) · 다음: [11-1. 입출력 장치, 입출력 버스, DMA, 인터럽트 ▶](11-1-io-devices-bus.md)

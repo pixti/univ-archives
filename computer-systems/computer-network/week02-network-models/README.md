@@ -1,6 +1,8 @@
 # Week 02: 네트워크 모델
 
-[🏠 컴퓨터네트워크](../README.md)
+[🏠 컴퓨터네트워크](../README.md) · **2주차 학습 가이드** · 📑 [2-1](2-1-communication-and-layering.md) · [2-2](2-2-osi-7-layer-model.md) · [2-3](2-3-tcp-ip-model-and-devices.md) · [2-4](2-4-network-classification-and-protocols.md)
+
+[◀ 1-5. 프로토콜 계층과 캡슐화](../week01-internet-overview/1-5-protocol-layers.md) · 다음: [2-1. 통신과 계층화 ▶](2-1-communication-and-layering.md)
 
 컴퓨터네트워크(GA1010) 2주차 정리이다. 통신과 프로토콜의 개념, OSI 7계층 모델, TCP/IP 모델, 네트워크 분류를 다룬다.
 
@@ -31,4 +33,6 @@
 
 ---
 
-[🏠 컴퓨터네트워크](../README.md)
+[🏠 컴퓨터네트워크](../README.md) · **2주차 학습 가이드** · 📑 [2-1](2-1-communication-and-layering.md) · [2-2](2-2-osi-7-layer-model.md) · [2-3](2-3-tcp-ip-model-and-devices.md) · [2-4](2-4-network-classification-and-protocols.md)
+
+[◀ 1-5. 프로토콜 계층과 캡슐화](../week01-internet-overview/1-5-protocol-layers.md) · 다음: [2-1. 통신과 계층화 ▶](2-1-communication-and-layering.md)

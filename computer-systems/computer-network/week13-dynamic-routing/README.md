@@ -1,6 +1,8 @@
 # Week 13: 동적 라우팅 프로토콜 (RIP, OSPF, BGP)
 
-[🏠 컴퓨터네트워크](../README.md)
+[🏠 컴퓨터네트워크](../README.md) · **13주차 학습 가이드** · 📑 [13-1](13-1-rip.md) · [13-2](13-2-ospf.md) · [13-3](13-3-bgp.md)
+
+[◀ 12-2. 동적 라우팅의 분류와 메트릭](../week12-routing-basics/12-2-dynamic-routing-overview.md) · 다음: [13-1. RIP (Routing Information Protocol) ▶](13-1-rip.md)
 
 컴퓨터네트워크(GA1010) 13주차(12\~13강) 정리이다. 대표적인 동적 라우팅 프로토콜인 RIP, OSPF, BGP의 동작과 라우팅 테이블 작성법을 다룬다. 라우팅의 기본 개념은 [12주차](../week12-routing-basics/README.md)에 있다.
 
@@ -36,4 +38,6 @@
 
 ---
 
-[🏠 컴퓨터네트워크](../README.md)
+[🏠 컴퓨터네트워크](../README.md) · **13주차 학습 가이드** · 📑 [13-1](13-1-rip.md) · [13-2](13-2-ospf.md) · [13-3](13-3-bgp.md)
+
+[◀ 12-2. 동적 라우팅의 분류와 메트릭](../week12-routing-basics/12-2-dynamic-routing-overview.md) · 다음: [13-1. RIP (Routing Information Protocol) ▶](13-1-rip.md)

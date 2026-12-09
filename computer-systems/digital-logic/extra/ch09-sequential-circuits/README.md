@@ -1,6 +1,8 @@
 # Ch.9 동기 순서논리회로
 
-[🏠 기말고사 이후 범위](../README.md)
+[🏠 기말고사 이후 범위](../README.md) · **Ch.9 동기 순서논리회로** · 📑 [9-1](9-1-sequential-circuit-analysis.md) · [9-2](9-2-excitation-tables.md) · [9-3](9-3-sequential-circuit-design.md) · [9-4](9-4-unused-states-and-equations.md)
+
+다음: [9-1. 동기 순서논리회로 개요와 해석 과정 (9.1\~9.2) ▶](9-1-sequential-circuit-analysis.md)
 
 교재 Chapter 9(9.1\~9.6)를 정리했다. 조합논리회로와 플립플롭으로 이루어진 동기 순서논리회로를 해석하는 방법(상태표, 상태도, 상태 방정식)과, 반대로 상태도에서 출발해 회로를 설계하는 방법(여기표, 카르노 맵), 미사용 상태의 처리, 상태 방정식을 이용한 설계를 다룬다.
 
@@ -45,4 +47,6 @@ flowchart LR
 
 ---
 
-[🏠 기말고사 이후 범위](../README.md)
+[🏠 기말고사 이후 범위](../README.md) · **Ch.9 동기 순서논리회로** · 📑 [9-1](9-1-sequential-circuit-analysis.md) · [9-2](9-2-excitation-tables.md) · [9-3](9-3-sequential-circuit-design.md) · [9-4](9-4-unused-states-and-equations.md)
+
+다음: [9-1. 동기 순서논리회로 개요와 해석 과정 (9.1\~9.2) ▶](9-1-sequential-circuit-analysis.md)

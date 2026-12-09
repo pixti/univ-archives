@@ -1,6 +1,8 @@
 # Week 08: 프로세스 동기화
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **8주차 학습 가이드** · 📑 [8-1](8-1-ipc-synchronization.md) · [8-2](8-2-critical-section-solutions.md)
+
+[◀ 6-2. 🧮 은행가 알고리즘 예제 풀이](../week06-deadlock/6-2-bankers-algorithm.md) · 다음: [8-1. 프로세스 간 통신과 프로세스 동기화 ▶](8-1-ipc-synchronization.md)
 
 운영체제(GA1009) 8주차(8강) 정리이다. 프로세스 간 통신(IPC) 방법, 경쟁 조건, 임계 구역과 해결 조건, 소프트웨어(데커 · 피터슨) · 하드웨어(Test-and-Set) · 운영체제(뮤텍스 · 세마포어 · 모니터) 해결 방법을 다룬다.
 
@@ -30,4 +32,6 @@
 
 ---
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **8주차 학습 가이드** · 📑 [8-1](8-1-ipc-synchronization.md) · [8-2](8-2-critical-section-solutions.md)
+
+[◀ 6-2. 🧮 은행가 알고리즘 예제 풀이](../week06-deadlock/6-2-bankers-algorithm.md) · 다음: [8-1. 프로세스 간 통신과 프로세스 동기화 ▶](8-1-ipc-synchronization.md)

@@ -1,6 +1,8 @@
 # Week 12: 멀티쓰레드
 
-[🏠 융합프로젝트](../README.md)
+[🏠 융합프로젝트](../README.md) · **12주차 학습 가이드** · 📑 [12-1](12-1-thread-basics.md) · [12-2](12-2-thread-synchronization.md) · [12-3](12-3-multithreaded-servers.md) · [💻 예제 코드](code/README.md)
+
+[◀ 10-4. 소켓 옵션](../week10-socket-options/10-4-socket-options.md) · 다음: [12-1. 쓰레드 기초: 동시성 기술 · 쓰레드 생성과 종료 ▶](12-1-thread-basics.md)
 
 융합프로젝트(GA1011) 12주차 정리이다. 강의 자료 `9-멀티쓰레드`를 다룬다. 동시성 기술과 자바 쓰레드의 생성 · 종료, synchronized를 이용한 동기화를 배우고, 이를 이용해 여러 클라이언트를 동시에 처리하는 에코 서버와 채팅 서버를 만든다.
 
@@ -78,4 +80,6 @@ java -Dstdout.encoding=UTF-8 -cp out ThreadSync
 
 ---
 
-[🏠 융합프로젝트](../README.md)
+[🏠 융합프로젝트](../README.md) · **12주차 학습 가이드** · 📑 [12-1](12-1-thread-basics.md) · [12-2](12-2-thread-synchronization.md) · [12-3](12-3-multithreaded-servers.md) · [💻 예제 코드](code/README.md)
+
+[◀ 10-4. 소켓 옵션](../week10-socket-options/10-4-socket-options.md) · 다음: [12-1. 쓰레드 기초: 동시성 기술 · 쓰레드 생성과 종료 ▶](12-1-thread-basics.md)
