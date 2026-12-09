@@ -1,6 +1,8 @@
 # Week 9: 카르노 맵 응용과 게이트 변환 (Chapter 6.5\~6.8)
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **9주차 학습 가이드** · 📑 [9-1](9-1-kmap-from-expressions.md) · [9-2](9-2-kmap-5-6-variables.md) · [9-3](9-3-nand-nor-conversion.md) · [9-4](9-4-xor-xnor-circuits.md)
+
+[◀ 8-3. 무관항과 선택적 카르노 맵 (6.3 · 6.4)](../week08-karnaugh-map-basics/8-3-dont-care-kmap.md) · 다음: [9-1. 논리식의 카르노 맵 작성 (6.5) ▶](9-1-kmap-from-expressions.md)
 
 교재 Chapter 6의 6.5\~6.8을 정리했다. 이미 일부 간소화된 논리식을 카르노 맵으로 옮기는 방법, 5 · 6변수 카르노 맵, SOP를 NAND만으로 · POS를 NOR만으로 구현하는 방법, XOR · XNOR의 카르노 맵과 여러 회로 표현을 다룬다.
 
@@ -47,4 +49,6 @@ flowchart LR
 
 ---
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **9주차 학습 가이드** · 📑 [9-1](9-1-kmap-from-expressions.md) · [9-2](9-2-kmap-5-6-variables.md) · [9-3](9-3-nand-nor-conversion.md) · [9-4](9-4-xor-xnor-circuits.md)
+
+[◀ 8-3. 무관항과 선택적 카르노 맵 (6.3 · 6.4)](../week08-karnaugh-map-basics/8-3-dont-care-kmap.md) · 다음: [9-1. 논리식의 카르노 맵 작성 (6.5) ▶](9-1-kmap-from-expressions.md)

@@ -1,6 +1,8 @@
 # Week 13: 래치와 SR · D 플립플롭 (Chapter 8.1\~8.3)
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **13주차 학습 가이드** · 📑 [13-1](13-1-sr-latches.md) · [13-2](13-2-sr-flipflop.md) · [13-3](13-3-d-flipflop.md)
+
+[◀ 12-4. 패리티 발생기 · 검출기 (7.8)](../week12-mux-and-code-circuits/12-4-parity-generator-checker.md) · 다음: [13-1. 기본적인 플립플롭: SR 래치 (8.1) ▶](13-1-sr-latches.md)
 
 교재 Chapter 8의 8.1\~8.3을 정리했다. 순서논리회로의 기억 소자인 래치와 플립플롭의 차이, NOR · NAND로 만든 SR 래치의 동작, 인에이블을 추가한 게이티드 SR 플립플롭과 특성표 · 특성 방정식 · 상태도, 레벨 트리거와 에지 트리거, 펄스 전이 검출기, S = R = 1을 없앤 D 플립플롭을 다룬다.
 
@@ -41,4 +43,6 @@
 
 ---
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **13주차 학습 가이드** · 📑 [13-1](13-1-sr-latches.md) · [13-2](13-2-sr-flipflop.md) · [13-3](13-3-d-flipflop.md)
+
+[◀ 12-4. 패리티 발생기 · 검출기 (7.8)](../week12-mux-and-code-circuits/12-4-parity-generator-checker.md) · 다음: [13-1. 기본적인 플립플롭: SR 래치 (8.1) ▶](13-1-sr-latches.md)

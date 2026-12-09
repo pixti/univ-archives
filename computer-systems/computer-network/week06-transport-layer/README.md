@@ -1,6 +1,8 @@
 # Week 06\~07: 전송 계층 (Chapter 3.1\~3.4)
 
-[🏠 컴퓨터네트워크](../README.md)
+[🏠 컴퓨터네트워크](../README.md) · **6주차 학습 가이드** · 📑 [6-1](6-1-transport-services-and-multiplexing.md) · [6-2](6-2-udp-and-checksum.md) · [6-3](6-3-reliable-data-transfer.md) · [6-4](6-4-go-back-n-and-selective-repeat.md)
+
+[◀ 5-2. 신뢰성과 데이터 흐름](../week05-data-flow/5-2-reliability-and-data-flow.md) · 다음: [6-1. 전송 계층 서비스와 다중화·역다중화 (3.1\~3.2) ▶](6-1-transport-services-and-multiplexing.md)
 
 컴퓨터네트워크(GA1010) 6\~7주차 정리이다. 교재 Chapter 3(Transport Layer)의 3.1\~3.4를 다룬다. TCP(3.5\~3.7)는 [9주차](../week09-tcp-control/README.md)에서 이어진다.
 
@@ -33,4 +35,6 @@
 
 ---
 
-[🏠 컴퓨터네트워크](../README.md)
+[🏠 컴퓨터네트워크](../README.md) · **6주차 학습 가이드** · 📑 [6-1](6-1-transport-services-and-multiplexing.md) · [6-2](6-2-udp-and-checksum.md) · [6-3](6-3-reliable-data-transfer.md) · [6-4](6-4-go-back-n-and-selective-repeat.md)
+
+[◀ 5-2. 신뢰성과 데이터 흐름](../week05-data-flow/5-2-reliability-and-data-flow.md) · 다음: [6-1. 전송 계층 서비스와 다중화·역다중화 (3.1\~3.2) ▶](6-1-transport-services-and-multiplexing.md)

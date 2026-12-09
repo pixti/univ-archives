@@ -1,6 +1,8 @@
 # Week 12: 멀티플렉서와 코드 회로 (Chapter 7.5\~7.8)
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **12주차 학습 가이드** · 📑 [12-1](12-1-multiplexers.md) · [12-2](12-2-demultiplexers.md) · [12-3](12-3-code-converters.md) · [12-4](12-4-parity-generator-checker.md)
+
+[◀ 11-3. 인코더 (7.4)](../week11-decoders-and-encoders/11-3-encoders.md) · 다음: [12-1. 멀티플렉서 (7.5) ▶](12-1-multiplexers.md)
 
 교재 Chapter 7의 7.5\~7.8을 정리했다. 여러 입력 중 하나를 고르는 멀티플렉서와 멀티플렉서로 조합회로를 구현하는 방법, 한 입력을 여러 출력 중 하나로 보내는 디멀티플렉서, 2진 · 그레이 · BCD · 3초과 코드 변환기, XOR로 만드는 패리티 발생기 · 검출기를 다룬다.
 
@@ -44,4 +46,6 @@ flowchart LR
 
 ---
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **12주차 학습 가이드** · 📑 [12-1](12-1-multiplexers.md) · [12-2](12-2-demultiplexers.md) · [12-3](12-3-code-converters.md) · [12-4](12-4-parity-generator-checker.md)
+
+[◀ 11-3. 인코더 (7.4)](../week11-decoders-and-encoders/11-3-encoders.md) · 다음: [12-1. 멀티플렉서 (7.5) ▶](12-1-multiplexers.md)

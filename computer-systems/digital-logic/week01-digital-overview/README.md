@@ -1,6 +1,8 @@
 # Week 1: 들어가기 (Chapter 1)
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **1주차 학습 가이드** · 📑 [1-1](1-1-digital-and-analog.md) · [1-2](1-2-digital-information.md) · [1-3](1-3-pulse-waveforms.md) · [1-4](1-4-digital-ic.md) · [1-5](1-5-adc-and-dac.md)
+
+다음: [1-1. 디지털과 아날로그 (1.1) ▶](1-1-digital-and-analog.md)
 
 교재 Chapter 1(1.1\~1.5)을 정리했다. 아날로그 신호와 디지털 신호의 차이, 디지털 정보를 나타내는 전압 레벨과 단위, 펄스 파형의 특성, 디지털 집적회로의 패키지와 분류, 아날로그 신호를 디지털로 바꾸는 ADC와 그 반대인 DAC를 다룬다.
 
@@ -52,4 +54,6 @@ flowchart LR
 
 ---
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **1주차 학습 가이드** · 📑 [1-1](1-1-digital-and-analog.md) · [1-2](1-2-digital-information.md) · [1-3](1-3-pulse-waveforms.md) · [1-4](1-4-digital-ic.md) · [1-5](1-5-adc-and-dac.md)
+
+다음: [1-1. 디지털과 아날로그 (1.1) ▶](1-1-digital-and-analog.md)

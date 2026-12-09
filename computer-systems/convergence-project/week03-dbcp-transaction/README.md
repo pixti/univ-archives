@@ -1,6 +1,8 @@
 # Week 03: 커넥션 풀과 트랜잭션
 
-[🏠 융합프로젝트](../README.md)
+[🏠 융합프로젝트](../README.md) · **3주차 학습 가이드** · 📑 [3-1](3-1-connection-pool.md) · [3-2](3-2-transaction-and-sql-exception.md)
+
+[◀ 2-2. MVC 모델 (DAO · DTO · Service · View)](../week02-jdbc-mvc/2-2-mvc-dao-dto.md) · 다음: [3-1. 커넥션 풀 (DBCP · 설정 파일 · Fat JAR) ▶](3-1-connection-pool.md)
 
 융합프로젝트(GA1011) 3주차 정리이다. Commons DBCP2로 커넥션 풀을 만들고 DB 접속 정보를 설정 파일로 분리한 뒤, 트랜잭션(ACID · 격리 수준 · auto-commit)과 SQL 예외 처리 방법을 다룬다.
 
@@ -63,4 +65,6 @@
 
 ---
 
-[🏠 융합프로젝트](../README.md)
+[🏠 융합프로젝트](../README.md) · **3주차 학습 가이드** · 📑 [3-1](3-1-connection-pool.md) · [3-2](3-2-transaction-and-sql-exception.md)
+
+[◀ 2-2. MVC 모델 (DAO · DTO · Service · View)](../week02-jdbc-mvc/2-2-mvc-dao-dto.md) · 다음: [3-1. 커넥션 풀 (DBCP · 설정 파일 · Fat JAR) ▶](3-1-connection-pool.md)

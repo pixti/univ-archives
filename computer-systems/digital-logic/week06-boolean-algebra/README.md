@@ -1,6 +1,8 @@
 # Week 6: 불 대수 (Chapter 5.1\~5.5)
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **6주차 학습 가이드** · 📑 [6-1](6-1-boolean-expressions.md) · [6-2](6-2-boolean-laws.md) · [6-3](6-3-circuit-expression-conversion.md) · [6-4](6-4-sop-and-pos.md)
+
+[◀ 5-3. IC 계열별 특징 (4.9.7)](../week05-gate-characteristics/5-3-ic-families.md) · 다음: [6-1. 기본 논리식의 표현 (5.1) ▶](6-1-boolean-expressions.md)
 
 교재 Chapter 5의 5.1\~5.5를 정리했다. 진리표에서 논리식을 만드는 방법, 불 대수 공리와 기본 법칙(드모르간의 정리, 흡수 법칙, 합의의 정리, 쌍대성), 논리회로와 논리식을 서로 바꾸는 방법, 곱의 합(SOP) · 최소항과 합의 곱(POS) · 최대항을 다룬다. 중간고사 범위는 여기까지이다. 불 대수를 이용한 간소화(5.6)는 [8주차](../week08-karnaugh-map-basics/README.md)에 있다.
 
@@ -51,4 +53,6 @@ flowchart LR
 
 ---
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **6주차 학습 가이드** · 📑 [6-1](6-1-boolean-expressions.md) · [6-2](6-2-boolean-laws.md) · [6-3](6-3-circuit-expression-conversion.md) · [6-4](6-4-sop-and-pos.md)
+
+[◀ 5-3. IC 계열별 특징 (4.9.7)](../week05-gate-characteristics/5-3-ic-families.md) · 다음: [6-1. 기본 논리식의 표현 (5.1) ▶](6-1-boolean-expressions.md)

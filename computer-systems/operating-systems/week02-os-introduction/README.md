@@ -1,6 +1,8 @@
 # Week 02: 운영체제 개요
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **2주차 학습 가이드** · 📑 [2-1](2-1-computer-system-and-os.md) · [2-2](2-2-os-goals-history-operation.md) · [2-3](2-3-kernel.md) · [2-4](2-4-os-examples.md)
+
+다음: [2-1. 컴퓨터 시스템과 운영체제 ▶](2-1-computer-system-and-os.md)
 
 운영체제(GA1009) 2주차(1강, 2-1강, 2-2강) 정리이다. 컴퓨터 시스템의 구성, 시스템 소프트웨어와 운영체제, 운영체제의 역할 · 구성 요소 · 유형 · 목표 · 역사, 컴퓨터 시스템 운영 방식, 커널, 대표적인 운영체제를 다룬다.
 
@@ -34,4 +36,6 @@
 
 ---
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **2주차 학습 가이드** · 📑 [2-1](2-1-computer-system-and-os.md) · [2-2](2-2-os-goals-history-operation.md) · [2-3](2-3-kernel.md) · [2-4](2-4-os-examples.md)
+
+다음: [2-1. 컴퓨터 시스템과 운영체제 ▶](2-1-computer-system-and-os.md)

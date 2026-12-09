@@ -1,6 +1,8 @@
 # 운영체제 시험 대비 문제 풀이
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **운영체제 시험 대비 문제 풀이** · 📑 [1](1-cpu-scheduling.md) · [2](2-deadlock-bankers.md) · [3](3-memory-address.md) · [4](4-page-replacement.md) · [5](5-disk.md) · [6](6-raid.md) · [7](7-synchronization.md)
+
+다음: [1. CPU 스케줄링 문제 ▶](1-cpu-scheduling.md)
 
 수업에서 푼 문제를 유형별로 모은 문서이다. 각 문서는 **개념 정리**(풀이에 쓰는 용어 · 공식 · 규칙) → **문제**(수업에서 나온 형식 그대로) → **풀이**(단계별 계산과 답) 순서로 되어 있다. 시험은 같은 유형에서 숫자만 바뀌어 나올 수 있으므로, 풀이의 **순서와 규칙**을 익혀 두면 그대로 적용할 수 있다.
 
@@ -50,4 +52,6 @@
 
 ---
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **운영체제 시험 대비 문제 풀이** · 📑 [1](1-cpu-scheduling.md) · [2](2-deadlock-bankers.md) · [3](3-memory-address.md) · [4](4-page-replacement.md) · [5](5-disk.md) · [6](6-raid.md) · [7](7-synchronization.md)
+
+다음: [1. CPU 스케줄링 문제 ▶](1-cpu-scheduling.md)

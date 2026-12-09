@@ -1,6 +1,8 @@
 # Ch.10 카운터와 레지스터
 
-[🏠 기말고사 이후 범위](../README.md)
+[🏠 기말고사 이후 범위](../README.md) · **Ch.10 카운터와 레지스터** · 📑 [10-1](10-1-asynchronous-counters.md) · [10-2](10-2-synchronous-counters.md) · [10-3](10-3-registers.md) · [10-4](10-4-shift-register-counters.md)
+
+다음: [10-1. 비동기식 카운터 (10.1) ▶](10-1-asynchronous-counters.md)
 
 교재 Chapter 10(10.1\~10.4)을 정리했다. 플립플롭을 이어 펄스의 수를 세는 비동기식(리플) · 동기식 카운터와 m진 카운터, IC 7490 · 7493 · 74161, 여러 비트를 저장하고 옮기는 레지스터 4종과 시프트 연산, 시프트 레지스터를 되먹임해 만드는 링 · 존슨 카운터를 다룬다.
 
@@ -43,4 +45,6 @@
 
 ---
 
-[🏠 기말고사 이후 범위](../README.md)
+[🏠 기말고사 이후 범위](../README.md) · **Ch.10 카운터와 레지스터** · 📑 [10-1](10-1-asynchronous-counters.md) · [10-2](10-2-synchronous-counters.md) · [10-3](10-3-registers.md) · [10-4](10-4-shift-register-counters.md)
+
+다음: [10-1. 비동기식 카운터 (10.1) ▶](10-1-asynchronous-counters.md)

@@ -1,6 +1,8 @@
 # Week 11: 디코더와 인코더 (Chapter 7.3\~7.4)
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **11주차 학습 가이드** · 📑 [11-1](11-1-decoders.md) · [11-2](11-2-bcd-to-7segment.md) · [11-3](11-3-encoders.md)
+
+[◀ 10-3. 비교기 (7.2)](../week10-arithmetic-circuits/10-3-comparators.md) · 다음: [11-1. 디코더 (7.3.1\~7.3.4) ▶](11-1-decoders.md)
 
 교재 Chapter 7의 7.3\~7.4를 정리했다. n비트 코드를 2ⁿ개 신호 중 하나로 푸는 디코더(1×2 \~ 4×16, 인에이블, active-low, IC 74139 · 74138 · 74154), 숫자를 표시하는 BCD-7-세그먼트 디코더와 IC 7447, 반대로 2ⁿ개 신호를 n비트 코드로 줄이는 인코더와 우선순위 인코더(IC 74148 · 74147)를 다룬다.
 
@@ -42,4 +44,6 @@ flowchart LR
 
 ---
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **11주차 학습 가이드** · 📑 [11-1](11-1-decoders.md) · [11-2](11-2-bcd-to-7segment.md) · [11-3](11-3-encoders.md)
+
+[◀ 10-3. 비교기 (7.2)](../week10-arithmetic-circuits/10-3-comparators.md) · 다음: [11-1. 디코더 (7.3.1\~7.3.4) ▶](11-1-decoders.md)

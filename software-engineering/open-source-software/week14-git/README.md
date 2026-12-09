@@ -1,6 +1,8 @@
 # Week 14: Git 개요 — 버전 관리와 Git
 
-[🏠 오픈소스소프트웨어](../README.md)
+[🏠 오픈소스소프트웨어](../README.md) · **14주차 학습 가이드** · 📑 [14-1](14-1-version-control.md) · [14-2](14-2-git-basics.md) · [14-3](14-3-git-setup-repository.md) · [14-4](14-4-recording-changes.md) · [14-5](14-5-commit-history.md)
+
+[◀ 12-3. 소스 코드 디버깅 (gdb)](../week12-package-build-debug/12-3-gdb.md) · 다음: [14-1. 소스 코드 버전 관리 ▶](14-1-version-control.md)
 
 오픈소스소프트웨어 14주차 정리이다. 앞부분(14-1, 14-2)은 소스 코드 버전 관리의 개념과 VCS의 형태(Local, Centralized, Distributed), SVN과 Git의 비교, Git의 데이터 관리 방식(스냅샷), 데이터 무결성, 세 가지 상태와 영역, 파일 라이프사이클, Git 용어를 다룬다. 뒷부분(14-3\~14-5)은 같은 강의 자료의 'Git 활용'으로, 설치와 설정, 저장소 만들기, 파일 상태 확인과 Stage, `.gitignore`, `diff`, `commit`, `rm` · `mv`, `log`를 다룬다.
 
@@ -52,4 +54,6 @@
 
 ---
 
-[🏠 오픈소스소프트웨어](../README.md)
+[🏠 오픈소스소프트웨어](../README.md) · **14주차 학습 가이드** · 📑 [14-1](14-1-version-control.md) · [14-2](14-2-git-basics.md) · [14-3](14-3-git-setup-repository.md) · [14-4](14-4-recording-changes.md) · [14-5](14-5-commit-history.md)
+
+[◀ 12-3. 소스 코드 디버깅 (gdb)](../week12-package-build-debug/12-3-gdb.md) · 다음: [14-1. 소스 코드 버전 관리 ▶](14-1-version-control.md)

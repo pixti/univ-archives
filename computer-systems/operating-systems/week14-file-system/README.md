@@ -1,6 +1,8 @@
 # Week 14: 파일 시스템
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **14주차 학습 가이드** · 📑 [14-1](14-1-file-system.md) · [14-2](14-2-partition-file-structure.md)
+
+[◀ 13-2. 🧮 RAID 예제 풀이](../week13-raid/13-2-raid-exercises.md) · 다음: [14-1. 파일과 파일 시스템 ▶](14-1-file-system.md)
 
 운영체제(GA1009) 14주차(14강) 정리이다. 파일과 디렉터리, 경로, 파일 시스템의 역할 · 종류 · 구조, 연결 할당과 인덱스 할당, 유닉스 파일 시스템과 i-node 다단계 인덱스, 파티션 · 포맷 · 조각 모음 · 마운트, 순차 · 인덱스 · 직접 파일 구조, 유닉스 chmod를 다룬다.
 
@@ -29,4 +31,6 @@
 
 ---
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **14주차 학습 가이드** · 📑 [14-1](14-1-file-system.md) · [14-2](14-2-partition-file-structure.md)
+
+[◀ 13-2. 🧮 RAID 예제 풀이](../week13-raid/13-2-raid-exercises.md) · 다음: [14-1. 파일과 파일 시스템 ▶](14-1-file-system.md)

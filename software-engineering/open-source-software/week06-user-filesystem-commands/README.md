@@ -1,6 +1,8 @@
 # Week 06: LINUX 명령 (2) — 사용자 · 파일 시스템 · 부팅
 
-[🏠 오픈소스소프트웨어](../README.md)
+[🏠 오픈소스소프트웨어](../README.md) · **6주차 학습 가이드** · 📑 [6-1](6-1-user-management.md) · [6-2](6-2-user-group-commands.md) · [6-3](6-3-filesystem.md) · [6-4](6-4-boot-shutdown.md)
+
+[◀ 4-4. 프로세스 관리 명령](../week04-file-process-commands/4-4-process-commands.md) · 다음: [6-1. LINUX 사용자 관리 개요 ▶](6-1-user-management.md)
 
 오픈소스소프트웨어 6주차 정리이다. 사용자 계정 파일과 사용자 · 그룹 관리 명령, 파일 시스템과 마운트, 디스크 명령, 리눅스의 부팅과 종료를 다룬다.
 
@@ -55,4 +57,6 @@ $ ps -eF | grep "\]$"                             # (4)
 
 ---
 
-[🏠 오픈소스소프트웨어](../README.md)
+[🏠 오픈소스소프트웨어](../README.md) · **6주차 학습 가이드** · 📑 [6-1](6-1-user-management.md) · [6-2](6-2-user-group-commands.md) · [6-3](6-3-filesystem.md) · [6-4](6-4-boot-shutdown.md)
+
+[◀ 4-4. 프로세스 관리 명령](../week04-file-process-commands/4-4-process-commands.md) · 다음: [6-1. LINUX 사용자 관리 개요 ▶](6-1-user-management.md)

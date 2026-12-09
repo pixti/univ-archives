@@ -1,6 +1,8 @@
 # Ch.11 메모리
 
-[🏠 기말고사 이후 범위](../README.md)
+[🏠 기말고사 이후 범위](../README.md) · **Ch.11 메모리** · 📑 [11-1](11-1-memory-overview.md) · [11-2](11-2-rom.md) · [11-3](11-3-ram.md) · [11-4](11-4-flash-memory.md) · [11-5](11-5-memory-expansion.md)
+
+다음: [11-1. 메모리 개요 (11.1) ▶](11-1-memory-overview.md)
 
 교재 Chapter 11(11.1\~11.5)을 정리했다. 메모리의 구조(워드, MAR, MBR)와 읽기 · 쓰기 동작, 반도체 메모리의 분류, 디코더와 OR 게이트로 된 ROM과 ROM으로 만드는 조합논리회로, SRAM · DRAM의 셀 구조, 플래시 메모리의 FGMOS 셀과 SLC · MLC · TLC · QLC, 워드 길이 · 워드 용량 확장을 다룬다.
 
@@ -54,4 +56,6 @@ flowchart TD
 
 ---
 
-[🏠 기말고사 이후 범위](../README.md)
+[🏠 기말고사 이후 범위](../README.md) · **Ch.11 메모리** · 📑 [11-1](11-1-memory-overview.md) · [11-2](11-2-rom.md) · [11-3](11-3-ram.md) · [11-4](11-4-flash-memory.md) · [11-5](11-5-memory-expansion.md)
+
+다음: [11-1. 메모리 개요 (11.1) ▶](11-1-memory-overview.md)

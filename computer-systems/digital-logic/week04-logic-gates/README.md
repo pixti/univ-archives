@@ -1,6 +1,8 @@
 # Week 4: 논리 게이트 (Chapter 4.1\~4.8)
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **4주차 학습 가이드** · 📑 [4-1](4-1-logic-levels.md) · [4-2](4-2-basic-gates.md) · [4-3](4-3-universal-gates.md) · [4-4](4-4-exclusive-gates.md)
+
+[◀ 3-3. 문자 코드 (3.3)](../week03-digital-codes/3-3-character-codes.md) · 다음: [4-1. 논리 레벨 (4.1) ▶](4-1-logic-levels.md)
 
 교재 Chapter 4의 4.1\~4.8을 정리했다. 논리 레벨과 정논리 · 부논리, 그리고 NOT · 버퍼 · 3상태 버퍼 · AND · OR · NAND · NOR · XOR · XNOR 게이트의 진리표, 논리식, 회로 표현, IC 칩, 응용 예를 다룬다. 게이트의 전기적 특성(4.9)은 [5주차](../week05-gate-characteristics/README.md)에 있다.
 
@@ -53,4 +55,6 @@ flowchart LR
 
 ---
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **4주차 학습 가이드** · 📑 [4-1](4-1-logic-levels.md) · [4-2](4-2-basic-gates.md) · [4-3](4-3-universal-gates.md) · [4-4](4-4-exclusive-gates.md)
+
+[◀ 3-3. 문자 코드 (3.3)](../week03-digital-codes/3-3-character-codes.md) · 다음: [4-1. 논리 레벨 (4.1) ▶](4-1-logic-levels.md)

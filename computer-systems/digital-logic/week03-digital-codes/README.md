@@ -1,6 +1,8 @@
 # Week 3: 디지털 코드 (Chapter 3)
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **3주차 학습 가이드** · 📑 [3-1](3-1-numeric-codes.md) · [3-2](3-2-error-detection-codes.md) · [3-3](3-3-character-codes.md)
+
+[◀ 2-4. 2진 부동소수점수의 표현 (2.4)](../week02-number-systems/2-4-floating-point.md) · 다음: [3-1. 숫자 코드 (3.1) ▶](3-1-numeric-codes.md)
 
 교재 Chapter 3(3.1\~3.3)을 정리했다. 10진수를 나타내는 숫자 코드(BCD, 3초과, 가중치 · 비가중치 코드, 그레이 코드), 전송 중 에러를 찾는 에러 검출 코드(패리티, 병렬 패리티, 해밍 코드), 문자를 나타내는 문자 코드(ASCII, 표준 BCD, EBCDIC, 유니코드, 한글 코드)를 다룬다.
 
@@ -60,4 +62,6 @@ flowchart TD
 
 ---
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **3주차 학습 가이드** · 📑 [3-1](3-1-numeric-codes.md) · [3-2](3-2-error-detection-codes.md) · [3-3](3-3-character-codes.md)
+
+[◀ 2-4. 2진 부동소수점수의 표현 (2.4)](../week02-number-systems/2-4-floating-point.md) · 다음: [3-1. 숫자 코드 (3.1) ▶](3-1-numeric-codes.md)

@@ -1,6 +1,8 @@
 # Week 10: 프로그램 구현 개선과 소켓 옵션
 
-[🏠 융합프로젝트](../README.md)
+[🏠 융합프로젝트](../README.md) · **10주차 학습 가이드** · 📑 [10-1](10-1-data-boundary.md) · [10-2](10-2-socket-close-and-half-close.md) · [10-3](10-3-serialization-and-packet.md) · [10-4](10-4-socket-options.md) · [💻 예제 코드](code/README.md)
+
+[◀ 9-2. UDP (DatagramSocket · DatagramPacket · Connected UDP)](../week09-tcp-server-udp/9-2-udp.md) · 다음: [10-1. 데이터 경계: TCP 바이트 스트림과 UDP 데이터그램 ▶](10-1-data-boundary.md)
 
 융합프로젝트(GA1011) 10주차 정리이다. 강의 자료 `7-프로그램 구현 개선`과 `8-소켓 옵션`을 다룬다. TCP 바이트 스트림에서 데이터 경계를 직접 만드는 방법(TLV), 소켓을 올바르게 끝내는 방법(Half-Close), 객체를 바이트로 바꿔 보내는 방법(직렬화), 소켓 옵션과 설정 시점을 배운다.
 
@@ -88,4 +90,6 @@ java EchoClientHalfClose_TCP.java     (터미널 2)
 
 ---
 
-[🏠 융합프로젝트](../README.md)
+[🏠 융합프로젝트](../README.md) · **10주차 학습 가이드** · 📑 [10-1](10-1-data-boundary.md) · [10-2](10-2-socket-close-and-half-close.md) · [10-3](10-3-serialization-and-packet.md) · [10-4](10-4-socket-options.md) · [💻 예제 코드](code/README.md)
+
+[◀ 9-2. UDP (DatagramSocket · DatagramPacket · Connected UDP)](../week09-tcp-server-udp/9-2-udp.md) · 다음: [10-1. 데이터 경계: TCP 바이트 스트림과 UDP 데이터그램 ▶](10-1-data-boundary.md)

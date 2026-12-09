@@ -1,6 +1,8 @@
 # Week 2: 수의 체계 (Chapter 2)
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **2주차 학습 가이드** · 📑 [2-1](2-1-number-bases.md) · [2-2](2-2-base-conversion.md) · [2-3](2-3-binary-arithmetic-complements.md) · [2-4](2-4-floating-point.md)
+
+[◀ 1-5. ADC와 DAC (1.5)](../week01-digital-overview/1-5-adc-and-dac.md) · 다음: [2-1. 진수 (2.1) ▶](2-1-number-bases.md)
 
 교재 Chapter 2(2.1\~2.4)를 정리했다. 10 · 2 · 8 · 16진수의 표현과 상호 변환, 2진수의 덧셈, 음수를 나타내는 세 가지 방법(부호와 절댓값, 1의 보수, 2의 보수)과 보수 연산 · 오버플로, IEEE 754 부동소수점수를 다룬다.
 
@@ -49,4 +51,6 @@ flowchart LR
 
 ---
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **2주차 학습 가이드** · 📑 [2-1](2-1-number-bases.md) · [2-2](2-2-base-conversion.md) · [2-3](2-3-binary-arithmetic-complements.md) · [2-4](2-4-floating-point.md)
+
+[◀ 1-5. ADC와 DAC (1.5)](../week01-digital-overview/1-5-adc-and-dac.md) · 다음: [2-1. 진수 (2.1) ▶](2-1-number-bases.md)

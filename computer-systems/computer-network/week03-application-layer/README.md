@@ -1,6 +1,8 @@
 # Week 03\~04: 응용 계층 (Chapter 2)
 
-[🏠 컴퓨터네트워크](../README.md)
+[🏠 컴퓨터네트워크](../README.md) · **3주차 학습 가이드** · 📑 [3-1](3-1-application-architectures.md) · [3-2](3-2-electronic-mail.md) · [3-3](3-3-dns.md)
+
+[◀ 2-4. 네트워크 분류와 프로토콜](../week02-network-models/2-4-network-classification-and-protocols.md) · 다음: [3-1. 네트워크 응용의 원리 ▶](3-1-application-architectures.md)
 
 컴퓨터네트워크(GA1010) 3\~4주차 정리이다. 교재 Chapter 2(Application Layer)의 2.1, 2.3, 2.4를 다룬다. 2.2(웹과 HTTP)는 수업에서 다루지 않았다.
 
@@ -30,4 +32,6 @@
 
 ---
 
-[🏠 컴퓨터네트워크](../README.md)
+[🏠 컴퓨터네트워크](../README.md) · **3주차 학습 가이드** · 📑 [3-1](3-1-application-architectures.md) · [3-2](3-2-electronic-mail.md) · [3-3](3-3-dns.md)
+
+[◀ 2-4. 네트워크 분류와 프로토콜](../week02-network-models/2-4-network-classification-and-protocols.md) · 다음: [3-1. 네트워크 응용의 원리 ▶](3-1-application-architectures.md)

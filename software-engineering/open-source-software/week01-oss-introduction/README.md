@@ -1,6 +1,8 @@
 # Week 01: 오픈 소스 소프트웨어 개요와 LINUX 실습 환경
 
-[🏠 오픈소스소프트웨어](../README.md)
+[🏠 오픈소스소프트웨어](../README.md) · **1주차 학습 가이드** · 📑 [1-1](1-1-oss-concepts.md) · [1-2](1-2-solution-map-companies-community.md) · [1-3](1-3-virtualbox-ubuntu-setup.md)
+
+다음: [1-1. 오픈 소스 소프트웨어 개념 ▶](1-1-oss-concepts.md)
 
 오픈소스소프트웨어 1주차 정리이다. 오픈 소스 소프트웨어의 개념과 라이선스, 솔루션 맵, 기업, 커뮤니티를 다루고, VirtualBox로 가상 머신을 만들어 Ubuntu 실습 환경을 구축한다.
 
@@ -57,4 +59,6 @@
 
 ---
 
-[🏠 오픈소스소프트웨어](../README.md)
+[🏠 오픈소스소프트웨어](../README.md) · **1주차 학습 가이드** · 📑 [1-1](1-1-oss-concepts.md) · [1-2](1-2-solution-map-companies-community.md) · [1-3](1-3-virtualbox-ubuntu-setup.md)
+
+다음: [1-1. 오픈 소스 소프트웨어 개념 ▶](1-1-oss-concepts.md)

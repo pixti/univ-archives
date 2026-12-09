@@ -1,6 +1,8 @@
 # Week 07: TCP 클라이언트 (java.net · Socket · 입출력 스트림 · 에코 클라이언트)
 
-[🏠 융합프로젝트](../README.md)
+[🏠 융합프로젝트](../README.md) · **7주차 학습 가이드** · 📑 [7-1](7-1-java-net-and-socket-procedure.md) · [7-2](7-2-socket-creation-and-connection.md) · [7-3](7-3-stream-io-and-echo-client.md) · [💻 예제 코드](code/README.md)
+
+[◀ 6-4. 소켓 기초](../week06-socket-overview/6-4-socket-basics.md) · 다음: [7-1. 자바 네트워크 패키지와 소켓 프로그래밍 절차 ▶](7-1-java-net-and-socket-procedure.md)
 
 융합프로젝트(GA1011) 7주차 정리이다. 강의 자료 `4-TCP 클라이언트`와 수업 필기를 합쳐 정리하였다. 내용이 길어서 주제별로 노트 3개로 나누었다.
 
@@ -76,4 +78,6 @@ java -Dstdout.encoding=UTF-8 -Dstdin.encoding=UTF-8 MakeSocket_Example.java
 
 ---
 
-[🏠 융합프로젝트](../README.md)
+[🏠 융합프로젝트](../README.md) · **7주차 학습 가이드** · 📑 [7-1](7-1-java-net-and-socket-procedure.md) · [7-2](7-2-socket-creation-and-connection.md) · [7-3](7-3-stream-io-and-echo-client.md) · [💻 예제 코드](code/README.md)
+
+[◀ 6-4. 소켓 기초](../week06-socket-overview/6-4-socket-basics.md) · 다음: [7-1. 자바 네트워크 패키지와 소켓 프로그래밍 절차 ▶](7-1-java-net-and-socket-procedure.md)

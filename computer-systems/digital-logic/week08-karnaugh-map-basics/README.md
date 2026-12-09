@@ -1,6 +1,8 @@
 # Week 8: 논리식의 간소화와 카르노 맵 (Chapter 5.6, 6.1\~6.4)
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **8주차 학습 가이드** · 📑 [8-1](8-1-boolean-simplification.md) · [8-2](8-2-kmap-2-3-4-variables.md) · [8-3](8-3-dont-care-kmap.md)
+
+[◀ 6-4. 곱의 합 · 최소항과 합의 곱 · 최대항 (5.5)](../week06-boolean-algebra/6-4-sop-and-pos.md) · 다음: [8-1. 불 대수 법칙을 이용한 논리식의 간소화 (5.6) ▶](8-1-boolean-simplification.md)
 
 교재 Chapter 5의 5.6과 Chapter 6의 6.1\~6.4를 정리했다. 불 대수 법칙으로 논리식을 간소화하는 방법에서 출발해, 같은 일을 더 빠르고 정확하게 하는 카르노 맵(2 · 3 · 4변수), 무관항을 이용한 묶음, 여러 답이 가능한 선택적 카르노 맵을 다룬다. 기말고사 범위는 여기부터이다.
 
@@ -47,4 +49,6 @@ flowchart LR
 
 ---
 
-[🏠 논리회로](../README.md)
+[🏠 논리회로](../README.md) · **8주차 학습 가이드** · 📑 [8-1](8-1-boolean-simplification.md) · [8-2](8-2-kmap-2-3-4-variables.md) · [8-3](8-3-dont-care-kmap.md)
+
+[◀ 6-4. 곱의 합 · 최소항과 합의 곱 · 최대항 (5.5)](../week06-boolean-algebra/6-4-sop-and-pos.md) · 다음: [8-1. 불 대수 법칙을 이용한 논리식의 간소화 (5.6) ▶](8-1-boolean-simplification.md)

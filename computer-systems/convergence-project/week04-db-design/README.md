@@ -1,6 +1,8 @@
 # Week 04: 트랜잭션 관리와 DB 설계 기초
 
-[🏠 융합프로젝트](../README.md)
+[🏠 융합프로젝트](../README.md) · **4주차 학습 가이드** · 📑 [4-1](4-1-transaction-and-db-design.md)
+
+[◀ 3-2. 트랜잭션과 SQL 예외 처리 (ACID · 격리 수준 · auto-commit · SQLException)](../week03-dbcp-transaction/3-2-transaction-and-sql-exception.md) · 다음: [4-1. 트랜잭션 관리와 DB 설계 기초 ▶](4-1-transaction-and-db-design.md)
 
 융합프로젝트(GA1011) 4주차 정리이다. 3주차에서 배운 트랜잭션을 **여러 DAO에 걸쳐** 관리하는 방법(서비스 계층에서 커넥션 공유)과, 팀 프로젝트 DB를 설계하기 위한 기본 규칙(키, 식별/비식별 관계, 테이블 관계, 파일 저장)을 다룬다.
 
@@ -52,4 +54,6 @@
 
 ---
 
-[🏠 융합프로젝트](../README.md)
+[🏠 융합프로젝트](../README.md) · **4주차 학습 가이드** · 📑 [4-1](4-1-transaction-and-db-design.md)
+
+[◀ 3-2. 트랜잭션과 SQL 예외 처리 (ACID · 격리 수준 · auto-commit · SQLException)](../week03-dbcp-transaction/3-2-transaction-and-sql-exception.md) · 다음: [4-1. 트랜잭션 관리와 DB 설계 기초 ▶](4-1-transaction-and-db-design.md)

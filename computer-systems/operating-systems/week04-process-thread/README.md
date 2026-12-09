@@ -1,6 +1,8 @@
 # Week 04: 프로세스 및 스레드
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **4주차 학습 가이드** · 📑 [4-1](4-1-process.md) · [4-2](4-2-state-transition-context-switch.md) · [4-3](4-3-thread-unix.md)
+
+[◀ 3-3. 입출력 장치와 입출력 방식](../week03-computer-hardware/3-3-io-devices.md) · 다음: [4-1. 프로그램과 프로세스 ▶](4-1-process.md)
 
 운영체제(GA1009) 4주차(4-1, 4-2, 4-3강) 정리이다. 프로그램과 프로세스, 프로세스의 구성과 PCB, 계층 구조, 상태와 상태 전이도, 문맥 교환, 멀티프로그래밍 · 멀티태스킹 · 멀티프로세싱, 스레드와 스레드 모델, UNIX의 `fork()` · `exec()` · `exit()` · `wait()`를 다룬다.
 
@@ -39,4 +41,6 @@
 
 ---
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **4주차 학습 가이드** · 📑 [4-1](4-1-process.md) · [4-2](4-2-state-transition-context-switch.md) · [4-3](4-3-thread-unix.md)
+
+[◀ 3-3. 입출력 장치와 입출력 방식](../week03-computer-hardware/3-3-io-devices.md) · 다음: [4-1. 프로그램과 프로세스 ▶](4-1-process.md)

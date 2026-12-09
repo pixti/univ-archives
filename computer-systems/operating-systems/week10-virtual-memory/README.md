@@ -1,6 +1,8 @@
 # Week 10: 가상 메모리와 페이지 교체 알고리즘
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **10주차 학습 가이드** · 📑 [10-1](10-1-virtual-memory.md) · [10-2](10-2-paging-segmentation.md) · [10-3](10-3-page-replacement.md) · [10-4](10-4-virtual-memory-exercises.md)
+
+[◀ 9-3. 🧮 물리 메모리 예제 풀이](../week09-physical-memory/9-3-physical-memory-exercises.md) · 다음: [10-1. 가상 메모리 ▶](10-1-virtual-memory.md)
 
 운영체제(GA1009) 10주차(10-1, 10-2, 10-3, 10-4강)와 11-1강(온라인 수업), 12-1강(가상 메모리 풀이) 정리이다. 가상 메모리의 필요성과 구성, 프레임 할당과 작업 집합, 지역성, 페이징 · 세그멘테이션과 주소 변환, 역 페이지 테이블 · 다단계 페이지 테이블 · TLB, 요구 페이징, PTE, 페이지 폴트, 페이지 교체 알고리즘(FIFO, OPT, LRU, LFU, NUR, 2차 기회, Clock)과 예제 풀이를 다룬다.
 
@@ -37,4 +39,6 @@
 
 ---
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **10주차 학습 가이드** · 📑 [10-1](10-1-virtual-memory.md) · [10-2](10-2-paging-segmentation.md) · [10-3](10-3-page-replacement.md) · [10-4](10-4-virtual-memory-exercises.md)
+
+[◀ 9-3. 🧮 물리 메모리 예제 풀이](../week09-physical-memory/9-3-physical-memory-exercises.md) · 다음: [10-1. 가상 메모리 ▶](10-1-virtual-memory.md)

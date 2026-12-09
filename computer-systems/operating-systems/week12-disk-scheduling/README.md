@@ -1,6 +1,8 @@
 # Week 12: 디스크 스케줄링
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **12주차 학습 가이드** · 📑 [12-1](12-1-disk-access-time.md) · [12-2](12-2-disk-scheduling.md)
+
+[◀ 11-2. 보조저장장치와 하드디스크](../week11-io-storage/11-2-secondary-storage-hdd.md) · 다음: [12-1. 디스크 접근 시간 ▶](12-1-disk-access-time.md)
 
 운영체제(GA1009) 12주차(12강) 정리이다. 디스크 접근 시간(탐색 시간, 회전 지연, 전송 시간)과 계산, 디스크 스케줄링 알고리즘(FCFS, SSTF, Block SSTF, SCAN, LOOK, C-SCAN, C-LOOK)과 예제 풀이를 다룬다.
 
@@ -24,4 +26,6 @@
 
 ---
 
-[🏠 운영체제](../README.md)
+[🏠 운영체제](../README.md) · **12주차 학습 가이드** · 📑 [12-1](12-1-disk-access-time.md) · [12-2](12-2-disk-scheduling.md)
+
+[◀ 11-2. 보조저장장치와 하드디스크](../week11-io-storage/11-2-secondary-storage-hdd.md) · 다음: [12-1. 디스크 접근 시간 ▶](12-1-disk-access-time.md)

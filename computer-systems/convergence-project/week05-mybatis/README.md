@@ -1,6 +1,8 @@
 # Week 05: SQL 매퍼 MyBatis
 
-[🏠 융합프로젝트](../README.md)
+[🏠 융합프로젝트](../README.md) · **5주차 학습 가이드** · 📑 [5-1](5-1-mybatis.md)
+
+[◀ 4-1. 트랜잭션 관리와 DB 설계 기초](../week04-db-design/4-1-transaction-and-db-design.md) · 다음: [5-1. SQL 매퍼 MyBatis ▶](5-1-mybatis.md)
 
 융합프로젝트(GA1011) 5주차 정리이다. 2\~3주차에 순수 JDBC로 하던 DB 작업을 SQL 매퍼 프레임워크 **MyBatis**로 바꾼다. XML 설정과 매퍼, `SqlSessionFactory` · `SqlSession`, 트랜잭션 제어, Mapper 인터페이스와 어노테이션, 동적 SQL(`@SelectProvider`)을 다룬다.
 
@@ -48,4 +50,6 @@
 
 ---
 
-[🏠 융합프로젝트](../README.md)
+[🏠 융합프로젝트](../README.md) · **5주차 학습 가이드** · 📑 [5-1](5-1-mybatis.md)
+
+[◀ 4-1. 트랜잭션 관리와 DB 설계 기초](../week04-db-design/4-1-transaction-and-db-design.md) · 다음: [5-1. SQL 매퍼 MyBatis ▶](5-1-mybatis.md)

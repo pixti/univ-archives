@@ -1,6 +1,8 @@
 # Week 01: DB 프로그래밍 기초 (DBMS · MySQL · 개발 환경 · JDBC)
 
-[🏠 융합프로젝트](../README.md)
+[🏠 융합프로젝트](../README.md) · **1주차 학습 가이드** · 📑 [1-1](1-1-db-programming-basics.md) · [💻 예제 코드](code/README.md)
+
+다음: [1-1. DB 프로그래밍 기초 (DBMS · MySQL · 개발 환경 · JDBC) ▶](1-1-db-programming-basics.md)
 
 융합프로젝트(GA1011) 1주차 정리이다. MySQL과 IntelliJ · Gradle 개발 환경을 준비하고, JDBC로 자바 프로그램과 MySQL을 연동해 본다.
 
@@ -58,4 +60,6 @@ IntelliJ에서는 Gradle 프로젝트의 `src/main/java`에 파일을 넣고(`bu
 
 ---
 
-[🏠 융합프로젝트](../README.md)
+[🏠 융합프로젝트](../README.md) · **1주차 학습 가이드** · 📑 [1-1](1-1-db-programming-basics.md) · [💻 예제 코드](code/README.md)
+
+다음: [1-1. DB 프로그래밍 기초 (DBMS · MySQL · 개발 환경 · JDBC) ▶](1-1-db-programming-basics.md)
