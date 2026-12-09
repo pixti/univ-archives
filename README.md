@@ -1,6 +1,6 @@
 # univ-archives
 
-대학에서 수강한 과목의 강의 내용과 과제를 분야별로 정리한 저장소이다.
+Archive of university CS lecture notes and assignments, structured and refined with AI for efficient studying and review.
 
 ## 분야별 정리
 
