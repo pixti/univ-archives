@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8.0 -5.1 734.0 235.8" width="734" height="236">
+<rect x="8.0" y="-5.1" width="734.0" height="235.8" fill="white"/>
+<text x="190" y="16" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">mv dir1/data1 dir2/   (같은 파일 시스템)</text>
+<rect x="20" y="34" width="170" height="70" rx="6" stroke="#f08c00" fill="#fff9db" stroke-width="1.3"/>
+<text x="105" y="50" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#f08c00" font-weight="normal">dir1/ 의 목록</text>
+<rect x="35" y="62" width="140" height="30" rx="6" stroke="#868e96" fill="#f1f3f5" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="105.0" y="77.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">data1 → 302005</text>
+<rect x="220" y="34" width="170" height="70" rx="6" stroke="#f08c00" fill="#fff9db" stroke-width="1.3"/>
+<text x="305" y="50" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#f08c00" font-weight="normal">dir2/ 의 목록</text>
+<rect x="235" y="62" width="140" height="30" rx="6" stroke="#2f9e44" fill="white" stroke-width="1.5"/>
+<text x="305.0" y="77.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">data1 → 302005</text>
+<rect x="130" y="140" width="170" height="44" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="215.0" y="153.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">inode 302005</text>
+<text x="215.0" y="170.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">데이터 그대로</text>
+<line x1="300" y1="92" x2="240" y2="140" stroke="#2f9e44" stroke-width="1.4"/>
+<path d="M240,140 L243.2,132.7 L247.9,138.5 Z" stroke="#2f9e44" stroke-width="1" fill="#2f9e44" stroke-linejoin="round"/>
+<text x="215" y="210" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">목록의 항목만 옮긴다 → 빠르고 -r 이 필요 없다</text>
+<text x="590" y="16" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">cp -r dir1 dir3</text>
+<rect x="480" y="40" width="100" height="34" rx="6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="530.0" y="57.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">dir1/a</text>
+<rect x="620" y="40" width="100" height="34" rx="6" stroke="#e8590c" fill="white" stroke-width="1.5"/>
+<text x="670.0" y="57.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">dir3/a</text>
+<rect x="470" y="110" width="120" height="44" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="530.0" y="123.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">inode 1001</text>
+<text x="530.0" y="140.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">데이터</text>
+<rect x="610" y="110" width="120" height="44" rx="6" stroke="#e8590c" fill="#fff4e6" stroke-width="1.5"/>
+<text x="670.0" y="123.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">inode 2077</text>
+<text x="670.0" y="140.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">데이터 복사본</text>
+<line x1="530" y1="74" x2="530" y2="110" stroke="#212529" stroke-width="1.4"/>
+<path d="M530,110 L526.2,102.9 L533.8,102.9 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<line x1="670" y1="74" x2="670" y2="110" stroke="#e8590c" stroke-width="1.4"/>
+<path d="M670,110 L666.2,102.9 L673.8,102.9 Z" stroke="#e8590c" stroke-width="1" fill="#e8590c" stroke-linejoin="round"/>
+<text x="600" y="186" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="normal">새 inode 에 내용을 하나하나 복사한다</text>
+<text x="600" y="206" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="normal">→ 안의 내용까지 복사하려면 -r</text>
+</svg>

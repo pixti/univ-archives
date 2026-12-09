@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.1 -5.1 858.4 231.5" width="858" height="232">
+<rect x="-0.1" y="-5.1" width="858.4" height="231.5" fill="white"/>
+<text x="190" y="16" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">find : 파일을 찾는다 (이름 · 소유자 · 크기 · 종류)</text>
+<rect x="20" y="30" width="340" height="150" rx="8" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.3"/>
+<rect x="40" y="50" width="140" height="34" rx="6" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="110.0" y="67.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">notes.txt</text>
+<rect x="200" y="50" width="140" height="34" rx="6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="270.0" y="67.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">a.c</text>
+<rect x="40" y="100" width="140" height="34" rx="6" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="110.0" y="117.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">todo.txt</text>
+<rect x="200" y="100" width="140" height="34" rx="6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="270.0" y="117.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">img.png</text>
+<text x="190" y="166" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">find . -name &quot;*.txt&quot;  → ./notes.txt  ./todo.txt</text>
+<text x="590" y="16" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">grep : 파일 안의 내용(행)을 찾는다</text>
+<rect x="420" y="30" width="340" height="150" rx="8" stroke="#e8590c" fill="#fff4e6" stroke-width="1.3"/>
+<rect x="432" y="46" width="316" height="28" rx="6" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="590.0" y="60.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">root:x:0:0:root:/root:/bin/bash</text>
+<rect x="432" y="82" width="316" height="28" rx="6" stroke="#495057" fill="white" stroke-width="1.5"/>
+<text x="590.0" y="96.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">daemon:x:1:1::/usr/sbin</text>
+<rect x="432" y="118" width="316" height="28" rx="6" stroke="#495057" fill="white" stroke-width="1.5"/>
+<text x="590.0" y="132.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">oss:x:1000:1000::/home/oss</text>
+<text x="590" y="166" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="normal">grep root /etc/passwd → 첫 행만 출력</text>
+<text x="20" y="206" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">결과 : find 는 &quot;파일 경로 목록&quot;,  grep 은 &quot;패턴이 든 행&quot; (-l 이면 파일 이름만).  이름으로 찾을 땐 find, 내용으로 찾을 땐 grep</text>
+</svg>
