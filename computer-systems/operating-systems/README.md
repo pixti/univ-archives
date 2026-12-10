@@ -29,10 +29,11 @@
 | 11 | [입출력 및 저장장치](week11-io-storage/README.md) | 버퍼링 · 스풀링, 입출력 버스, DMA 운영 방식, 인터럽트, 보조저장장치, 하드디스크 구조, 등각 · 등선 속도 |
 | 12 | [디스크 스케줄링](week12-disk-scheduling/README.md) | 🧮 디스크 접근 시간 계산, FCFS · SSTF · Block SSTF · SCAN · LOOK · C-SCAN · C-LOOK |
 | 13 | [RAID](week13-raid/README.md) | 스트라이핑 · 미러링 · 패리티, RAID 0\~6, 01 · 10 · 50 · 60, 용량 공식, 🧮 예제 풀이 |
-| 14 | [파일 시스템](week14-file-system/README.md) | 파일 시스템 종류와 구조, 연결 · 인덱스 할당, i-node 다단계 인덱스, 파티션 · 포맷, 파일 구조, chmod |
+| 14 | [파일 시스템](week14-file-system/README.md) | 파일 시스템 종류와 구조, 연결 · 인덱스 할당, i-node 다단계 인덱스, 파티션 · 포맷, 파일 구조, chmod, 🧮 파일 시스템 · RAID 문제 풀이, ★ 기말 출제 유형 |
 
-- 주차 번호는 강의 자료를 다룬 주차를 기준으로 했다. 일부 문제 풀이 수업(예: 12-1강 물리 · 가상 메모리 풀이, 14-2강 RAID 풀이)은 해당 단원의 주차에 함께 정리했다.
+- 주차 번호는 강의 자료를 다룬 주차를 기준으로 했다. 일부 문제 풀이 수업(예: 12-1강 물리 · 가상 메모리 풀이, 14-2강 RAID 풀이, 14-3강 파일 시스템 · RAID 풀이)은 해당 단원의 주차에 함께 정리했다.
 - ★ 페이지 교체 알고리즘(특히 **Clock**)의 폴트 계산은 기말고사 출제 유형으로 안내되었다. → [10-4. 가상 메모리 예제 풀이](week10-virtual-memory/10-4-virtual-memory-exercises.md)
+- ★ 14-3강에서 기말고사 출제 유형(페이지 교체 일부, 디스크 스케줄링, 적합 전략, RAID 단답형, 파일 시스템 계산 · chmod, 디스크 접근 속도, 가상 주소 비트 나누기, 다단계 페이지 테이블)을 안내했고, 동기화는 제외한다. → [출제 범위와 풀어 볼 문제](exam-review/README.md#-기말고사-출제-범위-14-3강-안내)
 
 ## 문제 풀이 모음
 
@@ -47,7 +48,8 @@
 | 물리 메모리 | [9-3. 물리 메모리 예제 풀이](week09-physical-memory/9-3-physical-memory-exercises.md) | 주소 변환, 프레임 · 비트 수, 페이지 테이블 크기, 적합 전략 |
 | 가상 메모리 | [10-4. 가상 메모리 예제 풀이](week10-virtual-memory/10-4-virtual-memory-exercises.md) | 2단계 페이지 테이블, TLB, 페이지 교체 6종 |
 | 디스크 | [12-1](week12-disk-scheduling/12-1-disk-access-time.md) · [12-2](week12-disk-scheduling/12-2-disk-scheduling.md) | 접근 시간, 헤드 이동 거리 |
-| RAID | [13-2. RAID 예제 풀이](week13-raid/13-2-raid-exercises.md) | 모드별 용량, 고장 허용성 |
+| RAID | [13-2. RAID 예제 풀이](week13-raid/13-2-raid-exercises.md) · [14-3](week14-file-system/14-3-file-system-raid-exercises.md#3-raid-문제) | 모드별 용량, 고장 허용성, 저장 효율, RAID 10 vs 01, XOR 복구 |
+| 파일 시스템 | [14-3. 파일 시스템 · RAID 문제 풀이](week14-file-system/14-3-file-system-raid-exercises.md) | 블록 수 · 내부 단편화, 비트맵, i-node 최대 블록, 블록 번호, O/X, chmod |
 
 ## 과제
 

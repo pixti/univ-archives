@@ -1,8 +1,10 @@
 # 7. 프로세스 동기화 (임계 구역) 문제
 
-[🏠 시험 대비 문제 풀이](README.md) · [◀ 6. RAID 문제](6-raid.md)
+[🏠 시험 대비 문제 풀이](README.md) · [◀ 6. RAID 문제](6-raid.md) · 다음: [8. 파일 시스템 문제 ▶](8-file-system.md)
 
 ---
+
+> ⚠ 기말고사에서는 프로세스 후반부의 임계 구역 · 피터슨 같은 알고리즘 등 **동기화 관련 내용은 제외**한다고 안내되었다([14-3](../week14-file-system/14-3-file-system-raid-exercises.md#1--기말고사-출제-유형-수업-안내)).
 
 ## 개념 정리
 
@@ -230,4 +232,4 @@ sequenceDiagram
 
 ---
 
-[🏠 시험 대비 문제 풀이](README.md) · [◀ 6. RAID 문제](6-raid.md)
+[🏠 시험 대비 문제 풀이](README.md) · [◀ 6. RAID 문제](6-raid.md) · 다음: [8. 파일 시스템 문제 ▶](8-file-system.md)
