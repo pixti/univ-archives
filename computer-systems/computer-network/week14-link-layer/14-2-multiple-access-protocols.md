@@ -175,15 +175,7 @@ flowchart TD
   - 충돌이 없으면: 다음 슬롯에 새 프레임을 보낼 수 있다.
   - 충돌이 나면: 성공할 때까지 이후 슬롯마다 **확률 p로** 재전송한다.
 
-```text
-       슬롯 →  1    2    3    4    5    6    7    8    9
-node 1        [1]       [1]            [1]       [1]
-node 2        [2]       [2]  [2]
-node 3        [3]                      [3]            [3]
-결과           C    E    C    S    E    C    E    S    S
-
-C = 충돌(collision), S = 성공(success), E = 빈 슬롯(empty)
-```
+![Slotted ALOHA의 슬롯별 전송 결과(C 충돌, E 빈 슬롯, S 성공)와 Pure ALOHA의 취약 구간(프레임 시간의 2배)](images/14-2-aloha.svg)
 
 | 장점 | 단점 |
 |---|---|

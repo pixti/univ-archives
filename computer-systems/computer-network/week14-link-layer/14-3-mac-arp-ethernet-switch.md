@@ -102,7 +102,6 @@ sequenceDiagram
     Note over A: ARP 테이블에 저장 (TTL 동안)
 ```
 
-
 > 📝 **물어보는 것도 통신이다**
 >
 > - 여기는 링크 계층이므로 IP 주소로 보낼 수 없다. **송신 MAC, 수신 MAC**이 필요하다.
@@ -189,6 +188,8 @@ flowchart LR
 ### 이더넷 프레임 구조
 
 송신 어댑터는 IP 데이터그램(또는 다른 네트워크 계층 패킷)을 이더넷 프레임으로 캡슐화한다.
+
+![이더넷 프레임: Preamble 8, 목적지 MAC 6, 출발지 MAC 6, Type 2, Data 46~1500, CRC 4바이트. 802.1Q 태그가 붙으면 출발지 MAC과 Type 사이에 4바이트가 들어간다](images/14-3-ethernet-frame.svg)
 
 | Preamble | Dest. Address | Source Address | Type | Data (Payload) | CRC |
 |:-:|:-:|:-:|:-:|:-:|:-:|
