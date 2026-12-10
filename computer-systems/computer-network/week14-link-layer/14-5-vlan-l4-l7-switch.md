@@ -1,6 +1,6 @@
 # 14-5. VLAN과 L4 · L7 스위치
 
-[🏠 14주차 학습 가이드](README.md) · [◀ 14-4. 무선 MAC 프로토콜](14-4-wireless-mac-csma-ca.md)
+[🏠 14주차 학습 가이드](README.md) · [◀ 14-4. 무선 MAC 프로토콜](14-4-wireless-mac-csma-ca.md) · 다음 주차: [15주차 물리 계층 (전송 매체, 신호 인코딩) ▶](../week15-physical-layer/README.md)
 
 ---
 
@@ -389,4 +389,4 @@ sequenceDiagram
 
 ---
 
-[🏠 14주차 학습 가이드](README.md) · [◀ 14-4. 무선 MAC 프로토콜](14-4-wireless-mac-csma-ca.md)
+[🏠 14주차 학습 가이드](README.md) · [◀ 14-4. 무선 MAC 프로토콜](14-4-wireless-mac-csma-ca.md) · 다음 주차: [15주차 물리 계층 (전송 매체, 신호 인코딩) ▶](../week15-physical-layer/README.md)
