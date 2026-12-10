@@ -1,6 +1,6 @@
 # 14-2. 파티션 · 포맷 · 조각 모음, 파일 구조, 유닉스 chmod
 
-[🏠 14주차 학습 가이드](README.md) · [◀ 14-1. 파일과 파일 시스템](14-1-file-system.md)
+[🏠 14주차 학습 가이드](README.md) · [◀ 14-1. 파일과 파일 시스템](14-1-file-system.md) · 다음: [14-3. 🧮 파일 시스템 · RAID 문제 풀이, 출제 유형 정리 ▶](14-3-file-system-raid-exercises.md)
 
 ---
 
@@ -110,4 +110,4 @@ flowchart LR
 
 ---
 
-[🏠 14주차 학습 가이드](README.md) · [◀ 14-1. 파일과 파일 시스템](14-1-file-system.md)
+[🏠 14주차 학습 가이드](README.md) · [◀ 14-1. 파일과 파일 시스템](14-1-file-system.md) · 다음: [14-3. 🧮 파일 시스템 · RAID 문제 풀이, 출제 유형 정리 ▶](14-3-file-system-raid-exercises.md)
