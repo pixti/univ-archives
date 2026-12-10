@@ -119,6 +119,8 @@ flowchart TD
 
 (단위: 바이트, [14-3 이더넷 프레임 구조](14-3-mac-arp-ethernet-switch.md#이더넷-프레임-구조)와 비교)
 
+![802.1Q 태그 4바이트: TPID 0x8100 16비트, PCP 3비트, DEI 1비트, VID 12비트](images/14-5-dot1q-tag.svg)
+
 | 태그 필드 | 크기 | 의미 |
 |---|:-:|---|
 | **TPID**(Tag Protocol Identifier) | 16비트 | 항상 `0x8100`이다. 원래 **Type(EtherType)** 이 있던 자리에 들어가, "뒤에 바로 IP가 오는 것이 아니라 VLAN 태그가 붙어 있다"고 알린다. EtherType은 상위 계층 식별 정보였다(0x0800 = IPv4, 0x0806 = ARP, [5-1](../week05-data-flow/5-1-layer-identifiers-and-addresses.md#네트워크-액세스-계층링크-계층-ethertype)). |
