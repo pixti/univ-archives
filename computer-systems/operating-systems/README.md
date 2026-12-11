@@ -2,7 +2,7 @@
 
 [🏠 컴퓨터 시스템](../README.md)
 
-2026학년도 2학기 운영체제(개발자를 위한 운영체제) 정리본이다. 강의 자료(PDF)와 수업 녹음, 수업 중 문제 풀이를 합쳐 정리했다. 강의 자료에서 비워 두고 수업에서 설명한 내용과, 수업에서 푼 문제의 풀이 과정을 함께 담았다.
+2026학년도 2학기 운영체제 정리본이다. 강의 자료(PDF)와 수업 녹음, 수업 중 문제 풀이를 합쳐 정리했다. 강의 자료에서 비워 두고 수업에서 설명한 내용과, 수업에서 푼 문제의 풀이 과정을 함께 담았다.
 
 ## 표시
 
@@ -16,21 +16,23 @@
 
 ## 주차별 정리
 
-| 주차 | 주제 | 노트 |
-|---|---|---|
-| 2 | [운영체제 개요](week02-os-introduction/README.md) | 컴퓨터 시스템, 시스템 소프트웨어, 운영체제의 역할 · 구성 · 유형 · 목표 · 역사, 운영 방식(일괄 · 시분할 · 실시간 · 분산 · 가상화 · 클라우드), 커널 유형, 대표 운영체제 |
-| 3 | [컴퓨터 하드웨어 및 동작](week03-computer-hardware/README.md) | 시스템 버스, CPU와 레지스터, 명령어 사이클, 기억장치 계층, 캐시(적중률, 매핑, 교체, 쓰기 정책), 입출력 방식(폴링, 인터럽트, DMA) |
-| 4 | [프로세스 및 스레드](week04-process-thread/README.md) | 프로세스와 PCB, 계층 구조, 상태 전이도, 문맥 교환, 멀티프로그래밍 · 멀티태스킹 · 멀티프로세싱, 스레드 모델, `fork` · `exec` · `wait` |
-| 5 | [프로세스 스케줄링](week05-process-scheduling/README.md) | 장기 · 중기 · 단기, 선점 · 비선점, 성능 평가 기준, FCFS · SJF · HRN · RR · SRT · 다단계 큐, 🧮 예제 풀이 |
-| 6 | [교착 상태](week06-deadlock/README.md) | 4가지 필요 조건, 자원 할당 그래프, 식사하는 철학자, 예방 · 회피 · 탐지 · 복구, 🧮 은행가 알고리즘 풀이 |
-| 8 | [프로세스 동기화](week08-process-synchronization/README.md) | IPC, 경쟁 조건, 임계 구역과 3가지 조건, 데커 · 피터슨, Test-and-Set, 뮤텍스 · 세마포어 · 모니터 |
-| 9 | [물리 메모리](week09-physical-memory/README.md) | 논리 · 물리 주소와 MMU, 기준 · 한계 레지스터, 오버레이, 스왑과 스레싱, 고정 · 동적 분할, 최초 · 최적 · 최악 적합, 버디 시스템, 🧮 예제 풀이 |
-| 10 | [가상 메모리와 페이지 교체](week10-virtual-memory/README.md) | 프레임 할당, 작업 집합, 지역성, 페이징 · 세그멘테이션, 역 · 다단계 페이지 테이블, TLB, 페이지 폴트, FIFO · OPT · LRU · LFU · NUR · 2차 기회 · Clock, 🧮 예제 풀이 |
-| 11 | [입출력 및 저장장치](week11-io-storage/README.md) | 버퍼링 · 스풀링, 입출력 버스, DMA 운영 방식, 인터럽트, 보조저장장치, 하드디스크 구조, 등각 · 등선 속도 |
-| 12 | [디스크 스케줄링](week12-disk-scheduling/README.md) | 🧮 디스크 접근 시간 계산, FCFS · SSTF · Block SSTF · SCAN · LOOK · C-SCAN · C-LOOK |
-| 13 | [RAID](week13-raid/README.md) | 스트라이핑 · 미러링 · 패리티, RAID 0\~6, 01 · 10 · 50 · 60, 용량 공식, 🧮 예제 풀이 |
-| 14 | [파일 시스템](week14-file-system/README.md) | 파일 시스템 종류와 구조, 연결 · 인덱스 할당, i-node 다단계 인덱스, 파티션 · 포맷, 파일 구조, chmod, 🧮 파일 시스템 · RAID 문제 풀이, ★ 기말 출제 유형 |
+| 주차 | 주제 | 노트 | 시험 범위 |
+|---|---|---|---|
+| 2 | [운영체제 개요](week02-os-introduction/README.md) | 컴퓨터 시스템, 시스템 소프트웨어, 운영체제의 역할 · 구성 · 유형 · 목표 · 역사, 운영 방식(일괄 · 시분할 · 실시간 · 분산 · 가상화 · 클라우드), 커널 유형, 대표 운영체제 | 중간 |
+| 3 | [컴퓨터 하드웨어 및 동작](week03-computer-hardware/README.md) | 시스템 버스, CPU와 레지스터, 명령어 사이클, 기억장치 계층, 캐시(적중률, 매핑, 교체, 쓰기 정책), 입출력 방식(폴링, 인터럽트, DMA) | 중간 |
+| 4 | [프로세스 및 스레드](week04-process-thread/README.md) | 프로세스와 PCB, 계층 구조, 상태 전이도, 문맥 교환, 멀티프로그래밍 · 멀티태스킹 · 멀티프로세싱, 스레드 모델, `fork` · `exec` · `wait` | 중간 |
+| 5 | [프로세스 스케줄링](week05-process-scheduling/README.md) | 장기 · 중기 · 단기, 선점 · 비선점, 성능 평가 기준, FCFS · SJF · HRN · RR · SRT · 다단계 큐, 🧮 예제 풀이 | 중간 |
+| 6 | [교착 상태](week06-deadlock/README.md) | 4가지 필요 조건, 자원 할당 그래프, 식사하는 철학자, 예방 · 회피 · 탐지 · 복구, 🧮 은행가 알고리즘 풀이 | 중간 |
+| 8 | [프로세스 동기화](week08-process-synchronization/README.md) | IPC, 경쟁 조건, 임계 구역과 3가지 조건, 데커 · 피터슨, Test-and-Set, 뮤텍스 · 세마포어 · 모니터 | 기말 (출제 제외) |
+| 9 | [물리 메모리](week09-physical-memory/README.md) | 논리 · 물리 주소와 MMU, 기준 · 한계 레지스터, 오버레이, 스왑과 스레싱, 고정 · 동적 분할, 최초 · 최적 · 최악 적합, 버디 시스템, 🧮 예제 풀이 | 기말 |
+| 10 | [가상 메모리와 페이지 교체](week10-virtual-memory/README.md) | 프레임 할당, 작업 집합, 지역성, 페이징 · 세그멘테이션, 역 · 다단계 페이지 테이블, TLB, 페이지 폴트, FIFO · OPT · LRU · LFU · NUR · 2차 기회 · Clock, 🧮 예제 풀이 | 기말 ★ |
+| 11 | [입출력 및 저장장치](week11-io-storage/README.md) | 버퍼링 · 스풀링, 입출력 버스, DMA 운영 방식, 인터럽트, 보조저장장치, 하드디스크 구조, 등각 · 등선 속도 | 기말 |
+| 12 | [디스크 스케줄링](week12-disk-scheduling/README.md) | 🧮 디스크 접근 시간 계산, FCFS · SSTF · Block SSTF · SCAN · LOOK · C-SCAN · C-LOOK | 기말 ★ |
+| 13 | [RAID](week13-raid/README.md) | 스트라이핑 · 미러링 · 패리티, RAID 0\~6, 01 · 10 · 50 · 60, 용량 공식, 🧮 예제 풀이 | 기말 ★ |
+| 14 | [파일 시스템](week14-file-system/README.md) | 파일 시스템 종류와 구조, 연결 · 인덱스 할당, i-node 다단계 인덱스, 파티션 · 포맷, 파일 구조, chmod, 🧮 파일 시스템 · RAID 문제 풀이, ★ 기말 출제 유형 | 기말 ★ |
 
+- 7주차는 중간고사이다. 중간고사 범위는 6주차(교착 상태)까지, 기말고사 범위는 8주차(프로세스 동기화)부터이다.
+- 기말고사 출제 유형은 14-3강에서 안내되었다([출제 범위와 풀어 볼 문제](exam-review/README.md#-기말고사-출제-범위-14-3강-안내)). ★는 계산 문제가 안내된 주차이다. 8주차의 임계 구역 · 피터슨 같은 동기화 알고리즘은 출제에서 **제외**한다. 11주차는 출제 유형에 따로 나오지 않았지만 디스크 구조가 12주차 접근 시간 계산의 바탕이다.
 - 주차 번호는 강의 자료를 다룬 주차를 기준으로 했다. 일부 문제 풀이 수업(예: 12-1강 물리 · 가상 메모리 풀이, 14-2강 RAID 풀이, 14-3강 파일 시스템 · RAID 풀이)은 해당 단원의 주차에 함께 정리했다.
 - ★ 페이지 교체 알고리즘(특히 **Clock**)의 폴트 계산은 기말고사 출제 유형으로 안내되었다. → [10-4. 가상 메모리 예제 풀이](week10-virtual-memory/10-4-virtual-memory-exercises.md)
 - ★ 14-3강에서 기말고사 출제 유형(페이지 교체 일부, 디스크 스케줄링, 적합 전략, RAID 단답형, 파일 시스템 계산 · chmod, 디스크 접근 속도, 가상 주소 비트 나누기, 다단계 페이지 테이블)을 안내했고, 동기화는 제외한다. → [출제 범위와 풀어 볼 문제](exam-review/README.md#-기말고사-출제-범위-14-3강-안내)
@@ -53,10 +55,13 @@
 
 ## 과제
 
-| 과제 | 내용 |
-|---|---|
-| #3 CPU 스케줄링 알고리즘 구현 | FCFS · SJF · HRN · RR · SRT를 수행하여 간트 차트와 대기 · 반환 시간을 출력하는 Java 프로그램(GUI · 콘솔) → [CPU Scheduling Algorithm](assignment/CPU%20Scheduling%20Algorithm/README.md) |
-| #4 페이지 교체 알고리즘 구현 | FIFO · OPT · LRU · LFU · Clock(+ 2차 기회)의 페이지 적중 · 폴트 개수와 차트를 출력하는 Python 프로그램(GUI · 콘솔), 강의 예제 · 온라인 문제 정답 검증 테스트 포함 → [Page-fault-algorithm](assignment/Page-fault-algorithm/README.md) |
+| 과제 | 내용 | 관련 주차 |
+|---|---|---|
+| #1 운영체제 개론 조사 보고서 | 운영체제의 정의 · 목적 · 구조와 프로세스 · 메모리 · 입출력장치 · 저장장치 · 파일 시스템 조사 → [hw01](assignment/hw01/README.md) | 2 |
+| #2 운영체제 및 실시간 프로세스 정보 모니터 | `psutil`로 OS · CPU · 메모리 · 디스크 정보와 실행 중인 프로세스를 실시간으로 보여 주는 Python GUI(백그라운드 스레드 수집) → [hw02-os-process-info](assignment/hw02-os-process-info/README.md) | 4 |
+| #3 CPU 스케줄링 알고리즘 구현 | FCFS · SJF · HRN · RR · SRT를 수행하여 간트 차트와 대기 · 반환 시간을 출력하는 Java 프로그램(GUI · 콘솔) → [hw03-cpu-scheduling](assignment/hw03-cpu-scheduling/README.md) | 5 |
+| #4 페이지 교체 알고리즘 구현 | FIFO · OPT · LRU · LFU · Clock(+ 2차 기회)의 페이지 적중 · 폴트 개수와 차트를 출력하는 Python 프로그램(GUI · 콘솔), 강의 예제 · 온라인 문제 정답 검증 테스트 포함 → [hw04-page-fault](assignment/hw04-page-fault/README.md) | 10 |
+| #5 디스크 스케줄링 알고리즘 구현 | FCFS · SSTF · SCAN · LOOK · C-SCAN · C-LOOK의 헤드 이동 과정과 총 이동 거리를 출력하는 Python 프로그램(GUI · 콘솔), 강의 예제 검증 테스트 포함 → [hw05-disk-scheduling](assignment/hw05-disk-scheduling/README.md) | 12 |
 
 ## 📁 구조
 

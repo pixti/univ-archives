@@ -7,7 +7,7 @@ Python 3.8 이상, 표준 라이브러리만 사용 (추가 설치 없음).
 ## 폴더 구성
 
 ```
-Page-fault-algorithm/
+hw04-page-fault/
 ├─ Input.txt             ← 검사용 입력 파일 (프로그램이 이 파일을 읽음, 이름 고정)
 ├─ main.py               ★ 실행 파일 (기본 GUI, --cli 옵션 시 콘솔)
 ├─ algorithms.py         ★ 페이지 교체 알고리즘 구현 (FIFO, OPT, LRU, LFU, Clock, +2nd Chance)
@@ -98,3 +98,7 @@ Hit Ratio = 9/20 = 45.0%, Miss Ratio = 11/20 = 55.0%
 - 과제 출력예제(FIFO) 20줄 전체, 예제 1 Clock 슬라이드의 다음 교체 위치 20개와
   17번째 요청 힌트 "0(1→0), 2(1→0), 1(1→0) 이후, 0(0) → 7(1) 교체"
 - 온라인 수업 문제 1·2 정답(Fault, Hit, 15번째 요청 후 프레임) 6개 알고리즘 모두 일치
+
+---
+
+[🏠 운영체제](../../README.md) · 관련 노트: [10-3 페이지 교체 알고리즘](../../week10-virtual-memory/10-3-page-replacement.md) · [10-4 가상 메모리 예제 풀이](../../week10-virtual-memory/10-4-virtual-memory-exercises.md)
