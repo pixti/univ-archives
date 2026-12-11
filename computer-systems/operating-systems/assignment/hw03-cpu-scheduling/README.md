@@ -6,7 +6,7 @@ FCFS / SJF / HRN / RR / SRT 스케쥴링을 수행하고 간트차트, 프로세
 ## 폴더 구성
 
 ```
-CPU Scheduling Algorithm/
+hw03-cpu-scheduling/
 ├─ Input.txt              ← 검사용 입력 파일을 여기에 덮어쓰기 (프로그램이 이 파일을 읽음)
 ├─ run.bat                ← 더블클릭: 컴파일 후 GUI 실행
 ├─ run-console.bat        ← 더블클릭: 컴파일 후 콘솔 모드 실행 (과제 실행예제와 동일한 입출력)
@@ -57,3 +57,7 @@ P3, 6, 9
 - RR: 같은 시각에 타임아웃과 신규도착이 겹치면 신규도착 프로세스를 먼저 준비 큐에 넣음
 - 문맥교환시간 0. 중간에 실행할 프로세스가 없으면 간트차트에 `Idle` 구간 표시
 - 평균은 소수점 셋째 자리에서 반올림 (예: 23.667)
+
+---
+
+[🏠 운영체제](../../README.md) · 관련 노트: [5-2 스케줄링 알고리즘](../../week05-process-scheduling/5-2-scheduling-algorithms.md) · [5-3 스케줄링 예제 풀이](../../week05-process-scheduling/5-3-scheduling-exercises.md)

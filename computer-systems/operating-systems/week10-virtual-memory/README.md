@@ -6,6 +6,8 @@
 
 운영체제(GA1009) 10주차(10-1, 10-2, 10-3, 10-4강)와 11-1강(온라인 수업), 12-1강(가상 메모리 풀이) 정리이다. 가상 메모리의 필요성과 구성, 프레임 할당과 작업 집합, 지역성, 페이징 · 세그멘테이션과 주소 변환, 역 페이지 테이블 · 다단계 페이지 테이블 · TLB, 요구 페이징, PTE, 페이지 폴트, 페이지 교체 알고리즘(FIFO, OPT, LRU, LFU, NUR, 2차 기회, Clock)과 예제 풀이를 다룬다.
 
+- 시험 범위: **기말고사**. ★ 페이지 폴트(FIFO, LRU, LFU, OPT, Clock 중 일부), 가상 주소의 비트 나누기, 다단계 페이지 테이블이 출제 유형으로 안내되었다. → [과목 가이드](../README.md#주차별-정리)
+
 ## 노트
 
 | 차시 | 노트 | 주요 내용 |
@@ -35,7 +37,7 @@
 
 ## 과제
 
-- **과제 #4: 페이지 교체 알고리즘 구현** — FIFO, OPT, LRU, LFU, Clock(+ 2차 기회)의 Hit · Fault 개수와 차트를 출력하는 Python 프로그램이다. → [Page-fault-algorithm](../assignment/Page-fault-algorithm/README.md)
+- **과제 #4: 페이지 교체 알고리즘 구현** — FIFO, OPT, LRU, LFU, Clock(+ 2차 기회)의 Hit · Fault 개수와 차트를 출력하는 Python 프로그램이다. → [hw04-page-fault](../assignment/hw04-page-fault/README.md)
 
 ---
 

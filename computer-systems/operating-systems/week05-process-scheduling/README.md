@@ -6,6 +6,8 @@
 
 운영체제(GA1009) 5주차(5-1, 5-2, 5-3강) 정리이다. 장기 · 중기 · 단기 스케줄링, 스케줄링의 목적, CPU · I/O 집중 프로세스와 전면 · 후면 프로세스, 선점형 · 비선점형, 성능 평가 기준, FCFS · SJF · Priority · HRN · RR · SRT · 다단계 큐 · 다단계 피드백 큐 알고리즘과 예제 풀이를 다룬다.
 
+- 시험 범위: **중간고사** → [과목 가이드](../README.md#주차별-정리)
+
 ## 노트
 
 | 차시 | 노트 | 주요 내용 |
@@ -37,7 +39,7 @@
 
 ## 과제
 
-- **과제 #3: CPU 스케줄링 알고리즘 시뮬레이터** — FCFS, SJF, HRN, RR, SRT를 수행하여 간트 차트, 프로세스별 대기 · 반환 시간, 평균을 출력하는 Java 프로그램이다. → [CPU Scheduling Algorithm](../assignment/CPU%20Scheduling%20Algorithm/README.md)
+- **과제 #3: CPU 스케줄링 알고리즘 시뮬레이터** — FCFS, SJF, HRN, RR, SRT를 수행하여 간트 차트, 프로세스별 대기 · 반환 시간, 평균을 출력하는 Java 프로그램이다. → [hw03-cpu-scheduling](../assignment/hw03-cpu-scheduling/README.md)
 
 ---
 
