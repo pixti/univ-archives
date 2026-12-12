@@ -215,4 +215,71 @@ flowchart LR
 
 ---
 
+## 연습문제
+
+**01.** UNIX가 1973년에 C 언어로 다시 작성되면서 얻은 특징은 무엇인가?
+
+<details><summary>풀이</summary>
+
+**휴대성(이식성)**이다. 하드웨어에 묶인 어셈블리어 대신 C 언어로 작성되어 하드웨어 종속성이 줄고, 다른 컴퓨터로 옮기기 쉬워졌다([1. UNIX](#1-unix)).
+
+</details>
+
+**02.** UNIX에서 파생된 두 계열을 쓰고, 각 계열에 속하는 운영체제를 두 개씩 쓰시오.
+
+<details><summary>풀이</summary>
+
+- **BSD**(UC 버클리): FreeBSD, OpenBSD, NetBSD, Mac OS X(macOS)
+- **System V**(AT&T 상용): Solaris, HP-UX, AIX
+
+</details>
+
+**03.** MS-DOS의 특징으로 옳지 **않은** 것은?
+
+① CLI로 명령을 외워 입력한다. \
+② 단일 사용자 · 단일 작업이다. \
+③ 기본 메모리 640KB까지만 지원한다. \
+④ 여러 사용자가 로그인해 동시에 쓸 수 있다.
+
+<details><summary>풀이</summary>
+
+**④** — MS-DOS는 로그인 개념이 없는 단일 사용자 · 단일 작업 운영체제이다([2. MS-DOS](#2-ms-dos)).
+
+</details>
+
+**04.** Windows 3.1과 Windows 95의 결정적인 차이는 무엇인가?
+
+<details><summary>풀이</summary>
+
+Windows 3.1까지는 MS-DOS 위에서 실행되는 **응용 프로그램**이었고, Windows 95부터 스스로 부팅하는 **독립 운영체제**가 되었다([3. Windows](#3-windows)).
+
+</details>
+
+**05.** Linux와 Android의 관계를 쓰고, Linux가 GPL로 배포된다는 것이 무슨 뜻인지 쓰시오.
+
+<details><summary>풀이</summary>
+
+- Android는 **Linux 커널 기반**의 모바일 운영체제이다.
+- GPL로 배포되므로 누구나 소스 코드를 자유롭게 수정 · 공유 · 배포할 수 있다(수정한 것을 배포할 때는 소스도 공개해야 한다).
+
+</details>
+
+**06.** Android의 대표적인 단점인 "파편화"를 설명하시오.
+
+<details><summary>풀이</summary>
+
+제조사마다 Android를 다르게 고치고 기기마다 다른 버전을 쓰며, 일부 기기는 업데이트가 중단되어 같은 Android라도 버전과 동작이 제각각인 현상이다([5. Android](#5-android)).
+
+</details>
+
+**07.** macOS가 2001년 Mac OS X에서 바뀐 구조와 그로 인해 얻은 장점을 쓰시오.
+
+<details><summary>풀이</summary>
+
+**UNIX 기반**(BSD 계열) 구조로 바뀌었다. 그 결과 메모리 보호, 다중 작업, 높은 안정성을 얻었다([7. macOS](#7-macos)).
+
+</details>
+
+---
+
 [🏠 2주차 학습 가이드](README.md) · [◀ 2-3. 커널](2-3-kernel.md) · 다음 주차: [3주차 컴퓨터 하드웨어 및 동작 ▶](../week03-computer-hardware/README.md)
