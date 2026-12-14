@@ -30,17 +30,17 @@ A = A₂A₁, B = B₂B₁을 비교한다. 진리표의 16행을 4변수 카르
 
 | 출력 | 1인 칸 | 논리식 |
 |---|---|---|
-| **F₁ (A = B)** | 대각선 4칸(0, 5, 15, 10) | A̅₂A̅₁B̅₂B̅₁ + A̅₂A₁B̅₂B₁ + A₂A₁B₂B₁ + A₂A̅₁B₂B̅₁ = **‾(A₂ ⊕ B₂) · ‾(A₁ ⊕ B₁)** |
+| **F₁ (A = B)** | 대각선 4칸(0, 5, 15, 10) | A̅₂A̅₁B̅₂B̅₁ + A̅₂A₁B̅₂B₁ + A₂A₁B₂B₁ + A₂A̅₁B₂B̅₁ = **$`\mathrm{\overline{A_{2} \oplus  B_{2}} \cdot  \overline{A_{1} \oplus  B_{1}}}`$** |
 | **F₂ (A ≠ B)** | 대각선을 뺀 12칸 | A₂B̅₂ + A̅₂B₂ + A₁B̅₁ + A̅₁B₁ = **(A₂ ⊕ B₂) + (A₁ ⊕ B₁)** |
 | **F₃ (A > B)** | 대각선 아래 6칸 | **A₂B̅₂ + A₁B̅₂B̅₁ + A₂A₁B̅₁** |
 | **F₄ (A < B)** | 대각선 위 6칸 | **A̅₂B₂ + A̅₂A̅₁B₁ + A̅₁B₂B₁** |
 
 F₁의 정리 과정은 다음과 같다.
 
-F₁ = A̅₂B̅₂(A̅₁B̅₁ + A₁B₁) + A₂B₂(A₁B₁ + A̅₁B̅₁) \
-= A̅₂B̅₂ · ‾(A₁ ⊕ B₁) + A₂B₂ · ‾(A₁ ⊕ B₁) \
-= (A̅₂B̅₂ + A₂B₂) · ‾(A₁ ⊕ B₁) \
-= ‾(A₂ ⊕ B₂) · ‾(A₁ ⊕ B₁)
+$`\mathrm{F_{1} = \overline{A}_{2}\overline{B}_{2}(\overline{A}_{1}\overline{B}_{1} + A_{1}B_{1}) + A_{2}B_{2}(A_{1}B_{1} + \overline{A}_{1}\overline{B}_{1})}`$ \
+$`\mathrm{= \overline{A}_{2}\overline{B}_{2} \cdot  \overline{A_{1} \oplus  B_{1}} + A_{2}B_{2} \cdot  \overline{A_{1} \oplus  B_{1}}}`$ \
+$`\mathrm{= (\overline{A}_{2}\overline{B}_{2} + A_{2}B_{2}) \cdot  \overline{A_{1} \oplus  B_{1}}}`$ \
+$`\mathrm{= \overline{A_{2} \oplus  B_{2}} \cdot  \overline{A_{1} \oplus  B_{1}}}`$
 
 - ★ "두 수가 같다"는 **모든 자리가 같다**는 뜻이므로 자리별 XNOR를 AND한다. "다르다"는 **한 자리라도 다르다**는 뜻이므로 자리별 XOR를 OR한다.
 - F₃ = A₂B̅₂ + A₁B̅₂B̅₁ + A₂A₁B̅₁은 "상위 비트에서 A가 크다" 또는 "하위 비트에서 A가 크고 상위 비트가 A를 막지 않는다"는 뜻이다.
@@ -118,7 +118,7 @@ IC 7485는 4비트 2진 비교기로, A₃\~A₀과 B₃\~B₀의 크기를 비�
 
 두 비트가 같은지는 XNOR로 판별하므로 자리마다 XNOR를 구해 AND로 묶는다.
 
-<b>F = ‾(x₁ ⊕ y₁) · ‾(x₀ ⊕ y₀)</b>
+<b>$`\mathrm{F = \overline{x_{1} \oplus  y_{1}} \cdot  \overline{x_{0} \oplus  y_{0}}}`$</b>
 
 2비트 비교기의 A = B 출력([2. 2비트 비교기](#2-2비트-비교기))과 같다.
 
@@ -150,13 +150,13 @@ IC 7485는 4비트 2진 비교기로, A₃\~A₀과 B₃\~B₀의 크기를 비�
 
 <details><summary>정답과 풀이</summary>
 
-**③** — X = ‾(A ⊕ B)는 A = B, Y = AB̅는 A > B, Z = A̅B는 A < B일 때 1이므로 1비트 비교기이다.
+**③** — $`\mathrm{X = \overline{A \oplus  B}}`$는 A = B, Y = AB̅는 A > B, Z = A̅B는 A < B일 때 1이므로 1비트 비교기이다.
 
 </details>
 
 **46.** 다음 중 X, Y 두 입력을 갖는 2진 비교기에 대한 내용으로 틀린 것은?
 
-① X = Y일 때, ‾(X ⊕ Y) \
+① X = Y일 때, $`\mathrm{\overline{X \oplus  Y}}`$ \
 ② X ≠ Y일 때, X ⊕ Y \
 ③ X > Y일 때, XY̅ \
 ④ X < Y일 때, X̅Y̅
@@ -178,7 +178,7 @@ IC 7485는 4비트 2진 비교기로, A₃\~A₀과 B₃\~B₀의 크기를 비�
 
 <details><summary>정답과 풀이</summary>
 
-**①** — F₁ = AB + A̅B̅ = ‾(A ⊕ B)이므로 두 입력이 같을 때 1이다. F₂ = AB̅는 A > B, F₃ = A̅B는 A < B이다.
+**①** — $`\mathrm{F_{1} = AB + \overline{A}\overline{B} = \overline{A \oplus  B}}`$이므로 두 입력이 같을 때 1이다. F₂ = AB̅는 A > B, F₃ = A̅B는 A < B이다.
 
 </details>
 
@@ -228,7 +228,7 @@ IC 7485는 4비트 2진 비교기로, A₃\~A₀과 B₃\~B₀의 크기를 비�
 
 <details><summary>정답과 풀이</summary>
 
-**③** — A > B는 A = 1, B = 0일 때뿐이므로 Y = AB̅, 곧 B에만 버블이 있는 AND이다. ①은 A̅ + B, ②는 A̅B, ④는 ‾(AB̅ + A̅B)로 A = B일 때 1이다.
+**③** — A > B는 A = 1, B = 0일 때뿐이므로 Y = AB̅, 곧 B에만 버블이 있는 AND이다. ①은 A̅ + B, ②는 A̅B, ④는 $`\mathrm{\overline{A\overline{B} + \overline{A}B}}`$로 A = B일 때 1이다.
 
 </details>
 
@@ -236,7 +236,7 @@ IC 7485는 4비트 2진 비교기로, A₃\~A₀과 B₃\~B₀의 크기를 비�
 
 ① Y(A > B) = AB̅ \
 ② Y(A < B) = A̅B \
-③ Y(A = B) = ‾(A ⊕ B) \
+③ $`\mathrm{Y(A = B) = \overline{A \oplus  B}}`$ \
 ④ Y(A > B) = A ⊕ B
 
 <details><summary>정답과 풀이</summary>
@@ -264,7 +264,7 @@ IC 7485는 4비트 2진 비교기로, A₃\~A₀과 B₃\~B₀의 크기를 비�
 
 <details><summary>정답과 풀이</summary>
 
-**④** — Y는 A > B(AB̅)일 때만 0이므로 Y = ‾(AB̅) = A̅ + B이다. A에 버블이 있는 OR 게이트가 이 식이다.
+**④** — Y는 A > B(AB̅)일 때만 0이므로 $`\mathrm{Y = \overline{A\overline{B}} = \overline{A} + B}`$이다. A에 버블이 있는 OR 게이트가 이 식이다.
 
 </details>
 

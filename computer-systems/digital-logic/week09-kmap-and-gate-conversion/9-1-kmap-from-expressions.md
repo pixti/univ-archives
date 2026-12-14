@@ -13,18 +13,18 @@
 
 F(A, B, C) = ABC + A̅B + A̅B̅에서 변수가 빠진 A̅B와 A̅B̅를 세 변수가 모두 나타나도록 바꾼다. 불 대수 간소화 과정을 거꾸로 적용하면 빠진 부분을 찾을 수 있다([6-4 예제 5-6](../week06-boolean-algebra/6-4-sop-and-pos.md)).
 
-F = ABC + A̅B + A̅B̅ \
-= ABC + A̅B(C̅ + C) + A̅B̅(C̅ + C) \
-= ABC + A̅BC̅ + A̅BC + A̅B̅C̅ + A̅B̅C \
+$`\mathrm{F = ABC + \overline{A}B + \overline{A}\overline{B}}`$ \
+$`\mathrm{= ABC + \overline{A}B(\overline{C} + C) + \overline{A}\overline{B}(\overline{C} + C)}`$ \
+$`\mathrm{= ABC + \overline{A}B\overline{C} + \overline{A}BC + \overline{A}\overline{B}\overline{C} + \overline{A}\overline{B}C}`$ \
 = Σm(0, 1, 2, 3, 7)
 
 ![3변수 논리식의 카르노 맵](images/9-1-kmap-3var.svg)
 
 ## 2. 최소항으로 펼친 뒤 작성하기 (4변수)
 
-F(A, B, C, D) = AB + ABC + A̅CD + A̅C̅D + A̅BCD̅ \
-= AB(C̅ + C)(D̅ + D) + ABC(D̅ + D) + A̅(B̅ + B)CD + A̅(B̅ + B)C̅D + A̅BCD̅ \
-= ABC̅D̅ + ABC̅D + ABCD̅ + ABCD + A̅B̅CD + A̅BCD + A̅B̅C̅D + A̅BC̅D + A̅BCD̅ \
+$`\mathrm{F(A, B, C, D) = AB + ABC + \overline{A}CD + \overline{A}\overline{C}D + \overline{A}BC\overline{D}}`$ \
+$`\mathrm{= AB(\overline{C} + C)(\overline{D} + D) + ABC(\overline{D} + D) + \overline{A}(\overline{B} + B)CD + \overline{A}(\overline{B} + B)\overline{C}D + \overline{A}BC\overline{D}}`$ \
+$`\mathrm{= AB\overline{C}\overline{D} + AB\overline{C}D + ABC\overline{D} + ABCD + \overline{A}\overline{B}CD + \overline{A}BCD + \overline{A}\overline{B}\overline{C}D + \overline{A}B\overline{C}D + \overline{A}BC\overline{D}}`$ \
 = Σm(1, 3, 5, 6, 7, 12, 13, 14, 15)
 
 ![4변수 논리식의 카르노 맵](images/9-1-kmap-4var.svg)
@@ -46,7 +46,7 @@ F = A̅ + AB̅ + ABC̅를 최소항식으로 펼치지 않고 직접 작성한�
 ![항별로 표시해 병합한 카르노 맵](images/9-1-kmap-merge.svg)
 
 - 독립적으로 만든 카르노 맵을 병합한 뒤 간소화했다.
-- 💡 F = A̅ + B̅ + C̅ = ‾(ABC)이므로 ABC = 111(7번)만 0인 함수이다. 맵에서도 7번 칸만 비어 있다.
+- 💡 $`\mathrm{F = \overline{A} + \overline{B} + \overline{C} = \overline{ABC}}`$이므로 ABC = 111(7번)만 0인 함수이다. 맵에서도 7번 칸만 비어 있다.
 
 > **예제 6-7.** F = AB + B̅C + ACD + ABD̅ + ACD̅는 4변수이고 모든 항이 어느 정도 간소화된 상태이다. 더 간소화할 수 있는지 카르노 맵으로 확인하라.
 >
@@ -106,7 +106,7 @@ F = A̅ + AB̅ + ABC̅를 최소항식으로 펼치지 않고 직접 작성한�
 
 <details><summary>풀이</summary>
 
-- ① 위에서부터 게이트 출력을 차례로 쓰면 F = A̅B + BD̅ + ‾(A + B̅)(ACD + ‾(CD))이다. ‾(A + B̅) = A̅B이므로([드모르간의 정리](../week06-boolean-algebra/6-2-boolean-laws.md#드모르간의-정리--흡수-법칙--합의의-정리)) 마지막 항은 A̅B에 흡수된다. **F = A̅B + BD̅**
+- ① 위에서부터 게이트 출력을 차례로 쓰면 $`\mathrm{F = \overline{A}B + B\overline{D} + \overline{A + \overline{B}}(ACD + \overline{CD})}`$이다. $`\mathrm{\overline{A + \overline{B}} = \overline{A}B}`$이므로([드모르간의 정리](../week06-boolean-algebra/6-2-boolean-laws.md#드모르간의-정리--흡수-법칙--합의의-정리)) 마지막 항은 A̅B에 흡수된다. **F = A̅B + BD̅**
 - ② A + AC = A이므로 아래쪽 AND는 AB이고, 위쪽은 A̅B(C̅D + D̅) = A̅B(C̅ + D̅)이다. F = A̅BC̅ + A̅BD̅ + AB를 맵에 옮겨 묶으면 **F = AB + BC̅ + BD̅**
 - ③ F = A̅BC + A̅BC̅ + AC = A̅B(C + C̅) + AC이므로 **F = A̅B + AC**
 - ④ A̅B̅C̅를 NOT하면 A + B + C이다. 이것과 C를 AND하면 C이므로 F = C + (A + B + C) + D, 곧 **F = A + B + C + D**
@@ -173,7 +173,7 @@ F = A̅ + AB̅ + ABC̅를 최소항식으로 펼치지 않고 직접 작성한�
 
 **39.** 다음 논리식을 간소화하면 어떻게 되는가?
 
-Y = A̅ + B̅ + AB
+$`\mathrm{Y = \overline{A} + \overline{B} + AB}`$
 
 ① Y = A̅ \
 ② Y = 1 \
@@ -182,7 +182,7 @@ Y = A̅ + B̅ + AB
 
 <details><summary>정답과 풀이</summary>
 
-**②** — A̅ + B̅ = ‾(AB)이므로 Y = ‾(AB) + AB = 1이다.
+**②** — $`\mathrm{\overline{A} + \overline{B} = \overline{AB}}`$이므로 $`\mathrm{Y = \overline{AB} + AB = 1}`$이다.
 
 </details>
 
@@ -201,7 +201,7 @@ Y = A̅ + B̅ + AB
 
 **41.** 다음 논리식을 간단히 하면?
 
-AB + AC + BC̅
+$`\mathrm{AB + AC + B\overline{C}}`$
 
 ① AC + BC̅ \
 ② AB + B̅C \
@@ -223,7 +223,7 @@ AB + AC + BC̅
 
 <details><summary>정답과 풀이</summary>
 
-**①** — A(B + C + B̅C̅)에서 B + C + B̅C̅ = B + C + ‾(B + C) = 1이므로 Y = A이다.
+**①** — A(B + C + B̅C̅)에서 $`\mathrm{B + C + \overline{B}\overline{C} = B + C + \overline{B + C} = 1}`$이므로 Y = A이다.
 
 </details>
 
@@ -324,7 +324,7 @@ f = x̅y̅z̅ + xy̅z̅ + x̅yz̅ + xy̅z + xyz̅
 
 **50.** 다음 불 함수를 간소화한 것은?
 
-F = A̅B̅C̅ + B̅CD̅ + A̅BCD̅ + AB̅C̅
+$`\mathrm{F = \overline{A}\overline{B}\overline{C} + \overline{B}C\overline{D} + \overline{A}BC\overline{D} + A\overline{B}\overline{C}}`$
 
 ① F = B̅D + B̅C + ACD̅ \
 ② F = BD + B̅C̅ + A̅C̅D \
@@ -339,7 +339,7 @@ F = A̅B̅C̅ + B̅CD̅ + A̅BCD̅ + AB̅C̅
 
 **51.** 다음 논리 함수를 간소화하면?
 
-F(A, B, C, D) = AB̅C + A̅BD + AC̅(BC̅ + C̅D̅) + AB̅D
+$`\mathrm{F(A, B, C, D) = A\overline{B}C + \overline{A}BD + A\overline{C}(B\overline{C} + \overline{C}\overline{D}) + A\overline{B}D}`$
 
 ① F(A, B, C, D) = AC̅ + AB̅ + A̅BD \
 ② F(A, B, C, D) = AC̅ + AB̅ + A̅BD + A̅BC \
@@ -361,7 +361,7 @@ F(A, B, C, D) = AB̅C + A̅BD + AC̅(BC̅ + C̅D̅) + AB̅D
 
 <details><summary>정답과 풀이</summary>
 
-**④** — 오른쪽은 (A + B) · ‾(A + B) = 0이다. XOR가 되려면 (A + B)(A̅ + B̅)여야 한다. ③은 합의의 정리이다.
+**④** — 오른쪽은 $`\mathrm{(A + B) \cdot  \overline{A + B} = 0}`$이다. XOR가 되려면 (A + B)(A̅ + B̅)여야 한다. ③은 합의의 정리이다.
 
 </details>
 
@@ -389,7 +389,7 @@ F(A, B, C, D) = AB̅C + A̅BD + AC̅(BC̅ + C̅D̅) + AB̅D
 
 <details><summary>정답과 풀이</summary>
 
-**②** — 첫 NAND의 출력은 ‾(AB̅)이고, X = ‾(‾(AB̅) · B̅) = AB̅ + B = A + B이다.
+**②** — 첫 NAND의 출력은 $`\mathrm{\overline{A\overline{B}}}`$이고, $`\mathrm{X = \overline{\overline{A\overline{B}} \cdot  \overline{B}} = A\overline{B} + B = A + B}`$이다.
 
 </details>
 
@@ -416,7 +416,7 @@ F(A, B, C, D) = AB̅C + A̅BD + AC̅(BC̅ + C̅D̅) + AB̅D
 
 <details><summary>정답과 풀이</summary>
 
-**③** — 세 입력 NAND의 입력은 ‾(AC̅), C̅ + B, B̅이다. Y = AC̅ + ‾(C̅ + B) + B = AC̅ + B̅C + B = AC̅ + C + B = A + B + C이다.
+**③** — 세 입력 NAND의 입력은 $`\mathrm{\overline{A\overline{C}}, \overline{C} + B, \overline{B}}`$이다. $`\mathrm{Y = A\overline{C} + \overline{\overline{C} + B} + B = A\overline{C} + \overline{B}C + B = A\overline{C} + C + B = A + B + C}`$이다.
 
 </details>
 

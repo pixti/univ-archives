@@ -97,19 +97,19 @@ stateDiagram-v2
 
 다음 상태가 1인 항을 최소항으로 하는 곱의 합(sum of product)으로 상태 방정식을 구한다.
 
-A(t+1) = A̅Bx̅ + AB̅x̅ + AB̅x + ABx \
-= (Bx̅)A̅ + (B̅x̅ + B̅x + Bx)A \
-= (Bx̅)A̅ + ‾‾(B̅x̅ + B̅x + Bx)·A
+$`\mathrm{A(t+1) = \overline{A}B\overline{x} + A\overline{B}\overline{x} + A\overline{B}x + ABx}`$ \
+$`\mathrm{= (B\overline{x})\overline{A} + (\overline{B}\overline{x} + \overline{B}x + Bx)A}`$ \
+$`\mathrm{= (B\overline{x})\overline{A} + \overline{\overline{\overline{B}\overline{x} + \overline{B}x + Bx}}\cdot A}`$
 
 → JA = Bx̅ \
-KA = ‾(B̅x̅ + B̅x + Bx) = ‾(B̅(x̅ + x) + (B̅ + B)x) = ‾(B̅ + x) = Bx̅
+$`\mathrm{KA = \overline{\overline{B}\overline{x} + \overline{B}x + Bx} = \overline{\overline{B}(\overline{x} + x) + (\overline{B} + B)x} = \overline{\overline{B} + x} = B\overline{x}}`$
 
-B(t+1) = A̅B̅x̅ + AB̅x̅ + A̅Bx + ABx \
-= (A̅x̅ + Ax̅)B̅ + (A̅x + Ax)B \
-= (A̅x̅ + Ax̅)B̅ + ‾‾(A̅x + Ax)·B
+$`\mathrm{B(t+1) = \overline{A}\overline{B}\overline{x} + A\overline{B}\overline{x} + \overline{A}Bx + ABx}`$ \
+$`\mathrm{= (\overline{A}\overline{x} + A\overline{x})\overline{B} + (\overline{A}x + Ax)B}`$ \
+$`\mathrm{= (\overline{A}\overline{x} + A\overline{x})\overline{B} + \overline{\overline{\overline{A}x + Ax}}\cdot B}`$
 
 → JB = A̅x̅ + Ax̅ = (A̅ + A)x̅ = x̅ \
-KB = ‾(A̅x + Ax) = ‾((A̅ + A)x) = x̅
+$`\mathrm{KB = \overline{\overline{A}x + Ax} = \overline{(\overline{A} + A)x} = \overline{x}}`$
 
 출력 y는 상태표에서 논리 1이 되는 곱의 합형을 구한다.
 
@@ -135,10 +135,10 @@ D의 특성 방정식은 Q(t+1) = D([13-3](../../week13-latches-sr-d-flipflops/1
 | 1 1 | 0 | 0 1 |
 | 1 1 | 1 | 1 1 |
 
-A(t+1) = A̅B̅x̅ + AB̅x̅ + AB̅x + ABx \
+$`\mathrm{A(t+1) = \overline{A}\overline{B}\overline{x} + A\overline{B}\overline{x} + A\overline{B}x + ABx}`$ \
 = (A̅ + A)B̅x̅ + (B̅ + B)Ax = B̅x̅ + Ax → DA = B̅x̅ + Ax
 
-B(t+1) = A̅Bx̅ + ABx̅ + AB̅x + ABx \
+$`\mathrm{B(t+1) = \overline{A}B\overline{x} + AB\overline{x} + A\overline{B}x + ABx}`$ \
 = (A̅ + A)Bx̅ + (B̅ + B)Ax = Bx̅ + Ax → DB = Bx̅ + Ax
 
 - 회로는 NOT 1개(x̅), AND 4개, OR 2개로 두 D 입력을 만든다.
@@ -302,17 +302,17 @@ B(t+1) = A̅Bx̅ + ABx̅ + AB̅x + ABx \
 
 **19.** 아래 상태 방정식으로 표시되는 순서논리회로를 JK 플립플롭을 사용해 구현하라. 여기서 x는 시스템 입력이고 y는 출력이다.
 
-A(t + 1) = xAB + yA̅C + xy \
-B(t + 1) = xAC + y̅BC̅ \
-C(t + 1) = x̅B + yAB̅
+$`\mathrm{A(t + 1) = xAB + y\overline{A}C + xy}`$ \
+$`\mathrm{B(t + 1) = xAC + \overline{y}B\overline{C}}`$ \
+$`\mathrm{C(t + 1) = \overline{x}B + yA\overline{B}}`$
 
 <details><summary>풀이</summary>
 
 각 식을 JK 특성 방정식 꼴 (…)Q̅ + (…)Q로 정리한다([JK 플립플롭의 상태 방정식을 이용한 경우](#jk-플립플롭의-상태-방정식을-이용한-경우)). Q = 0을 넣은 식이 J, Q = 1을 넣은 식의 보수가 K이다.
 
-- A: A = 0이면 yC + xy, A = 1이면 xB + xy → <b>J<sub>A</sub> = Cy + xy</b>, K<sub>A</sub> = ‾(xB + xy) = <b>x̅ + B̅y̅</b>
-- B: B = 0이면 xAC, B = 1이면 xAC + y̅C̅ → <b>J<sub>B</sub> = ACx</b>, K<sub>B</sub> = ‾(xAC + y̅C̅) = <b>A̅C + Cx̅ + C̅y</b>
-- C: C = 0이면 x̅B + yAB̅, C = 1이면 x̅B + yAB̅ → <b>J<sub>C</sub> = Bx̅ + AB̅y</b>, K<sub>C</sub> = ‾(x̅B + yAB̅) = <b>A̅B̅ + Bx + B̅y̅</b>
+- A: A = 0이면 yC + xy, A = 1이면 xB + xy → <b>J<sub>A</sub> = Cy + xy</b>, $`\mathrm{K_{A} = \overline{xB + xy} =}`$ <b>x̅ + B̅y̅</b>
+- B: B = 0이면 xAC, B = 1이면 xAC + y̅C̅ → <b>J<sub>B</sub> = ACx</b>, $`\mathrm{K_{B} = \overline{xAC + \overline{y}\overline{C}} =}`$ <b>A̅C + Cx̅ + C̅y</b>
+- C: C = 0이면 x̅B + yAB̅, C = 1이면 x̅B + yAB̅ → <b>J<sub>C</sub> = Bx̅ + AB̅y</b>, $`\mathrm{K_{C} = \overline{\overline{x}B + yA\overline{B}} =}`$ <b>A̅B̅ + Bx + B̅y̅</b>
 
 K 식은 드모르간 법칙으로 보수를 구한 뒤 카르노 맵으로 간소화했다.
 
@@ -320,8 +320,8 @@ K 식은 드모르간 법칙으로 보수를 구한 뒤 카르노 맵으로 간�
 
 **20.** 아래 상태 방정식으로 표시되는 순서논리회로를 D 플립플롭을 사용해 설계하라. 여기서 x는 시스템 입력이다.
 
-A(t + 1) = x̅A̅B + x̅AB̅ + xA̅B̅ + xAB \
-B(t + 1) = x̅A̅B̅ + x̅AB̅ + xA̅B̅ + xAB
+$`\mathrm{A(t + 1) = \overline{x}\overline{A}B + \overline{x}A\overline{B} + x\overline{A}\overline{B} + xAB}`$ \
+$`\mathrm{B(t + 1) = \overline{x}\overline{A}\overline{B} + \overline{x}A\overline{B} + x\overline{A}\overline{B} + xAB}`$
 
 <details><summary>풀이</summary>
 
@@ -455,8 +455,8 @@ S<sub>2</sub> : 이전 입력에서 1이 2회 이상인 경우
 
 ① J = B ⊕ C, K = B · C \
 ② J = B · C, K = B ⊕ C \
-③ J = B + C, K = ‾(BC) \
-④ J = B ⊕ C, K = ‾(BC)
+③ $`\mathrm{J = B + C, K = \overline{BC}}`$ \
+④ $`\mathrm{J = B \oplus  C, K = \overline{BC}}`$
 
 <details><summary>정답과 풀이</summary>
 
@@ -464,9 +464,9 @@ S<sub>2</sub> : 이전 입력에서 1이 2회 이상인 경우
 
 JK 특성 방정식 A(t+1) = JA̅ + K̅A 꼴로 정리한다([JK 플립플롭의 상태 방정식을 이용한 경우](#jk-플립플롭의-상태-방정식을-이용한-경우)).
 
-A(t+1) = (BC̅ + B̅C)A̅ + (BC)A
+$`\mathrm{A(t+1) = (B\overline{C} + \overline{B}C)\overline{A} + (BC)A}`$
 
-따라서 J = BC̅ + B̅C = B ⊕ C이고, K̅ = BC에서 K = ‾(BC)이다.
+따라서 J = BC̅ + B̅C = B ⊕ C이고, K̅ = BC에서 $`\mathrm{K = \overline{BC}}`$이다.
 
 </details>
 

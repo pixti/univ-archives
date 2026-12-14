@@ -12,45 +12,45 @@
 
 - ★ XOR · XNOR의 카르노 맵은 **체크무늬**가 되어 그룹으로 묶을 수 있는 것이 없다. 이웃한 칸은 한 비트만 다르므로 1의 개수의 홀짝이 항상 바뀌기 때문이다.
 
-이 맵의 논리식은 다음과 같이 XOR 식으로 바꿀 수 있다. ‾(…)는 괄호 전체의 부정이다.
+이 맵의 논리식은 다음과 같이 XOR 식으로 바꿀 수 있다.
 
 **3변수** \
-F = A̅B̅C + A̅BC̅ + AB̅C̅ + ABC \
-= A̅(B̅C + BC̅) + A(B̅C̅ + BC) \
-= A̅(B ⊕ C) + A · ‾(B ⊕ C) \
-= A ⊕ (B ⊕ C) = A ⊕ B ⊕ C
+$`\mathrm{F = \overline{A}\overline{B}C + \overline{A}B\overline{C} + A\overline{B}\overline{C} + ABC}`$ \
+$`\mathrm{= \overline{A}(\overline{B}C + B\overline{C}) + A(\overline{B}\overline{C} + BC)}`$ \
+$`\mathrm{= \overline{A}(B \oplus  C) + A \cdot  \overline{B \oplus  C}}`$ \
+$`\mathrm{= A \oplus  (B \oplus  C) = A \oplus  B \oplus  C}`$
 
 **4변수** \
-F = A̅B̅(C̅D + CD̅) + A̅B(C̅D̅ + CD) + AB̅(C̅D̅ + CD) + AB(C̅D + CD̅) \
-= A̅B̅(C ⊕ D) + A̅B · ‾(C ⊕ D) + AB̅ · ‾(C ⊕ D) + AB(C ⊕ D) \
-= (A̅B̅ + AB)(C ⊕ D) + (A̅B + AB̅) · ‾(C ⊕ D) \
-= ‾(A ⊕ B)(C ⊕ D) + (A ⊕ B) · ‾(C ⊕ D) \
-= A ⊕ B ⊕ C ⊕ D
+$`\mathrm{F = \overline{A}\overline{B}(\overline{C}D + C\overline{D}) + \overline{A}B(\overline{C}\overline{D} + CD) + A\overline{B}(\overline{C}\overline{D} + CD) + AB(\overline{C}D + C\overline{D})}`$ \
+$`\mathrm{= \overline{A}\overline{B}(C \oplus  D) + \overline{A}B \cdot  \overline{C \oplus  D} + A\overline{B} \cdot  \overline{C \oplus  D} + AB(C \oplus  D)}`$ \
+$`\mathrm{= (\overline{A}\overline{B} + AB)(C \oplus  D) + (\overline{A}B + A\overline{B}) \cdot  \overline{C \oplus  D}}`$ \
+$`\mathrm{= \overline{A \oplus  B}(C \oplus  D) + (A \oplus  B) \cdot  \overline{C \oplus  D}}`$ \
+$`\mathrm{= A \oplus  B \oplus  C \oplus  D}`$
 
 ## 2. XNOR의 카르노 맵
 
 XNOR는 XOR와 반대로 1의 개수가 짝수일 때 1이므로, 카르노 맵에서도 **XOR와 반대 칸**에 1이 배치된다.
 
 **3변수** \
-F = A̅B̅C̅ + A̅BC + AB̅C + ABC̅ \
-= A̅(B̅C̅ + BC) + A(B̅C + BC̅) \
-= A̅ · ‾(B ⊕ C) + A(B ⊕ C) \
-= ‾(A ⊕ B ⊕ C) = A ⊙ B ⊙ C
+$`\mathrm{F = \overline{A}\overline{B}\overline{C} + \overline{A}BC + A\overline{B}C + AB\overline{C}}`$ \
+$`\mathrm{= \overline{A}(\overline{B}\overline{C} + BC) + A(\overline{B}C + B\overline{C})}`$ \
+$`\mathrm{= \overline{A} \cdot  \overline{B \oplus  C} + A(B \oplus  C)}`$ \
+$`\mathrm{= \overline{A \oplus  B \oplus  C} = A \odot  B \odot  C}`$
 
 **4변수** \
-F = A̅B̅(C̅D̅ + CD) + A̅B(C̅D + CD̅) + AB̅(C̅D + CD̅) + AB(C̅D̅ + CD) \
-= ‾(A ⊕ B ⊕ C ⊕ D) = A ⊙ B ⊙ C ⊙ D
+$`\mathrm{F = \overline{A}\overline{B}(\overline{C}\overline{D} + CD) + \overline{A}B(\overline{C}D + C\overline{D}) + A\overline{B}(\overline{C}D + C\overline{D}) + AB(\overline{C}\overline{D} + CD)}`$ \
+$`\mathrm{= \overline{A \oplus  B \oplus  C \oplus  D} = A \odot  B \odot  C \odot  D}`$
 
-- ⚠ **주의:** 짝수 개 변수의 XNOR 연쇄는 성질이 다르다. 3변수에서는 A ⊙ B ⊙ C = A ⊕ B ⊕ C이고, ‾(A ⊕ B ⊕ C)와 다르다([4-4 예제 4-11](../week04-logic-gates/4-4-exclusive-gates.md#2-xnor-게이트)). 교재는 ‾(A ⊕ B ⊕ C)를 A ⊙ B ⊙ C로 표기했는데, 여기서 ⊙는 "XOR 전체의 부정"이라는 뜻으로 읽어야 한다.
+- ⚠ **주의:** 짝수 개 변수의 XNOR 연쇄는 성질이 다르다. 3변수에서는 A ⊙ B ⊙ C = A ⊕ B ⊕ C이고, $`\mathrm{\overline{A \oplus  B \oplus  C}}`$와 다르다([4-4 예제 4-11](../week04-logic-gates/4-4-exclusive-gates.md#2-xnor-게이트)). 교재는 $`\mathrm{\overline{A \oplus  B \oplus  C}}`$를 A ⊙ B ⊙ C로 표기했는데, 여기서 ⊙는 "XOR 전체의 부정"이라는 뜻으로 읽어야 한다.
 
 ## 3. 2개씩 묶었을 때 XOR · XNOR가 되는 경우
 
 | 맵 | 묶음 | 결과 |
 |---|---|---|
 | (a) 3변수, 1이 01 · 10열에 세로로 | BC̅(10열), B̅C(01열) | F = B̅C + BC̅ = B ⊕ C |
-| (b) 3변수, 1이 00 · 11열에 세로로 | B̅C̅, BC | F = B̅C̅ + BC = ‾(B ⊕ C) = B ⊙ C |
+| (b) 3변수, 1이 00 · 11열에 세로로 | B̅C̅, BC | $`\mathrm{F = \overline{B}\overline{C} + BC = \overline{B \oplus  C} = B \odot  C}`$ |
 | (c) 4변수, 2칸 묶음 4개 | A̅B̅D, A̅BD̅, ABD, AB̅D̅ | F = A̅(B̅D + BD̅) + A(B̅D̅ + BD) = A ⊕ B ⊕ D |
-| (d) 4변수, 2칸 묶음 4개 | A̅B̅C̅, A̅BC, ABC̅, AB̅C | F = A̅ · ‾(B ⊕ C) + A(B ⊕ C) = ‾(A ⊕ B ⊕ C) |
+| (d) 4변수, 2칸 묶음 4개 | A̅B̅C̅, A̅BC, ABC̅, AB̅C | $`\mathrm{F = \overline{A} \cdot  \overline{B \oplus  C} + A(B \oplus  C) = \overline{A \oplus  B \oplus  C}}`$ |
 
 > 💡 **XOR 또는 XNOR 카르노 맵 판별법**
 >
@@ -79,31 +79,29 @@ $$
 
 | 표현 | 회로 |
 |---|---|
-| (a) F = ‾(AB + A̅B̅) | AND와 입력 부정 AND → NOR |
-| (b) F = ‾(AB) · ‾(A̅B̅) | NAND와 입력 부정 NAND → AND |
-| (c) F = (A + B) · ‾(AB) | NAND와 OR → AND |
+| $`\mathrm{(a) F = \overline{AB + \overline{A}\overline{B}}}`$ | AND와 입력 부정 AND → NOR |
+| $`\mathrm{(b) F = \overline{AB} \cdot  \overline{\overline{A}\overline{B}}}`$ | NAND와 입력 부정 NAND → AND |
+| $`\mathrm{(c) F = (A + B) \cdot  \overline{AB}}`$ | NAND와 OR → AND |
 | (d) F = (A + B)(A̅ + B̅) | OR와 입력 부정 OR → AND |
 
 ### NAND 게이트만으로 XOR 만들기
 
 이중부정을 취하고 드모르간의 정리를 적용한다.
 
-```text
-F = (A + B) · ‾(AB) = A · ‾(AB) + B · ‾(AB)
-  = ‾‾( A · ‾(AB) + B · ‾(AB) )
-  = ‾( ‾(A · ‾(AB)) · ‾(B · ‾(AB)) )
-```
+$`\mathrm{F = (A + B) \cdot  \overline{AB} = A \cdot  \overline{AB} + B \cdot  \overline{AB}}`$ \
+$`\mathrm{= \overline{\overline{A \cdot  \overline{AB} + B \cdot  \overline{AB}}}}`$ \
+$`\mathrm{= \overline{\overline{A \cdot  \overline{AB}} \cdot  \overline{B \cdot  \overline{AB}}}}`$
 
-- 첫 NAND로 ‾(AB)를 만들고, 그 출력을 A, B와 각각 NAND한 뒤, 두 출력을 다시 NAND하면 된다. **NAND 4개**로 XOR가 된다([9-3](9-3-nand-nor-conversion.md#기본-게이트의-nand--nor-회로)의 표와 같다).
+- 첫 NAND로 $`\mathrm{\overline{AB}}`$를 만들고, 그 출력을 A, B와 각각 NAND한 뒤, 두 출력을 다시 NAND하면 된다. **NAND 4개**로 XOR가 된다([9-3](9-3-nand-nor-conversion.md#기본-게이트의-nand--nor-회로)의 표와 같다).
 
 > **예제 6-13.** NOR 게이트 4개로 이루어진 다음 회로는 어떤 게이트와 같은가? 첫 NOR에 A, B를 넣고, 그 출력을 A, B와 각각 NOR한 뒤, 두 출력을 다시 NOR한다.
 >
-> F = ‾( ‾(A + ‾(A + B)) + ‾(B + ‾(A + B)) ) \
-> = ‾‾(A + ‾(A + B)) · ‾‾(B + ‾(A + B)) \
-> = (A + ‾(A + B)) · (B + ‾(A + B)) \
-> = (A + A̅B̅) · (B + A̅B̅) \
+> $`\mathrm{F = \overline{\overline{A + \overline{A + B}} + \overline{B + \overline{A + B}}}}`$ \
+> $`\mathrm{= \overline{\overline{A + \overline{A + B}}} \cdot  \overline{\overline{B + \overline{A + B}}}}`$ \
+> $`\mathrm{= (A + \overline{A + B}) \cdot  (B + \overline{A + B})}`$ \
+> $`\mathrm{= (A + \overline{A}\overline{B}) \cdot  (B + \overline{A}\overline{B})}`$ \
 > = (A + B̅)(A̅ + B) ← A + A̅B̅ = A + B̅ \
-> = AB + A̅B̅ = A ⊙ B
+> $`\mathrm{= AB + \overline{A}\overline{B} = A \odot  B}`$
 >
 > **XNOR 게이트**와 같다. NAND 4개의 같은 구조는 XOR, NOR 4개는 XNOR가 된다.
 
@@ -113,13 +111,13 @@ F = (A + B) · ‾(AB) = A · ‾(AB) + B · ‾(AB)
 
 **20.** 다음 불 대수식을 XOR와 AND 게이트로 나타내라.
 
-F = AB̅CD̅ + A̅BCD̅ + AB̅C̅D + A̅BC̅D
+$`\mathrm{F = A\overline{B}C\overline{D} + \overline{A}BC\overline{D} + A\overline{B}\overline{C}D + \overline{A}B\overline{C}D}`$
 
 <details><summary>풀이</summary>
 
 앞의 두 항과 뒤의 두 항에서 각각 공통 인수를 묶는다.
 
-F = (AB̅ + A̅B)CD̅ + (AB̅ + A̅B)C̅D = (AB̅ + A̅B)(CD̅ + C̅D)
+$`\mathrm{F = (A\overline{B} + \overline{A}B)C\overline{D} + (A\overline{B} + \overline{A}B)\overline{C}D = (A\overline{B} + \overline{A}B)(C\overline{D} + \overline{C}D)}`$
 
 AB̅ + A̅B = A ⊕ B, CD̅ + C̅D = C ⊕ D이므로([1. XOR의 카르노 맵](#1-xor의-카르노-맵)) <b>F = (A ⊕ B)(C ⊕ D)</b>로, XOR 2개와 AND 1개로 그린다. 맵에서도 1인 칸 m5, m6, m9, m10은 A ⊕ B = 1인 두 행과 C ⊕ D = 1인 두 열이 겹치는 자리이다.
 
@@ -158,7 +156,7 @@ AB̅ + A̅B = A ⊕ B, CD̅ + C̅D = C ⊕ D이므로([1. XOR의 카르노 맵](
 
 **52.** 다음 불 대수식을 간단히 하면?
 
-ABC̅ ⊕ B̅C ⊕ (A̅C + BC̅) ⊕ AB̅
+$`\mathrm{AB\overline{C} \oplus  \overline{B}C \oplus  (\overline{A}C + B\overline{C}) \oplus  A\overline{B}}`$
 
 ① AB + A̅C + AB̅C \
 ② AB + BC + AB̅C \
@@ -185,9 +183,9 @@ m1은 2번, m2는 1번, m3은 1번, m4는 1번, m5는 2번, m6은 2번 나오므
 **86.** 다음 중 나머지 셋과 다른 논리값을 갖는 것은?
 
 ① (A + B)(A̅ + B̅) \
-② (A + B)(‾(AB)) \
+② $`\mathrm{(A + B)(\overline{AB})}`$ \
 ③ A̅B + AB̅ \
-④ ‾((A + B̅)(A + B))
+④ $`\mathrm{\overline{(A + \overline{B})(A + B)}}`$
 
 <details><summary>정답과 풀이</summary>
 
@@ -199,27 +197,27 @@ m1은 2번, m2는 1번, m3은 1번, m4는 1번, m5는 2번, m6은 2번 나오므
 
 ![XOR 게이트](images/gi9-87.svg)
 
-① Z = ‾(A · B + ‾(A + B)) \
+① $`\mathrm{Z = \overline{A \cdot  B + \overline{A + B}}}`$ \
 ② Z = A · B̅ + A̅ · B \
-③ Z = (A + B)‾(A · B) \
-④ Z = ‾(A + B)(A · B)
+③ $`\mathrm{Z = (A + B)\overline{A \cdot  B}}`$ \
+④ $`\mathrm{Z = \overline{A + B}(A \cdot  B)}`$
 
 <details><summary>정답과 풀이</summary>
 
-**④** — ‾(A + B) · AB = A̅B̅ · AB = 0이므로 XOR가 아니다. ①은 XNOR(AB + A̅B̅)의 부정이고, ③은 (A + B)(A̅ + B̅)이므로 모두 XOR이다([4-4 XOR 게이트](../week04-logic-gates/4-4-exclusive-gates.md#1-xor-게이트)).
+**④** — $`\mathrm{\overline{A + B} \cdot  AB = \overline{A}\overline{B} \cdot  AB = 0}`$이므로 XOR가 아니다. ①은 XNOR(AB + A̅B̅)의 부정이고, ③은 (A + B)(A̅ + B̅)이므로 모두 XOR이다([4-4 XOR 게이트](../week04-logic-gates/4-4-exclusive-gates.md#1-xor-게이트)).
 
 </details>
 
 **88.** XOR와 XNOR에 해당하는 논리식을 상호 변환한 아래의 식 중에서 틀린 것은?
 
-① (A̅ + B)(A + B̅) = ‾(A ⊕ B) \
+① $`\mathrm{(\overline{A} + B)(A + \overline{B}) = \overline{A \oplus  B}}`$ \
 ② (A̅ · B) + (A · B̅) = A ⊕ B \
 ③ (A̅ + B̅)(A + B) = A ⊕ B \
-④ (A̅ · B̅)(A + B) = ‾(A ⊕ B)
+④ $`\mathrm{(\overline{A} \cdot  \overline{B})(A + B) = \overline{A \oplus  B}}`$
 
 <details><summary>정답과 풀이</summary>
 
-**④** — A̅B̅ · (A + B) = A̅B̅ · ‾(A̅B̅) = 0이므로 XNOR가 아니다. ①을 전개하면 A̅B̅ + AB이므로 XNOR가 맞다.
+**④** — $`\mathrm{\overline{A}\overline{B} \cdot  (A + B) = \overline{A}\overline{B} \cdot  \overline{\overline{A}\overline{B}} = 0}`$이므로 XNOR가 아니다. ①을 전개하면 A̅B̅ + AB이므로 XNOR가 맞다.
 
 </details>
 
@@ -249,7 +247,7 @@ m1은 2번, m2는 1번, m3은 1번, m4는 1번, m5는 2번, m6은 2번 나오므
 
 <details><summary>정답과 풀이</summary>
 
-**④** — ‾(A̅ + B) = AB̅, ‾(A + B̅) = A̅B이므로 Y = ‾(AB̅ + A̅B) = AB + A̅B̅, 곧 XNOR이다.
+**④** — $`\mathrm{\overline{\overline{A} + B} = A\overline{B}, \overline{A + \overline{B}} = \overline{A}B}`$이므로 $`\mathrm{Y = \overline{A\overline{B} + \overline{A}B} = AB + \overline{A}\overline{B}}`$, 곧 XNOR이다.
 
 </details>
 
@@ -262,7 +260,7 @@ m1은 2번, m2는 1번, m3은 1번, m4는 1번, m5는 2번, m6은 2번 나오므
 
 <details><summary>정답과 풀이</summary>
 
-**③** — ‾(AB)를 공통으로 써서 NAND 4개로 만든다([NAND 게이트만으로 XOR 만들기](#nand-게이트만으로-xor-만들기)).
+**③** — $`\mathrm{\overline{AB}}`$를 공통으로 써서 NAND 4개로 만든다([NAND 게이트만으로 XOR 만들기](#nand-게이트만으로-xor-만들기)).
 
 </details>
 
@@ -277,7 +275,7 @@ m1은 2번, m2는 1번, m3은 1번, m4는 1번, m5는 2번, m6은 2번 나오므
 
 <details><summary>정답과 풀이</summary>
 
-**③** — 첫 NAND 출력을 N = ‾(AB)라 하면 가운데 두 NAND는 ‾(AN), ‾(BN)이고 Y = AN + BN = (A + B)‾(AB) = A ⊕ B이다.
+**③** — 첫 NAND 출력을 $`\mathrm{N = \overline{AB}}`$라 하면 가운데 두 NAND는 $`\mathrm{\overline{AN}, \overline{BN}}`$이고 $`\mathrm{Y = AN + BN = (A + B)\overline{AB} = A \oplus  B}`$이다.
 
 </details>
 
@@ -286,13 +284,13 @@ m1은 2번, m2는 1번, m3은 1번, m4는 1번, m5는 2번, m6은 2번 나오므
 ![NAND 게이트 4개로 된 회로](images/gi9-93.svg)
 
 ① (A + B)(A̅ + B̅) \
-② AB · ‾(AB) \
+② $`\mathrm{AB \cdot  \overline{AB}}`$ \
 ③ A̅B̅(A + B) \
 ④ AB
 
 <details><summary>정답과 풀이</summary>
 
-**①** — 기출 92번과 같은 회로이다. X = (A + B) · ‾(AB) = (A + B)(A̅ + B̅)이다.
+**①** — 기출 92번과 같은 회로이다. $`\mathrm{X = (A + B) \cdot  \overline{AB} = (A + B)(\overline{A} + \overline{B})}`$이다.
 
 </details>
 
@@ -303,11 +301,11 @@ m1은 2번, m2는 1번, m3은 1번, m4는 1번, m5는 2번, m6은 2번 나오므
 ① A ⊕ B \
 ② AB + A̅B̅ \
 ③ AB̅ \
-④ ‾(A̅ + B̅)
+④ $`\mathrm{\overline{\overline{A} + \overline{B}}}`$
 
 <details><summary>정답과 풀이</summary>
 
-**①** — X = ‾(‾(AB̅) · ‾(A̅B)) = AB̅ + A̅B = A ⊕ B이다. AND-OR 회로를 NAND-NAND로 바꾼 모양이다.
+**①** — $`\mathrm{X = \overline{\overline{A\overline{B}} \cdot  \overline{\overline{A}B}} = A\overline{B} + \overline{A}B = A \oplus  B}`$이다. AND-OR 회로를 NAND-NAND로 바꾼 모양이다.
 
 </details>
 

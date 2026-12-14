@@ -45,7 +45,7 @@ flowchart LR
 - **XOR · XNOR**
   - XOR는 1이 홀수 개, XNOR는 짝수 개일 때 1이며 카르노 맵이 체크무늬라 묶이지 않는다.
   - 2칸 묶음에서 지워지지 않은 변수의 1의 개수가 홀수면 XOR, 짝수면 XNOR이다.
-  - XOR = (A + B) · ‾(AB) = (A + B)(A̅ + B̅)이며, NAND 4개로 XOR, NOR 4개로 XNOR를 만든다.
+  - $`\mathrm{XOR = (A + B) \cdot  \overline{AB} = (A + B)(\overline{A} + \overline{B})}`$이며, NAND 4개로 XOR, NOR 4개로 XNOR를 만든다.
 
 ---
 

@@ -71,7 +71,7 @@ $$
 | 1 | 0 | 1 | 0 | 1 | 1 |
 | 1 | 1 | 0 | 1 | 1 | 1 |
 
-- Y₀ = ‾(B̅A̅), Y₁ = ‾(B̅A), Y₂ = ‾(BA̅), Y₃ = ‾(BA)
+- $`\mathrm{Y_{0} = \overline{\overline{B}\overline{A}}, Y_{1} = \overline{\overline{B}A}, Y_{2} = \overline{B\overline{A}}, Y_{3} = \overline{BA}}`$
 
 | 용어 | 뜻 |
 |---|---|
@@ -85,7 +85,7 @@ $$
 | 종류 | 동작 조건 | 논리식 |
 |---|---|---|
 | AND 디코더 | E = 1일 때 동작, E = 0이면 출력이 모두 0 | Y₀ = EB̅A̅, Y₁ = EB̅A, Y₂ = EBA̅, Y₃ = EBA |
-| NAND 디코더 | **E = 0일 때** 동작, E = 1이면 출력이 모두 1 | Y₀ = ‾(E̅B̅A̅), Y₁ = ‾(E̅B̅A), Y₂ = ‾(E̅BA̅), Y₃ = ‾(E̅BA) |
+| NAND 디코더 | **E = 0일 때** 동작, E = 1이면 출력이 모두 1 | $`\mathrm{Y_{0} = \overline{\overline{E}\overline{B}\overline{A}}, Y_{1} = \overline{\overline{E}\overline{B}A}, Y_{2} = \overline{\overline{E}B\overline{A}}, Y_{3} = \overline{\overline{E}BA}}`$ |
 
 - **IC 74139**는 인에이블이 있는 2×4 NAND 디코더 2개가 들어 있는 IC이다(1G · 1A · 1B → 1Y0\~1Y3, 2G · 2A · 2B → 2Y0\~2Y3).
 
@@ -190,10 +190,10 @@ $$
 
 2×4 디코더의 출력은 AND이므로 드모르간 정리로 NOR로 바꾼다.
 
-- D₀ = A̅B̅ = ‾(A + B)
-- D₁ = A̅B = ‾(A + B̅)
-- D₂ = AB̅ = ‾(A̅ + B)
-- D₃ = AB = ‾(A̅ + B̅)
+- $`\mathrm{D_{0} = \overline{A}\overline{B} = \overline{A + B}}`$
+- $`\mathrm{D_{1} = \overline{A}B = \overline{A + \overline{B}}}`$
+- $`\mathrm{D_{2} = A\overline{B} = \overline{\overline{A} + B}}`$
+- $`\mathrm{D_{3} = AB = \overline{\overline{A} + \overline{B}}}`$
 
 A̅, B̅는 두 입력을 묶은 NOR(= NOT)로 만든다([9-3 기본 게이트의 NAND · NOR 회로](../week09-kmap-and-gate-conversion/9-3-nand-nor-conversion.md#기본-게이트의-nand--nor-회로)). 인버터용 NOR 2개와 출력용 NOR 4개로 모두 <b>6개</b>이다.
 
@@ -420,7 +420,7 @@ D = 1인 BCD는 8(1000)과 9(1001)뿐이므로 Y₈은 DA̅만으로 가려낼 �
 
 <details><summary>정답과 풀이</summary>
 
-**④** — 데이터 입력은 A, B 둘뿐이고 E는 반전되어 모든 NAND에 들어가는 인에이블이다. E = 0일 때 D₀ = ‾(A̅B̅), D₁ = ‾(A̅B), D₂ = ‾(AB̅), D₃ = ‾(AB)로 하나만 0이 되는 인에이블이 있는 2×4 NAND 디코더이다([NAND 디코더](#nand-디코더-active-low-출력)).
+**④** — 데이터 입력은 A, B 둘뿐이고 E는 반전되어 모든 NAND에 들어가는 인에이블이다. E = 0일 때 $`\mathrm{D_{0} = \overline{\overline{A}\overline{B}}, D_{1} = \overline{\overline{A}B}, D_{2} = \overline{A\overline{B}}, D_{3} = \overline{AB}}`$로 하나만 0이 되는 인에이블이 있는 2×4 NAND 디코더이다([NAND 디코더](#nand-디코더-active-low-출력)).
 
 </details>
 

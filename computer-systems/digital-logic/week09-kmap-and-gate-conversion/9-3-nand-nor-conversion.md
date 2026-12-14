@@ -8,16 +8,16 @@
 
 ## 1. 기본 게이트의 NAND · NOR 표현
 
-[6-2](../week06-boolean-algebra/6-2-boolean-laws.md#드모르간-정리의-일반식)의 드모르간의 정리를 이용하면 모든 게이트를 NAND나 NOR로 표시할 수 있다. 아래에서 `‾( … )`는 괄호 전체에 걸린 부정이다.
+[6-2](../week06-boolean-algebra/6-2-boolean-laws.md#드모르간-정리의-일반식)의 드모르간의 정리를 이용하면 모든 게이트를 NAND나 NOR로 표시할 수 있다.
 
 | 게이트 | NAND · NOR 식 |
 |---|---|
-| NOT | A̅ = ‾(A + A) = ‾(A · A) |
-| AND | AB = ‾‾(AB) = ‾(A̅ + B̅) |
-| OR | A + B = ‾‾(A + B) = ‾(A̅ · B̅) |
-| NAND | ‾(AB) = ‾‾‾(AB) = ‾(‾(A̅ + B̅)) |
-| NOR | ‾(A + B) = ‾‾‾(A + B) = ‾(‾(A̅ · B̅)) |
-| XOR | A̅B + AB̅ = ‾‾(A̅B + AB̅) = ‾( ‾(A̅B) · ‾(AB̅) ) = ‾((A + B̅)(A̅ + B)) = ‾(A + B̅) + ‾(A̅ + B) = ‾‾(‾(A + B̅) + ‾(A̅ + B)) |
+| NOT | $`\mathrm{\overline{A} = \overline{A + A} = \overline{A \cdot  A}}`$ |
+| AND | $`\mathrm{AB = \overline{\overline{AB}} = \overline{\overline{A} + \overline{B}}}`$ |
+| OR | $`\mathrm{A + B = \overline{\overline{A + B}} = \overline{\overline{A} \cdot  \overline{B}}}`$ |
+| NAND | $`\mathrm{\overline{AB} = \overline{\overline{\overline{AB}}} = \overline{\overline{\overline{A} + \overline{B}}}}`$ |
+| NOR | $`\mathrm{\overline{A + B} = \overline{\overline{\overline{A + B}}} = \overline{\overline{\overline{A} \cdot  \overline{B}}}}`$ |
+| XOR | $`\mathrm{\overline{A}B + A\overline{B} = \overline{\overline{\overline{A}B + A\overline{B}}} = \overline{\overline{\overline{A}B} \cdot  \overline{A\overline{B}}} = \overline{(A + \overline{B})(\overline{A} + B)} = \overline{A + \overline{B}} + \overline{\overline{A} + B} = \overline{\overline{\overline{A + \overline{B}} + \overline{\overline{A} + B}}}}`$ |
 
 ### ★ 버블 이동 규칙
 
@@ -25,14 +25,14 @@ NOT 게이트를 간단하게 표현하는 동그라미 모양의 기호를 **�
 
 | 기호 | 같은 게이트 | 논리식 (드모르간 정리) |
 |---|---|---|
-| 입력에 버블이 붙은 OR | NAND | A̅ + B̅ = ‾(AB) |
-| 입력에 버블이 붙은 AND | NOR | A̅ · B̅ = ‾(A + B) |
+| 입력에 버블이 붙은 OR | NAND | $`\mathrm{\overline{A} + \overline{B} = \overline{AB}}`$ |
+| 입력에 버블이 붙은 AND | NOR | $`\mathrm{\overline{A} \cdot  \overline{B} = \overline{A + B}}`$ |
 
 ### 기본 게이트의 NAND · NOR 회로
 
 | 기본 게이트 | NAND 게이트 표현 | NOR 게이트 표현 |
 |---|---|---|
-| NOT | 입력을 묶은 NAND 1개: ‾(A · A) = A̅ | 입력을 묶은 NOR 1개: ‾(A + A) = A̅ |
+| NOT | 입력을 묶은 NAND 1개: $`\mathrm{\overline{A \cdot  A} = \overline{A}}`$ | 입력을 묶은 NOR 1개: $`\mathrm{\overline{A + A} = \overline{A}}`$ |
 | AND | NAND → NAND 인버터 (2개) | A, B를 각각 NOR 인버터로 반전 → NOR (3개) |
 | OR | A, B를 각각 NAND 인버터로 반전 → NAND (3개) | NOR → NOR 인버터 (2개) |
 | XOR | NAND 4개: 첫 NAND(A, B)의 출력을 두 NAND에 나누어 A, B와 각각 넣고 마지막 NAND로 묶는다 | NOR 5개(XNOR 회로 뒤에 인버터) |
@@ -49,9 +49,9 @@ NOT 게이트를 간단하게 표현하는 동그라미 모양의 기호를 **�
 
 ![NAND 구현을 위한 카르노 맵](images/9-3-kmap-sop.svg)
 
-F = AB̅C̅ + A̅C̅D̅ + BD \
-= ‾‾(AB̅C̅ + A̅C̅D̅ + BD) \
-= ‾( ‾(AB̅C̅) · ‾(A̅C̅D̅) · ‾(BD) )
+$`\mathrm{F = A\overline{B}\overline{C} + \overline{A}\overline{C}\overline{D} + BD}`$ \
+$`\mathrm{= \overline{\overline{A\overline{B}\overline{C} + \overline{A}\overline{C}\overline{D} + BD}}}`$ \
+$`\mathrm{= \overline{\overline{A\overline{B}\overline{C}} \cdot  \overline{\overline{A}\overline{C}\overline{D}} \cdot  \overline{BD}}}`$
 
 - 이 식을 그대로 그리면 **1단의 AND를 NAND로, 2단의 OR를 NAND로** 바꾼 회로가 된다. AND-OR 2레벨 회로는 **NAND-NAND 2레벨 회로**와 같다.
 
@@ -60,13 +60,13 @@ F = AB̅C̅ + A̅C̅D̅ + BD \
 원래의 AND-OR 회로를 그린 다음, **AND 게이트 뒤쪽에 버블을 2개 붙여 이중부정**한다.
 
 1. AND 게이트 출력 쪽 버블 하나가 붙어 AND → **NAND**가 된다.
-2. OR 게이트 입력 쪽에 버블 3개가 붙어 "부정 입력 3개를 갖는 OR" 게이트가 된다. 이는 드모르간의 정리에 따라 **NAND**이다: A̅ + B̅ + C̅ = ‾(ABC)
+2. OR 게이트 입력 쪽에 버블 3개가 붙어 "부정 입력 3개를 갖는 OR" 게이트가 된다. 이는 드모르간의 정리에 따라 **NAND**이다: $`\mathrm{\overline{A} + \overline{B} + \overline{C} = \overline{ABC}}`$
 
 > **예제 6-10.** F = C̅D̅ + ABC̅ + A̅C + B̅C를 NAND 게이트만 사용해 설계하라.
 >
-> F = C̅D̅ + ABC̅ + A̅C + B̅C \
-> = ‾‾(C̅D̅ + ABC̅ + A̅C + B̅C) \
-> = ‾( ‾(C̅D̅) · ‾(ABC̅) · ‾(A̅C) · ‾(B̅C) )
+> $`\mathrm{F = \overline{C}\overline{D} + AB\overline{C} + \overline{A}C + \overline{B}C}`$ \
+> $`\mathrm{= \overline{\overline{\overline{C}\overline{D} + AB\overline{C} + \overline{A}C + \overline{B}C}}}`$ \
+> $`\mathrm{= \overline{\overline{\overline{C}\overline{D}} \cdot  \overline{AB\overline{C}} \cdot  \overline{\overline{A}C} \cdot  \overline{\overline{B}C}}}`$
 >
 > - (a) 원래 논리식은 AND 4개(C̅D̅, ABC̅, A̅C, B̅C)와 4입력 OR이다.
 > - (b) AND 출력에 버블을 붙이고 OR 입력에도 버블을 붙이면, AND 4개는 NAND 4개가 되고 부정 입력 OR는 4입력 NAND가 된다.
@@ -85,19 +85,19 @@ F = AB̅C̅ + A̅C̅D̅ + BD \
 
 또는 0을 묶어 F̅를 SOP로 나타낸 뒤 부정해 F를 만들 수 있다.
 
-F̅ = B̅C + CD̅ + A̅B̅D + ABD̅
+$`\mathrm{\overline{F} = \overline{B}C + C\overline{D} + \overline{A}\overline{B}D + AB\overline{D}}`$
 
-F = ‾F̅ = ‾(B̅C + CD̅ + A̅B̅D + ABD̅) \
-= ‾(B̅C) · ‾(CD̅) · ‾(A̅B̅D) · ‾(ABD̅) \
+$`\mathrm{F = \overline{\overline{F}} = \overline{\overline{B}C + C\overline{D} + \overline{A}\overline{B}D + AB\overline{D}}}`$ \
+$`\mathrm{= \overline{\overline{B}C} \cdot  \overline{C\overline{D}} \cdot  \overline{\overline{A}\overline{B}D} \cdot  \overline{AB\overline{D}}}`$ \
 = (B + C̅)(C̅ + D)(A + B + D̅)(A̅ + B̅ + D) ← 같은 POS
 
 이 식으로 OR-AND 회로를 그린 뒤, NAND 때와 같은 방법으로 **OR 게이트 뒤에 이중부정**을 한다.
 
-F = ‾‾F = ‾‾( (B + C̅)(C̅ + D)(A + B + D̅)(A̅ + B̅ + D) ) \
-= ‾( ‾(B + C̅) + ‾(C̅ + D) + ‾(A + B + D̅) + ‾(A̅ + B̅ + D) )
+$`\mathrm{F = \overline{\overline{F}} = \overline{\overline{(B + \overline{C})(\overline{C} + D)(A + B + \overline{D})(\overline{A} + \overline{B} + D)}}}`$ \
+$`\mathrm{= \overline{\overline{B + \overline{C}} + \overline{\overline{C} + D} + \overline{A + B + \overline{D}} + \overline{\overline{A} + \overline{B} + D}}}`$
 
 1. OR 게이트 출력 쪽 버블 하나가 붙어 OR → **NOR**가 된다.
-2. AND 게이트 앞쪽에 모두 NOT이 붙은 "부정 입력 AND"가 되는데, 이는 **NOR**와 같다: A̅B̅C̅ = ‾(A + B + C)
+2. AND 게이트 앞쪽에 모두 NOT이 붙은 "부정 입력 AND"가 되는데, 이는 **NOR**와 같다: $`\mathrm{\overline{A}\overline{B}\overline{C} = \overline{A + B + C}}`$
 3. 결과적으로 OR-AND 2레벨 회로는 **NOR-NOR 2레벨 회로**와 같다.
 
 > **예제 6-11.** 다음 진리표를 만족하는 회로를 NOR 게이트만으로 설계하라.
@@ -278,20 +278,20 @@ SOP를 맵에 옮긴 뒤 빈칸(0)을 묶는다.
 
 NAND만 쓸 때는 SOP를 이중부정해 AND-OR를 NAND-NAND로 바꾼다([2. NAND 게이트만 이용한 회로](#2-nand-게이트만-이용한-회로)).
 
-- ① F = ‾(‾(A̅B) · ‾(BD̅))
-- ② F = ‾(‾(AB) · ‾(BC̅) · ‾(BD̅))
-- ③ F = ‾(‾(A̅B) · ‾(AC))
-- ④ F = A + B + C + D = ‾(A̅ · B̅ · C̅ · D̅)
+- ① $`\mathrm{F = \overline{\overline{\overline{A}B} \cdot  \overline{B\overline{D}}}}`$
+- ② $`\mathrm{F = \overline{\overline{AB} \cdot  \overline{B\overline{C}} \cdot  \overline{B\overline{D}}}}`$
+- ③ $`\mathrm{F = \overline{\overline{\overline{A}B} \cdot  \overline{AC}}}`$
+- ④ $`\mathrm{F = A + B + C + D = \overline{\overline{A} \cdot  \overline{B} \cdot  \overline{C} \cdot  \overline{D}}}`$
 
 ![연습문제 17 NAND 게이트만으로 그린 회로](images/ex9-17-nand.svg)
 
 
 NOR만 쓸 때는 POS로 바꾼 뒤 이중부정해 OR-AND를 NOR-NOR로 바꾼다([3. NOR 게이트만 이용한 회로](#3-nor-게이트만-이용한-회로)).
 
-- ① F = B(A̅ + D̅) = ‾(B̅ + ‾(A̅ + D̅))
-- ② F = B(A + C̅ + D̅) = ‾(B̅ + ‾(A + C̅ + D̅))
-- ③ F = (A + B)(A̅ + C) = ‾(‾(A + B) + ‾(A̅ + C))
-- ④ F = ‾(‾(A + B + C + D)), 곧 4입력 NOR 뒤에 NOR 인버터를 붙인다.
+- ① $`\mathrm{F = B(\overline{A} + \overline{D}) = \overline{\overline{B} + \overline{\overline{A} + \overline{D}}}}`$
+- ② $`\mathrm{F = B(A + \overline{C} + \overline{D}) = \overline{\overline{B} + \overline{A + \overline{C} + \overline{D}}}}`$
+- ③ $`\mathrm{F = (A + B)(\overline{A} + C) = \overline{\overline{A + B} + \overline{\overline{A} + C}}}`$
+- ④ $`\mathrm{F = \overline{\overline{A + B + C + D}}}`$, 곧 4입력 NOR 뒤에 NOR 인버터를 붙인다.
 
 ![연습문제 17 NOR 게이트만으로 그린 회로](images/ex9-17-nor.svg)
 
@@ -304,8 +304,8 @@ NOR만 쓸 때는 POS로 바꾼 뒤 이중부정해 OR-AND를 NOR-NOR로 바꾼�
 
 <details><summary>풀이</summary>
 
-- ① A̅CD̅와 A̅C̅D̅(C̅D̅에 포함)를 묶으면 A̅D̅이므로 **F = AB̅ + A̅D̅ + C̅D̅**이고, F = ‾(‾(AB̅) · ‾(A̅D̅) · ‾(C̅D̅))이다. 맵에서 C̅D̅의 칸은 AB̅와 A̅D̅로 모두 덮이지 않으므로(m12) 세 항이 모두 필요하다.
-- ② 전개하면 A̅B + AB̅ + ACD이므로 F = ‾(‾(A̅B) · ‾(AB̅) · ‾(ACD))이다. ACD 대신 BCD를 써도 같은 함수가 된다.
+- ① A̅CD̅와 A̅C̅D̅(C̅D̅에 포함)를 묶으면 A̅D̅이므로 **F = AB̅ + A̅D̅ + C̅D̅**이고, $`\mathrm{F = \overline{\overline{A\overline{B}} \cdot  \overline{\overline{A}\overline{D}} \cdot  \overline{\overline{C}\overline{D}}}}`$이다. 맵에서 C̅D̅의 칸은 AB̅와 A̅D̅로 모두 덮이지 않으므로(m12) 세 항이 모두 필요하다.
+- ② 전개하면 A̅B + AB̅ + ACD이므로 $`\mathrm{F = \overline{\overline{\overline{A}B} \cdot  \overline{A\overline{B}} \cdot  \overline{ACD}}}`$이다. ACD 대신 BCD를 써도 같은 함수가 된다.
 
 반전 입력을 쓸 수 있으므로 인버터 없이 2단 NAND로 그린다.
 
@@ -323,9 +323,9 @@ NOR만 쓸 때는 POS로 바꾼 뒤 이중부정해 OR-AND를 NOR-NOR로 바꾼�
 
 NOR로 그리려면 0을 묶어 POS를 구한 뒤 이중부정한다.
 
-- ① AB̅ + ABD + ABD̅ = A이므로 F = A + A̅C̅D̅ + A̅BC̅ = A + C̅D̅ + BC̅이다. POS는 <b>F = (A + C̅)(A + B + D̅)</b>이고, F = ‾(‾(A + C̅) + ‾(A + B + D̅))이다.
-- ② BD + BCD̅ = B(D + C)이고 ABC̅D는 BD에 포함되므로 F = BC + BD이다. POS는 <b>F = B(C + D)</b>이고, F = ‾(B̅ + ‾(C + D))이다.
-- ③ SOP는 A̅D + B̅D̅이고, 무관항 m5, m6, m11, m15를 활용해 0을 묶으면 <b>F = (A̅ + D̅)(B̅ + D)</b>이다. F = ‾(‾(A̅ + D̅) + ‾(B̅ + D))이다.
+- ① AB̅ + ABD + ABD̅ = A이므로 F = A + A̅C̅D̅ + A̅BC̅ = A + C̅D̅ + BC̅이다. POS는 <b>F = (A + C̅)(A + B + D̅)</b>이고, $`\mathrm{F = \overline{\overline{A + \overline{C}} + \overline{A + B + \overline{D}}}}`$이다.
+- ② BD + BCD̅ = B(D + C)이고 ABC̅D는 BD에 포함되므로 F = BC + BD이다. POS는 <b>F = B(C + D)</b>이고, $`\mathrm{F = \overline{\overline{B} + \overline{C + D}}}`$이다.
+- ③ SOP는 A̅D + B̅D̅이고, 무관항 m5, m6, m11, m15를 활용해 0을 묶으면 <b>F = (A̅ + D̅)(B̅ + D)</b>이다. $`\mathrm{F = \overline{\overline{\overline{A} + \overline{D}} + \overline{\overline{B} + D}}}`$이다.
 
 ![연습문제 19 NOR 게이트만으로 그린 회로](images/ex9-19-ans.svg)
 
@@ -383,7 +383,7 @@ NOR로 그리려면 0을 묶어 POS를 구한 뒤 이중부정한다.
 
 <details><summary>정답과 풀이</summary>
 
-**③** — 앞의 두 NAND는 인버터이므로 Y = ‾(A̅ · B̅) = A + B이다([기본 게이트의 NAND · NOR 회로](#기본-게이트의-nand--nor-회로)).
+**③** — 앞의 두 NAND는 인버터이므로 $`\mathrm{Y = \overline{\overline{A} \cdot  \overline{B}} = A + B}`$이다([기본 게이트의 NAND · NOR 회로](#기본-게이트의-nand--nor-회로)).
 
 </details>
 
@@ -395,7 +395,7 @@ NOR로 그리려면 0을 묶어 POS를 구한 뒤 이중부정한다.
 
 <details><summary>정답과 풀이</summary>
 
-**①** — Y = ‾((A̅ + B) · B̅) = ‾(A̅B̅) = A + B이다. A + B는 인버터 NAND 2개 뒤에 NAND를 붙여 만들므로 ①이다.
+**①** — $`\mathrm{Y = \overline{(\overline{A} + B) \cdot  \overline{B}} = \overline{\overline{A}\overline{B}} = A + B}`$이다. A + B는 인버터 NAND 2개 뒤에 NAND를 붙여 만들므로 ①이다.
 
 </details>
 
@@ -408,13 +408,13 @@ NOR로 그리려면 0을 묶어 POS를 구한 뒤 이중부정한다.
 
 <details><summary>정답과 풀이</summary>
 
-**②** — Y = ‾(‾(A + B) + ‾(C + D))이므로 NOR(A, B), NOR(C, D)와 이 둘을 받는 NOR로 3개가 필요하다.
+**②** — $`\mathrm{Y = \overline{\overline{A + B} + \overline{C + D}}}`$이므로 NOR(A, B), NOR(C, D)와 이 둘을 받는 NOR로 3개가 필요하다.
 
 </details>
 
 **79.** 입력이 A, B, C인 다음 논리식을 입력이 2개인 NAND 게이트만으로 구성할 경우 최소 몇 개의 NAND 게이트가 필요한가?
 
-F = A̅B̅C + AB̅C + ABC
+$`\mathrm{F = \overline{A}\overline{B}C + A\overline{B}C + ABC}`$
 
 ① 6개 \
 ② 5개 \
@@ -423,11 +423,11 @@ F = A̅B̅C + AB̅C + ABC
 
 <details><summary>정답과 풀이</summary>
 
-**③** — 간소화하면 F = B̅C + AC = C(A + B̅)이다. A + B̅ = ‾(A̅B)이므로 NAND(A, A)로 A̅를 만들고 NAND(A̅, B)로 A + B̅를 얻는다(2개). 여기에 C를 AND하려면 NAND와 인버터 NAND가 필요하므로(2개) 모두 4개이다.
+**③** — 간소화하면 F = B̅C + AC = C(A + B̅)이다. $`\mathrm{A + \overline{B} = \overline{\overline{A}B}}`$이므로 NAND(A, A)로 A̅를 만들고 NAND(A̅, B)로 A + B̅를 얻는다(2개). 여기에 C를 AND하려면 NAND와 인버터 NAND가 필요하므로(2개) 모두 4개이다.
 
 </details>
 
-**80.** 불 함수가 F = A(B + CD) + ‾(BC)일 때, NAND 게이트만을 사용해 조합논리회로를 구성한다면 필요한 게이트의 수는? 단, 모든 NAND 게이트는 2입력 NAND 게이트이다.
+**80.** 불 함수가 $`\mathrm{F = A(B + CD) + \overline{BC}}`$일 때, NAND 게이트만을 사용해 조합논리회로를 구성한다면 필요한 게이트의 수는? 단, 모든 NAND 게이트는 2입력 NAND 게이트이다.
 
 ① 6개 \
 ② 7개 \
@@ -440,13 +440,13 @@ F = A̅B̅C + AB̅C + ABC
 
 식의 모양 그대로 2입력 NAND로 옮기면 다음 7개이다.
 
-- ‾(CD): NAND(C, D) 1개
+- $`\mathrm{\overline{CD}}`$: NAND(C, D) 1개
 - B̅: NAND(B, B) 1개
-- B + CD = ‾(B̅ · ‾(CD)): 1개
-- ‾(A(B + CD)): 1개
-- ‾(BC): NAND(B, C) 1개
-- BC: ‾(BC)를 반전하는 NAND 1개
-- F = ‾(‾(A(B + CD)) · BC): 1개
+- $`\mathrm{B + CD = \overline{\overline{B} \cdot  \overline{CD}}}`$: 1개
+- $`\mathrm{\overline{A(B + CD)}}`$: 1개
+- $`\mathrm{\overline{BC}}`$: NAND(B, C) 1개
+- BC: $`\mathrm{\overline{BC}}`$를 반전하는 NAND 1개
+- $`\mathrm{F = \overline{\overline{A(B + CD)} \cdot  BC}}`$: 1개
 
 </details>
 
@@ -461,13 +461,13 @@ F₁ = AB + CD  F₂ = AB  F₃ = ABC
 
 <details><summary>정답과 풀이</summary>
 
-**③** — F₁ = ‾(‾(AB) · ‾(CD))는 NAND 3개이다. F₂는 F₁에서 만든 ‾(AB)를 반전해 1개, F₃ = AB · C는 F₂와 C를 NAND한 뒤 반전해 2개이다. 게이트를 함께 쓰면 3 + 1 + 2 = 6개이다.
+**③** — $`\mathrm{F_{1} = \overline{\overline{AB} \cdot  \overline{CD}}}`$는 NAND 3개이다. F₂는 F₁에서 만든 $`\mathrm{\overline{AB}}`$를 반전해 1개, F₃ = AB · C는 F₂와 C를 NAND한 뒤 반전해 2개이다. 게이트를 함께 쓰면 3 + 1 + 2 = 6개이다.
 
 </details>
 
 **82.** 다음의 논리식을 최소의 NAND 게이트만으로 구성하기 위해 필요로 하는 NAND 게이트의 종류와 개수가 옳은 것은? 단, 인버터는 2입력 NAND 게이트를 사용한다.
 
-Y = ABC + AB̅C + A̅B̅
+$`\mathrm{Y = ABC + A\overline{B}C + \overline{A}\overline{B}}`$
 
 ① 2입력 NAND 3개, 3입력 NAND 4개 \
 ② 2입력 NAND 3개, 3입력 NAND 3개 \
@@ -482,14 +482,14 @@ Y = ABC + AB̅C + A̅B̅
 
 **83.** 불 함수 f = wx + x̅y + z를 NAND 게이트로 구성하기 위한 식은?
 
-① f = ‾(‾(wx) · ‾(x̅y) · z̅) \
-② f = ‾(wx) · (x̅ · y̅) · z̅ \
-③ f = ‾(‾(wx) + (x̅ · y̅) + z̅) \
-④ f = ‾(wx) + (x̅ · y̅) + z̅
+① $`\mathrm{f = \overline{\overline{wx} \cdot  \overline{\overline{x}y} \cdot  \overline{z}}}`$ \
+② $`\mathrm{f = \overline{wx} \cdot  (\overline{x} \cdot  \overline{y}) \cdot  \overline{z}}`$ \
+③ $`\mathrm{f = \overline{\overline{wx} + (\overline{x} \cdot  \overline{y}) + \overline{z}}}`$ \
+④ $`\mathrm{f = \overline{wx} + (\overline{x} \cdot  \overline{y}) + \overline{z}}`$
 
 <details><summary>정답과 풀이</summary>
 
-**①** — 이중부정한 뒤 드모르간의 정리를 적용하면 f = ‾(‾(wx + x̅y + z)) = ‾(‾(wx) · ‾(x̅y) · z̅)이다. 한 변수 항 z는 NAND를 거치지 않고 반전해 넣는다.
+**①** — 이중부정한 뒤 드모르간의 정리를 적용하면 $`\mathrm{f = \overline{\overline{wx + \overline{x}y + z}} = \overline{\overline{wx} \cdot  \overline{\overline{x}y} \cdot  \overline{z}}}`$이다. 한 변수 항 z는 NAND를 거치지 않고 반전해 넣는다.
 
 </details>
 
@@ -497,14 +497,14 @@ Y = ABC + AB̅C + A̅B̅
 
 ![NAND 게이트 6개로 된 회로](images/gi9-84.svg)
 
-① F = A̅B + AB̅ + ‾(AB) \
+① $`\mathrm{F = \overline{A}B + A\overline{B} + \overline{AB}}`$ \
 ② F = AB̅ + A̅B̅ + A̅C \
 ③ F = AB + B̅C + AC̅ \
-④ F = ‾(AB) + BC̅ + A̅C
+④ $`\mathrm{F = \overline{AB} + B\overline{C} + \overline{A}C}`$
 
 <details><summary>정답과 풀이</summary>
 
-**②** — 앞의 두 NAND는 A̅, B̅를 만든다. 가운데 NAND 3개의 출력은 ‾(AB̅), ‾(B̅A̅), ‾(A̅C)이고, 이를 받는 3입력 NAND의 출력은 F = AB̅ + A̅B̅ + A̅C이다.
+**②** — 앞의 두 NAND는 A̅, B̅를 만든다. 가운데 NAND 3개의 출력은 $`\mathrm{\overline{A\overline{B}}, \overline{\overline{B}\overline{A}}, \overline{\overline{A}C}}`$이고, 이를 받는 3입력 NAND의 출력은 F = AB̅ + A̅B̅ + A̅C이다.
 
 </details>
 
@@ -516,7 +516,7 @@ Y = ABC + AB̅C + A̅B̅
 
 <details><summary>정답과 풀이</summary>
 
-**③** — Y = A̅B̅(C + D) = ‾(A + B) · (C + D)이다. ‾(A + B)는 NOR(A, B)이고, AND를 NOR로 바꾸려면 두 입력을 반전해야 하므로 Y = ‾((A + B) + ‾(C + D))이다. 따라서 NOR(A, B) 뒤에 인버터 NOR를 붙여 A + B를 만들고, NOR(C, D)와 함께 마지막 NOR에 넣은 ③이다.
+**③** — $`\mathrm{Y = \overline{A}\overline{B}(C + D) = \overline{A + B} \cdot  (C + D)}`$이다. $`\mathrm{\overline{A + B}}`$는 NOR(A, B)이고, AND를 NOR로 바꾸려면 두 입력을 반전해야 하므로 $`\mathrm{Y = \overline{(A + B) + \overline{C + D}}}`$이다. 따라서 NOR(A, B) 뒤에 인버터 NOR를 붙여 A + B를 만들고, NOR(C, D)와 함께 마지막 NOR에 넣은 ③이다.
 
 </details>
 

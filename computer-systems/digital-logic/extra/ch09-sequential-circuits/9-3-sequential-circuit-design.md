@@ -135,9 +135,9 @@ stateDiagram-v2
 
 다음 상태 값이 1인 항으로 SOP를 만들면
 
-A(t+1) = DA = A̅Bx + AB̅x + ABx \
-B(t+1) = DB = A̅B̅x + A̅Bx \
-y = A̅Bx̅ + AB̅x̅ + ABx̅
+$`\mathrm{A(t+1) = DA = \overline{A}Bx + A\overline{B}x + ABx}`$ \
+$`\mathrm{B(t+1) = DB = \overline{A}\overline{B}x + \overline{A}Bx}`$ \
+$`\mathrm{y = \overline{A}B\overline{x} + A\overline{B}\overline{x} + AB\overline{x}}`$
 
 이고, 카르노 맵으로 간소화하면 다음과 같다.
 
