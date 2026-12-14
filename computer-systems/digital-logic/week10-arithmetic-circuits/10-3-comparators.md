@@ -37,7 +37,7 @@ A = A₂A₁, B = B₂B₁을 비교한다. 진리표의 16행을 4변수 카르
 
 F₁의 정리 과정은 다음과 같다.
 
-F₁ = A̅₂B̅₂(A̅₁B̅₁ + A₁B₁) + A₂B₂(A₁B₁ + A̅₁B̅₁) \
+![F₁ = A̅₂B̅₂(A̅₁B̅₁ + A₁B₁) + A₂B₂(A₁B₁ + A̅₁B̅₁)](images/eq/8b65d21703.svg) \
 ![= A̅₂B̅₂ · ‾(A₁ ⊕ B₁) + A₂B₂ · ‾(A₁ ⊕ B₁)](images/eq/372ba44d06.svg) \
 ![= (A̅₂B̅₂ + A₂B₂) · ‾(A₁ ⊕ B₁)](images/eq/fc19286def.svg) \
 ![= ‾(A₂ ⊕ B₂) · ‾(A₁ ⊕ B₁)](images/eq/95ffce5329.svg)

@@ -97,15 +97,15 @@ stateDiagram-v2
 
 다음 상태가 1인 항을 최소항으로 하는 곱의 합(sum of product)으로 상태 방정식을 구한다.
 
-A(t+1) = A̅Bx̅ + AB̅x̅ + AB̅x + ABx \
-= (Bx̅)A̅ + (B̅x̅ + B̅x + Bx)A \
+![A(t+1) = A̅Bx̅ + AB̅x̅ + AB̅x + ABx](images/eq/c2ae0405d1.svg) \
+![= (Bx̅)A̅ + (B̅x̅ + B̅x + Bx)A](images/eq/557d82267c.svg) \
 ![= (Bx̅)A̅ + ‾‾(B̅x̅ + B̅x + Bx)·A](images/eq/badfcc4a18.svg)
 
 → JA = Bx̅ \
 ![KA = ‾(B̅x̅ + B̅x + Bx) = ‾(B̅(x̅ + x) + (B̅ + B)x) = ‾(B̅ + x) = Bx̅](images/eq/cababf1f57.svg)
 
-B(t+1) = A̅B̅x̅ + AB̅x̅ + A̅Bx + ABx \
-= (A̅x̅ + Ax̅)B̅ + (A̅x + Ax)B \
+![B(t+1) = A̅B̅x̅ + AB̅x̅ + A̅Bx + ABx](images/eq/5df9dd9408.svg) \
+![= (A̅x̅ + Ax̅)B̅ + (A̅x + Ax)B](images/eq/698ada401f.svg) \
 ![= (A̅x̅ + Ax̅)B̅ + ‾‾(A̅x + Ax)·B](images/eq/5faf8820fc.svg)
 
 → JB = A̅x̅ + Ax̅ = (A̅ + A)x̅ = x̅ \

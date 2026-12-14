@@ -49,7 +49,7 @@ NOT 게이트를 간단하게 표현하는 동그라미 모양의 기호를 **�
 
 ![NAND 구현을 위한 카르노 맵](images/9-3-kmap-sop.svg)
 
-F = AB̅C̅ + A̅C̅D̅ + BD \
+![F = AB̅C̅ + A̅C̅D̅ + BD](images/eq/9ddb115338.svg) \
 ![= ‾‾(AB̅C̅ + A̅C̅D̅ + BD)](images/eq/77a82c2a66.svg) \
 ![= ‾( ‾(AB̅C̅) · ‾(A̅C̅D̅) · ‾(BD) )](images/eq/a0c0946f71.svg)
 
@@ -64,7 +64,7 @@ F = AB̅C̅ + A̅C̅D̅ + BD \
 
 > **예제 6-10.** F = C̅D̅ + ABC̅ + A̅C + B̅C를 NAND 게이트만 사용해 설계하라.
 >
-> F = C̅D̅ + ABC̅ + A̅C + B̅C \
+> ![F = C̅D̅ + ABC̅ + A̅C + B̅C](images/eq/e00670f6d2.svg) \
 > ![= ‾‾(C̅D̅ + ABC̅ + A̅C + B̅C)](images/eq/3d93311233.svg) \
 > ![= ‾( ‾(C̅D̅) · ‾(ABC̅) · ‾(A̅C) · ‾(B̅C) )](images/eq/d244ae2cff.svg)
 >

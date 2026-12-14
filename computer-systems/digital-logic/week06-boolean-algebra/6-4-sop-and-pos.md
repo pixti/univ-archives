@@ -29,6 +29,8 @@ SOP의 여러 가지 예:
 
 SOP 형태의 논리식은 **AND-OR 2레벨 회로**로 나타낸다. **레벨**(level)이란 입력단에서 출력단까지 거치는 최대 게이트 수를 뜻한다. 예를 들어 F = A̅BC + B̅D + A̅C는 AND 3개와 OR 1개의 2레벨 회로이다([6-3](6-3-circuit-expression-conversion.md#2단계-회로의-예)).
 
+![SOP F = A̅C + B̅D의 AND-OR 2레벨 회로](images/6-4-sop-and-or.svg)
+
 ### 최소항 (minterm)
 
 - **표준 곱의 항**(standard product term)이란 함수의 **모든 변수를 포함**하고 있는 곱의 항이다. 이것을 **최소항**이라 한다.
@@ -149,6 +151,8 @@ POS의 여러 가지 예:
 - A + B (합의 항이 하나인 경우)
 - A
 
+![POS F = (A + B)(A + C)의 OR-AND 2레벨 회로](images/6-4-pos-or-and.svg)
+
 ### 최대항 (maxterm)
 
 - **표준 합의 항**, 즉 모든 변수를 포함하는 OR 항을 **최대항**이라 한다. A, B, C, D 변수에서 A̅ + B + C + D̅, A + B + C + D가 표준 합의 항이다.
@@ -242,8 +246,8 @@ $$
 
 F를 최소항식으로 나타낸 뒤 **이중부정**하고 안쪽에 드모르간의 정리를 적용하면 최대항식이 나온다.
 
-F(A, B, C) = Σm(1, 2, 3, 4, 5) \
-= A̅B̅C + A̅BC̅ + A̅BC + AB̅C̅ + AB̅C \
+![F(A, B, C) = Σm(1, 2, 3, 4, 5)](images/eq/01de25e509.svg) \
+![= A̅B̅C + A̅BC̅ + A̅BC + AB̅C̅ + AB̅C](images/eq/2d32782749.svg) \
 ![= ‾‾(A̅B̅C + A̅BC̅ + A̅BC + AB̅C̅ + AB̅C)](images/eq/dee72888da.svg) \
 ![= ‾( ‾(A̅B̅C) · ‾(A̅BC̅) · ‾(A̅BC) · ‾(AB̅C̅) · ‾(AB̅C) )](images/eq/5ebd471259.svg) \
 ![= ‾( (A + B + C̅)(A + B̅ + C)(A + B̅ + C̅)(A̅ + B + C)(A̅ + B + C̅) )](images/eq/726585ca54.svg) \
@@ -265,7 +269,7 @@ $$
 
 > **예제 5-9.** F(A, B, C) = ΠM(0, 2, 3, 7)을 최소항식으로 바꾸고, F̅도 최소항식과 최대항식으로 나타내라.
 >
-> F = ΠM(0, 2, 3, 7) = (A + B + C)(A + B̅ + C)(A + B̅ + C̅)(A̅ + B̅ + C̅) \
+> ![F = ΠM(0, 2, 3, 7) = (A + B + C)(A + B̅ + C)(A + B̅ + C̅)(A̅ + B̅ + C̅)](images/eq/5e6fde86d7.svg) \
 > ![= ‾‾( (A + B + C)(A + B̅ + C)(A + B̅ + C̅)(A̅ + B̅ + C̅) )](images/eq/180cacb571.svg) \
 > ![= ‾( A̅B̅C̅ + A̅BC̅ + A̅BC + ABC ) = ‾Σm(0, 2, 3, 7)](images/eq/f68c9c9464.svg) \
 > = Σm(1, 4, 5, 6) \

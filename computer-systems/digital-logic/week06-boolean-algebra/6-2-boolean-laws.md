@@ -57,12 +57,14 @@
 
 | 번호 | 법칙 | 이름 |
 |:-:|---|---|
-| ⓰ | (A + B)̅ = A̅ · B̅ | 드모르간의 정리(De Morgan's theorem) |
-| ⓱ | (A · B)̅ = A̅ + B̅ | 드모르간의 정리 |
+| ⓰ | ![‾(A + B) = A̅ · B̅](images/eq/4cbcd6f6c3.svg) | 드모르간의 정리(De Morgan's theorem) |
+| ⓱ | ![‾(A · B) = A̅ + B̅](images/eq/124c70d8cf.svg) | 드모르간의 정리 |
 | ⓲ | A + A · B = A | 흡수 법칙(absorptive law) |
 | ⓳ | A · (A + B) = A | 흡수 법칙 |
 | ⓴ | AB + BC + A̅C = AB + A̅C | 합의의 정리(consensus theorem) |
 | ㉑ | (A + B)(B + C)(A̅ + C) = (A + B)(A̅ + C) | 합의의 정리 |
+
+![드모르간의 정리를 게이트로: NAND는 입력에 버블이 붙은 OR와 같고, NOR는 입력에 버블이 붙은 AND와 같다](images/6-2-demorgan-gates.svg)
 
 ### 쌍대성
 
@@ -94,7 +96,7 @@ A + B · C = (A + B) · (A + C)는 일반 수학식과 헷갈려 잘못된 식�
 
 ### 드모르간의 정리 ⓰
 
-| A | B | A + B | **(A + B)̅** | A̅ | B̅ | **A̅ · B̅** |
+| A | B | A + B | **![‾(A + B)](images/eq/e5d695a996.svg)** | A̅ | B̅ | **A̅ · B̅** |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | 0 | 0 | 0 | **1** | 1 | 1 | **1** |
 | 0 | 1 | 1 | **0** | 1 | 0 | **0** |
@@ -107,9 +109,9 @@ A + B · C = (A + B) · (A + C)는 일반 수학식과 헷갈려 잘못된 식�
 
 | 구분 | 식 |
 |---|---|
-| 3항 | (A + B + C)̅ = A̅ · B̅ · C̅, (A · B · C)̅ = A̅ + B̅ + C̅ |
-| 4항 | (A + B + C + D)̅ = A̅ · B̅ · C̅ · D̅, (A · B · C · D)̅ = A̅ + B̅ + C̅ + D̅ |
-| 일반식 | (A₁ + A₂ + … + Aₙ)̅ = A̅₁ · A̅₂ · … · A̅ₙ, (A₁ · A₂ · … · Aₙ)̅ = A̅₁ + A̅₂ + … + A̅ₙ |
+| 3항 | ![‾(A + B + C) = A̅ · B̅ · C̅, ‾(A · B · C) = A̅ + B̅ + C̅](images/eq/9f10355d00.svg) |
+| 4항 | ![‾(A + B + C + D) = A̅ · B̅ · C̅ · D̅, ‾(A · B · C · D) = A̅ + B̅ + C̅ + D̅](images/eq/48ab9dc579.svg) |
+| 일반식 | ![‾(A₁ + A₂ + … + Aₙ) = A̅₁ · A̅₂ · … · A̅ₙ, ‾(A₁ · A₂ · … · Aₙ) = A̅₁ + A̅₂ + … + A̅ₙ](images/eq/d2d07feded.svg) |
 
 - 이 관계 덕분에 NAND = 입력을 부정한 OR, NOR = 입력을 부정한 AND로 볼 수 있다. [9-3](../week09-kmap-and-gate-conversion/9-3-nand-nor-conversion.md)의 NAND · NOR 변환은 이 정리를 회로에 적용한 것이다.
 
@@ -123,13 +125,13 @@ A + B · C = (A + B) · (A + C)는 일반 수학식과 헷갈려 잘못된 식�
 
 ③ ![‾((A + B)·C̅·D + E + F̅) = ‾((A + B)·C̅·D) · E̅ · F](images/eq/a380038328.svg) \
 ![= (‾(A + B) + C + D̅) · E̅ · F](images/eq/8edc797459.svg) \
-= (A̅B̅ + C + D̅) · E̅ · F = A̅B̅E̅F + CE̅F + D̅E̅F
+![= (A̅B̅ + C + D̅) · E̅ · F = A̅B̅E̅F + CE̅F + D̅E̅F](images/eq/16d6c1aa53.svg)
 
 ④ ![‾( ‾(AB) · (CD + E̅F̅) · (‾(AB) + ‾(CD)) )](images/eq/492d07e494.svg) \
 ![= AB + ‾(CD + E̅F̅) + ‾(‾(AB) + ‾(CD))](images/eq/90c1bfae08.svg) \
 ![= AB + ‾(CD)·‾(E̅F̅) + AB·CD](images/eq/a4ada8a067.svg) \
-= AB + (C̅ + D̅)(E + F) + ABCD \
-= AB + C̅E + C̅F + D̅E + D̅F + ABCD
+![= AB + (C̅ + D̅)(E + F) + ABCD](images/eq/a1fd44cb1a.svg) \
+![= AB + C̅E + C̅F + D̅E + D̅F + ABCD](images/eq/19329e5bed.svg)
 
 - ④의 ABCD는 흡수 법칙 ⓲(AB + AB·CD = AB)으로 더 지울 수 있다.
 
@@ -186,11 +188,11 @@ A + B · C = (A + B) · (A + C)는 일반 수학식과 헷갈려 잘못된 식�
 >
 > - (a) F = A̅BC̅ + A̅B̅C
 >
->   F̅ = (A̅BC̅)̅ · (A̅B̅C)̅ = (A + B̅ + C)(A + B + C̅)
+>   ![F̅ = ‾(A̅BC̅) · ‾(A̅B̅C) = (A + B̅ + C)(A + B + C̅)](images/eq/febc311ffe.svg)
 >
 > - (b) F = A(B̅C̅ + BC)
 >
->   F̅ = A̅ + (B̅C̅ + BC)̅ = A̅ + (B̅C̅)̅ · (BC)̅ = A̅ + (B + C)(B̅ + C̅) = A̅ + BC̅ + B̅C
+>   ![F̅ = A̅ + ‾(B̅C̅ + BC) = A̅ + ‾(B̅C̅) · ‾(BC) = A̅ + (B + C)(B̅ + C̅) = A̅ + BC̅ + B̅C](images/eq/161fdbd412.svg)
 >
 > 💡 부정을 구할 때는 **쌍대를 구한 뒤 각 변수를 부정**하면 된다(AND ↔ OR, 변수 ↔ 보수).
 

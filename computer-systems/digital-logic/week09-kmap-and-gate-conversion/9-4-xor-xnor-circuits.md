@@ -15,30 +15,30 @@
 이 맵의 논리식은 다음과 같이 XOR 식으로 바꿀 수 있다.
 
 **3변수** \
-F = A̅B̅C + A̅BC̅ + AB̅C̅ + ABC \
-= A̅(B̅C + BC̅) + A(B̅C̅ + BC) \
+![F = A̅B̅C + A̅BC̅ + AB̅C̅ + ABC](images/eq/b9f55a42fb.svg) \
+![= A̅(B̅C + BC̅) + A(B̅C̅ + BC)](images/eq/863026bb4b.svg) \
 ![= A̅(B ⊕ C) + A · ‾(B ⊕ C)](images/eq/fc36e4ba31.svg) \
-= A ⊕ (B ⊕ C) = A ⊕ B ⊕ C
+![= A ⊕ (B ⊕ C) = A ⊕ B ⊕ C](images/eq/2529dab1d8.svg)
 
 **4변수** \
-F = A̅B̅(C̅D + CD̅) + A̅B(C̅D̅ + CD) + AB̅(C̅D̅ + CD) + AB(C̅D + CD̅) \
+![F = A̅B̅(C̅D + CD̅) + A̅B(C̅D̅ + CD) + AB̅(C̅D̅ + CD) + AB(C̅D + CD̅)](images/eq/145c58d9ca.svg) \
 ![= A̅B̅(C ⊕ D) + A̅B · ‾(C ⊕ D) + AB̅ · ‾(C ⊕ D) + AB(C ⊕ D)](images/eq/d65949f122.svg) \
 ![= (A̅B̅ + AB)(C ⊕ D) + (A̅B + AB̅) · ‾(C ⊕ D)](images/eq/348ea80ee1.svg) \
 ![= ‾(A ⊕ B)(C ⊕ D) + (A ⊕ B) · ‾(C ⊕ D)](images/eq/2bd7767734.svg) \
-= A ⊕ B ⊕ C ⊕ D
+![= A ⊕ B ⊕ C ⊕ D](images/eq/220b33797c.svg)
 
 ## 2. XNOR의 카르노 맵
 
 XNOR는 XOR와 반대로 1의 개수가 짝수일 때 1이므로, 카르노 맵에서도 **XOR와 반대 칸**에 1이 배치된다.
 
 **3변수** \
-F = A̅B̅C̅ + A̅BC + AB̅C + ABC̅ \
-= A̅(B̅C̅ + BC) + A(B̅C + BC̅) \
+![F = A̅B̅C̅ + A̅BC + AB̅C + ABC̅](images/eq/46baeec17c.svg) \
+![= A̅(B̅C̅ + BC) + A(B̅C + BC̅)](images/eq/e382eedf46.svg) \
 ![= A̅ · ‾(B ⊕ C) + A(B ⊕ C)](images/eq/dc0ec1dc63.svg) \
 ![= ‾(A ⊕ B ⊕ C) = A ⊙ B ⊙ C](images/eq/eb6e6d4eee.svg)
 
 **4변수** \
-F = A̅B̅(C̅D̅ + CD) + A̅B(C̅D + CD̅) + AB̅(C̅D + CD̅) + AB(C̅D̅ + CD) \
+![F = A̅B̅(C̅D̅ + CD) + A̅B(C̅D + CD̅) + AB̅(C̅D + CD̅) + AB(C̅D̅ + CD)](images/eq/a973076476.svg) \
 ![= ‾(A ⊕ B ⊕ C ⊕ D) = A ⊙ B ⊙ C ⊙ D](images/eq/71f5884cb9.svg)
 
 - ⚠ **주의:** 짝수 개 변수의 XNOR 연쇄는 성질이 다르다. 3변수에서는 A ⊙ B ⊙ C = A ⊕ B ⊕ C이고, ![‾(A ⊕ B ⊕ C)](images/eq/d50e183ff1.svg)와 다르다([4-4 예제 4-11](../week04-logic-gates/4-4-exclusive-gates.md#2-xnor-게이트)). 교재는 ![‾(A ⊕ B ⊕ C)](images/eq/d50e183ff1.svg)를 A ⊙ B ⊙ C로 표기했는데, 여기서 ⊙는 "XOR 전체의 부정"이라는 뜻으로 읽어야 한다.
@@ -94,12 +94,14 @@ $$
 
 - 첫 NAND로 ![‾(AB)](images/eq/051212af74.svg)를 만들고, 그 출력을 A, B와 각각 NAND한 뒤, 두 출력을 다시 NAND하면 된다. **NAND 4개**로 XOR가 된다([9-3](9-3-nand-nor-conversion.md#기본-게이트의-nand--nor-회로)의 표와 같다).
 
+![NAND 게이트 4개로 만든 XOR 회로](images/9-4-nand-xor.svg)
+
 > **예제 6-13.** NOR 게이트 4개로 이루어진 다음 회로는 어떤 게이트와 같은가? 첫 NOR에 A, B를 넣고, 그 출력을 A, B와 각각 NOR한 뒤, 두 출력을 다시 NOR한다.
 >
 > ![F = ‾( ‾(A + ‾(A + B)) + ‾(B + ‾(A + B)) )](images/eq/7c9c15fa6c.svg) \
 > ![= ‾‾(A + ‾(A + B)) · ‾‾(B + ‾(A + B))](images/eq/add1648872.svg) \
 > ![= (A + ‾(A + B)) · (B + ‾(A + B))](images/eq/5b784a834b.svg) \
-> = (A + A̅B̅) · (B + A̅B̅) \
+> ![= (A + A̅B̅) · (B + A̅B̅)](images/eq/e016190ec4.svg) \
 > = (A + B̅)(A̅ + B) ← A + A̅B̅ = A + B̅ \
 > = AB + A̅B̅ = A ⊙ B
 >

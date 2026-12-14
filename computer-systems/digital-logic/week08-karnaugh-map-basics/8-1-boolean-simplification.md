@@ -89,9 +89,9 @@ F(A, B, C) = Σm(0, 1, 3, 5, 7) \
 F̅는 F의 부정이므로 결과가 0인 항을 고른다. 이번에는 m₆ = ABC̅를 한 번 더 쓴다.
 
 ![F̅(A, B, C) = ‾Σm(0, 1, 3, 5, 7) = Σm(2, 4, 6)](images/eq/76413ae05f.svg) \
-= A̅BC̅ + AB̅C̅ + ABC̅ \
-= A̅BC̅ + ABC̅ + ABC̅ + AB̅C̅ \
-= BC̅(A̅ + A) + AC̅(B + B̅) = BC̅ + AC̅ = (A + B)C̅
+![= A̅BC̅ + AB̅C̅ + ABC̅](images/eq/117b5cf593.svg) \
+![= A̅BC̅ + ABC̅ + ABC̅ + AB̅C̅](images/eq/5317bebb10.svg) \
+![= BC̅(A̅ + A) + AC̅(B + B̅) = BC̅ + AC̅ = (A + B)C̅](images/eq/cb7ac5cedd.svg)
 
 - 확인: 드모르간으로 F = A̅B̅ + C를 부정하면 F̅ = (A + B)C̅이다. 둘이 일치한다.
 

@@ -79,10 +79,10 @@ flowchart LR
 
 **XNOR**(eXclusive NOR) **게이트**는 **짝수 개의 1**이 입력되면 출력이 1이 되고, 그렇지 않으면 0이 된다. XOR 게이트에 NOT 게이트를 연결한 것이므로 출력이 XOR와 반대이다. 2입력이면 "두 입력이 **같으면** 1, 다르면 0"이다. 그래서 **일치 회로**(동치 게이트)라고도 한다.
 
-- 불 대수식: **F = A̅B̅ + AB = A'B' + AB = (A ⊕ B)̅ = A ⊙ B**
+- 불 대수식: **![F = A̅B̅ + AB = A'B' + AB = ‾(A ⊕ B) = A ⊙ B](images/eq/23123a6920.svg)**
 - IC 칩: **74266** (2입력 XNOR 4개)
 
-| A | B | F = (A ⊕ B)̅ |
+| A | B | ![F = ‾(A ⊕ B)](images/eq/3c859b9ca1.svg) |
 |:-:|:-:|:-:|
 | 0 | 0 | 1 |
 | 0 | 1 | 0 |
@@ -96,7 +96,7 @@ flowchart LR
 
 ### 3입력 XNOR 게이트
 
-| A | B | C | F = (A ⊕ B ⊕ C)̅ |
+| A | B | C | ![F = ‾(A ⊕ B ⊕ C)](images/eq/221c49e2c6.svg) |
 |:-:|:-:|:-:|:-:|
 | 0 | 0 | 0 | 1 |
 | 0 | 0 | 1 | 0 |
@@ -109,7 +109,7 @@ flowchart LR
 
 > **예제 4-11.** 2입력 게이트로 3입력 XNOR 게이트를 구성하라.
 >
-> | A | B | C | (a) ① = A ⊕ B | (a) F = (① ⊕ C)̅ | (b) ② = (A ⊕ B)̅ | (b) F = (② ⊕ C)̅ |
+> | A | B | C | (a) ① = A ⊕ B | (a) F = ![‾(① ⊕ C)](images/eq/cd66821498.svg) | (b) ② ![= ‾(A ⊕ B)](images/eq/a971fac790.svg) | (b) F = ![‾(② ⊕ C)](images/eq/7993b54dd2.svg) |
 > |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 > | 0 | 0 | 0 | 0 | **1** | 1 | 0 |
 > | 0 | 0 | 1 | 0 | **0** | 1 | 1 |
@@ -148,10 +148,10 @@ flowchart LR
 | 버퍼 | A | 입력이 1 | 0, 1 (1입력) | 7407 |
 | AND | AB | 모두 1 | 0, 0, 0, 1 | 7408, 7411 |
 | OR | A + B | 하나 이상 1 | 0, 1, 1, 1 | 7432 |
-| NAND | (AB)̅ | 하나 이상 0 | 1, 1, 1, 0 | 7400, 7410 |
-| NOR | (A + B)̅ | 모두 0 | 1, 0, 0, 0 | 7402, 7427 |
+| NAND | ![‾(AB)](images/eq/051212af74.svg) | 하나 이상 0 | 1, 1, 1, 0 | 7400, 7410 |
+| NOR | ![‾(A + B)](images/eq/e5d695a996.svg) | 모두 0 | 1, 0, 0, 0 | 7402, 7427 |
 | XOR | A ⊕ B | 1이 홀수 개 | 0, 1, 1, 0 | 7486 |
-| XNOR | (A ⊕ B)̅ | 1이 짝수 개 | 1, 0, 0, 1 | 74266 |
+| XNOR | ![‾(A ⊕ B)](images/eq/9fc9610edf.svg) | 1이 짝수 개 | 1, 0, 0, 1 | 74266 |
 
 ---
 
@@ -236,7 +236,7 @@ $$F = (A \oplus B) \oplus 1 = \overline{A \oplus B}$$
 
 ① A + B \
 ② AB̅ + A̅B \
-③ (AB)̅ \
+③ ![‾(AB)](images/eq/051212af74.svg) \
 ④ AB
 
 <details><summary>정답과 풀이</summary>
@@ -328,7 +328,7 @@ $$F = (A \oplus B) \oplus 1 = \overline{A \oplus B}$$
 ① A ← AB \
 ② A ← A + B \
 ③ A ← A ⊕ B \
-④ A ← (A + B)̅
+④ A ← ![‾(A + B)](images/eq/e5d695a996.svg)
 
 <details><summary>정답과 풀이</summary>
 
@@ -487,13 +487,13 @@ $$F = (A \oplus B) \oplus 1 = \overline{A \oplus B}$$
 ![A, B를 XOR한 출력과 C를 XNOR하는 회로](images/gi4-63-xor-xnor.svg)
 
 ① (A ⊕ B) ⊕ C \
-② A ⊕ (B ⊕ C)̅ \
-③ (A ⊕ B)̅ ⊕ C \
-④ (A ⊕ B ⊕ C)̅
+② ![A ⊕ ‾(B ⊕ C)](images/eq/dcaebbf282.svg) \
+③ ![‾(A ⊕ B) ⊕ C](images/eq/51498f5c41.svg) \
+④ ![‾(A ⊕ B ⊕ C)](images/eq/d50e183ff1.svg)
 
 <details><summary>정답과 풀이</summary>
 
-**④** — XNOR는 XOR의 반전이므로 F = ((A ⊕ B) ⊕ C)̅이다.
+**④** — XNOR는 XOR의 반전이므로 ![F = ‾((A ⊕ B) ⊕ C)](images/eq/44b86cd4a5.svg)이다.
 
 </details>
 
@@ -622,7 +622,7 @@ $$F = (A \oplus B) \oplus 1 = \overline{A \oplus B}$$
 
 <details><summary>정답과 풀이</summary>
 
-**④** — 두 NAND의 출력이 모두 (AB)̅이므로 F = (AB)̅이다. F = 0이려면 A = B = 1이어야 한다.
+**④** — 두 NAND의 출력이 모두 ![‾(AB)](images/eq/051212af74.svg)이므로 ![F = ‾(AB)](images/eq/322370a8d9.svg)이다. F = 0이려면 A = B = 1이어야 한다.
 
 </details>
 
@@ -652,7 +652,7 @@ $$F = (A \oplus B) \oplus 1 = \overline{A \oplus B}$$
 
 <details><summary>정답과 풀이</summary>
 
-**③** — Y = (AB̅)̅ ⊕ C이다. B = 1이면 AB̅ = 0이므로 NAND 출력이 1이고, C = 0이면 Y = 1 ⊕ 0 = 1이다.
+**③** — ![Y = ‾(AB̅) ⊕ C](images/eq/19ea68a098.svg)이다. B = 1이면 AB̅ = 0이므로 NAND 출력이 1이고, C = 0이면 Y = 1 ⊕ 0 = 1이다.
 
 </details>
 
@@ -667,7 +667,7 @@ $$F = (A \oplus B) \oplus 1 = \overline{A \oplus B}$$
 
 <details><summary>정답과 풀이</summary>
 
-**④** — Y = (A + B) · (AB)̅ = A ⊕ B이므로 1010 ⊕ 1100 = 0110이다.
+**④** — ![Y = (A + B) · ‾(AB) = A ⊕ B](images/eq/f7536d3e36.svg)이므로 1010 ⊕ 1100 = 0110이다.
 
 </details>
 
@@ -682,7 +682,7 @@ $$F = (A \oplus B) \oplus 1 = \overline{A \oplus B}$$
 
 <details><summary>정답과 풀이</summary>
 
-**③** — F = AB · (A̅ + B̅) = AB · (AB)̅ = 0이므로 입력과 관계없이 0000이다.
+**③** — ![F = AB · (A̅ + B̅) = AB · ‾(AB) = 0](images/eq/924cd89ef2.svg)이므로 입력과 관계없이 0000이다.
 
 </details>
 
@@ -697,7 +697,7 @@ $$F = (A \oplus B) \oplus 1 = \overline{A \oplus B}$$
 
 <details><summary>정답과 풀이</summary>
 
-**②** — 두 번째 NAND는 입력을 묶어 인버터로 쓰므로 Y = AB = 0이다. 아래 NOR 출력은 (A + B)̅ = 0이고, X = (Y + 0)̅ = (0 + 0)̅ = 1이다.
+**②** — 두 번째 NAND는 입력을 묶어 인버터로 쓰므로 Y = AB = 0이다. 아래 NOR 출력은 ![‾(A + B) = 0](images/eq/332e79c0f2.svg)이고, ![X = ‾(Y + 0) = ‾(0 + 0) = 1](images/eq/5d166d6a59.svg)이다.
 
 </details>
 
@@ -727,7 +727,7 @@ $$F = (A \oplus B) \oplus 1 = \overline{A \oplus B}$$
 
 <details><summary>정답과 풀이</summary>
 
-**①** — A ⊕ B = 1100이고, B̅ = 0110이므로 (B̅ + A)̅ = (0111)̅ = 1000이다. X = (1100 · 1000)̅ = (1000)̅ = 0111
+**①** — A ⊕ B = 1100이고, B̅ = 0110이므로 ![‾(B̅ + A) = ‾(0111) = 1000](images/eq/192728926f.svg)이다. ![X = ‾(1100 · 1000) = ‾(1000) = 0111](images/eq/e971249f8b.svg)
 
 </details>
 
@@ -772,7 +772,7 @@ $$F = (A \oplus B) \oplus 1 = \overline{A \oplus B}$$
 
 <details><summary>정답과 풀이</summary>
 
-**④** — A + B = 1, B̅ = 1, AB̅ = 1이므로 X = (1 · 1)̅ = 0이다. Y = (B̅ · A)̅ = (1 · 1)̅ = 0이다.
+**④** — A + B = 1, B̅ = 1, AB̅ = 1이므로 ![X = ‾(1 · 1) = 0](images/eq/5a4b3056f1.svg)이다. ![Y = ‾(B̅ · A) = ‾(1 · 1) = 0](images/eq/b75e1b02a5.svg)이다.
 
 </details>
 
@@ -806,7 +806,7 @@ $$F = (A \oplus B) \oplus 1 = \overline{A \oplus B}$$
 
 </details>
 
-**85.** A = 1, B = 1, C = 0, D = 1일 때 논리 연산 ((AB ⊕ C) + C̅D)̅ + (A ⊕ CD)̅의 결과값과 (AB̅C + BC̅) ⊕ (A̅ + C̅)(B̅AD̅)의 결과값을 순서대로 옳게 나열한 것은?
+**85.** A = 1, B = 1, C = 0, D = 1일 때 논리 연산 ![‾((AB ⊕ C) + C̅D) + ‾(A ⊕ CD)](images/eq/4edc7b3b34.svg)의 결과값과 (AB̅C + BC̅) ⊕ (A̅ + C̅)(B̅AD̅)의 결과값을 순서대로 옳게 나열한 것은?
 
 ① 0, 0 \
 ② 0, 1 \
@@ -817,7 +817,7 @@ $$F = (A \oplus B) \oplus 1 = \overline{A \oplus B}$$
 
 **②**
 
-- 첫째 식: AB ⊕ C = 1 ⊕ 0 = 1, C̅D = 1 · 1 = 1이므로 (1 + 1)̅ = 0이다. A ⊕ CD = 1 ⊕ 0 = 1이므로 (1)̅ = 0이다. 결과는 0 + 0 = **0**이다.
+- 첫째 식: AB ⊕ C = 1 ⊕ 0 = 1, C̅D = 1 · 1 = 1이므로 ![‾(1 + 1) = 0](images/eq/2fdd4b3b02.svg)이다. A ⊕ CD = 1 ⊕ 0 = 1이므로 ![‾(1) = 0](images/eq/719e1ca476.svg)이다. 결과는 0 + 0 = **0**이다.
 - 둘째 식: AB̅C = 0, BC̅ = 1이므로 AB̅C + BC̅ = 1이다. A̅ + C̅ = 0 + 1 = 1이고, B̅AD̅ = 0 · 1 · 0 = 0이므로 곱은 0이다. 결과는 1 ⊕ 0 = **1**이다.
 
 </details>

@@ -77,10 +77,10 @@ $$
 
 진리표를 이용해 논리식을 정리한다. 회로를 간단하게 만들기 위해 S와 Cₒ가 **A ⊕ B를 공통으로** 쓰도록 바꾼다.
 
-S = A̅B̅Cᵢ + A̅BC̅ᵢ + AB̅C̅ᵢ + ABCᵢ \
-= A̅(B̅Cᵢ + BC̅ᵢ) + A(B̅C̅ᵢ + BCᵢ) \
+![S = A̅B̅Cᵢ + A̅BC̅ᵢ + AB̅C̅ᵢ + ABCᵢ](images/eq/419ebe0b4c.svg) \
+![= A̅(B̅Cᵢ + BC̅ᵢ) + A(B̅C̅ᵢ + BCᵢ)](images/eq/94bbff6a82.svg) \
 ![= A̅(B ⊕ Cᵢ) + A · ‾(B ⊕ Cᵢ)](images/eq/5494e1360a.svg) \
-= A ⊕ (B ⊕ Cᵢ) = (A ⊕ B) ⊕ Cᵢ
+![= A ⊕ (B ⊕ Cᵢ) = (A ⊕ B) ⊕ Cᵢ](images/eq/6d7284920d.svg)
 
 Cₒ = A̅BCᵢ + AB̅Cᵢ + ABC̅ᵢ + ABCᵢ \
 = Cᵢ(A̅B + AB̅) + AB(C̅ᵢ + Cᵢ) \

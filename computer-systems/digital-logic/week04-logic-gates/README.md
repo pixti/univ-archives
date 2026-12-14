@@ -28,8 +28,8 @@ flowchart LR
     B["기본 게이트"] --> NOT["NOT: A̅"]
     B --> AND["AND: AB"]
     B --> OR["OR: A + B"]
-    AND --> NAND["NAND: (AB)̅"]
-    OR --> NOR["NOR: (A + B)̅"]
+    AND --> NAND["NAND: (AB)′"]
+    OR --> NOR["NOR: (A + B)′"]
     OR --> XOR["XOR: A̅B + AB̅"]
     XOR --> XNOR["XNOR: A̅B̅ + AB"]
 ```
