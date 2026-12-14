@@ -54,8 +54,8 @@ F = A̅B̅ + A̅B를 간소화한다.
 
 - A̅B̅(0번 칸)가 두 묶음에 **중복**된다. 중복되더라도 논리식이 간단해지면 그렇게 해야 한다. 불 대수로 하면 A̅B̅를 한 번 더 더하는 것과 같다([8-1](8-1-boolean-simplification.md#같은-항을-더해서-간소화하기)).
 
-$`F = \Sigma m(0, 1, 2) = \overline{A}\overline{B} + \overline{A}B + A\overline{B} = \overline{A}\overline{B} + \overline{A}B + \overline{A}\overline{B} + A\overline{B}`$ \
-$`= \overline{A}(\overline{B} + B) + \overline{B}(\overline{A} + A) = \overline{A} + \overline{B}`$
+F = Σm(0, 1, 2) = A̅B̅ + A̅B + AB̅ = A̅B̅ + A̅B + A̅B̅ + AB̅ \
+= A̅(B̅ + B) + B̅(A̅ + A) = A̅ + B̅
 
 - 카르노 맵을 쓰면 불 대수 법칙으로 간소화하는 것보다 쉽고 실수도 줄일 수 있다.
 
@@ -394,7 +394,7 @@ F = Σm(0, 2, 3, 4, 6)이다. C = 0인 네 칸을 한 줄로 묶고([4개씩 묶
 
 **06.** 다음의 논리식을 카르노 맵으로 옮긴 것은?
 
-$`Y = \overline{A}BC + A\overline{B}C + ABC + \overline{A}\overline{B}C`$
+Y = A̅BC + AB̅C + ABC + A̅B̅C
 
 ![보기 ①\~④의 카르노 맵](images/gi8-06-choices.svg)
 
@@ -752,7 +752,7 @@ $`Y = \overline{A}BC + A\overline{B}C + ABC + \overline{A}\overline{B}C`$
 
 ① Y = A \
 ② Y = B \
-③ $`Y = AB + \overline{CD}`$ \
+③ ![Y = AB + ‾(CD)](images/eq/dcd7898f6e.svg) \
 ④ Y = AB̅ + C̅D
 
 <details><summary>정답과 풀이</summary>
@@ -915,7 +915,7 @@ Y(A, B, C, D) = Σm(0, 1, 2, 3, 4, 6, 9, 11, 13, 15)
 
 **73.** 다음 불 대수식 Y의 보수를 취하여 간단히 한 것은?
 
-$`Y = \overline{X_{1}X_{2}}X_{3} + X_{1}(X_{2} + \overline{X}_{3})`$
+![Y = ‾(X₁X₂)X₃ + X₁(X₂ + X̅₃)](images/eq/a0a3b4c549.svg)
 
 ① Y̅ = X̅₁X̅₃ \
 ② Y̅ = X₁X̅₂ \
@@ -924,7 +924,7 @@ $`Y = \overline{X_{1}X_{2}}X_{3} + X_{1}(X_{2} + \overline{X}_{3})`$
 
 <details><summary>정답과 풀이</summary>
 
-**①** — $`\overline{X_{1}X_{2}}X_{3} = \overline{X}_{1}X_{3} + \overline{X}_{2}X_{3}`$이므로 Y = X̅₁X₃ + X̅₂X₃ + X₁X₂ + X₁X̅₃이다. 맵에 옮기면 Y가 0인 칸은 X₁X₂X₃ = 000, 010의 두 칸뿐이므로 0을 묶어 Y̅ = X̅₁X̅₃이다.
+**①** — ![‾(X₁X₂)X₃ = X̅₁X₃ + X̅₂X₃](images/eq/2f3837bb00.svg)이므로 Y = X̅₁X₃ + X̅₂X₃ + X₁X₂ + X₁X̅₃이다. 맵에 옮기면 Y가 0인 칸은 X₁X₂X₃ = 000, 010의 두 칸뿐이므로 0을 묶어 Y̅ = X̅₁X̅₃이다.
 
 </details>
 

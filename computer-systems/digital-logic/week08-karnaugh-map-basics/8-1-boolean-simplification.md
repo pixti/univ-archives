@@ -15,10 +15,10 @@
 
 최소항식 ①은 모든 항을 간소화하지 않고 그대로 나타낸 것이므로 간소화할 여지가 남아 있다. 1번째 항과 2번째 항, 3번째 항과 4번째 항을 묶으면 각각 C 변수가 없어진다.
 
-$`\overline{A}B\overline{C} + \overline{A}BC + A\overline{B}\overline{C} + A\overline{B}C + ABC`$ \
-$`= (\overline{A}B\overline{C} + \overline{A}BC) + (A\overline{B}\overline{C} + A\overline{B}C) + ABC`$ \
-$`= \overline{A}B(\overline{C} + C) + A\overline{B}(\overline{C} + C) + ABC`$ \
-$`= \overline{A}B \cdot  1 + A\overline{B} \cdot  1 + ABC`$ \
+A̅BC̅ + A̅BC + AB̅C̅ + AB̅C + ABC \
+= (A̅BC̅ + A̅BC) + (AB̅C̅ + AB̅C) + ABC \
+= A̅B(C̅ + C) + AB̅(C̅ + C) + ABC \
+= A̅B · 1 + AB̅ · 1 + ABC \
 = A̅B + AB̅ + ABC ← ②
 
 ★ 핵심은 **한 변수만 다른 두 항을 묶으면 그 변수가 사라진다**는 것이다: XY + XY̅ = X(Y + Y̅) = X
@@ -29,16 +29,16 @@ $`= \overline{A}B \cdot  1 + A\overline{B} \cdot  1 + ABC`$ \
 
 [6-2](../week06-boolean-algebra/6-2-boolean-laws.md#항등--누승--보간--이중부정-법칙)의 법칙 ❺ A + A = A에 따르면 같은 항을 여러 번 더해도 값은 변하지 않는다. 그래서 ABC와 변수 하나만 다른 **AB̅C를 하나 더 추가**한다.
 
-$`\overline{A}B\overline{C} + \overline{A}BC + A\overline{B}\overline{C} + A\overline{B}C + ABC + A\overline{B}C`$ \
-$`= (\overline{A}B\overline{C} + \overline{A}BC) + (A\overline{B}\overline{C} + A\overline{B}C) + (ABC + A\overline{B}C)`$ \
-$`= \overline{A}B(\overline{C} + C) + A\overline{B}(\overline{C} + C) + AC(B + \overline{B})`$ \
+A̅BC̅ + A̅BC + AB̅C̅ + AB̅C + ABC + AB̅C \
+= (A̅BC̅ + A̅BC) + (AB̅C̅ + AB̅C) + (ABC + AB̅C) \
+= A̅B(C̅ + C) + AB̅(C̅ + C) + AC(B + B̅) \
 = A̅B + AB̅ + AC ← ③
 
 이번에는 AB̅C 대신 ABC와 변수 하나만 다른 **A̅BC**를 추가해 본다.
 
-$`\overline{A}B\overline{C} + \overline{A}BC + A\overline{B}\overline{C} + A\overline{B}C + ABC + \overline{A}BC`$ \
-$`= (\overline{A}B\overline{C} + \overline{A}BC) + (A\overline{B}\overline{C} + A\overline{B}C) + (ABC + \overline{A}BC)`$ \
-$`= \overline{A}B + A\overline{B} + BC(A + \overline{A})`$ \
+A̅BC̅ + A̅BC + AB̅C̅ + AB̅C + ABC + A̅BC \
+= (A̅BC̅ + A̅BC) + (AB̅C̅ + AB̅C) + (ABC + A̅BC) \
+= A̅B + AB̅ + BC(A + A̅) \
 = A̅B + AB̅ + BC ← ④
 
 - ③과 ④는 더 이상 간소화할 수 없는 **최소 SOP**이다. 형태는 다르지만 논리회로의 출력은 같다.
@@ -51,15 +51,15 @@ $`= \overline{A}B + A\overline{B} + BC(A + \overline{A})`$ \
 
 식 ①이 없고 식 ②만 주어졌을 때 ③이나 ④로 바로 간소화하는 방법이다. 먼저 A + A̅B와 그 쌍대는 분배 법칙(⓮ 또는 ⓯)으로 다음과 같이 간소화된다([6-2 예제 5-1](../week06-boolean-algebra/6-2-boolean-laws.md#드모르간-정리의-적용-예)).
 
-$`A(\overline{A} + B) = A\overline{A} + AB = 0 + AB = AB`$ \
-$`A + \overline{A}B = (A + \overline{A})(A + B) = 1 \cdot  (A + B) = A + B`$
+A(A̅ + B) = AA̅ + AB = 0 + AB = AB \
+A + A̅B = (A + A̅)(A + B) = 1 · (A + B) = A + B
 
 이것을 ②에 바로 적용한다.
 
-$`\overline{A}B + A\overline{B} + ABC = \overline{A}B + A(\overline{B} + BC) = \overline{A}B + A(\overline{B} + B)(\overline{B} + C)`$ \
+A̅B + AB̅ + ABC = A̅B + A(B̅ + BC) = A̅B + A(B̅ + B)(B̅ + C) \
 = A̅B + A · 1 · (B̅ + C) = A̅B + AB̅ + AC ← ③
 
-$`\overline{A}B + A\overline{B} + ABC = B(\overline{A} + AC) + A\overline{B} = B(\overline{A} + A)(\overline{A} + C) + A\overline{B}`$ \
+A̅B + AB̅ + ABC = B(A̅ + AC) + AB̅ = B(A̅ + A)(A̅ + C) + AB̅ \
 = B · 1 · (A̅ + C) + AB̅ = A̅B + AB̅ + BC ← ④
 
 - 규칙을 적용할 수 있는 항이 여럿일 때 **어느 항에 적용하느냐에 따라** 간소화 결과가 달라질 수 있다.
@@ -70,51 +70,51 @@ $`\overline{A}B + A\overline{B} + ABC = B(\overline{A} + AC) + A\overline{B} = B
 
 > **예제 5-10.** A̅B̅C̅ + A̅BC̅ + A̅BC + AB̅C̅를 간소화하라.
 >
-> $`\overline{A}\overline{B}\overline{C} + \overline{A}B\overline{C} + \overline{A}BC + A\overline{B}\overline{C} = \overline{A}\overline{B}\overline{C} + A\overline{B}\overline{C} + \overline{A}B\overline{C} + \overline{A}BC`$ \
-> $`= \overline{B}\overline{C}(\overline{A} + A) + \overline{A}B(\overline{C} + C)`$ \
-> $`= \overline{B}\overline{C} + \overline{A}B`$
+> A̅B̅C̅ + A̅BC̅ + A̅BC + AB̅C̅ = A̅B̅C̅ + AB̅C̅ + A̅BC̅ + A̅BC \
+> = B̅C̅(A̅ + A) + A̅B(C̅ + C) \
+> = B̅C̅ + A̅B
 
 ### 최소항식 Σm(0, 1, 3, 5, 7)의 간소화
 
 m₃ = A̅BC를 한 번 더 써서 짝을 만든다.
 
 F(A, B, C) = Σm(0, 1, 3, 5, 7) \
-$`= \overline{A}\overline{B}\overline{C} + \overline{A}\overline{B}C + \overline{A}BC + A\overline{B}C + ABC`$ \
-$`= \overline{A}\overline{B}\overline{C} + \overline{A}\overline{B}C + \overline{A}BC + \overline{A}BC + A\overline{B}C + ABC`$ \
-$`= \overline{A}\overline{B}(\overline{C} + C) + \overline{A}C(\overline{B} + B) + AC(\overline{B} + B)`$ \
-$`= \overline{A}\overline{B} + \overline{A}C + AC`$ \
-$`= \overline{A}\overline{B} + C(\overline{A} + A)`$ \
-$`= \overline{A}\overline{B} + C`$
+= A̅B̅C̅ + A̅B̅C + A̅BC + AB̅C + ABC \
+= A̅B̅C̅ + A̅B̅C + A̅BC + A̅BC + AB̅C + ABC \
+= A̅B̅(C̅ + C) + A̅C(B̅ + B) + AC(B̅ + B) \
+= A̅B̅ + A̅C + AC \
+= A̅B̅ + C(A̅ + A) \
+= A̅B̅ + C
 
 F̅는 F의 부정이므로 결과가 0인 항을 고른다. 이번에는 m₆ = ABC̅를 한 번 더 쓴다.
 
-$`\overline{F}(A, B, C) = \overline{\Sigma m(0, 1, 3, 5, 7)} = \Sigma m(2, 4, 6)`$ \
-$`= \overline{A}B\overline{C} + A\overline{B}\overline{C} + AB\overline{C}`$ \
-$`= \overline{A}B\overline{C} + AB\overline{C} + AB\overline{C} + A\overline{B}\overline{C}`$ \
-$`= B\overline{C}(\overline{A} + A) + A\overline{C}(B + \overline{B}) = B\overline{C} + A\overline{C} = (A + B)\overline{C}`$
+![F̅(A, B, C) = ‾Σm(0, 1, 3, 5, 7) = Σm(2, 4, 6)](images/eq/76413ae05f.svg) \
+= A̅BC̅ + AB̅C̅ + ABC̅ \
+= A̅BC̅ + ABC̅ + ABC̅ + AB̅C̅ \
+= BC̅(A̅ + A) + AC̅(B + B̅) = BC̅ + AC̅ = (A + B)C̅
 
 - 확인: 드모르간으로 F = A̅B̅ + C를 부정하면 F̅ = (A + B)C̅이다. 둘이 일치한다.
 
 > **예제 5-11.** 진리표(F = 0, 1, 1, 1, 1, 1, 0, 0)에서 논리식을 구하고 간소화하라.
 >
-> $`F(A, B, C) = \Sigma m(1, 2, 3, 4, 5) = \overline{A}\overline{B}C + \overline{A}B\overline{C} + \overline{A}BC + A\overline{B}\overline{C} + A\overline{B}C`$ \
-> $`\overline{F}(A, B, C) = \Sigma m(0, 6, 7) = \overline{A}\overline{B}\overline{C} + AB\overline{C} + ABC`$
+> F(A, B, C) = Σm(1, 2, 3, 4, 5) = A̅B̅C + A̅BC̅ + A̅BC + AB̅C̅ + AB̅C \
+> F̅(A, B, C) = Σm(0, 6, 7) = A̅B̅C̅ + ABC̅ + ABC
 >
 > AB̅C(m₅)를 한 번 더 써서 간소화한다.
 >
-> $`F = \overline{A}\overline{B}C + \overline{A}B\overline{C} + \overline{A}BC + A\overline{B}\overline{C} + A\overline{B}C + A\overline{B}C`$ \
-> $`= \overline{B}C(\overline{A} + A) + \overline{A}B(\overline{C} + C) + A\overline{B}(\overline{C} + C)`$ \
-> $`= \overline{B}C + \overline{A}B + A\overline{B}`$
+> F = A̅B̅C + A̅BC̅ + A̅BC + AB̅C̅ + AB̅C + AB̅C \
+> = B̅C(A̅ + A) + A̅B(C̅ + C) + AB̅(C̅ + C) \
+> = B̅C + A̅B + AB̅
 >
-> $`\overline{F} = \overline{A}\overline{B}\overline{C} + AB\overline{C} + ABC = \overline{A}\overline{B}\overline{C} + AB(\overline{C} + C) = \overline{A}\overline{B}\overline{C} + AB`$
+> F̅ = A̅B̅C̅ + ABC̅ + ABC = A̅B̅C̅ + AB(C̅ + C) = A̅B̅C̅ + AB
 
 > **예제 5-12.** 다음 회로의 논리식을 간소화하라. A, B가 NOR 게이트로, B와 C̅가 NOR 게이트로 들어가고, 두 NOR 출력이 NAND 게이트로 들어간다.
 >
 > 입력단부터 게이트 출력을 적어 나간다([6-3](../week06-boolean-algebra/6-3-circuit-expression-conversion.md#1-논리회로--논리식-53)).
 >
-> $`NOR(A, B) = \overline{A + B}`$ \
-> $`NOR(B, \overline{C}) = \overline{B + \overline{C}}`$ \
-> $`F = \overline{\overline{A + B} \cdot  \overline{B + \overline{C}}} = \overline{\overline{A + B}} + \overline{\overline{B + \overline{C}}} = A + B + B + \overline{C} = A + B + \overline{C}`$
+> ![NOR(A, B) = ‾(A + B)](images/eq/53e16ee028.svg) \
+> ![NOR(B, C̅) = ‾(B + C̅)](images/eq/b0cfc17130.svg) \
+> ![F = ‾( ‾(A + B) · ‾(B + C̅) ) = ‾‾(A + B) + ‾‾(B + C̅) = A + B + B + C̅ = A + B + C̅](images/eq/cc6847d76b.svg)
 
 ---
 
@@ -230,7 +230,7 @@ F(A, B, C) = Σm(0, 1, 3, 5, 7)
 ⑦ AB̅C̅ + AB̅C + ABC̅ + ABC \
 ⑧ AB + A(B + C) + B(B + C) \
 ⑨ (AB̅(C + BD) + A̅B̅)C \
-⑩ $`\overline{AB + AC} + \overline{A}\overline{B}C`$
+⑩ ![‾(AB + AC) + A̅B̅C](images/eq/8a54b980b7.svg)
 
 <details><summary>풀이</summary>
 
@@ -245,7 +245,7 @@ F(A, B, C) = Σm(0, 1, 3, 5, 7)
 | ⑦ | AB̅ + AB | A |
 | ⑧ | AB + AB + AC + B + BC | B + AC |
 | ⑨ | (AB̅C + A̅B̅)C = AB̅C + A̅B̅C | B̅C |
-| ⑩ | $`\overline{A(B + C)} = \overline{A} + \overline{B}\overline{C}`$이고 A̅B̅C는 A̅에 흡수 | A̅ + B̅C̅ |
+| ⑩ | ![‾(A(B + C)) = A̅ + B̅C̅](images/eq/b74d55756f.svg)이고 A̅B̅C는 A̅에 흡수 | A̅ + B̅C̅ |
 
 </details>
 
@@ -253,11 +253,11 @@ F(A, B, C) = Σm(0, 1, 3, 5, 7)
 
 ① F = XYZ + X̅Y + XYZ̅ \
 ② F = X̅YZ + XZ \
-③ $`F = \overline{X + Y}(\overline{X} + \overline{Y})`$ \
+③ ![F = ‾(X + Y)(X̅ + Y̅)](images/eq/3381e6afa1.svg) \
 ④ F = XY + X(WZ + WZ̅) \
 ⑤ F = (X + Y̅ + XY̅)(XY + X̅Z + YZ) \
 ⑥ F = A̅C̅ + ABC + AC̅ \
-⑦ $`F = \overline{\overline{CD} + A} + A + CD + AB`$
+⑦ ![F = ‾(‾(CD) + A) + A + CD + AB](images/eq/b5a64c7181.svg)
 
 <details><summary>풀이</summary>
 
@@ -275,7 +275,7 @@ F(A, B, C) = Σm(0, 1, 3, 5, 7)
 
 **23.** 다음 논리식을 간소화하라.
 
-$`F = \overline{A}B \oplus  BC \oplus  AB \oplus  \overline{B}\overline{C}`$
+F = A̅B ⊕ BC ⊕ AB ⊕ B̅C̅
 
 <details><summary>풀이</summary>
 
@@ -329,7 +329,7 @@ A̅B와 AB는 동시에 1이 되지 않으므로 A̅B ⊕ AB = A̅B + AB = B이�
 
 </details>
 
-**30.** $`X = (A + B)(\overline{A \cdot  B})`$와 같은 것은?
+**30.** ![X = (A + B)(‾(A · B))](images/eq/c84944a418.svg)와 같은 것은?
 
 ① A + B̅ \
 ② A̅B + AB̅ \
@@ -344,7 +344,7 @@ A̅B와 AB는 동시에 1이 되지 않으므로 A̅B ⊕ AB = A̅B + AB = B이�
 
 **31.** 다음 논리식을 최소화시킬 때 올바른 것은?
 
-$`F = (A + B)(A + \overline{B})`$
+F = (A + B)(A + B̅)
 
 ① A \
 ② A + B \
@@ -357,7 +357,7 @@ $`F = (A + B)(A + \overline{B})`$
 
 </details>
 
-**32.** 논리식 $`Y = \overline{A + A\overline{B}}`$를 간략화하면?
+**32.** 논리식 ![Y = ‾(A + AB̅)](images/eq/40fa8a6aeb.svg)를 간략화하면?
 
 ① Y = AB̅ \
 ② Y = A̅ \
@@ -370,7 +370,7 @@ $`F = (A + B)(A + \overline{B})`$
 
 </details>
 
-**33.** 다음 논리식 $`\overline{\overline{A}B} + A\overline{B} + AB`$를 간단히 표현하면?
+**33.** 다음 논리식 ![‾(A̅B) + AB̅ + AB](images/eq/6128804569.svg)를 간단히 표현하면?
 
 ① A + B \
 ② A̅ + B \
@@ -379,7 +379,7 @@ $`F = (A + B)(A + \overline{B})`$
 
 <details><summary>정답과 풀이</summary>
 
-**③** — $`\overline{\overline{A}B} = A + \overline{B}`$이고 AB̅ + AB = A이므로 A + B̅ + A = A + B̅이다.
+**③** — ![‾(A̅B) = A + B̅](images/eq/a3c42ee759.svg)이고 AB̅ + AB = A이므로 A + B̅ + A = A + B̅이다.
 
 </details>
 
@@ -422,22 +422,22 @@ $`F = (A + B)(A + \overline{B})`$
 
 </details>
 
-**37.** 논리식 $`\overline{\overline{A}B + A\overline{B}}`$와 같은 것은?
+**37.** 논리식 ![‾(A̅B + AB̅)](images/eq/631e097cfb.svg)와 같은 것은?
 
 ① AB + A̅B̅ \
 ② A̅B + AB̅ \
-③ $`AB + \overline{AB}`$ \
+③ ![AB + ‾(AB)](images/eq/7876ad8911.svg) \
 ④ AB̅ + A̅ + B̅
 
 <details><summary>정답과 풀이</summary>
 
-**①** — XOR의 부정은 XNOR이다. $`\overline{\overline{A}B} \cdot  \overline{A\overline{B}} = (A + \overline{B})(\overline{A} + B) = AB + \overline{A}\overline{B}`$이다.
+**①** — XOR의 부정은 XNOR이다. ![‾(A̅B) · ‾(AB̅) = (A + B̅)(A̅ + B) = AB + A̅B̅](images/eq/9206771057.svg)이다.
 
 </details>
 
 **38.** 다음 논리식을 간단히 하면?
 
-$`\overline{\overline{A} + B} + \overline{\overline{A} + \overline{B}}`$
+![‾(A̅ + B) + ‾(A̅ + B̅)](images/eq/98719a9248.svg)
 
 ① A + B \
 ② AB \
@@ -450,22 +450,22 @@ $`\overline{\overline{A} + B} + \overline{\overline{A} + \overline{B}}`$
 
 </details>
 
-**39.** 불 대수식 $`\overline{\overline{\overline{A}B} \cdot  \overline{A\overline{B}}}`$를 간단히 한 결과는?
+**39.** 불 대수식 ![‾(‾(A̅B) · ‾(AB̅))](images/eq/557d867b0e.svg)를 간단히 한 결과는?
 
-① $`\overline{AB} + AB`$ \
+① ![‾(AB) + AB](images/eq/a1a21489b4.svg) \
 ② 1 \
-③ $`\overline{A}B + \overline{AB}`$ \
+③ ![A̅B + ‾(AB)](images/eq/275738bd55.svg) \
 ④ A̅B + AB̅
 
 <details><summary>정답과 풀이</summary>
 
-**④** — 드모르간의 정리로 $`\overline{\overline{\overline{A}B}} + \overline{\overline{A\overline{B}}} = \overline{A}B + A\overline{B}`$이다.
+**④** — 드모르간의 정리로 ![‾‾(A̅B) + ‾‾(AB̅) = A̅B + AB̅](images/eq/651840d66f.svg)이다.
 
 </details>
 
 **40.** 다음 식을 간소화하면 어떻게 표시되는가?
 
-$`\overline{\overline{\overline{A} + B}} + \overline{A + \overline{B}} + (\overline{\overline{A}B}) \cdot  (\overline{A\overline{B}})`$
+![‾(‾(A̅ + B)) + ‾(A + B̅) + (‾(A̅B)) · (‾(AB̅))](images/eq/da35bff7ad.svg)
 
 ① 1 \
 ② 0 \
@@ -480,7 +480,7 @@ $`\overline{\overline{\overline{A} + B}} + \overline{A + \overline{B}} + (\overl
 
 **41.** 다음 논리식을 간소화하면 어떻게 되는가?
 
-$`Y = \overline{A}\overline{B} + A\overline{B} + \overline{A}B + AB`$
+Y = A̅B̅ + AB̅ + A̅B + AB
 
 ① Y = A̅ + B̅ \
 ② Y = A + B̅ \
@@ -513,7 +513,7 @@ A + B · C
 ① A · B · (A + C) \
 ② (A + B) · (A + C) \
 ③ (A + B) · A · C \
-④ $`(A + B) \cdot  \overline{A + C}`$
+④ ![(A + B) · ‾(A + C)](images/eq/aba5af8c14.svg)
 
 <details><summary>정답과 풀이</summary>
 
@@ -523,16 +523,16 @@ A + B · C
 
 **44.** 다음 논리식과 다른 것은?
 
-$`Z = \overline{A + \overline{B} \cdot  C}`$
+![Z = ‾(A + B̅ · C)](images/eq/f214871510.svg)
 
-① $`Z = \overline{A} \cdot  B + \overline{A \cdot  C}`$ \
-② $`Z = \overline{A} \cdot  \overline{\overline{B} \cdot  C}`$ \
+① ![Z = A̅ · B + ‾(A · C)](images/eq/3979f2cbc9.svg) \
+② ![Z = A̅ · ‾(B̅ · C)](images/eq/c6850b8045.svg) \
 ③ Z = A̅ · B + A̅ · C̅ \
 ④ Z = A̅ · (B + C̅)
 
 <details><summary>정답과 풀이</summary>
 
-**①** — $`Z = \overline{A} \cdot  \overline{\overline{B}C} = \overline{A}(B + \overline{C}) = \overline{A}B + \overline{A}\overline{C}`$이다. ①의 $`\overline{AC} = \overline{A} + \overline{C}`$는 A̅C̅가 아니다.
+**①** — ![Z = A̅ · ‾(B̅C) = A̅(B + C̅) = A̅B + A̅C̅](images/eq/31fca6ac4c.svg)이다. ①의 ![‾(AC) = A̅ + C̅](images/eq/7adf9b2fdc.svg)는 A̅C̅가 아니다.
 
 </details>
 
@@ -551,7 +551,7 @@ $`Z = \overline{A + \overline{B} \cdot  C}`$
 
 **46.** 다음 논리식 F를 간소화한 것은?
 
-$`F = \overline{A}(BC + B\overline{C}) + A(BC + B\overline{C})`$
+F = A̅(BC + BC̅) + A(BC + BC̅)
 
 ① B \
 ② BC \
@@ -605,7 +605,7 @@ $`F = \overline{A}(BC + B\overline{C}) + A(BC + B\overline{C})`$
 
 **50.** 다음 불 대수식을 간소화할 때 맞는 것은?
 
-$`RST + RS(\overline{T} + V)`$
+RST + RS(T̅ + V)
 
 ① RST̅ \
 ② RSV \
@@ -659,22 +659,22 @@ $`RST + RS(\overline{T} + V)`$
 
 **54.** 다음 논리식을 간단히 하면?
 
-$`Y = \overline{(A + B)\overline{C}\overline{D} + E + \overline{F}}`$
+![Y = ‾((A + B)C̅D̅ + E + F̅)](images/eq/9b01729479.svg)
 
-① $`Y = (AB + C + D)\overline{EF}`$ \
-② $`Y = (\overline{A}\overline{B} + C + D)\overline{EF}`$ \
+① ![Y = (AB + C + D)‾(EF)](images/eq/0b7251217b.svg) \
+② ![Y = (A̅B̅ + C + D)‾(EF)](images/eq/de4fff5104.svg) \
 ③ Y = (A̅B̅ + C + D)E̅F \
 ④ Y = (A̅B̅ + C̅ + D̅)EF
 
 <details><summary>정답과 풀이</summary>
 
-**③** — $`Y = \overline{(A + B)\overline{C}\overline{D}} \cdot  \overline{E} \cdot  F = (\overline{A}\overline{B} + C + D)\overline{E}F`$이다.
+**③** — ![Y = ‾((A + B)C̅D̅) · E̅ · F = (A̅B̅ + C + D)E̅F](images/eq/518f690e4c.svg)이다.
 
 </details>
 
 **55.** 다음과 같이 주어지는 논리식을 불 대수를 적용하여 간소화한 것은?
 
-$`Z = (A + \overline{B}C + D + EF)(A + \overline{B}C + \overline{D + EF})`$
+![Z = (A + B̅C + D + EF)(A + B̅C + ‾(D + EF))](images/eq/17813e016a.svg)
 
 ① Z = D + EF \
 ② Z = B̅C + D + EF \
@@ -743,7 +743,7 @@ $`Z = (A + \overline{B}C + D + EF)(A + \overline{B}C + \overline{D + EF})`$
 
 <details><summary>정답과 풀이</summary>
 
-**③** — 두 번째 NAND 출력은 $`\overline{\overline{X\overline{Y}} \cdot  \overline{Y}} = X\overline{Y} + Y`$이므로 F = X + XY̅ + Y = X + Y이다.
+**③** — 두 번째 NAND 출력은 ![‾(‾(XY̅) · Y̅) = XY̅ + Y](images/eq/460f322258.svg)이므로 F = X + XY̅ + Y = X + Y이다.
 
 </details>
 
@@ -755,7 +755,7 @@ $`Z = (A + \overline{B}C + D + EF)(A + \overline{B}C + \overline{D + EF})`$
 
 <details><summary>정답과 풀이</summary>
 
-**②** — $`X = A \cdot  \overline{\overline{A} + BC} \cdot  B = AB \cdot  \overline{BC} = AB(\overline{B} + \overline{C}) = AB\overline{C}`$이다. ②는 NOR(A̅, B̅, C) = ABC̅이다.
+**②** — ![X = A · ‾(A̅ + BC) · B = AB · ‾(BC) = AB(B̅ + C̅) = ABC̅](images/eq/e9c3c8a354.svg)이다. ②는 NOR(A̅, B̅, C) = ABC̅이다.
 
 </details>
 
@@ -785,7 +785,7 @@ $`Z = (A + \overline{B}C + D + EF)(A + \overline{B}C + \overline{D + EF})`$
 
 <details><summary>정답과 풀이</summary>
 
-**③** — $`X = \overline{B} \cdot  \overline{A\overline{C}} \cdot  (B + \overline{C})`$이다. B̅(B + C̅) = B̅C̅이고, B̅C̅(A̅ + C) = A̅B̅C̅이다.
+**③** — ![X = B̅ · ‾(AC̅) · (B + C̅)](images/eq/d789d548b3.svg)이다. B̅(B + C̅) = B̅C̅이고, B̅C̅(A̅ + C) = A̅B̅C̅이다.
 
 </details>
 

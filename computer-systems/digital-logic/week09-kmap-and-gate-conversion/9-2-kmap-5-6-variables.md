@@ -51,7 +51,7 @@
 > | 네 면의 CD = 10, EF = 00 | CD̅E̅F̅ |
 > | AB = 11 면의 CD = 01 · 11, EF = 01 · 11 (가운데 2×2) | ABDF |
 >
-> $`F_{1} = ABDF + C\overline{D}\overline{E}\overline{F} + \overline{C}\overline{D}F`$
+> F₁ = ABDF + CD̅E̅F̅ + C̅D̅F
 >
 > **2단계: 이미 묶은 값을 ×로 표시하고, 남은 1을 묶는다.**
 >
@@ -61,7 +61,7 @@
 > | AB = 00 · 10 면의 EF = 10, CD = 01 · 11 | B̅DEF̅ |
 > | AB = 10 면의 CD = 00 행 | AB̅C̅D̅ |
 >
-> $`F_{2} = \overline{A}C\overline{E}F + \overline{B}DE\overline{F} + A\overline{B}\overline{C}\overline{D}`$
+> F₂ = A̅CE̅F + B̅DEF̅ + AB̅C̅D̅
 >
 > 두 식을 합하면 최종 논리식이 된다.
 >

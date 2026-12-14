@@ -106,10 +106,10 @@ F(A, B, C) = Σm(0, 1, 3, 5, 7)의 진리표는 다음과 같다.
 | 1 1 0 | 0 | ABC̅ | m₆ |
 | 1 1 1 | 1 | ABC | m₇ |
 
-$`F(A, B, C) = \Sigma m(0, 1, 3, 5, 7) = \overline{A}\overline{B}\overline{C} + \overline{A}\overline{B}C + \overline{A}BC + A\overline{B}C + ABC`$ \
+F(A, B, C) = Σm(0, 1, 3, 5, 7) = A̅B̅C̅ + A̅B̅C + A̅BC + AB̅C + ABC \
 F̅(A, B, C) = Σm(2, 4, 6) = A̅BC̅ + AB̅C̅ + ABC̅ ← 결과가 0인 행을 고른다
 
-- F와 F̅는 서로를 부정한 관계이다: $`F = \overline{\overline{F}} = \overline{\Sigma m(2, 4, 6)}, \overline{F} = \overline{\Sigma m(0, 1, 3, 5, 7)}`$
+- F와 F̅는 서로를 부정한 관계이다: ![F = ‾F̅ = ‾Σm(2, 4, 6), F̅ = ‾Σm(0, 1, 3, 5, 7)](images/eq/ca7b8e00b0.svg)
 
 > **예제 5-5.** 진리표(F = 0, 1, 1, 1, 1, 1, 0, 0)로 F와 F̅를 최소항식으로 나타내라.
 >
@@ -130,7 +130,7 @@ $$
 > - 2번째 항 A̅B̅에는 C, D가 없으므로 (C̅ + C)(D̅ + D)를 곱한다: A̅B̅ = A̅B̅C̅D̅ + A̅B̅C̅D + A̅B̅CD̅ + A̅B̅CD
 > - 3번째 항 ABC̅D는 이미 최소항이다.
 >
-> $`F = A\overline{B}C\overline{D} + A\overline{B}CD + \overline{A}\overline{B}\overline{C}\overline{D} + \overline{A}\overline{B}\overline{C}D + \overline{A}\overline{B}C\overline{D} + \overline{A}\overline{B}CD + AB\overline{C}D`$ \
+> F = AB̅CD̅ + AB̅CD + A̅B̅C̅D̅ + A̅B̅C̅D + A̅B̅CD̅ + A̅B̅CD + ABC̅D \
 > = Σm(0, 1, 2, 3, 10, 11, 13)
 
 ---
@@ -208,7 +208,7 @@ $$
 >
 > F가 0인 항을 모두 찾아 최대항식으로 나타내면
 >
-> $`F = (A + B + C)(A + B + \overline{C})(A + \overline{B} + \overline{C})(\overline{A} + B + \overline{C})(\overline{A} + \overline{B} + \overline{C})`$
+> F = (A + B + C)(A + B + C̅)(A + B̅ + C̅)(A̅ + B + C̅)(A̅ + B̅ + C̅)
 
 > **예제 5-8.** F(A, B, C, D) = (A + B̅ + C)(B̅ + C + D̅)(A + B̅ + C̅ + D)를 최대항식으로 변환하라.
 >
@@ -220,7 +220,7 @@ $$
 >
 > 겹치는 (A + B̅ + C + D̅)는 한 번만 쓴다(A · A = A).
 >
-> $`F = (A + \overline{B} + C + \overline{D})(A + \overline{B} + C + D)(\overline{A} + \overline{B} + C + \overline{D})(A + \overline{B} + \overline{C} + D)`$ \
+> F = (A + B̅ + C + D̅)(A + B̅ + C + D)(A̅ + B̅ + C + D̅)(A + B̅ + C̅ + D) \
 > = ΠM(4, 5, 6, 13)
 
 ---
@@ -243,11 +243,11 @@ $$
 F를 최소항식으로 나타낸 뒤 **이중부정**하고 안쪽에 드모르간의 정리를 적용하면 최대항식이 나온다.
 
 F(A, B, C) = Σm(1, 2, 3, 4, 5) \
-$`= \overline{A}\overline{B}C + \overline{A}B\overline{C} + \overline{A}BC + A\overline{B}\overline{C} + A\overline{B}C`$ \
-$`= \overline{\overline{\overline{A}\overline{B}C + \overline{A}B\overline{C} + \overline{A}BC + A\overline{B}\overline{C} + A\overline{B}C}}`$ \
-$`= \overline{\overline{\overline{A}\overline{B}C} \cdot  \overline{\overline{A}B\overline{C}} \cdot  \overline{\overline{A}BC} \cdot  \overline{A\overline{B}\overline{C}} \cdot  \overline{A\overline{B}C}}`$ \
-$`= \overline{(A + B + \overline{C})(A + \overline{B} + C)(A + \overline{B} + \overline{C})(\overline{A} + B + C)(\overline{A} + B + \overline{C})}`$ \
-$`= \overline{\Pi M(1, 2, 3, 4, 5)}`$
+= A̅B̅C + A̅BC̅ + A̅BC + AB̅C̅ + AB̅C \
+![= ‾‾(A̅B̅C + A̅BC̅ + A̅BC + AB̅C̅ + AB̅C)](images/eq/dee72888da.svg) \
+![= ‾( ‾(A̅B̅C) · ‾(A̅BC̅) · ‾(A̅BC) · ‾(AB̅C̅) · ‾(AB̅C) )](images/eq/5ebd471259.svg) \
+![= ‾( (A + B + C̅)(A + B̅ + C)(A + B̅ + C̅)(A̅ + B + C)(A̅ + B + C̅) )](images/eq/726585ca54.svg) \
+![= ‾ΠM(1, 2, 3, 4, 5)](images/eq/bd159e781c.svg)
 
 즉 F의 최소항식 Σm(1, 2, 3, 4, 5)는 F̅의 최대항식 ΠM(1, 2, 3, 4, 5)를 부정한 식이다. 실제로는 같은 식이지만 최소항과 최대항은 표기가 부정 관계이다. 정리하면 다음과 같다.
 
@@ -265,13 +265,13 @@ $$
 
 > **예제 5-9.** F(A, B, C) = ΠM(0, 2, 3, 7)을 최소항식으로 바꾸고, F̅도 최소항식과 최대항식으로 나타내라.
 >
-> $`F = \Pi M(0, 2, 3, 7) = (A + B + C)(A + \overline{B} + C)(A + \overline{B} + \overline{C})(\overline{A} + \overline{B} + \overline{C})`$ \
-> $`= \overline{\overline{(A + B + C)(A + \overline{B} + C)(A + \overline{B} + \overline{C})(\overline{A} + \overline{B} + \overline{C})}}`$ \
-> $`= \overline{\overline{A}\overline{B}\overline{C} + \overline{A}B\overline{C} + \overline{A}BC + ABC} = \overline{\Sigma m(0, 2, 3, 7)}`$ \
+> F = ΠM(0, 2, 3, 7) = (A + B + C)(A + B̅ + C)(A + B̅ + C̅)(A̅ + B̅ + C̅) \
+> ![= ‾‾( (A + B + C)(A + B̅ + C)(A + B̅ + C̅)(A̅ + B̅ + C̅) )](images/eq/180cacb571.svg) \
+> ![= ‾( A̅B̅C̅ + A̅BC̅ + A̅BC + ABC ) = ‾Σm(0, 2, 3, 7)](images/eq/f68c9c9464.svg) \
 > = Σm(1, 4, 5, 6) \
-> $`= \overline{A}\overline{B}C + A\overline{B}\overline{C} + A\overline{B}C + AB\overline{C}`$
+> = A̅B̅C + AB̅C̅ + AB̅C + ABC̅
 >
-> $`\overline{F} = \overline{\Pi M(0, 2, 3, 7)} = \Sigma m(0, 2, 3, 7) = \overline{\Sigma m(1, 4, 5, 6)} = \Pi M(1, 4, 5, 6)`$
+> ![F̅ = ‾ΠM(0, 2, 3, 7) = Σm(0, 2, 3, 7) = ‾Σm(1, 4, 5, 6) = ΠM(1, 4, 5, 6)](images/eq/1846baad44.svg)
 
 ---
 
@@ -398,12 +398,12 @@ $$
 
 ① AB \
 ② AB̅ \
-③ $`\overline{AB}`$ \
+③ ![‾(AB)](images/eq/051212af74.svg) \
 ④ A̅B
 
 <details><summary>정답과 풀이</summary>
 
-**③** — 최소항은 모든 변수가 한 번씩(원래 꼴 또는 보수 꼴로) 들어간 곱항이다. $`\overline{AB} = \overline{A} + \overline{B}`$는 곱항이 아니다.
+**③** — 최소항은 모든 변수가 한 번씩(원래 꼴 또는 보수 꼴로) 들어간 곱항이다. ![‾(AB) = A̅ + B̅](images/eq/36de926c18.svg)는 곱항이 아니다.
 
 </details>
 

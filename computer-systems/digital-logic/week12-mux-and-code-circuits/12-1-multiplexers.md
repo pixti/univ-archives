@@ -158,8 +158,8 @@ $$
 >
 > 제거된 항을 복구해 최소항식으로 바꾼다.
 >
-> $`F = A(\overline{B} + B)(\overline{C} + C) + (\overline{A} + A)B\overline{C}`$ \
-> $`= A\overline{B}\overline{C} + A\overline{B}C + AB\overline{C} + ABC + \overline{A}B\overline{C} + AB\overline{C}`$ \
+> F = A(B̅ + B)(C̅ + C) + (A̅ + A)BC̅ \
+> = AB̅C̅ + AB̅C + ABC̅ + ABC + A̅BC̅ + ABC̅ \
 > = Σm(2, 4, 5, 6, 7)
 >
 > - 8×1: D₂, D₄, D₅, D₆, D₇은 +5V, 나머지 D₀, D₁, D₃은 접지에 연결한다.
@@ -174,7 +174,7 @@ $$
 <details><summary>풀이</summary>
 
 - 2입력: 선택선을 A로 하고 I₀ = B, I₁ = B̅를 넣으면 F = A̅B + AB̅ = A ⊕ B이다([1. 2×1 멀티플렉서](#1-21-멀티플렉서)).
-- 3입력: 첫 MUX로 A ⊕ B를 만들고, 둘째 MUX의 선택선을 C로 하여 I₀ = A ⊕ B, I₁ = $`\overline{A \oplus  B}`$(NOT 게이트로 만듦)를 넣으면 F = (A ⊕ B) ⊕ C이다.
+- 3입력: 첫 MUX로 A ⊕ B를 만들고, 둘째 MUX의 선택선을 C로 하여 I₀ = A ⊕ B, I₁ = ![‾(A ⊕ B)](images/eq/9fc9610edf.svg)(NOT 게이트로 만듦)를 넣으면 F = (A ⊕ B) ⊕ C이다.
 
 ![연습문제 16 2×1 MUX와 NOT 게이트로 만든 2입력 · 3입력 XOR](images/ex12-16-ans.svg)
 

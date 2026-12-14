@@ -76,9 +76,9 @@ $$
 
 진리표에서 논리식을 유도하면 다음과 같다. "Dᵢ가 1이고 그보다 높은 입력은 모두 0"인 항을 OR한다.
 
-$`B_{2} = D_{7} + \overline{D}_{7}D_{6} + \overline{D}_{7}\overline{D}_{6}D_{5} + \overline{D}_{7}\overline{D}_{6}\overline{D}_{5}D_{4}`$ \
-$`B_{1} = D_{7} + \overline{D}_{7}D_{6} + \overline{D}_{7}\overline{D}_{6}\overline{D}_{5}\overline{D}_{4}D_{3} + \overline{D}_{7}\overline{D}_{6}\overline{D}_{5}\overline{D}_{4}\overline{D}_{3}D_{2}`$ \
-$`B_{0} = D_{7} + \overline{D}_{7}\overline{D}_{6}D_{5} + \overline{D}_{7}\overline{D}_{6}\overline{D}_{5}\overline{D}_{4}D_{3} + \overline{D}_{7}\overline{D}_{6}\overline{D}_{5}\overline{D}_{4}\overline{D}_{3}\overline{D}_{2}D_{1}`$
+B₂ = D₇ + D̅₇D₆ + D̅₇D̅₆D₅ + D̅₇D̅₆D̅₅D₄ \
+B₁ = D₇ + D̅₇D₆ + D̅₇D̅₆D̅₅D̅₄D₃ + D̅₇D̅₆D̅₅D̅₄D̅₃D₂ \
+B₀ = D₇ + D̅₇D̅₆D₅ + D̅₇D̅₆D̅₅D̅₄D₃ + D̅₇D̅₆D̅₅D̅₄D̅₃D̅₂D₁
 
 여기서 D₇ + D̅₇D₆ = (D₇ + D̅₇)(D₇ + D₆) = D₇ + D₆이다([8-1](../week08-karnaugh-map-basics/8-1-boolean-simplification.md)의 A + A̅B = A + B). 같은 방법으로 간소화하면,
 
