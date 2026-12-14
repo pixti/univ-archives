@@ -77,14 +77,14 @@ $$
 
 진리표를 이용해 논리식을 정리한다. 회로를 간단하게 만들기 위해 S와 Cₒ가 **A ⊕ B를 공통으로** 쓰도록 바꾼다.
 
-$`\mathrm{S = \overline{A}\overline{B}C_{i} + \overline{A}B\overline{C}_{i} + A\overline{B}\overline{C}_{i} + ABC_{i}}`$ \
-$`\mathrm{= \overline{A}(\overline{B}C_{i} + B\overline{C}_{i}) + A(\overline{B}\overline{C}_{i} + BC_{i})}`$ \
-$`\mathrm{= \overline{A}(B \oplus  C_{i}) + A \cdot  \overline{B \oplus  C_{i}}}`$ \
-$`\mathrm{= A \oplus  (B \oplus  C_{i}) = (A \oplus  B) \oplus  C_{i}}`$
+$`S = \overline{A}\overline{B}C_{i} + \overline{A}B\overline{C}_{i} + A\overline{B}\overline{C}_{i} + ABC_{i}`$ \
+$`= \overline{A}(\overline{B}C_{i} + B\overline{C}_{i}) + A(\overline{B}\overline{C}_{i} + BC_{i})`$ \
+$`= \overline{A}(B \oplus  C_{i}) + A \cdot  \overline{B \oplus  C_{i}}`$ \
+$`= A \oplus  (B \oplus  C_{i}) = (A \oplus  B) \oplus  C_{i}`$
 
-$`\mathrm{C_{o} = \overline{A}BC_{i} + A\overline{B}C_{i} + AB\overline{C}_{i} + ABC_{i}}`$ \
-$`\mathrm{= C_{i}(\overline{A}B + A\overline{B}) + AB(\overline{C}_{i} + C_{i})}`$ \
-$`\mathrm{= C_{i}(A \oplus  B) + AB}`$
+$`C_{o} = \overline{A}BC_{i} + A\overline{B}C_{i} + AB\overline{C}_{i} + ABC_{i}`$ \
+$`= C_{i}(\overline{A}B + A\overline{B}) + AB(\overline{C}_{i} + C_{i})`$ \
+$`= C_{i}(A \oplus  B) + AB`$
 
 - ★ 전가산기는 **반가산기 2개와 OR 게이트 1개**로 만든다.
   1. 첫 반가산기: A, B → 합 A ⊕ B, 캐리 AB
@@ -155,7 +155,7 @@ flowchart LR
 | 1 | 1 | 1 | 1 | 1 |
 
 - 반감산기: <b>D = A ⊕ B, K = A̅B</b>. 차는 반가산기의 합과 같고, 빌림수는 캐리 AB 대신 A̅B이다([2. 반가산기](#2-반가산기)).
-- 전감산기: <b>$`\mathrm{D = A \oplus  B \oplus  K_{i}, K_{o} = \overline{A}B + K_{i} \cdot  \overline{A \oplus  B}}`$</b>. 첫 반감산기로 A − B를 구하고, 그 차에서 둘째 반감산기로 Kᵢ를 뺀 뒤 두 빌림수를 OR로 모은다. 반가산기 2개와 OR 1개로 전가산기를 만드는 것([3. 전가산기](#3-전가산기))과 같은 구조이다.
+- 전감산기: <b>$`D = A \oplus  B \oplus  K_{i}, K_{o} = \overline{A}B + K_{i} \cdot  \overline{A \oplus  B}`$</b>. 첫 반감산기로 A − B를 구하고, 그 차에서 둘째 반감산기로 Kᵢ를 뺀 뒤 두 빌림수를 OR로 모은다. 반가산기 2개와 OR 1개로 전가산기를 만드는 것([3. 전가산기](#3-전가산기))과 같은 구조이다.
 
 ![연습문제 01 반감산기와 반감산기 2개로 만든 전감산기](images/ex10-01-ans.svg)
 
@@ -301,7 +301,7 @@ flowchart LR
 
 <details><summary>정답과 풀이</summary>
 
-**①** — 아래 AND의 출력이 Y = AB이고, 이를 반전한 $`\mathrm{\overline{AB}}`$와 OR 출력 A + B를 AND하면 $`\mathrm{X = (A + B) \cdot  \overline{AB} = A \oplus  B}`$이다. 합과 캐리를 내므로 반가산기이다.
+**①** — 아래 AND의 출력이 Y = AB이고, 이를 반전한 $`\overline{AB}`$와 OR 출력 A + B를 AND하면 $`X = (A + B) \cdot  \overline{AB} = A \oplus  B`$이다. 합과 캐리를 내므로 반가산기이다.
 
 </details>
 
@@ -492,7 +492,7 @@ flowchart LR
 **24.** A, B가 각각 합하는 수의 비트이고 Cₒ가 낮은 자리에서의 올림수 비트일 때 전가산기의 합(S)에 대한 불 함수로 옳지 않은 것은?
 
 ① S = (A̅B + AB̅)C̅ₒ + (A̅B̅ + AB)Cₒ \
-② $`\mathrm{S = (A \oplus  B)\overline{C}_{o} + \overline{A \oplus  B}C_{o}}`$ \
+② $`S = (A \oplus  B)\overline{C}_{o} + \overline{A \oplus  B}C_{o}`$ \
 ③ S = (A ⊕ B) ⊕ Cₒ \
 ④ S = (A ⊕ Cₒ) + (A̅ ⊕ Cₒ) + (B ⊕ Cₒ) + (B̅ ⊕ Cₒ)
 
@@ -506,10 +506,10 @@ flowchart LR
 
 ![전가산기 블록도](images/gi10-25.svg)
 
-① $`\mathrm{S = \overline{A \oplus  B \oplus  C_{i}}, C_{o} = AB + BC_{i} + AC_{i}}`$ \
-② $`\mathrm{S = A + B + C_{i}, C_{o} = \overline{AB + BC_{i} + AC_{i}}}`$ \
+① $`S = \overline{A \oplus  B \oplus  C_{i}}, C_{o} = AB + BC_{i} + AC_{i}`$ \
+② $`S = A + B + C_{i}, C_{o} = \overline{AB + BC_{i} + AC_{i}}`$ \
 ③ S = A ⊕ B ⊕ Cᵢ, Cₒ = AB + BCᵢ + ACᵢ \
-④ $`\mathrm{S = \overline{A + B + C_{i}}, C_{o} = \overline{AB + BC_{i} + AC_{i}}}`$
+④ $`S = \overline{A + B + C_{i}}, C_{o} = \overline{AB + BC_{i} + AC_{i}}`$
 
 <details><summary>정답과 풀이</summary>
 
@@ -574,7 +574,7 @@ flowchart LR
 
 <details><summary>정답과 풀이</summary>
 
-**④** — 전가산기와 같은 모양이지만 AND 앞에 NOT이 있다. 아래 AND는 X̅Y, 위 AND는 $`\mathrm{\overline{X \oplus  Y} \cdot  B_{i}}`$로 빌림수를 만들므로 $`\mathrm{D = X \oplus  Y \oplus  B_{i}, B_{o} = \overline{X}Y + \overline{X \oplus  Y}B_{i}}`$인 전감산기이다.
+**④** — 전가산기와 같은 모양이지만 AND 앞에 NOT이 있다. 아래 AND는 X̅Y, 위 AND는 $`\overline{X \oplus  Y} \cdot  B_{i}`$로 빌림수를 만들므로 $`D = X \oplus  Y \oplus  B_{i}, B_{o} = \overline{X}Y + \overline{X \oplus  Y}B_{i}`$인 전감산기이다.
 
 </details>
 

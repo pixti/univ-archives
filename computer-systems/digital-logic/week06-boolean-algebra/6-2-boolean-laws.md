@@ -117,19 +117,19 @@ A + B · C = (A + B) · (A + C)는 일반 수학식과 헷갈려 잘못된 식�
 
 긴 윗줄(부정)은 그 아래 전체에 걸린다. 바깥 부정부터 하나씩 벗긴다.
 
-① $`\mathrm{\overline{\overline{A + B} + C} = \overline{\overline{A + B}} \cdot  \overline{C} = (A + B)\overline{C} = A\overline{C} + B\overline{C}}`$
+① $`\overline{\overline{A + B} + C} = \overline{\overline{A + B}} \cdot  \overline{C} = (A + B)\overline{C} = A\overline{C} + B\overline{C}`$
 
-② $`\mathrm{\overline{\overline{\overline{A} + B} + \overline{C\cdot D}} = \overline{\overline{\overline{A} + B}} \cdot  \overline{\overline{C\cdot D}} = (\overline{A} + B)CD = \overline{A}CD + BCD}`$
+② $`\overline{\overline{\overline{A} + B} + \overline{C\cdot D}} = \overline{\overline{\overline{A} + B}} \cdot  \overline{\overline{C\cdot D}} = (\overline{A} + B)CD = \overline{A}CD + BCD`$
 
-③ $`\mathrm{\overline{(A + B)\cdot \overline{C}\cdot D + E + \overline{F}} = \overline{(A + B)\cdot \overline{C}\cdot D} \cdot  \overline{E} \cdot  F}`$ \
-$`\mathrm{= (\overline{A + B} + C + \overline{D}) \cdot  \overline{E} \cdot  F}`$ \
-$`\mathrm{= (\overline{A}\overline{B} + C + \overline{D}) \cdot  \overline{E} \cdot  F = \overline{A}\overline{B}\overline{E}F + C\overline{E}F + \overline{D}\overline{E}F}`$
+③ $`\overline{(A + B)\cdot \overline{C}\cdot D + E + \overline{F}} = \overline{(A + B)\cdot \overline{C}\cdot D} \cdot  \overline{E} \cdot  F`$ \
+$`= (\overline{A + B} + C + \overline{D}) \cdot  \overline{E} \cdot  F`$ \
+$`= (\overline{A}\overline{B} + C + \overline{D}) \cdot  \overline{E} \cdot  F = \overline{A}\overline{B}\overline{E}F + C\overline{E}F + \overline{D}\overline{E}F`$
 
-④ $`\mathrm{\overline{\overline{AB} \cdot  (CD + \overline{E}\overline{F}) \cdot  (\overline{AB} + \overline{CD})}}`$ \
-$`\mathrm{= AB + \overline{CD + \overline{E}\overline{F}} + \overline{\overline{AB} + \overline{CD}}}`$ \
-$`\mathrm{= AB + \overline{CD}\cdot \overline{\overline{E}\overline{F}} + AB\cdot CD}`$ \
-$`\mathrm{= AB + (\overline{C} + \overline{D})(E + F) + ABCD}`$ \
-$`\mathrm{= AB + \overline{C}E + \overline{C}F + \overline{D}E + \overline{D}F + ABCD}`$
+④ $`\overline{\overline{AB} \cdot  (CD + \overline{E}\overline{F}) \cdot  (\overline{AB} + \overline{CD})}`$ \
+$`= AB + \overline{CD + \overline{E}\overline{F}} + \overline{\overline{AB} + \overline{CD}}`$ \
+$`= AB + \overline{CD}\cdot \overline{\overline{E}\overline{F}} + AB\cdot CD`$ \
+$`= AB + (\overline{C} + \overline{D})(E + F) + ABCD`$ \
+$`= AB + \overline{C}E + \overline{C}F + \overline{D}E + \overline{D}F + ABCD`$
 
 - ④의 ABCD는 흡수 법칙 ⓲(AB + AB·CD = AB)으로 더 지울 수 있다.
 
@@ -147,14 +147,14 @@ $`\mathrm{= AB + \overline{C}E + \overline{C}F + \overline{D}E + \overline{D}F +
 >
 > **불 대수 법칙으로 증명**
 >
-> $`\mathrm{AB + BC + \overline{A}C = AB + (A + \overline{A})BC + \overline{A}C = AB + ABC + \overline{A}BC + \overline{A}C}`$ \
-> $`\mathrm{= AB(1 + C) + \overline{A}C(1 + B)}`$ \
-> $`\mathrm{= AB + \overline{A}C}`$
+> $`AB + BC + \overline{A}C = AB + (A + \overline{A})BC + \overline{A}C = AB + ABC + \overline{A}BC + \overline{A}C`$ \
+> $`= AB(1 + C) + \overline{A}C(1 + B)`$ \
+> $`= AB + \overline{A}C`$
 >
-> $`\mathrm{(A + B)(B + C)(\overline{A} + C) = (A + B)(A\overline{A} + B + C)(\overline{A} + C)}`$ \
-> $`\mathrm{= (A + B + 0)(A + B + C)(\overline{A} + B + C)(\overline{A} + 0 + C)}`$ \
-> $`\mathrm{= (A + B + 0\cdot C)(\overline{A} + 0\cdot B + C)}`$ \
-> $`\mathrm{= (A + B)(\overline{A} + C)}`$
+> $`(A + B)(B + C)(\overline{A} + C) = (A + B)(A\overline{A} + B + C)(\overline{A} + C)`$ \
+> $`= (A + B + 0)(A + B + C)(\overline{A} + B + C)(\overline{A} + 0 + C)`$ \
+> $`= (A + B + 0\cdot C)(\overline{A} + 0\cdot B + C)`$ \
+> $`= (A + B)(\overline{A} + C)`$
 >
 > **진리표로 증명 (⓴)**
 >
@@ -186,11 +186,11 @@ $`\mathrm{= AB + \overline{C}E + \overline{C}F + \overline{D}E + \overline{D}F +
 >
 > - (a) F = A̅BC̅ + A̅B̅C
 >
-> $`\mathrm{\overline{F} = (\overline{A}B\overline{C}\overline{)} \cdot  (\overline{A}\overline{B}C\overline{)} = (A + \overline{B} + C)(A + B + \overline{C})}`$
+> $`\overline{F} = (\overline{A}B\overline{C}\overline{)} \cdot  (\overline{A}\overline{B}C\overline{)} = (A + \overline{B} + C)(A + B + \overline{C})`$
 >
 > - (b) F = A(B̅C̅ + BC)
 >
-> $`\mathrm{\overline{F} = \overline{A} + (\overline{B}\overline{C} + BC\overline{)} = \overline{A} + (\overline{B}\overline{C}\overline{)} \cdot  (BC\overline{)} = \overline{A} + (B + C)(\overline{B} + \overline{C}) = \overline{A} + B\overline{C} + \overline{B}C}`$
+> $`\overline{F} = \overline{A} + (\overline{B}\overline{C} + BC\overline{)} = \overline{A} + (\overline{B}\overline{C}\overline{)} \cdot  (BC\overline{)} = \overline{A} + (B + C)(\overline{B} + \overline{C}) = \overline{A} + B\overline{C} + \overline{B}C`$
 >
 > 💡 부정을 구할 때는 **쌍대를 구한 뒤 각 변수를 부정**하면 된다(AND ↔ OR, 변수 ↔ 보수).
 
@@ -200,7 +200,7 @@ $`\mathrm{= AB + \overline{C}E + \overline{C}F + \overline{D}E + \overline{D}F +
 
 **01.** 진리표를 이용해 다음 각 함수가 일치하는지 확인하라.
 
-① $`\mathrm{F = \overline{ABC}, G = \overline{A} + \overline{B} + \overline{C}}`$ \
+① $`F = \overline{ABC}, G = \overline{A} + \overline{B} + \overline{C}`$ \
 ② F = XY̅ + YZ̅ + X̅Z, G = X̅Y + Y̅Z + XZ̅ \
 ③ F = A̅C̅ + A̅C + BC, G = (A̅ + C)(A̅ + B + C̅) \
 ④ F = A̅C̅ + BC + AB̅, G = B̅C̅ + AC + A̅B \
@@ -240,7 +240,7 @@ $`\mathrm{= AB + \overline{C}E + \overline{C}F + \overline{D}E + \overline{D}F +
 
 **03.** 드모르간의 정리를 이용해 다음 식을 지정된 형태로 변환하라.
 
-$`\mathrm{F = XY + \overline{X}\overline{Y} + \overline{Y}Z}`$
+$`F = XY + \overline{X}\overline{Y} + \overline{Y}Z`$
 
 ① AND와 NOT만을 사용해 나타내라. \
 ② OR와 NOT만을 사용해 나타내라.
@@ -248,9 +248,9 @@ $`\mathrm{F = XY + \overline{X}\overline{Y} + \overline{Y}Z}`$
 <details><summary>풀이</summary>
 
 - ① 전체를 두 번 부정하고 안쪽에 드모르간의 정리 ⓰을 쓰면 OR가 AND로 바뀐다.
-$`\mathrm{F = \overline{\overline{XY} \cdot  \overline{\overline{X}\overline{Y}} \cdot  \overline{\overline{Y}Z}}}`$
-- ② 각 곱항에 드모르간의 정리 ⓱을 쓰면 AND가 OR로 바뀐다. $`\mathrm{XY = \overline{\overline{X} + \overline{Y}}, \overline{X}\overline{Y} = \overline{X + Y}, \overline{Y}Z = \overline{Y + \overline{Z}}}`$이므로
-$`\mathrm{F = \overline{\overline{X} + \overline{Y}} + \overline{X + Y} + \overline{Y + \overline{Z}}}`$
+$`F = \overline{\overline{XY} \cdot  \overline{\overline{X}\overline{Y}} \cdot  \overline{\overline{Y}Z}}`$
+- ② 각 곱항에 드모르간의 정리 ⓱을 쓰면 AND가 OR로 바뀐다. $`XY = \overline{\overline{X} + \overline{Y}}, \overline{X}\overline{Y} = \overline{X + Y}, \overline{Y}Z = \overline{Y + \overline{Z}}`$이므로
+$`F = \overline{\overline{X} + \overline{Y}} + \overline{X + Y} + \overline{Y + \overline{Z}}`$
 
 </details>
 
@@ -260,7 +260,7 @@ $`\mathrm{F = \overline{\overline{X} + \overline{Y}} + \overline{X + Y} + \overl
 ② A ⊕ 1 = A̅ \
 ③ A ⊕ A = 0 \
 ④ A ⊕ A̅ = 1 \
-⑤ $`\mathrm{A \oplus  \overline{B} = \overline{A} \oplus  B = \overline{A \oplus  B}}`$
+⑤ $`A \oplus  \overline{B} = \overline{A} \oplus  B = \overline{A \oplus  B}`$
 
 <details><summary>풀이</summary>
 
@@ -270,13 +270,13 @@ XOR의 정의 A ⊕ B = AB̅ + A̅B([4-4 XOR 게이트](../week04-logic-gates/4-
 - ② A ⊕ 1 = A · 0 + A̅ · 1 = A̅
 - ③ A ⊕ A = AA̅ + A̅A = 0
 - ④ A ⊕ A̅ = AA + A̅A̅ = A + A̅ = 1
-- ⑤ A ⊕ B̅ = AB + A̅B̅이고 A̅ ⊕ B = A̅B̅ + AB이다. 둘 다 XNOR, 곧 $`\mathrm{\overline{A \oplus  B}}`$와 같다([4-4 XNOR 게이트](../week04-logic-gates/4-4-exclusive-gates.md#2-xnor-게이트)).
+- ⑤ A ⊕ B̅ = AB + A̅B̅이고 A̅ ⊕ B = A̅B̅ + AB이다. 둘 다 XNOR, 곧 $`\overline{A \oplus  B}`$와 같다([4-4 XNOR 게이트](../week04-logic-gates/4-4-exclusive-gates.md#2-xnor-게이트)).
 
 </details>
 
 **05.** XOR에 대한 다음의 분배 법칙이 성립하는지 검토하라.
 
-$`\mathrm{A \oplus  BC = (A \oplus  B)(A \oplus  C)}`$
+$`A \oplus  BC = (A \oplus  B)(A \oplus  C)`$
 
 <details><summary>풀이</summary>
 
@@ -407,11 +407,11 @@ $`\mathrm{A \oplus  BC = (A \oplus  B)(A \oplus  C)}`$
 ① A + A = A \
 ② AA̅ = 0 \
 ③ A + AB = A \
-④ $`\mathrm{A + \overline{AB} = A + B}`$
+④ $`A + \overline{AB} = A + B`$
 
 <details><summary>정답과 풀이</summary>
 
-**④** — 드모르간의 정리로 $`\mathrm{A + \overline{AB} = A + \overline{A} + \overline{B} = 1}`$이다.
+**④** — 드모르간의 정리로 $`A + \overline{AB} = A + \overline{A} + \overline{B} = 1`$이다.
 
 </details>
 
@@ -446,11 +446,11 @@ $`\mathrm{A \oplus  BC = (A \oplus  B)(A \oplus  C)}`$
 ① A + B = B + A \
 ② A + B · C = (A + B)(A + C) \
 ③ A + A̅ = 1 \
-④ $`\mathrm{A \cdot  B = \overline{A + \overline{B}}}`$
+④ $`A \cdot  B = \overline{A + \overline{B}}`$
 
 <details><summary>정답과 풀이</summary>
 
-**④** — $`\mathrm{\overline{A + \overline{B}} = \overline{A}B}`$이다. 드모르간의 정리로는 $`\mathrm{A \cdot  B = \overline{\overline{A} + \overline{B}}}`$이다.
+**④** — $`\overline{A + \overline{B}} = \overline{A}B`$이다. 드모르간의 정리로는 $`A \cdot  B = \overline{\overline{A} + \overline{B}}`$이다.
 
 </details>
 
@@ -470,7 +470,7 @@ $`\mathrm{A \oplus  BC = (A \oplus  B)(A \oplus  C)}`$
 **12.** 다음 불 대수의 정리 중 틀린 것은?
 
 ① x(x + y) = y \
-② $`\mathrm{\overline{x + y} = \overline{x} \cdot  \overline{y}}`$ \
+② $`\overline{x + y} = \overline{x} \cdot  \overline{y}`$ \
 ③ x + yz = (x + y)(x + z) \
 ④ x + xy = x
 
@@ -495,7 +495,7 @@ $`\mathrm{A \oplus  BC = (A \oplus  B)(A \oplus  C)}`$
 
 **14.** 불 대수의 정리 중 옳지 않은 것은?
 
-① $`\mathrm{\overline{A \cdot  B} = \overline{A} + \overline{B}}`$ \
+① $`\overline{A \cdot  B} = \overline{A} + \overline{B}`$ \
 ② A · (A + B) = A \
 ③ A + A̅B = A + B \
 ④ A(A̅ + AB) = A + B
@@ -552,7 +552,7 @@ $`\mathrm{A \oplus  BC = (A \oplus  B)(A \oplus  C)}`$
 ① 교환 법칙 : A + B = B + A \
 ② 결합 법칙 : A · (B + C) = A · B + A · C \
 ③ 분배 법칙 : A + (B · C) = (A + B) · (A + C) \
-④ 드모르간의 법칙 : $`\mathrm{\overline{A \cdot  B} = \overline{A} + \overline{B}}`$
+④ 드모르간의 법칙 : $`\overline{A \cdot  B} = \overline{A} + \overline{B}`$
 
 <details><summary>정답과 풀이</summary>
 
@@ -562,8 +562,8 @@ $`\mathrm{A \oplus  BC = (A \oplus  B)(A \oplus  C)}`$
 
 **19.** 2개의 변수 A와 B로 표시된 것 중 옳지 않은 것은?
 
-① 논리합의 부정 : $`\mathrm{\overline{A + B}}`$ \
-② 논리곱의 부정 : $`\mathrm{\overline{A \cdot  B}}`$ \
+① 논리합의 부정 : $`\overline{A + B}`$ \
+② 논리곱의 부정 : $`\overline{A \cdot  B}`$ \
 ③ 배타적 논리합 : A̅ · B̅ + A · B \
 ④ 논리합 : A + B
 
@@ -579,16 +579,16 @@ $`\mathrm{A \oplus  BC = (A \oplus  B)(A \oplus  C)}`$
 
 <details><summary>정답과 풀이</summary>
 
-**①** — 드모르간의 정리 ⓱에 따라 $`\mathrm{\overline{A} + \overline{B} = \overline{AB}}`$로, NAND 게이트다([4-3 NAND 게이트](../week04-logic-gates/4-3-universal-gates.md#1-nand-게이트)).
+**①** — 드모르간의 정리 ⓱에 따라 $`\overline{A} + \overline{B} = \overline{AB}`$로, NAND 게이트다([4-3 NAND 게이트](../week04-logic-gates/4-3-universal-gates.md#1-nand-게이트)).
 
 </details>
 
 **21.** 드모르간(De Morgan)의 정리를 옳게 나타낸 것은?
 
-① $`\mathrm{\overline{A + B} = A + B}`$ \
-② $`\mathrm{\overline{A + B} = A \cdot  B}`$ \
-③ $`\mathrm{\overline{A + B} = \overline{A} \cdot  \overline{B}}`$ \
-④ $`\mathrm{\overline{A + B} = \overline{A} + \overline{B}}`$
+① $`\overline{A + B} = A + B`$ \
+② $`\overline{A + B} = A \cdot  B`$ \
+③ $`\overline{A + B} = \overline{A} \cdot  \overline{B}`$ \
+④ $`\overline{A + B} = \overline{A} + \overline{B}`$
 
 <details><summary>정답과 풀이</summary>
 
@@ -602,13 +602,13 @@ $`\mathrm{A \oplus  BC = (A \oplus  B)(A \oplus  C)}`$
 
 <details><summary>정답과 풀이</summary>
 
-**①** — $`\mathrm{\overline{AB} = \overline{A} + \overline{B}}`$이므로, NAND는 입력을 각각 NOT한 뒤 OR한 회로와 같다.
+**①** — $`\overline{AB} = \overline{A} + \overline{B}`$이므로, NAND는 입력을 각각 NOT한 뒤 OR한 회로와 같다.
 
 </details>
 
 **23.** 다음 논리식은 무슨 법칙을 활용하여 전개한 것인가?
 
-$`\mathrm{F = \overline{C}(\overline{AB}) = \overline{C}(\overline{A} + \overline{B}) = \overline{C + AB} = \overline{AB + C}}`$
+$`F = \overline{C}(\overline{AB}) = \overline{C}(\overline{A} + \overline{B}) = \overline{C + AB} = \overline{AB + C}`$
 
 ① 보수와 병렬의 법칙 \
 ② 드모르간(De Morgan)의 법칙 \
@@ -617,18 +617,18 @@ $`\mathrm{F = \overline{C}(\overline{AB}) = \overline{C}(\overline{A} + \overlin
 
 <details><summary>정답과 풀이</summary>
 
-**②** — $`\mathrm{\overline{AB}}`$ = A̅ + B̅(⓱)와 C̅ · $`\mathrm{\overline{AB}}`$ = $`\mathrm{\overline{C + AB}}`$(⓰) 모두 드모르간의 법칙이다.
+**②** — $`\overline{AB}`$ = A̅ + B̅(⓱)와 C̅ · $`\overline{AB}`$ = $`\overline{C + AB}`$(⓰) 모두 드모르간의 법칙이다.
 
 </details>
 
 **24.** 다음 식을 쌍대(duality)식으로 표시한 것은?
 
-$`\mathrm{\overline{A + B} = \overline{A} \cdot  \overline{B}}`$
+$`\overline{A + B} = \overline{A} \cdot  \overline{B}`$
 
 ① A + B = A · B \
-② $`\mathrm{A \cdot  B = \overline{A + B}}`$ \
-③ $`\mathrm{\overline{A} \cdot  \overline{B} = \overline{A + B}}`$ \
-④ $`\mathrm{\overline{A \cdot  B} = \overline{A} + \overline{B}}`$
+② $`A \cdot  B = \overline{A + B}`$ \
+③ $`\overline{A} \cdot  \overline{B} = \overline{A + B}`$ \
+④ $`\overline{A \cdot  B} = \overline{A} + \overline{B}`$
 
 <details><summary>정답과 풀이</summary>
 
@@ -651,7 +651,7 @@ $`\mathrm{\overline{A + B} = \overline{A} \cdot  \overline{B}}`$
 
 **26.** 다음 논리식의 조건이 옳은 것은?
 
-$`\mathrm{A\overline{B} + \overline{C} = 1}`$
+$`A\overline{B} + \overline{C} = 1`$
 
 ① A = 0, B = 1, C = 1 \
 ② A = 1, B = 1, C = 1 \
@@ -673,7 +673,7 @@ $`\mathrm{A\overline{B} + \overline{C} = 1}`$
 
 <details><summary>정답과 풀이</summary>
 
-**③** — $`\mathrm{\overline{a} + b = \overline{a\overline{b}}}`$이므로 $`\mathrm{f = a\overline{b} + \overline{a\overline{b}} = 1}`$이고, 그 부정은 0이다.
+**③** — $`\overline{a} + b = \overline{a\overline{b}}`$이므로 $`f = a\overline{b} + \overline{a\overline{b}} = 1`$이고, 그 부정은 0이다.
 
 </details>
 
@@ -686,7 +686,7 @@ $`\mathrm{A\overline{B} + \overline{C} = 1}`$
 
 <details><summary>정답과 풀이</summary>
 
-**④** — F = x̅(y̅z + yz̅) = x̅(y ⊕ z)이므로 $`\mathrm{\overline{F} = x + \overline{y \oplus  z} = x + yz + \overline{y}\overline{z}}`$이다.
+**④** — F = x̅(y̅z + yz̅) = x̅(y ⊕ z)이므로 $`\overline{F} = x + \overline{y \oplus  z} = x + yz + \overline{y}\overline{z}`$이다.
 
 </details>
 
@@ -699,7 +699,7 @@ $`\mathrm{A\overline{B} + \overline{C} = 1}`$
 
 <details><summary>정답과 풀이</summary>
 
-**①** — 곱항마다 드모르간의 정리를 쓰면 $`\mathrm{\overline{\overline{A}B\overline{C}} = A + \overline{B} + C, \overline{A\overline{B}C} = \overline{A} + B + \overline{C}, \overline{\overline{A}BC} = A + \overline{B} + \overline{C}}`$이다.
+**①** — 곱항마다 드모르간의 정리를 쓰면 $`\overline{\overline{A}B\overline{C}} = A + \overline{B} + C, \overline{A\overline{B}C} = \overline{A} + B + \overline{C}, \overline{\overline{A}BC} = A + \overline{B} + \overline{C}`$이다.
 
 </details>
 
