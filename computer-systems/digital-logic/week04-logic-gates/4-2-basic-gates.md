@@ -710,8 +710,8 @@ $$W = D \cdot \overline{S} \cdot I$$
 
 ① AB \
 ② A + B \
-③ (AB)̅ \
-④ (A + B)̅
+③ ![‾(AB)](images/eq/051212af74.svg) \
+④ ![‾(A + B)](images/eq/e5d695a996.svg)
 
 <details><summary>정답과 풀이</summary>
 

@@ -752,7 +752,7 @@ Y = A̅BC + AB̅C + ABC + A̅B̅C
 
 ① Y = A \
 ② Y = B \
-③ Y = AB + ‾(CD) \
+③ ![Y = AB + ‾(CD)](images/eq/dcd7898f6e.svg) \
 ④ Y = AB̅ + C̅D
 
 <details><summary>정답과 풀이</summary>
@@ -915,7 +915,7 @@ Y(A, B, C, D) = Σm(0, 1, 2, 3, 4, 6, 9, 11, 13, 15)
 
 **73.** 다음 불 대수식 Y의 보수를 취하여 간단히 한 것은?
 
-Y = ‾(X₁X₂)X₃ + X₁(X₂ + X̅₃)
+![Y = ‾(X₁X₂)X₃ + X₁(X₂ + X̅₃)](images/eq/a0a3b4c549.svg)
 
 ① Y̅ = X̅₁X̅₃ \
 ② Y̅ = X₁X̅₂ \
@@ -924,7 +924,7 @@ Y = ‾(X₁X₂)X₃ + X₁(X₂ + X̅₃)
 
 <details><summary>정답과 풀이</summary>
 
-**①** — ‾(X₁X₂)X₃ = X̅₁X₃ + X̅₂X₃이므로 Y = X̅₁X₃ + X̅₂X₃ + X₁X₂ + X₁X̅₃이다. 맵에 옮기면 Y가 0인 칸은 X₁X₂X₃ = 000, 010의 두 칸뿐이므로 0을 묶어 Y̅ = X̅₁X̅₃이다.
+**①** — ![‾(X₁X₂)X₃ = X̅₁X₃ + X̅₂X₃](images/eq/2f3837bb00.svg)이므로 Y = X̅₁X₃ + X̅₂X₃ + X₁X₂ + X₁X̅₃이다. 맵에 옮기면 Y가 0인 칸은 X₁X₂X₃ = 000, 010의 두 칸뿐이므로 0을 묶어 Y̅ = X̅₁X̅₃이다.
 
 </details>
 

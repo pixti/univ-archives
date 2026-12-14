@@ -97,19 +97,19 @@ stateDiagram-v2
 
 다음 상태가 1인 항을 최소항으로 하는 곱의 합(sum of product)으로 상태 방정식을 구한다.
 
-A(t+1) = A̅Bx̅ + AB̅x̅ + AB̅x + ABx \
-= (Bx̅)A̅ + (B̅x̅ + B̅x + Bx)A \
-= (Bx̅)A̅ + ‾‾(B̅x̅ + B̅x + Bx)·A
+![A(t+1) = A̅Bx̅ + AB̅x̅ + AB̅x + ABx](images/eq/c2ae0405d1.svg) \
+![= (Bx̅)A̅ + (B̅x̅ + B̅x + Bx)A](images/eq/557d82267c.svg) \
+![= (Bx̅)A̅ + ‾‾(B̅x̅ + B̅x + Bx)·A](images/eq/badfcc4a18.svg)
 
 → JA = Bx̅ \
-KA = ‾(B̅x̅ + B̅x + Bx) = ‾(B̅(x̅ + x) + (B̅ + B)x) = ‾(B̅ + x) = Bx̅
+![KA = ‾(B̅x̅ + B̅x + Bx) = ‾(B̅(x̅ + x) + (B̅ + B)x) = ‾(B̅ + x) = Bx̅](images/eq/cababf1f57.svg)
 
-B(t+1) = A̅B̅x̅ + AB̅x̅ + A̅Bx + ABx \
-= (A̅x̅ + Ax̅)B̅ + (A̅x + Ax)B \
-= (A̅x̅ + Ax̅)B̅ + ‾‾(A̅x + Ax)·B
+![B(t+1) = A̅B̅x̅ + AB̅x̅ + A̅Bx + ABx](images/eq/5df9dd9408.svg) \
+![= (A̅x̅ + Ax̅)B̅ + (A̅x + Ax)B](images/eq/698ada401f.svg) \
+![= (A̅x̅ + Ax̅)B̅ + ‾‾(A̅x + Ax)·B](images/eq/5faf8820fc.svg)
 
 → JB = A̅x̅ + Ax̅ = (A̅ + A)x̅ = x̅ \
-KB = ‾(A̅x + Ax) = ‾((A̅ + A)x) = x̅
+![KB = ‾(A̅x + Ax) = ‾((A̅ + A)x) = x̅](images/eq/7f9c40ad71.svg)
 
 출력 y는 상태표에서 논리 1이 되는 곱의 합형을 구한다.
 
@@ -310,9 +310,9 @@ C(t + 1) = x̅B + yAB̅
 
 각 식을 JK 특성 방정식 꼴 (…)Q̅ + (…)Q로 정리한다([JK 플립플롭의 상태 방정식을 이용한 경우](#jk-플립플롭의-상태-방정식을-이용한-경우)). Q = 0을 넣은 식이 J, Q = 1을 넣은 식의 보수가 K이다.
 
-- A: A = 0이면 yC + xy, A = 1이면 xB + xy → <b>J<sub>A</sub> = Cy + xy</b>, K<sub>A</sub> = ‾(xB + xy) = <b>x̅ + B̅y̅</b>
-- B: B = 0이면 xAC, B = 1이면 xAC + y̅C̅ → <b>J<sub>B</sub> = ACx</b>, K<sub>B</sub> = ‾(xAC + y̅C̅) = <b>A̅C + Cx̅ + C̅y</b>
-- C: C = 0이면 x̅B + yAB̅, C = 1이면 x̅B + yAB̅ → <b>J<sub>C</sub> = Bx̅ + AB̅y</b>, K<sub>C</sub> = ‾(x̅B + yAB̅) = <b>A̅B̅ + Bx + B̅y̅</b>
+- A: A = 0이면 yC + xy, A = 1이면 xB + xy → <b>J<sub>A</sub> = Cy + xy</b>, ![K<sub>A</sub> = ‾(xB + xy) =](images/eq/9cce66e291.svg) <b>x̅ + B̅y̅</b>
+- B: B = 0이면 xAC, B = 1이면 xAC + y̅C̅ → <b>J<sub>B</sub> = ACx</b>, ![K<sub>B</sub> = ‾(xAC + y̅C̅) =](images/eq/5bcac549e2.svg) <b>A̅C + Cx̅ + C̅y</b>
+- C: C = 0이면 x̅B + yAB̅, C = 1이면 x̅B + yAB̅ → <b>J<sub>C</sub> = Bx̅ + AB̅y</b>, ![K<sub>C</sub> = ‾(x̅B + yAB̅) =](images/eq/b48a98b158.svg) <b>A̅B̅ + Bx + B̅y̅</b>
 
 K 식은 드모르간 법칙으로 보수를 구한 뒤 카르노 맵으로 간소화했다.
 
@@ -455,8 +455,8 @@ S<sub>2</sub> : 이전 입력에서 1이 2회 이상인 경우
 
 ① J = B ⊕ C, K = B · C \
 ② J = B · C, K = B ⊕ C \
-③ J = B + C, K = ‾(BC) \
-④ J = B ⊕ C, K = ‾(BC)
+③ ![J = B + C, K = ‾(BC)](images/eq/f05e94f223.svg) \
+④ ![J = B ⊕ C, K = ‾(BC)](images/eq/c9a0b922eb.svg)
 
 <details><summary>정답과 풀이</summary>
 
@@ -466,7 +466,7 @@ JK 특성 방정식 A(t+1) = JA̅ + K̅A 꼴로 정리한다([JK 플립플롭의
 
 A(t+1) = (BC̅ + B̅C)A̅ + (BC)A
 
-따라서 J = BC̅ + B̅C = B ⊕ C이고, K̅ = BC에서 K = ‾(BC)이다.
+따라서 J = BC̅ + B̅C = B ⊕ C이고, K̅ = BC에서 ![K = ‾(BC)](images/eq/4cadcf46c4.svg)이다.
 
 </details>
 

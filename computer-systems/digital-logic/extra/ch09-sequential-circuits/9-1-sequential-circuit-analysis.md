@@ -137,8 +137,8 @@ $$
 
 이것을 JK 플립플롭의 특성 방정식 Q(t+1) = JQ̅ + K̅Q 꼴로 바꾸면 2단계에서 구한 입력식과 같아진다.
 
-A(t+1) = A̅x + AB + Ax̅ = xA̅ + (B + x̅)A = xA̅ + ‾(B̅x)·A → JA = x, KA = B̅x \
-B(t+1) = A̅B̅ + B̅x + ABx̅ = (A̅ + x)B̅ + Ax̅B = (A̅ + x)B̅ + ‾(A̅ + x)·B → JB = KB = A̅ + x
+![A(t+1) = A̅x + AB + Ax̅ = xA̅ + (B + x̅)A = xA̅ + ‾(B̅x)·A](images/eq/9719752c6a.svg) → JA = x, KA = B̅x \
+![B(t+1) = A̅B̅ + B̅x + ABx̅ = (A̅ + x)B̅ + Ax̅B = (A̅ + x)B̅ + ‾(A̅ + x)·B](images/eq/0a74393867.svg) → JB = KB = A̅ + x
 
 ### 6단계: 동작 설명
 
@@ -221,7 +221,7 @@ z = Q이므로 전가산기([10-1 전가산기](../../week10-arithmetic-circuits
 회로에서 읽은 입력식과 출력식은 다음과 같다.
 
 - J<sub>A</sub> = B, K<sub>A</sub> = B̅ → J와 K가 서로 보수이므로 D 플립플롭처럼 A(t+1) = B
-- J<sub>B</sub> = K<sub>B</sub> = ‾(A ⊕ x) → A = x일 때만 B가 반전한다
+- ![J<sub>B</sub> = K<sub>B</sub> = ‾(A ⊕ x)](images/eq/0b6b6d0759.svg) → A = x일 때만 B가 반전한다
 - F = B ⊕ A ⊕ x
 
 | 현재 A B | x | J<sub>A</sub> K<sub>A</sub> | J<sub>B</sub> K<sub>B</sub> | 다음 A B | F |
@@ -249,7 +249,7 @@ JK 동작은 [14-1 진리표 · 특성표 · 특성 방정식](../../week14-jk-t
 
 불 함수:
 
-- J = x<sub>1</sub>x<sub>2</sub>, K = ‾(x<sub>1</sub> + x<sub>2</sub>)
+- ![J = x<sub>1</sub>x<sub>2</sub>, K = ‾(x<sub>1</sub> + x<sub>2</sub>)](images/eq/4abe2cf10c.svg)
 - z<sub>1</sub> = x<sub>1</sub> ⊕ x<sub>2</sub> ⊕ Q, z<sub>2</sub> = Q
 
 JK의 특성 방정식 Q(t+1) = JQ̅ + K̅Q에 대입하면
@@ -285,7 +285,7 @@ z<sub>2</sub> = Q는 상태 자체이므로 원 안의 값과 같다. Q(t+1)은 
 
 D 플립플롭은 다음 상태가 D 입력과 같다([13-3 진리표 · 특성표 · 특성 방정식](../../week13-latches-sr-d-flipflops/13-3-d-flipflop.md#진리표--특성표--특성-방정식)).
 
-- D<sub>A</sub> = ‾(Q<sub>B</sub>Q<sub>C</sub>), D<sub>B</sub> = Q<sub>A</sub>, D<sub>C</sub> = Q<sub>B</sub>
+- ![D<sub>A</sub> = ‾(Q<sub>B</sub>Q<sub>C</sub>), D<sub>B</sub> = Q<sub>A</sub>, D<sub>C</sub> = Q<sub>B</sub>](images/eq/cff5b7b3c5.svg)
 
 상태를 Q<sub>C</sub>Q<sub>B</sub>Q<sub>A</sub>(MSB부터) 순으로 적으면 다음과 같다.
 
@@ -397,8 +397,8 @@ F = xyA + x̅y̅B
 
 상태 방정식은 JK의 특성 방정식 Q(t+1) = JQ̅ + K̅Q에 대입해 구한다.
 
-- A(t+1) = (xB + y̅B̅)A̅ + ‾(xy̅B̅)·A = <b>Ax̅ + Ay + Bx + A̅B̅y̅</b>
-- B(t+1) = xA̅B̅ + ‾(A + xy̅)·B = <b>A̅B̅x + A̅Bx̅ + A̅By</b>
+- ![A(t+1) = (xB + y̅B̅)A̅ + ‾(xy̅B̅)·A =](images/eq/bcd8539239.svg) <b>Ax̅ + Ay + Bx + A̅B̅y̅</b>
+- ![B(t+1) = xA̅B̅ + ‾(A + xy̅)·B =](images/eq/07cd5edc57.svg) <b>A̅B̅x + A̅Bx̅ + A̅By</b>
 
 간소화는 상태표의 1인 칸을 카르노 맵(4변수)으로 묶어서 했다.
 
@@ -416,7 +416,7 @@ J<sub>B</sub> = x, K<sub>B</sub> = A
 
 ① JK의 특성 방정식 Q(t+1) = JQ̅ + K̅Q에 대입한다.
 
-- A(t+1) = xA̅ + ‾(B̅)·A = <b>xA̅ + AB</b>
+- ![A(t+1) = xA̅ + ‾(B̅)·A =](images/eq/4f6af7ff94.svg) <b>xA̅ + AB</b>
 - B(t+1) = xB̅ + A̅B
 
 ② 상태 방정식에 대입하면

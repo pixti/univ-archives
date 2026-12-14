@@ -77,10 +77,10 @@ $$
 
 진리표를 이용해 논리식을 정리한다. 회로를 간단하게 만들기 위해 S와 Cₒ가 **A ⊕ B를 공통으로** 쓰도록 바꾼다.
 
-S = A̅B̅Cᵢ + A̅BC̅ᵢ + AB̅C̅ᵢ + ABCᵢ \
-= A̅(B̅Cᵢ + BC̅ᵢ) + A(B̅C̅ᵢ + BCᵢ) \
-= A̅(B ⊕ Cᵢ) + A · ‾(B ⊕ Cᵢ) \
-= A ⊕ (B ⊕ Cᵢ) = (A ⊕ B) ⊕ Cᵢ
+![S = A̅B̅Cᵢ + A̅BC̅ᵢ + AB̅C̅ᵢ + ABCᵢ](images/eq/419ebe0b4c.svg) \
+![= A̅(B̅Cᵢ + BC̅ᵢ) + A(B̅C̅ᵢ + BCᵢ)](images/eq/94bbff6a82.svg) \
+![= A̅(B ⊕ Cᵢ) + A · ‾(B ⊕ Cᵢ)](images/eq/5494e1360a.svg) \
+![= A ⊕ (B ⊕ Cᵢ) = (A ⊕ B) ⊕ Cᵢ](images/eq/6d7284920d.svg)
 
 Cₒ = A̅BCᵢ + AB̅Cᵢ + ABC̅ᵢ + ABCᵢ \
 = Cᵢ(A̅B + AB̅) + AB(C̅ᵢ + Cᵢ) \
@@ -155,7 +155,7 @@ flowchart LR
 | 1 | 1 | 1 | 1 | 1 |
 
 - 반감산기: <b>D = A ⊕ B, K = A̅B</b>. 차는 반가산기의 합과 같고, 빌림수는 캐리 AB 대신 A̅B이다([2. 반가산기](#2-반가산기)).
-- 전감산기: <b>D = A ⊕ B ⊕ Kᵢ, Kₒ = A̅B + Kᵢ · ‾(A ⊕ B)</b>. 첫 반감산기로 A − B를 구하고, 그 차에서 둘째 반감산기로 Kᵢ를 뺀 뒤 두 빌림수를 OR로 모은다. 반가산기 2개와 OR 1개로 전가산기를 만드는 것([3. 전가산기](#3-전가산기))과 같은 구조이다.
+- 전감산기: <b>![D = A ⊕ B ⊕ Kᵢ, Kₒ = A̅B + Kᵢ · ‾(A ⊕ B)](images/eq/4c261378ad.svg)</b>. 첫 반감산기로 A − B를 구하고, 그 차에서 둘째 반감산기로 Kᵢ를 뺀 뒤 두 빌림수를 OR로 모은다. 반가산기 2개와 OR 1개로 전가산기를 만드는 것([3. 전가산기](#3-전가산기))과 같은 구조이다.
 
 ![연습문제 01 반감산기와 반감산기 2개로 만든 전감산기](images/ex10-01-ans.svg)
 
@@ -301,7 +301,7 @@ flowchart LR
 
 <details><summary>정답과 풀이</summary>
 
-**①** — 아래 AND의 출력이 Y = AB이고, 이를 반전한 ‾(AB)와 OR 출력 A + B를 AND하면 X = (A + B) · ‾(AB) = A ⊕ B이다. 합과 캐리를 내므로 반가산기이다.
+**①** — 아래 AND의 출력이 Y = AB이고, 이를 반전한 ![‾(AB)](images/eq/051212af74.svg)와 OR 출력 A + B를 AND하면 ![X = (A + B) · ‾(AB) = A ⊕ B](images/eq/e370df1d0d.svg)이다. 합과 캐리를 내므로 반가산기이다.
 
 </details>
 
@@ -492,7 +492,7 @@ flowchart LR
 **24.** A, B가 각각 합하는 수의 비트이고 Cₒ가 낮은 자리에서의 올림수 비트일 때 전가산기의 합(S)에 대한 불 함수로 옳지 않은 것은?
 
 ① S = (A̅B + AB̅)C̅ₒ + (A̅B̅ + AB)Cₒ \
-② S = (A ⊕ B)C̅ₒ + ‾(A ⊕ B)Cₒ \
+② ![S = (A ⊕ B)C̅ₒ + ‾(A ⊕ B)Cₒ](images/eq/99834136b0.svg) \
 ③ S = (A ⊕ B) ⊕ Cₒ \
 ④ S = (A ⊕ Cₒ) + (A̅ ⊕ Cₒ) + (B ⊕ Cₒ) + (B̅ ⊕ Cₒ)
 
@@ -506,10 +506,10 @@ flowchart LR
 
 ![전가산기 블록도](images/gi10-25.svg)
 
-① S = ‾(A ⊕ B ⊕ Cᵢ), Cₒ = AB + BCᵢ + ACᵢ \
-② S = A + B + Cᵢ, Cₒ = ‾(AB + BCᵢ + ACᵢ) \
+① ![S = ‾(A ⊕ B ⊕ Cᵢ), Cₒ = AB + BCᵢ + ACᵢ](images/eq/9f0e29d1ef.svg) \
+② ![S = A + B + Cᵢ, Cₒ = ‾(AB + BCᵢ + ACᵢ)](images/eq/db7a73669d.svg) \
 ③ S = A ⊕ B ⊕ Cᵢ, Cₒ = AB + BCᵢ + ACᵢ \
-④ S = ‾(A + B + Cᵢ), Cₒ = ‾(AB + BCᵢ + ACᵢ)
+④ ![S = ‾(A + B + Cᵢ), Cₒ = ‾(AB + BCᵢ + ACᵢ)](images/eq/59c756ce3b.svg)
 
 <details><summary>정답과 풀이</summary>
 
@@ -574,7 +574,7 @@ flowchart LR
 
 <details><summary>정답과 풀이</summary>
 
-**④** — 전가산기와 같은 모양이지만 AND 앞에 NOT이 있다. 아래 AND는 X̅Y, 위 AND는 ‾(X ⊕ Y) · Bᵢ로 빌림수를 만들므로 D = X ⊕ Y ⊕ Bᵢ, Bₒ = X̅Y + ‾(X ⊕ Y)Bᵢ인 전감산기이다.
+**④** — 전가산기와 같은 모양이지만 AND 앞에 NOT이 있다. 아래 AND는 X̅Y, 위 AND는 ![‾(X ⊕ Y) · Bᵢ](images/eq/805a9978f4.svg)로 빌림수를 만들므로 ![D = X ⊕ Y ⊕ Bᵢ, Bₒ = X̅Y + ‾(X ⊕ Y)Bᵢ](images/eq/c56f9fd58c.svg)인 전감산기이다.
 
 </details>
 

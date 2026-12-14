@@ -54,7 +54,7 @@
 
 - 위 7개 식을 진리표의 0\~9에 대입하면 모두 일치한다.
 - 이 식으로 회로를 그리면 NOT 4개와 AND · OR 게이트 여러 개(b̅는 XOR 사용)로 된 7-세그먼트 디코더 회로가 된다.
-- d̅ = C̅B̅A + CB̅A̅ + CBA = C̅B̅A + C · ‾(B ⊕ A)처럼 XNOR를 써도 되지만, **게이트 레벨이 하나 늘어나므로** 쓰지 않았다(지연이 늘어난다, [5-1](../week05-gate-characteristics/5-1-timing-power-noise.md#1-전파-지연-시간)).
+- ![d̅ = C̅B̅A + CB̅A̅ + CBA = C̅B̅A + C · ‾(B ⊕ A)](images/eq/6906010fea.svg)처럼 XNOR를 써도 되지만, **게이트 레벨이 하나 늘어나므로** 쓰지 않았다(지연이 늘어난다, [5-1](../week05-gate-characteristics/5-1-timing-power-noise.md#1-전파-지연-시간)).
 
 ---
 

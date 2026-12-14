@@ -174,7 +174,7 @@ $$
 <details><summary>풀이</summary>
 
 - 2입력: 선택선을 A로 하고 I₀ = B, I₁ = B̅를 넣으면 F = A̅B + AB̅ = A ⊕ B이다([1. 2×1 멀티플렉서](#1-21-멀티플렉서)).
-- 3입력: 첫 MUX로 A ⊕ B를 만들고, 둘째 MUX의 선택선을 C로 하여 I₀ = A ⊕ B, I₁ = ‾(A ⊕ B)(NOT 게이트로 만듦)를 넣으면 F = (A ⊕ B) ⊕ C이다.
+- 3입력: 첫 MUX로 A ⊕ B를 만들고, 둘째 MUX의 선택선을 C로 하여 I₀ = A ⊕ B, I₁ = ![‾(A ⊕ B)](images/eq/9fc9610edf.svg)(NOT 게이트로 만듦)를 넣으면 F = (A ⊕ B) ⊕ C이다.
 
 ![연습문제 16 2×1 MUX와 NOT 게이트로 만든 2입력 · 3입력 XOR](images/ex12-16-ans.svg)
 

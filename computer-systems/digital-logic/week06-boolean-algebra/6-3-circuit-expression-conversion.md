@@ -148,7 +148,7 @@ X는 B = 1일 때만 A를 내보내므로 **X = AB**, Y는 B = 0일 때만 A를 
 | ③ | F = (A + B) + AB = A + B | A = 1 또는 B = 1 |
 | ④ | F = (A + B)(B̅ + C) | (A = 1 또는 B = 1)이고 (B = 0 또는 C = 1) |
 | ⑤ | F = A̅ + A̅B + AC = A̅ + C | A = 0 또는 C = 1 |
-| ⑥ | F = ‾(A̅B + A̅CD + A̅BD̅) = ‾(A̅(B + CD)) = A + B̅(C̅ + D̅) | A = 1, 또는 B = 0이고 C와 D 중 하나 이상이 0 |
+| ⑥ | ![F = ‾(A̅B + A̅CD + A̅BD̅) = ‾(A̅(B + CD)) = A + B̅(C̅ + D̅)](images/eq/952eca857a.svg) | A = 1, 또는 B = 0이고 C와 D 중 하나 이상이 0 |
 
 </details>
 
@@ -159,7 +159,7 @@ X는 B = 1일 때만 A를 내보내므로 **X = AB**, Y는 B = 0일 때만 A를 
 ③ F = (AB + A̅B̅)(CD̅ + C̅D) \
 ④ F = A̅B̅ + AC + B̅C \
 ⑤ F = AB + C(A + B) \
-⑥ F = WX̅(V + Y̅Z) + (W̅Y + V̅)‾(X + YZ)
+⑥ ![F = WX̅(V + Y̅Z) + (W̅Y + V̅)‾(X + YZ)](images/eq/3e8600183f.svg)
 
 <details><summary>풀이</summary>
 
@@ -170,7 +170,7 @@ X는 B = 1일 때만 A를 내보내므로 **X = AB**, Y는 B = 0일 때만 A를 
 - ③ AND 4개와 OR 2개로 AB + A̅B̅, CD̅ + C̅D를 만들고 AND로 묶는다.
 - ④ AND 3개(A̅B̅, AC, B̅C) → 3입력 OR
 - ⑤ AND(AB)와, OR(A + B) 뒤의 AND(C)를 OR로 묶는다.
-- ⑥ 안쪽부터 Y̅Z, V + Y̅Z, WX̅(V + Y̅Z), W̅Y + V̅, YZ, ‾(X + YZ)를 차례로 만들고 마지막 OR로 묶는다([다단계 회로](#다단계-회로)).
+- ⑥ 안쪽부터 ![Y̅Z, V + Y̅Z, WX̅(V + Y̅Z), W̅Y + V̅, YZ, ‾(X + YZ)](images/eq/2fd2be5969.svg)를 차례로 만들고 마지막 OR로 묶는다([다단계 회로](#다단계-회로)).
 
 
 ![①\~⑤의 논리회로](images/ex6-10-ans.svg)
@@ -186,9 +186,9 @@ X는 B = 1일 때만 A를 내보내므로 **X = AB**, Y는 B = 0일 때만 A를 
 
 <details><summary>풀이</summary>
 
-NAND(A, B) = ‾(AB), NAND(A, A) = A̅, NAND(B, B) = B̅이고 NAND(A̅, B̅) = A + B이다([4-3 NAND 게이트](../week04-logic-gates/4-3-universal-gates.md#1-nand-게이트)). 따라서
+![NAND(A, B) = ‾(AB), NAND(A, A) = A̅, NAND(B, B) = B̅](images/eq/dd645e7fe8.svg)이고 NAND(A̅, B̅) = A + B이다([4-3 NAND 게이트](../week04-logic-gates/4-3-universal-gates.md#1-nand-게이트)). 따라서
 
-F = ‾( ‾(AB) · (A + B) ) = ‾(A ⊕ B) = **A ⊙ B**
+![F = ‾( ‾(AB) · (A + B) ) = ‾(A ⊕ B) =](images/eq/da92deb0ba.svg) **A ⊙ B**
 
 이므로 A와 B가 **같은 구간에서 High**, 다른 구간에서 Low이다.
 
@@ -203,9 +203,9 @@ F = ‾( ‾(AB) · (A + B) ) = ‾(A ⊕ B) = **A ⊙ B**
 
 <details><summary>풀이</summary>
 
-NOR(A, A) = A̅, NOR(A̅, A) = ‾(A̅ + A) = 0, NOR(0, 0) = 1이므로 **F = 1**이다([4-3 NOR 게이트](../week04-logic-gates/4-3-universal-gates.md#2-nor-게이트)).
+![NOR(A, A) = A̅, NOR(A̅, A) = ‾(A̅ + A) = 0, NOR(0, 0) = 1](images/eq/27165d6415.svg)이므로 **F = 1**이다([4-3 NOR 게이트](../week04-logic-gates/4-3-universal-gates.md#2-nor-게이트)).
 
-NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAND 게이트 2개로 만든다.
+NAND로 바꾸면 ![F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))](images/eq/81bb2190f5.svg)이므로 NAND 게이트 2개로 만든다.
 
 
 ![NAND 게이트 2개로 바꾼 회로](images/ex6-12-nand-ans.svg)
@@ -250,7 +250,7 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 ① (A + B)C̅ \
 ② ABC \
-③ ‾(AB) + C \
+③ ![‾(AB) + C](images/eq/6b46aed54a.svg) \
 ④ AB + C̅
 
 <details><summary>정답과 풀이</summary>
@@ -263,14 +263,14 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 ![NOR와 AND를 OR](images/gi6-59.svg)
 
-① X = (‾(A + B)) · (‾(A · B)) \
-② X = (A + B) · (‾(A · B)) \
-③ X = (‾(A + B)) + (A · B) \
+① ![X = (‾(A + B)) · (‾(A · B))](images/eq/d22da75870.svg) \
+② ![X = (A + B) · (‾(A · B))](images/eq/b01584b9af.svg) \
+③ ![X = (‾(A + B)) + (A · B)](images/eq/b49129f8d5.svg) \
 ④ X = (A + B) + (A · B)
 
 <details><summary>정답과 풀이</summary>
 
-**③** — 위 NOR가 ‾(A + B), 아래 AND가 AB를 만들고, 마지막이 OR이므로 두 값을 더한다.
+**③** — 위 NOR가 ![‾(A + B)](images/eq/e5d695a996.svg), 아래 AND가 AB를 만들고, 마지막이 OR이므로 두 값을 더한다.
 
 </details>
 
@@ -278,14 +278,14 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 ![NAND 2개 뒤에 OR](images/gi6-60.svg)
 
-① Y = ‾(AB) + ‾(CD) \
+① ![Y = ‾(AB) + ‾(CD)](images/eq/a5a146a1be.svg) \
 ② Y = (A + B)(C + D) \
 ③ Y = AB + CD \
-④ Y = ‾(A + B) + ‾(C + D)
+④ ![Y = ‾(A + B) + ‾(C + D)](images/eq/b060e667d7.svg)
 
 <details><summary>정답과 풀이</summary>
 
-**①** — NAND 출력 ‾(AB), ‾(CD)를 OR로 더한다.
+**①** — NAND 출력 ![‾(AB), ‾(CD)](images/eq/b7e195df75.svg)를 OR로 더한다.
 
 </details>
 
@@ -293,14 +293,14 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 ![NAND-NAND 회로](images/gi6-61.svg)
 
-① ‾(AB + CD) \
-② (‾(A + B))(C + D) \
+① ![‾(AB + CD)](images/eq/bf43bb6277.svg) \
+② ![(‾(A + B))(C + D)](images/eq/7d3c6befc3.svg) \
 ③ (A + B)(C + D) \
 ④ AB + CD
 
 <details><summary>정답과 풀이</summary>
 
-**④** — F = ‾( ‾(AB) · ‾(CD) ) = AB + CD이다. NAND-NAND 회로는 AND-OR 회로와 같다([4-3 NAND 게이트](../week04-logic-gates/4-3-universal-gates.md#1-nand-게이트)).
+**④** — ![F = ‾( ‾(AB) · ‾(CD) ) = AB + CD](images/eq/a17f3b186d.svg)이다. NAND-NAND 회로는 AND-OR 회로와 같다([4-3 NAND 게이트](../week04-logic-gates/4-3-universal-gates.md#1-nand-게이트)).
 
 </details>
 
@@ -309,13 +309,13 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 ![OR 뒤 NOT과 B를 AND](images/gi6-62.svg)
 
 ① Y = A · B + B \
-② Y = ‾(A · B) + B \
-③ Y = ‾(A + B) + B \
-④ Y = (‾(A + B)) · B
+② ![Y = ‾(A · B) + B](images/eq/97efc5c319.svg) \
+③ ![Y = ‾(A + B) + B](images/eq/1fe64d5cd2.svg) \
+④ ![Y = (‾(A + B)) · B](images/eq/18e992b42b.svg)
 
 <details><summary>정답과 풀이</summary>
 
-**④** — OR 뒤의 NOT이 ‾(A + B)를 만들고 이를 B와 AND한다. 정리하면 A̅B̅ · B = 0이다.
+**④** — OR 뒤의 NOT이 ![‾(A + B)](images/eq/e5d695a996.svg)를 만들고 이를 B와 AND한다. 정리하면 A̅B̅ · B = 0이다.
 
 </details>
 
@@ -353,14 +353,14 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 ![NAND 3개 뒤에 3입력 OR](images/gi6-65.svg)
 
-① Y = ‾(AB) · ‾(CD) · ‾(EF) \
-② Y = ‾(AB + CD + EF) \
+① ![Y = ‾(AB) · ‾(CD) · ‾(EF)](images/eq/7574595960.svg) \
+② ![Y = ‾(AB + CD + EF)](images/eq/9d62dacc76.svg) \
 ③ Y = AB + CD + EF \
-④ Y = ‾(AB · CD · EF)
+④ ![Y = ‾(AB · CD · EF)](images/eq/f27117564a.svg)
 
 <details><summary>정답과 풀이</summary>
 
-**④** — Y = ‾(AB) + ‾(CD) + ‾(EF)이고, 드모르간의 정리로 묶으면 ‾(AB · CD · EF)이다.
+**④** — ![Y = ‾(AB) + ‾(CD) + ‾(EF)](images/eq/813404e9a7.svg)이고, 드모르간의 정리로 묶으면 ![‾(AB · CD · EF)](images/eq/8a63629580.svg)이다.
 
 </details>
 
@@ -369,13 +369,13 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 ![NAND 출력을 A, B와 각각 AND한 뒤 OR](images/gi6-66.svg)
 
 ① Z = (A + B)AB \
-② Z = (‾(AB))(A + B) \
-③ Z = (‾(AB))(A̅ + B̅) \
-④ Z = (A + B)(‾(A + B))
+② ![Z = (‾(AB))(A + B)](images/eq/3820b00d68.svg) \
+③ ![Z = (‾(AB))(A̅ + B̅)](images/eq/38787c4f21.svg) \
+④ ![Z = (A + B)(‾(A + B))](images/eq/e4a3547804.svg)
 
 <details><summary>정답과 풀이</summary>
 
-**②** — N = ‾(AB)라 하면 Z = AN + NB = N(A + B) = ‾(AB)(A + B)이다. 이는 XOR와 같다.
+**②** — ![N = ‾(AB)](images/eq/66d8c24f22.svg)라 하면 ![Z = AN + NB = N(A + B) = ‾(AB)(A + B)](images/eq/6c40abd891.svg)이다. 이는 XOR와 같다.
 
 </details>
 
@@ -390,7 +390,7 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 <details><summary>정답과 풀이</summary>
 
-**④** — Y = (A + B) · ‾(AB) = (A + B)(A̅ + B̅)이다.
+**④** — ![Y = (A + B) · ‾(AB) = (A + B)(A̅ + B̅)](images/eq/1250308ab8.svg)이다.
 
 </details>
 
@@ -402,7 +402,7 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 <details><summary>정답과 풀이</summary>
 
-**③** — NAND 뒤에 NOT을 붙이면 AND이므로 X = A̅ · B̅ = ‾(A + B), 곧 NOR 게이트다.
+**③** — NAND 뒤에 NOT을 붙이면 AND이므로 ![X = A̅ · B̅ = ‾(A + B)](images/eq/6779b7312c.svg), 곧 NOR 게이트다.
 
 </details>
 
@@ -412,7 +412,7 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 <details><summary>정답과 풀이</summary>
 
-**①** — 입력을 부정한 NAND는 ‾(A̅B̅) = A + B로 OR이다. ②는 NOR, ③은 A̅ · B̅ = ‾(A + B), ④는 OR 뒤 NOT이므로 셋 다 NOR이다.
+**①** — 입력을 부정한 NAND는 ![‾(A̅B̅) = A + B](images/eq/4d5105e613.svg)로 OR이다. ②는 NOR, ③은 ![A̅ · B̅ = ‾(A + B)](images/eq/0db1e3fb2a.svg), ④는 OR 뒤 NOT이므로 셋 다 NOR이다.
 
 </details>
 
@@ -421,13 +421,13 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 ![AND 뒤에 C와 NAND](images/gi6-70.svg)
 
 ① A + BC̅ \
-② ‾(AB) + C̅ \
+② ![‾(AB) + C̅](images/eq/b7d6cebcfd.svg) \
 ③ ABC \
 ④ A + B + C
 
 <details><summary>정답과 풀이</summary>
 
-**②** — F = ‾(AB · C)이고, 드모르간의 정리로 ‾(AB) + C̅이다.
+**②** — ![F = ‾(AB · C)](images/eq/0d7039c3a7.svg)이고, 드모르간의 정리로 ![‾(AB) + C̅](images/eq/b7d6cebcfd.svg)이다.
 
 </details>
 
@@ -442,7 +442,7 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 <details><summary>정답과 풀이</summary>
 
-**③** — NAND(A, A) = A̅이므로 Y = ‾(A̅ · A) = ‾0 = 1이다.
+**③** — NAND(A, A) = A̅이므로 ![Y = ‾(A̅ · A) = ‾0 = 1](images/eq/9d857266e8.svg)이다.
 
 </details>
 
@@ -451,13 +451,13 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 ![입력 부정 NAND 2개 뒤에 AND](images/gi6-72.svg)
 
 ① A + B + C + D \
-② ‾(AB · CD) \
+② ![‾(AB · CD)](images/eq/1d3347418f.svg) \
 ③ AB + CD \
 ④ (A + B)(C + D)
 
 <details><summary>정답과 풀이</summary>
 
-**④** — 입력을 부정한 NAND는 ‾(A̅B̅) = A + B이므로 X = (A + B)(C + D)이다.
+**④** — 입력을 부정한 NAND는 ![‾(A̅B̅) = A + B](images/eq/4d5105e613.svg)이므로 X = (A + B)(C + D)이다.
 
 </details>
 
@@ -472,7 +472,7 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 <details><summary>정답과 풀이</summary>
 
-**③** — 첫 게이트가 A + B, NOR가 ‾(A + B + C)를 만든다. 마지막 AND는 입력을 부정하므로 X = (A + B + C) · D̅이다.
+**③** — 첫 게이트가 A + B, NOR가 ![‾(A + B + C)](images/eq/4dda361901.svg)를 만든다. 마지막 AND는 입력을 부정하므로 X = (A + B + C) · D̅이다.
 
 </details>
 
@@ -487,7 +487,7 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 <details><summary>정답과 풀이</summary>
 
-**②** — 입력을 묶은 NOR는 NOT이므로 F = ‾‾(X + Y) = X + Y, OR 게이트다([4-3 NOR 게이트](../week04-logic-gates/4-3-universal-gates.md#2-nor-게이트)).
+**②** — 입력을 묶은 NOR는 NOT이므로 ![F = ‾‾(X + Y) = X + Y, OR](images/eq/de49ed3afc.svg) 게이트다([4-3 NOR 게이트](../week04-logic-gates/4-3-universal-gates.md#2-nor-게이트)).
 
 </details>
 
@@ -502,7 +502,7 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 <details><summary>정답과 풀이</summary>
 
-**①** — X = ‾(A̅ · B̅) = A + B이므로 OR 게이트다.
+**①** — ![X = ‾(A̅ · B̅) = A + B](images/eq/a28119c3f7.svg)이므로 OR 게이트다.
 
 </details>
 
@@ -517,7 +517,7 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 <details><summary>정답과 풀이</summary>
 
-**②** — Y = ‾( ‾(A + B) · ‾(AB) ) = (A + B) + AB = A + B이므로 OR 게이트다.
+**②** — ![Y = ‾( ‾(A + B) · ‾(AB) ) = (A + B) + AB = A + B](images/eq/0572d558fc.svg)이므로 OR 게이트다.
 
 </details>
 
@@ -530,7 +530,7 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 <details><summary>정답과 풀이</summary>
 
-**③** — A + B = ‾(A̅ · B̅)이므로 A̅, B̅를 만드는 NAND 인버터 2개와 마지막 NAND 1개, 모두 3개가 필요하다.
+**③** — ![A + B = ‾(A̅ · B̅)](images/eq/c541bece59.svg)이므로 A̅, B̅를 만드는 NAND 인버터 2개와 마지막 NAND 1개, 모두 3개가 필요하다.
 
 </details>
 
@@ -540,12 +540,12 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 ① A · B \
 ② A + B \
-③ ‾(A · B) \
-④ ‾(A + B)
+③ ![‾(A · B)](images/eq/5d53a89605.svg) \
+④ ![‾(A + B)](images/eq/e5d695a996.svg)
 
 <details><summary>정답과 풀이</summary>
 
-**②** — F = ‾(A̅ · B̅) = A + B이다.
+**②** — ![F = ‾(A̅ · B̅) = A + B](images/eq/0b6d691743.svg)이다.
 
 </details>
 
@@ -560,7 +560,7 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 <details><summary>정답과 풀이</summary>
 
-**④** — X = ‾(A̅ + B̅) = AB이므로 AND 연산이다.
+**④** — ![X = ‾(A̅ + B̅) = AB](images/eq/77f1dae50d.svg)이므로 AND 연산이다.
 
 </details>
 
@@ -571,7 +571,7 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 ① Z = X + Y \
 ② Z = X · Y \
 ③ Z = X̅ + Y̅ \
-④ Z = ‾(X + Y)
+④ ![Z = ‾(X + Y)](images/eq/2af87cfd6b.svg)
 
 <details><summary>정답과 풀이</summary>
 
@@ -590,7 +590,7 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 <details><summary>정답과 풀이</summary>
 
-**①** — Y = ‾(A̅ · B̅) = A + B이므로 A와 B가 모두 0일 때만 0이다.
+**①** — ![Y = ‾(A̅ · B̅) = A + B](images/eq/c30f8b049f.svg)이므로 A와 B가 모두 0일 때만 0이다.
 
 </details>
 
@@ -605,7 +605,7 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 <details><summary>정답과 풀이</summary>
 
-**②** — Y = A̅ + B̅ = ‾(AB)이므로 NAND다.
+**②** — ![Y = A̅ + B̅ = ‾(AB)](images/eq/04a17c0f7b.svg)이므로 NAND다.
 
 </details>
 
@@ -617,7 +617,7 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 <details><summary>정답과 풀이</summary>
 
-**②** — X = ‾(A̅ + B̅) = AB이므로 AND 게이트다.
+**②** — ![X = ‾(A̅ + B̅) = AB](images/eq/77f1dae50d.svg)이므로 AND 게이트다.
 
 </details>
 
@@ -629,7 +629,7 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 <details><summary>정답과 풀이</summary>
 
-**③** — Y = A̅ + B = ‾(A · B̅)이므로 B 입력만 부정한 NAND와 같다.
+**③** — ![Y = A̅ + B = ‾(A · B̅)](images/eq/b35946d33e.svg)이므로 B 입력만 부정한 NAND와 같다.
 
 </details>
 
@@ -639,7 +639,7 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 <details><summary>정답과 풀이</summary>
 
-**②** — 입력을 부정한 AND는 x̅ · y̅ = ‾(x + y)로 NOR이지 OR가 아니다. ①은 ‾(x̅ + y̅) = xy, ③은 ‾(x̅ + y) = xy̅, ④는 ‾(xy + x̅y̅) = x ⊕ y로 모두 성립한다.
+**②** — 입력을 부정한 AND는 ![x̅ · y̅ = ‾(x + y)](images/eq/83ccd0f271.svg)로 NOR이지 OR가 아니다. ①은 ![‾(x̅ + y̅) = xy](images/eq/663891c354.svg), ③은 ![‾(x̅ + y) = xy̅](images/eq/5470d7b16a.svg), ④는 ![‾(xy + x̅y̅) = x ⊕ y](images/eq/dd322cfbbb.svg)로 모두 성립한다.
 
 </details>
 
@@ -669,7 +669,7 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 <details><summary>정답과 풀이</summary>
 
-**④** — F = ‾( ‾(A + B) + ‾(A + B) ) = ‾‾(A + B) = A + B이다.
+**④** — ![F = ‾( ‾(A + B) + ‾(A + B) ) = ‾‾(A + B) = A + B](images/eq/5e3831f748.svg)이다.
 
 </details>
 
@@ -684,7 +684,7 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 <details><summary>정답과 풀이</summary>
 
-**②** — F = AB + ‾(A̅B̅) = AB + A + B = A + B이다.
+**②** — ![F = AB + ‾(A̅B̅) = AB + A + B = A + B](images/eq/e11ff84e66.svg)이다.
 
 </details>
 
@@ -699,7 +699,7 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 <details><summary>정답과 풀이</summary>
 
-**④** — X = ‾( ‾(A + B) · ‾(B + C̅) ) = (A + B) + (B + C̅) = A + B + C̅이다.
+**④** — ![X = ‾( ‾(A + B) · ‾(B + C̅) ) = (A + B) + (B + C̅) = A + B + C̅](images/eq/051ad39c63.svg)이다.
 
 </details>
 
@@ -709,7 +709,7 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 <details><summary>정답과 풀이</summary>
 
-**②** — ①은 (A + B)‾(AB), ③은 ‾(AB + A̅B̅), ④는 (A + B)(A̅ + B̅)로 모두 XOR이다. ②는 AB + A̅B̅로 XNOR이다.
+**②** — ①은 ![(A + B)‾(AB)](images/eq/d4e493eb9b.svg), ③은 ![‾(AB + A̅B̅)](images/eq/346e6730ca.svg), ④는 (A + B)(A̅ + B̅)로 모두 XOR이다. ②는 AB + A̅B̅로 XNOR이다.
 
 </details>
 
@@ -719,23 +719,23 @@ NAND로 바꾸면 F = A + A̅ = ‾(A̅ · A) = NAND(A, NAND(A, A))이므로 NAN
 
 <details><summary>정답과 풀이</summary>
 
-**①** — AND-OR 회로는 NAND-NAND 회로와 같다. ‾( ‾(AB) · ‾(CD) ) = AB + CD이다.
+**①** — AND-OR 회로는 NAND-NAND 회로와 같다. ![‾( ‾(AB) · ‾(CD) ) = AB + CD](images/eq/0663afce06.svg)이다.
 
 </details>
 
-**104.** F = ‾(ac) + ab̅의 회로로 잘못 설계된 것은?
+**104.** ![F = ‾(ac) + ab̅](images/eq/d9e327e692.svg)의 회로로 잘못 설계된 것은?
 
 ![네 회로](images/gi6-104-choices.svg)
 
 <details><summary>정답과 풀이</summary>
 
-**③** — ①은 그대로 ‾(ac) + ab̅, ②는 ‾(ac) = a̅ + c̅를 쓴 것, ④는 ‾( ac · ‾(ab̅) ) = ‾(ac) + ab̅로 맞다. ③은 ‾( ‾(ac) + ‾(a̅ + b) ) = ac · (a̅ + b)로 원래 식과 다르다.
+**③** — ①은 그대로 ![‾(ac) + ab̅](images/eq/ecb3b2f940.svg), ②는 ![‾(ac) = a̅ + c̅](images/eq/fe1effc985.svg)를 쓴 것, ④는 ![‾( ac · ‾(ab̅) ) = ‾(ac) + ab̅](images/eq/575286f186.svg)로 맞다. ③은 ![‾( ‾(ac) + ‾(a̅ + b) ) = ac · (a̅ + b)](images/eq/2892bcf119.svg)로 원래 식과 다르다.
 
 </details>
 
 **105.** 다음의 논리식을 회로로 구성하기 위해 필요한 논리 게이트의 종류와 개수를 바르게 나타낸 것은?
 
-Y = ‾((A + B) · (A ⊕ B)) + ‾(A · B)
+![Y = ‾((A + B) · (A ⊕ B)) + ‾(A · B)](images/eq/aafa50098a.svg)
 
 ① NOR 2개, XOR 1개, AND 2개 \
 ② OR 2개, AND 1개, XOR 1개, NAND 1개 \
@@ -744,7 +744,7 @@ Y = ‾((A + B) · (A ⊕ B)) + ‾(A · B)
 
 <details><summary>정답과 풀이</summary>
 
-**④** — A + B에 OR 1개, A ⊕ B에 XOR 1개, ‾((A + B) · (A ⊕ B))에 NAND 1개, ‾(A · B)에 NAND 1개, 마지막 합에 OR 1개가 든다.
+**④** — A + B에 OR 1개, A ⊕ B에 XOR 1개, ![‾((A + B) · (A ⊕ B))](images/eq/a502787cb3.svg)에 NAND 1개, ![‾(A · B)](images/eq/5d53a89605.svg)에 NAND 1개, 마지막 합에 OR 1개가 든다.
 
 </details>
 

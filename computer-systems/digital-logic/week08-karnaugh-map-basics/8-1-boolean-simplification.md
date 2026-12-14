@@ -88,10 +88,10 @@ F(A, B, C) = Σm(0, 1, 3, 5, 7) \
 
 F̅는 F의 부정이므로 결과가 0인 항을 고른다. 이번에는 m₆ = ABC̅를 한 번 더 쓴다.
 
-F̅(A, B, C) = ‾Σm(0, 1, 3, 5, 7) = Σm(2, 4, 6) \
-= A̅BC̅ + AB̅C̅ + ABC̅ \
-= A̅BC̅ + ABC̅ + ABC̅ + AB̅C̅ \
-= BC̅(A̅ + A) + AC̅(B + B̅) = BC̅ + AC̅ = (A + B)C̅
+![F̅(A, B, C) = ‾Σm(0, 1, 3, 5, 7) = Σm(2, 4, 6)](images/eq/76413ae05f.svg) \
+![= A̅BC̅ + AB̅C̅ + ABC̅](images/eq/117b5cf593.svg) \
+![= A̅BC̅ + ABC̅ + ABC̅ + AB̅C̅](images/eq/5317bebb10.svg) \
+![= BC̅(A̅ + A) + AC̅(B + B̅) = BC̅ + AC̅ = (A + B)C̅](images/eq/cb7ac5cedd.svg)
 
 - 확인: 드모르간으로 F = A̅B̅ + C를 부정하면 F̅ = (A + B)C̅이다. 둘이 일치한다.
 
@@ -112,9 +112,9 @@ F̅(A, B, C) = ‾Σm(0, 1, 3, 5, 7) = Σm(2, 4, 6) \
 >
 > 입력단부터 게이트 출력을 적어 나간다([6-3](../week06-boolean-algebra/6-3-circuit-expression-conversion.md#1-논리회로--논리식-53)).
 >
-> NOR(A, B) = ‾(A + B) \
-> NOR(B, C̅) = ‾(B + C̅) \
-> F = ‾( ‾(A + B) · ‾(B + C̅) ) = ‾‾(A + B) + ‾‾(B + C̅) = A + B + B + C̅ = A + B + C̅
+> ![NOR(A, B) = ‾(A + B)](images/eq/53e16ee028.svg) \
+> ![NOR(B, C̅) = ‾(B + C̅)](images/eq/b0cfc17130.svg) \
+> ![F = ‾( ‾(A + B) · ‾(B + C̅) ) = ‾‾(A + B) + ‾‾(B + C̅) = A + B + B + C̅ = A + B + C̅](images/eq/cc6847d76b.svg)
 
 ---
 
@@ -230,7 +230,7 @@ F(A, B, C) = Σm(0, 1, 3, 5, 7)
 ⑦ AB̅C̅ + AB̅C + ABC̅ + ABC \
 ⑧ AB + A(B + C) + B(B + C) \
 ⑨ (AB̅(C + BD) + A̅B̅)C \
-⑩ ‾(AB + AC) + A̅B̅C
+⑩ ![‾(AB + AC) + A̅B̅C](images/eq/8a54b980b7.svg)
 
 <details><summary>풀이</summary>
 
@@ -245,7 +245,7 @@ F(A, B, C) = Σm(0, 1, 3, 5, 7)
 | ⑦ | AB̅ + AB | A |
 | ⑧ | AB + AB + AC + B + BC | B + AC |
 | ⑨ | (AB̅C + A̅B̅)C = AB̅C + A̅B̅C | B̅C |
-| ⑩ | ‾(A(B + C)) = A̅ + B̅C̅이고 A̅B̅C는 A̅에 흡수 | A̅ + B̅C̅ |
+| ⑩ | ![‾(A(B + C)) = A̅ + B̅C̅](images/eq/b74d55756f.svg)이고 A̅B̅C는 A̅에 흡수 | A̅ + B̅C̅ |
 
 </details>
 
@@ -253,11 +253,11 @@ F(A, B, C) = Σm(0, 1, 3, 5, 7)
 
 ① F = XYZ + X̅Y + XYZ̅ \
 ② F = X̅YZ + XZ \
-③ F = ‾(X + Y)(X̅ + Y̅) \
+③ ![F = ‾(X + Y)(X̅ + Y̅)](images/eq/3381e6afa1.svg) \
 ④ F = XY + X(WZ + WZ̅) \
 ⑤ F = (X + Y̅ + XY̅)(XY + X̅Z + YZ) \
 ⑥ F = A̅C̅ + ABC + AC̅ \
-⑦ F = ‾(‾(CD) + A) + A + CD + AB
+⑦ ![F = ‾(‾(CD) + A) + A + CD + AB](images/eq/b5a64c7181.svg)
 
 <details><summary>풀이</summary>
 
@@ -329,7 +329,7 @@ A̅B와 AB는 동시에 1이 되지 않으므로 A̅B ⊕ AB = A̅B + AB = B이�
 
 </details>
 
-**30.** X = (A + B)(‾(A · B))와 같은 것은?
+**30.** ![X = (A + B)(‾(A · B))](images/eq/c84944a418.svg)와 같은 것은?
 
 ① A + B̅ \
 ② A̅B + AB̅ \
@@ -357,7 +357,7 @@ F = (A + B)(A + B̅)
 
 </details>
 
-**32.** 논리식 Y = ‾(A + AB̅)를 간략화하면?
+**32.** 논리식 ![Y = ‾(A + AB̅)](images/eq/40fa8a6aeb.svg)를 간략화하면?
 
 ① Y = AB̅ \
 ② Y = A̅ \
@@ -370,7 +370,7 @@ F = (A + B)(A + B̅)
 
 </details>
 
-**33.** 다음 논리식 ‾(A̅B) + AB̅ + AB를 간단히 표현하면?
+**33.** 다음 논리식 ![‾(A̅B) + AB̅ + AB](images/eq/6128804569.svg)를 간단히 표현하면?
 
 ① A + B \
 ② A̅ + B \
@@ -379,7 +379,7 @@ F = (A + B)(A + B̅)
 
 <details><summary>정답과 풀이</summary>
 
-**③** — ‾(A̅B) = A + B̅이고 AB̅ + AB = A이므로 A + B̅ + A = A + B̅이다.
+**③** — ![‾(A̅B) = A + B̅](images/eq/a3c42ee759.svg)이고 AB̅ + AB = A이므로 A + B̅ + A = A + B̅이다.
 
 </details>
 
@@ -422,22 +422,22 @@ F = (A + B)(A + B̅)
 
 </details>
 
-**37.** 논리식 ‾(A̅B + AB̅)와 같은 것은?
+**37.** 논리식 ![‾(A̅B + AB̅)](images/eq/631e097cfb.svg)와 같은 것은?
 
 ① AB + A̅B̅ \
 ② A̅B + AB̅ \
-③ AB + ‾(AB) \
+③ ![AB + ‾(AB)](images/eq/7876ad8911.svg) \
 ④ AB̅ + A̅ + B̅
 
 <details><summary>정답과 풀이</summary>
 
-**①** — XOR의 부정은 XNOR이다. ‾(A̅B) · ‾(AB̅) = (A + B̅)(A̅ + B) = AB + A̅B̅이다.
+**①** — XOR의 부정은 XNOR이다. ![‾(A̅B) · ‾(AB̅) = (A + B̅)(A̅ + B) = AB + A̅B̅](images/eq/9206771057.svg)이다.
 
 </details>
 
 **38.** 다음 논리식을 간단히 하면?
 
-‾(A̅ + B) + ‾(A̅ + B̅)
+![‾(A̅ + B) + ‾(A̅ + B̅)](images/eq/98719a9248.svg)
 
 ① A + B \
 ② AB \
@@ -450,22 +450,22 @@ F = (A + B)(A + B̅)
 
 </details>
 
-**39.** 불 대수식 ‾(‾(A̅B) · ‾(AB̅))를 간단히 한 결과는?
+**39.** 불 대수식 ![‾(‾(A̅B) · ‾(AB̅))](images/eq/557d867b0e.svg)를 간단히 한 결과는?
 
-① ‾(AB) + AB \
+① ![‾(AB) + AB](images/eq/a1a21489b4.svg) \
 ② 1 \
-③ A̅B + ‾(AB) \
+③ ![A̅B + ‾(AB)](images/eq/275738bd55.svg) \
 ④ A̅B + AB̅
 
 <details><summary>정답과 풀이</summary>
 
-**④** — 드모르간의 정리로 ‾‾(A̅B) + ‾‾(AB̅) = A̅B + AB̅이다.
+**④** — 드모르간의 정리로 ![‾‾(A̅B) + ‾‾(AB̅) = A̅B + AB̅](images/eq/651840d66f.svg)이다.
 
 </details>
 
 **40.** 다음 식을 간소화하면 어떻게 표시되는가?
 
-‾(‾(A̅ + B)) + ‾(A + B̅) + (‾(A̅B)) · (‾(AB̅))
+![‾(‾(A̅ + B)) + ‾(A + B̅) + (‾(A̅B)) · (‾(AB̅))](images/eq/da35bff7ad.svg)
 
 ① 1 \
 ② 0 \
@@ -513,7 +513,7 @@ A + B · C
 ① A · B · (A + C) \
 ② (A + B) · (A + C) \
 ③ (A + B) · A · C \
-④ (A + B) · ‾(A + C)
+④ ![(A + B) · ‾(A + C)](images/eq/aba5af8c14.svg)
 
 <details><summary>정답과 풀이</summary>
 
@@ -523,16 +523,16 @@ A + B · C
 
 **44.** 다음 논리식과 다른 것은?
 
-Z = ‾(A + B̅ · C)
+![Z = ‾(A + B̅ · C)](images/eq/f214871510.svg)
 
-① Z = A̅ · B + ‾(A · C) \
-② Z = A̅ · ‾(B̅ · C) \
+① ![Z = A̅ · B + ‾(A · C)](images/eq/3979f2cbc9.svg) \
+② ![Z = A̅ · ‾(B̅ · C)](images/eq/c6850b8045.svg) \
 ③ Z = A̅ · B + A̅ · C̅ \
 ④ Z = A̅ · (B + C̅)
 
 <details><summary>정답과 풀이</summary>
 
-**①** — Z = A̅ · ‾(B̅C) = A̅(B + C̅) = A̅B + A̅C̅이다. ①의 ‾(AC) = A̅ + C̅는 A̅C̅가 아니다.
+**①** — ![Z = A̅ · ‾(B̅C) = A̅(B + C̅) = A̅B + A̅C̅](images/eq/31fca6ac4c.svg)이다. ①의 ![‾(AC) = A̅ + C̅](images/eq/7adf9b2fdc.svg)는 A̅C̅가 아니다.
 
 </details>
 
@@ -659,22 +659,22 @@ RST + RS(T̅ + V)
 
 **54.** 다음 논리식을 간단히 하면?
 
-Y = ‾((A + B)C̅D̅ + E + F̅)
+![Y = ‾((A + B)C̅D̅ + E + F̅)](images/eq/9b01729479.svg)
 
-① Y = (AB + C + D)‾(EF) \
-② Y = (A̅B̅ + C + D)‾(EF) \
+① ![Y = (AB + C + D)‾(EF)](images/eq/0b7251217b.svg) \
+② ![Y = (A̅B̅ + C + D)‾(EF)](images/eq/de4fff5104.svg) \
 ③ Y = (A̅B̅ + C + D)E̅F \
 ④ Y = (A̅B̅ + C̅ + D̅)EF
 
 <details><summary>정답과 풀이</summary>
 
-**③** — Y = ‾((A + B)C̅D̅) · E̅ · F = (A̅B̅ + C + D)E̅F이다.
+**③** — ![Y = ‾((A + B)C̅D̅) · E̅ · F = (A̅B̅ + C + D)E̅F](images/eq/518f690e4c.svg)이다.
 
 </details>
 
 **55.** 다음과 같이 주어지는 논리식을 불 대수를 적용하여 간소화한 것은?
 
-Z = (A + B̅C + D + EF)(A + B̅C + ‾(D + EF))
+![Z = (A + B̅C + D + EF)(A + B̅C + ‾(D + EF))](images/eq/17813e016a.svg)
 
 ① Z = D + EF \
 ② Z = B̅C + D + EF \
@@ -743,7 +743,7 @@ Z = (A + B̅C + D + EF)(A + B̅C + ‾(D + EF))
 
 <details><summary>정답과 풀이</summary>
 
-**③** — 두 번째 NAND 출력은 ‾(‾(XY̅) · Y̅) = XY̅ + Y이므로 F = X + XY̅ + Y = X + Y이다.
+**③** — 두 번째 NAND 출력은 ![‾(‾(XY̅) · Y̅) = XY̅ + Y](images/eq/460f322258.svg)이므로 F = X + XY̅ + Y = X + Y이다.
 
 </details>
 
@@ -755,7 +755,7 @@ Z = (A + B̅C + D + EF)(A + B̅C + ‾(D + EF))
 
 <details><summary>정답과 풀이</summary>
 
-**②** — X = A · ‾(A̅ + BC) · B = AB · ‾(BC) = AB(B̅ + C̅) = ABC̅이다. ②는 NOR(A̅, B̅, C) = ABC̅이다.
+**②** — ![X = A · ‾(A̅ + BC) · B = AB · ‾(BC) = AB(B̅ + C̅) = ABC̅](images/eq/e9c3c8a354.svg)이다. ②는 NOR(A̅, B̅, C) = ABC̅이다.
 
 </details>
 
@@ -785,7 +785,7 @@ Z = (A + B̅C + D + EF)(A + B̅C + ‾(D + EF))
 
 <details><summary>정답과 풀이</summary>
 
-**③** — X = B̅ · ‾(AC̅) · (B + C̅)이다. B̅(B + C̅) = B̅C̅이고, B̅C̅(A̅ + C) = A̅B̅C̅이다.
+**③** — ![X = B̅ · ‾(AC̅) · (B + C̅)](images/eq/d789d548b3.svg)이다. B̅(B + C̅) = B̅C̅이고, B̅C̅(A̅ + C) = A̅B̅C̅이다.
 
 </details>
 

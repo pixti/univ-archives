@@ -57,12 +57,14 @@
 
 | 번호 | 법칙 | 이름 |
 |:-:|---|---|
-| ⓰ | (A + B)̅ = A̅ · B̅ | 드모르간의 정리(De Morgan's theorem) |
-| ⓱ | (A · B)̅ = A̅ + B̅ | 드모르간의 정리 |
+| ⓰ | ![‾(A + B) = A̅ · B̅](images/eq/4cbcd6f6c3.svg) | 드모르간의 정리(De Morgan's theorem) |
+| ⓱ | ![‾(A · B) = A̅ + B̅](images/eq/124c70d8cf.svg) | 드모르간의 정리 |
 | ⓲ | A + A · B = A | 흡수 법칙(absorptive law) |
 | ⓳ | A · (A + B) = A | 흡수 법칙 |
 | ⓴ | AB + BC + A̅C = AB + A̅C | 합의의 정리(consensus theorem) |
 | ㉑ | (A + B)(B + C)(A̅ + C) = (A + B)(A̅ + C) | 합의의 정리 |
+
+![드모르간의 정리를 게이트로: NAND는 입력에 버블이 붙은 OR와 같고, NOR는 입력에 버블이 붙은 AND와 같다](images/6-2-demorgan-gates.svg)
 
 ### 쌍대성
 
@@ -94,7 +96,7 @@ A + B · C = (A + B) · (A + C)는 일반 수학식과 헷갈려 잘못된 식�
 
 ### 드모르간의 정리 ⓰
 
-| A | B | A + B | **(A + B)̅** | A̅ | B̅ | **A̅ · B̅** |
+| A | B | A + B | **![‾(A + B)](images/eq/e5d695a996.svg)** | A̅ | B̅ | **A̅ · B̅** |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | 0 | 0 | 0 | **1** | 1 | 1 | **1** |
 | 0 | 1 | 1 | **0** | 1 | 0 | **0** |
@@ -107,29 +109,29 @@ A + B · C = (A + B) · (A + C)는 일반 수학식과 헷갈려 잘못된 식�
 
 | 구분 | 식 |
 |---|---|
-| 3항 | (A + B + C)̅ = A̅ · B̅ · C̅, (A · B · C)̅ = A̅ + B̅ + C̅ |
-| 4항 | (A + B + C + D)̅ = A̅ · B̅ · C̅ · D̅, (A · B · C · D)̅ = A̅ + B̅ + C̅ + D̅ |
-| 일반식 | (A₁ + A₂ + … + Aₙ)̅ = A̅₁ · A̅₂ · … · A̅ₙ, (A₁ · A₂ · … · Aₙ)̅ = A̅₁ + A̅₂ + … + A̅ₙ |
+| 3항 | ![‾(A + B + C) = A̅ · B̅ · C̅, ‾(A · B · C) = A̅ + B̅ + C̅](images/eq/9f10355d00.svg) |
+| 4항 | ![‾(A + B + C + D) = A̅ · B̅ · C̅ · D̅, ‾(A · B · C · D) = A̅ + B̅ + C̅ + D̅](images/eq/48ab9dc579.svg) |
+| 일반식 | ![‾(A₁ + A₂ + … + Aₙ) = A̅₁ · A̅₂ · … · A̅ₙ, ‾(A₁ · A₂ · … · Aₙ) = A̅₁ + A̅₂ + … + A̅ₙ](images/eq/d2d07feded.svg) |
 
 - 이 관계 덕분에 NAND = 입력을 부정한 OR, NOR = 입력을 부정한 AND로 볼 수 있다. [9-3](../week09-kmap-and-gate-conversion/9-3-nand-nor-conversion.md)의 NAND · NOR 변환은 이 정리를 회로에 적용한 것이다.
 
 ### 드모르간 정리의 적용 예
 
-아래에서 `‾( … )`는 괄호 전체에 걸린 부정을 뜻한다. 바깥 부정부터 하나씩 벗긴다.
+긴 윗줄(부정)은 그 아래 전체에 걸린다. 바깥 부정부터 하나씩 벗긴다.
 
-① ‾(‾(A + B) + C) = ‾‾(A + B) · C̅ = (A + B)C̅ = AC̅ + BC̅
+① ![‾(‾(A + B) + C) = ‾‾(A + B) · C̅ = (A + B)C̅ = AC̅ + BC̅](images/eq/ad985452ce.svg)
 
-② ‾(‾(A̅ + B) + ‾(C·D)) = ‾‾(A̅ + B) · ‾‾(C·D) = (A̅ + B)CD = A̅CD + BCD
+② ![‾(‾(A̅ + B) + ‾(C·D)) = ‾‾(A̅ + B) · ‾‾(C·D) = (A̅ + B)CD = A̅CD + BCD](images/eq/7f45e46a37.svg)
 
-③ ‾((A + B)·C̅·D + E + F̅) = ‾((A + B)·C̅·D) · E̅ · F \
-= (‾(A + B) + C + D̅) · E̅ · F \
-= (A̅B̅ + C + D̅) · E̅ · F = A̅B̅E̅F + CE̅F + D̅E̅F
+③ ![‾((A + B)·C̅·D + E + F̅) = ‾((A + B)·C̅·D) · E̅ · F](images/eq/a380038328.svg) \
+![= (‾(A + B) + C + D̅) · E̅ · F](images/eq/8edc797459.svg) \
+![= (A̅B̅ + C + D̅) · E̅ · F = A̅B̅E̅F + CE̅F + D̅E̅F](images/eq/16d6c1aa53.svg)
 
-④ ‾( ‾(AB) · (CD + E̅F̅) · (‾(AB) + ‾(CD)) ) \
-= AB + ‾(CD + E̅F̅) + ‾(‾(AB) + ‾(CD)) \
-= AB + ‾(CD)·‾(E̅F̅) + AB·CD \
-= AB + (C̅ + D̅)(E + F) + ABCD \
-= AB + C̅E + C̅F + D̅E + D̅F + ABCD
+④ ![‾( ‾(AB) · (CD + E̅F̅) · (‾(AB) + ‾(CD)) )](images/eq/492d07e494.svg) \
+![= AB + ‾(CD + E̅F̅) + ‾(‾(AB) + ‾(CD))](images/eq/90c1bfae08.svg) \
+![= AB + ‾(CD)·‾(E̅F̅) + AB·CD](images/eq/a4ada8a067.svg) \
+![= AB + (C̅ + D̅)(E + F) + ABCD](images/eq/a1fd44cb1a.svg) \
+![= AB + C̅E + C̅F + D̅E + D̅F + ABCD](images/eq/19329e5bed.svg)
 
 - ④의 ABCD는 흡수 법칙 ⓲(AB + AB·CD = AB)으로 더 지울 수 있다.
 
@@ -186,11 +188,11 @@ A + B · C = (A + B) · (A + C)는 일반 수학식과 헷갈려 잘못된 식�
 >
 > - (a) F = A̅BC̅ + A̅B̅C
 >
->   F̅ = (A̅BC̅)̅ · (A̅B̅C)̅ = (A + B̅ + C)(A + B + C̅)
+>   ![F̅ = ‾(A̅BC̅) · ‾(A̅B̅C) = (A + B̅ + C)(A + B + C̅)](images/eq/febc311ffe.svg)
 >
 > - (b) F = A(B̅C̅ + BC)
 >
->   F̅ = A̅ + (B̅C̅ + BC)̅ = A̅ + (B̅C̅)̅ · (BC)̅ = A̅ + (B + C)(B̅ + C̅) = A̅ + BC̅ + B̅C
+>   ![F̅ = A̅ + ‾(B̅C̅ + BC) = A̅ + ‾(B̅C̅) · ‾(BC) = A̅ + (B + C)(B̅ + C̅) = A̅ + BC̅ + B̅C](images/eq/161fdbd412.svg)
 >
 > 💡 부정을 구할 때는 **쌍대를 구한 뒤 각 변수를 부정**하면 된다(AND ↔ OR, 변수 ↔ 보수).
 
@@ -200,7 +202,7 @@ A + B · C = (A + B) · (A + C)는 일반 수학식과 헷갈려 잘못된 식�
 
 **01.** 진리표를 이용해 다음 각 함수가 일치하는지 확인하라.
 
-① F = ‾(ABC), G = A̅ + B̅ + C̅ \
+① ![F = ‾(ABC), G = A̅ + B̅ + C̅](images/eq/d3687f5628.svg) \
 ② F = XY̅ + YZ̅ + X̅Z, G = X̅Y + Y̅Z + XZ̅ \
 ③ F = A̅C̅ + A̅C + BC, G = (A̅ + C)(A̅ + B + C̅) \
 ④ F = A̅C̅ + BC + AB̅, G = B̅C̅ + AC + A̅B \
@@ -248,9 +250,9 @@ F = XY + X̅Y̅ + Y̅Z
 <details><summary>풀이</summary>
 
 - ① 전체를 두 번 부정하고 안쪽에 드모르간의 정리 ⓰을 쓰면 OR가 AND로 바뀐다.
-  F = ‾( ‾(XY) · ‾(X̅Y̅) · ‾(Y̅Z) )
-- ② 각 곱항에 드모르간의 정리 ⓱을 쓰면 AND가 OR로 바뀐다. XY = ‾(X̅ + Y̅), X̅Y̅ = ‾(X + Y), Y̅Z = ‾(Y + Z̅)이므로
-  F = ‾(X̅ + Y̅) + ‾(X + Y) + ‾(Y + Z̅)
+  ![F = ‾( ‾(XY) · ‾(X̅Y̅) · ‾(Y̅Z) )](images/eq/3c8873e740.svg)
+- ② 각 곱항에 드모르간의 정리 ⓱을 쓰면 AND가 OR로 바뀐다. ![XY = ‾(X̅ + Y̅), X̅Y̅ = ‾(X + Y), Y̅Z = ‾(Y + Z̅)](images/eq/7d93033494.svg)이므로
+  ![F = ‾(X̅ + Y̅) + ‾(X + Y) + ‾(Y + Z̅)](images/eq/9a93692e4d.svg)
 
 </details>
 
@@ -260,7 +262,7 @@ F = XY + X̅Y̅ + Y̅Z
 ② A ⊕ 1 = A̅ \
 ③ A ⊕ A = 0 \
 ④ A ⊕ A̅ = 1 \
-⑤ A ⊕ B̅ = A̅ ⊕ B = ‾(A ⊕ B)
+⑤ ![A ⊕ B̅ = A̅ ⊕ B = ‾(A ⊕ B)](images/eq/e54e9dcafa.svg)
 
 <details><summary>풀이</summary>
 
@@ -270,7 +272,7 @@ XOR의 정의 A ⊕ B = AB̅ + A̅B([4-4 XOR 게이트](../week04-logic-gates/4-
 - ② A ⊕ 1 = A · 0 + A̅ · 1 = A̅
 - ③ A ⊕ A = AA̅ + A̅A = 0
 - ④ A ⊕ A̅ = AA + A̅A̅ = A + A̅ = 1
-- ⑤ A ⊕ B̅ = AB + A̅B̅이고 A̅ ⊕ B = A̅B̅ + AB이다. 둘 다 XNOR, 곧 ‾(A ⊕ B)와 같다([4-4 XNOR 게이트](../week04-logic-gates/4-4-exclusive-gates.md#2-xnor-게이트)).
+- ⑤ A ⊕ B̅ = AB + A̅B̅이고 A̅ ⊕ B = A̅B̅ + AB이다. 둘 다 XNOR, 곧 ![‾(A ⊕ B)](images/eq/9fc9610edf.svg)와 같다([4-4 XNOR 게이트](../week04-logic-gates/4-4-exclusive-gates.md#2-xnor-게이트)).
 
 </details>
 
@@ -407,11 +409,11 @@ A ⊕ BC = (A ⊕ B)(A ⊕ C)
 ① A + A = A \
 ② AA̅ = 0 \
 ③ A + AB = A \
-④ A + ‾(AB) = A + B
+④ ![A + ‾(AB) = A + B](images/eq/1cb73ddf44.svg)
 
 <details><summary>정답과 풀이</summary>
 
-**④** — 드모르간의 정리로 A + ‾(AB) = A + A̅ + B̅ = 1이다.
+**④** — 드모르간의 정리로 ![A + ‾(AB) = A + A̅ + B̅ = 1](images/eq/8d5c8570e1.svg)이다.
 
 </details>
 
@@ -446,11 +448,11 @@ A ⊕ BC = (A ⊕ B)(A ⊕ C)
 ① A + B = B + A \
 ② A + B · C = (A + B)(A + C) \
 ③ A + A̅ = 1 \
-④ A · B = ‾(A + B̅)
+④ ![A · B = ‾(A + B̅)](images/eq/3b36a56847.svg)
 
 <details><summary>정답과 풀이</summary>
 
-**④** — ‾(A + B̅) = A̅B이다. 드모르간의 정리로는 A · B = ‾(A̅ + B̅)이다.
+**④** — ![‾(A + B̅) = A̅B](images/eq/0e20955190.svg)이다. 드모르간의 정리로는 ![A · B = ‾(A̅ + B̅)](images/eq/3dd6dfd989.svg)이다.
 
 </details>
 
@@ -470,7 +472,7 @@ A ⊕ BC = (A ⊕ B)(A ⊕ C)
 **12.** 다음 불 대수의 정리 중 틀린 것은?
 
 ① x(x + y) = y \
-② ‾(x + y) = x̅ · y̅ \
+② ![‾(x + y) = x̅ · y̅](images/eq/9863601949.svg) \
 ③ x + yz = (x + y)(x + z) \
 ④ x + xy = x
 
@@ -495,7 +497,7 @@ A ⊕ BC = (A ⊕ B)(A ⊕ C)
 
 **14.** 불 대수의 정리 중 옳지 않은 것은?
 
-① ‾(A · B) = A̅ + B̅ \
+① ![‾(A · B) = A̅ + B̅](images/eq/124c70d8cf.svg) \
 ② A · (A + B) = A \
 ③ A + A̅B = A + B \
 ④ A(A̅ + AB) = A + B
@@ -552,7 +554,7 @@ A ⊕ BC = (A ⊕ B)(A ⊕ C)
 ① 교환 법칙 : A + B = B + A \
 ② 결합 법칙 : A · (B + C) = A · B + A · C \
 ③ 분배 법칙 : A + (B · C) = (A + B) · (A + C) \
-④ 드모르간의 법칙 : ‾(A · B) = A̅ + B̅
+④ 드모르간의 법칙 : ![‾(A · B) = A̅ + B̅](images/eq/124c70d8cf.svg)
 
 <details><summary>정답과 풀이</summary>
 
@@ -562,8 +564,8 @@ A ⊕ BC = (A ⊕ B)(A ⊕ C)
 
 **19.** 2개의 변수 A와 B로 표시된 것 중 옳지 않은 것은?
 
-① 논리합의 부정 : ‾(A + B) \
-② 논리곱의 부정 : ‾(A · B) \
+① 논리합의 부정 : ![‾(A + B)](images/eq/e5d695a996.svg) \
+② 논리곱의 부정 : ![‾(A · B)](images/eq/5d53a89605.svg) \
 ③ 배타적 논리합 : A̅ · B̅ + A · B \
 ④ 논리합 : A + B
 
@@ -579,16 +581,16 @@ A ⊕ BC = (A ⊕ B)(A ⊕ C)
 
 <details><summary>정답과 풀이</summary>
 
-**①** — 드모르간의 정리 ⓱에 따라 A̅ + B̅ = ‾(AB)로, NAND 게이트다([4-3 NAND 게이트](../week04-logic-gates/4-3-universal-gates.md#1-nand-게이트)).
+**①** — 드모르간의 정리 ⓱에 따라 ![A̅ + B̅ = ‾(AB)](images/eq/e4953ac32c.svg)로, NAND 게이트다([4-3 NAND 게이트](../week04-logic-gates/4-3-universal-gates.md#1-nand-게이트)).
 
 </details>
 
 **21.** 드모르간(De Morgan)의 정리를 옳게 나타낸 것은?
 
-① ‾(A + B) = A + B \
-② ‾(A + B) = A · B \
-③ ‾(A + B) = A̅ · B̅ \
-④ ‾(A + B) = A̅ + B̅
+① ![‾(A + B) = A + B](images/eq/051680dcbd.svg) \
+② ![‾(A + B) = A · B](images/eq/33439d3fa3.svg) \
+③ ![‾(A + B) = A̅ · B̅](images/eq/4cbcd6f6c3.svg) \
+④ ![‾(A + B) = A̅ + B̅](images/eq/ae508fd70d.svg)
 
 <details><summary>정답과 풀이</summary>
 
@@ -602,13 +604,13 @@ A ⊕ BC = (A ⊕ B)(A ⊕ C)
 
 <details><summary>정답과 풀이</summary>
 
-**①** — ‾(AB) = A̅ + B̅이므로, NAND는 입력을 각각 NOT한 뒤 OR한 회로와 같다.
+**①** — ![‾(AB) = A̅ + B̅](images/eq/36de926c18.svg)이므로, NAND는 입력을 각각 NOT한 뒤 OR한 회로와 같다.
 
 </details>
 
 **23.** 다음 논리식은 무슨 법칙을 활용하여 전개한 것인가?
 
-F = C̅(‾(AB)) = C̅(A̅ + B̅) = ‾(C + AB) = ‾(AB + C)
+![F = C̅(‾(AB)) = C̅(A̅ + B̅) = ‾(C + AB) = ‾(AB + C)](images/eq/26a9f2a4ba.svg)
 
 ① 보수와 병렬의 법칙 \
 ② 드모르간(De Morgan)의 법칙 \
@@ -617,18 +619,18 @@ F = C̅(‾(AB)) = C̅(A̅ + B̅) = ‾(C + AB) = ‾(AB + C)
 
 <details><summary>정답과 풀이</summary>
 
-**②** — ‾(AB) = A̅ + B̅(⓱)와 C̅ · ‾(AB) = ‾(C + AB)(⓰) 모두 드모르간의 법칙이다.
+**②** — ![‾(AB)](images/eq/051212af74.svg) = A̅ + B̅(⓱)와 C̅ · ![‾(AB)](images/eq/051212af74.svg) = ![‾(C + AB)](images/eq/71b1436d1e.svg)(⓰) 모두 드모르간의 법칙이다.
 
 </details>
 
 **24.** 다음 식을 쌍대(duality)식으로 표시한 것은?
 
-‾(A + B) = A̅ · B̅
+![‾(A + B) = A̅ · B̅](images/eq/4cbcd6f6c3.svg)
 
 ① A + B = A · B \
-② A · B = ‾(A + B) \
-③ A̅ · B̅ = ‾(A + B) \
-④ ‾(A · B) = A̅ + B̅
+② ![A · B = ‾(A + B)](images/eq/8843fbc789.svg) \
+③ ![A̅ · B̅ = ‾(A + B)](images/eq/0db1e3fb2a.svg) \
+④ ![‾(A · B) = A̅ + B̅](images/eq/124c70d8cf.svg)
 
 <details><summary>정답과 풀이</summary>
 
@@ -673,7 +675,7 @@ AB̅ + C̅ = 1
 
 <details><summary>정답과 풀이</summary>
 
-**③** — a̅ + b = ‾(ab̅)이므로 f = ab̅ + ‾(ab̅) = 1이고, 그 부정은 0이다.
+**③** — ![a̅ + b = ‾(ab̅)](images/eq/bc007213fd.svg)이므로 ![f = ab̅ + ‾(ab̅) = 1](images/eq/7fedf85792.svg)이고, 그 부정은 0이다.
 
 </details>
 
@@ -686,7 +688,7 @@ AB̅ + C̅ = 1
 
 <details><summary>정답과 풀이</summary>
 
-**④** — F = x̅(y̅z + yz̅) = x̅(y ⊕ z)이므로 F̅ = x + ‾(y ⊕ z) = x + yz + y̅z̅이다.
+**④** — F = x̅(y̅z + yz̅) = x̅(y ⊕ z)이므로 ![F̅ = x + ‾(y ⊕ z) = x + yz + y̅z̅](images/eq/17d7b8ff97.svg)이다.
 
 </details>
 
@@ -699,7 +701,7 @@ AB̅ + C̅ = 1
 
 <details><summary>정답과 풀이</summary>
 
-**①** — 곱항마다 드모르간의 정리를 쓰면 ‾(A̅BC̅) = A + B̅ + C, ‾(AB̅C) = A̅ + B + C̅, ‾(A̅BC) = A + B̅ + C̅이다.
+**①** — 곱항마다 드모르간의 정리를 쓰면 ![‾(A̅BC̅) = A + B̅ + C, ‾(AB̅C) = A̅ + B + C̅, ‾(A̅BC) = A + B̅ + C̅](images/eq/df8a298821.svg)이다.
 
 </details>
 

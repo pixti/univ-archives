@@ -71,7 +71,7 @@ $$
 | 1 | 0 | 1 | 0 | 1 | 1 |
 | 1 | 1 | 0 | 1 | 1 | 1 |
 
-- Y₀ = ‾(B̅A̅), Y₁ = ‾(B̅A), Y₂ = ‾(BA̅), Y₃ = ‾(BA)
+- ![Y₀ = ‾(B̅A̅), Y₁ = ‾(B̅A), Y₂ = ‾(BA̅), Y₃ = ‾(BA)](images/eq/699dbef548.svg)
 
 | 용어 | 뜻 |
 |---|---|
@@ -85,7 +85,7 @@ $$
 | 종류 | 동작 조건 | 논리식 |
 |---|---|---|
 | AND 디코더 | E = 1일 때 동작, E = 0이면 출력이 모두 0 | Y₀ = EB̅A̅, Y₁ = EB̅A, Y₂ = EBA̅, Y₃ = EBA |
-| NAND 디코더 | **E = 0일 때** 동작, E = 1이면 출력이 모두 1 | Y₀ = ‾(E̅B̅A̅), Y₁ = ‾(E̅B̅A), Y₂ = ‾(E̅BA̅), Y₃ = ‾(E̅BA) |
+| NAND 디코더 | **E = 0일 때** 동작, E = 1이면 출력이 모두 1 | ![Y₀ = ‾(E̅B̅A̅), Y₁ = ‾(E̅B̅A), Y₂ = ‾(E̅BA̅), Y₃ = ‾(E̅BA)](images/eq/d29884c4f8.svg) |
 
 - **IC 74139**는 인에이블이 있는 2×4 NAND 디코더 2개가 들어 있는 IC이다(1G · 1A · 1B → 1Y0\~1Y3, 2G · 2A · 2B → 2Y0\~2Y3).
 
@@ -190,10 +190,10 @@ $$
 
 2×4 디코더의 출력은 AND이므로 드모르간 정리로 NOR로 바꾼다.
 
-- D₀ = A̅B̅ = ‾(A + B)
-- D₁ = A̅B = ‾(A + B̅)
-- D₂ = AB̅ = ‾(A̅ + B)
-- D₃ = AB = ‾(A̅ + B̅)
+- ![D₀ = A̅B̅ = ‾(A + B)](images/eq/eaf0051cd2.svg)
+- ![D₁ = A̅B = ‾(A + B̅)](images/eq/4c97fee864.svg)
+- ![D₂ = AB̅ = ‾(A̅ + B)](images/eq/51eecea478.svg)
+- ![D₃ = AB = ‾(A̅ + B̅)](images/eq/432f85c0f3.svg)
 
 A̅, B̅는 두 입력을 묶은 NOR(= NOT)로 만든다([9-3 기본 게이트의 NAND · NOR 회로](../week09-kmap-and-gate-conversion/9-3-nand-nor-conversion.md#기본-게이트의-nand--nor-회로)). 인버터용 NOR 2개와 출력용 NOR 4개로 모두 <b>6개</b>이다.
 
@@ -420,7 +420,7 @@ D = 1인 BCD는 8(1000)과 9(1001)뿐이므로 Y₈은 DA̅만으로 가려낼 �
 
 <details><summary>정답과 풀이</summary>
 
-**④** — 데이터 입력은 A, B 둘뿐이고 E는 반전되어 모든 NAND에 들어가는 인에이블이다. E = 0일 때 D₀ = ‾(A̅B̅), D₁ = ‾(A̅B), D₂ = ‾(AB̅), D₃ = ‾(AB)로 하나만 0이 되는 인에이블이 있는 2×4 NAND 디코더이다([NAND 디코더](#nand-디코더-active-low-출력)).
+**④** — 데이터 입력은 A, B 둘뿐이고 E는 반전되어 모든 NAND에 들어가는 인에이블이다. E = 0일 때 ![D₀ = ‾(A̅B̅), D₁ = ‾(A̅B), D₂ = ‾(AB̅), D₃ = ‾(AB)](images/eq/4e56b3a67e.svg)로 하나만 0이 되는 인에이블이 있는 2×4 NAND 디코더이다([NAND 디코더](#nand-디코더-active-low-출력)).
 
 </details>
 

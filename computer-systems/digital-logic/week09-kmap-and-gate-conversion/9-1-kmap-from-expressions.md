@@ -46,7 +46,7 @@ F = A̅ + AB̅ + ABC̅를 최소항식으로 펼치지 않고 직접 작성한�
 ![항별로 표시해 병합한 카르노 맵](images/9-1-kmap-merge.svg)
 
 - 독립적으로 만든 카르노 맵을 병합한 뒤 간소화했다.
-- 💡 F = A̅ + B̅ + C̅ = ‾(ABC)이므로 ABC = 111(7번)만 0인 함수이다. 맵에서도 7번 칸만 비어 있다.
+- 💡 ![F = A̅ + B̅ + C̅ = ‾(ABC)](images/eq/ca29e2a54b.svg)이므로 ABC = 111(7번)만 0인 함수이다. 맵에서도 7번 칸만 비어 있다.
 
 > **예제 6-7.** F = AB + B̅C + ACD + ABD̅ + ACD̅는 4변수이고 모든 항이 어느 정도 간소화된 상태이다. 더 간소화할 수 있는지 카르노 맵으로 확인하라.
 >
@@ -106,7 +106,7 @@ F = A̅ + AB̅ + ABC̅를 최소항식으로 펼치지 않고 직접 작성한�
 
 <details><summary>풀이</summary>
 
-- ① 위에서부터 게이트 출력을 차례로 쓰면 F = A̅B + BD̅ + ‾(A + B̅)(ACD + ‾(CD))이다. ‾(A + B̅) = A̅B이므로([드모르간의 정리](../week06-boolean-algebra/6-2-boolean-laws.md#드모르간의-정리--흡수-법칙--합의의-정리)) 마지막 항은 A̅B에 흡수된다. **F = A̅B + BD̅**
+- ① 위에서부터 게이트 출력을 차례로 쓰면 ![F = A̅B + BD̅ + ‾(A + B̅)(ACD + ‾(CD))](images/eq/54977d30a0.svg)이다. ![‾(A + B̅) = A̅B](images/eq/0e20955190.svg)이므로([드모르간의 정리](../week06-boolean-algebra/6-2-boolean-laws.md#드모르간의-정리--흡수-법칙--합의의-정리)) 마지막 항은 A̅B에 흡수된다. **F = A̅B + BD̅**
 - ② A + AC = A이므로 아래쪽 AND는 AB이고, 위쪽은 A̅B(C̅D + D̅) = A̅B(C̅ + D̅)이다. F = A̅BC̅ + A̅BD̅ + AB를 맵에 옮겨 묶으면 **F = AB + BC̅ + BD̅**
 - ③ F = A̅BC + A̅BC̅ + AC = A̅B(C + C̅) + AC이므로 **F = A̅B + AC**
 - ④ A̅B̅C̅를 NOT하면 A + B + C이다. 이것과 C를 AND하면 C이므로 F = C + (A + B + C) + D, 곧 **F = A + B + C + D**
@@ -182,7 +182,7 @@ Y = A̅ + B̅ + AB
 
 <details><summary>정답과 풀이</summary>
 
-**②** — A̅ + B̅ = ‾(AB)이므로 Y = ‾(AB) + AB = 1이다.
+**②** — ![A̅ + B̅ = ‾(AB)](images/eq/e4953ac32c.svg)이므로 ![Y = ‾(AB) + AB = 1](images/eq/90066f9b29.svg)이다.
 
 </details>
 
@@ -223,7 +223,7 @@ AB + AC + BC̅
 
 <details><summary>정답과 풀이</summary>
 
-**①** — A(B + C + B̅C̅)에서 B + C + B̅C̅ = B + C + ‾(B + C) = 1이므로 Y = A이다.
+**①** — A(B + C + B̅C̅)에서 ![B + C + B̅C̅ = B + C + ‾(B + C) = 1](images/eq/6da97e87d8.svg)이므로 Y = A이다.
 
 </details>
 
@@ -361,7 +361,7 @@ F(A, B, C, D) = AB̅C + A̅BD + AC̅(BC̅ + C̅D̅) + AB̅D
 
 <details><summary>정답과 풀이</summary>
 
-**④** — 오른쪽은 (A + B) · ‾(A + B) = 0이다. XOR가 되려면 (A + B)(A̅ + B̅)여야 한다. ③은 합의의 정리이다.
+**④** — 오른쪽은 ![(A + B) · ‾(A + B) = 0](images/eq/ff56e490fc.svg)이다. XOR가 되려면 (A + B)(A̅ + B̅)여야 한다. ③은 합의의 정리이다.
 
 </details>
 
@@ -389,7 +389,7 @@ F(A, B, C, D) = AB̅C + A̅BD + AC̅(BC̅ + C̅D̅) + AB̅D
 
 <details><summary>정답과 풀이</summary>
 
-**②** — 첫 NAND의 출력은 ‾(AB̅)이고, X = ‾(‾(AB̅) · B̅) = AB̅ + B = A + B이다.
+**②** — 첫 NAND의 출력은 ![‾(AB̅)](images/eq/ff4989141f.svg)이고, ![X = ‾(‾(AB̅) · B̅) = AB̅ + B = A + B](images/eq/f0db364088.svg)이다.
 
 </details>
 
@@ -416,7 +416,7 @@ F(A, B, C, D) = AB̅C + A̅BD + AC̅(BC̅ + C̅D̅) + AB̅D
 
 <details><summary>정답과 풀이</summary>
 
-**③** — 세 입력 NAND의 입력은 ‾(AC̅), C̅ + B, B̅이다. Y = AC̅ + ‾(C̅ + B) + B = AC̅ + B̅C + B = AC̅ + C + B = A + B + C이다.
+**③** — 세 입력 NAND의 입력은 ![‾(AC̅), C̅ + B, B̅](images/eq/5bab330773.svg)이다. ![Y = AC̅ + ‾(C̅ + B) + B = AC̅ + B̅C + B = AC̅ + C + B = A + B + C](images/eq/4c1e5ae59d.svg)이다.
 
 </details>
 
