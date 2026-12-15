@@ -110,4 +110,4 @@ SCAN / C-SCAN 처럼 요청이 아닌 디스크 끝으로 이동한 줄에는 `(
 
 ---
 
-[🏠 운영체제](../../README.md) · 관련 노트: [12-2 디스크 스케줄링](../../week12-disk-scheduling/12-2-disk-scheduling.md)
+[🏠 운영체제](../../README.md) · 관련 노트: [12-2 디스크 스케줄링](../../week12-disk-scheduling/12-2-disk-scheduling.md) · [기말 대비 2. 디스크 스케줄링](../../final-exam/2-disk-scheduling.md)

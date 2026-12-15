@@ -1,10 +1,10 @@
 # Week 09: 물리 메모리
 
-[🏠 운영체제](../README.md) · **9주차 학습 가이드** · 📑 [9-1](9-1-memory-address-protection.md) · [9-2](9-2-memory-partitioning.md) · [9-3](9-3-physical-memory-exercises.md)
+[🏠 운영체제](../README.md) · **9주차 학습 가이드** · 📑 [9-1](9-1-memory-address-protection.md) · [9-2](9-2-memory-partitioning.md)
 
 [◀ 8-2. 임계 구역 문제 해결 방법](../week08-process-synchronization/8-2-critical-section-solutions.md) · 다음: [9-1. 물리 메모리, 메모리 주소, 메모리 보호 · 오버레이 · 스왑 ▶](9-1-memory-address-protection.md)
 
-운영체제(GA1009) 9주차(9강) 정리이다. 메모리 주소와 주소 공간, 논리 주소와 물리 주소, MMU, 단순 메모리 보호(기준 · 한계 레지스터), 메모리 오버레이, 스왑과 스레싱, 고정 · 동적 분할과 단편화, 최초 · 최적 · 최악 적합, 버디 시스템을 다루고, 12-1강에서 푼 물리 메모리 문제를 함께 정리한다.
+운영체제(GA1009) 9주차(9강) 정리이다. 메모리 주소와 주소 공간, 논리 주소와 물리 주소, MMU, 단순 메모리 보호(기준 · 한계 레지스터), 메모리 오버레이, 스왑과 스레싱, 고정 · 동적 분할과 단편화, 최초 · 최적 · 최악 적합, 버디 시스템을 다룬다. 12-1강에서 푼 물리 메모리 계산 문제는 [기말 대비 4 · 5](../final-exam/README.md)에 정리했다.
 
 - 시험 범위: **기말고사**. 최초 · 최적 · 최악 적합(메모리 할당) 계산이 출제 유형으로 안내되었다. → 기말 문제 풀기: [4. 메모리 할당](../final-exam/4-memory-allocation.md)
 
@@ -14,7 +14,6 @@
 |---|---|---|
 | 9-1 | [물리 메모리, 메모리 주소, 보호 · 오버레이 · 스왑](9-1-memory-address-protection.md) | 메모리 주소, 메모리 관리 작업, 주소 공간 구조, 논리 · 물리 주소와 MMU, 경계 · 기준 · 한계 · 재배치 레지스터, 오버레이, 스왑 인 · 아웃, 스왑 파티션 · 파일, 스레싱 |
 | 9-2 | [메모리 분할 방식](9-2-memory-partitioning.md) | 고정 분할(내부 단편화, 페이징) · 동적 분할(외부 단편화, 세그멘테이션), 조각 모음, 최초 · 최적 · 최악 적합, 버디 시스템 |
-| 9-3 | [🧮 물리 메모리 예제 풀이](9-3-physical-memory-exercises.md) | 기준 · 한계 레지스터 변환, 페이지 번호 · 변위 변환, 프레임 수와 주소 비트, 페이지 테이블 크기, 내부 단편화, 연속 할당 적합 전략 |
 
 ## 핵심 정리
 
@@ -36,6 +35,6 @@
 
 ---
 
-[🏠 운영체제](../README.md) · **9주차 학습 가이드** · 📑 [9-1](9-1-memory-address-protection.md) · [9-2](9-2-memory-partitioning.md) · [9-3](9-3-physical-memory-exercises.md)
+[🏠 운영체제](../README.md) · **9주차 학습 가이드** · 📑 [9-1](9-1-memory-address-protection.md) · [9-2](9-2-memory-partitioning.md)
 
 [◀ 8-2. 임계 구역 문제 해결 방법](../week08-process-synchronization/8-2-critical-section-solutions.md) · 다음: [9-1. 물리 메모리, 메모리 주소, 메모리 보호 · 오버레이 · 스왑 ▶](9-1-memory-address-protection.md)

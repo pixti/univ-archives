@@ -1,6 +1,6 @@
 # 9-2. 메모리 분할 방식
 
-[🏠 9주차 학습 가이드](README.md) · [◀ 9-1. 물리 메모리와 메모리 보호](9-1-memory-address-protection.md) · 다음: [9-3. 물리 메모리 예제 풀이 ▶](9-3-physical-memory-exercises.md)
+[🏠 9주차 학습 가이드](README.md) · [◀ 9-1. 물리 메모리와 메모리 보호](9-1-memory-address-protection.md) · 다음 주차: [10주차 가상 메모리 ▶](../week10-virtual-memory/README.md)
 
 ---
 
@@ -59,7 +59,7 @@
 | 최초 적합 | 처음 맞는 곳에서 바로 멈추므로 **가장 빠르다**. | 앞쪽에 작은 조각들이 쌓인다. |
 | 최적 적합 | 큰 빈 공간을 아껴 두므로 뒤에 오는 큰 요청이 들어갈 가능성이 높다. | 전체를 다 살펴봐야 하고, 남는 조각이 **너무 작아** 쓸모없는 공간이 많이 생긴다. |
 | 최악 적합 | 남는 조각이 커서 다른 프로세스가 들어갈 수 있다. | 큰 빈 공간을 먼저 쪼개 버려 **큰 요청이 실패**하기 쉽다. |
-- 🧮 연속된 여러 요청을 처리하는 문제 → [9-3. 문제 6](9-3-physical-memory-exercises.md#문제-6-연속-메모리-할당-최초--최적--최악-적합)
+- 🧮 연속된 여러 요청을 처리하는 문제 → [기말 대비 4. 메모리 할당](../final-exam/4-memory-allocation.md)
 
 ---
 
@@ -182,4 +182,4 @@ flowchart TD
 
 ---
 
-[🏠 9주차 학습 가이드](README.md) · [◀ 9-1. 물리 메모리와 메모리 보호](9-1-memory-address-protection.md) · 다음: [9-3. 물리 메모리 예제 풀이 ▶](9-3-physical-memory-exercises.md)
+[🏠 9주차 학습 가이드](README.md) · [◀ 9-1. 물리 메모리와 메모리 보호](9-1-memory-address-protection.md) · 다음 주차: [10주차 가상 메모리 ▶](../week10-virtual-memory/README.md)

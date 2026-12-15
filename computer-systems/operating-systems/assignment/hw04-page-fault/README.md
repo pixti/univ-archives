@@ -101,4 +101,4 @@ Hit Ratio = 9/20 = 45.0%, Miss Ratio = 11/20 = 55.0%
 
 ---
 
-[🏠 운영체제](../../README.md) · 관련 노트: [10-3 페이지 교체 알고리즘](../../week10-virtual-memory/10-3-page-replacement.md) · [10-4 가상 메모리 예제 풀이](../../week10-virtual-memory/10-4-virtual-memory-exercises.md)
+[🏠 운영체제](../../README.md) · 관련 노트: [10-3 페이지 교체 알고리즘](../../week10-virtual-memory/10-3-page-replacement.md) · [기말 대비 1. 페이지 교체](../../final-exam/1-page-replacement.md)
