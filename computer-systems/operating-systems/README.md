@@ -6,17 +6,18 @@
 
 ## 📌 기말고사 대비: [여기서 시작](final-exam/README.md)
 
-기말에 나오는 7가지 유형만 순서대로 모았다. 1번부터 차례로 풀고, 각 문서 위 · 아래의 "다음 ▶" 링크로 넘어가면 된다.
+기말에 나오는 유형만 순서대로 모았다. 교수님이 공개한 **답안지 양식**에 맞춰 칸마다 어떤 문제가 나올지 정리했다. 1번부터 차례로 풀고, 각 문서 위 · 아래의 "다음 ▶" 링크로 넘어가면 된다.
 
 | # | 풀 것 |
 |:-:|---|
 | 1 | [페이지 교체 (FIFO · OPT · LRU · LFU · Clock)](final-exam/1-page-replacement.md) |
 | 2 | [디스크 스케줄링](final-exam/2-disk-scheduling.md) |
-| 3 | [디스크 접근 시간 (연속 vs 임의)](final-exam/3-disk-access-time.md) |
+| 3 | [디스크 용량 · 접근 시간 (연속 vs 임의)](final-exam/3-disk-access-time.md) |
 | 4 | [메모리 할당 (최초 · 최적 · 최악 적합)](final-exam/4-memory-allocation.md) |
-| 5 | [가상 주소 비트 나누기 · 다단계 페이지 테이블](final-exam/5-virtual-address.md) |
+| 5 | [메모리 주소 계산 (비트 나누기 · TLB · 물리 메모리)](final-exam/5-virtual-address.md) |
 | 6 | [RAID (단답형)](final-exam/6-raid.md) |
 | 7 | [파일 시스템 (블록 수 · chmod)](final-exam/7-file-system.md) |
+| 8 | [**실전 모의고사** (답안지 양식 그대로)](final-exam/8-mock-exam.md) |
 
 - 8주차 동기화(임계 구역 · 피터슨)는 **출제되지 않는다**.
 
