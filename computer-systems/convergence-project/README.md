@@ -35,7 +35,21 @@
 | 10 | 🔌 | [프로그램 구현 개선과 소켓 옵션](week10-socket-options/README.md) | 데이터 경계(길이 헤더 · TLV), `close()`와 Half-Close, 자바 직렬화와 패킷 직렬화, 소켓 옵션(TCP_NODELAY, SO_LINGER, SO_TIMEOUT 등) |
 | 12 | 🔌 | [멀티쓰레드](week12-multithreading/README.md) | Thread · Runnable, join · interrupt, `synchronized`와 임계 영역, 멀티쓰레드 에코 · 채팅 서버 |
 
-- 주차 번호는 강의 일정표를 따랐다. 8 · 11 · 13 · 14주차는 팀 프로젝트 발표 · 구현 주차라서 정리하지 않았다.
+- 주차 번호는 강의 일정표를 따랐다. 8 · 11 · 13 · 14주차는 팀 프로젝트 발표 · 구현 주차라서 주차 노트 대신 아래 팀 프로젝트로 정리했다.
+
+## 🧩 팀 프로젝트: [크라우드펀딩 시스템](project/README.md)
+
+1\~12주차에서 배운 내용을 모두 합친 최종 제출본이다. 메이커가 프로젝트를 등록하면 관리자가 승인하고, 서포터가 검색해 후원한다.
+
+| 쓰인 내용 | 프로젝트에서 | 배운 주차 |
+|---|---|---|
+| JDBC · MVC 계층 | DAO · DTO · Service · 콘솔 View | [2주차](week02-jdbc-mvc/README.md) |
+| 커넥션 풀 · 트랜잭션 | 후원 · 취소 · 등록을 트랜잭션으로 묶고 실패하면 rollback | [3주차](week03-dbcp-transaction/README.md) · [4주차](week04-db-design/README.md) |
+| DB 설계 | 테이블 7개, UNIQUE · CHECK · 복합 외래키로 규칙 보장 | [4주차](week04-db-design/README.md) |
+| MyBatis 동적 SQL | 프로젝트 검색 · 필터 · 정렬 | [5주차](week05-mybatis/README.md) |
+| TCP 서버 · 클라이언트 | 포트 9000, 로그인한 역할별 메뉴 | [7주차](week07-tcp-client/README.md) · [9주차](week09-tcp-server-udp/README.md) |
+| 데이터 경계 · 패킷 | `TYPE · CODE · LENGTH · DATA` 패킷, 이미지 32 KB 분할 전송 | [10주차](week10-socket-options/README.md) |
+| 멀티쓰레드 서버 | 접속마다 ClientHandler 스레드, 동시 후원은 DB 행 잠금으로 제어 | [12주차](week12-multithreading/README.md) |
 
 ## 📁 구조
 
@@ -46,7 +60,8 @@ convergence-project/
 │   ├── README.md                 주차 가이드 (노트 목록, 핵심 정리, 예제 코드)
 │   ├── 6-1-....md                노트 (주제 단위)
 │   └── code/                     강의 예제 코드 (README + .java)
-└── ...
+├── ...
+└── project/                      팀 프로젝트 최종 제출본 (README + 소스 코드)
 ```
 
 ## ▶ 코드 실행
