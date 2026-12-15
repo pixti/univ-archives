@@ -6,7 +6,7 @@
 
 운영체제(GA1009) 12주차(12강) 정리이다. 디스크 접근 시간(탐색 시간, 회전 지연, 전송 시간)과 계산, 디스크 스케줄링 알고리즘(FCFS, SSTF, Block SSTF, SCAN, LOOK, C-SCAN, C-LOOK)과 예제 풀이를 다룬다.
 
-- 시험 범위: **기말고사**. ★ 디스크 스케줄링(FCFS, SSTF, SCAN, LOOK, C-SCAN · C-LOOK)과 연속 / 임의 배치의 디스크 접근 시간이 출제 유형으로 안내되었다. → [과목 가이드](../README.md#주차별-정리)
+- 시험 범위: **기말고사**. 디스크 스케줄링(FCFS, SSTF, SCAN, LOOK, C-SCAN · C-LOOK)과 연속 / 임의 배치의 디스크 접근 시간이 출제 유형으로 안내되었다. → 기말 문제 풀기: [2. 디스크 스케줄링](../final-exam/2-disk-scheduling.md) · [3. 디스크 접근 시간](../final-exam/3-disk-access-time.md)
 
 ## 노트
 
