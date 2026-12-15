@@ -122,6 +122,8 @@
 | 2.4 | Clock | **16** | **1 3 6 7** |
 | (참고) | LFU | **12** | **1 2 3 6** |
 
+![네 알고리즘의 풀이 진행표, 노랑은 15번째 참조](images/pr-grid-online1.svg)
+
 </details>
 
 <details><summary>FIFO 풀이표 (Fault 16)</summary>
