@@ -41,33 +41,32 @@
 | 5 | [프로세스 스케줄링](week05-process-scheduling/README.md) | 장기 · 중기 · 단기, 선점 · 비선점, 성능 평가 기준, FCFS · SJF · HRN · RR · SRT · 다단계 큐, 🧮 예제 풀이 | 중간 |
 | 6 | [교착 상태](week06-deadlock/README.md) | 4가지 필요 조건, 자원 할당 그래프, 식사하는 철학자, 예방 · 회피 · 탐지 · 복구, 🧮 은행가 알고리즘 풀이 | 중간 |
 | 8 | [프로세스 동기화](week08-process-synchronization/README.md) | IPC, 경쟁 조건, 임계 구역과 3가지 조건, 데커 · 피터슨, Test-and-Set, 뮤텍스 · 세마포어 · 모니터 | 기말 (출제 제외) |
-| 9 | [물리 메모리](week09-physical-memory/README.md) | 논리 · 물리 주소와 MMU, 기준 · 한계 레지스터, 오버레이, 스왑과 스레싱, 고정 · 동적 분할, 최초 · 최적 · 최악 적합, 버디 시스템, 🧮 예제 풀이 | 기말 |
-| 10 | [가상 메모리와 페이지 교체](week10-virtual-memory/README.md) | 프레임 할당, 작업 집합, 지역성, 페이징 · 세그멘테이션, 역 · 다단계 페이지 테이블, TLB, 페이지 폴트, FIFO · OPT · LRU · LFU · NUR · 2차 기회 · Clock, 🧮 예제 풀이 | 기말 |
+| 9 | [물리 메모리](week09-physical-memory/README.md) | 논리 · 물리 주소와 MMU, 기준 · 한계 레지스터, 오버레이, 스왑과 스레싱, 고정 · 동적 분할, 최초 · 최적 · 최악 적합, 버디 시스템 | 기말 |
+| 10 | [가상 메모리와 페이지 교체](week10-virtual-memory/README.md) | 프레임 할당, 작업 집합, 지역성, 페이징 · 세그멘테이션, 역 · 다단계 페이지 테이블, TLB, 페이지 폴트, FIFO · OPT · LRU · LFU · NUR · 2차 기회 · Clock | 기말 |
 | 11 | [입출력 및 저장장치](week11-io-storage/README.md) | 버퍼링 · 스풀링, 입출력 버스, DMA 운영 방식, 인터럽트, 보조저장장치, 하드디스크 구조, 등각 · 등선 속도 | 기말 |
 | 12 | [디스크 스케줄링](week12-disk-scheduling/README.md) | 🧮 디스크 접근 시간 계산, FCFS · SSTF · Block SSTF · SCAN · LOOK · C-SCAN · C-LOOK | 기말 |
-| 13 | [RAID](week13-raid/README.md) | 스트라이핑 · 미러링 · 패리티, RAID 0\~6, 01 · 10 · 50 · 60, 용량 공식, 🧮 예제 풀이 | 기말 |
-| 14 | [파일 시스템](week14-file-system/README.md) | 파일 시스템 종류와 구조, 연결 · 인덱스 할당, i-node 다단계 인덱스, 파티션 · 포맷, 파일 구조, chmod, 🧮 파일 시스템 · RAID 문제 풀이, 기말 출제 유형 | 기말 |
+| 13 | [RAID](week13-raid/README.md) | 스트라이핑 · 미러링 · 패리티, RAID 0\~6, 01 · 10 · 50 · 60, 용량 공식 | 기말 |
+| 14 | [파일 시스템](week14-file-system/README.md) | 파일 시스템 종류와 구조, 연결 · 인덱스 할당, i-node 다단계 인덱스, 파티션 · 포맷, 파일 구조, chmod | 기말 |
 
-- 각 노트 끝에는 개념을 확인하는 **연습문제**가 있다. 풀이는 "풀이"를 눌러 펼쳐 본다. 계산 유형을 숫자만 바꿔 더 풀어 보려면 [시험 대비 문제 풀이](exam-review/README.md)를 본다.
+- **주차 폴더 = 개념 노트**, **[기말 대비](final-exam/README.md) = 기말에 나오는 계산 문제**로 나누었다. 같은 문제를 여러 곳에 두지 않는다.
+  - 기말 계산 유형(12-1 · 14-2 · 14-3강 등에서 푼 문제)은 모두 `final-exam/`에 있다. 주차 노트에서는 해당 문제로 링크만 건다.
+  - 중간고사 계산 유형(스케줄링, 은행가 알고리즘)은 5 · 6주차 풀이 노트에 있다.
+- 각 노트 끝에는 개념을 확인하는 **연습문제**가 있다. 풀이는 "풀이"를 눌러 펼쳐 본다.
 - 7주차는 중간고사이다. 중간고사 범위는 6주차(교착 상태)까지, 기말고사 범위는 8주차(프로세스 동기화)부터이다.
-- 기말고사 출제 유형은 14-3강에서 안내되었고, 풀 문제는 [기말고사 대비](final-exam/README.md)에 모았다. 8주차의 임계 구역 · 피터슨 같은 동기화 알고리즘은 출제에서 **제외**한다. 11주차는 출제 유형에 따로 나오지 않았지만 디스크 구조가 12주차 접근 시간 계산의 바탕이다.
-- 주차 번호는 강의 자료를 다룬 주차를 기준으로 했다. 일부 문제 풀이 수업(예: 12-1강 물리 · 가상 메모리 풀이, 14-2강 RAID 풀이, 14-3강 파일 시스템 · RAID 풀이)은 해당 단원의 주차에 함께 정리했다.
+- 8주차의 임계 구역 · 피터슨 같은 동기화 알고리즘은 기말 출제에서 **제외**한다. 11주차는 출제 유형에 따로 나오지 않았지만 디스크 구조가 12주차 접근 시간 계산의 바탕이다.
 
-## 문제 풀이 모음
+## 계산 문제가 있는 곳
 
-- 시험 대비용으로 문제 · 풀이 · 풀이에 쓰는 개념을 유형별로 따로 모은 문서: [📝 시험 대비 문제 풀이](exam-review/README.md)
-
-| 단원 | 풀이 노트 | 유형 |
-|---|---|---|
-| 캐시 | [3-2. 캐시 메모리](week03-computer-hardware/3-2-memory-cache.md#33-캐시-적중률과-평균-접근-시간) | 평균 접근 시간, 매핑 주소 분할 |
-| 스케줄링 | [5-3. 스케줄링 예제 풀이](week05-process-scheduling/5-3-scheduling-exercises.md) | 간트 차트, 평균 반환 · 대기 시간 |
-| 교착 상태 | [6-2. 은행가 알고리즘 예제 풀이](week06-deadlock/6-2-bankers-algorithm.md) | 안전 순서와 개수, 자원 요청 승인 |
-| 동기화 | [8-2. 임계 구역 해결 방법](week08-process-synchronization/8-2-critical-section-solutions.md) | 코드가 어떤 조건을 깨는지 판단 |
-| 물리 메모리 | [9-3. 물리 메모리 예제 풀이](week09-physical-memory/9-3-physical-memory-exercises.md) | 주소 변환, 프레임 · 비트 수, 페이지 테이블 크기, 적합 전략 |
-| 가상 메모리 | [10-4. 가상 메모리 예제 풀이](week10-virtual-memory/10-4-virtual-memory-exercises.md) | 2단계 페이지 테이블, TLB, 페이지 교체 6종 |
-| 디스크 | [12-1](week12-disk-scheduling/12-1-disk-access-time.md) · [12-2](week12-disk-scheduling/12-2-disk-scheduling.md) | 접근 시간, 헤드 이동 거리 |
-| RAID | [13-2. RAID 예제 풀이](week13-raid/13-2-raid-exercises.md) · [14-3](week14-file-system/14-3-file-system-raid-exercises.md#3-raid-문제) | 모드별 용량, 고장 허용성, 저장 효율, RAID 10 vs 01, XOR 복구 |
-| 파일 시스템 | [14-3. 파일 시스템 · RAID 문제 풀이](week14-file-system/14-3-file-system-raid-exercises.md) | 블록 수 · 내부 단편화, 비트맵, i-node 최대 블록, 블록 번호, O/X, chmod |
+| 단원 | 문서 | 시험 |
+|---|---|:-:|
+| 캐시 | [3-2. 캐시 메모리](week03-computer-hardware/3-2-memory-cache.md#33-캐시-적중률과-평균-접근-시간) | 중간 |
+| 스케줄링 | [5-3. 스케줄링 예제 풀이](week05-process-scheduling/5-3-scheduling-exercises.md) | 중간 |
+| 교착 상태 | [6-2. 은행가 알고리즘 예제 풀이](week06-deadlock/6-2-bankers-algorithm.md) | 중간 |
+| 동기화 | [8-2. 임계 구역 해결 방법](week08-process-synchronization/8-2-critical-section-solutions.md) | 출제 제외 |
+| 페이지 교체 | [기말 1](final-exam/1-page-replacement.md) | 기말 |
+| 디스크 스케줄링 · 접근 시간 | [기말 2](final-exam/2-disk-scheduling.md) · [기말 3](final-exam/3-disk-access-time.md) | 기말 |
+| 메모리 할당 · 주소 계산 | [기말 4](final-exam/4-memory-allocation.md) · [기말 5](final-exam/5-virtual-address.md) | 기말 |
+| RAID · 파일 시스템 | [기말 6](final-exam/6-raid.md) · [기말 7](final-exam/7-file-system.md) | 기말 |
 
 ## 과제
 
@@ -84,7 +83,7 @@
 ```
 operating-systems/
 ├── README.md                   과목 가이드 (이 문서)
-├── exam-review/                시험 대비 문제 풀이 (유형별 개념 · 문제 · 풀이)
+├── final-exam/                 기말고사 대비 (답안지 칸별 문제 · 풀이 · 모의고사)
 ├── week02-os-introduction/
 │   ├── README.md               주차 가이드 (노트 목록, 핵심 정리)
 │   └── 2-1-....md              노트 (차시 단위)

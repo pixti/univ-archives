@@ -1,10 +1,10 @@
 # Week 10: 가상 메모리와 페이지 교체 알고리즘
 
-[🏠 운영체제](../README.md) · **10주차 학습 가이드** · 📑 [10-1](10-1-virtual-memory.md) · [10-2](10-2-paging-segmentation.md) · [10-3](10-3-page-replacement.md) · [10-4](10-4-virtual-memory-exercises.md)
+[🏠 운영체제](../README.md) · **10주차 학습 가이드** · 📑 [10-1](10-1-virtual-memory.md) · [10-2](10-2-paging-segmentation.md) · [10-3](10-3-page-replacement.md)
 
-[◀ 9-3. 🧮 물리 메모리 예제 풀이](../week09-physical-memory/9-3-physical-memory-exercises.md) · 다음: [10-1. 가상 메모리 ▶](10-1-virtual-memory.md)
+[◀ 9-2. 메모리 분할 방식](../week09-physical-memory/9-2-memory-partitioning.md) · 다음: [10-1. 가상 메모리 ▶](10-1-virtual-memory.md)
 
-운영체제(GA1009) 10주차(10-1, 10-2, 10-3, 10-4강)와 11-1강(온라인 수업), 12-1강(가상 메모리 풀이) 정리이다. 가상 메모리의 필요성과 구성, 프레임 할당과 작업 집합, 지역성, 페이징 · 세그멘테이션과 주소 변환, 역 페이지 테이블 · 다단계 페이지 테이블 · TLB, 요구 페이징, PTE, 페이지 폴트, 페이지 교체 알고리즘(FIFO, OPT, LRU, LFU, NUR, 2차 기회, Clock)과 예제 풀이를 다룬다.
+운영체제(GA1009) 10주차(10-1, 10-2, 10-3, 10-4강)와 11-1강(온라인 수업), 12-1강(가상 메모리 풀이) 정리이다. 가상 메모리의 필요성과 구성, 프레임 할당과 작업 집합, 지역성, 페이징 · 세그멘테이션과 주소 변환, 역 페이지 테이블 · 다단계 페이지 테이블 · TLB, 요구 페이징, PTE, 페이지 폴트, 페이지 교체 알고리즘(FIFO, OPT, LRU, LFU, NUR, 2차 기회, Clock)을 다룬다. 10-3 · 11-1 · 12-1강에서 푼 계산 문제는 [기말 대비 1 · 5](../final-exam/README.md)에 정리했다.
 
 - 시험 범위: **기말고사**. 페이지 폴트(FIFO, LRU, LFU, OPT, Clock 중 일부), 가상 주소의 비트 나누기, 다단계 페이지 테이블이 출제 유형으로 안내되었다. → 기말 문제 풀기: [1. 페이지 교체](../final-exam/1-page-replacement.md) · [5. 가상 메모리 주소](../final-exam/5-virtual-address.md)
 
@@ -15,7 +15,6 @@
 | 10-1 | [가상 메모리](10-1-virtual-memory.md) | 필요성, 주소 변환과 스와핑, DAT, 매핑 테이블, 장단점, 스레싱, 균등 · 비례 할당, 작업 집합 모델, 페이지 폴트 주기, 시간 · 공간 · 순차 지역성 |
 | 10-2 | [페이징과 세그멘테이션](10-2-paging-segmentation.md) | 페이지 · 프레임, 페이지 테이블과 invalid, <Page, Offset> 변환, 역 페이지 테이블, 다단계 페이지 테이블, 세그먼트 테이블(Address, Limit)과 Trap, 세그멘테이션-페이징, TLB |
 | 10-3 | [페이지 교체 알고리즘](10-3-page-replacement.md) | 요구 · 선 · 하이브리드 페이징, PTE(유효 · 수정 · 참조 비트), 페이지 폴트 처리, FIFO와 벨라디의 이상 현상, OPT, LRU, LFU, NUR, 2차 기회, Clock 규칙, MFU |
-| 10-4 | [🧮 가상 메모리 예제 풀이](10-4-virtual-memory-exercises.md) | 2단계 페이지 테이블 비트 나누기, TLB 유효 접근 시간, 가상 주소 예약, 페이지 교체 예제(20회 · 프레임 3), 온라인 문제 1 · 2(20회 · 프레임 4) |
 
 ## 핵심 정리
 
@@ -41,6 +40,6 @@
 
 ---
 
-[🏠 운영체제](../README.md) · **10주차 학습 가이드** · 📑 [10-1](10-1-virtual-memory.md) · [10-2](10-2-paging-segmentation.md) · [10-3](10-3-page-replacement.md) · [10-4](10-4-virtual-memory-exercises.md)
+[🏠 운영체제](../README.md) · **10주차 학습 가이드** · 📑 [10-1](10-1-virtual-memory.md) · [10-2](10-2-paging-segmentation.md) · [10-3](10-3-page-replacement.md)
 
-[◀ 9-3. 🧮 물리 메모리 예제 풀이](../week09-physical-memory/9-3-physical-memory-exercises.md) · 다음: [10-1. 가상 메모리 ▶](10-1-virtual-memory.md)
+[◀ 9-2. 메모리 분할 방식](../week09-physical-memory/9-2-memory-partitioning.md) · 다음: [10-1. 가상 메모리 ▶](10-1-virtual-memory.md)
