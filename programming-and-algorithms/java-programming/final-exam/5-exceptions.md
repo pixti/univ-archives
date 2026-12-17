@@ -35,6 +35,13 @@
 - 사용자 정의 예외: `extends Exception`(checked) 또는 `extends RuntimeException`(unchecked). 메시지는 **`super(msg)`**로 넘기고 `getMessage()`로 꺼낸다.
 - `e.getMessage()` → `msg`, `e.toString()` · `println(e)` → `java.lang.Exception: msg`
 
+> ⚡ **try-catch-finally 출력 문제 푸는 법**
+>
+> 1. 예외가 나는 줄에 ✖ 표시 → 그 아래 try 안의 문장은 **모두 건너뛴다**.
+> 2. 위에서부터 catch를 보며 **처음 맞는 하나만** 실행한다(맞는 것이 없으면 바깥으로 전파).
+> 3. 어떤 경우든 마지막에 `finally`를 실행한다.
+> 4. `return`을 만나면 **반환값을 먼저 메모**해 두고 `finally`를 실행한 뒤 돌아간다.
+
 ![finally와 return의 실행 순서](../week11-exceptions/1-lecture/images/finally-return.svg)
 
 ## 문제 1. 문자열은 왜 throw할 수 없나 (퀴즈 1번)
@@ -49,7 +56,7 @@
 > }
 > ```
 
-<details><summary><b>정답 보기</b></summary>
+<details><summary><b>정답 · 풀이 보기</b></summary>
 
 `throw` · `catch`에는 **`Throwable`과 그 자식 클래스(`Error`, `Exception`)의 객체만** 쓸 수 있다. `String`은 `Throwable`을 상속하지 않아서 던질 수도 잡을 수도 없다(`String cannot be converted to Throwable`).
 
@@ -57,9 +64,17 @@
 try {
     throw new Exception("하드디스크가 가득 찼습니다.");
 } catch (Exception e) {
-    System.out.println(e.getMessage());
+    System.out.println(e.getMessage());     // 하드디스크가 가득 찼습니다.
 }
 ```
+
+**고친 방법 설명**
+
+| 원래 | 고친 것 | 이유 |
+|---|---|---|
+| `throw "문자열"` | `throw new Exception("문자열")` | 문자열을 **예외 객체의 메시지**로 담아 던진다 |
+| `catch (String s)` | `catch (Exception e)` | `Throwable` 계열만 잡는다 |
+| `println(s)` | `println(e.getMessage())` | 담아 둔 메시지를 꺼낸다 |
 
 - ⚠ C++은 아무 타입이나 던질 수 있어서 헷갈린다. 자바는 `Throwable`만 된다.
 
@@ -84,7 +99,9 @@ try {
 > }
 > ```
 
-<details><summary><b>정답 보기</b></summary>
+<details><summary><b>정답 · 풀이 보기</b></summary>
+
+**정답**
 
 | 빈칸 | 답 |
 |:-:|---|
@@ -93,6 +110,25 @@ try {
 | ③ | `throws FileNotFoundException, ArithmeticException` |
 | ④ | `throw new FileNotFoundException();` |
 | ⑤ | `throw new ArithmeticException();` |
+
+**① 빈칸 위치로 키워드를 정한다**
+
+| 빈칸 | 위치 | 들어갈 것 |
+|:-:|---|---|
+| ③ | 메소드 **선언부** (괄호 `)` 뒤, `{` 앞) | `throws` + 예외 클래스 이름들 |
+| ④ ⑤ | 메소드 **몸체 안** (문장) | `throw new 예외();` |
+| ① ② | `catch ( )` 괄호 | `예외타입 변수명` |
+
+**② 실행 흐름 (x = 3)**
+
+| 단계 | 실행 |
+|:-:|---|
+| 1 | `main`의 try → `process()` 호출 |
+| 2 | `x > 0` 참 → ④ `FileNotFoundException` 객체 생성 후 던짐 |
+| 3 | `process()`에 catch가 없다 → `throws`에 따라 `main`으로 전파 |
+| 4 | `main`의 ① `catch (FileNotFoundException e)`가 받아 처리 |
+
+**③ 함정**
 
 - ③에서 `FileNotFoundException`은 **checked**라 반드시 적는다. `ArithmeticException`은 unchecked라 생략해도 컴파일되지만, 문제 의도상 둘 다 적는다.
 - ④ · ⑤는 `new`로 객체를 만들어 `throw` 한다. `new FileNotFoundException();`만 쓰면 객체만 만들고 던지지 않는다.
@@ -111,7 +147,7 @@ try {
 > }
 > ```
 
-<details><summary><b>정답 보기</b></summary>
+<details><summary><b>정답 · 풀이 보기</b></summary>
 
 ```java
 class NegativeSalary extends Exception {          // 또는 extends RuntimeException
@@ -135,6 +171,19 @@ try {
 }
 ```
 
+**① 작성 4단계**
+
+| 단계 | 할 일 | 코드 |
+|:-:|---|---|
+| 1 | 예외 클래스 정의 (상속) | `class NegativeSalary extends Exception` |
+| 2 | 메시지를 부모에 전달 | `super(msg);` |
+| 3 | 조건에 맞으면 던지고 선언 | `throw new NegativeSalary(...)` + `throws NegativeSalary` |
+| 4 | 호출한 곳에서 잡아 출력 | `catch (NegativeSalary e) { e.getMessage() }` |
+
+**② 실행 흐름 (`getTax(-100, 0.1)`)**: `salary > 0` 거짓 → `NegativeSalary` 생성(메시지 저장) → 던짐 → `main`의 catch → `getMessage()` → `임금이 음수입니다!`
+
+**③ 정상 값이면**: `getTax(1000, 0.1)` → `100.0` 반환, catch는 건너뛴다.
+
 - 일반 클래스는 던질 수 없으므로 `Exception` 또는 `RuntimeException`을 **상속**해야 한다.
 - `extends Exception`이면 checked → `throws NegativeSalary` **필수**. `extends RuntimeException`이면 생략 가능
 - 메시지를 저장하는 필드는 부모의 `private`이라 자식이 직접 못 넣는다. 그래서 **`super(msg)`**로 부모 생성자에 넘긴다.
@@ -152,11 +201,24 @@ try {
 > catch (IOException e) { ... }
 > ```
 
-<details><summary><b>정답 보기</b></summary>
+<details><summary><b>정답 · 풀이 보기</b></summary>
 
 부모 예외 `Exception`이 자식 예외 `IOException`보다 **위**에 있다. `IOException`이 나도 첫 번째 `catch(Exception e)`가 모두 잡으므로(업캐스팅) 두 번째 catch에는 **절대 도달할 수 없다**. 컴파일러는 이를 오류로 처리한다(`exception IOException has already been caught`).
 
 → **자식(`IOException`)을 먼저**, 부모(`Exception`)를 마지막에 쓴다.
+
+**비유 — 그물망**: 구멍이 **큰 그물(`Exception`)을 맨 위**에 두면 모든 물고기가 거기서 걸려 아래의 촘촘한 그물(`IOException`)에는 아무것도 오지 않는다. 촘촘한 것(구체적인 자식)을 위에, 큰 것(부모)을 맨 아래에 둔다.
+
+```java
+try { ... }
+catch (IOException e) { ... }     // 구체적인 예외 먼저
+catch (Exception e) { ... }       // 나머지 전부
+```
+
+| 발생한 예외 | 고친 코드에서 잡는 catch |
+|---|---|
+| `IOException` / `FileNotFoundException` | 첫 번째 |
+| `ArithmeticException` 등 그 밖의 것 | 두 번째 |
 
 </details>
 
@@ -188,7 +250,9 @@ try {
 > }
 > ```
 
-<details><summary><b>풀이 보기</b></summary>
+<details><summary><b>정답 · 풀이 보기</b></summary>
+
+**정답**
 
 ```text
 F F 2 1
@@ -196,8 +260,30 @@ AIOOBE
 fin
 ```
 
-- `println`의 인자 `f(0) + " " + f(1)`을 **모두 계산하는 동안** `F `가 두 번 먼저 출력된다. 그 뒤 `2 1`
-- 예외가 난 줄 다음 문장(`println("x")`)은 실행되지 않는다.
+**① `println(f(0) + " " + f(1))` 따라가기**
+
+`println`은 **인자를 다 계산한 뒤** 출력한다. 계산 중에 `f` 안의 `print("F ")`가 먼저 화면에 나온다.
+
+| 단계 | 실행 | 메모한 반환값 | 화면 출력 누적 |
+|:-:|---|:-:|---|
+| 1 | `f(0)`: `n == 0` → 예외 던짐, `return 1` 건너뜀 | | |
+| 2 | catch: `return 2` → 반환값 **2 메모** | 2 | |
+| 3 | finally 실행 → 메소드 종료 | 2 | `F ` |
+| 4 | `f(1)`: 예외 없음, `return 1` → **1 메모** | 1 | `F ` |
+| 5 | finally 실행 → 메소드 종료 | 1 | `F F ` |
+| 6 | 인자 완성 `"2 1"` → `println` | | `F F 2 1` |
+
+**② 배열 try 따라가기**
+
+| 단계 | 실행 | 출력 |
+|:-:|---|---|
+| 1 | `arr = new int[2]` (인덱스 0, 1만 존재) | |
+| 2 | `arr[2] = 1` ✖ `ArrayIndexOutOfBoundsException` | |
+| 3 | `println("x")` **건너뜀** | |
+| 4 | 맞는 catch 실행 | `AIOOBE` |
+| 5 | finally | `fin` |
+
+- ⚠ `2 F 1 F`나 `2 1 F F`로 쓰면 틀린다. 출력문(`println`)은 **인자 계산이 끝난 뒤**에 실행된다.
 
 </details>
 
@@ -216,12 +302,36 @@ fin
 > static int t3() { try { return 1; } finally { return 3; } }
 > ```
 
-<details><summary><b>풀이 보기</b></summary>
+<details><summary><b>정답 · 풀이 보기</b></summary>
 
-`t1()` → `"TC"`, `t2()` → `1`, `t3()` → `3`
+**정답**: `t1()` → `"TC"`, `t2()` → `1`, `t3()` → `3`
 
-- 돌려줄 값은 `finally` **전에** 정해진다. `t1`은 `toString()`으로 이미 `"TC"` 문자열을 만들었고, `t2`는 1을 정해 둔 뒤 `x`를 바꿨다.
-- `finally`에 `return`이 있으면 그 값이 **덮어쓴다**(`t3`).
+**핵심**: `return 식;`을 만나면 ① 식의 값을 계산해 **반환 상자에 넣고** ② `finally`를 실행한 뒤 ③ 상자 안의 값을 돌려준다. `finally`가 변수를 바꿔도 상자 안의 값은 그대로이다.
+
+**t1 따라가기**
+
+| 단계 | 실행 | sb | 반환 상자 |
+|:-:|---|---|---|
+| 1 | `append("T")` | `T` | |
+| 2 | 예외 던짐 → catch | `T` | |
+| 3 | `append("C")` | `TC` | |
+| 4 | `return sb.toString()` → 새 문자열 `"TC"` 생성 | `TC` | `"TC"` |
+| 5 | finally `append("F")` (sb만 바뀜) | `TCF` | `"TC"` |
+| 6 | 반환 | | **`"TC"`** |
+
+**t2 따라가기**
+
+| 단계 | 실행 | x | 반환 상자 |
+|:-:|---|:-:|:-:|
+| 1 | `x = 1` | 1 | |
+| 2 | `return x` → 값 1을 상자에 | 1 | 1 |
+| 3 | finally `x = 2` | 2 | 1 |
+| 4 | 반환 | | **1** |
+
+**t3 따라가기**: `return 1` → 상자에 1 → finally의 `return 3`이 상자를 **3으로 교체** → **3**
+
+- ⚠ `t1`이 `"TCF"`가 아닌 이유: `toString()`이 그 순간의 내용으로 **별도 문자열**을 만들었기 때문이다. (만약 `StringBuilder` 객체 자체를 돌려줬다면 finally의 `F`가 보인다.)
+- `finally` 안의 `return`은 예외까지 삼켜 버리므로 실무에서는 쓰지 않는다(`javac -Xlint` · IDE 경고).
 
 </details>
 
@@ -247,11 +357,33 @@ fin
 > }
 > ```
 
-<details><summary><b>풀이 보기</b></summary>
+<details><summary><b>정답 · 풀이 보기</b></summary>
 
-❶ `caught ArrayIndexOutOfBoundsException` — `b()`에서 처리하지 않은 예외가 `a()`로, 다시 `main`의 try로 전달된다. `a-end`는 출력되지 않는다.
+**정답**
 
-❷ `inner-finally outer / by zero` — 안쪽 try에 catch가 없어 `finally`만 실행된 뒤 예외가 바깥으로 간다.
+- ❶ `caught ArrayIndexOutOfBoundsException`
+- ❷ `inner-finally outer / by zero`
+
+**❶ 호출 스택으로 따라가기**
+
+```text
+main ─호출─▶ a() ─호출─▶ b()   arr[1] ✖ 예외 발생
+                          │ b에 catch 없음 → b 즉시 종료
+              a() ◀───────┘ a에도 catch 없음 → "a-end" 출력 못 하고 종료
+main ◀────────┘ try-catch 있음 → 여기서 잡힘 → "caught ArrayIndexOutOfBoundsException"
+```
+
+- 예외는 잡힐 때까지 **호출한 쪽으로 거슬러 올라간다**. 거치는 메소드의 나머지 문장은 실행되지 않는다.
+- `getSimpleName()`은 패키지를 뺀 클래스 이름이다.
+
+**❷ 따라가기**
+
+| 단계 | 실행 | 출력 |
+|:-:|---|---|
+| 1 | 안쪽 try: `1 / 0` ✖ `ArithmeticException` | |
+| 2 | 안쪽에 catch 없음 → 그래도 안쪽 **finally는 실행** | `inner-finally ` |
+| 3 | 예외가 바깥 try로 전파 → 바깥 catch | |
+| 4 | `e.getMessage()`는 `"/ by zero"` | `outer / by zero` |
 
 ![throws로 선언한 예외의 전파](../week11-exceptions/1-lecture/images/exception-propagation.svg)
 
@@ -264,14 +396,23 @@ fin
 >
 > ❷ `RuntimeException`의 처리를 강제하지 않는 이유를 쓰시오.
 
-<details><summary><b>풀이 보기</b></summary>
+<details><summary><b>정답 · 풀이 보기</b></summary>
 
 ❶
 
-- checked: `IOException`, `FileNotFoundException`, `ClassNotFoundException`
-- unchecked: `NullPointerException`, `ArithmeticException`, `ArrayIndexOutOfBoundsException`, `NumberFormatException`
+| 예외 | 부모 계열 | 분류 |
+|---|---|---|
+| `IOException` | `Exception` | checked |
+| `FileNotFoundException` | `IOException` | checked |
+| `ClassNotFoundException` | `Exception` | checked |
+| `NullPointerException` | `RuntimeException` | unchecked |
+| `ArithmeticException` | `RuntimeException` | unchecked |
+| `ArrayIndexOutOfBoundsException` | `IndexOutOfBoundsException` → `RuntimeException` | unchecked |
+| `NumberFormatException` | `IllegalArgumentException` → `RuntimeException` | unchecked |
 
-❷ 나눗셈 · 배열 접근처럼 코드 어디서나 날 수 있어서, 강제하면 모든 줄에 try-catch를 써야 한다. 프로그래머가 코드를 올바르게 작성해 **예방**할 문제로 본다.
+> ⚡ **외우는 법**: 프로그램 **밖**(파일 · 네트워크 · 클래스 로딩) 문제 → checked. 프로그래머 **실수**(null, 0 나누기, 인덱스, 형식) → unchecked.
+
+❷ 나눗셈 · 배열 접근처럼 코드 어디서나 날 수 있어서, 강제하면 모든 줄에 try-catch를 써야 한다. 프로그래머가 코드를 올바르게 작성해 **예방**할 문제로 본다(예: 나누기 전에 0인지 검사).
 
 </details>
 
@@ -300,15 +441,27 @@ fin
 > System.out.println(ex.getMessage() + " / " + ex);
 > ```
 
-<details><summary><b>풀이 보기</b></summary>
+<details><summary><b>정답 · 풀이 보기</b></summary>
+
+**정답**
 
 ```text
 잔액 부족 30 70
 msg / java.lang.Exception: msg
 ```
 
-- 첫 출금 후 잔액 70, 두 번째에서 30이 모자라 예외. 세 번째 `withdraw(10)`은 실행되지 않는다.
-- `toString()`은 `클래스 전체 이름: 메시지`
+**한 줄씩 따라가기**
+
+| 문장 | 조건 `a > bal` | 결과 | bal |
+|---|---|---|:-:|
+| 시작 | | | 100 |
+| `withdraw(30)` | 30 > 100 거짓 | `bal -= 30` | **70** |
+| `withdraw(100)` | 100 > 70 **참** | 예외 생성: 메시지 "잔액 부족", `need` = 100 − 70 = **30** | 70 (`bal -= a` 실행 안 됨) |
+| `withdraw(10)` | — | **건너뜀** (try의 나머지) | 70 |
+| catch | | `"잔액 부족" + " " + 30 + " " + 70` | 70 |
+
+- 두 번째 줄: `getMessage()` → `msg`, `println`에서 `ex`는 `toString()` → **`클래스 전체 이름: 메시지`** = `java.lang.Exception: msg`
+- ⚠ 예외가 나면 `throw` 뒤의 `bal -= a`가 실행되지 않으므로 `bal`은 70이다(−30이 아니다).
 
 </details>
 
