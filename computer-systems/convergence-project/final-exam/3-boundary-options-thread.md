@@ -24,6 +24,8 @@
 | ★ Runnable | 다중 상속이 안 되므로 **Runnable 권장**. Runnable 객체 1개로 Thread 여러 개 → 그 필드를 **공유** |
 | ★ synchronized | **객체 하나당 lock 하나**. 같은 객체로 잠근 코드끼리만 서로 기다린다. 필요한 곳(임계 영역)에만 |
 
+![TCP 데이터 경계 해결(TLV)과 Half-Close 흐름](../week10-socket-options/images/tcp-boundary-tlv-halfclose.svg)
+
 ---
 
 ## 문제 1. TCP 데이터 경계

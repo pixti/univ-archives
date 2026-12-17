@@ -16,8 +16,8 @@
 |:-:|---|---|:-:|
 | ⚠ **출제 거의 확실** | ★★★ **RIP + BGP 라우팅 테이블**: 각 AS의 RIP 테이블 → eBGP 메시지 → BGP로 외부 경로 추가 | [13-3 §5](../week13-dynamic-routing/13-3-bgp.md) | [4-7](4-routing.md#문제-7--rip--bgp-라우팅-테이블-수업-예제-출제-거의-확실) |
 | ⚠ **출제 거의 확실** | **서브넷팅 → IP 할당 → 각 AS의 IGP(RIPv2 · OSPF) 테이블 → BGP** 종합 유형 | [13-3 §7](../week13-dynamic-routing/13-3-bgp.md) | [4-8](4-routing.md#문제-8--종합-ripv2--ospf--bgp-출제-거의-확실-유형) |
-| ⚠ OX 가능성 높음 | RIP는 정보가 느리게 퍼지고(수렴 느림) OSPF는 빠르다 | [13-1](../week13-dynamic-routing/13-1-rip.md) | [4-9](4-routing.md#문제-9--o--x) |
-| ⚠ OX | "RIP는 큰 네트워크에서 동작할 수 있다" = **X** (최대 15홉) | [13-2](../week13-dynamic-routing/13-2-ospf.md) | [4-9](4-routing.md#문제-9--o--x) |
+| ⚠ OX 가능성 높음 | RIP는 정보가 느리게 퍼지고(수렴 느림) OSPF는 빠르다 | [13-1](../week13-dynamic-routing/13-1-rip.md) | [4-9](4-routing.md#문제-9-o--x) |
+| ⚠ OX | "RIP는 큰 네트워크에서 동작할 수 있다" = **X** (최대 15홉) | [13-2](../week13-dynamic-routing/13-2-ospf.md) | [4-9](4-routing.md#문제-9-o--x) |
 | ⚠ 함정 주의 | VLSM 필요 IP에 **라우터 인터페이스** 포함 여부 (문제 문구로 판단) | [10-3](../week10-ip-addressing/10-3-vlsm-and-ip-assignment.md) | [2-7](2-ip-addressing.md#문제-7-vlsm-함정-라우터-인터페이스를-세는가) |
 | ⚠ 출제 수준 | 3-way 핸드셰이크는 **기본 개념 수준** | [9-3](../week09-tcp-control/9-3-tcp-flow-control-and-connection.md) | [1-2](1-tcp.md#문제-2-3-way-핸드셰이크와-데이터-전송-수업-예제) |
 | ⚠ 출제 제외 | **ICMP**는 다루지 않는다 | [11-3](../week11-ip-protocol/11-3-ip-datagram-and-ipv6.md) | - |

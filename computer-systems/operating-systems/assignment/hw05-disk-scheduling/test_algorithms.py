@@ -89,8 +89,10 @@ class AssignmentExample(unittest.TestCase):
 
     def test_input_file(self):
         disk = load_input(os.path.join(os.path.dirname(os.path.abspath(__file__)), "Input.txt"))
-        self.assertEqual((disk.track_count, disk.head, disk.direction, disk.requests),
-                         (50, 15, 0, [8, 32, 13, 19, 38, 34, 27, 3, 45]))
+        self.assertEqual(
+            (disk.track_count, disk.head, disk.direction, disk.requests),
+            (100, 50, 0, [72, 47, 81, 25, 52, 12, 92, 36, 55, 2, 75, 44, 97, 19, 59, 40, 86, 6, 71, 31]),
+        )
 
 
 class EdgeCases(unittest.TestCase):

@@ -29,6 +29,8 @@
 - ★ 자바에는 **`listen()` 메소드가 없다**. `bind()`가 내부적으로 `bind()` → `listen()`을 한다. 그래서 정확히는 자바의 `ServerSocket()`은 `socket()` + `bind()`를 합쳐 놓은 것이고, 그 `bind()` 안에서 `listen()`까지 이루어진다.
 - 그다음이 `accept()`이다.
 
+![TCP 서버 구조: 대기 소켓, OS SYN/accept 큐, 통신 소켓과 멀티쓰레드](images/tcp-server-socket-queues.svg)
+
 ### java.net 패키지의 주요 클래스
 
 | 클래스 | TCP/UDP | 비고 |

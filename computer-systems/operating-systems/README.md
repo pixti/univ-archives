@@ -18,6 +18,7 @@
 | 6 | [RAID (단답형)](final-exam/6-raid.md) |
 | 7 | [파일 시스템 (블록 수 · chmod)](final-exam/7-file-system.md) |
 | 8 | [**실전 모의고사** (답안지 양식 그대로)](final-exam/8-mock-exam.md) |
+| 9 | [**기말고사 공식 정답** (공개본 · 정정 반영)](final-exam/9-official-answers.md) |
 | 9 | [**기말고사 공식 정답** (공개본)](final-exam/9-official-answers.md) |
 
 - 8주차 동기화(임계 구역 · 피터슨)는 **출제되지 않는다**.
@@ -79,12 +80,23 @@
 | #4 페이지 교체 알고리즘 구현 | FIFO · OPT · LRU · LFU · Clock(+ 2차 기회)의 페이지 적중 · 폴트 개수와 차트를 출력하는 Python 프로그램(GUI · 콘솔), 강의 예제 · 온라인 문제 정답 검증 테스트 포함 → [hw04-page-fault](assignment/hw04-page-fault/README.md) | 10 |
 | #5 디스크 스케줄링 알고리즘 구현 | FCFS · SSTF · SCAN · LOOK · C-SCAN · C-LOOK의 헤드 이동 과정과 총 이동 거리를 출력하는 Python 프로그램(GUI · 콘솔), 강의 예제 검증 테스트 포함 → [hw05-disk-scheduling](assignment/hw05-disk-scheduling/README.md) | 12 |
 
+## 한눈에 보기
+
+```mermaid
+flowchart TD
+    A["OS 개요 · 하드웨어 · 캐시<br/>(2 ~ 3주차)"] --> B["프로세스 · 스레드 · CPU 스케줄링<br/>(4 ~ 5주차)"]
+    B --> C["교착 상태 · 은행가 알고리즘<br/>(6주차, 중간 범위)"]
+    C --> D["동기화(출제 제외) · 물리 메모리<br/>(8 ~ 9주차)"]
+    D --> E["가상 메모리 · 페이징 · 페이지 교체<br/>(10주차)"]
+    E --> F["I/O · 디스크 스케줄링 · RAID · 파일 시스템<br/>(11 ~ 14주차)"]
+```
+
 ## 📁 구조
 
 ```
 operating-systems/
 ├── README.md                   과목 가이드 (이 문서)
-├── final-exam/                 기말고사 대비 (답안지 칸별 문제 · 풀이 · 모의고사)
+├── final-exam/                 기말고사 대비 (답안지 칸별 문제 · 풀이 · 모의고사 · 공식 정답 · SVG 그림)
 ├── week02-os-introduction/
 │   ├── README.md               주차 가이드 (노트 목록, 핵심 정리)
 │   └── 2-1-....md              노트 (차시 단위)
@@ -92,7 +104,7 @@ operating-systems/
 └── assignment/                 과제 코드
 ```
 
-- 그림은 Mermaid 다이어그램과 텍스트 도식으로 그렸다. Mermaid는 GitHub에서 바로 렌더링된다.
+- 그림은 SVG 파일(`final-exam/images/`), Mermaid 다이어그램, 텍스트 도식으로 그렸다. Mermaid는 GitHub에서 바로 렌더링된다.
 
 ---
 

@@ -78,6 +78,8 @@ flowchart LR
 
 - 기반 스트림(`FileInputStream`)이 파일에서 바이트를 읽고, 보조 스트림(`BufferedInputStream`)이 바이트를 버퍼에 모으고, 그 위의 보조 스트림(`DataInputStream`)이 int · double 같은 자료형으로 바꿔 준다.
 
+![자바 IO 스트림 데코레이터 체인: 텍스트 체인과 바이너리·TLV 체인](images/java-io-stream-chain.svg)
+
 문자를 읽을 때는 앞의 문제를 하나씩 보조 스트림으로 해결한다.
 
 | 단계 | 문제 | 해결 |

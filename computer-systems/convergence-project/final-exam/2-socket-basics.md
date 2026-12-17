@@ -26,6 +26,10 @@
 | ★ UDP | 보낼 때마다 **데이터 + 상대 IP + 상대 포트**(`DatagramPacket`). 소켓 하나로 1:N. 스트림 없음 |
 | ★ Connected UDP | `connect()`는 연결 과정이 **없다** → 잘못된 주소를 넣어도 오류가 나지 않는다 |
 
+![자바 IO 스트림 데코레이터 체인](../week06-socket-overview/images/java-io-stream-chain.svg)
+
+![TCP 서버 구조: 대기 소켓, OS SYN/accept 큐, 통신 소켓과 멀티쓰레드](../week09-tcp-server-udp/images/tcp-server-socket-queues.svg)
+
 ---
 
 ## 문제 1. 프로토콜 설계

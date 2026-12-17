@@ -77,7 +77,7 @@ class Circle extends Shape { double area() { return 3.14; } }   // ① 모두 �
 abstract class Polygon extends Shape { }                         // ② 구현 안 함 → 자신도 abstract
 ```
 
-- (1)\~(4)는 [3번 문서 문제 2](3-inheritance.md#문제-2-ox-퀴즈-2번-14)에 있다. 전체 답: **X X X O O O X O O**
+- (1)\~(4)는 [3번 문서 문제 2](3-inheritance.md#문제-2-ox--퀴즈-2번-14)에 있다. 전체 답: **X X X O O O X O O**
 
 </details>
 

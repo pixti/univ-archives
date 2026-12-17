@@ -50,6 +50,8 @@ stateDiagram-v2
 
 ★ 풀에서 빌린 커넥션도 **반드시 `close()`해야 한다.** `close()`를 하지 않으면 반납되지 않아 풀의 커넥션이 바닥나고(`maxTotal`개를 모두 빌려 간 상태), 다음 요청은 계속 기다리게 된다. try-with-resources를 그대로 쓰면 된다.
 
+![커넥션 풀 대여·반납과 Service 계층 트랜잭션 묶기](images/dbcp-transaction-flow.svg)
+
 > 💡 **참고:** 풀이 돌려주는 객체는 진짜 MySQL 연결을 감싼 **대리 객체**(wrapper)이다. 이 객체의 `close()`가 "연결 끊기" 대신 "풀에 돌려놓기"를 하도록 만들어져 있어서, DAO는 커넥션 풀이 있는지 없는지 모르고도 똑같이 `close()`를 부르면 된다.
 
 ### 동작 예

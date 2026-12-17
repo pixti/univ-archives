@@ -45,6 +45,17 @@
 | #6 | LINUX Shell 프로그래밍 | [10주차](week10-shell-scripting/README.md) |
 | #7 | LINUX C/C++ 프로그래밍 실습 | [12주차](week12-package-build-debug/README.md) |
 
+## 한눈에 보기
+
+```mermaid
+flowchart TD
+    A["OSS 개념 · 라이선스 · Ubuntu 설치<br/>(1 · 3주차)"] --> B["파일 · 권한 · 프로세스 · 사용자 · 파일 시스템<br/>(4 · 6주차)"]
+    B --> C["Shell 환경 · 메타 문자 · vi 편집기<br/>(8주차)"]
+    C --> D["Shell 프로그래밍: 제어문 · 함수 · 디버깅<br/>(10주차)"]
+    D --> E["패키지 · tar · gcc · make · gdb<br/>(12주차)"]
+    E --> F["버전 관리와 Git 개념<br/>(14주차)"]
+```
+
 ## 📁 구조
 
 ```

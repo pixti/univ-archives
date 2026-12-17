@@ -26,6 +26,8 @@
 | DB 설계 | 인조키(BIGINT, AUTO_INCREMENT), **PK와 FK 이름 같게**, 1:N의 FK는 **N 쪽**, N:M은 **중간 테이블** |
 | MyBatis | `openSession()`은 autoCommit **false** → 변경 뒤 `session.commit()`. 컬럼 = 프로퍼티면 `resultType`, 다르면 `resultMap` |
 
+![커넥션 풀 대여·반납과 Service 계층 트랜잭션 묶기](../week03-dbcp-transaction/images/dbcp-transaction-flow.svg)
+
 ---
 
 ## 문제 1. JDBC 절차와 자원 해제

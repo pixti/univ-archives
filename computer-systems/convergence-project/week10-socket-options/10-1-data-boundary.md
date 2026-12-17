@@ -71,6 +71,8 @@ flowchart TB
 
 ★ TCP는 데이터 경계를 구분하지 않고 연속적인 바이트들을 전송한다(**byte stream**). 송신 측에서 `write()`를 한 번 호출해 보낸 데이터를 수신 측에서 `read()` 한 번으로 받는다는 보장이 없다. 즉 데이터 단위로 주고받기 어렵다.
 
+![TCP 데이터 경계 해결(TLV)과 Half-Close 흐름](images/tcp-boundary-tlv-halfclose.svg)
+
 ### 지금까지의 예제는 왜 문제가 없었나
 
 - 지금까지의 실습 예제는 데이터가 항상 개행 문자(`\r\n`)로 끝나도록 만들었다.
