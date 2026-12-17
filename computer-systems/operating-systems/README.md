@@ -18,6 +18,7 @@
 | 6 | [RAID (단답형)](final-exam/6-raid.md) |
 | 7 | [파일 시스템 (블록 수 · chmod)](final-exam/7-file-system.md) |
 | 8 | [**실전 모의고사** (답안지 양식 그대로)](final-exam/8-mock-exam.md) |
+| 9 | [**기말고사 공식 정답** (공개본)](final-exam/9-official-answers.md) |
 
 - 8주차 동기화(임계 구역 · 피터슨)는 **출제되지 않는다**.
 

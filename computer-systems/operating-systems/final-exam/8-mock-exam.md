@@ -1,6 +1,6 @@
 # 8. 실전 모의고사 (답안지 양식 그대로)
 
-[🏠 기말 대비 목록](README.md) · [◀ 7. 파일 시스템](7-file-system.md) · 다음: [기말 대비 목록으로 ▶](README.md)
+[🏠 기말 대비 목록](README.md) · [◀ 7. 파일 시스템](7-file-system.md) · 다음: [9. 공식 정답 ▶](9-official-answers.md)
 
 ---
 
@@ -946,4 +946,4 @@
 
 ---
 
-[🏠 기말 대비 목록](README.md) · [◀ 7. 파일 시스템](7-file-system.md) · 다음: [기말 대비 목록으로 ▶](README.md)
+[🏠 기말 대비 목록](README.md) · [◀ 7. 파일 시스템](7-file-system.md) · 다음: [9. 공식 정답 ▶](9-official-answers.md)
