@@ -60,8 +60,34 @@ close conn
 
 <details><summary><b>풀이 보기</b></summary>
 
-- 나중에 만든 자원은 먼저 만든 자원에 의존한다(`rs`는 `pstmt`로, `pstmt`는 `conn`으로 만든다). 그래서 **역순**으로 닫는다.
-- try-with-resources는 괄호 안 선언 순서대로 만들고, 블록이 끝나면 **선언의 역순**으로 `close()`를 부른다. 예외가 나도 닫는다. 위 출력은 JDK 25에서 실제로 실행해 확인한 결과이다.
+**① JDBC 6단계와 각 단계의 코드**
+
+| 단계 | 하는 일 | 코드 | 결과 객체 |
+|:-:|---|---|---|
+| 1 | 드라이버 로드 | `Class.forName("com.mysql.cj.jdbc.Driver")` (JDBC 4.0부터 생략 가능) | |
+| 2 | DB 연결 | `DriverManager.getConnection(url, user, pw)` 또는 `dataSource.getConnection()` | `Connection` |
+| 3 | SQL 문 객체 생성 | `conn.prepareStatement(sql)` | `PreparedStatement` |
+| 4 | SQL 실행 | `pstmt.executeQuery()` / `executeUpdate()` | |
+| 5 | 결과 받기 | `while (rs.next()) { rs.getString(1); … }` | `ResultSet` |
+| 6 | 닫기 | `rs.close()` → `pstmt.close()` → `conn.close()` | |
+
+- 나중에 만든 자원은 먼저 만든 자원에 **의존**한다(`rs`는 `pstmt`로, `pstmt`는 `conn`으로 만든다). 바깥 자원(`conn`)을 먼저 닫으면 안쪽 자원이 쓸 수 없게 되므로 **역순**으로 닫는다.
+
+**② 출력 순서 추적**
+
+| 순서 | 일어나는 일 | 출력 |
+|:-:|---|---|
+| 1 | `r1` 생성 (선언 1번째) | `open conn` |
+| 2 | `r2` 생성 (선언 2번째) | `open pstmt` |
+| 3 | `r3` 생성 (선언 3번째) | `open rs` |
+| 4 | 블록 본문 실행 | `body` |
+| 5 | 블록 종료 → 마지막 선언부터 `close()` | `close rs` |
+| 6 | | `close pstmt` |
+| 7 | | `close conn` |
+
+- try-with-resources는 괄호 안 **선언 순서대로** 만들고, 블록이 끝나면 **선언의 역순**으로 `close()`를 자동 호출한다. 괄호 안 객체는 `AutoCloseable`을 구현해야 한다.
+- 블록에서 **예외가 나도** 먼저 자원을 역순으로 닫은 뒤 catch로 간다. finally가 있으면 그다음이다. 그래서 `finally`에서 일일이 null 검사하며 닫던 코드가 필요 없어진다.
+- 위 출력은 JDK 25에서 실제로 실행해 확인한 결과이다.
 - 커넥션 풀을 쓰면 `conn.close()`는 연결을 끊는 것이 아니라 풀에 **반납**하는 것이다.
 
 </details>
@@ -98,8 +124,32 @@ try (PreparedStatement pstmt = conn.prepareStatement(sql)) {
 
 <details><summary><b>풀이 보기</b></summary>
 
-- `Statement`는 값을 문자열 덧셈으로 SQL에 끼워 넣으므로, 입력값에 든 따옴표가 SQL 문법의 일부가 된다. AND가 OR보다 먼저 계산되므로 `... OR '1'='1'`이 붙으면 조건 전체가 참이다.
-- `PreparedStatement`는 SQL 구조를 먼저 정하고 `?` 자리에 **값만** 넣는다. 입력값 전체가 하나의 문자열 값으로 취급되므로 SQL 문법을 바꿀 수 없다.
+**① SQL 문자열 만들기**: 문자열 덧셈을 한 조각씩 이어 붙인다.
+
+| 조각 | 내용 |
+|---|---|
+| `"SELECT * FROM member WHERE id='"` | `SELECT * FROM member WHERE id='` |
+| `+ id` | `admin` |
+| `+ "' AND pw='"` | `' AND pw='` |
+| `+ pw` | `' OR '1'='1` ← 입력값의 첫 `'`가 pw 값을 **닫아 버림** |
+| `+ "'"` | `'` ← 입력값 끝의 `'1`과 짝이 됨 |
+| 결과 | `SELECT * FROM member WHERE id='admin' AND pw='' OR '1'='1'` |
+
+**② 조건 해석**: SQL에서 AND가 OR보다 먼저 계산된다.
+
+```text
+WHERE ( id='admin' AND pw='' )  OR  ( '1'='1' )
+        ───── 거짓(비밀번호 틀림) ─────     ── 항상 참 ──
+      → 거짓 OR 참 = 참  → 모든 행이 조회됨 → rs.next()가 true → 로그인 성공
+```
+
+- `Statement`는 값을 문자열 덧셈으로 SQL에 끼워 넣으므로, 입력값에 든 따옴표가 **SQL 문법의 일부**가 된다. 공격자는 따옴표로 값을 닫고 자기 조건을 덧붙인다.
+**③ PreparedStatement가 막는 원리**
+
+- `prepareStatement(sql)` 시점에 SQL의 **구조**(`WHERE id = ? AND pw = ?`)가 먼저 확정된다.
+- `setString(2, pw)`로 넣은 `' OR '1'='1`은 "그런 비밀번호"라는 **문자열 값 하나**로 취급된다. 드라이버가 따옴표를 이스케이프하거나 값을 SQL과 따로 보내므로 SQL 문법으로 해석되지 않는다.
+- 결과: `pw`가 정확히 `' OR '1'='1`인 회원을 찾게 되어 아무 행도 나오지 않는다 → 로그인 실패.
+- 덤으로 따옴표 · `+`가 사라져 **가독성**이 좋아지고, 같은 SQL을 값만 바꿔 여러 번 실행할 때 **효율**적이다.
 - ⚠ `?` 번호는 **1부터**이다. `pstmt.executeQuery(sql)`처럼 SQL을 다시 넘기면 안 된다(`Statement`에서 물려받은 메소드라 컴파일은 되지만 오류가 난다). 인자 없는 `executeQuery()`를 쓴다.
 
 </details>
@@ -124,7 +174,16 @@ try (PreparedStatement pstmt = conn.prepareStatement(sql)) {
 
 <details><summary><b>풀이 보기</b></summary>
 
-- `execute()`가 `false`를 반환하는 것은 **실패가 아니라** "결과가 ResultSet이 아니다"(UPDATE 등)라는 뜻이다. 적용 행 수는 `getUpdateCount()`로 얻는다.
+**SQL 종류로 고르기**
+
+| 메소드 | 쓰는 SQL | 반환 | 반환값 사용 예 |
+|---|---|---|---|
+| `executeQuery()` | **SELECT** (결과 행이 있는 SQL) | `ResultSet` | `while (rs.next()) { … }` |
+| `executeUpdate()` | **INSERT · UPDATE · DELETE** (+ CREATE 등 DDL은 0) | `int` (적용된 행 수) | `if (n == 1) 성공` |
+| `execute()` | 아무 SQL (종류를 모를 때) | `boolean` | true → `getResultSet()`, false → `getUpdateCount()` |
+
+- ⚡ 외우는 법: 결과를 **조회(Query)** 하면 ResultSet, 데이터를 **바꾸면(Update)** 바뀐 행 수
+- `execute()`가 `false`를 반환하는 것은 **실패가 아니라** "결과가 ResultSet이 아니다"(UPDATE 등)라는 뜻이다. 실패는 `SQLException`으로 알린다. 적용 행 수는 `getUpdateCount()`로 얻는다.
 - ⚠ `executeQuery`로 INSERT를, `executeUpdate`로 SELECT를 실행하면 `SQLException`이 난다.
 - `UPDATE`가 `0`을 반환하면 조건에 맞는 행이 없었다는 뜻이다. 예외는 나지 않는다.
 
@@ -147,11 +206,35 @@ try (PreparedStatement pstmt = conn.prepareStatement(sql)) {
 
 <details><summary><b>풀이 보기</b></summary>
 
+**네 설정값의 뜻**
+
+| 설정 | 뜻 |
+|---|---|
+| `initialSize` | 풀을 만들 때 **처음 만들어 두는** 커넥션 수 |
+| `maxTotal` | 동시에 존재할 수 있는(빌려준 것 + 쉬는 것) **최대** 커넥션 수 |
+| `maxIdle` | 반납되어 **쉬고 있을 수 있는**(Idle) 최대 수. 넘으면 반납 시 닫음 |
+| `minIdle` | 최소한 쉬고 있게 유지하는 수 |
+
+**① 상황 추적** (`maxIdle = 10`, `maxTotal = 15`)
+
+| 순서 | 일 | Active (빌려줌) | Idle (쉼) | 비고 |
+|:-:|---|:-:|:-:|---|
+| 1 | 15개 모두 대여 | 15 | 0 | 10개로 모자라 5개를 새로 만듦 |
+| 2 | 10개 반납 | 5 | 10 | Idle이 `maxIdle`에 도달 |
+| 3 | 나머지 5개 반납 | 0 | 10 | Idle 자리가 없어 5개는 **닫혀 삭제** |
+| 4 | 다시 15개 필요 | 15 | 0 | 5개를 **또 새로 만듦** → 반복 |
+
+- 커넥션 생성은 네트워크 연결과 인증이 필요해 비싸다. 만들고 버리기를 반복하면 풀을 쓰는 의미가 줄어든다. `maxTotal = maxIdle`(= 15)이면 만든 커넥션을 버리지 않는다.
+
+**② 설정 판단**
+
 | 설정 | 판단 |
 |---|---|
 | (a) | 처음 만드는 개수(10)가 최대(5)보다 크다 → `maxTotal ≥ initialSize` 위반 |
 | (b) | 최대 Idle(3)이 최소 Idle(5)보다 작다 → `maxIdle ≥ minIdle` 위반 |
-| (c) | 모두 만족하고 `maxTotal = maxIdle`이므로 바람직하다 |
+| (c) | 10 ≥ 10, 10 ≥ 5를 모두 만족하고 `maxTotal = maxIdle`이므로 바람직하다 |
+
+**③** `close()`를 하지 않으면 그 커넥션은 계속 Active로 남는다. 요청마다 하나씩 새는 셈이라 곧 Active = `maxTotal`이 되고, 다음 `getConnection()`은 반납을 기다리다 시간 초과로 실패한다(**커넥션 누수**). try-with-resources로 닫는 이유이다.
 
 - `getConnection()`은 새로 연결하는 것이 아니라 미리 만든 연결을 **빌리는** 것이고, `close()`는 끊는 것이 아니라 **반납**이다. 연결을 만드는 비용(네트워크 연결, 인증)이 크기 때문에 풀을 쓴다.
 - 💡 수업 코드는 `maxIdle`을 정하지 않아 기본값 8이 되었다. 그러면 10개를 쓰고 반납할 때 2개는 닫힌다.
@@ -191,7 +274,27 @@ try (PreparedStatement pstmt = conn.prepareStatement(sql)) {
 
 <details><summary><b>풀이 보기</b></summary>
 
+**① ACID 판단 기준**
+
+| 성질 | 핵심 질문 | 문항 |
+|---|---|:-:|
+| 원자성 (Atomicity) | 전부 되거나 **전부 안 되는가**? (all or nothing) | (가) 출금만 되면 출금도 취소 |
+| 일관성 (Consistency) | 트랜잭션 전후로 **규칙(제약 조건)** 이 지켜지는가? | (라) 잔액 ≥ 0 |
+| 격리성 (Isolation) | 동시에 실행해도 **차례로 실행한 것과 같은가**? | (다) |
+| 지속성 (Durability) | **커밋한 결과는** 장애가 나도 남는가? | (나) 정전 후 로그로 복구 |
+
+**② 격리 수준 표**
+
 - 표는 위로 갈수록 O가 많은 **계단 모양**이다. 수준이 하나 올라갈 때마다 왼쪽부터 문제를 하나씩 막는다고 외운다.
+
+| 격리 수준 | 다른 트랜잭션의 무엇을 볼 수 있나 | 막는 현상 |
+|---|---|---|
+| Read Uncommitted | 커밋 안 된 변경까지 | 없음 |
+| Read Committed | **커밋된** 변경만 | Dirty Read |
+| Repeatable Read | 내가 읽은 행은 트랜잭션 끝까지 같은 값 | + Non-Repeatable Read |
+| Serializable | 완전히 차례로 실행한 것처럼 | + Phantom Read |
+
+**③** 밥이 읽은 'ACID'는 앨리스가 롤백해 **존재한 적 없는 값**이 되었다. 커밋되지 않은 값을 읽은 것이므로 **Dirty Read**이다. 커밋된 값만 읽게 하는 **Read Committed**부터 막을 수 있다.
 
 | 현상 | 뜻 |
 |---|---|
@@ -235,10 +338,18 @@ try (PreparedStatement pstmt = conn.prepareStatement(sql)) {
 
 <details><summary><b>풀이 보기</b></summary>
 
-1. ① 새 연결은 auto-commit 모드라 SQL마다 바로 커밋된다. 꺼야 두 SQL이 하나의 트랜잭션이 된다.
-2. ② 모두 성공하면 확정, ③ 하나라도 실패하면 둘 다 취소한다(원자성).
-3. ④ 풀을 쓰면 `close()`한 커넥션이 반납되어 다른 DAO가 다시 쓴다. `false`인 채로 반납되면 다음 사용자의 변경이 커밋되지 않을 수 있으므로 원래대로 돌린다.
-4. ⑤ 반납한다.
+| 칸 | 코드 | 위치 | 이유 |
+|:-:|---|---|---|
+| ① | `setAutoCommit(false)` | SQL 실행 **전** | 새 연결은 auto-commit 모드라 SQL마다 바로 커밋된다. 꺼야 두 SQL이 하나의 트랜잭션이 된다. |
+| ② | `commit()` | try의 **마지막** | 두 SQL이 모두 성공했을 때만 여기까지 온다 → 확정 |
+| ③ | `rollback()` | catch | 하나라도 실패하면 이미 실행한 것까지 취소한다(원자성) |
+| ④ | `setAutoCommit(true)` | finally | 풀의 커넥션은 반납 후 다른 코드가 다시 쓴다. `false`인 채로 반납되면 다음 사용자의 변경이 커밋되지 않을 수 있으므로 원래대로 돌린다. |
+| ⑤ | `close()` | finally 마지막 | 풀에 반납한다. 성공 · 실패와 상관없이 반드시 실행되도록 finally에 둔다. |
+
+**실패할 때의 흐름**: `withdraw` 성공 → `deposit`에서 `SQLException` → ② `commit()`을 건너뛰고 catch로 → ③ `rollback()`으로 출금도 취소 → finally에서 ④ · ⑤
+
+- `conn != null` 검사는 `getConnection()` 자체가 실패해 `conn`이 null인 경우를 대비한 것이다.
+- `rollback()`도 `SQLException`을 던질 수 있어 안쪽에 try-catch가 한 번 더 있다.
 
 - ★ 트랜잭션은 **커넥션 단위**이므로 `withdraw`와 `deposit`에 **같은 `conn`** 을 넘겨야 한다. 각 DAO가 커넥션을 따로 얻으면 서로 다른 트랜잭션이 되어 한쪽만 롤백되지 않는다.
 - 커넥션을 받은 DAO는 **커넥션을 닫지 않는다**(`PreparedStatement`만 닫는다). 닫는 것은 커넥션을 얻은 Service의 일이다.
@@ -261,7 +372,23 @@ try (PreparedStatement pstmt = conn.prepareStatement(sql)) {
 
 <details><summary><b>풀이 보기</b></summary>
 
-- 1:N의 FK는 항상 **"다" 쪽**에 둔다. 1 쪽에 두면 한 칸에 여러 값을 넣어야 한다(다중값, 정규화 위반).
+**① 1:N에서 FK 위치**
+
+```text
+member (1)                       board (N)
+┌───────────┬──────┐            ┌──────────┬────────┬───────────┐
+│ member_id │ name │            │ board_id │ title  │ member_id │ ← FK (PK와 같은 이름)
+├───────────┼──────┤            ├──────────┼────────┼───────────┤
+│ 1         │ kim  │ ◀───────── │ 10       │ 안녕   │ 1         │
+│           │      │ ◀───────── │ 11       │ 질문   │ 1         │
+└───────────┴──────┘            └──────────┴────────┴───────────┘
+```
+
+- 1:N의 FK는 항상 **"다" 쪽**에 둔다. 게시글 하나의 작성자는 한 명이므로 board 행마다 member_id 값이 하나씩 들어간다. 반대로 member에 board_id를 두면 kim의 칸 하나에 10, 11을 함께 넣어야 한다(다중값, 정규화 위반).
+
+**② N:M** 학생 한 명이 여러 강의를, 강의 하나를 여러 학생이 듣는다. 어느 쪽에 FK를 두어도 다중값이 생기므로 중간 테이블 `enrollment(enrollment_id, student_id, lecture_id, …)`를 만들어 **student 1:N enrollment N:1 lecture**로 푼다.
+
+**③ 인조키**: 주민등록번호처럼 의미 있는 값(자연키)은 법 · 정책이 바뀌면 저장 자체가 금지되거나 형식이 바뀔 수 있다. PK가 바뀌면 그것을 FK로 쓰는 모든 테이블을 고쳐야 한다. 의미 없는 일련번호(인조키)는 이런 변경의 영향을 받지 않는다.
 - ★ PK와 FK의 이름을 **같게** 한다. FK는 PK를 복사하는 개념이기 때문이다.
 - ★ 인조키는 `BIGINT AUTO_INCREMENT`처럼 **크게** 잡는다.
 - 식별 관계(부모 PK를 자식 PK에 포함)보다 **인조키를 이용한 비식별 관계**를 권장한다. 복합 PK는 같은 조합을 두 번 넣을 수 없어 요구 사항이 바뀌면 고치기 어렵다.
@@ -290,6 +417,33 @@ try (PreparedStatement pstmt = conn.prepareStatement(sql)) {
 </details>
 
 <details><summary><b>풀이 보기</b></summary>
+
+**① 왜 반영되지 않았나**
+
+| 순서 | 일 |
+|:-:|---|
+| 1 | `openSession()` → autoCommit **false**인 세션(= `setAutoCommit(false)`인 커넥션) |
+| 2 | `session.insert(...)` → INSERT 실행, 아직 커밋 전 |
+| 3 | try-with-resources가 `session.close()` → 커밋되지 않은 변경은 **롤백** |
+
+- 해결: `session.insert(...);` 다음 줄에 `session.commit();`을 넣는다. 또는 `openSession(true)`로 auto-commit 세션을 연다(트랜잭션으로 묶을 필요가 없을 때).
+
+**② resultType과 resultMap**
+
+```xml
+<!-- 이름이 같을 때: resultType 하나로 자동 매핑 -->
+<select id="list" resultType="BoardDTO">SELECT * FROM board</select>
+
+<!-- 이름이 다를 때: resultMap으로 직접 연결 -->
+<resultMap id="boardMap" type="BoardDTO">
+  <result column="reg_date" property="regDate"/>
+</resultMap>
+<select id="list" resultMap="boardMap">SELECT * FROM board</select>
+```
+
+- SQL에서 `SELECT reg_date AS regDate`처럼 별칭을 주면 `resultType`으로도 매핑된다(대안).
+
+**③** JDBC에서 직접 하던 일 — `pstmt.setString(1, …)`, `rs.getString(…)`으로 DTO 채우기, `rs · pstmt · conn` 닫기, `SQLException` 처리 — 을 MyBatis가 대신한다.
 
 - MyBatis도 내부적으로 JDBC를 쓴다. `session.commit()`이 결국 `conn.commit()`을 부른다. 여러 DAO 작업을 묶으려면 **같은 `SqlSession`** 을 공유하고 마지막에 한 번 커밋한다(JDBC에서 같은 커넥션을 공유한 것과 같다).
 - 설정 XML은 요소 **순서**가 정해져 있다(typeAliases → environments → mappers). URL의 `&`는 XML 안에서 `&amp;`로 쓴다.
@@ -320,18 +474,18 @@ try (PreparedStatement pstmt = conn.prepareStatement(sql)) {
 
 <details><summary><b>풀이 보기</b></summary>
 
-| # | 답 | 근거 |
-|:-:|:-:|---|
-| 1 | O | 드라이버 자동 등록(JDBC 4.0, Java 6). 슬라이드의 "Java 7 이후"는 부정확하다. |
-| 2 | X | 열 번호는 **1부터**이다. 0이면 `SQLException` |
-| 3 | X | 첫 행 **앞**(BOF)에 있으므로 `next()`를 먼저 부른다. |
-| 4 | X | `close()`가 곧 **반납**이므로 반드시 호출해야 한다. |
-| 5 | O | 그래서 지금까지의 코드에 `commit()`이 없었다. |
-| 6 | X | **커넥션** 단위이다. |
-| 7 | O | 상위 계층이 DB 예외(checked)에 묶이지 않게 한다. MyBatis는 처음부터 언체크 예외를 던진다. |
-| 8 | X | **N 쪽**에 둔다. |
-| 9 | X | **false**이다. 그래서 `commit()`이 필요하다. |
-| 10 | O | 수업은 싱글톤을 안티패턴으로 보고 이 방식을 쓴다. |
+| # | 답 | 근거 | 바른 문장 |
+|:-:|:-:|---|---|
+| 1 | O | JDBC 4.0(Java 6)부터 드라이버 jar 안의 서비스 설정 파일을 읽어 자동 등록한다. 슬라이드의 "Java 7 이후"는 부정확하다. 생략하면 `ClassNotFoundException` catch도 지운다. | |
+| 2 | X | JDBC의 열 번호 · `?` 번호는 SQL 관례를 따라 1부터 센다. 0을 넣으면 `SQLException`이 난다. | `rs.getString(1)`이 첫 번째 열을 읽는다. |
+| 3 | X | 커서는 처음에 첫 행 **앞**(BOF)에 있다. `next()`가 다음 행으로 옮기며 행이 있으면 true를 돌려준다. | 커서는 처음에 첫 행 앞에 있으므로 읽기 전에 **`next()`** 를 먼저 부른다. |
+| 4 | X | 풀의 커넥션은 `close()`가 곧 **반납**이다. 부르지 않으면 커넥션이 새어 풀이 바닥난다(문제 4 ③). | 커넥션 풀을 써도 **반드시 `close()`** 를 호출한다. |
+| 5 | O | 그래서 1 · 2주차 코드에는 `commit()`이 없어도 변경이 바로 반영되었다. | |
+| 6 | X | `commit()` · `rollback()`이 `Connection`의 메소드이므로 같은 커넥션에서 실행한 SQL끼리 묶인다. | 트랜잭션은 **커넥션** 단위로 관리된다. 여러 DAO를 묶으려면 Service가 같은 커넥션을 넘긴다. |
+| 7 | O | `SQLException`은 checked 예외라 그대로 두면 Service · View까지 `throws`가 퍼진다. 대부분 코드로 복구할 수 없으므로 로그를 남기고 언체크 예외로 감싼다. MyBatis는 처음부터 언체크 예외(`PersistenceException`)를 던진다. | |
+| 8 | X | 1 쪽에 두면 한 칸에 여러 값이 들어가야 한다(문제 7). | 1:N 관계의 FK는 **N 쪽**에 둔다. |
+| 9 | X | `openSession()`은 트랜잭션 관리를 위해 auto-commit을 끈 세션을 연다. | `openSession()`은 autoCommit이 **false**인 세션을 연다. 그래서 `commit()`이 필요하다. |
+| 10 | O | 싱글톤은 전역 상태라 테스트 · 교체가 어렵다. 수업은 `main`에서 DAO · Service를 한 번만 만들어 생성자로 넘기는(의존성 주입) 방식을 쓴다. | |
 
 </details>
 
