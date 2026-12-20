@@ -13,6 +13,7 @@ Archive of university CS lecture notes and assignments, structured and refined w
 | [Programming & Algorithms](programming-and-algorithms/README.md) | [자바프로그래밍 (GA1001)](programming-and-algorithms/java-programming/README.md) | 2026-2 | 기초 문법, 배열 · 문자열, 클래스 · 상속 · 인터페이스, 예외, 지네릭 · 컬렉션, 파일 입출력 | [기말 대비](programming-and-algorithms/java-programming/final-exam/README.md) · [총정리](programming-and-algorithms/java-programming/exam-review.md) |
 | [Software Engineering](software-engineering/README.md) | [오픈소스소프트웨어 (GA1012)](software-engineering/open-source-software/README.md) | 2026-2 | OSS 라이선스, 리눅스 명령, 쉘 · vi, 쉘 프로그래밍, gcc · make · gdb, Git | [시험 총정리](software-engineering/open-source-software/exam-review.md) |
 
+- ⏱ **시험 직전 한 파일 요약**: [컴퓨터네트워크 · 융합프로젝트 요약](computer-systems/final-exam-cram.md) (핵심 규칙 · 계산 예시 · OX 함정)
 - 🔗 **과목 간 연계 학습**: [컴퓨터네트워크 ↔ 융합프로젝트 연결 학습 지도](computer-systems/final-exam-bridge.md) (TCP · UDP · 포트 · 연결 관리 이론과 자바 소켓 구현 1:1 대조)
 
 ## 연계 프로젝트 아카이브 (2025-2)
