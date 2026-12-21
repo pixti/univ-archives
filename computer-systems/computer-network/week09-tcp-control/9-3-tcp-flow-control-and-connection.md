@@ -203,6 +203,8 @@ sequenceDiagram
 
 ### TCP 3-way 핸드셰이크
 
+![TCP 3-Way 핸드셰이크와 4-Way 연결 종료 · TIME_WAIT(2×MSL)](images/9-3-tcp-handshake-teardown.svg)
+
 원래는 4단계이다.
 
 ```text

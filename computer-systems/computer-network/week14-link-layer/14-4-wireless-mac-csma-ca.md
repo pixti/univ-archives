@@ -233,6 +233,8 @@ flowchart LR
 
 ### 802.11 프레임 구조
 
+![유무선 연결 (AP 공유기)과 IEEE 802.11 프레임 주소 1 · 2 · 3 변환](images/14-4-80211-addresses.svg)
+
 | Frame Control | Duration | Address 1 | Address 2 | Address 3 | Seq. Control | Address 4 | Payload | CRC |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | 2 | 2 | 6 | 6 | 6 | 2 | 6 | 0 \~ 2312 | 4 |

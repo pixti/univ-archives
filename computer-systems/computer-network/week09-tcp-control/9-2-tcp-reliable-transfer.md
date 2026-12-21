@@ -236,6 +236,8 @@ sequenceDiagram
 
 > **빠른 재전송**: 송신자가 같은 데이터에 대한 ACK를 3개 더 받으면(**3중복 ACK**, triple duplicate ACKs), 타임아웃을 기다리지 않고 순서 번호가 가장 작은 미확인 세그먼트를 재전송한다. 미확인 세그먼트가 손실되었을 가능성이 크기 때문이다.
 
+![TCP 순서 번호 · 누적 ACK와 3중복 ACK 빠른 재전송 타임라인](images/9-2-tcp-seq-ack-fast-retransmit.svg)
+
 ```mermaid
 sequenceDiagram
     participant A as 호스트 A

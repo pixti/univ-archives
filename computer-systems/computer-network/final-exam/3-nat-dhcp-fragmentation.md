@@ -10,6 +10,8 @@
 
 ## 먼저 외울 것
 
+![NAT(PAT) · DHCP · IPv4 단편화 한 장 치트시트](images/nat-dhcp-frag-sheet.svg)
+
 | 항목 | 규칙 |
 |---|---|
 | MTU · MSS | 이더넷 MTU **1500**, TCP MSS = 1500 − (IP 20 + TCP 20) = **1460**, UDP 권장 페이로드 = 1500 − 28 = **1472** |

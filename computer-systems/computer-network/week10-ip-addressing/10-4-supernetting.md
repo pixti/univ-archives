@@ -243,6 +243,8 @@ flowchart LR
 
 ## 5. 가장 긴 일치 (Longest Prefix Match)
 
+![수퍼넷팅 3단계 비트 판별과 Longest Prefix Matching 원리](images/10-4-supernetting-lpm.svg)
+
 도로 표지판이 "← 대구 A, 대구 B, 대구 C / ↑ 대구 D / → 서울"이라고 하자. 이것을 "← 대구 / ↑ 대구 D / → 서울"로 합쳐 버려도 잘 갈 수 있다.
 
 - 대구 C로 가고 싶으면 가장 길게 일치하는 "← 대구"로 간다. "대구 D"는 C와 다르므로 가지 않는다.

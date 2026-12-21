@@ -115,6 +115,8 @@ flowchart LR
 
 ### 관리 거리 (Administrative Distance)
 
+![AS · IGP · EGP 구조, 관리 거리(AD) 우선순위, RIP vs OSPF 메트릭 비교](images/12-2-as-igp-egp-metric.svg)
+
 - 라우팅 프로토콜의 우선순위이다.
 - 여러 라우팅 프로토콜이 같은 네트워크에 대해 최적 경로를 정했을 때 관리 거리로 우선순위를 정한다.
 - **관리 거리가 가장 작은** 라우팅 프로토콜의 경로를 선택한다.

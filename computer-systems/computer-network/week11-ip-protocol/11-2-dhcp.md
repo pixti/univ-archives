@@ -99,6 +99,8 @@ sequenceDiagram
 
 ## 4. DHCP Relay Agent
 
+![DHCP 4단계(DORA) 헤더 주소 변화와 DHCP Relay Agent 중계 흐름](images/11-2-dhcp-dora-relay.svg)
+
 - 255.255.255.255 브로드캐스트는 정의상 **자신이 속한 서브넷 안에서만** 전달된다.
 - 따라서 DHCP 서버가 다른 서브넷에 있으면 IP 정보를 받을 수 없다. 즉 서버가 속한 서브넷에서만 IP를 할당할 수 있다.
 - 학교만 해도 서브넷이 수십 개는 있을 텐데, 서브넷마다 DHCP 서버를 두어야 하는가? 이것이 단점이다.
