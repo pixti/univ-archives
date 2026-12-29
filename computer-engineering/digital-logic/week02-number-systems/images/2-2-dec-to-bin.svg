@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12.0 -21.8 750.1 309.0" width="750" height="309">
+<rect x="-12.0" y="-21.8" width="750.1" height="309.0" fill="white"/>
+<text x="0" y="0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="bold">정수 부분 (2로 나누기)</text>
+<text x="18" y="34" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">2</text>
+<line x1="26" y1="22.0" x2="26" y2="46.0" stroke="#212529" stroke-width="1.4"/>
+<line x1="26" y1="46.0" x2="76" y2="46.0" stroke="#212529" stroke-width="1.4"/>
+<text x="66" y="34" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">75</text>
+<text x="18" y="62" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">2</text>
+<line x1="26" y1="50.0" x2="26" y2="74.0" stroke="#212529" stroke-width="1.4"/>
+<line x1="26" y1="74.0" x2="76" y2="74.0" stroke="#212529" stroke-width="1.4"/>
+<text x="66" y="62" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">37</text>
+<text x="78" y="62" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="normal">… 1</text>
+<text x="18" y="90" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">2</text>
+<line x1="26" y1="78.0" x2="26" y2="102.0" stroke="#212529" stroke-width="1.4"/>
+<line x1="26" y1="102.0" x2="76" y2="102.0" stroke="#212529" stroke-width="1.4"/>
+<text x="66" y="90" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">18</text>
+<text x="78" y="90" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="normal">… 1</text>
+<text x="18" y="118" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">2</text>
+<line x1="26" y1="106.0" x2="26" y2="130.0" stroke="#212529" stroke-width="1.4"/>
+<line x1="26" y1="130.0" x2="76" y2="130.0" stroke="#212529" stroke-width="1.4"/>
+<text x="66" y="118" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">9</text>
+<text x="78" y="118" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="normal">… 0</text>
+<text x="18" y="146" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">2</text>
+<line x1="26" y1="134.0" x2="26" y2="158.0" stroke="#212529" stroke-width="1.4"/>
+<line x1="26" y1="158.0" x2="76" y2="158.0" stroke="#212529" stroke-width="1.4"/>
+<text x="66" y="146" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">4</text>
+<text x="78" y="146" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="normal">… 1</text>
+<text x="18" y="174" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">2</text>
+<line x1="26" y1="162.0" x2="26" y2="186.0" stroke="#212529" stroke-width="1.4"/>
+<line x1="26" y1="186.0" x2="76" y2="186.0" stroke="#212529" stroke-width="1.4"/>
+<text x="66" y="174" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">2</text>
+<text x="78" y="174" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="normal">… 0</text>
+<text x="18" y="202" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">2</text>
+<line x1="26" y1="190.0" x2="26" y2="214.0" stroke="#212529" stroke-width="1.4"/>
+<line x1="26" y1="214.0" x2="76" y2="214.0" stroke="#212529" stroke-width="1.4"/>
+<text x="66" y="202" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">1</text>
+<text x="78" y="202" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="normal">… 0</text>
+<text x="66" y="230" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">0</text>
+<text x="78" y="230" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="normal">… 1</text>
+<line x1="117.2" y1="234" x2="117.2" y2="56" stroke="#e8590c" stroke-width="1.4"/>
+<path d="M117.2,56 L121.0,63.1 L113.4,63.1 Z" stroke="#e8590c" stroke-width="1" fill="#e8590c" stroke-linejoin="round"/>
+<text x="127.2" y="146.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="normal">아래에서 위로</text>
+<text x="0" y="264" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="bold">→ 1001011</text>
+<text x="330" y="0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="bold">소수 부분 (2 곱하기)</text>
+<text x="330" y="34" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">0.6875 × 2 = 1.375</text>
+<text x="570" y="34" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">→ 1</text>
+<text x="330" y="62" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">0.375 × 2 = 0.75</text>
+<text x="570" y="62" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">→ 0</text>
+<text x="330" y="90" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">0.75 × 2 = 1.5</text>
+<text x="570" y="90" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">→ 1</text>
+<text x="330" y="118" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">0.5 × 2 = 1</text>
+<text x="570" y="118" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">→ 1</text>
+<line x1="630" y1="28" x2="630" y2="124" stroke="#1c7ed6" stroke-width="1.4"/>
+<path d="M630,124 L626.2,116.9 L633.8,116.9 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<text x="640" y="76.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">위에서 아래로</text>
+<text x="330" y="152" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">(소수 부분이 0이 되면 끝)</text>
+<text x="330" y="182" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="bold">→ .1011</text>
+</svg>

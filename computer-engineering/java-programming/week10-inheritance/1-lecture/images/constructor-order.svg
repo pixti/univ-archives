@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8.0 -7.8 764.0 202.2" width="764" height="202">
+<rect x="8.0" y="-7.8" width="764.0" height="202.2" fill="white"/>
+<text x="20" y="14" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="bold">new Rectangle()</text>
+<rect x="20" y="30" width="360" height="150" rx="8" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.6"/>
+<text x="36" y="50" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="bold">Rectangle 객체</text>
+<rect x="40" y="62" width="320" height="52" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.4"/>
+<text x="56" y="82" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">Shape 부분 : x, y</text>
+<text x="56" y="102" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">① Shape() 생성자 먼저 실행</text>
+<text x="56" y="140" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="normal">Rectangle 부분 : width, height</text>
+<text x="56" y="160" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="normal">② Rectangle() 생성자 실행</text>
+<rect x="420" y="20" width="340" height="90" rx="6" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="590.0" y="40.25" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">Rectangle() {</text>
+<text x="590.0" y="56.75" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">    super();   ← 컴파일러가 자동으로 넣는다</text>
+<text x="590.0" y="73.25" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">    System.out.println(&quot;Rectangle 생성자&quot;);</text>
+<text x="590.0" y="89.75" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">}</text>
+<text x="420" y="132" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">생성 : 부모 → 자식</text>
+<text x="420" y="154" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="bold">소멸(일반적인 순서) : 자식 → 부모</text>
+<text x="420" y="174" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">(자바는 GC가 정하므로 보장되지 않는다)</text>
+</svg>

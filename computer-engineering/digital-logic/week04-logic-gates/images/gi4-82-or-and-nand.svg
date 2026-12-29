@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="11.1 -8.0 440.8 246.0" width="441" height="246">
+<rect x="11.1" y="-8.0" width="440.8" height="246.0" fill="white"/>
+<path d="M120,4.0 Q150.0,4.0 170,30 Q150.0,56.0 120,56.0 Q135.6,30 120,4.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<line x1="106" y1="21.333333333333332" x2="126.93333333333334" y2="21.333333333333332" stroke="#212529" stroke-width="1.6"/>
+<line x1="106" y1="38.666666666666664" x2="126.93333333333334" y2="38.666666666666664" stroke="#212529" stroke-width="1.6"/>
+<line x1="170" y1="30" x2="184" y2="30" stroke="#212529" stroke-width="1.6"/>
+<path d="M330,24.0 L354.0,24.0 A26.0,26.0 0 0 1 354.0,76.0 L330,76.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<circle cx="384.5" cy="50" r="4.5" stroke="#212529" fill="white" stroke-width="1.6"/>
+<line x1="316" y1="41.33333333333333" x2="330" y2="41.33333333333333" stroke="#212529" stroke-width="1.6"/>
+<line x1="316" y1="58.666666666666664" x2="330" y2="58.666666666666664" stroke="#212529" stroke-width="1.6"/>
+<line x1="389" y1="50" x2="403" y2="50" stroke="#212529" stroke-width="1.6"/>
+<path d="M220,94.0 L244.0,94.0 A26.0,26.0 0 0 1 244.0,146.0 L220,146.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<line x1="206" y1="111.33333333333333" x2="220" y2="111.33333333333333" stroke="#212529" stroke-width="1.6"/>
+<line x1="206" y1="128.66666666666666" x2="220" y2="128.66666666666666" stroke="#212529" stroke-width="1.6"/>
+<line x1="270" y1="120" x2="284" y2="120" stroke="#212529" stroke-width="1.6"/>
+<path d="M220,174.0 L244.0,174.0 A26.0,26.0 0 0 1 244.0,226.0 L220,226.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<circle cx="274.5" cy="200" r="4.5" stroke="#212529" fill="white" stroke-width="1.6"/>
+<line x1="206" y1="191.33333333333334" x2="220" y2="191.33333333333334" stroke="#212529" stroke-width="1.6"/>
+<line x1="206" y1="208.66666666666666" x2="220" y2="208.66666666666666" stroke="#212529" stroke-width="1.6"/>
+<line x1="279" y1="200" x2="293" y2="200" stroke="#212529" stroke-width="1.6"/>
+<path d="M40.0,21.3 L106.0,21.3" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="33" y="21.333333333333332" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">A</text>
+<path d="M40.0,38.7 L106.0,38.7" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="33" y="38.666666666666664" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">B</text>
+<path d="M110,75.0 L137.0,90 L110,105.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<circle cx="141.5" cy="90" r="4.5" stroke="#212529" fill="white" stroke-width="1.6"/>
+<line x1="96" y1="90" x2="110" y2="90" stroke="#212529" stroke-width="1.6"/>
+<line x1="146.0" y1="90" x2="160.0" y2="90" stroke="#212529" stroke-width="1.6"/>
+<path d="M80.0,38.7 L80.0,90.0 L96.0,90.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="80" cy="38.666666666666664" r="3.2" stroke="#212529" fill="#212529" stroke-width="1"/>
+<path d="M160.0,90.0 L180.0,90.0 L180.0,111.3 L206.0,111.3" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="180.0" cy="111.33333333333333" r="3.2" stroke="#212529" fill="#212529" stroke-width="1"/>
+<path d="M180.0,111.3 L180.0,191.3 L206.0,191.3" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M60.0,21.3 L60.0,208.7 L206.0,208.7" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="60" cy="21.333333333333332" r="3.2" stroke="#212529" fill="#212529" stroke-width="1"/>
+<path d="M60.0,128.7 L206.0,128.7" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="60" cy="128.66666666666666" r="3.2" stroke="#212529" fill="#212529" stroke-width="1"/>
+<path d="M184.0,30.0 L316.0,30.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M316.0,30.0 L316.0,41.3" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M284.0,120.0 L300.0,120.0 L300.0,58.7 L316.0,58.7" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M403.0,50.0 L423.0,50.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="430" y="50" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">X</text>
+<path d="M293.0,200.0 L423.0,200.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="430" y="200" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">Y</text>
+</svg>

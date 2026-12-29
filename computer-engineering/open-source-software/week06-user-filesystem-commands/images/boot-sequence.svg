@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.0 -3.1 862.0 163.2" width="862" height="163">
+<rect x="-2.0" y="-3.1" width="862.0" height="163.2" fill="white"/>
+<rect x="10" y="40" width="118" height="44" rx="6" stroke="#212529" fill="#f1f3f5" stroke-width="1.5"/>
+<text x="69.0" y="62.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">Power ON</text>
+<text x="69.0" y="106" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">전원</text>
+<line x1="128" y1="62" x2="154" y2="62" stroke="#212529" stroke-width="1.4"/>
+<path d="M154,62 L146.9,65.8 L146.9,58.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<rect x="154" y="40" width="118" height="44" rx="6" stroke="#e8590c" fill="#fff4e6" stroke-width="1.5"/>
+<text x="213.0" y="62.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">ROM BIOS</text>
+<text x="213.0" y="106" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">하드웨어 검사</text>
+<text x="213.0" y="123" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">부팅 장치 선택</text>
+<text x="213.0" y="140" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">MBR(512 B) 적재</text>
+<line x1="272" y1="62" x2="298" y2="62" stroke="#212529" stroke-width="1.4"/>
+<path d="M298,62 L290.9,65.8 L290.9,58.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<rect x="298" y="40" width="118" height="44" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="357.0" y="62.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">Boot Loader</text>
+<text x="357.0" y="106" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">GRUB · LILO</text>
+<text x="357.0" y="123" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">OS 선택 메뉴</text>
+<text x="357.0" y="140" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">커널 /boot/vmlinuz 로딩</text>
+<line x1="416" y1="62" x2="442" y2="62" stroke="#212529" stroke-width="1.4"/>
+<path d="M442,62 L434.9,65.8 L434.9,58.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<rect x="442" y="40" width="118" height="44" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="501.0" y="62.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">Kernel 초기화</text>
+<text x="501.0" y="106" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">장치 검사</text>
+<text x="501.0" y="123" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">커널 스레드 생성</text>
+<text x="501.0" y="140" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">kthreadd (PID 2)</text>
+<line x1="560" y1="62" x2="586" y2="62" stroke="#212529" stroke-width="1.4"/>
+<path d="M586,62 L578.9,65.8 L578.9,58.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<rect x="586" y="40" width="118" height="44" rx="6" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="645.0" y="62.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">systemd</text>
+<text x="645.0" y="106" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">PID 1</text>
+<text x="645.0" y="123" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">데몬(서비스) 실행</text>
+<text x="645.0" y="140" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">fstab 마운트</text>
+<line x1="704" y1="62" x2="730" y2="62" stroke="#212529" stroke-width="1.4"/>
+<path d="M730,62 L722.9,65.8 L722.9,58.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<rect x="730" y="40" width="118" height="44" rx="6" stroke="#212529" fill="#f1f3f5" stroke-width="1.5"/>
+<text x="789.0" y="62.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">login</text>
+<text x="789.0" y="106" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">로그인 프롬프트</text>
+<path d="M10,34 L10,28 L272,28 L272,34" stroke="#e8590c" stroke-width="1.3" fill="none" stroke-linejoin="round"/>
+<text x="141.0" y="18" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">PC 부팅</text>
+<path d="M298,34 L298,28 L848,28 L848,34" stroke="#1c7ed6" stroke-width="1.3" fill="none" stroke-linejoin="round"/>
+<text x="573.0" y="18" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">LINUX 부팅</text>
+</svg>

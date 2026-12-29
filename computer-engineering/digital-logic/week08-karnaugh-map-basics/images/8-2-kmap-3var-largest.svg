@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8.0 -35.8 538.5 161.8" width="538" height="162">
+<rect x="-8.0" y="-35.8" width="538.5" height="161.8" fill="white"/>
+<text x="140.0" y="-14" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">(a) F = A̅ + C̅ (간소화됨)</text>
+<line x1="6" y1="2" x2="56" y2="30" stroke="#868e96" stroke-width="1"/>
+<text x="52" y="9" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#868e96" font-weight="normal" font-style="italic">BC</text>
+<text x="4" y="21" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal" font-style="italic">A</text>
+<text x="77.0" y="14" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">00</text>
+<text x="119.0" y="14" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">01</text>
+<text x="161.0" y="14" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">11</text>
+<text x="203.0" y="14" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">10</text>
+<text x="38" y="51.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">0</text>
+<text x="38" y="93.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">1</text>
+<rect x="56" y="30" width="168" height="84" rx="0" stroke="#495057" fill="none" stroke-width="1.6"/>
+<line x1="56" y1="72" x2="224" y2="72" stroke="#adb5bd" stroke-width="0.8"/>
+<line x1="98" y1="30" x2="98" y2="114" stroke="#adb5bd" stroke-width="0.8"/>
+<line x1="140" y1="30" x2="140" y2="114" stroke="#adb5bd" stroke-width="0.8"/>
+<line x1="182" y1="30" x2="182" y2="114" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="77.0" y="51.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">1</text>
+<text x="119.0" y="51.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">1</text>
+<text x="161.0" y="51.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">1</text>
+<text x="203.0" y="51.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">1</text>
+<text x="77.0" y="93.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">1</text>
+<text x="203.0" y="93.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">1</text>
+<rect x="60" y="34" width="160" height="34" rx="12" stroke="#e8590c" fill="#e8590c" stroke-width="2.2" fill-opacity="0.08"/>
+<rect x="189" y="37" width="43" height="70" rx="12" stroke="#1c7ed6" fill="#1c7ed6" stroke-width="2.2" fill-opacity="0.08"/>
+<rect x="48" y="37" width="43" height="70" rx="12" stroke="#1c7ed6" fill="#1c7ed6" stroke-width="2.2" fill-opacity="0.08"/>
+<text x="410.0" y="-14" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">(b) F = C̅ + A̅C (덜 간소화됨)</text>
+<line x1="276" y1="2" x2="326" y2="30" stroke="#868e96" stroke-width="1"/>
+<text x="322" y="9" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#868e96" font-weight="normal" font-style="italic">BC</text>
+<text x="274" y="21" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal" font-style="italic">A</text>
+<text x="347.0" y="14" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">00</text>
+<text x="389.0" y="14" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">01</text>
+<text x="431.0" y="14" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">11</text>
+<text x="473.0" y="14" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">10</text>
+<text x="308" y="51.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">0</text>
+<text x="308" y="93.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">1</text>
+<rect x="326" y="30" width="168" height="84" rx="0" stroke="#495057" fill="none" stroke-width="1.6"/>
+<line x1="326" y1="72" x2="494" y2="72" stroke="#adb5bd" stroke-width="0.8"/>
+<line x1="368" y1="30" x2="368" y2="114" stroke="#adb5bd" stroke-width="0.8"/>
+<line x1="410" y1="30" x2="410" y2="114" stroke="#adb5bd" stroke-width="0.8"/>
+<line x1="452" y1="30" x2="452" y2="114" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="347.0" y="51.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">1</text>
+<text x="389.0" y="51.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">1</text>
+<text x="431.0" y="51.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">1</text>
+<text x="473.0" y="51.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">1</text>
+<text x="347.0" y="93.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">1</text>
+<text x="473.0" y="93.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">1</text>
+<rect x="456" y="34" width="46" height="76" rx="12" stroke="#e8590c" fill="#e8590c" stroke-width="2.2" fill-opacity="0.08"/>
+<rect x="318" y="34" width="46" height="76" rx="12" stroke="#e8590c" fill="#e8590c" stroke-width="2.2" fill-opacity="0.08"/>
+<rect x="375" y="37" width="70" height="28" rx="12" stroke="#1c7ed6" fill="#1c7ed6" stroke-width="2.2" fill-opacity="0.08"/>
+</svg>

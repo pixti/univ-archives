@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1.2 2.0 271.8 104.0" width="272" height="104">
+<rect x="1.2" y="2.0" width="271.8" height="104.0" fill="white"/>
+<path d="M153,14.0 Q168.6,40 153,66.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M160,14.0 Q190.0,14.0 210,40 Q190.0,66.0 160,66.0 Q175.6,40 160,14.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<line x1="145.93333333333334" y1="31.333333333333332" x2="159.93333333333334" y2="31.333333333333332" stroke="#212529" stroke-width="1.6"/>
+<line x1="145.93333333333334" y1="48.666666666666664" x2="159.93333333333334" y2="48.666666666666664" stroke="#212529" stroke-width="1.6"/>
+<line x1="210" y1="40" x2="224" y2="40" stroke="#212529" stroke-width="1.6"/>
+<path d="M40.0,31.3 L145.9,31.3" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="33" y="31.333333333333332" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">CP</text>
+<circle cx="70" cy="31.333333333333332" r="3.2" stroke="#212529" fill="#212529" stroke-width="1"/>
+<path d="M90,66.0 L115.2,80 L90,94.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<line x1="76" y1="80" x2="90" y2="80" stroke="#212529" stroke-width="1.6"/>
+<line x1="115.2" y1="80" x2="129.2" y2="80" stroke="#212529" stroke-width="1.6"/>
+<path d="M70.0,31.3 L70.0,80.0 L76.0,80.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M129.2,80.0 L139.2,80.0 L139.2,48.7 L145.9,48.7" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M224.0,40.0 L244.0,40.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="251" y="40" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">F</text>
+</svg>

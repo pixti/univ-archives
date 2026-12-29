@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18.0 8.2 344.0 130.2" width="344" height="130">
+<rect x="18.0" y="8.2" width="344.0" height="130.2" fill="white"/>
+<path d="M170,24.0 L194.0,24.0 A26.0,26.0 0 0 1 194.0,76.0 L170,76.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<line x1="156" y1="41.33333333333333" x2="170" y2="41.33333333333333" stroke="#212529" stroke-width="1.6"/>
+<line x1="156" y1="58.666666666666664" x2="170" y2="58.666666666666664" stroke="#212529" stroke-width="1.6"/>
+<line x1="220" y1="50" x2="234" y2="50" stroke="#212529" stroke-width="1.6"/>
+<path d="M30.0,41.3 L156.0,41.3" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="30" y="29.33333333333333" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">클록 펄스</text>
+<path d="M30.0,58.7 L156.0,58.7" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="30" y="72.66666666666666" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">게이트 펄스</text>
+<rect x="270" y="28" width="80" height="44" rx="4" stroke="#212529" fill="#f8f9fa" stroke-width="1.6"/>
+<text x="310.0" y="50.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">계수기</text>
+<path d="M234.0,50.0 L261.0,50.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="265.5" cy="50" r="4.5" stroke="#212529" fill="white" stroke-width="1.6"/>
+<circle cx="120" cy="58.666666666666664" r="3.2" stroke="#212529" fill="#212529" stroke-width="1"/>
+<path d="M120.0,58.7 L120.0,105.0 L310.0,105.0 L310.0,72.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="220" y="118" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">리셋</text>
+</svg>

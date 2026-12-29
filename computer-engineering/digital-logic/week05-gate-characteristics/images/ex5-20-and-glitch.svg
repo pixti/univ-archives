@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8.0 2.0 434.9 104.0" width="435" height="104">
+<rect x="8.0" y="2.0" width="434.9" height="104.0" fill="white"/>
+<path d="M330,14.0 L354.0,14.0 A26.0,26.0 0 0 1 354.0,66.0 L330,66.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<line x1="316" y1="31.333333333333332" x2="330" y2="31.333333333333332" stroke="#212529" stroke-width="1.6"/>
+<line x1="316" y1="48.666666666666664" x2="330" y2="48.666666666666664" stroke="#212529" stroke-width="1.6"/>
+<line x1="380" y1="40" x2="394" y2="40" stroke="#212529" stroke-width="1.6"/>
+<path d="M230.0,31.3 L316.0,31.3" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="223" y="31.333333333333332" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">A</text>
+<circle cx="255" cy="31.333333333333332" r="3.2" stroke="#212529" fill="#212529" stroke-width="1"/>
+<path d="M270,66.0 L295.2,80 L270,94.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<circle cx="299.7" cy="80" r="4.5" stroke="#212529" fill="white" stroke-width="1.6"/>
+<line x1="256" y1="80" x2="270" y2="80" stroke="#212529" stroke-width="1.6"/>
+<line x1="304.2" y1="80" x2="318.2" y2="80" stroke="#212529" stroke-width="1.6"/>
+<path d="M255.0,31.3 L255.0,80.0 L256.0,80.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M318.2,80.0 L326.2,80.0 L326.2,48.7 L316.0,48.7" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M394.0,40.0 L414.0,40.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="421" y="40" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">F</text>
+<line x1="20" y1="46" x2="34" y2="46" stroke="#212529" stroke-width="2"/>
+<line x1="34" y1="20" x2="62" y2="20" stroke="#212529" stroke-width="2"/>
+<line x1="34" y1="20" x2="34" y2="46" stroke="#212529" stroke-width="2"/>
+<line x1="62" y1="46" x2="90" y2="46" stroke="#212529" stroke-width="2"/>
+<line x1="62" y1="20" x2="62" y2="46" stroke="#212529" stroke-width="2"/>
+<line x1="90" y1="20" x2="118" y2="20" stroke="#212529" stroke-width="2"/>
+<line x1="90" y1="20" x2="90" y2="46" stroke="#212529" stroke-width="2"/>
+<line x1="118" y1="46" x2="146" y2="46" stroke="#212529" stroke-width="2"/>
+<line x1="118" y1="20" x2="118" y2="46" stroke="#212529" stroke-width="2"/>
+<line x1="146" y1="20" x2="174" y2="20" stroke="#212529" stroke-width="2"/>
+<line x1="146" y1="20" x2="146" y2="46" stroke="#212529" stroke-width="2"/>
+<line x1="174" y1="46" x2="202" y2="46" stroke="#212529" stroke-width="2"/>
+<line x1="174" y1="20" x2="174" y2="46" stroke="#212529" stroke-width="2"/>
+</svg>

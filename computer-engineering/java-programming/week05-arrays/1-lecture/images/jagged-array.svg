@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8.0 -6.8 721.5 177.5" width="722" height="178">
+<rect x="8.0" y="-6.8" width="721.5" height="177.5" fill="white"/>
+<text x="20" y="14" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">int[][] jagged = new int[2][];  jagged[0] = new int[]{1, 0, 3};  jagged[1] = new int[]{6, 9};</text>
+<rect x="20" y="44" width="80" height="32" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="60.0" y="60.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">jagged</text>
+<circle cx="100" cy="60" r="4" stroke="#1c7ed6" fill="#1c7ed6" stroke-width="1"/>
+<line x1="100" y1="60" x2="140" y2="60" stroke="#1c7ed6" stroke-width="1.4"/>
+<path d="M140,60 L132.9,63.8 L132.9,56.2 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<rect x="140" y="38" width="50" height="40" rx="0" stroke="#f08c00" fill="#fff9db" stroke-width="1.5"/>
+<text x="165.0" y="58.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal"></text>
+<rect x="140" y="82" width="50" height="40" rx="0" stroke="#f08c00" fill="#fff9db" stroke-width="1.5"/>
+<text x="165.0" y="102.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal"></text>
+<circle cx="165" cy="58" r="4" stroke="#f08c00" fill="#f08c00" stroke-width="1"/>
+<line x1="165" y1="58" x2="270" y2="58" stroke="#f08c00" stroke-width="1.4"/>
+<path d="M270,58 L262.9,61.8 L262.9,54.2 Z" stroke="#f08c00" stroke-width="1" fill="#f08c00" stroke-linejoin="round"/>
+<rect x="270" y="41" width="46" height="34" rx="0" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="293.0" y="58.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">1</text>
+<rect x="316" y="41" width="46" height="34" rx="0" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="339.0" y="58.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">0</text>
+<rect x="362" y="41" width="46" height="34" rx="0" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="385.0" y="58.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">3</text>
+<text x="420" y="58" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="normal">jagged[0].length = 3</text>
+<circle cx="165" cy="102" r="4" stroke="#f08c00" fill="#f08c00" stroke-width="1"/>
+<line x1="165" y1="102" x2="270" y2="102" stroke="#f08c00" stroke-width="1.4"/>
+<path d="M270,102 L262.9,105.8 L262.9,98.2 Z" stroke="#f08c00" stroke-width="1" fill="#f08c00" stroke-linejoin="round"/>
+<rect x="270" y="85" width="46" height="34" rx="0" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="293.0" y="102.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">6</text>
+<rect x="316" y="85" width="46" height="34" rx="0" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="339.0" y="102.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">9</text>
+<text x="374" y="102" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="normal">jagged[1].length = 2</text>
+<text x="20" y="150" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">행마다 길이가 다른 배열. new int[2][] 직후에는 jagged[0], jagged[1] 이 null 이다.</text>
+</svg>

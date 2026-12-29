@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8.0 -6.5 717.9 195.2" width="718" height="195">
+<rect x="8.0" y="-6.5" width="717.9" height="195.2" fill="white"/>
+<text x="20" y="16" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="bold">int 255 를 저장하면</text>
+<text x="20" y="52" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13.5" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">바이트 스트림</text>
+<rect x="140" y="34" width="96" height="34" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="188.0" y="51.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">00000000</text>
+<rect x="240" y="34" width="96" height="34" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="288.0" y="51.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">00000000</text>
+<rect x="340" y="34" width="96" height="34" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="388.0" y="51.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">00000000</text>
+<rect x="440" y="34" width="96" height="34" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="488.0" y="51.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">11111111</text>
+<text x="560" y="52" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">4바이트 (0x000000FF)</text>
+<text x="20" y="112" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13.5" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="bold">문자 스트림</text>
+<rect x="140" y="94" width="96" height="34" rx="6" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="188.0" y="111.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">&#x27;2&#x27;  0x32</text>
+<rect x="240" y="94" width="96" height="34" rx="6" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="288.0" y="111.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">&#x27;5&#x27;  0x35</text>
+<rect x="340" y="94" width="96" height="34" rx="6" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="388.0" y="111.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">&#x27;5&#x27;  0x35</text>
+<text x="460" y="112" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="normal">3글자 → MS949 · UTF-8 은 3바이트</text>
+<text x="460" y="130" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">(자바 char 그대로 UTF-16 이면 6바이트)</text>
+<text x="20" y="168" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">메모장으로 열면 : 바이트 스트림은 깨져 보이고(이진 파일), 문자 스트림은 255 로 읽힌다(텍스트 파일)</text>
+</svg>

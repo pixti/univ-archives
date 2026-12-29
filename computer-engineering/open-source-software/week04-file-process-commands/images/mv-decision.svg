@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8.0 -2.0 834.5 402.8" width="834" height="403">
+<rect x="8.0" y="-2.0" width="834.5" height="402.8" fill="white"/>
+<rect x="260" y="10" width="160" height="40" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="340.0" y="30.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">mv A B</text>
+<line x1="340" y1="50" x2="340" y2="80" stroke="#212529" stroke-width="1.4"/>
+<path d="M340,80 L336.2,72.9 L343.8,72.9 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<path d="M340,80 L470,110 L340,140 L210,110 Z" stroke="#212529" stroke-width="1.5" fill="white" stroke-linejoin="round"/>
+<text x="340" y="110" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">B 가 있는 디렉터리인가?</text>
+<line x1="470" y1="110" x2="540" y2="110" stroke="#2f9e44" stroke-width="1.4"/>
+<path d="M540,110 L532.9,113.8 L532.9,106.2 Z" stroke="#2f9e44" stroke-width="1" fill="#2f9e44" stroke-linejoin="round"/>
+<text x="505.0" y="99" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="normal">예</text>
+<rect x="540" y="86" width="220" height="48" rx="6" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="650.0" y="101.25" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">B 안으로 이동</text>
+<text x="650.0" y="118.75" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">결과 : B/A</text>
+<line x1="340" y1="140" x2="340" y2="180" stroke="#e8590c" stroke-width="1.4"/>
+<path d="M340,180 L336.2,172.9 L343.8,172.9 Z" stroke="#e8590c" stroke-width="1" fill="#e8590c" stroke-linejoin="round"/>
+<text x="348" y="160.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="normal">아니오</text>
+<path d="M340,180 L470,210 L340,240 L210,210 Z" stroke="#212529" stroke-width="1.5" fill="white" stroke-linejoin="round"/>
+<text x="340" y="210" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">B 가 있는 파일인가?</text>
+<line x1="470" y1="210" x2="540" y2="210" stroke="#e8590c" stroke-width="1.4"/>
+<path d="M540,210 L532.9,213.8 L532.9,206.2 Z" stroke="#e8590c" stroke-width="1" fill="#e8590c" stroke-linejoin="round"/>
+<text x="505.0" y="199" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="normal">예</text>
+<rect x="540" y="186" width="220" height="48" rx="6" stroke="#e8590c" fill="#fff4e6" stroke-width="1.5"/>
+<text x="650.0" y="201.25" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">B 를 덮어씀 (묻지 않음)</text>
+<text x="650.0" y="218.75" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">-i 를 주면 확인</text>
+<line x1="340" y1="240" x2="340" y2="280" stroke="#1c7ed6" stroke-width="1.4"/>
+<path d="M340,280 L336.2,272.9 L343.8,272.9 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<text x="348" y="260.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">아니오 (B 가 없음)</text>
+<rect x="220" y="280" width="240" height="48" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="340.0" y="295.25" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">A 의 이름을 B 로 변경</text>
+<text x="340.0" y="312.75" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">(같은 곳에 있으면 이름 바꾸기)</text>
+<text x="20" y="358" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">💡 디렉터리 안으로 옮기려는 뜻이면 mv A B/ 처럼 / 를 붙인다. B 가 없을 때 이름이 바뀌는 대신 오류가 나서 실수를 막아 준다.</text>
+<text x="20" y="380" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">   cp 도 같은 규칙이다. 순서는 항상 왼쪽(원본) → 오른쪽(대상) : &quot;move A to B&quot;, &quot;copy A to B&quot;</text>
+</svg>

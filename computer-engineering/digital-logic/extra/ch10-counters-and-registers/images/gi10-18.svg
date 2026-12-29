@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-84.0 -17.0 502.7 134.0" width="503" height="134">
+<rect x="-84.0" y="-17.0" width="502.7" height="134.0" fill="white"/>
+<rect x="0" y="0" width="120" height="100" rx="3" stroke="#212529" fill="#e7f5ff" stroke-width="1.6"/>
+<text x="60.0" y="40.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">mod-3</text>
+<text x="60.0" y="59.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">카운터</text>
+<line x1="-40" y1="50" x2="0" y2="50" stroke="#212529" stroke-width="1.6"/>
+<text x="-46" y="50" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">CLK</text>
+<line x1="120" y1="30" x2="170" y2="30" stroke="#212529" stroke-width="1.6"/>
+<text x="176" y="30" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">A</text>
+<rect x="270" y="-5" width="70" height="110" rx="3" stroke="#212529" fill="#e7f5ff" stroke-width="1.6"/>
+<line x1="248" y1="22.5" x2="270" y2="22.5" stroke="#212529" stroke-width="1.6"/>
+<text x="277" y="22.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">J</text>
+<path d="M270,43.0 L281,50.0 L270,57.0" stroke="#212529" stroke-width="1.4" fill="none" stroke-linejoin="round"/>
+<circle cx="265.5" cy="50.0" r="4.5" stroke="#212529" fill="white" stroke-width="1.4"/>
+<line x1="248" y1="50.0" x2="261" y2="50.0" stroke="#212529" stroke-width="1.6"/>
+<line x1="248" y1="77.5" x2="270" y2="77.5" stroke="#212529" stroke-width="1.6"/>
+<text x="277" y="77.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">K</text>
+<line x1="340" y1="31.666666666666664" x2="362" y2="31.666666666666664" stroke="#212529" stroke-width="1.6"/>
+<text x="333" y="31.666666666666664" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">Q</text>
+<line x1="340" y1="68.33333333333333" x2="362" y2="68.33333333333333" stroke="#212529" stroke-width="1.6"/>
+<text x="333" y="68.33333333333333" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">Q̅</text>
+<path d="M120.0,70.0 L215.0,70.0 L215.0,50.0 L248.0,50.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="205" y="80" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">B</text>
+<text x="242" y="22.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-style="italic">V<tspan font-size="9.4" dy="4">CC</tspan></text>
+<text x="242" y="77.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-style="italic">V<tspan font-size="9.4" dy="4">CC</tspan></text>
+<line x1="362" y1="31.666666666666664" x2="392" y2="31.666666666666664" stroke="#212529" stroke-width="1.6"/>
+<text x="398" y="31.666666666666664" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">C</text>
+</svg>

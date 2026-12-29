@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="11.1 -25.8 511.8 348.8" width="512" height="349">
+<rect x="11.1" y="-25.8" width="511.8" height="348.8" fill="white"/>
+<text x="110" y="-4" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">① AND : 입력 묶기</text>
+<path d="M110,45.0 L125.0,45.0 A35.0,35.0 0 0 1 125.0,115.0 L110,115.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<line x1="96" y1="62.5" x2="110" y2="62.5" stroke="#212529" stroke-width="1.6"/>
+<line x1="96" y1="80.0" x2="110" y2="80.0" stroke="#212529" stroke-width="1.6"/>
+<line x1="96" y1="97.5" x2="110" y2="97.5" stroke="#212529" stroke-width="1.6"/>
+<line x1="160" y1="80" x2="174" y2="80" stroke="#212529" stroke-width="1.6"/>
+<path d="M40.0,62.5 L96.0,62.5" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="33" y="62.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">A</text>
+<path d="M40.0,80.0 L96.0,80.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="33" y="80.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">B</text>
+<path d="M75.0,80.0 L75.0,97.5 L96.0,97.5" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="75" cy="80.0" r="3.2" stroke="#212529" fill="#212529" stroke-width="1"/>
+<path d="M174.0,80.0 L194.0,80.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="201" y="80" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">F</text>
+<text x="410" y="-4" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">① AND : High 연결</text>
+<path d="M410,45.0 L425.0,45.0 A35.0,35.0 0 0 1 425.0,115.0 L410,115.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<line x1="396" y1="62.5" x2="410" y2="62.5" stroke="#212529" stroke-width="1.6"/>
+<line x1="396" y1="80.0" x2="410" y2="80.0" stroke="#212529" stroke-width="1.6"/>
+<line x1="396" y1="97.5" x2="410" y2="97.5" stroke="#212529" stroke-width="1.6"/>
+<line x1="460" y1="80" x2="474" y2="80" stroke="#212529" stroke-width="1.6"/>
+<path d="M340.0,80.0 L396.0,80.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="333" y="80.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">A</text>
+<path d="M340.0,97.5 L396.0,97.5" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="333" y="97.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">B</text>
+<line x1="365" y1="28" x2="385" y2="28" stroke="#212529" stroke-width="1.8"/>
+<text x="375" y="16" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">+Vcc</text>
+<path d="M375.0,28.0 L375.0,35.0 L383.0,36.2 L367.0,38.5 L383.0,40.8 L367.0,43.2 L383.0,45.5 L367.0,47.8 L375.0,49.0 L375.0,56.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M375.0,56.0 L375.0,62.5 L396.0,62.5" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M474.0,80.0 L494.0,80.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="501" y="80" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">F</text>
+<text x="110" y="166" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">② OR : 입력 묶기</text>
+<path d="M110,215.0 Q140.0,215.0 160,250 Q140.0,285.0 110,285.0 Q131.0,250 110,215.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<line x1="96" y1="232.5" x2="117.875" y2="232.5" stroke="#212529" stroke-width="1.6"/>
+<line x1="96" y1="250.0" x2="120.5" y2="250.0" stroke="#212529" stroke-width="1.6"/>
+<line x1="96" y1="267.5" x2="117.875" y2="267.5" stroke="#212529" stroke-width="1.6"/>
+<line x1="160" y1="250" x2="174" y2="250" stroke="#212529" stroke-width="1.6"/>
+<path d="M40.0,232.5 L96.0,232.5" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="33" y="232.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">A</text>
+<path d="M40.0,250.0 L96.0,250.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="33" y="250.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">B</text>
+<path d="M75.0,250.0 L75.0,267.5 L96.0,267.5" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="75" cy="250.0" r="3.2" stroke="#212529" fill="#212529" stroke-width="1"/>
+<path d="M174.0,250.0 L194.0,250.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="201" y="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">F</text>
+<text x="410" y="166" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">② OR : Low 연결</text>
+<path d="M410,215.0 Q440.0,215.0 460,250 Q440.0,285.0 410,285.0 Q431.0,250 410,215.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<line x1="396" y1="232.5" x2="417.875" y2="232.5" stroke="#212529" stroke-width="1.6"/>
+<line x1="396" y1="250.0" x2="420.5" y2="250.0" stroke="#212529" stroke-width="1.6"/>
+<line x1="396" y1="267.5" x2="417.875" y2="267.5" stroke="#212529" stroke-width="1.6"/>
+<line x1="460" y1="250" x2="474" y2="250" stroke="#212529" stroke-width="1.6"/>
+<path d="M340.0,232.5 L396.0,232.5" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="333" y="232.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">A</text>
+<path d="M340.0,250.0 L396.0,250.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="333" y="250.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">B</text>
+<path d="M396.0,267.5 L375.0,267.5 L375.0,295.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<line x1="375" y1="295" x2="375" y2="303" stroke="#212529" stroke-width="1.6"/>
+<line x1="363" y1="303" x2="387" y2="303" stroke="#212529" stroke-width="1.6"/>
+<line x1="367" y1="307" x2="383" y2="307" stroke="#212529" stroke-width="1.6"/>
+<line x1="371" y1="311" x2="379" y2="311" stroke="#212529" stroke-width="1.6"/>
+<path d="M474.0,250.0 L494.0,250.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="501" y="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">F</text>
+</svg>

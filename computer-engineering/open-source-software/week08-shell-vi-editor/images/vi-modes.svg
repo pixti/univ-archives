@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8.0 -2.0 716.1 294.0" width="716" height="294">
+<rect x="8.0" y="-2.0" width="716.1" height="294.0" fill="white"/>
+<rect x="260" y="110" width="180" height="70" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="350.0" y="135.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">명령 모드</text>
+<text x="350.0" y="154.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">이동 · 수정 · 삭제 · 복사</text>
+<rect x="20" y="110" width="160" height="70" rx="6" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="100.0" y="135.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">입력 모드</text>
+<text x="100.0" y="154.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">글자 입력</text>
+<rect x="520" y="110" width="180" height="70" rx="6" stroke="#e8590c" fill="#fff4e6" stroke-width="1.5"/>
+<text x="610.0" y="135.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">실행 모드</text>
+<text x="610.0" y="154.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">검색 · 바꾸기 · 저장 · 종료</text>
+<rect x="280" y="10" width="140" height="40" rx="6" stroke="#212529" fill="#f1f3f5" stroke-width="1.5"/>
+<text x="350.0" y="30.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">$ vi 파일명</text>
+<line x1="350" y1="50" x2="350" y2="110" stroke="#212529" stroke-width="1.4"/>
+<path d="M350,110 L346.2,102.9 L353.8,102.9 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<text x="358" y="80.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">시작</text>
+<path d="M260,130 Q220.0,108.0 180,130" stroke="#2f9e44" stroke-width="1.5" fill="none"/>
+<path d="M180,130 L184.4,123.3 L188.0,129.9 Z" stroke="#2f9e44" stroke-width="1" fill="#2f9e44" stroke-linejoin="round"/>
+<text x="220.0" y="100" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="normal">i I a A o O</text>
+<path d="M180,162 Q220.0,184.0 260,162" stroke="#1c7ed6" stroke-width="1.5" fill="none"/>
+<path d="M260,162 L255.6,168.7 L252.0,162.1 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<text x="220.0" y="194" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">Esc</text>
+<path d="M440,130 Q480.0,108.0 520,130" stroke="#e8590c" stroke-width="1.5" fill="none"/>
+<path d="M520,130 L512.0,129.9 L515.6,123.3 Z" stroke="#e8590c" stroke-width="1" fill="#e8590c" stroke-linejoin="round"/>
+<text x="480.0" y="100" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="normal">: / ?</text>
+<path d="M520,162 Q480.0,184.0 440,162" stroke="#1c7ed6" stroke-width="1.5" fill="none"/>
+<path d="M440,162 L448.0,162.1 L444.4,168.7 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<text x="480.0" y="194" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">Enter / Esc</text>
+<rect x="540" y="240" width="140" height="40" rx="6" stroke="#212529" fill="#f1f3f5" stroke-width="1.5"/>
+<text x="610.0" y="260.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">종료</text>
+<line x1="610" y1="180" x2="610" y2="240" stroke="#e8590c" stroke-width="1.4"/>
+<path d="M610,240 L606.2,232.9 L613.8,232.9 Z" stroke="#e8590c" stroke-width="1" fill="#e8590c" stroke-linejoin="round"/>
+<text x="618" y="210.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="normal">:q  :q!  :wq</text>
+<path d="M350,180 Q433.1,248.5 540,262" stroke="#1c7ed6" stroke-width="1.5" fill="none"/>
+<path d="M540,262 L532.5,264.8 L533.5,257.4 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<text x="400" y="258" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">ZZ (저장 후 종료)</text>
+</svg>

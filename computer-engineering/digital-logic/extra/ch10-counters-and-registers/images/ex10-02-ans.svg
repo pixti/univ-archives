@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-85.4 -57.0 587.4 114.0" width="587" height="114">
+<rect x="-85.4" y="-57.0" width="587.4" height="114.0" fill="white"/>
+<rect x="0" y="-45" width="190" height="90" rx="3" stroke="#212529" fill="#e7f5ff" stroke-width="1.6"/>
+<text x="95.0" y="-8.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">1의 자리 10진 카운터</text>
+<text x="95.0" y="8.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">(JK 4개, 1010에서 클리어)</text>
+<rect x="300" y="-45" width="190" height="90" rx="3" stroke="#212529" fill="#e7f5ff" stroke-width="1.6"/>
+<text x="395.0" y="-8.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">10의 자리 6진 카운터</text>
+<text x="395.0" y="8.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">(JK 3개, 110에서 클리어)</text>
+<line x1="-50" y1="0" x2="0" y2="0" stroke="#212529" stroke-width="1.6"/>
+<text x="-56" y="0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">CP</text>
+<line x1="190" y1="0" x2="300" y2="0" stroke="#212529" stroke-width="1.4"/>
+<path d="M300,0 L292.9,3.8 L292.9,-3.8 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<text x="245" y="-14" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-style="italic">Q<tspan font-size="10.1" dy="4">D</tspan></text>
+<text x="245" y="16" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">(클록)</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-13.2 -21.8 630.4 169.0" width="630" height="169">
+<rect x="-13.2" y="-21.8" width="630.4" height="169.0" fill="white"/>
+<text x="0" y="0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="bold">정수 부분 (16로 나누기)</text>
+<text x="18" y="34" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">16</text>
+<line x1="26" y1="22.0" x2="26" y2="46.0" stroke="#212529" stroke-width="1.4"/>
+<line x1="26" y1="46.0" x2="76" y2="46.0" stroke="#212529" stroke-width="1.4"/>
+<text x="66" y="34" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">75</text>
+<text x="18" y="62" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">16</text>
+<line x1="26" y1="50.0" x2="26" y2="74.0" stroke="#212529" stroke-width="1.4"/>
+<line x1="26" y1="74.0" x2="76" y2="74.0" stroke="#212529" stroke-width="1.4"/>
+<text x="66" y="62" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">4</text>
+<text x="78" y="62" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="normal">… 11(B)</text>
+<text x="66" y="90" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">0</text>
+<text x="78" y="90" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="normal">… 4</text>
+<line x1="150.8" y1="94" x2="150.8" y2="56" stroke="#e8590c" stroke-width="1.4"/>
+<path d="M150.8,56 L154.6,63.1 L147.0,63.1 Z" stroke="#e8590c" stroke-width="1" fill="#e8590c" stroke-linejoin="round"/>
+<text x="160.8" y="76.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="normal">아래에서 위로</text>
+<text x="0" y="124" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="bold">→ 4B</text>
+<text x="330" y="0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="bold">소수 부분 (16 곱하기)</text>
+<text x="330" y="34" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">0.6875 × 16 = 11</text>
+<text x="570" y="34" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">→ B</text>
+<text x="330" y="68" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">(소수 부분이 0이 되면 끝)</text>
+<text x="330" y="98" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="bold">→ .B</text>
+</svg>

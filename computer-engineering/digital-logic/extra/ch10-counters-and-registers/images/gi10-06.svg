@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-231.0 -156.0 462.0 312.0" width="462" height="312">
+<rect x="-231.0" y="-156.0" width="462.0" height="312.0" fill="white"/>
+<circle cx="1.1634144591899855e-14" cy="-115.0" r="29" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="1.1634144591899855e-14" y="-115.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">000</text>
+<circle cx="134.35028842544403" cy="-81.31727983645297" r="29" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="134.35028842544403" y="-81.31727983645297" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">001</text>
+<circle cx="190.0" cy="0.0" r="29" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="190.0" y="0.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">010</text>
+<circle cx="134.35028842544403" cy="81.31727983645297" r="29" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="134.35028842544403" y="81.31727983645297" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">011</text>
+<circle cx="1.1634144591899855e-14" cy="115.0" r="29" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="1.1634144591899855e-14" y="115.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">100</text>
+<circle cx="-134.350288425444" cy="81.31727983645297" r="29" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="-134.350288425444" y="81.31727983645297" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">101</text>
+<circle cx="-190.0" cy="1.4083438190194563e-14" r="29" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="-190.0" y="1.4083438190194563e-14" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">110</text>
+<circle cx="-134.35028842544406" cy="-81.31727983645295" r="29" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="-134.35028842544406" y="-81.31727983645295" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">111</text>
+<path d="M26.5,-103.2 Q64.3,-86.5 105.4,-83.5" stroke="#212529" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<path d="M105.42981238354193,-83.46345445883733 L97.2,-79.8 L97.8,-88.3 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<path d="M144.6,-54.2 Q152.3,-33.9 168.4,-19.4" stroke="#212529" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<path d="M168.42354583411387,-19.376703167139013 L159.7,-21.5 L165.3,-27.8 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<path d="M168.4,19.4 Q152.3,33.9 144.6,54.2" stroke="#212529" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<path d="M144.59972159321634,54.18889765580369 L143.5,45.3 L151.4,48.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<path d="M105.4,83.5 Q64.3,86.5 26.5,103.2" stroke="#212529" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<path d="M26.51239214536325,103.24869953024425 L32.1,96.2 L35.5,103.9 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<path d="M-26.5,103.2 Q-64.3,86.5 -105.4,83.5" stroke="#212529" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<path d="M-105.4298123835419,83.46345445883733 L-97.2,79.8 L-97.8,88.3 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<path d="M-144.6,54.2 Q-152.3,33.9 -168.4,19.4" stroke="#212529" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<path d="M-168.42354583411387,19.376703167139013 L-159.7,21.5 L-165.3,27.8 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<path d="M-168.4,-19.4 Q-152.3,-33.9 -144.6,-54.2" stroke="#212529" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<path d="M-144.59972159321637,-54.18889765580368 L-143.5,-45.3 L-151.4,-48.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<path d="M-105.4,-83.5 Q-64.3,-86.5 -26.5,-103.2" stroke="#212529" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<path d="M-26.51239214536323,-103.24869953024425 L-32.1,-96.2 L-35.5,-103.9 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+</svg>

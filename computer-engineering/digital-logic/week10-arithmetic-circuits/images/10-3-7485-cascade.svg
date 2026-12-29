@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12.0 -8.4 753.9 144.8" width="754" height="145">
+<rect x="-12.0" y="-8.4" width="753.9" height="144.8" fill="white"/>
+<rect x="0" y="30" width="100" height="50" rx="4" stroke="#212529" fill="#e7f5ff" stroke-width="1.6"/>
+<text x="50.0" y="55.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">7485 (4)</text>
+<line x1="150" y1="55" x2="100" y2="55" stroke="#212529" stroke-width="1.4"/>
+<path d="M100,55 L106.2,51.7 L106.2,58.3 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<rect x="150" y="30" width="100" height="50" rx="4" stroke="#212529" fill="#e7f5ff" stroke-width="1.6"/>
+<text x="200.0" y="55.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">7485 (3)</text>
+<line x1="300" y1="55" x2="250" y2="55" stroke="#212529" stroke-width="1.4"/>
+<path d="M250,55 L256.2,51.7 L256.2,58.3 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<rect x="300" y="30" width="100" height="50" rx="4" stroke="#212529" fill="#e7f5ff" stroke-width="1.6"/>
+<text x="350.0" y="55.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">7485 (2)</text>
+<line x1="450" y1="55" x2="400" y2="55" stroke="#212529" stroke-width="1.4"/>
+<path d="M400,55 L406.2,51.7 L406.2,58.3 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<rect x="450" y="30" width="100" height="50" rx="4" stroke="#212529" fill="#e7f5ff" stroke-width="1.6"/>
+<text x="500.0" y="55.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">7485 (1)</text>
+<text x="0" y="12" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">MSB</text>
+<text x="550" y="12" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="end" dominant-baseline="central" fill="#868e96" font-weight="normal">LSB</text>
+<line x1="590" y1="55" x2="550" y2="55" stroke="#212529" stroke-width="1.4"/>
+<path d="M550,55 L556.2,51.7 L556.2,58.3 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<text x="596" y="46" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">AGBI = 0, ALBI = 0</text>
+<text x="596" y="64" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">AEBI = 1(+5V)</text>
+<line x1="50.0" y1="80" x2="50.0" y2="110" stroke="#212529" stroke-width="1.4"/>
+<path d="M50.0,110 L46.7,103.8 L53.3,103.8 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<text x="60.0" y="116" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">A &gt; B, A = B, A &lt; B 최종 출력</text>
+</svg>

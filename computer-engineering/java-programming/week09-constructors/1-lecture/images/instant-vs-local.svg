@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.0 -6.8 783.0 204.8" width="783" height="205">
+<rect x="-1.0" y="-6.8" width="783.0" height="204.8" fill="white"/>
+<line x1="40" y1="60" x2="760" y2="60" stroke="#212529" stroke-width="1.6"/>
+<circle cx="80" cy="60" r="5" stroke="#e8590c" fill="#e8590c" stroke-width="1"/>
+<text x="80" y="84" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="normal">1970-01-01T00:00:00Z</text>
+<text x="80" y="100" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="normal">(epoch)</text>
+<circle cx="620" cy="60" r="5" stroke="#1c7ed6" fill="#1c7ed6" stroke-width="1"/>
+<path d="M80,50 Q350.0,10.0 620,50" stroke="#e8590c" stroke-width="1.5" fill="none"/>
+<path d="M620,50 L612.5,52.7 L613.6,45.2 Z" stroke="#e8590c" stroke-width="1" fill="#e8590c" stroke-linejoin="round"/>
+<text x="350.0" y="14" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="normal">Instant : 지난 초 · 나노초 (기계용)</text>
+<rect x="470" y="110" width="300" height="34" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="620.0" y="127.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">LocalDateTime  2026-12-09T09:30</text>
+<rect x="470" y="152" width="300" height="34" rx="6" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="620.0" y="169.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">ZonedDateTime  ...T09:30+09:00[Asia/Seoul]</text>
+<text x="460" y="127" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="end" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">시간대 없음 (사람용)</text>
+<text x="460" y="169" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="end" dominant-baseline="central" fill="#2f9e44" font-weight="normal">시간대 포함 (사람용)</text>
+<line x1="620" y1="66" x2="620" y2="110" stroke="#1c7ed6" stroke-width="1.4"/>
+<path d="M620,110 L616.2,102.9 L623.8,102.9 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+</svg>

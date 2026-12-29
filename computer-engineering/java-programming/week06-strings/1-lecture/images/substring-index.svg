@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8.0 -7.8 812.5 164.6" width="812" height="165">
+<rect x="8.0" y="-7.8" width="812.5" height="164.6" fill="white"/>
+<text x="20" y="14" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="bold">String str = &quot;Hello, Java!&quot;;</text>
+<rect x="40" y="50" width="38" height="36" rx="0" stroke="#212529" fill="#fff4e6" stroke-width="1.5"/>
+<text x="59.0" y="68.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">H</text>
+<text x="59" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">0</text>
+<rect x="80" y="50" width="38" height="36" rx="0" stroke="#212529" fill="#fff4e6" stroke-width="1.5"/>
+<text x="99.0" y="68.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">e</text>
+<text x="99" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">1</text>
+<rect x="120" y="50" width="38" height="36" rx="0" stroke="#212529" fill="#fff4e6" stroke-width="1.5"/>
+<text x="139.0" y="68.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">l</text>
+<text x="139" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">2</text>
+<rect x="160" y="50" width="38" height="36" rx="0" stroke="#212529" fill="#fff4e6" stroke-width="1.5"/>
+<text x="179.0" y="68.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">l</text>
+<text x="179" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">3</text>
+<rect x="200" y="50" width="38" height="36" rx="0" stroke="#212529" fill="#fff4e6" stroke-width="1.5"/>
+<text x="219.0" y="68.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">o</text>
+<text x="219" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">4</text>
+<rect x="240" y="50" width="38" height="36" rx="0" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="259.0" y="68.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">,</text>
+<text x="259" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">5</text>
+<rect x="280" y="50" width="38" height="36" rx="0" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="299.0" y="68.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">␣</text>
+<text x="299" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">6</text>
+<rect x="320" y="50" width="38" height="36" rx="0" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="339.0" y="68.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">J</text>
+<text x="339" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">7</text>
+<rect x="360" y="50" width="38" height="36" rx="0" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="379.0" y="68.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">a</text>
+<text x="379" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">8</text>
+<rect x="400" y="50" width="38" height="36" rx="0" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="419.0" y="68.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">v</text>
+<text x="419" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">9</text>
+<rect x="440" y="50" width="38" height="36" rx="0" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="459.0" y="68.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">a</text>
+<text x="459" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">10</text>
+<rect x="480" y="50" width="38" height="36" rx="0" stroke="#212529" fill="white" stroke-width="1.5"/>
+<text x="499.0" y="68.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">!</text>
+<text x="499" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">11</text>
+<text x="140" y="106" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="normal">substring(0, 5) → &quot;Hello&quot;</text>
+<text x="420" y="106" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="normal">substring(7, 11) → &quot;Java&quot;</text>
+<text x="20" y="136" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">substring(a, b) 는 a 부터 b 앞까지 (길이 b - a).  charAt(7) → &#x27;J&#x27;,  indexOf(&quot;Java&quot;) → 7,  length() → 12</text>
+</svg>

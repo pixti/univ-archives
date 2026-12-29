@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20.0 -3.8 700.0 120.9" width="700" height="121">
+<rect x="-20.0" y="-3.8" width="700.0" height="120.9" fill="white"/>
+<line x1="150" y1="40" x2="0" y2="40" stroke="#e8590c" stroke-width="3"/>
+<path d="M0,40 L7.1,36.2 L7.1,43.8 Z" stroke="#e8590c" stroke-width="1" fill="#e8590c" stroke-linejoin="round"/>
+<line x1="510" y1="40" x2="660" y2="40" stroke="#e8590c" stroke-width="3"/>
+<path d="M660,40 L652.9,43.8 L652.9,36.2 Z" stroke="#e8590c" stroke-width="1" fill="#e8590c" stroke-linejoin="round"/>
+<line x1="150" y1="40" x2="270" y2="40" stroke="#1c7ed6" stroke-width="3"/>
+<line x1="390" y1="40" x2="510" y2="40" stroke="#1c7ed6" stroke-width="3"/>
+<line x1="270" y1="40" x2="390" y2="40" stroke="#ae3ec9" stroke-width="3" stroke-dasharray="5 4"/>
+<line x1="150" y1="32" x2="150" y2="48" stroke="#212529" stroke-width="1.6"/>
+<line x1="270" y1="32" x2="270" y2="48" stroke="#212529" stroke-width="1.6"/>
+<line x1="330" y1="32" x2="330" y2="48" stroke="#212529" stroke-width="1.6"/>
+<line x1="390" y1="32" x2="390" y2="48" stroke="#212529" stroke-width="1.6"/>
+<line x1="510" y1="32" x2="510" y2="48" stroke="#212529" stroke-width="1.6"/>
+<text x="330" y="18" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">0</text>
+<text x="75" y="18" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">오버플로</text>
+<text x="585" y="18" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">오버플로</text>
+<text x="330" y="70" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">언더플로</text>
+<text x="210" y="18" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">표현 가능</text>
+<text x="450" y="18" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">표현 가능</text>
+<text x="150" y="70" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">−(2 − 2⁻²³) × 2¹²⁷</text>
+<text x="264" y="96" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">−2⁻¹²⁶</text>
+<text x="396" y="96" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">2⁻¹²⁶</text>
+<text x="510" y="70" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">(2 − 2⁻²³) × 2¹²⁷</text>
+</svg>

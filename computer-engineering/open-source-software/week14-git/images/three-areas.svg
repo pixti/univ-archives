@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8.0 8.0 804.0 275.1" width="804" height="275">
+<rect x="8.0" y="8.0" width="804.0" height="275.1" fill="white"/>
+<rect x="20" y="20" width="200" height="220" rx="8" stroke="#e8590c" fill="#fff4e6" stroke-width="1.5"/>
+<text x="120" y="44" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14.5" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">Working Directory</text>
+<text x="120" y="64" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="normal">워킹 디렉터리</text>
+<text x="120" y="262" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">상태: Modified</text>
+<rect x="310" y="20" width="200" height="220" rx="8" stroke="#f08c00" fill="#fff9db" stroke-width="1.5"/>
+<text x="410" y="44" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14.5" text-anchor="middle" dominant-baseline="central" fill="#f08c00" font-weight="bold">Staging Area</text>
+<text x="410" y="64" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#f08c00" font-weight="normal">(Index)</text>
+<text x="410" y="262" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#f08c00" font-weight="bold">상태: Staged</text>
+<rect x="600" y="20" width="200" height="220" rx="8" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="700" y="44" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14.5" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">.git directory</text>
+<text x="700" y="64" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="normal">(Repository)</text>
+<text x="700" y="262" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">상태: Committed</text>
+<line x1="220" y1="110" x2="310" y2="110" stroke="#f08c00" stroke-width="1.4"/>
+<path d="M310,110 L302.9,113.8 L302.9,106.2 Z" stroke="#f08c00" stroke-width="1" fill="#f08c00" stroke-linejoin="round"/>
+<text x="265" y="98" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#f08c00" font-weight="normal">stage</text>
+<text x="265" y="128" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">git add</text>
+<line x1="510" y1="150" x2="600" y2="150" stroke="#2f9e44" stroke-width="1.4"/>
+<path d="M600,150 L592.9,153.8 L592.9,146.2 Z" stroke="#2f9e44" stroke-width="1" fill="#2f9e44" stroke-linejoin="round"/>
+<text x="555" y="138" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="normal">commit</text>
+<text x="555" y="168" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">git commit</text>
+<line x1="600" y1="210" x2="220" y2="210" stroke="#1c7ed6" stroke-width="1.4"/>
+<path d="M220,210 L227.1,206.2 L227.1,213.8 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<text x="410" y="200" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">checkout the project</text>
+<path d="M80,150 Q120.0,110.0 160,150" stroke="#e8590c" stroke-width="1.5" fill="none"/>
+<path d="M160,150 L152.3,147.7 L157.7,142.3 Z" stroke="#e8590c" stroke-width="1" fill="#e8590c" stroke-linejoin="round"/>
+<text x="120.0" y="118" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="normal">modify (파일 수정)</text>
+</svg>

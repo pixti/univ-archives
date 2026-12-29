@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="28.0 8.0 774.0 238.4" width="774" height="238">
+<rect x="28.0" y="8.0" width="774.0" height="238.4" fill="white"/>
+<rect x="60" y="20" width="220" height="56" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="170.0" y="39.25" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">abstract class Animal</text>
+<text x="170.0" y="56.75" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">name, age, sleep() 구현</text>
+<rect x="40" y="140" width="120" height="40" rx="6" stroke="#1c7ed6" fill="white" stroke-width="1.5"/>
+<text x="100.0" y="160.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">Dog</text>
+<line x1="100" y1="140" x2="170" y2="76" stroke="#1c7ed6" stroke-width="1.4"/>
+<path d="M170,76 L167.3,83.5 L162.3,78.0 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<rect x="180" y="140" width="120" height="40" rx="6" stroke="#1c7ed6" fill="white" stroke-width="1.5"/>
+<text x="240.0" y="160.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">Cat</text>
+<line x1="240" y1="140" x2="170" y2="76" stroke="#1c7ed6" stroke-width="1.4"/>
+<path d="M170,76 L177.7,78.0 L172.7,83.5 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<text x="292" y="112" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">extends (하나만)</text>
+<text x="170" y="206" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">is-a : 개는 동물이다</text>
+<text x="170" y="226" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">공통 필드 · 코드를 물려준다</text>
+<rect x="500" y="20" width="220" height="56" rx="6" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="610.0" y="39.25" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">interface Flyable</text>
+<text x="610.0" y="56.75" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">void fly();  (규격만)</text>
+<rect x="430" y="140" width="110" height="40" rx="6" stroke="#2f9e44" fill="white" stroke-width="1.5"/>
+<text x="485.0" y="160.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">Bird</text>
+<line x1="485" y1="140" x2="610" y2="76" stroke="#2f9e44" stroke-width="1.4"/>
+<path d="M610,76 L605.4,82.6 L602.0,75.9 Z" stroke="#2f9e44" stroke-width="1" fill="#2f9e44" stroke-linejoin="round"/>
+<rect x="555" y="140" width="110" height="40" rx="6" stroke="#2f9e44" fill="white" stroke-width="1.5"/>
+<text x="610.0" y="160.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">Airplane</text>
+<line x1="610" y1="140" x2="610" y2="76" stroke="#2f9e44" stroke-width="1.4"/>
+<path d="M610,76 L613.8,83.1 L606.2,83.1 Z" stroke="#2f9e44" stroke-width="1" fill="#2f9e44" stroke-linejoin="round"/>
+<rect x="680" y="140" width="110" height="40" rx="6" stroke="#2f9e44" fill="white" stroke-width="1.5"/>
+<text x="735.0" y="160.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">Drone</text>
+<line x1="735" y1="140" x2="610" y2="76" stroke="#2f9e44" stroke-width="1.4"/>
+<path d="M610,76 L618.0,75.9 L614.6,82.6 Z" stroke="#2f9e44" stroke-width="1" fill="#2f9e44" stroke-linejoin="round"/>
+<text x="700" y="100" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="normal">implements</text>
+<text x="700" y="116" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="normal">(여러 개 가능)</text>
+<text x="610" y="206" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">can-do : 날 수 있다</text>
+<text x="610" y="226" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">서로 관계없는 클래스에 같은 기능 규격</text>
+</svg>

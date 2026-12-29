@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="48.0 -13.1 144.0 218.2" width="144" height="218">
+<rect x="48.0" y="-13.1" width="144.0" height="218.2" fill="white"/>
+<rect x="60" y="60" width="120" height="70" rx="4" stroke="#212529" fill="#e7f5ff" stroke-width="1.6"/>
+<text x="120" y="86" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">2¹⁰ × 8</text>
+<text x="120" y="112" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">ROM</text>
+<line x1="120" y1="20" x2="120" y2="60" stroke="#212529" stroke-width="1.4"/>
+<path d="M120,60 L116.2,52.9 L123.8,52.9 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<text x="120" y="8" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">입력</text>
+<line x1="120" y1="130" x2="120" y2="170" stroke="#212529" stroke-width="1.4"/>
+<path d="M120,170 L116.2,162.9 L123.8,162.9 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<text x="120" y="184" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">출력</text>
+</svg>

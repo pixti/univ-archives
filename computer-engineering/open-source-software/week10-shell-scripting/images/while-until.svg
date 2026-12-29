@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8.0 -3.2 682.0 261.9" width="682" height="262">
+<rect x="8.0" y="-3.2" width="682.0" height="261.9" fill="white"/>
+<text x="140" y="20" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">while</text>
+<path d="M140,54 L210,90 L140,126 L70,90 Z" stroke="#1c7ed6" stroke-width="1.6" fill="white" stroke-linejoin="round"/>
+<text x="140" y="90" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">[ 조건식 ]</text>
+<line x1="140" y1="40" x2="140" y2="54" stroke="#212529" stroke-width="1.4"/>
+<path d="M140,54 L136.2,46.9 L143.8,46.9 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<rect x="80" y="170" width="120" height="40" rx="6" stroke="#1c7ed6" fill="white" stroke-width="1.5"/>
+<text x="140.0" y="190.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">문장들</text>
+<line x1="140" y1="126" x2="140" y2="170" stroke="#1c7ed6" stroke-width="1.4"/>
+<path d="M140,170 L136.2,162.9 L143.8,162.9 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<text x="148" y="148.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">참</text>
+<path d="M80,190 L20,190 L20,90 L70,90" stroke="#1c7ed6" stroke-width="1.4" fill="none" stroke-linejoin="round"/>
+<line x1="50" y1="90" x2="70" y2="90" stroke="#1c7ed6" stroke-width="1.4"/>
+<path d="M70,90 L62.9,93.8 L62.9,86.2 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<line x1="210" y1="90" x2="290" y2="90" stroke="#868e96" stroke-width="1.4"/>
+<path d="M290,90 L282.9,93.8 L282.9,86.2 Z" stroke="#868e96" stroke-width="1" fill="#868e96" stroke-linejoin="round"/>
+<text x="250.0" y="79" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">거짓</text>
+<text x="290" y="110" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="end" dominant-baseline="central" fill="#868e96" font-weight="normal">done 다음</text>
+<text x="520" y="20" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">until</text>
+<path d="M520,54 L590,90 L520,126 L450,90 Z" stroke="#e8590c" stroke-width="1.6" fill="white" stroke-linejoin="round"/>
+<text x="520" y="90" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">[ 조건식 ]</text>
+<line x1="520" y1="40" x2="520" y2="54" stroke="#212529" stroke-width="1.4"/>
+<path d="M520,54 L516.2,46.9 L523.8,46.9 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<rect x="460" y="170" width="120" height="40" rx="6" stroke="#e8590c" fill="white" stroke-width="1.5"/>
+<text x="520.0" y="190.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">문장들</text>
+<line x1="520" y1="126" x2="520" y2="170" stroke="#e8590c" stroke-width="1.4"/>
+<path d="M520,170 L516.2,162.9 L523.8,162.9 Z" stroke="#e8590c" stroke-width="1" fill="#e8590c" stroke-linejoin="round"/>
+<text x="528" y="148.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="normal">거짓</text>
+<path d="M460,190 L400,190 L400,90 L450,90" stroke="#e8590c" stroke-width="1.4" fill="none" stroke-linejoin="round"/>
+<line x1="430" y1="90" x2="450" y2="90" stroke="#e8590c" stroke-width="1.4"/>
+<path d="M450,90 L442.9,93.8 L442.9,86.2 Z" stroke="#e8590c" stroke-width="1" fill="#e8590c" stroke-linejoin="round"/>
+<line x1="590" y1="90" x2="670" y2="90" stroke="#868e96" stroke-width="1.4"/>
+<path d="M670,90 L662.9,93.8 L662.9,86.2 Z" stroke="#868e96" stroke-width="1" fill="#868e96" stroke-linejoin="round"/>
+<text x="630.0" y="79" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">참</text>
+<text x="670" y="110" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="end" dominant-baseline="central" fill="#868e96" font-weight="normal">done 다음</text>
+<text x="140" y="238" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">참인 동안 반복 (계속할 조건)</text>
+<text x="520" y="238" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="normal">거짓인 동안 반복 (멈출 조건)</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="35.4 8.0 386.6 218.0" width="387" height="218">
+<rect x="35.4" y="8.0" width="386.6" height="218.0" fill="white"/>
+<text x="66" y="37.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">CP</text>
+<path d="M80.0,54.0 L210.0,54.0 L240.0,20.0 L310.0,20.0 L340.0,54.0 L410.0,54.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="66" y="117.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">D</text>
+<path d="M80.0,134.0 L120.0,134.0 L145.0,100.0 L240.0,100.0 L270.0,134.0 L410.0,134.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="66" y="197.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">Q</text>
+<path d="M80.0,214.0 L270.0,214.0 L295.0,180.0 L410.0,180.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+</svg>

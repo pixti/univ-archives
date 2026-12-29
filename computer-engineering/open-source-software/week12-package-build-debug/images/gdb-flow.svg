@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="2.8 8.0 689.8 304.0" width="690" height="304">
+<rect x="2.8" y="8.0" width="689.8" height="304.0" fill="white"/>
+<rect x="20" y="20" width="120" height="54" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.4"/>
+<text x="80" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">gcc -g</text>
+<text x="80" y="60" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">디버깅 정보 포함</text>
+<line x1="140" y1="47" x2="170" y2="47" stroke="#212529" stroke-width="1.4"/>
+<path d="M170,47 L162.9,50.8 L162.9,43.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<rect x="170" y="20" width="120" height="54" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.4"/>
+<text x="230" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">gdb long</text>
+<text x="230" y="60" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">로딩</text>
+<line x1="290" y1="47" x2="320" y2="47" stroke="#212529" stroke-width="1.4"/>
+<path d="M320,47 L312.9,50.8 L312.9,43.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<rect x="320" y="20" width="120" height="54" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.4"/>
+<text x="380" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">b 10</text>
+<text x="380" y="60" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">중단점</text>
+<line x1="440" y1="47" x2="470" y2="47" stroke="#212529" stroke-width="1.4"/>
+<path d="M470,47 L462.9,50.8 L462.9,43.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<rect x="470" y="20" width="120" height="54" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.4"/>
+<text x="530" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">r</text>
+<text x="530" y="60" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">실행</text>
+<rect x="470" y="110" width="140" height="50" rx="6" stroke="#e8590c" fill="#fff4e6" stroke-width="1.5"/>
+<text x="540.0" y="135.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">중단점에서 멈춤</text>
+<line x1="530" y1="74" x2="540" y2="110" stroke="#212529" stroke-width="1.4"/>
+<path d="M540,110 L534.5,104.2 L541.7,102.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<path d="M610,125 Q650.0,137.5 610,150" stroke="#e8590c" stroke-width="1.5" fill="none"/>
+<path d="M610,150 L615.6,144.3 L617.9,151.5 Z" stroke="#e8590c" stroke-width="1" fill="#e8590c" stroke-linejoin="round"/>
+<text x="620" y="178" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="normal">c (다음 중단점까지)</text>
+<rect x="230" y="110" width="160" height="50" rx="6" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="310.0" y="126.25" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">n / s</text>
+<text x="310.0" y="143.75" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">한 줄씩 실행</text>
+<rect x="20" y="110" width="140" height="50" rx="6" stroke="#7048e8" fill="#f3f0ff" stroke-width="1.5"/>
+<text x="90.0" y="126.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">p 변수  · info locals</text>
+<text x="90.0" y="143.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">값 확인</text>
+<line x1="470" y1="135" x2="390" y2="135" stroke="#212529" stroke-width="1.4"/>
+<path d="M390,135 L397.1,131.2 L397.1,138.8 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<line x1="230" y1="127" x2="160" y2="127" stroke="#7048e8" stroke-width="1.4"/>
+<path d="M160,127 L167.1,123.2 L167.1,130.8 Z" stroke="#7048e8" stroke-width="1" fill="#7048e8" stroke-linejoin="round"/>
+<line x1="160" y1="145" x2="230" y2="145" stroke="#2f9e44" stroke-width="1.4"/>
+<path d="M230,145 L222.9,148.8 L222.9,141.2 Z" stroke="#2f9e44" stroke-width="1" fill="#2f9e44" stroke-linejoin="round"/>
+<rect x="20" y="190" width="610" height="110" rx="8" stroke="#495057" fill="white" stroke-width="1.2"/>
+<text x="40" y="212" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">현재 줄:  copy(line, longest);</text>
+<rect x="40" y="230" width="260" height="54" rx="6" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="170.0" y="248.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">n (next)</text>
+<text x="170.0" y="265.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">함수 호출을 한 줄로 실행하고 다음 줄로</text>
+<rect x="340" y="230" width="270" height="54" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="475.0" y="248.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">s (step)</text>
+<text x="475.0" y="265.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">copy() 함수 안의 첫 줄로 들어간다</text>
+</svg>

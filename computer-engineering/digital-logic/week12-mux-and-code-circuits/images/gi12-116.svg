@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30.0 -12.0 170.0 174.0" width="170" height="174">
+<rect x="30.0" y="-12.0" width="170.0" height="174.0" fill="white"/>
+<rect x="60" y="0" width="110" height="150" rx="3" stroke="#212529" fill="#e7f5ff" stroke-width="1.6"/>
+<line x1="42" y1="37.5" x2="60" y2="37.5" stroke="#212529" stroke-width="1.6"/>
+<text x="66" y="37.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">A</text>
+<line x1="42" y1="75.0" x2="60" y2="75.0" stroke="#212529" stroke-width="1.6"/>
+<text x="66" y="75.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">B</text>
+<line x1="42" y1="112.5" x2="60" y2="112.5" stroke="#212529" stroke-width="1.6"/>
+<text x="66" y="112.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">E</text>
+<line x1="179" y1="30.0" x2="188" y2="30.0" stroke="#212529" stroke-width="1.6"/>
+<circle cx="174.5" cy="30.0" r="4.5" stroke="#212529" fill="white" stroke-width="1.4"/>
+<text x="164" y="30.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">D₀</text>
+<line x1="179" y1="60.0" x2="188" y2="60.0" stroke="#212529" stroke-width="1.6"/>
+<circle cx="174.5" cy="60.0" r="4.5" stroke="#212529" fill="white" stroke-width="1.4"/>
+<text x="164" y="60.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">D₁</text>
+<line x1="179" y1="90.0" x2="188" y2="90.0" stroke="#212529" stroke-width="1.6"/>
+<circle cx="174.5" cy="90.0" r="4.5" stroke="#212529" fill="white" stroke-width="1.4"/>
+<text x="164" y="90.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">D₂</text>
+<line x1="179" y1="120.0" x2="188" y2="120.0" stroke="#212529" stroke-width="1.6"/>
+<circle cx="174.5" cy="120.0" r="4.5" stroke="#212529" fill="white" stroke-width="1.4"/>
+<text x="164" y="120.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">D₃</text>
+<text x="115.0" y="65.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">2×4</text>
+<text x="115.0" y="84.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">디코더</text>
+</svg>

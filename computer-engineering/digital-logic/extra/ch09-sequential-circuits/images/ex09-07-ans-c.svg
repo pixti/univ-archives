@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-307.4 -20.5 466.0 372.5" width="466" height="372">
+<rect x="-307.4" y="-20.5" width="466.0" height="372.5" fill="white"/>
+<rect x="0" y="0" width="70" height="150" rx="3" stroke="#212529" fill="#e7f5ff" stroke-width="1.6"/>
+<line x1="-22" y1="37.5" x2="0" y2="37.5" stroke="#212529" stroke-width="1.6"/>
+<text x="7" y="37.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-style="italic">D<tspan font-size="10.1" dy="4">A</tspan></text>
+<path d="M0,105.5 L11,112.5 L0,119.5" stroke="#212529" stroke-width="1.4" fill="none" stroke-linejoin="round"/>
+<line x1="-22" y1="112.5" x2="0" y2="112.5" stroke="#212529" stroke-width="1.6"/>
+<line x1="70" y1="37.5" x2="92" y2="37.5" stroke="#212529" stroke-width="1.6"/>
+<text x="63" y="37.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">A</text>
+<rect x="0" y="190" width="70" height="150" rx="3" stroke="#212529" fill="#e7f5ff" stroke-width="1.6"/>
+<line x1="-22" y1="227.5" x2="0" y2="227.5" stroke="#212529" stroke-width="1.6"/>
+<text x="7" y="227.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-style="italic">D<tspan font-size="10.1" dy="4">B</tspan></text>
+<path d="M0,295.5 L11,302.5 L0,309.5" stroke="#212529" stroke-width="1.4" fill="none" stroke-linejoin="round"/>
+<line x1="-22" y1="302.5" x2="0" y2="302.5" stroke="#212529" stroke-width="1.6"/>
+<line x1="70" y1="227.5" x2="92" y2="227.5" stroke="#212529" stroke-width="1.6"/>
+<text x="63" y="227.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">B</text>
+<path d="M-92,17.5 Q-62.0,17.5 -42,37.5 Q-62.0,57.5 -92,57.5 Q-80.0,37.5 -92,17.5 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<line x1="-106" y1="30.833333333333336" x2="-86.66666666666667" y2="30.833333333333336" stroke="#212529" stroke-width="1.6"/>
+<line x1="-106" y1="44.16666666666667" x2="-86.66666666666667" y2="44.16666666666667" stroke="#212529" stroke-width="1.6"/>
+<line x1="-42" y1="37.5" x2="-28" y2="37.5" stroke="#212529" stroke-width="1.6"/>
+<path d="M-28.0,37.5 L-22.0,37.5" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M-212,-8.5 L-182.0,-8.5 A20.0,20.0 0 0 1 -182.0,31.5 L-212,31.5 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<line x1="-226" y1="4.833333333333334" x2="-212" y2="4.833333333333334" stroke="#212529" stroke-width="1.6"/>
+<line x1="-226" y1="18.166666666666668" x2="-212" y2="18.166666666666668" stroke="#212529" stroke-width="1.6"/>
+<line x1="-162" y1="11.5" x2="-148" y2="11.5" stroke="#212529" stroke-width="1.6"/>
+<path d="M-148.0,11.5 L-118.0,11.5 L-118.0,30.8 L-106.0,30.8" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<line x1="-250" y1="4.833333333333334" x2="-226" y2="4.833333333333334" stroke="#212529" stroke-width="1.6"/>
+<text x="-256" y="4.833333333333334" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">x̅</text>
+<line x1="-250" y1="18.166666666666668" x2="-226" y2="18.166666666666668" stroke="#212529" stroke-width="1.6"/>
+<text x="-256" y="18.166666666666668" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">y</text>
+<path d="M-212,43.5 L-182.0,43.5 A20.0,20.0 0 0 1 -182.0,83.5 L-212,83.5 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<line x1="-226" y1="56.833333333333336" x2="-212" y2="56.833333333333336" stroke="#212529" stroke-width="1.6"/>
+<line x1="-226" y1="70.16666666666667" x2="-212" y2="70.16666666666667" stroke="#212529" stroke-width="1.6"/>
+<line x1="-162" y1="63.5" x2="-148" y2="63.5" stroke="#212529" stroke-width="1.6"/>
+<path d="M-148.0,63.5 L-118.0,63.5 L-118.0,44.2 L-106.0,44.2" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<line x1="-250" y1="56.833333333333336" x2="-226" y2="56.833333333333336" stroke="#212529" stroke-width="1.6"/>
+<text x="-256" y="56.833333333333336" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">x</text>
+<line x1="-250" y1="70.16666666666667" x2="-226" y2="70.16666666666667" stroke="#212529" stroke-width="1.6"/>
+<text x="-256" y="70.16666666666667" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">A</text>
+<path d="M-92,207.5 Q-62.0,207.5 -42,227.5 Q-62.0,247.5 -92,247.5 Q-80.0,227.5 -92,207.5 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<line x1="-106" y1="220.83333333333334" x2="-86.66666666666667" y2="220.83333333333334" stroke="#212529" stroke-width="1.6"/>
+<line x1="-106" y1="234.16666666666666" x2="-86.66666666666667" y2="234.16666666666666" stroke="#212529" stroke-width="1.6"/>
+<line x1="-42" y1="227.5" x2="-28" y2="227.5" stroke="#212529" stroke-width="1.6"/>
+<path d="M-28.0,227.5 L-22.0,227.5" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M-212,181.5 L-182.0,181.5 A20.0,20.0 0 0 1 -182.0,221.5 L-212,221.5 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<line x1="-226" y1="194.83333333333334" x2="-212" y2="194.83333333333334" stroke="#212529" stroke-width="1.6"/>
+<line x1="-226" y1="208.16666666666666" x2="-212" y2="208.16666666666666" stroke="#212529" stroke-width="1.6"/>
+<line x1="-162" y1="201.5" x2="-148" y2="201.5" stroke="#212529" stroke-width="1.6"/>
+<path d="M-148.0,201.5 L-118.0,201.5 L-118.0,220.8 L-106.0,220.8" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<line x1="-250" y1="194.83333333333334" x2="-226" y2="194.83333333333334" stroke="#212529" stroke-width="1.6"/>
+<text x="-256" y="194.83333333333334" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">x̅</text>
+<line x1="-250" y1="208.16666666666666" x2="-226" y2="208.16666666666666" stroke="#212529" stroke-width="1.6"/>
+<text x="-256" y="208.16666666666666" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">B</text>
+<path d="M-212,233.5 L-182.0,233.5 A20.0,20.0 0 0 1 -182.0,273.5 L-212,273.5 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<line x1="-226" y1="246.83333333333334" x2="-212" y2="246.83333333333334" stroke="#212529" stroke-width="1.6"/>
+<line x1="-226" y1="260.1666666666667" x2="-212" y2="260.1666666666667" stroke="#212529" stroke-width="1.6"/>
+<line x1="-162" y1="253.5" x2="-148" y2="253.5" stroke="#212529" stroke-width="1.6"/>
+<path d="M-148.0,253.5 L-118.0,253.5 L-118.0,234.2 L-106.0,234.2" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<line x1="-250" y1="246.83333333333334" x2="-226" y2="246.83333333333334" stroke="#212529" stroke-width="1.6"/>
+<text x="-256" y="246.83333333333334" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">x</text>
+<line x1="-250" y1="260.1666666666667" x2="-226" y2="260.1666666666667" stroke="#212529" stroke-width="1.6"/>
+<text x="-256" y="260.1666666666667" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">A</text>
+<line x1="92" y1="37.5" x2="116" y2="37.5" stroke="#212529" stroke-width="1.6"/>
+<line x1="92" y1="227.5" x2="132" y2="227.5" stroke="#212529" stroke-width="1.6"/>
+<text x="138" y="227.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">F</text>
+<line x1="-272" y1="112.5" x2="-22" y2="112.5" stroke="#212529" stroke-width="1.6"/>
+<text x="-278" y="112.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">CP</text>
+<line x1="-272" y1="302.5" x2="-22" y2="302.5" stroke="#212529" stroke-width="1.6"/>
+<text x="-278" y="302.5" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">CP</text>
+</svg>

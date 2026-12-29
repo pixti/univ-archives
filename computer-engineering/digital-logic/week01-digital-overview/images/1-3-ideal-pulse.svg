@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="3.8 -17.1 578.2 202.2" width="578" height="202">
+<rect x="3.8" y="-17.1" width="578.2" height="202.2" fill="white"/>
+<path d="M60.0,120.0 L120.0,120.0 L120.0,60.0 L270.0,60.0 L270.0,120.0 L360.0,120.0 L360.0,60.0 L510.0,60.0 L510.0,120.0 L570.0,120.0" stroke="#1c7ed6" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<text x="48" y="60" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">High</text>
+<text x="48" y="120" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">Low</text>
+<line x1="120" y1="14" x2="120" y2="52" stroke="#e8590c" stroke-width="1.4"/>
+<path d="M120,52 L116.2,44.9 L123.8,44.9 Z" stroke="#e8590c" stroke-width="1" fill="#e8590c" stroke-linejoin="round"/>
+<text x="120" y="4" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="normal">상승 에지</text>
+<line x1="270" y1="14" x2="270" y2="52" stroke="#e8590c" stroke-width="1.4"/>
+<path d="M270,52 L266.2,44.9 L273.8,44.9 Z" stroke="#e8590c" stroke-width="1" fill="#e8590c" stroke-linejoin="round"/>
+<text x="270" y="4" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="normal">하강 에지</text>
+<line x1="120" y1="78" x2="270" y2="78" stroke="#212529" stroke-width="1.4"/>
+<path d="M270,78 L263.8,81.3 L263.8,74.7 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<path d="M120,78 L126.2,74.7 L126.2,81.3 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<text x="195.0" y="67" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">tw (펄스 폭)</text>
+<line x1="120" y1="146" x2="360" y2="146" stroke="#2f9e44" stroke-width="1.4"/>
+<path d="M360,146 L353.8,149.3 L353.8,142.7 Z" stroke="#2f9e44" stroke-width="1" fill="#2f9e44" stroke-linejoin="round"/>
+<path d="M120,146 L126.2,142.7 L126.2,149.3 Z" stroke="#2f9e44" stroke-width="1" fill="#2f9e44" stroke-linejoin="round"/>
+<text x="240.0" y="164" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="normal">T (주기)</text>
+</svg>

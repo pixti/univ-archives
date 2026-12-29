@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8.0 -7.4 669.2 135.4" width="669" height="135">
+<rect x="8.0" y="-7.4" width="669.2" height="135.4" fill="white"/>
+<text x="20" y="14" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13.5" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="bold">int[] myArray2 = myArray1;   (레퍼런스 복사)</text>
+<rect x="20" y="34" width="100" height="32" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="70.0" y="50.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">myArray1</text>
+<circle cx="120" cy="50" r="4" stroke="#1c7ed6" fill="#1c7ed6" stroke-width="1"/>
+<line x1="120" y1="50" x2="240" y2="76" stroke="#1c7ed6" stroke-width="1.4"/>
+<path d="M240,76 L232.3,78.2 L233.9,70.8 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<rect x="20" y="84" width="100" height="32" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="70.0" y="100.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">myArray2</text>
+<circle cx="120" cy="100" r="4" stroke="#1c7ed6" fill="#1c7ed6" stroke-width="1"/>
+<line x1="120" y1="100" x2="240" y2="76" stroke="#1c7ed6" stroke-width="1.4"/>
+<path d="M240,76 L233.8,81.1 L232.3,73.7 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<rect x="240" y="59" width="46" height="34" rx="0" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="263.0" y="76.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">1</text>
+<rect x="286" y="59" width="46" height="34" rx="0" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="309.0" y="76.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">0</text>
+<rect x="332" y="59" width="46" height="34" rx="0" stroke="#2f9e44" fill="#ebfbee" stroke-width="1.5"/>
+<text x="355.0" y="76.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">3</text>
+<text x="390" y="80" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="normal">배열 객체는 1개 → myArray2[1] = 0 이면</text>
+<text x="390" y="98" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="normal">myArray1[1] 도 0</text>
+</svg>

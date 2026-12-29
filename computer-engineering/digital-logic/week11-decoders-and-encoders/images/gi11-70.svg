@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10.7 -2.0 534.4 468.0" width="534" height="468">
+<rect x="-10.7" y="-2.0" width="534.4" height="468.0" fill="white"/>
+<path d="M50,10.0 L86.0,30 L50,50.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<circle cx="90.5" cy="30" r="4.5" stroke="#212529" fill="white" stroke-width="1.6"/>
+<line x1="36" y1="30" x2="50" y2="30" stroke="#212529" stroke-width="1.6"/>
+<line x1="95.0" y1="30" x2="109.0" y2="30" stroke="#212529" stroke-width="1.6"/>
+<path d="M16.0,30.0 L36.0,30.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="10" y="30" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">A</text>
+<path d="M109.0,30.0 L140.0,30.0 L140.0,278.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M220,10.0 L256.0,30 L220,50.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<circle cx="260.5" cy="30" r="4.5" stroke="#212529" fill="white" stroke-width="1.6"/>
+<line x1="206" y1="30" x2="220" y2="30" stroke="#212529" stroke-width="1.6"/>
+<line x1="265.0" y1="30" x2="279.0" y2="30" stroke="#212529" stroke-width="1.6"/>
+<path d="M140.0,30.0 L206.0,30.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="140" cy="30" r="3.2" stroke="#212529" fill="#212529" stroke-width="1"/>
+<path d="M279.0,30.0 L290.0,30.0 L290.0,418.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M50,70.0 L86.0,90 L50,110.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<circle cx="90.5" cy="90" r="4.5" stroke="#212529" fill="white" stroke-width="1.6"/>
+<line x1="36" y1="90" x2="50" y2="90" stroke="#212529" stroke-width="1.6"/>
+<line x1="95.0" y1="90" x2="109.0" y2="90" stroke="#212529" stroke-width="1.6"/>
+<path d="M16.0,90.0 L36.0,90.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="10" y="90" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">B</text>
+<path d="M109.0,90.0 L160.0,90.0 L160.0,360.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M220,70.0 L256.0,90 L220,110.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<circle cx="260.5" cy="90" r="4.5" stroke="#212529" fill="white" stroke-width="1.6"/>
+<line x1="206" y1="90" x2="220" y2="90" stroke="#212529" stroke-width="1.6"/>
+<line x1="265.0" y1="90" x2="279.0" y2="90" stroke="#212529" stroke-width="1.6"/>
+<path d="M160.0,90.0 L206.0,90.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="160" cy="90" r="3.2" stroke="#212529" fill="#212529" stroke-width="1"/>
+<path d="M279.0,90.0 L310.0,90.0 L310.0,430.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M50,130.0 L86.0,150 L50,170.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<circle cx="90.5" cy="150" r="4.5" stroke="#212529" fill="white" stroke-width="1.6"/>
+<line x1="36" y1="150" x2="50" y2="150" stroke="#212529" stroke-width="1.6"/>
+<line x1="95.0" y1="150" x2="109.0" y2="150" stroke="#212529" stroke-width="1.6"/>
+<path d="M16.0,150.0 L36.0,150.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="10" y="150" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">E</text>
+<path d="M109.0,150.0 L180.0,150.0 L180.0,442.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M380,196.0 L406.0,196.0 A24.0,24.0 0 0 1 406.0,244.0 L380,244.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<circle cx="434.5" cy="220" r="4.5" stroke="#212529" fill="white" stroke-width="1.6"/>
+<line x1="366" y1="208.0" x2="380" y2="208.0" stroke="#212529" stroke-width="1.6"/>
+<line x1="366" y1="220.0" x2="380" y2="220.0" stroke="#212529" stroke-width="1.6"/>
+<line x1="366" y1="232.0" x2="380" y2="232.0" stroke="#212529" stroke-width="1.6"/>
+<line x1="439" y1="220" x2="453" y2="220" stroke="#212529" stroke-width="1.6"/>
+<path d="M140.0,208.0 L366.0,208.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="140" cy="208.0" r="3.2" stroke="#212529" fill="#212529" stroke-width="1"/>
+<path d="M160.0,220.0 L366.0,220.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="160" cy="220.0" r="3.2" stroke="#212529" fill="#212529" stroke-width="1"/>
+<path d="M180.0,232.0 L366.0,232.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="180" cy="232.0" r="3.2" stroke="#212529" fill="#212529" stroke-width="1"/>
+<path d="M453.0,220.0 L483.0,220.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="489" y="220" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">D₀</text>
+<path d="M380,266.0 L406.0,266.0 A24.0,24.0 0 0 1 406.0,314.0 L380,314.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<circle cx="434.5" cy="290" r="4.5" stroke="#212529" fill="white" stroke-width="1.6"/>
+<line x1="366" y1="278.0" x2="380" y2="278.0" stroke="#212529" stroke-width="1.6"/>
+<line x1="366" y1="290.0" x2="380" y2="290.0" stroke="#212529" stroke-width="1.6"/>
+<line x1="366" y1="302.0" x2="380" y2="302.0" stroke="#212529" stroke-width="1.6"/>
+<line x1="439" y1="290" x2="453" y2="290" stroke="#212529" stroke-width="1.6"/>
+<path d="M140.0,278.0 L366.0,278.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M310.0,290.0 L366.0,290.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="310" cy="290.0" r="3.2" stroke="#212529" fill="#212529" stroke-width="1"/>
+<path d="M180.0,302.0 L366.0,302.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="180" cy="302.0" r="3.2" stroke="#212529" fill="#212529" stroke-width="1"/>
+<path d="M453.0,290.0 L483.0,290.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="489" y="290" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">D₁</text>
+<path d="M380,336.0 L406.0,336.0 A24.0,24.0 0 0 1 406.0,384.0 L380,384.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<circle cx="434.5" cy="360" r="4.5" stroke="#212529" fill="white" stroke-width="1.6"/>
+<line x1="366" y1="348.0" x2="380" y2="348.0" stroke="#212529" stroke-width="1.6"/>
+<line x1="366" y1="360.0" x2="380" y2="360.0" stroke="#212529" stroke-width="1.6"/>
+<line x1="366" y1="372.0" x2="380" y2="372.0" stroke="#212529" stroke-width="1.6"/>
+<line x1="439" y1="360" x2="453" y2="360" stroke="#212529" stroke-width="1.6"/>
+<path d="M290.0,348.0 L366.0,348.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="290" cy="348.0" r="3.2" stroke="#212529" fill="#212529" stroke-width="1"/>
+<path d="M160.0,360.0 L366.0,360.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M180.0,372.0 L366.0,372.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="180" cy="372.0" r="3.2" stroke="#212529" fill="#212529" stroke-width="1"/>
+<path d="M453.0,360.0 L483.0,360.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="489" y="360" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">D₂</text>
+<path d="M380,406.0 L406.0,406.0 A24.0,24.0 0 0 1 406.0,454.0 L380,454.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<circle cx="434.5" cy="430" r="4.5" stroke="#212529" fill="white" stroke-width="1.6"/>
+<line x1="366" y1="418.0" x2="380" y2="418.0" stroke="#212529" stroke-width="1.6"/>
+<line x1="366" y1="430.0" x2="380" y2="430.0" stroke="#212529" stroke-width="1.6"/>
+<line x1="366" y1="442.0" x2="380" y2="442.0" stroke="#212529" stroke-width="1.6"/>
+<line x1="439" y1="430" x2="453" y2="430" stroke="#212529" stroke-width="1.6"/>
+<path d="M290.0,418.0 L366.0,418.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M310.0,430.0 L366.0,430.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M180.0,442.0 L366.0,442.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M453.0,430.0 L483.0,430.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="489" y="430" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">D₃</text>
+</svg>

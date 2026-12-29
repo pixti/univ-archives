@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8.0 8.0 384.0 94.0" width="384" height="94">
+<rect x="8.0" y="8.0" width="384.0" height="94.0" fill="white"/>
+<rect x="240" y="20" width="70" height="34" rx="4" stroke="#212529" fill="#f8f9fa" stroke-width="1.6"/>
+<text x="275.0" y="37.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">AND</text>
+<rect x="130" y="60" width="70" height="30" rx="4" stroke="#212529" fill="#f8f9fa" stroke-width="1.6"/>
+<text x="165.0" y="75.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">NOT</text>
+<text x="20" y="30" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">0111₍₂₎</text>
+<text x="20" y="75" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">0101₍₂₎</text>
+<line x1="85" y1="30" x2="240" y2="30" stroke="#212529" stroke-width="1.4"/>
+<path d="M240,30 L232.9,33.8 L232.9,26.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<line x1="85" y1="75" x2="130" y2="75" stroke="#212529" stroke-width="1.4"/>
+<path d="M130,75 L122.9,78.8 L122.9,71.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<path d="M200.0,75.0 L220.0,75.0 L220.0,45.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<line x1="220" y1="45" x2="240" y2="45" stroke="#212529" stroke-width="1.4"/>
+<path d="M240,45 L232.9,48.8 L232.9,41.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<line x1="310" y1="37" x2="345" y2="37" stroke="#212529" stroke-width="1.4"/>
+<path d="M345,37 L337.9,40.8 L337.9,33.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<text x="352" y="37" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">출력</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="49.4 -20.4 392.9 144.8" width="393" height="145">
+<rect x="49.4" y="-20.4" width="392.9" height="144.8" fill="white"/>
+<path d="M90.0,34.0 L118.0,34.0 L118.0,0.0 L146.0,0.0 L146.0,34.0 L174.0,34.0 L174.0,0.0 L202.0,0.0 L202.0,34.0 L230.0,34.0 L230.0,0.0 L258.0,0.0 L258.0,34.0 L286.0,34.0 L286.0,0.0 L314.0,0.0 L314.0,34.0 L342.0,34.0 L342.0,0.0 L370.0,0.0 L370.0,34.0 L398.0,34.0" stroke="#1c7ed6" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<text x="80" y="17.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">Vi</text>
+<path d="M90.0,70.0 L118.0,70.0 L118.0,104.0 L146.0,104.0 L146.0,70.0 L174.0,70.0 L174.0,104.0 L202.0,104.0 L202.0,70.0 L230.0,70.0 L230.0,104.0 L258.0,104.0 L258.0,70.0 L286.0,70.0 L286.0,104.0 L314.0,104.0 L314.0,70.0 L342.0,70.0 L342.0,104.0 L370.0,104.0 L370.0,70.0 L398.0,70.0" stroke="#e8590c" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<text x="80" y="87.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">Vo</text>
+<text x="408" y="0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">+5V</text>
+<text x="408" y="34" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">0V</text>
+<text x="408" y="70" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">+5V</text>
+<text x="408" y="104" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">0V</text>
+</svg>

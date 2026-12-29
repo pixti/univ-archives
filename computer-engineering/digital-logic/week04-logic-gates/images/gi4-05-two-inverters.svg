@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4.0 13.0 280.0 69.4" width="280" height="69">
+<rect x="-4.0" y="13.0" width="280.0" height="69.4" fill="white"/>
+<path d="M70,25.0 L97.0,40 L70,55.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<circle cx="101.5" cy="40" r="4.5" stroke="#212529" fill="white" stroke-width="1.6"/>
+<line x1="56" y1="40" x2="70" y2="40" stroke="#212529" stroke-width="1.6"/>
+<line x1="106.0" y1="40" x2="120.0" y2="40" stroke="#212529" stroke-width="1.6"/>
+<path d="M150,25.0 L177.0,40 L150,55.0 Z" stroke="#212529" stroke-width="1.8" fill="white" stroke-linejoin="round"/>
+<circle cx="181.5" cy="40" r="4.5" stroke="#212529" fill="white" stroke-width="1.6"/>
+<line x1="136" y1="40" x2="150" y2="40" stroke="#212529" stroke-width="1.6"/>
+<line x1="186.0" y1="40" x2="200.0" y2="40" stroke="#212529" stroke-width="1.6"/>
+<path d="M30.0,40.0 L56.0,40.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="23" y="40" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal" font-style="italic">X</text>
+<text x="20" y="62" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">입력</text>
+<path d="M120.0,40.0 L136.0,40.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M200.0,40.0 L230.0,40.0" stroke="#212529" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="238" y="40" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">출력</text>
+</svg>

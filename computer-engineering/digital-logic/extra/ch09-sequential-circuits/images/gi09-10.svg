@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-26.0 -12.0 402.0 158.0" width="402" height="158">
+<rect x="-26.0" y="-12.0" width="402.0" height="158.0" fill="white"/>
+<rect x="100" y="0" width="150" height="50" rx="3" stroke="#212529" fill="#e7f5ff" stroke-width="1.6"/>
+<text x="175.0" y="25.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">조합논리회로</text>
+<rect x="100" y="90" width="150" height="44" rx="3" stroke="#212529" fill="#e7f5ff" stroke-width="1.6"/>
+<text x="175.0" y="112.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">기억요소</text>
+<line x1="20" y1="25" x2="100" y2="25" stroke="#212529" stroke-width="1.4"/>
+<path d="M100,25 L92.9,28.8 L92.9,21.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<text x="14" y="25" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">입력</text>
+<line x1="250" y1="25" x2="330" y2="25" stroke="#212529" stroke-width="1.4"/>
+<path d="M330,25 L322.9,28.8 L322.9,21.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<text x="336" y="25" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">출력</text>
+<line x1="250" y1="38" x2="280" y2="38" stroke="#212529" stroke-width="1.4"/>
+<line x1="280" y1="38" x2="280" y2="112" stroke="#212529" stroke-width="1.4"/>
+<line x1="280" y1="112" x2="250" y2="112" stroke="#212529" stroke-width="1.4"/>
+<path d="M250,112 L257.1,108.2 L257.1,115.8 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+<line x1="100" y1="112" x2="70" y2="112" stroke="#212529" stroke-width="1.4"/>
+<line x1="70" y1="112" x2="70" y2="38" stroke="#212529" stroke-width="1.4"/>
+<line x1="70" y1="38" x2="100" y2="38" stroke="#212529" stroke-width="1.4"/>
+<path d="M100,38 L92.9,41.8 L92.9,34.2 Z" stroke="#212529" stroke-width="1" fill="#212529" stroke-linejoin="round"/>
+</svg>

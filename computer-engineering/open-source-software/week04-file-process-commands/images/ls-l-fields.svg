@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5.9 6.0 674.9 166.5" width="675" height="166">
+<rect x="-5.9" y="6.0" width="674.9" height="166.5" fill="white"/>
+<rect x="10" y="18" width="614" height="44" rx="6" stroke="#495057" fill="#f8f9fa" stroke-width="1.2"/>
+<text x="35.0" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="19" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">-</text>
+<line x1="35.0" y1="58" x2="35.0" y2="72" stroke="#e8590c" stroke-width="1.2"/>
+<text x="35.0" y="82" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="normal">파일 종류</text>
+<text x="115.0" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="19" text-anchor="middle" dominant-baseline="central" fill="#7048e8" font-weight="bold">rw-r--r--</text>
+<line x1="115.0" y1="58" x2="115.0" y2="98" stroke="#7048e8" stroke-width="1.2"/>
+<text x="115.0" y="108" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#7048e8" font-weight="normal">접근 권한</text>
+<text x="198.0" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="19" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">2</text>
+<line x1="198.0" y1="58" x2="198.0" y2="72" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="198.0" y="82" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">하드 링크 수</text>
+<text x="244.0" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="19" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">oss</text>
+<line x1="244.0" y1="58" x2="244.0" y2="98" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="244.0" y="108" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="normal">소유자</text>
+<text x="300.0" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="19" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">oss</text>
+<line x1="300.0" y1="58" x2="300.0" y2="72" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="300.0" y="82" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="normal">소속 그룹</text>
+<text x="356.0" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="19" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">221</text>
+<line x1="356.0" y1="58" x2="356.0" y2="98" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="356.0" y="108" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">크기(바이트)</text>
+<text x="459.0" y="40" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="bold">9월 20 15:15</text>
+<line x1="459.0" y1="58" x2="459.0" y2="72" stroke="#868e96" stroke-width="1.2"/>
+<text x="459.0" y="82" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">마지막 수정 시간</text>
+<text x="574.0" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="19" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">text1</text>
+<line x1="574.0" y1="58" x2="574.0" y2="98" stroke="#212529" stroke-width="1.2"/>
+<text x="574.0" y="108" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">파일명</text>
+<text x="20" y="150" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="bold">종류:</text>
+<text x="66" y="150" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="bold">-</text>
+<text x="82" y="150" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">일반 파일</text>
+<text x="161.5" y="150" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="bold">d</text>
+<text x="177.5" y="150" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">디렉터리</text>
+<text x="245.5" y="150" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="bold">l</text>
+<text x="261.5" y="150" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">심볼릭 링크</text>
+<text x="352.5" y="150" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="bold">b</text>
+<text x="368.5" y="150" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">블록 장치</text>
+<text x="448.0" y="150" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="bold">c</text>
+<text x="464.0" y="150" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">문자 장치</text>
+<text x="543.5" y="150" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="bold">p</text>
+<text x="559.5" y="150" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">파이프</text>
+<text x="616.0" y="150" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="15" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="bold">s</text>
+<text x="632.0" y="150" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">소켓</text>
+</svg>

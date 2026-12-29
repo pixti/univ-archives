@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-23.3 -8.0 429.3 102.0" width="429" height="102">
+<rect x="-23.3" y="-8.0" width="429.3" height="102.0" fill="white"/>
+<line x1="106" y1="4" x2="106" y2="82" stroke="#adb5bd" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="142" y1="4" x2="142" y2="82" stroke="#adb5bd" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="178" y1="4" x2="178" y2="82" stroke="#adb5bd" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="214" y1="4" x2="214" y2="82" stroke="#adb5bd" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="250" y1="4" x2="250" y2="82" stroke="#adb5bd" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="286" y1="4" x2="286" y2="82" stroke="#adb5bd" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="322" y1="4" x2="322" y2="82" stroke="#adb5bd" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="358" y1="4" x2="358" y2="82" stroke="#adb5bd" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="58" y="22.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">입력 클록</text>
+<line x1="70" y1="34" x2="106" y2="34" stroke="#212529" stroke-width="2"/>
+<line x1="106" y1="10" x2="142" y2="10" stroke="#212529" stroke-width="2"/>
+<line x1="106" y1="10" x2="106" y2="34" stroke="#212529" stroke-width="2"/>
+<line x1="142" y1="34" x2="178" y2="34" stroke="#212529" stroke-width="2"/>
+<line x1="142" y1="10" x2="142" y2="34" stroke="#212529" stroke-width="2"/>
+<line x1="178" y1="10" x2="214" y2="10" stroke="#212529" stroke-width="2"/>
+<line x1="178" y1="10" x2="178" y2="34" stroke="#212529" stroke-width="2"/>
+<line x1="214" y1="34" x2="250" y2="34" stroke="#212529" stroke-width="2"/>
+<line x1="214" y1="10" x2="214" y2="34" stroke="#212529" stroke-width="2"/>
+<line x1="250" y1="10" x2="286" y2="10" stroke="#212529" stroke-width="2"/>
+<line x1="250" y1="10" x2="250" y2="34" stroke="#212529" stroke-width="2"/>
+<line x1="286" y1="34" x2="322" y2="34" stroke="#212529" stroke-width="2"/>
+<line x1="286" y1="10" x2="286" y2="34" stroke="#212529" stroke-width="2"/>
+<line x1="322" y1="10" x2="358" y2="10" stroke="#212529" stroke-width="2"/>
+<line x1="322" y1="10" x2="322" y2="34" stroke="#212529" stroke-width="2"/>
+<line x1="358" y1="34" x2="394" y2="34" stroke="#212529" stroke-width="2"/>
+<line x1="358" y1="10" x2="358" y2="34" stroke="#212529" stroke-width="2"/>
+<text x="58" y="64.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">출력</text>
+<line x1="70" y1="76" x2="142" y2="76" stroke="#212529" stroke-width="2"/>
+<line x1="142" y1="52" x2="214" y2="52" stroke="#212529" stroke-width="2"/>
+<line x1="142" y1="52" x2="142" y2="76" stroke="#212529" stroke-width="2"/>
+<line x1="214" y1="76" x2="286" y2="76" stroke="#212529" stroke-width="2"/>
+<line x1="214" y1="52" x2="214" y2="76" stroke="#212529" stroke-width="2"/>
+<line x1="286" y1="52" x2="358" y2="52" stroke="#212529" stroke-width="2"/>
+<line x1="286" y1="52" x2="286" y2="76" stroke="#212529" stroke-width="2"/>
+<line x1="358" y1="76" x2="394" y2="76" stroke="#212529" stroke-width="2"/>
+<line x1="358" y1="52" x2="358" y2="76" stroke="#212529" stroke-width="2"/>
+</svg>

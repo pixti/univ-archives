@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-9.1 -7.4 713.1 180.2" width="713" height="180">
+<rect x="-9.1" y="-7.4" width="713.1" height="180.2" fill="white"/>
+<text x="150" y="14" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">기본형 : 값이 복사된다</text>
+<text x="40" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">main</text>
+<text x="240" y="40" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">swap(int a, int b)</text>
+<rect x="20" y="54" width="80" height="32" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="60.0" y="70.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">x = 5</text>
+<line x1="100" y1="70" x2="200" y2="70" stroke="#1c7ed6" stroke-width="1.4"/>
+<path d="M200,70 L192.9,73.8 L192.9,66.2 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<text x="150.0" y="59" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">복사</text>
+<rect x="200" y="54" width="110" height="32" rx="6" stroke="#868e96" fill="#f1f3f5" stroke-width="1.5"/>
+<text x="255.0" y="70.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">a : 5 → 3</text>
+<rect x="20" y="96" width="80" height="32" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="60.0" y="112.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">y = 3</text>
+<line x1="100" y1="112" x2="200" y2="112" stroke="#1c7ed6" stroke-width="1.4"/>
+<path d="M200,112 L192.9,115.8 L192.9,108.2 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<text x="150.0" y="101" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">복사</text>
+<rect x="200" y="96" width="110" height="32" rx="6" stroke="#868e96" fill="#f1f3f5" stroke-width="1.5"/>
+<text x="255.0" y="112.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">b : 3 → 5</text>
+<text x="150" y="152" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">바뀌는 것은 복사본뿐 → x = 5, y = 3 그대로</text>
+<text x="530" y="14" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">참조형(배열) : 참조가 복사된다</text>
+<rect x="400" y="54" width="110" height="32" rx="6" stroke="#1c7ed6" fill="#e7f5ff" stroke-width="1.5"/>
+<text x="455.0" y="70.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">main arr</text>
+<rect x="400" y="104" width="110" height="32" rx="6" stroke="#868e96" fill="#f1f3f5" stroke-width="1.5"/>
+<text x="455.0" y="120.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">swap arr</text>
+<circle cx="510" cy="70" r="4" stroke="#1c7ed6" fill="#1c7ed6" stroke-width="1"/>
+<line x1="510" y1="70" x2="580" y2="88" stroke="#1c7ed6" stroke-width="1.4"/>
+<path d="M580,88 L572.2,89.9 L574.1,82.6 Z" stroke="#1c7ed6" stroke-width="1" fill="#1c7ed6" stroke-linejoin="round"/>
+<circle cx="510" cy="120" r="4" stroke="#868e96" fill="#868e96" stroke-width="1"/>
+<line x1="510" y1="120" x2="580" y2="96" stroke="#868e96" stroke-width="1.4"/>
+<path d="M580,96 L574.5,101.8 L572.1,94.7 Z" stroke="#868e96" stroke-width="1" fill="#868e96" stroke-linejoin="round"/>
+<rect x="580" y="75" width="56" height="34" rx="0" stroke="#e8590c" fill="#fff4e6" stroke-width="1.5"/>
+<text x="608.0" y="92.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">5→3</text>
+<rect x="636" y="75" width="56" height="34" rx="0" stroke="#e8590c" fill="#fff4e6" stroke-width="1.5"/>
+<text x="664.0" y="92.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">3→5</text>
+<text x="530" y="152" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="normal">같은 배열 객체를 바꾸므로 main 에서도 3, 5</text>
+</svg>

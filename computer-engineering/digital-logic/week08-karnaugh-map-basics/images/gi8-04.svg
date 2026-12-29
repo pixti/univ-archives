@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12.0 -12.0 223.8 204.2" width="224" height="204">
+<rect x="-12.0" y="-12.0" width="223.8" height="204.2" fill="white"/>
+<g transform="translate(-4.0,1.1)"><line x1="6" y1="2" x2="56" y2="30" stroke="#868e96" stroke-width="1"/>
+<text x="52" y="8" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="end" dominant-baseline="central" fill="#868e96" font-weight="normal" font-style="italic">X₂</text>
+<text x="4" y="22" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal" font-style="italic">X₁</text>
+<text x="76.0" y="18" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">00</text>
+<text x="116.0" y="18" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">01</text>
+<text x="156.0" y="18" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">11</text>
+<text x="196.0" y="18" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">10</text>
+<text x="46" y="50.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">00</text>
+<text x="46" y="90.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">01</text>
+<text x="46" y="130.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">11</text>
+<text x="46" y="170.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="end" dominant-baseline="central" fill="#212529" font-weight="normal">10</text>
+<rect x="56" y="30" width="80" height="80" rx="0" stroke="#495057" fill="none" stroke-width="1.6"/>
+<line x1="56" y1="70" x2="136" y2="70" stroke="#adb5bd" stroke-width="0.8"/>
+<line x1="96" y1="30" x2="96" y2="110" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="76.0" y="50.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">1</text>
+<text x="116.0" y="50.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">1</text>
+<text x="76.0" y="90.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">1</text>
+<text x="116.0" y="90.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">0</text></g>
+</svg>
