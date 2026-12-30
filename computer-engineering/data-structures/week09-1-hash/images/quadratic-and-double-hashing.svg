@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420">
+<defs>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#ae3ec9"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#2f9e44"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="900" height="420" fill="#ffffff"/>
+<text x="450" y="24" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">개방 주소법 ② 이차 조사 (Quadratic Probing) vs ③ 이중 해싱 (Double Hashing)</text>
+
+<!-- Left half: Quadratic Probing -->
+<rect x="16" y="44" width="424" height="360" rx="8" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.2"/>
+<text x="228" y="64" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">이차 조사: (h(k) + j²) % 13  (j = 0, 1, 2, ...)</text>
+
+<!-- Quadratic Table (final state) -->
+<g font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central">
+  <text x="64" y="96" fill="#868e96">0</text><rect x="76" y="86" width="60" height="21" fill="#ffffff" stroke="#adb5bd"/>
+  <text x="64" y="118" fill="#868e96">1</text><rect x="76" y="108" width="60" height="21" fill="#ffffff" stroke="#adb5bd"/>
+  <text x="64" y="140" fill="#e8590c" font-weight="bold">2</text><rect x="76" y="130" width="60" height="21" fill="#fff4e6" stroke="#e8590c" stroke-width="1.6"/><text x="106" y="140" fill="#d9480f" font-weight="bold">50</text>
+  <text x="64" y="162" fill="#868e96">3</text><rect x="76" y="152" width="60" height="21" fill="#e7f5ff" stroke="#1c7ed6"/><text x="106" y="162" fill="#1864ab">55</text>
+  <text x="64" y="184" fill="#868e96">4</text><rect x="76" y="174" width="60" height="21" fill="#ffffff" stroke="#adb5bd"/>
+  <text x="64" y="206" fill="#868e96">5</text><rect x="76" y="196" width="60" height="21" fill="#e7f5ff" stroke="#1c7ed6"/><text x="106" y="206" fill="#1864ab">18</text>
+  <text x="64" y="228" fill="#868e96">6</text><rect x="76" y="218" width="60" height="21" fill="#ffffff" stroke="#adb5bd"/>
+  <text x="64" y="250" fill="#ae3ec9" font-weight="bold">7</text><rect x="76" y="240" width="60" height="21" fill="#f3d9fa" stroke="#ae3ec9" stroke-width="1.6"/><text x="106" y="250" fill="#862e9c" font-weight="bold">63</text>
+  <text x="64" y="272" fill="#868e96">8</text><rect x="76" y="262" width="60" height="21" fill="#ffffff" stroke="#adb5bd"/>
+  <text x="64" y="294" fill="#868e96">9</text><rect x="76" y="284" width="60" height="21" fill="#e7f5ff" stroke="#1c7ed6"/><text x="106" y="294" fill="#1864ab">22</text>
+  <text x="64" y="316" fill="#e8590c" font-weight="bold">10</text><rect x="76" y="306" width="60" height="21" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/><text x="106" y="316" fill="#d9480f" font-weight="bold">35</text>
+  <text x="64" y="338" fill="#868e96">11</text><rect x="76" y="328" width="60" height="21" fill="#e7f5ff" stroke="#1c7ed6"/><text x="106" y="338" fill="#1864ab">37</text>
+  <text x="64" y="360" fill="#868e96">12</text><rect x="76" y="350" width="60" height="21" fill="#e7f5ff" stroke="#1c7ed6"/><text x="106" y="360" fill="#1864ab">25</text>
+</g>
+<!-- Probing arcs for 50 and 63 from 11 -->
+<path d="M138,338 C166,338 166,140 140,140" fill="none" stroke="#e8590c" stroke-width="1.5" marker-end="url(#arr-orange)"/>
+<text x="172" y="200" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" fill="#e8590c" font-weight="bold">+2²</text>
+<path d="M138,338 C196,320 196,250 140,250" fill="none" stroke="#ae3ec9" stroke-width="1.5" marker-end="url(#arr-purple)"/>
+<text x="192" y="294" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" fill="#ae3ec9" font-weight="bold">+3²</text>
+
+<!-- Trace notes for Quadratic -->
+<rect x="218" y="88" width="208" height="284" rx="6" fill="#ffffff" stroke="#dee2e6" stroke-width="1.1"/>
+<text x="322" y="108" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">충돌 키 점프 추적</text>
+
+<text x="230" y="134" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#d9480f" font-weight="bold">• 35 (h=9):</text>
+<text x="238" y="152" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" fill="#495057">9 충돌 → (9+1²)%13 = 10 저장</text>
+
+<text x="230" y="180" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#d9480f" font-weight="bold">• 50 (h=11):</text>
+<text x="238" y="198" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" fill="#495057">11 충돌 → (11+1²)%13 = 12 충돌</text>
+<text x="238" y="214" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" fill="#495057">→ (11+2²)%13 = 2 저장</text>
+
+<text x="230" y="242" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#862e9c" font-weight="bold">• 63 (h=11):</text>
+<text x="238" y="260" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" fill="#495057">11→12(+1²)→2(+2²) 모두 충돌</text>
+<text x="238" y="276" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" fill="#495057">→ (11+3²)%13 = 7 저장</text>
+
+<rect x="228" y="298" width="188" height="62" rx="5" fill="#fff5f5" stroke="#e03131" stroke-width="1.1"/>
+<text x="322" y="315" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">한계: 2차 군집화 &amp; 탐색 누락</text>
+<text x="322" y="333" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#495057">동의어(50, 63)는 같은 점프열</text>
+<text x="322" y="348" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#495057">(+1, +4, +9)을 그대로 공유</text>
+
+<!-- Right half: Double Hashing -->
+<rect x="458" y="44" width="426" height="360" rx="8" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.2"/>
+<text x="671" y="64" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">이중 해싱: (h(k) + j·d(k)) % 13,  d(k) = 7 - (k % 7)</text>
+
+<!-- Double Hashing Table (final state) -->
+<g font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central">
+  <text x="506" y="96" fill="#868e96">0</text><rect x="518" y="86" width="60" height="21" fill="#ffffff" stroke="#adb5bd"/>
+  <text x="506" y="118" fill="#868e96">1</text><rect x="518" y="108" width="60" height="21" fill="#ffffff" stroke="#adb5bd"/>
+  <text x="506" y="140" fill="#868e96">2</text><rect x="518" y="130" width="60" height="21" fill="#ffffff" stroke="#adb5bd"/>
+  <text x="506" y="162" fill="#868e96">3</text><rect x="518" y="152" width="60" height="21" fill="#e7f5ff" stroke="#1c7ed6"/><text x="548" y="162" fill="#1864ab">55</text>
+  <text x="506" y="184" fill="#2f9e44" font-weight="bold">4</text><rect x="518" y="174" width="60" height="21" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.6"/><text x="548" y="184" fill="#2b8a3e" font-weight="bold">50</text>
+  <text x="506" y="206" fill="#868e96">5</text><rect x="518" y="196" width="60" height="21" fill="#e7f5ff" stroke="#1c7ed6"/><text x="548" y="206" fill="#1864ab">18</text>
+  <text x="506" y="228" fill="#ae3ec9" font-weight="bold">6</text><rect x="518" y="218" width="60" height="21" fill="#f3d9fa" stroke="#ae3ec9" stroke-width="1.6"/><text x="548" y="228" fill="#862e9c" font-weight="bold">63</text>
+  <text x="506" y="250" fill="#868e96">7</text><rect x="518" y="240" width="60" height="21" fill="#ffffff" stroke="#adb5bd"/>
+  <text x="506" y="272" fill="#868e96">8</text><rect x="518" y="262" width="60" height="21" fill="#ffffff" stroke="#adb5bd"/>
+  <text x="506" y="294" fill="#868e96">9</text><rect x="518" y="284" width="60" height="21" fill="#e7f5ff" stroke="#1c7ed6"/><text x="548" y="294" fill="#1864ab">22</text>
+  <text x="506" y="316" fill="#2f9e44" font-weight="bold">10</text><rect x="518" y="306" width="60" height="21" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.4"/><text x="548" y="316" fill="#2b8a3e" font-weight="bold">35</text>
+  <text x="506" y="338" fill="#868e96">11</text><rect x="518" y="328" width="60" height="21" fill="#e7f5ff" stroke="#1c7ed6"/><text x="548" y="338" fill="#1864ab">37</text>
+  <text x="506" y="360" fill="#868e96">12</text><rect x="518" y="350" width="60" height="21" fill="#e7f5ff" stroke="#1c7ed6"/><text x="548" y="360" fill="#1864ab">25</text>
+</g>
+<!-- Probing arcs for 50 (+6) and 63 (+7*3) -->
+<path d="M580,338 C606,300 606,184 582,184" fill="none" stroke="#2f9e44" stroke-width="1.5" marker-end="url(#arr-green)"/>
+<text x="614" y="255" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" fill="#2f9e44" font-weight="bold">d=6</text>
+<path d="M580,338 C638,310 638,228 582,228" fill="none" stroke="#ae3ec9" stroke-width="1.5" marker-end="url(#arr-purple)"/>
+<text x="634" y="286" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" fill="#ae3ec9" font-weight="bold">d=7</text>
+
+<!-- Trace notes for Double Hashing -->
+<rect x="660" y="88" width="210" height="284" rx="6" fill="#ffffff" stroke="#dee2e6" stroke-width="1.1"/>
+<text x="765" y="108" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">보조 해시 d(k)별 점프 추적</text>
+
+<text x="672" y="134" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#2b8a3e" font-weight="bold">• 35 (h=9, d=7):</text>
+<text x="680" y="152" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" fill="#495057">(9+7)%13=3 충돌</text>
+<text x="680" y="168" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" fill="#495057">(9+14)%13=10 저장</text>
+
+<text x="672" y="196" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#2b8a3e" font-weight="bold">• 50 (h=11, d=6):</text>
+<text x="680" y="214" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" fill="#495057">(11+6)%13=4 저장 (1회 점프!)</text>
+
+<text x="672" y="242" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#862e9c" font-weight="bold">• 63 (h=11, d=7):</text>
+<text x="680" y="260" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" fill="#495057">5(+7)→12(+14) 충돌</text>
+<text x="680" y="276" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" fill="#495057">(11+21)%13=6 저장</text>
+
+<rect x="670" y="298" width="190" height="62" rx="5" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.1"/>
+<text x="765" y="315" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">장점: 모든 군집화 해소</text>
+<text x="765" y="333" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#495057">동의어(50, 63)가 서로 다른 보폭</text>
+<text x="765" y="348" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#495057">(d=6 vs d=7) · 제약: d(k)≠0, 서로소</text>
+</svg>

@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420">
+<defs>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#ae3ec9"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="900" height="420" fill="#ffffff"/>
+<text x="450" y="24" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">심화 우선순위 큐: 좌향 힙(Leftist Heap) · 대칭 최소-최대 힙(SMMH) · 구간 힙(Interval Heap)</text>
+
+<!-- Panel 1: Leftist Heap (Left, width 286) -->
+<rect x="18" y="46" width="286" height="356" rx="8" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.2"/>
+<text x="161" y="66" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">1. 좌향 힙 (Leftist Heap)</text>
+<text x="161" y="84" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" fill="#1864ab" font-weight="bold">npl(left) ≥ npl(right)</text>
+
+<!-- Leftist Heap Tree diagram -->
+<g stroke="#495057" stroke-width="1.4">
+  <line x1="161" y1="118" x2="108" y2="162"/>
+  <line x1="161" y1="118" x2="214" y2="162" stroke="#e8590c" stroke-width="2.2"/>
+  <line x1="108" y1="162" x2="72" y2="206"/>
+  <line x1="108" y1="162" x2="144" y2="206"/>
+  <line x1="214" y1="162" x2="188" y2="206"/>
+  <line x1="72" y1="206" x2="54" y2="246"/>
+  <line x1="72" y1="206" x2="90" y2="246"/>
+</g>
+<g font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" font-weight="bold">
+  <circle cx="161" cy="118" r="16" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.8"/><text x="161" y="118" fill="#1864ab">2</text>
+  <circle cx="108" cy="162" r="15" fill="#ffffff" stroke="#1c7ed6"/><text x="108" y="162" fill="#212529">5</text>
+  <circle cx="214" cy="162" r="15" fill="#fff4e6" stroke="#e8590c" stroke-width="1.6"/><text x="214" y="162" fill="#d9480f">7</text>
+  <circle cx="72" cy="206" r="14" fill="#ffffff" stroke="#1c7ed6"/><text x="72" y="206" fill="#212529">9</text>
+  <circle cx="144" cy="206" r="14" fill="#ffffff" stroke="#1c7ed6"/><text x="144" y="206" fill="#212529">8</text>
+  <circle cx="188" cy="206" r="14" fill="#ffffff" stroke="#1c7ed6"/><text x="188" y="206" fill="#212529">11</text>
+  <circle cx="54" cy="246" r="13" fill="#ffffff" stroke="#adb5bd"/><text x="54" y="246" fill="#495057">12</text>
+  <circle cx="90" cy="246" r="13" fill="#ffffff" stroke="#adb5bd"/><text x="90" y="246" fill="#495057">18</text>
+</g>
+<!-- npl badges -->
+<g font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.5" fill="#c92a2a" font-weight="bold">
+  <text x="182" y="108">npl=2</text>
+  <text x="70" y="156">npl=2</text>
+  <text x="234" y="156">npl=1</text>
+  <text x="220" y="186" fill="#d9480f">Rightmost</text>
+  <text x="220" y="198" fill="#d9480f">Path ≤ logN</text>
+</g>
+
+<!-- Leftist info box -->
+<rect x="30" y="274" width="262" height="114" rx="6" fill="#ffffff" stroke="#dee2e6"/>
+<text x="42" y="292" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" fill="#212529" font-weight="bold">• 완전이진트리 포기 → 합병(combine) 특화</text>
+<text x="42" y="312" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" fill="#495057">• 오른쪽 경로만 따라 병합 후 조건 위배 시</text>
+<text x="50" y="328" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" fill="#d9480f" font-weight="bold">좌 · 우 서브트리 교환(Swap)!</text>
+<text x="42" y="348" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" fill="#1864ab" font-weight="bold">combine / insert / deleteMin: O(log N)</text>
+<text x="42" y="368" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.5" fill="#495057">(insert = 1노드 합병, deleteMin = 좌우 합병)</text>
+
+<!-- Panel 2: SMMH (Middle, width 286) -->
+<rect x="314" y="46" width="278" height="356" rx="8" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.2"/>
+<text x="453" y="66" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">2. DEPQ ① 대칭 최소-최대 힙 (SMMH)</text>
+<text x="453" y="84" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" text-anchor="middle" fill="#862e9c" font-weight="bold">루트 공백 · 왼쪽=최솟값, 오른쪽=최댓값</text>
+
+<!-- SMMH Tree -->
+<g stroke="#495057" stroke-width="1.4">
+  <line x1="453" y1="114" x2="394" y2="156"/>
+  <line x1="453" y1="114" x2="512" y2="156"/>
+  <line x1="394" y1="156" x2="362" y2="200"/>
+  <line x1="394" y1="156" x2="426" y2="200"/>
+  <line x1="512" y1="156" x2="480" y2="200"/>
+  <line x1="512" y1="156" x2="544" y2="200"/>
+  <line x1="362" y1="200" x2="346" y2="242"/>
+  <line x1="362" y1="200" x2="378" y2="242"/>
+</g>
+<g font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" font-weight="bold">
+  <circle cx="453" cy="114" r="14" fill="#f1f3f5" stroke="#868e96" stroke-dasharray="3,2"/><text x="453" y="114" fill="#868e96">∅</text>
+  <circle cx="394" cy="156" r="15" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.8"/><text x="394" y="156" fill="#1864ab">4</text>
+  <circle cx="512" cy="156" r="15" fill="#ffe3e3" stroke="#e03131" stroke-width="1.8"/><text x="512" y="156" fill="#c92a2a">80</text>
+  <circle cx="362" cy="200" r="14" fill="#ffffff" stroke="#ae3ec9"/><text x="362" y="200" fill="#212529">6</text>
+  <circle cx="426" cy="200" r="14" fill="#ffffff" stroke="#ae3ec9"/><text x="426" y="200" fill="#212529">40</text>
+  <circle cx="480" cy="200" r="14" fill="#ffffff" stroke="#ae3ec9"/><text x="480" y="200" fill="#212529">14</text>
+  <circle cx="544" cy="200" r="14" fill="#ffffff" stroke="#ae3ec9"/><text x="544" y="200" fill="#212529">30</text>
+  <circle cx="346" cy="242" r="13" fill="#ffffff" stroke="#adb5bd"/><text x="346" y="242" fill="#495057">8</text>
+  <circle cx="378" cy="242" r="13" fill="#ffffff" stroke="#adb5bd"/><text x="378" y="242" fill="#495057">12</text>
+</g>
+<text x="358" y="156" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" fill="#1864ab" font-weight="bold">MIN</text>
+<text x="548" y="156" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" fill="#c92a2a" font-weight="bold">MAX</text>
+
+<!-- SMMH Rules Box -->
+<rect x="326" y="274" width="254" height="114" rx="6" fill="#ffffff" stroke="#dee2e6"/>
+<text x="336" y="292" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" fill="#862e9c" font-weight="bold">P1: 각 노드 ≤ 오른쪽 형제 (6 ≤ 40)</text>
+<text x="336" y="312" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" fill="#1864ab" font-weight="bold">P2: 조부모의 왼쪽 자식 ≤ 자손 (4 ≤ 8,12)</text>
+<text x="336" y="332" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" fill="#c92a2a" font-weight="bold">P3: 조부모의 오른쪽 자식 ≥ 자손 (80 ≥ ...)</text>
+<text x="336" y="354" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" fill="#212529">min/max: O(1) | insert/delMin/Max: O(log N)</text>
+<text x="336" y="372" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.2" fill="#495057">1차원 배열 h[1] 공백, h[2]=min, h[3]=max</text>
+
+<!-- Panel 3: Interval Heap (Right, width 280) -->
+<rect x="602" y="46" width="280" height="356" rx="8" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.2"/>
+<text x="742" y="66" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">3. DEPQ ② 구간 힙 (Interval Heap)</text>
+<text x="742" y="84" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" text-anchor="middle" fill="#2b8a3e" font-weight="bold">노드마다 닫힌 구간 [a, b] (자식 구간 ⊂ 부모 구간)</text>
+
+<!-- Interval Heap Tree -->
+<g stroke="#495057" stroke-width="1.4">
+  <line x1="742" y1="126" x2="676" y2="174"/>
+  <line x1="742" y1="126" x2="808" y2="174"/>
+  <line x1="676" y1="174" x2="644" y2="226"/>
+  <line x1="676" y1="174" x2="708" y2="226"/>
+  <line x1="808" y1="174" x2="776" y2="226"/>
+  <line x1="808" y1="174" x2="840" y2="226"/>
+</g>
+<g font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" font-weight="bold">
+  <rect x="708" y="106" width="68" height="28" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.8"/>
+  <text x="742" y="120"><tspan fill="#1864ab">2</tspan><tspan fill="#495057"> , </tspan><tspan fill="#c92a2a">30</tspan></text>
+
+  <rect x="644" y="160" width="64" height="26" rx="5" fill="#ffffff" stroke="#2f9e44" stroke-width="1.4"/>
+  <text x="676" y="173"><tspan fill="#1864ab">3</tspan><tspan fill="#495057"> , </tspan><tspan fill="#c92a2a">17</tspan></text>
+
+  <rect x="776" y="160" width="64" height="26" rx="5" fill="#ffffff" stroke="#2f9e44" stroke-width="1.4"/>
+  <text x="808" y="173"><tspan fill="#1864ab">4</tspan><tspan fill="#495057"> , </tspan><tspan fill="#c92a2a">15</tspan></text>
+
+  <rect x="616" y="214" width="56" height="24" rx="5" fill="#ffffff" stroke="#adb5bd"/>
+  <text x="644" y="226" font-size="9.5" fill="#212529">4 , 12</text>
+
+  <rect x="680" y="214" width="56" height="24" rx="5" fill="#ffffff" stroke="#adb5bd"/>
+  <text x="708" y="226" font-size="9.5" fill="#212529">3 , 11</text>
+
+  <rect x="748" y="214" width="56" height="24" rx="5" fill="#ffffff" stroke="#adb5bd"/>
+  <text x="776" y="226" font-size="9.5" fill="#212529">5 , 10</text>
+
+  <rect x="812" y="214" width="56" height="24" rx="5" fill="#ffffff" stroke="#adb5bd"/>
+  <text x="840" y="226" font-size="9.5" fill="#212529">6 , 15</text>
+</g>
+<text x="742" y="256" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" fill="#2b8a3e" font-weight="bold">[4,12] ⊂ [3,17] ⊂ [2,30]</text>
+
+<!-- Interval Heap Info Box -->
+<rect x="614" y="274" width="256" height="114" rx="6" fill="#ffffff" stroke="#dee2e6"/>
+<text x="624" y="292" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" fill="#1864ab" font-weight="bold">• 왼쪽 끝점들(a): 최소 힙(Min Heap) 형성</text>
+<text x="624" y="312" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" fill="#c92a2a" font-weight="bold">• 오른쪽 끝점들(b): 최대 힙(Max Heap) 형성</text>
+<text x="624" y="332" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" fill="#495057">• 루트 [2, 30]에서 min=2, max=30 O(1) 조회</text>
+<text x="624" y="352" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" fill="#212529">insert/delMin/Max: O(log N) | init: Θ(N)</text>
+<text x="624" y="372" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.5" fill="#495057">활용: 네트워크 버퍼 · 외부 퀵 정렬</text>
+</svg>

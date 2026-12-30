@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" width="900" height="390">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#495057"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e03131"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="900" height="390" fill="#ffffff"/>
+<text x="450" y="24" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">적재율(α = N/M)에 따른 해싱 성능 곡선 및 재해싱(Rehashing) 원칙</text>
+
+<!-- Left panel: Performance Graph -->
+<rect x="18" y="46" width="440" height="328" rx="8" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.2"/>
+<text x="238" y="66" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">1. 적재율(α) 증가에 따른 평균 탐색 횟수 (탐색 실패 기준)</text>
+
+<!-- Graph axes: origin (74, 318), x-axis to 424 (len 350 for alpha 0..1.0), y-axis to 92 (len 226 for probes 0..12) -->
+<line x1="74" y1="318" x2="430" y2="318" stroke="#495057" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+<line x1="74" y1="318" x2="74" y2="86" stroke="#495057" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+
+<!-- Horizontal grid lines (probes 2, 4, 6, 8, 10) -->
+<g stroke="#e9ecef" stroke-width="1" stroke-dasharray="3,3">
+  <line x1="74" y1="282" x2="424" y2="282"/>
+  <line x1="74" y1="246" x2="424" y2="246"/>
+  <line x1="74" y1="210" x2="424" y2="210"/>
+  <line x1="74" y1="174" x2="424" y2="174"/>
+  <line x1="74" y1="138" x2="424" y2="138"/>
+  <line x1="74" y1="102" x2="424" y2="102"/>
+</g>
+
+<!-- Threshold band alpha = 0.75 -->
+<line x1="336" y1="92" x2="336" y2="318" stroke="#e8590c" stroke-width="1.3" stroke-dasharray="5,3"/>
+<text x="336" y="346" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" text-anchor="middle" fill="#d9480f" font-weight="bold">α ≈ 0.75 재해싱 시점</text>
+
+<!-- Y labels -->
+<g font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="end" dominant-baseline="central" fill="#495057">
+  <text x="66" y="318">0</text>
+  <text x="66" y="282">2</text>
+  <text x="66" y="246">4</text>
+  <text x="66" y="210">6</text>
+  <text x="66" y="174">8</text>
+  <text x="66" y="138">10</text>
+  <text x="66" y="102">12</text>
+</g>
+<text x="36" y="202" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" fill="#495057" transform="rotate(-90 36 202)">평균 조사 횟수</text>
+
+<!-- X labels -->
+<g font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#495057">
+  <text x="74" y="330">0.0</text>
+  <text x="161" y="330">0.25</text>
+  <text x="249" y="330">0.50</text>
+  <text x="336" y="330">0.75</text>
+  <text x="424" y="330">1.0</text>
+</g>
+<text x="249" y="362" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" fill="#495057" font-weight="bold">적재율 α = N / M</text>
+
+<!-- Curve 1: Linear Probing Unsuccessful: 0.5 * (1 + 1/(1-a)^2)
+  a=0 -> 1 (y=300)
+  a=0.25 -> 1.39 (y=293)
+  a=0.50 -> 2.5 (y=273)
+  a=0.65 -> 4.58 (y=236)
+  a=0.75 -> 8.5 (y=165)
+  a=0.80 -> 13.0 (y=90)
+-->
+<path d="M74,300 L161,293 L249,273 L301,236 L336,165 L354,96" fill="none" stroke="#e03131" stroke-width="2.4"/>
+
+<!-- Curve 2: Double Hashing Unsuccessful: 1 / (1-a)
+  a=0 -> 1 (y=300)
+  a=0.25 -> 1.33 (y=294)
+  a=0.50 -> 2.0 (y=282)
+  a=0.75 -> 4.0 (y=246)
+  a=0.85 -> 6.67 (y=198)
+  a=0.90 -> 10.0 (y=138)
+  a=0.92 -> 12.5 (y=94)
+-->
+<path d="M74,300 L161,294 L249,282 L336,246 L371,198 L389,138 L397,94" fill="none" stroke="#1c7ed6" stroke-width="2.4"/>
+
+<!-- Curve 3: Chaining Unsuccessful: 1 + a (or a)
+  a=0 -> 1 (y=300)
+  a=0.5 -> 1.5 (y=291)
+  a=1.0 -> 2.0 (y=282)
+-->
+<path d="M74,300 L249,291 L424,282" fill="none" stroke="#2f9e44" stroke-width="2.4"/>
+
+<!-- Legend box inside graph -->
+<rect x="92" y="96" width="176" height="72" rx="5" fill="#ffffff" stroke="#dee2e6" stroke-width="1"/>
+<line x1="102" y1="112" x2="124" y2="112" stroke="#e03131" stroke-width="2.4"/>
+<text x="132" y="112" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" dominant-baseline="central" fill="#212529">선형 조사 (α↑ 급격 저하)</text>
+<line x1="102" y1="132" x2="124" y2="132" stroke="#1c7ed6" stroke-width="2.4"/>
+<text x="132" y="132" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" dominant-baseline="central" fill="#212529">이중 해싱: 1 / (1 - α)</text>
+<line x1="102" y1="152" x2="124" y2="152" stroke="#2f9e44" stroke-width="2.4"/>
+<text x="132" y="152" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" dominant-baseline="central" fill="#212529">체이닝: α (α &gt; 1 가능)</text>
+
+<!-- Right panel: Rehashing Comparison (Wrong vs Right) -->
+<rect x="474" y="46" width="408" height="328" rx="8" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.2"/>
+<text x="678" y="66" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">2. 재해싱(Rehashing): 단순 배열 복사 ❌ vs 재계산 ✅</text>
+
+<!-- Old table M=13 -->
+<text x="678" y="92" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="bold">기존 테이블 (M = 13, h₁(k) = k % 13)</text>
+<g font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central">
+  <rect x="502" y="106" width="70" height="26" fill="#e7f5ff" stroke="#1c7ed6"/><text x="537" y="119" fill="#1864ab" font-weight="bold">[3] 55</text>
+  <rect x="572" y="106" width="70" height="26" fill="#e7f5ff" stroke="#1c7ed6"/><text x="607" y="119" fill="#1864ab" font-weight="bold">[5] 18</text>
+  <rect x="642" y="106" width="70" height="26" fill="#e7f5ff" stroke="#1c7ed6"/><text x="677" y="119" fill="#1864ab" font-weight="bold">[9] 22</text>
+  <rect x="712" y="106" width="70" height="26" fill="#e7f5ff" stroke="#1c7ed6"/><text x="747" y="119" fill="#1864ab" font-weight="bold">[11] 37</text>
+  <rect x="782" y="106" width="70" height="26" fill="#e7f5ff" stroke="#1c7ed6"/><text x="817" y="119" fill="#1864ab" font-weight="bold">[12] 25</text>
+</g>
+
+<!-- Wrong approach -->
+<rect x="492" y="150" width="372" height="68" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.4"/>
+<text x="678" y="168" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">❌ 잘못된 확장: ArrayList처럼 인덱스 그대로 복사</text>
+<text x="678" y="188" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#495057">새 크기 M'=29에서 h₂(18)=18이지만 [5]에 남아있음</text>
+<text x="678" y="204" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#c92a2a">→ get(18) 시 [18]을 탐색해 데이터 분실!</text>
+
+<!-- Correct approach -->
+<rect x="492" y="230" width="372" height="128" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="678" y="248" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">✅ 올바른 재해싱: 약 2배 소수(M'=29) + 전 키 재계산</text>
+<text x="678" y="268" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529">h₂(k) = k % 29 적용 후 새 위치로 재배치</text>
+
+<g font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central">
+  <rect x="504" y="284" width="68" height="28" rx="3" fill="#ffffff" stroke="#2f9e44"/><text x="538" y="298" fill="#2b8a3e" font-weight="bold">[8] 37</text>
+  <rect x="576" y="284" width="68" height="28" rx="3" fill="#ffffff" stroke="#2f9e44"/><text x="610" y="298" fill="#2b8a3e" font-weight="bold">[18] 18</text>
+  <rect x="648" y="284" width="68" height="28" rx="3" fill="#ffffff" stroke="#2f9e44"/><text x="682" y="298" fill="#2b8a3e" font-weight="bold">[22] 22</text>
+  <rect x="720" y="284" width="68" height="28" rx="3" fill="#ffffff" stroke="#2f9e44"/><text x="754" y="298" fill="#2b8a3e" font-weight="bold">[25] 25</text>
+  <rect x="792" y="284" width="68" height="28" rx="3" fill="#ffffff" stroke="#2f9e44"/><text x="826" y="298" fill="#2b8a3e" font-weight="bold">[26] 55</text>
+</g>
+<text x="678" y="332" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#495057">⚠ 모든 원소 O(N) 재배치 필요 → 대용량 DB는 야간 점검(오프라인)</text>
+<text x="678" y="348" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#495057">또는 전체 재해싱을 피하는 동적 해싱(확장 · 선형 해싱) 사용</text>
+</svg>

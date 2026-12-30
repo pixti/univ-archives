@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 424" width="900" height="424">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#495057"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e03131"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#7048e8"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="900" height="424" fill="#ffffff"/>
+<text x="450" y="22" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">정렬 알고리즘의 분류 및 성능 계층</text>
+<text x="215" y="50" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">① 평균 시간 복잡도별 분류 (교안 4쪽)</text>
+<rect x="24" y="96" width="102" height="34" rx="5" fill="#ffe3e3" stroke="#e03131" stroke-width="1.4"/>
+<text x="75.0" y="113.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">기본 정렬</text>
+<line x1="126" y1="113" x2="146" y2="113" stroke="#495057" stroke-width="1.4"/>
+<line x1="146" y1="80" x2="146" y2="146" stroke="#495057" stroke-width="1.4"/>
+<line x1="146" y1="80" x2="164" y2="80" stroke="#495057" stroke-width="1.3"/>
+<rect x="164" y="66" width="148" height="28" rx="5" fill="#fff5f5" stroke="#f08c00" stroke-width="1.4"/>
+<text x="238.0" y="80.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">선택 정렬 (Selection)</text>
+<line x1="146" y1="113" x2="164" y2="113" stroke="#495057" stroke-width="1.3"/>
+<rect x="164" y="99" width="148" height="28" rx="5" fill="#fff5f5" stroke="#f08c00" stroke-width="1.4"/>
+<text x="238.0" y="113.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">버블 정렬 (Bubble)</text>
+<line x1="146" y1="146" x2="164" y2="146" stroke="#495057" stroke-width="1.3"/>
+<rect x="164" y="132" width="148" height="28" rx="5" fill="#fff5f5" stroke="#f08c00" stroke-width="1.4"/>
+<text x="238.0" y="146.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">삽입 정렬 (Insertion)</text>
+<line x1="312" y1="113" x2="346" y2="113" stroke="#e03131" stroke-width="1.6" marker-end="url(#arr-red)"/>
+<rect x="350" y="99" width="78" height="28" rx="5" fill="#ffe3e3" stroke="#e03131" stroke-width="1.4"/>
+<text x="389.0" y="113.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">Θ(N²)</text>
+<rect x="24" y="212" width="102" height="34" rx="5" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="75.0" y="229.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#1864ab" font-weight="bold">고급 정렬</text>
+<line x1="126" y1="229" x2="146" y2="229" stroke="#495057" stroke-width="1.4"/>
+<line x1="146" y1="184" x2="146" y2="280" stroke="#495057" stroke-width="1.4"/>
+<line x1="146" y1="184" x2="164" y2="184" stroke="#495057" stroke-width="1.3"/>
+<rect x="164" y="170" width="148" height="28" rx="5" fill="#f0f7ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="238.0" y="184.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">병합 정렬 (Merge)</text>
+<line x1="146" y1="216" x2="164" y2="216" stroke="#495057" stroke-width="1.3"/>
+<rect x="164" y="202" width="148" height="28" rx="5" fill="#f0f7ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="238.0" y="216.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">퀵 정렬 (Quick)</text>
+<line x1="146" y1="248" x2="164" y2="248" stroke="#495057" stroke-width="1.3"/>
+<rect x="164" y="234" width="148" height="28" rx="5" fill="#f0f7ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="238.0" y="248.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">힙 정렬 (Heap)</text>
+<line x1="146" y1="280" x2="164" y2="280" stroke="#495057" stroke-width="1.3"/>
+<rect x="164" y="266" width="148" height="28" rx="5" fill="#f0f7ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="238.0" y="280.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">쉘 정렬 (Shell)*</text>
+<line x1="312" y1="216" x2="346" y2="216" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#arr-blue)"/>
+<rect x="350" y="202" width="78" height="28" rx="5" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="389.0" y="216.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#1864ab" font-weight="bold">Θ(N log N)</text>
+<text x="389" y="279" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">*간격 의존 O(N^1.25~1.5)</text>
+<rect x="24" y="338" width="102" height="34" rx="5" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.4"/>
+<text x="75.0" y="355.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">특수 정렬</text>
+<line x1="126" y1="355" x2="146" y2="355" stroke="#495057" stroke-width="1.4"/>
+<line x1="146" y1="322" x2="146" y2="388" stroke="#495057" stroke-width="1.4"/>
+<line x1="146" y1="322" x2="164" y2="322" stroke="#495057" stroke-width="1.3"/>
+<rect x="164" y="308" width="148" height="28" rx="5" fill="#f3fcf4" stroke="#2f9e44" stroke-width="1.4"/>
+<text x="238.0" y="322.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">계수 정렬 (Counting)</text>
+<line x1="146" y1="355" x2="164" y2="355" stroke="#495057" stroke-width="1.3"/>
+<rect x="164" y="341" width="148" height="28" rx="5" fill="#f3fcf4" stroke="#2f9e44" stroke-width="1.4"/>
+<text x="238.0" y="355.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">기수 정렬 (Radix)</text>
+<line x1="146" y1="388" x2="164" y2="388" stroke="#495057" stroke-width="1.3"/>
+<rect x="164" y="374" width="148" height="28" rx="5" fill="#f3fcf4" stroke="#2f9e44" stroke-width="1.4"/>
+<text x="238.0" y="388.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">버킷 정렬 (Bucket)</text>
+<line x1="312" y1="355" x2="346" y2="355" stroke="#2f9e44" stroke-width="1.6" marker-end="url(#arr-green)"/>
+<rect x="350" y="341" width="78" height="28" rx="5" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.4"/>
+<text x="389.0" y="355.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">Θ(N)</text>
+<line x1="450" y1="44" x2="450" y2="412" stroke="#dee2e6" stroke-width="1.3" stroke-dasharray="4,4"/>
+<text x="675" y="50" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#7048e8" font-weight="bold">② 핵심 분류 기준 4가지 (교안 64쪽)</text>
+<rect x="468" y="70" width="78" height="72" rx="5" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="507.0" y="106.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">저장 위치</text>
+<rect x="556" y="70" width="156" height="72" rx="5" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.2"/>
+<text x="634" y="94" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">내부 정렬 (Internal)</text>
+<text x="634" y="118" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">메모리(RAM) 내 전체 적재</text>
+<rect x="722" y="70" width="162" height="72" rx="5" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.2"/>
+<text x="803" y="94" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">외부 정렬 (External)</text>
+<text x="803" y="118" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">디스크/SSD 대용량 런 합병</text>
+<rect x="468" y="156" width="78" height="72" rx="5" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="507.0" y="192.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">추가 공간</text>
+<rect x="556" y="156" width="156" height="72" rx="5" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.2"/>
+<text x="634" y="180" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">제자리 (In-place)</text>
+<text x="634" y="204" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">추가 공간 O(1) (또는 스택)</text>
+<rect x="722" y="156" width="162" height="72" rx="5" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.2"/>
+<text x="803" y="180" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">비제자리 (Not In-place)</text>
+<text x="803" y="204" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">보조 배열 O(N) 필요 (Merge 등)</text>
+<rect x="468" y="242" width="78" height="72" rx="5" fill="#f3d9fa" stroke="#ae3ec9" stroke-width="1.4"/>
+<text x="507.0" y="278.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">동률 보존</text>
+<rect x="556" y="242" width="156" height="72" rx="5" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.2"/>
+<text x="634" y="266" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">안정 (Stable)</text>
+<text x="634" y="290" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">동일 키의 입력 순서 유지</text>
+<rect x="722" y="242" width="162" height="72" rx="5" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.2"/>
+<text x="803" y="266" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">불안정 (Unstable)</text>
+<text x="803" y="290" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">동일 키 순서 뒤바뀜 가능</text>
+<rect x="468" y="328" width="78" height="72" rx="5" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.4"/>
+<text x="507.0" y="364.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">비교 여부</text>
+<rect x="556" y="328" width="156" height="72" rx="5" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.2"/>
+<text x="634" y="352" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">비교 정렬 (Comparison)</text>
+<text x="634" y="376" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">하한 Ω(N log N) (원소 대소 비교)</text>
+<rect x="722" y="328" width="162" height="72" rx="5" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.2"/>
+<text x="803" y="352" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">분포/비비교 (Distribution)</text>
+<text x="803" y="376" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">키 분포·자릿수 활용 O(N)</text>
+</svg>
