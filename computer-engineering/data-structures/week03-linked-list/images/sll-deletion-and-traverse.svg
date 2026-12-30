@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 404" width="860" height="404">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#495057"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e03131"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#ae3ec9"/>
+  </marker>
+  <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#adb5bd"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="860" height="404" fill="#ffffff"/>
+<text x="430" y="22" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">단순 연결 리스트의 원소 삭제(Deletion)와 순차 탐색(Traversal)</text>
+<rect x="20" y="42" width="820" height="186" rx="6" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.2"/>
+<text x="36" y="62" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#e03131" font-weight="bold">(a) 특정 노드 다음 삭제 — removeAfter(prevNode) 3단계 (건너뛰기 + GC 고립)</text>
+<rect x="42" y="106" width="38" height="22" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="61.0" y="96" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">head</text>
+<circle cx="61.0" cy="117.0" r="3" fill="#e8590c" stroke="none" stroke-width="1"/>
+<line x1="80" y1="117" x2="108" y2="117" stroke="#e8590c" stroke-width="1.5" marker-end="url(#arr-orange)"/>
+<rect x="112" y="102" width="46" height="30" rx="2" fill="#fff3bf" stroke="#f08c00" stroke-width="1.4"/>
+<rect x="158" y="102" width="22" height="30" rx="2" fill="#ffec99" stroke="#f08c00" stroke-width="1.4"/>
+<text x="135.0" y="117.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#d9480f" font-weight="bold">dummy</text>
+<circle cx="169.0" cy="117.0" r="3" fill="#f08c00" stroke="none" stroke-width="1"/>
+<line x1="169" y1="117" x2="198" y2="117" stroke="#f08c00" stroke-width="1.5" marker-end="url(#arr-orange)"/>
+<rect x="202" y="102" width="38" height="30" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<rect x="240" y="102" width="22" height="30" rx="2" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="221.0" y="117.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">10</text>
+<circle cx="251.0" cy="117.0" r="3" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<line x1="251" y1="117" x2="282" y2="117" stroke="#1c7ed6" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+<rect x="286" y="102" width="38" height="30" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<rect x="324" y="102" width="22" height="30" rx="2" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="305.0" y="117.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">17</text>
+<circle cx="335.0" cy="117.0" r="3" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<rect x="388" y="102" width="38" height="30" rx="2" fill="#ffe3e3" stroke="#e03131" stroke-width="1.4"/>
+<rect x="426" y="102" width="22" height="30" rx="2" fill="#ffc9c9" stroke="#e03131" stroke-width="1.4"/>
+<text x="407.0" y="117.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">35</text>
+<circle cx="437.0" cy="117.0" r="3" fill="#e03131" stroke="none" stroke-width="1"/>
+<rect x="490" y="102" width="38" height="30" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<rect x="528" y="102" width="22" height="30" rx="2" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="509.0" y="117.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">40</text>
+<circle cx="539.0" cy="117.0" r="3" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<line x1="539" y1="117" x2="570" y2="117" stroke="#1c7ed6" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+<rect x="574" y="102" width="38" height="30" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<rect x="612" y="102" width="22" height="30" rx="2" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="593.0" y="117.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">55</text>
+<line x1="614" y1="130" x2="632" y2="104" stroke="#1c7ed6" stroke-width="1.3"/>
+<line x1="335" y1="117" x2="384" y2="117" stroke="#adb5bd" stroke-width="1.4" marker-end="url(#arr-gray)" stroke-dasharray="4,3"/>
+<text x="362" y="117" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#e03131" font-weight="bold">✕</text>
+<line x1="437" y1="117" x2="486" y2="117" stroke="#adb5bd" stroke-width="1.4" marker-end="url(#arr-gray)" stroke-dasharray="4,3"/>
+<text x="463" y="117" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">✕</text>
+<path d="M 335,123 C 360,178 465,178 488,125" fill="none" stroke="#e03131" stroke-width="2.1" marker-end="url(#arr-red)"/>
+<circle cx="412" cy="166" r="9" fill="#e03131" stroke="none" stroke-width="1"/>
+<text x="412" y="166" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">2</text>
+<rect x="286" y="174" width="56" height="22" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="314.0" y="164" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">prevNode</text>
+<circle cx="314.0" cy="185.0" r="3" fill="#e8590c" stroke="none" stroke-width="1"/>
+<line x1="314" y1="174" x2="314" y2="136" stroke="#e8590c" stroke-width="1.5" marker-end="url(#arr-orange)"/>
+<rect x="392" y="68" width="64" height="20" rx="3" fill="#ffe3e3" stroke="#e03131" stroke-width="1.4"/>
+<text x="424.0" y="58" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#e03131" font-weight="bold">targetNode</text>
+<circle cx="424.0" cy="78.0" r="3" fill="#e03131" stroke="none" stroke-width="1"/>
+<line x1="424" y1="88" x2="424" y2="99" stroke="#e03131" stroke-width="1.5" marker-end="url(#arr-red)"/>
+<circle cx="468" cy="78" r="9" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<text x="468" y="78" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">1</text>
+<circle cx="463" cy="138" r="9" fill="#ae3ec9" stroke="none" stroke-width="1"/>
+<text x="463" y="138" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">3</text>
+<rect x="650" y="74" width="176" height="142" rx="4" fill="#ffffff" stroke="#e03131" stroke-width="1.2"/>
+<text x="738" y="90" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">removeAfter 핵심 3단계</text>
+<text x="658" y="112" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.8" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">① target = prev.next;</text>
+<text x="658" y="132" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.8" text-anchor="start" dominant-baseline="central" fill="#e03131" font-weight="bold">② prev.next = target.next;</text>
+<text x="658" y="152" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.8" text-anchor="start" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">③ target.setNext(null);</text>
+<text x="666" y="168" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.5" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">(GC 수거 명확화 · 고립)</text>
+<text x="658" y="190" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.8" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">④ numItems--;</text>
+<text x="666" y="204" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.3" text-anchor="start" dominant-baseline="central" fill="#c92a2a" font-weight="normal">⚠ null 검사 뒤에 감소!</text>
+<rect x="20" y="242" width="820" height="146" rx="6" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.2"/>
+<text x="36" y="262" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">(b) 연결 리스트의 순차 탐색 (Traversal) — O(N) 한 번의 순회</text>
+<rect x="42" y="294" width="40" height="22" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="62.0" y="284" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">head</text>
+<circle cx="62.0" cy="305.0" r="3" fill="#e8590c" stroke="none" stroke-width="1"/>
+<line x1="82" y1="305" x2="112" y2="305" stroke="#e8590c" stroke-width="1.5" marker-end="url(#arr-orange)"/>
+<rect x="116" y="290" width="42" height="30" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<rect x="158" y="290" width="22" height="30" rx="2" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="137.0" y="305.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">10</text>
+<circle cx="169.0" cy="305.0" r="3" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<line x1="169" y1="305" x2="210" y2="305" stroke="#1c7ed6" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+<line x1="137" y1="344" x2="137" y2="324" stroke="#2f9e44" stroke-width="1.4" marker-end="url(#arr-green)"/>
+<rect x="214" y="290" width="42" height="30" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<rect x="256" y="290" width="22" height="30" rx="2" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="235.0" y="305.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">17</text>
+<circle cx="267.0" cy="305.0" r="3" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<line x1="267" y1="305" x2="308" y2="305" stroke="#1c7ed6" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+<line x1="235" y1="344" x2="235" y2="324" stroke="#2f9e44" stroke-width="1.4" marker-end="url(#arr-green)"/>
+<rect x="312" y="290" width="42" height="30" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<rect x="354" y="290" width="22" height="30" rx="2" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="333.0" y="305.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">35</text>
+<circle cx="365.0" cy="305.0" r="3" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<line x1="365" y1="305" x2="406" y2="305" stroke="#1c7ed6" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+<line x1="333" y1="344" x2="333" y2="324" stroke="#2f9e44" stroke-width="1.4" marker-end="url(#arr-green)"/>
+<rect x="410" y="290" width="42" height="30" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<rect x="452" y="290" width="22" height="30" rx="2" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="431.0" y="305.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">40</text>
+<circle cx="463.0" cy="305.0" r="3" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<line x1="463" y1="305" x2="504" y2="305" stroke="#1c7ed6" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+<line x1="431" y1="344" x2="431" y2="324" stroke="#2f9e44" stroke-width="1.4" marker-end="url(#arr-green)"/>
+<rect x="508" y="290" width="42" height="30" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<rect x="550" y="290" width="22" height="30" rx="2" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="529.0" y="305.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">55</text>
+<line x1="552" y1="318" x2="570" y2="292" stroke="#1c7ed6" stroke-width="1.3"/>
+<line x1="529" y1="344" x2="529" y2="324" stroke="#2f9e44" stroke-width="1.4" marker-end="url(#arr-green)"/>
+<line x1="137" y1="344" x2="529" y2="344" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="112" y="360" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">curr = head</text>
+<text x="340" y="360" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="normal">curr = curr.getNext() 를 null 만날 때까지 반복</text>
+<rect x="592" y="278" width="234" height="96" rx="4" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="602" y="296" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="start" dominant-baseline="central" fill="#1864ab" font-weight="bold">for (Node curr = head;</text>
+<text x="612" y="312" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="start" dominant-baseline="central" fill="#1864ab" font-weight="bold">curr != null;</text>
+<text x="612" y="328" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="start" dominant-baseline="central" fill="#1864ab" font-weight="bold">curr = curr.getNext())</text>
+<text x="608" y="344" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.8" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">System.out.println(curr.item);</text>
+<text x="602" y="363" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" text-anchor="start" dominant-baseline="central" fill="#c92a2a" font-weight="bold">⚠ get(i) 반복 호출 시 O(N²) 참사!</text>
+</svg>

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 424" width="800" height="424">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#495057"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e03131"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#ae3ec9"/>
+  </marker>
+  <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#868e96"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="800" height="424" fill="#ffffff"/>
+<text x="400" y="24" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">기본 자료형 배열 vs 참조 자료형(Reference) 배열과 인덱스 주소 계산</text>
+<rect x="20" y="48" width="360" height="146" rx="8" fill="#f8f9fa" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="34" y="68" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">① 기본 자료형 배열 (값 직접 저장)</text>
+<text x="34" y="88" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="start" dominant-baseline="central" fill="#495057" font-weight="normal">char[] scoreArr = {'A','F','D','C','B','B'};</text>
+<text x="44" y="134" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">scoreArr</text>
+<rect x="76" y="122" width="22" height="24" rx="0" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.3"/>
+<line x1="98" y1="134" x2="124" y2="134" stroke="#e03131" stroke-width="1.6" marker-end="url(#arr-red)"/>
+<rect x="128" y="118" width="38" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="147" y="134" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">A</text>
+<text x="147" y="164" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">0</text>
+<text x="147" y="180" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">+0B</text>
+<rect x="166" y="118" width="38" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="185" y="134" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">F</text>
+<text x="185" y="164" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">1</text>
+<text x="185" y="180" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">+2B</text>
+<rect x="204" y="118" width="38" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="223" y="134" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">D</text>
+<text x="223" y="164" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">2</text>
+<text x="223" y="180" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">+4B</text>
+<rect x="242" y="118" width="38" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="261" y="134" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">C</text>
+<text x="261" y="164" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">3</text>
+<text x="261" y="180" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">+6B</text>
+<rect x="280" y="118" width="38" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="299" y="134" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">B</text>
+<text x="299" y="164" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">4</text>
+<text x="299" y="180" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">+8B</text>
+<rect x="318" y="118" width="38" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="337" y="134" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">B</text>
+<text x="337" y="164" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#868e96" font-weight="normal">5</text>
+<text x="337" y="180" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">+10B</text>
+<rect x="396" y="48" width="384" height="146" rx="8" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.4"/>
+<text x="412" y="68" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">② 인덱스 메모리 주소 계산 → O(1) 임의 접근</text>
+<rect x="412" y="86" width="352" height="34" rx="5" fill="#ffffff" stroke="#2f9e44" stroke-width="1.3"/>
+<text x="588" y="103" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">Address(a[i]) = Base(a) + (원소의 크기 × i)</text>
+<text x="414" y="140" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">• char 배열 (2B):  a[3] = 100 + (2 × 3) = 106번지</text>
+<text x="414" y="160" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">• int  배열 (4B):  a[3] = 100 + (4 × 3) = 112번지</text>
+<text x="414" y="180" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="start" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">• Reference 배열: 객체 크기가 달라도 주소 크기는 일정!</text>
+<rect x="20" y="210" width="760" height="198" rx="8" fill="#f8f9fa" stroke="#ae3ec9" stroke-width="1.4"/>
+<text x="34" y="230" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="start" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">③ 참조 자료형(Reference) 배열 — String[] nameArr = {"Rene", "Joseph", "Janet", "Jonas", "Helen", "Virginia"};</text>
+<rect x="64" y="287" width="92" height="26" rx="12" fill="#f3d9fa" stroke="#ae3ec9" stroke-width="1.4"/>
+<text x="110" y="300" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">"Rene"</text>
+<rect x="144" y="247" width="92" height="26" rx="12" fill="#f3d9fa" stroke="#ae3ec9" stroke-width="1.4"/>
+<text x="190" y="260" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">"Joseph"</text>
+<rect x="279" y="239" width="92" height="26" rx="12" fill="#f3d9fa" stroke="#ae3ec9" stroke-width="1.4"/>
+<text x="325" y="252" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">"Janet"</text>
+<rect x="414" y="239" width="92" height="26" rx="12" fill="#f3d9fa" stroke="#ae3ec9" stroke-width="1.4"/>
+<text x="460" y="252" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">"Jonas"</text>
+<rect x="549" y="251" width="92" height="26" rx="12" fill="#f3d9fa" stroke="#ae3ec9" stroke-width="1.4"/>
+<text x="595" y="264" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">"Helen"</text>
+<rect x="629" y="291" width="92" height="26" rx="12" fill="#f3d9fa" stroke="#ae3ec9" stroke-width="1.4"/>
+<text x="675" y="304" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">"Virginia"</text>
+<text x="218" y="359" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">nameArr</text>
+<line x1="248" y1="359" x2="262" y2="359" stroke="#e03131" stroke-width="1.5" marker-end="url(#arr-red)"/>
+<rect x="264" y="344" width="42" height="30" rx="0" fill="#e5dbff" stroke="#ae3ec9" stroke-width="1.4"/>
+<circle cx="285.0" cy="359" r="3.5" fill="#212529"/>
+<text x="285.0" y="388" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">0</text>
+<line x1="285.0" y1="356" x2="138" y2="314" stroke="#495057" stroke-width="1.3" marker-end="url(#arr-dark)"/>
+<rect x="306" y="344" width="42" height="30" rx="0" fill="#e5dbff" stroke="#ae3ec9" stroke-width="1.4"/>
+<circle cx="327.0" cy="359" r="3.5" fill="#212529"/>
+<text x="327.0" y="388" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">1</text>
+<line x1="327.0" y1="356" x2="218" y2="274" stroke="#495057" stroke-width="1.3" marker-end="url(#arr-dark)"/>
+<rect x="348" y="344" width="42" height="30" rx="0" fill="#e5dbff" stroke="#ae3ec9" stroke-width="1.4"/>
+<circle cx="369.0" cy="359" r="3.5" fill="#212529"/>
+<text x="369.0" y="388" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">2</text>
+<line x1="369.0" y1="356" x2="353" y2="266" stroke="#495057" stroke-width="1.3" marker-end="url(#arr-dark)"/>
+<rect x="390" y="344" width="42" height="30" rx="0" fill="#e5dbff" stroke="#ae3ec9" stroke-width="1.4"/>
+<circle cx="411.0" cy="359" r="3.5" fill="#212529"/>
+<text x="411.0" y="388" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">3</text>
+<line x1="411.0" y1="356" x2="432" y2="266" stroke="#495057" stroke-width="1.3" marker-end="url(#arr-dark)"/>
+<rect x="432" y="344" width="42" height="30" rx="0" fill="#e5dbff" stroke="#ae3ec9" stroke-width="1.4"/>
+<circle cx="453.0" cy="359" r="3.5" fill="#212529"/>
+<text x="453.0" y="388" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">4</text>
+<line x1="453.0" y1="356" x2="567" y2="278" stroke="#495057" stroke-width="1.3" marker-end="url(#arr-dark)"/>
+<rect x="474" y="344" width="42" height="30" rx="0" fill="#e5dbff" stroke="#ae3ec9" stroke-width="1.4"/>
+<circle cx="495.0" cy="359" r="3.5" fill="#212529"/>
+<text x="495.0" y="388" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">5</text>
+<line x1="495.0" y1="356" x2="647" y2="318" stroke="#495057" stroke-width="1.3" marker-end="url(#arr-dark)"/>
+<text x="690" y="362" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">실제 객체는 Heap에,</text>
+<text x="690" y="378" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">배열 칸에는 주소만 저장</text>
+</svg>

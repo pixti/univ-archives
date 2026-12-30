@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 390" width="880" height="390">
+<defs>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e03131"/>
+  </marker>
+</defs>
+
+<rect x="0" y="0" width="880" height="390" fill="#ffffff"/>
+<text x="440" y="24" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">원형 큐의 동적 확장 (resize): 단순 복사의 실패 vs Unwrapping 재배치</text>
+
+<!-- Step 0: Original Full Circular Queue (capacity 8) -->
+<text x="26" y="58" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" fill="#212529" font-weight="bold">기존 만원 배열 (capacity=8, front=5, rear=4) — 논리 순서: A → B → C → D → E → F → G</text>
+<g font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" dominant-baseline="central">
+  <text x="58" y="76" font-size="9.5" fill="#868e96">0</text>
+  <text x="102" y="76" font-size="9.5" fill="#868e96">1</text>
+  <text x="146" y="76" font-size="9.5" fill="#868e96">2</text>
+  <text x="190" y="76" font-size="9.5" fill="#868e96">3</text>
+  <text x="234" y="76" font-size="9.5" fill="#868e96">4</text>
+  <text x="278" y="76" font-size="9.5" fill="#1c7ed6" font-weight="bold">5(f)</text>
+  <text x="322" y="76" font-size="9.5" fill="#868e96">6</text>
+  <text x="366" y="76" font-size="9.5" fill="#868e96">7</text>
+
+  <!-- Part 2 (0..rear): C D E F G -->
+  <rect x="36" y="84" width="44" height="30" fill="#ffe8cc" stroke="#e8590c" stroke-width="1.3"/><text x="58" y="99" font-weight="bold">C</text>
+  <rect x="80" y="84" width="44" height="30" fill="#ffe8cc" stroke="#e8590c" stroke-width="1.3"/><text x="102" y="99" font-weight="bold">D</text>
+  <rect x="124" y="84" width="44" height="30" fill="#ffe8cc" stroke="#e8590c" stroke-width="1.3"/><text x="146" y="99" font-weight="bold">E</text>
+  <rect x="168" y="84" width="44" height="30" fill="#ffe8cc" stroke="#e8590c" stroke-width="1.3"/><text x="190" y="99" font-weight="bold">F</text>
+  <rect x="212" y="84" width="44" height="30" fill="#ffe8cc" stroke="#e8590c" stroke-width="1.5"/><text x="234" y="99" font-weight="bold">G</text>
+
+  <!-- Empty front slot [5] -->
+  <rect x="256" y="84" width="44" height="30" fill="#f1f3f5" stroke="#adb5bd" stroke-dasharray="3,2"/><text x="278" y="99" font-size="10" fill="#868e96">빈칸</text>
+
+  <!-- Part 1 (front+1..7): A B -->
+  <rect x="300" y="84" width="44" height="30" fill="#d3f9d8" stroke="#2f9e44" stroke-width="1.5"/><text x="322" y="99" fill="#2b8a3e" font-weight="bold">A</text>
+  <rect x="344" y="84" width="44" height="30" fill="#d3f9d8" stroke="#2f9e44" stroke-width="1.5"/><text x="366" y="99" fill="#2b8a3e" font-weight="bold">B</text>
+</g>
+<text x="146" y="126" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" fill="#d9480f" font-weight="bold">Part 2 (앞쪽 구간: 0..rear)</text>
+<text x="344" y="126" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" fill="#2b8a3e" font-weight="bold">Part 1 (먼저 나갈 구간)</text>
+
+<!-- Wrong Way Box -->
+<rect x="22" y="144" width="836" height="90" rx="7" fill="#fff5f5" stroke="#ffa8a8" stroke-width="1.2"/>
+<text x="36" y="164" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" fill="#c92a2a" font-weight="bold">❌ 잘못된 방법: 배열을 2배(16칸)로 늘려 그대로 단순 복사</text>
+<g font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central">
+  <rect x="36" y="176" width="42" height="26" fill="#ffe8cc" stroke="#e8590c"/><text x="57" y="189">C</text>
+  <rect x="78" y="176" width="42" height="26" fill="#ffe8cc" stroke="#e8590c"/><text x="99" y="189">D</text>
+  <rect x="120" y="176" width="42" height="26" fill="#ffe8cc" stroke="#e8590c"/><text x="141" y="189">E</text>
+  <rect x="162" y="176" width="42" height="26" fill="#ffe8cc" stroke="#e8590c"/><text x="183" y="189">F</text>
+  <rect x="204" y="176" width="42" height="26" fill="#ffe8cc" stroke="#e8590c"/><text x="225" y="189">G</text>
+  <rect x="246" y="176" width="42" height="26" fill="#ffe3e3" stroke="#e03131" stroke-dasharray="3,2"/><text x="267" y="189" font-size="9.5" fill="#c92a2a">f=5</text>
+  <rect x="288" y="176" width="42" height="26" fill="#d3f9d8" stroke="#2f9e44"/><text x="309" y="189">A</text>
+  <rect x="330" y="176" width="42" height="26" fill="#d3f9d8" stroke="#2f9e44"/><text x="351" y="189">B</text>
+  <!-- Empty 8..15 -->
+  <rect x="372" y="176" width="336" height="26" fill="#ffffff" stroke="#e03131" stroke-dasharray="4,3"/>
+  <text x="540" y="189" font-size="10.5" fill="#c92a2a">[8..15] 중간에 8칸 구멍 발생! (A, B 뒤가 C가 아니라 빈칸!)</text>
+</g>
+<text x="36" y="220" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" fill="#c92a2a">• dequeue 시 B 다음 [8]이 빈칸이라 FIFO가 깨지고, enqueue 시 rear(4)+1 == front(5)로 여전히 Full 오판!</text>
+
+<!-- Correct Way Box -->
+<rect x="22" y="248" width="836" height="128" rx="7" fill="#ebfbee" stroke="#8ce99a" stroke-width="1.3"/>
+<text x="36" y="268" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" fill="#2b8a3e" font-weight="bold">✅ 올바른 방법: Unwrapping (논리 순서대로 2구간 복사 후 포인터 재설정)</text>
+
+<g font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central">
+  <!-- Indices 0..15 -->
+  <text x="57" y="286" font-size="9" fill="#868e96">0</text>
+  <text x="99" y="286" font-size="9" fill="#868e96">1</text>
+  <text x="141" y="286" font-size="9" fill="#868e96">2</text>
+  <text x="183" y="286" font-size="9" fill="#868e96">3</text>
+  <text x="225" y="286" font-size="9" fill="#868e96">4</text>
+  <text x="267" y="286" font-size="9" fill="#868e96">5</text>
+  <text x="309" y="286" font-size="9" fill="#e03131" font-weight="bold">6(r)</text>
+  <text x="351" y="286" font-size="9" fill="#868e96">7</text>
+  <text x="687" y="286" font-size="9" fill="#1c7ed6" font-weight="bold">15(f)</text>
+
+  <!-- Copied Part 1: A B -->
+  <rect x="36" y="294" width="42" height="28" fill="#d3f9d8" stroke="#2f9e44" stroke-width="1.5"/><text x="57" y="308" fill="#2b8a3e" font-weight="bold">A</text>
+  <rect x="78" y="294" width="42" height="28" fill="#d3f9d8" stroke="#2f9e44" stroke-width="1.5"/><text x="99" y="308" fill="#2b8a3e" font-weight="bold">B</text>
+  <!-- Copied Part 2: C D E F G -->
+  <rect x="120" y="294" width="42" height="28" fill="#ffe8cc" stroke="#e8590c" stroke-width="1.4"/><text x="141" y="308" font-weight="bold">C</text>
+  <rect x="162" y="294" width="42" height="28" fill="#ffe8cc" stroke="#e8590c" stroke-width="1.4"/><text x="183" y="308" font-weight="bold">D</text>
+  <rect x="204" y="294" width="42" height="28" fill="#ffe8cc" stroke="#e8590c" stroke-width="1.4"/><text x="225" y="308" font-weight="bold">E</text>
+  <rect x="246" y="294" width="42" height="28" fill="#ffe8cc" stroke="#e8590c" stroke-width="1.4"/><text x="267" y="308" font-weight="bold">F</text>
+  <rect x="288" y="294" width="42" height="28" fill="#ffe8cc" stroke="#e8590c" stroke-width="1.6"/><text x="309" y="308" font-weight="bold">G</text>
+
+  <!-- Free 7..14 -->
+  <rect x="330" y="294" width="336" height="28" fill="#ffffff" stroke="#adb5bd"/>
+  <text x="498" y="308" font-size="10.5" fill="#495057">[7..14] 새 원소가 채워질 연속 빈 공간</text>
+  <!-- New front at 15 -->
+  <rect x="666" y="294" width="42" height="28" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.6"/>
+  <text x="687" y="308" font-size="9.5" fill="#1864ab" font-weight="bold">빈칸</text>
+</g>
+<text x="36" y="344" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.8" fill="#212529">① <tspan font-weight="bold" fill="#2b8a3e">Part 1</tspan> (<tspan font-family="'Consolas',monospace">[front+1..oldCap-1]</tspan>) → 새 배열 <tspan font-family="'Consolas',monospace">[0..]</tspan> 복사  |  ② <tspan font-weight="bold" fill="#d9480f">Part 2</tspan> (<tspan font-family="'Consolas',monospace">[0..rear]</tspan>) → 이어서 복사</text>
+<text x="36" y="364" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.8" fill="#1864ab" font-weight="bold">③ 포인터 재설정: front = newCapacity - 1 (15),  rear = oldCapacity - 2 (6)   // (15+1)%16 == 0 → A!</text>
+</svg>

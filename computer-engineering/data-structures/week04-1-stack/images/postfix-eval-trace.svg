@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 370" width="880" height="370">
+<defs>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e03131"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+</defs>
+
+<rect x="0" y="0" width="880" height="370" fill="#ffffff"/>
+<text x="440" y="24" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">후위 표기법 수식 계산 스택 추적: 8 3 2 + 1 - /  (= 8 / (3 + 2 - 1) = 2)</text>
+
+<!-- Input box -->
+<rect x="24" y="44" width="320" height="44" rx="6" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.2"/>
+<text x="38" y="66" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" fill="#495057" font-weight="bold">후위식:</text>
+<g font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" text-anchor="middle" dominant-baseline="central">
+  <text x="108" y="54" font-size="9" fill="#868e96">①</text><text x="108" y="70" fill="#1c7ed6" font-weight="bold">8</text>
+  <text x="142" y="54" font-size="9" fill="#868e96">②</text><text x="142" y="70" fill="#1c7ed6" font-weight="bold">3</text>
+  <text x="176" y="54" font-size="9" fill="#868e96">③</text><text x="176" y="70" fill="#1c7ed6" font-weight="bold">2</text>
+  <text x="210" y="54" font-size="9" fill="#868e96">④</text><text x="210" y="70" fill="#e03131" font-weight="bold">+</text>
+  <text x="244" y="54" font-size="9" fill="#868e96">⑤</text><text x="244" y="70" fill="#1c7ed6" font-weight="bold">1</text>
+  <text x="278" y="54" font-size="9" fill="#868e96">⑥</text><text x="278" y="70" fill="#e03131" font-weight="bold">-</text>
+  <text x="312" y="54" font-size="9" fill="#868e96">⑦</text><text x="312" y="70" fill="#e03131" font-weight="bold">/</text>
+</g>
+
+<!-- Critical warning callout -->
+<rect x="360" y="44" width="496" height="44" rx="6" fill="#fff5f5" stroke="#ffa8a8" stroke-width="1.3"/>
+<text x="608" y="59" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">⚠ 피연산자 pop 순서 주의 (교안 p.28 오타 교정)</text>
+<text x="608" y="76" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529">operand2 = pop();  operand1 = pop();  →  push(operand1 op operand2)</text>
+
+<!-- Baseline -->
+<line x1="28" y1="264" x2="856" y2="264" stroke="#868e96" stroke-width="1.5"/>
+
+<!-- Step 1: push(8) -->
+<g font-family="'Consolas','D2Coding','Menlo',monospace" text-anchor="middle" dominant-baseline="central">
+  <rect x="52" y="236" width="38" height="26" fill="#fff3bf" stroke="#f08c00" stroke-width="1.5"/>
+  <text x="71" y="249" font-size="12.5" font-weight="bold">8</text>
+  <text x="71" y="282" font-size="10.5" fill="#1c7ed6">① push(8)</text>
+
+  <!-- Step 2: push(3) -->
+  <rect x="144" y="236" width="38" height="26" fill="#f1f3f5" stroke="#868e96"/>
+  <text x="163" y="249" font-size="12">8</text>
+  <rect x="144" y="208" width="38" height="26" fill="#fff3bf" stroke="#f08c00" stroke-width="1.5"/>
+  <text x="163" y="221" font-size="12.5" font-weight="bold">3</text>
+  <text x="163" y="282" font-size="10.5" fill="#1c7ed6">② push(3)</text>
+
+  <!-- Step 3: push(2) -->
+  <rect x="236" y="236" width="38" height="26" fill="#f1f3f5" stroke="#868e96"/>
+  <text x="255" y="249" font-size="12">8</text>
+  <rect x="236" y="208" width="38" height="26" fill="#f1f3f5" stroke="#868e96"/>
+  <text x="255" y="221" font-size="12">3</text>
+  <rect x="236" y="180" width="38" height="26" fill="#fff3bf" stroke="#f08c00" stroke-width="1.5"/>
+  <text x="255" y="193" font-size="12.5" font-weight="bold">2</text>
+  <text x="255" y="282" font-size="10.5" fill="#1c7ed6">③ push(2)</text>
+
+  <!-- Step 4: '+' -> 3+2=5 -->
+  <rect x="330" y="114" width="90" height="26" rx="4" fill="#d0ebff" stroke="#1c7ed6"/>
+  <text x="375" y="127" font-size="11" fill="#1864ab" font-weight="bold">3 + 2 = 5</text>
+  <line x1="375" y1="142" x2="375" y2="202" stroke="#e03131" stroke-width="1.4" marker-end="url(#arr-red)"/>
+  <rect x="356" y="236" width="38" height="26" fill="#f1f3f5" stroke="#868e96"/>
+  <text x="375" y="249" font-size="12">8</text>
+  <rect x="356" y="208" width="38" height="26" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.6"/>
+  <text x="375" y="221" font-size="12.5" fill="#1864ab" font-weight="bold">5</text>
+  <text x="375" y="282" font-size="10.5" fill="#e03131" font-weight="bold">④ '+' (2회 pop)</text>
+  <text x="375" y="298" font-size="9.5" fill="#495057">push(5)</text>
+
+  <!-- Step 5: push(1) -->
+  <rect x="466" y="236" width="38" height="26" fill="#f1f3f5" stroke="#868e96"/>
+  <text x="485" y="249" font-size="12">8</text>
+  <rect x="466" y="208" width="38" height="26" fill="#f1f3f5" stroke="#868e96"/>
+  <text x="485" y="221" font-size="12">5</text>
+  <rect x="466" y="180" width="38" height="26" fill="#fff3bf" stroke="#f08c00" stroke-width="1.5"/>
+  <text x="485" y="193" font-size="12.5" font-weight="bold">1</text>
+  <text x="485" y="282" font-size="10.5" fill="#1c7ed6">⑤ push(1)</text>
+
+  <!-- Step 6: '-' -> 5-1=4 -->
+  <rect x="556" y="114" width="94" height="26" rx="4" fill="#ffe3e3" stroke="#e03131"/>
+  <text x="603" y="127" font-size="11" fill="#c92a2a" font-weight="bold">5 - 1 = 4</text>
+  <text x="603" y="148" font-size="9" fill="#c92a2a">(1 - 5 아님!)</text>
+  <line x1="603" y1="156" x2="603" y2="202" stroke="#e03131" stroke-width="1.4" marker-end="url(#arr-red)"/>
+  <rect x="584" y="236" width="38" height="26" fill="#f1f3f5" stroke="#868e96"/>
+  <text x="603" y="249" font-size="12">8</text>
+  <rect x="584" y="208" width="38" height="26" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.6"/>
+  <text x="603" y="221" font-size="12.5" fill="#1864ab" font-weight="bold">4</text>
+  <text x="603" y="282" font-size="10.5" fill="#e03131" font-weight="bold">⑥ '-' (2회 pop)</text>
+  <text x="603" y="298" font-size="9.5" fill="#495057">push(4)</text>
+
+  <!-- Step 7: '/' -> 8/4=2 -->
+  <rect x="684" y="150" width="92" height="26" rx="4" fill="#d3f9d8" stroke="#2f9e44"/>
+  <text x="730" y="163" font-size="11" fill="#2b8a3e" font-weight="bold">8 / 4 = 2</text>
+  <line x1="730" y1="178" x2="730" y2="230" stroke="#e03131" stroke-width="1.4" marker-end="url(#arr-red)"/>
+  <rect x="711" y="236" width="38" height="26" fill="#d3f9d8" stroke="#2f9e44" stroke-width="1.8"/>
+  <text x="730" y="249" font-size="12.5" fill="#2b8a3e" font-weight="bold">2</text>
+  <text x="730" y="282" font-size="10.5" fill="#e03131" font-weight="bold">⑦ '/' (2회 pop)</text>
+  <text x="730" y="298" font-size="9.5" fill="#495057">push(2)</text>
+
+  <!-- Final Result -->
+  <rect x="800" y="228" width="52" height="34" rx="6" fill="#2f9e44"/>
+  <text x="826" y="245" font-size="14" fill="#ffffff" font-weight="bold">2</text>
+  <text x="826" y="282" font-size="10.5" fill="#2b8a3e" font-weight="bold">최종 pop</text>
+</g>
+
+<!-- Footer note -->
+<rect x="24" y="316" width="832" height="40" rx="6" fill="#f8f9fa" stroke="#dee2e6"/>
+<text x="440" y="336" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#495057">💡 <tspan font-weight="bold" fill="#212529">단항 연산자(m, ~)</tspan>는 1회만 pop하여 계산 후 push | 정상 수식이라면 종료 시 스택에 정확히 1개 값만 남는다 (시간 복잡도 O(N)).</text>
+</svg>

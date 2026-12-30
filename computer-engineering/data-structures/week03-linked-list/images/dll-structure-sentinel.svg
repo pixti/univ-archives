@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 406" width="860" height="406">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#495057"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e03131"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#ae3ec9"/>
+  </marker>
+  <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#adb5bd"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="860" height="406" fill="#ffffff"/>
+<text x="430" y="22" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">이중 연결 리스트 (Doubly Linked List)와 센티넬(Header / Trailer) 구조</text>
+<rect x="20" y="42" width="820" height="96" rx="6" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.2"/>
+<text x="36" y="60" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">(a) 이중 연결 리스트의 노드(Node) 구성 — 앞(prev)과 뒤(next) 양방향 레퍼런스</text>
+<rect x="110" y="84" width="42" height="34" rx="2" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<rect x="152" y="84" width="70" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<rect x="222" y="84" width="42" height="34" rx="2" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="187.0" y="101.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">item</text>
+<circle cx="131.0" cy="101.0" r="2.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="243.0" cy="101.0" r="2.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<line x1="128" y1="101" x2="66" y2="101" stroke="#ae3ec9" stroke-width="1.8" marker-end="url(#arr-purple)"/>
+<text x="62" y="84" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="start" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">prev (이전 노드)</text>
+<line x1="246" y1="101" x2="308" y2="101" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+<text x="266" y="84" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">next (다음 노드)</text>
+<rect x="390" y="74" width="434" height="54" rx="4" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="404" y="92" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.8" text-anchor="start" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">✅ 장점: 역방향 탐색 가능, 노드 p 스스로 O(1) 삭제 (p.prev 즉시 접근)</text>
+<text x="404" y="112" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.8" text-anchor="start" dominant-baseline="central" fill="#c92a2a" font-weight="normal">⚠ 단점: 노드마다 prev 포인터 메모리 추가, 삽입·삭제 시 링크 2배 관리</text>
+<rect x="20" y="150" width="820" height="134" rx="6" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.2"/>
+<text x="36" y="168" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="bold">(b) 양쪽 센티넬(Header · Trailer 더미 노드)을 둔 대표 상태</text>
+<rect x="36" y="206" width="46" height="22" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="59.0" y="196" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">header</text>
+<circle cx="59.0" cy="217.0" r="3" fill="#e8590c" stroke="none" stroke-width="1"/>
+<line x1="82" y1="217" x2="108" y2="217" stroke="#e8590c" stroke-width="1.5" marker-end="url(#arr-orange)"/>
+<rect x="112" y="202" width="20" height="30" rx="2" fill="#ffec99" stroke="#f08c00" stroke-width="1.4"/>
+<rect x="132" y="202" width="34" height="30" rx="2" fill="#fff3bf" stroke="#f08c00" stroke-width="1.4"/>
+<rect x="166" y="202" width="20" height="30" rx="2" fill="#ffec99" stroke="#f08c00" stroke-width="1.4"/>
+<text x="149.0" y="217.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">H</text>
+<line x1="114" y1="230" x2="130" y2="204" stroke="#f08c00" stroke-width="1.3"/>
+<circle cx="176.0" cy="217.0" r="2.8" fill="#f08c00" stroke="none" stroke-width="1"/>
+<rect x="226" y="202" width="22" height="30" rx="2" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<rect x="248" y="202" width="46" height="30" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<rect x="294" y="202" width="22" height="30" rx="2" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="271.0" y="217.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">A</text>
+<circle cx="237.0" cy="217.0" r="2.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="305.0" cy="217.0" r="2.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<rect x="360" y="202" width="22" height="30" rx="2" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<rect x="382" y="202" width="46" height="30" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<rect x="428" y="202" width="22" height="30" rx="2" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="405.0" y="217.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">B</text>
+<circle cx="371.0" cy="217.0" r="2.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="439.0" cy="217.0" r="2.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<rect x="494" y="202" width="22" height="30" rx="2" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<rect x="516" y="202" width="46" height="30" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<rect x="562" y="202" width="22" height="30" rx="2" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="539.0" y="217.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">C</text>
+<circle cx="505.0" cy="217.0" r="2.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="573.0" cy="217.0" r="2.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<rect x="628" y="202" width="20" height="30" rx="2" fill="#ffec99" stroke="#f08c00" stroke-width="1.4"/>
+<rect x="648" y="202" width="34" height="30" rx="2" fill="#fff3bf" stroke="#f08c00" stroke-width="1.4"/>
+<rect x="682" y="202" width="20" height="30" rx="2" fill="#ffec99" stroke="#f08c00" stroke-width="1.4"/>
+<text x="665.0" y="217.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">T</text>
+<circle cx="638.0" cy="217.0" r="2.8" fill="#f08c00" stroke="none" stroke-width="1"/>
+<line x1="684" y1="230" x2="700" y2="204" stroke="#f08c00" stroke-width="1.3"/>
+<rect x="744" y="206" width="48" height="22" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="768.0" y="196" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">trailer</text>
+<circle cx="768.0" cy="217.0" r="3" fill="#e8590c" stroke="none" stroke-width="1"/>
+<line x1="744" y1="217" x2="706" y2="217" stroke="#e8590c" stroke-width="1.5" marker-end="url(#arr-orange)"/>
+<path d="M 176,210 Q 201.0,192 224,210" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#arr-blue)"/>
+<path d="M 236,224 Q 201.0,242 188,224" fill="none" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#arr-purple)"/>
+<path d="M 305,210 Q 332.5,192 358,210" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#arr-blue)"/>
+<path d="M 370,224 Q 332.5,242 317,224" fill="none" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#arr-purple)"/>
+<path d="M 439,210 Q 466.5,192 492,210" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#arr-blue)"/>
+<path d="M 504,224 Q 466.5,242 451,224" fill="none" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#arr-purple)"/>
+<path d="M 573,210 Q 600.5,192 626,210" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#arr-blue)"/>
+<path d="M 638,224 Q 600.5,242 585,224" fill="none" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#arr-purple)"/>
+<text x="405" y="264" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.8" text-anchor="middle" dominant-baseline="central" fill="#1864ab" font-weight="bold">first() = header.getNext().getElement()  |  last() = trailer.getPrev().getElement()   → 모두 O(1)</text>
+<rect x="20" y="296" width="820" height="96" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.2"/>
+<text x="36" y="314" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#d9480f" font-weight="bold">(c) 빈 리스트 초기화 (생성자) — header와 trailer가 서로를 가리킴</text>
+<rect x="50" y="342" width="46" height="22" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="73.0" y="332" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">header</text>
+<circle cx="73.0" cy="353.0" r="3" fill="#e8590c" stroke="none" stroke-width="1"/>
+<line x1="96" y1="353" x2="126" y2="353" stroke="#e8590c" stroke-width="1.5" marker-end="url(#arr-orange)"/>
+<rect x="130" y="338" width="22" height="30" rx="2" fill="#ffec99" stroke="#f08c00" stroke-width="1.4"/>
+<rect x="152" y="338" width="36" height="30" rx="2" fill="#fff3bf" stroke="#f08c00" stroke-width="1.4"/>
+<rect x="188" y="338" width="22" height="30" rx="2" fill="#ffec99" stroke="#f08c00" stroke-width="1.4"/>
+<text x="170.0" y="353.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">H</text>
+<line x1="132" y1="366" x2="150" y2="340" stroke="#f08c00" stroke-width="1.3"/>
+<circle cx="199.0" cy="353.0" r="2.8" fill="#f08c00" stroke="none" stroke-width="1"/>
+<rect x="266" y="338" width="22" height="30" rx="2" fill="#ffec99" stroke="#f08c00" stroke-width="1.4"/>
+<rect x="288" y="338" width="36" height="30" rx="2" fill="#fff3bf" stroke="#f08c00" stroke-width="1.4"/>
+<rect x="324" y="338" width="22" height="30" rx="2" fill="#ffec99" stroke="#f08c00" stroke-width="1.4"/>
+<text x="306.0" y="353.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">T</text>
+<circle cx="277.0" cy="353.0" r="2.8" fill="#f08c00" stroke="none" stroke-width="1"/>
+<line x1="326" y1="366" x2="344" y2="340" stroke="#f08c00" stroke-width="1.3"/>
+<rect x="382" y="342" width="48" height="22" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="406.0" y="332" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">trailer</text>
+<circle cx="406.0" cy="353.0" r="3" fill="#e8590c" stroke="none" stroke-width="1"/>
+<line x1="382" y1="353" x2="350" y2="353" stroke="#e8590c" stroke-width="1.5" marker-end="url(#arr-orange)"/>
+<path d="M 199,346 Q 232,330 264,346" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#arr-blue)"/>
+<path d="M 277,360 Q 232,376 211,360" fill="none" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#arr-purple)"/>
+<text x="458" y="342" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.2" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">header  = new Node&lt;&gt;(null, null, null);</text>
+<text x="458" y="358" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.2" text-anchor="start" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">trailer = new Node&lt;&gt;(null, header, null);</text>
+<text x="458" y="374" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.2" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">header.setNext(trailer);</text>
+</svg>

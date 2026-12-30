@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 274" width="800" height="274">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#495057"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e03131"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#ae3ec9"/>
+  </marker>
+  <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#868e96"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="800" height="274" fill="#ffffff"/>
+<text x="400" y="24" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">예제: Scoreboard 비오름차순(단조 감소) 정렬 배열에 새 원소 ("Sam", 87) 삽입</text>
+<rect x="20" y="48" width="370" height="210" rx="8" fill="#f8f9fa" stroke="#2f9e44" stroke-width="1.4"/>
+<text x="205" y="68" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">Case 1. 빈 공간이 있는 경우 (numEntries = 3 &lt; 4)</text>
+<rect x="36" y="92" width="84" height="34" rx="0" fill="#ebfbee" stroke="#495057" stroke-width="1.3"/>
+<text x="78.0" y="109.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">("Ava", 95)</text>
+<rect x="120" y="92" width="84" height="34" rx="0" fill="#ebfbee" stroke="#495057" stroke-width="1.3"/>
+<text x="162.0" y="109.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">("Tom", 90)</text>
+<rect x="204" y="92" width="84" height="34" rx="0" fill="#fff4e6" stroke="#495057" stroke-width="1.3"/>
+<text x="246.0" y="109.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">("Joe", 84)</text>
+<rect x="288" y="92" width="84" height="34" rx="0" fill="#ffffff" stroke="#495057" stroke-width="1.3"/>
+<text x="330.0" y="109.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#adb5bd" font-weight="normal">(빈 칸)</text>
+<path d="M 246.0 90 Q 288 70 330.0 90" fill="none" stroke="#e8590c" stroke-width="1.5" marker-end="url(#arr-orange)"/>
+<rect x="204" y="146" width="84" height="28" rx="4" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="246.0" y="160" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">("Sam", 87)</text>
+<line x1="246.0" y1="146" x2="246.0" y2="129" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#arr-blue)"/>
+<rect x="36" y="196" width="84" height="34" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.3"/>
+<text x="78.0" y="213.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">("Ava", 95)</text>
+<rect x="120" y="196" width="84" height="34" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.3"/>
+<text x="162.0" y="213.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">("Tom", 90)</text>
+<rect x="204" y="196" width="84" height="34" rx="0" fill="#d0ebff" stroke="#2f9e44" stroke-width="1.3"/>
+<text x="246.0" y="213.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">("Sam", 87)</text>
+<rect x="288" y="196" width="84" height="34" rx="0" fill="#fff4e6" stroke="#2f9e44" stroke-width="1.3"/>
+<text x="330.0" y="213.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">("Joe", 84)</text>
+<text x="205" y="244" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="normal">numEntries가 3 → 4로 증가, 탈락자 없음</text>
+<rect x="410" y="48" width="370" height="210" rx="8" fill="#f8f9fa" stroke="#e03131" stroke-width="1.4"/>
+<text x="595" y="68" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">Case 2. 배열이 꽉 찬 경우 (numEntries = 4 == 4)</text>
+<rect x="426" y="92" width="84" height="34" rx="0" fill="#ebfbee" stroke="#495057" stroke-width="1.3"/>
+<text x="468.0" y="109.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">("Ava", 95)</text>
+<rect x="510" y="92" width="84" height="34" rx="0" fill="#ebfbee" stroke="#495057" stroke-width="1.3"/>
+<text x="552.0" y="109.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">("Tom", 90)</text>
+<rect x="594" y="92" width="84" height="34" rx="0" fill="#fff4e6" stroke="#495057" stroke-width="1.3"/>
+<text x="636.0" y="109.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">("Joe", 84)</text>
+<rect x="678" y="92" width="84" height="34" rx="0" fill="#ffe3e3" stroke="#495057" stroke-width="1.3"/>
+<text x="720.0" y="109.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="normal">("Tia", 68)</text>
+<path d="M 636.0 90 Q 678 70 720.0 90" fill="none" stroke="#e8590c" stroke-width="1.5" marker-end="url(#arr-orange)"/>
+<text x="720.0" y="140" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#e03131" font-weight="bold">밀려나 탈락!</text>
+<rect x="594" y="146" width="84" height="28" rx="4" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="636.0" y="160" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">("Sam", 87)</text>
+<line x1="636.0" y1="146" x2="636.0" y2="129" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#arr-blue)"/>
+<rect x="426" y="196" width="84" height="34" rx="0" fill="#ebfbee" stroke="#e03131" stroke-width="1.3"/>
+<text x="468.0" y="213.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">("Ava", 95)</text>
+<rect x="510" y="196" width="84" height="34" rx="0" fill="#ebfbee" stroke="#e03131" stroke-width="1.3"/>
+<text x="552.0" y="213.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">("Tom", 90)</text>
+<rect x="594" y="196" width="84" height="34" rx="0" fill="#d0ebff" stroke="#e03131" stroke-width="1.3"/>
+<text x="636.0" y="213.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">("Sam", 87)</text>
+<rect x="678" y="196" width="84" height="34" rx="0" fill="#fff4e6" stroke="#e03131" stroke-width="1.3"/>
+<text x="720.0" y="213.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">("Joe", 84)</text>
+<text x="595" y="244" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="normal">87 &gt; 68이므로 Tia가 덮어쓰여 탈락 (고정 크기 한계)</text>
+</svg>

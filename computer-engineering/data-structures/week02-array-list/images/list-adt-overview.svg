@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 362" width="780" height="362">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#495057"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e03131"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#ae3ec9"/>
+  </marker>
+  <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#868e96"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="780" height="362" fill="#ffffff"/>
+<text x="390" y="24" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">그림 5-2 리스트 ADT와 자바 인터페이스 매핑</text>
+<rect x="24" y="48" width="320" height="242" rx="8" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/>
+<rect x="24" y="48" width="320" height="34" rx="8" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="184" y="65" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">ADT 리스트 (사용자 측면의 기능 명세)</text>
+<text x="40" y="104" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">1. i번 자리에 원소 x를 삽입한다</text>
+<text x="40" y="130" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">2. 맨 뒤에 원소 x를 추가한다</text>
+<text x="40" y="156" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">3. i번 원소를 삭제한다</text>
+<text x="40" y="182" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">4. 원소 x를 찾아 삭제한다</text>
+<text x="40" y="208" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">5. i번 원소를 알려준다 / 변경한다</text>
+<text x="40" y="234" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">6. 원소 x가 몇 번 원소인지 알려준다</text>
+<text x="40" y="260" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">7. 리스트의 크기 · 공백 여부를 알려준다</text>
+<line x1="350" y1="168" x2="412" y2="168" stroke="#1c7ed6" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+<text x="381" y="150" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">Java</text>
+<text x="381" y="184" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">interface</text>
+<rect x="420" y="48" width="336" height="242" rx="8" fill="#fff9db" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="420" y="48" width="336" height="34" rx="8" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="588" y="65" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#d9480f" font-weight="bold">public interface ListInterface&lt;E&gt;</text>
+<text x="436" y="104" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">void add(int i, E x);</text>
+<text x="436" y="130" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">void append(E x);</text>
+<text x="436" y="156" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">E remove(int i);</text>
+<text x="436" y="182" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">boolean removeItem(E x);</text>
+<text x="436" y="208" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">E get(int i);  /  void set(int i, E x);</text>
+<text x="436" y="234" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">int indexOf(E x);</text>
+<text x="436" y="260" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">int size();  boolean isEmpty();  void clear();</text>
+<rect x="24" y="304" width="732" height="42" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.4"/>
+<text x="390" y="325" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.8" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">✓ A data structure is also a data type  —  '어떻게 구현할까(How)'가 아니라 '어떻게 사용할까(What)'에 집중</text>
+</svg>

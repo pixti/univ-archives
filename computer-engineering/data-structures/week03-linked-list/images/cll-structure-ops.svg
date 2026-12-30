@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 428" width="860" height="428">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#495057"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e03131"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#ae3ec9"/>
+  </marker>
+  <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#adb5bd"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="860" height="428" fill="#ffffff"/>
+<text x="430" y="22" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">원형 연결 리스트 (Circular Linked List): 구조 · 삽입 · 삭제</text>
+<rect x="20" y="42" width="820" height="162" rx="6" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.2"/>
+<text x="36" y="62" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">(a) 핵심 구조: 마지막 노드(last)가 첫 노드(last.next)를 가리켜 head 없이 양 끝 O(1) 접근</text>
+<rect x="56" y="98" width="48" height="30" rx="2" fill="#fff3bf" stroke="#f08c00" stroke-width="1.4"/>
+<rect x="104" y="98" width="22" height="30" rx="2" fill="#ffec99" stroke="#f08c00" stroke-width="1.4"/>
+<text x="80.0" y="113.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#d9480f" font-weight="bold">dummy</text>
+<circle cx="115.0" cy="113.0" r="3" fill="#f08c00" stroke="none" stroke-width="1"/>
+<line x1="115" y1="113" x2="144" y2="113" stroke="#f08c00" stroke-width="1.5" marker-end="url(#arr-orange)"/>
+<rect x="148" y="98" width="42" height="30" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<rect x="190" y="98" width="22" height="30" rx="2" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="169.0" y="113.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">10</text>
+<circle cx="201.0" cy="113.0" r="3" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<line x1="201" y1="113" x2="240" y2="113" stroke="#1c7ed6" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+<rect x="244" y="98" width="42" height="30" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<rect x="286" y="98" width="22" height="30" rx="2" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="265.0" y="113.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">17</text>
+<circle cx="297.0" cy="113.0" r="3" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<line x1="297" y1="113" x2="336" y2="113" stroke="#1c7ed6" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+<rect x="340" y="98" width="42" height="30" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<rect x="382" y="98" width="22" height="30" rx="2" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="361.0" y="113.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">35</text>
+<circle cx="393.0" cy="113.0" r="3" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<line x1="393" y1="113" x2="432" y2="113" stroke="#1c7ed6" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+<rect x="436" y="98" width="42" height="30" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<rect x="478" y="98" width="22" height="30" rx="2" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="457.0" y="113.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">55</text>
+<circle cx="489.0" cy="113.0" r="3" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<path d="M 490,113 C 534,113 534,76 480,76 L 106,76 C 84,76 80,82 80,94" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#arr-red)"/>
+<text x="305" y="68" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">last.next → 첫 노드(dummy / head) O(1) 접근!</text>
+<rect x="444" y="152" width="52" height="22" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="470.0" y="142" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">last (tail)</text>
+<circle cx="470.0" cy="163.0" r="3" fill="#e8590c" stroke="none" stroke-width="1"/>
+<line x1="470" y1="152" x2="470" y2="132" stroke="#e8590c" stroke-width="1.5" marker-end="url(#arr-orange)"/>
+<rect x="564" y="78" width="256" height="112" rx="5" fill="#fff9db" stroke="#f08c00" stroke-width="1.2"/>
+<text x="692" y="94" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#d9480f" font-weight="bold">초기 빈 리스트 (Empty List)</text>
+<rect x="648" y="114" width="48" height="28" rx="2" fill="#fff3bf" stroke="#f08c00" stroke-width="1.4"/>
+<rect x="696" y="114" width="24" height="28" rx="2" fill="#ffec99" stroke="#f08c00" stroke-width="1.4"/>
+<text x="672.0" y="128.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#d9480f" font-weight="bold">dummy</text>
+<circle cx="708.0" cy="128.0" r="3" fill="#f08c00" stroke="none" stroke-width="1"/>
+<path d="M 708,128 C 742,128 742,102 706,102 C 690,102 686,105 684,111" fill="none" stroke="#e8590c" stroke-width="1.6" marker-end="url(#arr-orange)"/>
+<rect x="580" y="117" width="38" height="22" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="599.0" y="107" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">last</text>
+<circle cx="599.0" cy="128.0" r="3" fill="#e8590c" stroke="none" stroke-width="1"/>
+<line x1="618" y1="128" x2="644" y2="128" stroke="#e8590c" stroke-width="1.5" marker-end="url(#arr-orange)"/>
+<text x="692" y="166" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">• 더미 있음: dummy.next == dummy</text>
+<text x="692" y="181" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">• 더미 없음: last == null</text>
+<rect x="20" y="216" width="404" height="198" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="34" y="236" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">(b) 맨 앞 삽입 — insert(newItem) [더미 없음]</text>
+<text x="36" y="258" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="start" dominant-baseline="central" fill="#495057" font-weight="bold">[Case 1] 빈 리스트 (last == null): 자기 참조</text>
+<rect x="42" y="282" width="36" height="20" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="60.0" y="272" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">last</text>
+<circle cx="60.0" cy="292.0" r="3" fill="#e8590c" stroke="none" stroke-width="1"/>
+<line x1="78" y1="292" x2="114" y2="292" stroke="#e8590c" stroke-width="1.5" marker-end="url(#arr-orange)"/>
+<rect x="118" y="278" width="42" height="26" rx="2" fill="#ffe3e3" stroke="#e03131" stroke-width="1.4"/>
+<rect x="160" y="278" width="22" height="26" rx="2" fill="#ffc9c9" stroke="#e03131" stroke-width="1.4"/>
+<text x="139.0" y="291.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">사과</text>
+<circle cx="171.0" cy="291.0" r="3" fill="#e03131" stroke="none" stroke-width="1"/>
+<path d="M 171,291 C 204,291 204,316 146,316 C 128,316 128,312 132,306" fill="none" stroke="#2f9e44" stroke-width="1.6" marker-end="url(#arr-green)"/>
+<text x="226" y="290" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="start" dominant-baseline="central" fill="#2b8a3e" font-weight="normal">newNode.setNext(newNode);</text>
+<text x="226" y="305" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="normal">last = newNode;</text>
+<text x="36" y="332" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="start" dominant-baseline="central" fill="#495057" font-weight="bold">[Case 2] 원소 존재: last(오렌지)와 첫 노드(체리) 사이</text>
+<rect x="36" y="368" width="34" height="20" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="53.0" y="358" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">last</text>
+<circle cx="53.0" cy="378.0" r="3" fill="#e8590c" stroke="none" stroke-width="1"/>
+<line x1="70" y1="378" x2="94" y2="378" stroke="#e8590c" stroke-width="1.4" marker-end="url(#arr-orange)"/>
+<rect x="98" y="364" width="46" height="26" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<rect x="144" y="364" width="20" height="26" rx="2" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="121.0" y="377.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">오렌지</text>
+<circle cx="154.0" cy="377.0" r="3" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<rect x="208" y="344" width="38" height="24" rx="2" fill="#ffe3e3" stroke="#e03131" stroke-width="1.4"/>
+<rect x="246" y="344" width="20" height="24" rx="2" fill="#ffc9c9" stroke="#e03131" stroke-width="1.4"/>
+<text x="227.0" y="356.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">사과</text>
+<circle cx="256.0" cy="356.0" r="3" fill="#e03131" stroke="none" stroke-width="1"/>
+<rect x="306" y="364" width="40" height="26" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<rect x="346" y="364" width="20" height="26" rx="2" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="326.0" y="377.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">체리</text>
+<circle cx="356.0" cy="377.0" r="3" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<line x1="154" y1="378" x2="302" y2="378" stroke="#adb5bd" stroke-width="1.3" stroke-dasharray="4,3"/>
+<text x="230" y="386" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#e03131" font-weight="bold">✕</text>
+<path d="M 256,356 C 282,356 286,374 302,374" fill="none" stroke="#2f9e44" stroke-width="1.8" marker-end="url(#arr-green)"/>
+<circle cx="284" cy="353" r="7.5" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<text x="284" y="353" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">2</text>
+<path d="M 154,373 C 174,373 178,356 204,356" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#arr-red)"/>
+<circle cx="176" cy="354" r="7.5" fill="#e03131" stroke="none" stroke-width="1"/>
+<text x="176" y="354" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">3</text>
+<path d="M 356,378 C 384,378 384,404 235,404 L 122,404 C 110,404 110,398 112,392" fill="none" stroke="#1c7ed6" stroke-width="1.3" marker-end="url(#arr-blue)"/>
+<rect x="436" y="216" width="404" height="198" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.2"/>
+<text x="450" y="236" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#c92a2a" font-weight="bold">(c) 맨 앞 삭제 — delete() [x = last.next 제거]</text>
+<text x="452" y="258" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="start" dominant-baseline="central" fill="#495057" font-weight="bold">[Case 1] 원소 1개 (x == last): last = null;</text>
+<rect x="460" y="282" width="36" height="20" rx="3" fill="#ffe3e3" stroke="#e03131" stroke-width="1.4"/>
+<text x="478.0" y="272" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#e03131" font-weight="bold">last</text>
+<line x1="463" y1="299" x2="493" y2="285" stroke="#e03131" stroke-width="1.3"/>
+<text x="508" y="292" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.6" text-anchor="start" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">x.setNext(null); // ⚠ if-else 밖 공통 처리 권장!</text>
+<text x="452" y="326" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="start" dominant-baseline="central" fill="#495057" font-weight="bold">[Case 2] 원소 여러 개: last.next = x.next;</text>
+<rect x="450" y="356" width="34" height="20" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="467.0" y="346" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">last</text>
+<circle cx="467.0" cy="366.0" r="3" fill="#e8590c" stroke="none" stroke-width="1"/>
+<line x1="484" y1="366" x2="506" y2="366" stroke="#e8590c" stroke-width="1.4" marker-end="url(#arr-orange)"/>
+<rect x="510" y="352" width="46" height="26" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<rect x="556" y="352" width="20" height="26" rx="2" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="533.0" y="365.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">오렌지</text>
+<circle cx="566.0" cy="365.0" r="3" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<rect x="618" y="352" width="38" height="26" rx="2" fill="#ffe3e3" stroke="#e03131" stroke-width="1.4"/>
+<rect x="656" y="352" width="20" height="26" rx="2" fill="#ffc9c9" stroke="#e03131" stroke-width="1.4"/>
+<text x="637.0" y="365.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">사과</text>
+<circle cx="666.0" cy="365.0" r="3" fill="#e03131" stroke="none" stroke-width="1"/>
+<text x="647" y="342" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">x (삭제)</text>
+<rect x="722" y="352" width="40" height="26" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<rect x="762" y="352" width="20" height="26" rx="2" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="742.0" y="365.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">체리</text>
+<circle cx="772.0" cy="365.0" r="3" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<line x1="566" y1="365" x2="614" y2="365" stroke="#adb5bd" stroke-width="1.3" stroke-dasharray="4,3"/>
+<text x="590" y="365" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#e03131" font-weight="bold">✕</text>
+<line x1="666" y1="365" x2="718" y2="365" stroke="#adb5bd" stroke-width="1.3" stroke-dasharray="4,3"/>
+<text x="692" y="365" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">✕</text>
+<path d="M 566,371 C 594,404 696,404 719,372" fill="none" stroke="#e03131" stroke-width="1.9" marker-end="url(#arr-red)"/>
+<circle cx="645" cy="396" r="7.5" fill="#e03131" stroke="none" stroke-width="1"/>
+<text x="645" y="396" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">2</text>
+<path d="M 772,365 C 804,365 804,335 760,335 L 545,335 C 534,335 533,341 533,349" fill="none" stroke="#1c7ed6" stroke-width="1.3" marker-end="url(#arr-blue)"/>
+</svg>

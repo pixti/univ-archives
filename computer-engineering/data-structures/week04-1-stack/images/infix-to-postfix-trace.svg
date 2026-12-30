@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" width="880" height="430">
+<defs>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e03131"/>
+  </marker>
+</defs>
+
+<rect x="0" y="0" width="880" height="430" fill="#ffffff"/>
+<text x="440" y="24" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">중위 표기법 → 후위 표기법 변환 스택 추적: A * ( B + C / D )</text>
+
+<!-- Input token strip -->
+<rect x="24" y="44" width="440" height="46" rx="6" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.2"/>
+<text x="40" y="67" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" fill="#495057" font-weight="bold">입력:</text>
+<g font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central">
+  <text x="95" y="54" font-size="9" fill="#868e96">①</text><text x="95" y="72" fill="#212529" font-weight="bold">A</text>
+  <text x="135" y="54" font-size="9" fill="#868e96">②</text><text x="135" y="72" fill="#e8590c" font-weight="bold">*</text>
+  <text x="175" y="54" font-size="9" fill="#868e96">③</text><text x="175" y="72" fill="#1c7ed6" font-weight="bold">(</text>
+  <text x="215" y="54" font-size="9" fill="#868e96">④</text><text x="215" y="72" fill="#212529" font-weight="bold">B</text>
+  <text x="255" y="54" font-size="9" fill="#868e96">⑤</text><text x="255" y="72" fill="#e8590c" font-weight="bold">+</text>
+  <text x="295" y="54" font-size="9" fill="#868e96">⑥</text><text x="295" y="72" fill="#212529" font-weight="bold">C</text>
+  <text x="335" y="54" font-size="9" fill="#868e96">⑦</text><text x="335" y="72" fill="#e8590c" font-weight="bold">/</text>
+  <text x="375" y="54" font-size="9" fill="#868e96">⑧</text><text x="375" y="72" fill="#212529" font-weight="bold">D</text>
+  <text x="415" y="54" font-size="9" fill="#868e96">⑨</text><text x="415" y="72" fill="#e03131" font-weight="bold">)</text>
+</g>
+
+<!-- ISP / ICP callout -->
+<rect x="480" y="44" width="376" height="46" rx="6" fill="#e7f5ff" stroke="#74c0fc" stroke-width="1.2"/>
+<text x="668" y="59" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#1864ab" font-weight="bold">여는 괄호 '('의 이중 우선순위 (ISP vs ICP)</text>
+<text x="668" y="77" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529">진입 시 ICP=0 (최고, 무조건 push) → 내부 ISP=8 (최저, 보호)</text>
+
+<!-- Output progression row -->
+<text x="26" y="114" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" fill="#2b8a3e" font-weight="bold">출력:</text>
+<g font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central">
+  <rect x="76" y="102" width="36" height="24" rx="4" fill="#ebfbee" stroke="#2f9e44"/><text x="94" y="114" fill="#c92a2a" font-weight="bold">A</text>
+  <rect x="190" y="102" width="54" height="24" rx="4" fill="#ebfbee" stroke="#2f9e44"/><text x="217" y="114" fill="#212529">A <tspan fill="#c92a2a" font-weight="bold">B</tspan></text>
+  <rect x="304" y="102" width="72" height="24" rx="4" fill="#ebfbee" stroke="#2f9e44"/><text x="340" y="114" fill="#212529">A B <tspan fill="#c92a2a" font-weight="bold">C</tspan></text>
+  <rect x="444" y="102" width="90" height="24" rx="4" fill="#ebfbee" stroke="#2f9e44"/><text x="489" y="114" fill="#212529">A B C <tspan fill="#c92a2a" font-weight="bold">D</tspan></text>
+  <rect x="556" y="102" width="128" height="24" rx="4" fill="#ebfbee" stroke="#2f9e44"/><text x="620" y="114" fill="#212529">A B C D <tspan fill="#c92a2a" font-weight="bold">/ +</tspan></text>
+  <rect x="704" y="102" width="152" height="24" rx="4" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.6"/><text x="780" y="114" fill="#212529" font-weight="bold">A B C D / + <tspan fill="#c92a2a">*</tspan></text>
+</g>
+
+<!-- Stack baseline -->
+<line x1="28" y1="274" x2="856" y2="274" stroke="#868e96" stroke-width="1.5"/>
+
+<!-- Step 1: empty (A) -->
+<g font-family="'Consolas','D2Coding','Menlo',monospace" text-anchor="middle" dominant-baseline="central">
+  <line x1="76" y1="274" x2="112" y2="274" stroke="#1c7ed6" stroke-width="3"/>
+  <text x="94" y="292" font-size="10.5" fill="#495057">① A 출력</text>
+  <text x="94" y="308" font-size="10" fill="#868e96">empty</text>
+
+  <!-- Step 2: push(*) -->
+  <rect x="140" y="246" width="36" height="26" fill="#fff3bf" stroke="#f08c00" stroke-width="1.5"/>
+  <text x="158" y="259" font-size="12" fill="#212529" font-weight="bold">*</text>
+  <text x="158" y="292" font-size="10.5" fill="#1c7ed6" font-weight="bold">② push(*)</text>
+
+  <!-- Step 3: push(() -->
+  <rect x="218" y="246" width="36" height="26" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+  <text x="236" y="259" font-size="12" fill="#212529">*</text>
+  <rect x="218" y="218" width="36" height="26" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.5"/>
+  <text x="236" y="231" font-size="12" fill="#1864ab" font-weight="bold">(</text>
+  <text x="236" y="292" font-size="10.5" fill="#1c7ed6" font-weight="bold">③ push(()</text>
+  <text x="236" y="308" font-size="9.5" fill="#495057">④ B 출력</text>
+
+  <!-- Step 5: push(+) -->
+  <rect x="312" y="246" width="36" height="26" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+  <text x="330" y="259" font-size="12" fill="#212529">*</text>
+  <rect x="312" y="218" width="36" height="26" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+  <text x="330" y="231" font-size="12" fill="#212529">(</text>
+  <rect x="312" y="190" width="36" height="26" fill="#fff3bf" stroke="#f08c00" stroke-width="1.5"/>
+  <text x="330" y="203" font-size="12" fill="#212529" font-weight="bold">+</text>
+  <text x="330" y="292" font-size="10.5" fill="#1c7ed6" font-weight="bold">⑤ push(+)</text>
+  <text x="330" y="308" font-size="9.5" fill="#495057">⑥ C 출력</text>
+
+  <!-- Step 7: push(/) -->
+  <rect x="424" y="246" width="36" height="26" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+  <text x="442" y="259" font-size="12" fill="#212529">*</text>
+  <rect x="424" y="218" width="36" height="26" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+  <text x="442" y="231" font-size="12" fill="#212529">(</text>
+  <rect x="424" y="190" width="36" height="26" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+  <text x="442" y="203" font-size="12" fill="#212529">+</text>
+  <rect x="424" y="162" width="36" height="26" fill="#fff3bf" stroke="#f08c00" stroke-width="1.5"/>
+  <text x="442" y="175" font-size="12" fill="#212529" font-weight="bold">/</text>
+  <text x="442" y="292" font-size="10.5" fill="#1c7ed6" font-weight="bold">⑦ push(/)</text>
+  <text x="442" y="308" font-size="9.5" fill="#495057">⑧ D 출력</text>
+  <text x="442" y="148" font-size="9.5" fill="#e8590c">ISP(+)=3 &gt; ICP(/)=2</text>
+
+  <!-- Step 9: ')' pop /, +, discard ( -->
+  <rect x="602" y="246" width="36" height="26" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+  <text x="620" y="259" font-size="12" fill="#212529">*</text>
+  <text x="620" y="292" font-size="10.5" fill="#e03131" font-weight="bold">⑨ ')' → pop /, +</text>
+  <text x="620" y="308" font-size="9.5" fill="#e03131">'(' pop 후 폐기</text>
+
+  <!-- Step 10: EOS pop * -->
+  <line x1="762" y1="274" x2="798" y2="274" stroke="#2f9e44" stroke-width="3"/>
+  <text x="780" y="292" font-size="10.5" fill="#2b8a3e" font-weight="bold">완료 → pop(*)</text>
+  <text x="780" y="308" font-size="9.5" fill="#2b8a3e">스택 비우기 완료</text>
+</g>
+
+<!-- Bottom Rule Summary Box -->
+<rect x="24" y="330" width="832" height="86" rx="7" fill="#fff5f5" stroke="#ffa8a8" stroke-width="1.2"/>
+<text x="40" y="350" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" fill="#c92a2a" font-weight="bold">★ 핵심 pop 조건 (일반화 공식 — 단항·우결합 연산자 포함)</text>
+<text x="40" y="372" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" fill="#212529">while (ISP(stack.top()) &lt; ICP(cur) || (ISP(stack.top()) == ICP(cur) &amp;&amp; cur.isLeftAssociative()))  output(stack.pop());</text>
+<text x="40" y="396" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" fill="#495057">• <tspan font-weight="bold" fill="#c92a2a">불변 원칙:</tspan> 어떤 표기법(중위·전위·후위)으로 바꿔도 <tspan font-weight="bold">피연산자 순서(A, B, C, D)는 절대 바뀌지 않는다!</tspan> (출석퀴즈 함정 주의)</text>
+</svg>

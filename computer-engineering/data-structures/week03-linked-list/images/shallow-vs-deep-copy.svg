@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#495057"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e03131"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#ae3ec9"/>
+  </marker>
+  <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#adb5bd"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="860" height="400" fill="#ffffff"/>
+<text x="430" y="22" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">자료 복제: 얕은 복사 (Shallow Copy) vs 깊은 복사 (Deep Copy)</text>
+<rect x="20" y="42" width="396" height="178" rx="6" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.2"/>
+<text x="36" y="62" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">(a) 기본형 배열: 대입(=) vs clone()</text>
+<text x="36" y="84" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="start" dominant-baseline="central" fill="#c92a2a" font-weight="bold">❌ backup = data; (참조 복사 — 같은 배열 공유)</text>
+<text x="58" y="104" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">data</text>
+<text x="58" y="128" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#e03131" font-weight="bold">backup</text>
+<line x1="84" y1="104" x2="118" y2="112" stroke="#1c7ed6" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+<line x1="84" y1="128" x2="118" y2="118" stroke="#e03131" stroke-width="1.5" marker-end="url(#arr-red)"/>
+<rect x="124" y="102" width="44" height="24" rx="1" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="146" y="114" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">2</text>
+<rect x="168" y="102" width="44" height="24" rx="1" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="190" y="114" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">3</text>
+<rect x="212" y="102" width="44" height="24" rx="1" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="234" y="114" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">5</text>
+<rect x="256" y="102" width="44" height="24" rx="1" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="278" y="114" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">7</text>
+<rect x="300" y="102" width="44" height="24" rx="1" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="322" y="114" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">11</text>
+<rect x="344" y="102" width="44" height="24" rx="1" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="366" y="114" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">13</text>
+<text x="36" y="148" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="start" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">✅ backup = data.clone(); (독립된 배열 생성)</text>
+<text x="58" y="168" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">data</text>
+<line x1="84" y1="168" x2="118" y2="168" stroke="#1c7ed6" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+<text x="58" y="198" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">backup</text>
+<line x1="84" y1="198" x2="118" y2="198" stroke="#2f9e44" stroke-width="1.5" marker-end="url(#arr-green)"/>
+<rect x="124" y="156" width="44" height="22" rx="1" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="146" y="167" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">2</text>
+<rect x="124" y="187" width="44" height="22" rx="1" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="146" y="198" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">2</text>
+<rect x="168" y="156" width="44" height="22" rx="1" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="190" y="167" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">3</text>
+<rect x="168" y="187" width="44" height="22" rx="1" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="190" y="198" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">3</text>
+<rect x="212" y="156" width="44" height="22" rx="1" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="234" y="167" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">5</text>
+<rect x="212" y="187" width="44" height="22" rx="1" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="234" y="198" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">5</text>
+<rect x="256" y="156" width="44" height="22" rx="1" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="278" y="167" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">7</text>
+<rect x="256" y="187" width="44" height="22" rx="1" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="278" y="198" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">7</text>
+<rect x="300" y="156" width="44" height="22" rx="1" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="322" y="167" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">11</text>
+<rect x="300" y="187" width="44" height="22" rx="1" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="322" y="198" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">11</text>
+<rect x="344" y="156" width="44" height="22" rx="1" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="366" y="167" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">13</text>
+<rect x="344" y="187" width="44" height="22" rx="1" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="366" y="198" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">13</text>
+<rect x="432" y="42" width="408" height="178" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.2"/>
+<text x="448" y="62" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#c92a2a" font-weight="bold">(b) 객체 배열: guests = contacts.clone() (얕은 복사!)</text>
+<text x="476" y="88" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">contacts</text>
+<line x1="510" y1="88" x2="536" y2="88" stroke="#1c7ed6" stroke-width="1.4" marker-end="url(#arr-blue)"/>
+<text x="476" y="188" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#e03131" font-weight="bold">guests</text>
+<line x1="510" y1="188" x2="536" y2="188" stroke="#e03131" stroke-width="1.4" marker-end="url(#arr-red)"/>
+<rect x="542" y="76" width="56" height="22" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<circle cx="570" cy="87" r="2.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<rect x="542" y="176" width="56" height="22" rx="2" fill="#ffe3e3" stroke="#e03131" stroke-width="1.2"/>
+<circle cx="570" cy="187" r="2.8" fill="#e03131" stroke="none" stroke-width="1"/>
+<rect x="546" y="124" width="48" height="26" rx="8" fill="#fff3bf" stroke="#f08c00" stroke-width="1.3"/>
+<text x="570" y="137" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">P0</text>
+<line x1="570" y1="90" x2="570" y2="121" stroke="#1c7ed6" stroke-width="1.3" marker-end="url(#arr-blue)"/>
+<line x1="570" y1="184" x2="570" y2="153" stroke="#e03131" stroke-width="1.3" marker-end="url(#arr-red)"/>
+<rect x="610" y="76" width="56" height="22" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<circle cx="638" cy="87" r="2.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<rect x="610" y="176" width="56" height="22" rx="2" fill="#ffe3e3" stroke="#e03131" stroke-width="1.2"/>
+<circle cx="638" cy="187" r="2.8" fill="#e03131" stroke="none" stroke-width="1"/>
+<rect x="614" y="124" width="48" height="26" rx="8" fill="#fff3bf" stroke="#f08c00" stroke-width="1.3"/>
+<text x="638" y="137" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">P1</text>
+<line x1="638" y1="90" x2="638" y2="121" stroke="#1c7ed6" stroke-width="1.3" marker-end="url(#arr-blue)"/>
+<line x1="638" y1="184" x2="638" y2="153" stroke="#e03131" stroke-width="1.3" marker-end="url(#arr-red)"/>
+<rect x="678" y="76" width="56" height="22" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<circle cx="706" cy="87" r="2.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<rect x="678" y="176" width="56" height="22" rx="2" fill="#ffe3e3" stroke="#e03131" stroke-width="1.2"/>
+<circle cx="706" cy="187" r="2.8" fill="#e03131" stroke="none" stroke-width="1"/>
+<rect x="682" y="124" width="48" height="26" rx="8" fill="#fff3bf" stroke="#f08c00" stroke-width="1.3"/>
+<text x="706" y="137" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">P2</text>
+<line x1="706" y1="90" x2="706" y2="121" stroke="#1c7ed6" stroke-width="1.3" marker-end="url(#arr-blue)"/>
+<line x1="706" y1="184" x2="706" y2="153" stroke="#e03131" stroke-width="1.3" marker-end="url(#arr-red)"/>
+<rect x="746" y="76" width="56" height="22" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<circle cx="774" cy="87" r="2.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<rect x="746" y="176" width="56" height="22" rx="2" fill="#ffe3e3" stroke="#e03131" stroke-width="1.2"/>
+<circle cx="774" cy="187" r="2.8" fill="#e03131" stroke="none" stroke-width="1"/>
+<rect x="750" y="124" width="48" height="26" rx="8" fill="#fff3bf" stroke="#f08c00" stroke-width="1.3"/>
+<text x="774" y="137" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">P3</text>
+<line x1="774" y1="90" x2="774" y2="121" stroke="#1c7ed6" stroke-width="1.3" marker-end="url(#arr-blue)"/>
+<line x1="774" y1="184" x2="774" y2="153" stroke="#e03131" stroke-width="1.3" marker-end="url(#arr-red)"/>
+<text x="636" y="210" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">배열 칸은 복제됐지만 내부 Person 객체는 공유 → 한쪽 수정 시 같이 변경!</text>
+<rect x="20" y="232" width="820" height="154" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.3"/>
+<text x="36" y="252" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="start" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">(c) 진짜 깊은 복사 (Deep Copy) — 배열 + 원소(또는 2차원 배열의 각 행)까지 개별 복제</text>
+<text x="74" y="282" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">contacts</text>
+<line x1="108" y1="282" x2="134" y2="282" stroke="#1c7ed6" stroke-width="1.4" marker-end="url(#arr-blue)"/>
+<text x="74" y="362" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">guests</text>
+<line x1="108" y1="362" x2="134" y2="362" stroke="#2f9e44" stroke-width="1.4" marker-end="url(#arr-green)"/>
+<rect x="140" y="271" width="56" height="20" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<circle cx="168" cy="281" r="2.5" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<rect x="144" y="302" width="48" height="20" rx="6" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="168" y="312" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">P0</text>
+<line x1="168" y1="284" x2="168" y2="299" stroke="#1c7ed6" stroke-width="1.2" marker-end="url(#arr-blue)"/>
+<rect x="144" y="326" width="48" height="20" rx="6" fill="#d3f9d8" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="168" y="336" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">P0'</text>
+<rect x="140" y="353" width="56" height="20" rx="2" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.2"/>
+<circle cx="168" cy="363" r="2.5" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<line x1="168" y1="360" x2="168" y2="349" stroke="#2f9e44" stroke-width="1.2" marker-end="url(#arr-green)"/>
+<rect x="214" y="271" width="56" height="20" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<circle cx="242" cy="281" r="2.5" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<rect x="218" y="302" width="48" height="20" rx="6" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="242" y="312" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">P1</text>
+<line x1="242" y1="284" x2="242" y2="299" stroke="#1c7ed6" stroke-width="1.2" marker-end="url(#arr-blue)"/>
+<rect x="218" y="326" width="48" height="20" rx="6" fill="#d3f9d8" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="242" y="336" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">P1'</text>
+<rect x="214" y="353" width="56" height="20" rx="2" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.2"/>
+<circle cx="242" cy="363" r="2.5" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<line x1="242" y1="360" x2="242" y2="349" stroke="#2f9e44" stroke-width="1.2" marker-end="url(#arr-green)"/>
+<rect x="288" y="271" width="56" height="20" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<circle cx="316" cy="281" r="2.5" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<rect x="292" y="302" width="48" height="20" rx="6" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="316" y="312" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">P2</text>
+<line x1="316" y1="284" x2="316" y2="299" stroke="#1c7ed6" stroke-width="1.2" marker-end="url(#arr-blue)"/>
+<rect x="292" y="326" width="48" height="20" rx="6" fill="#d3f9d8" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="316" y="336" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">P2'</text>
+<rect x="288" y="353" width="56" height="20" rx="2" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.2"/>
+<circle cx="316" cy="363" r="2.5" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<line x1="316" y1="360" x2="316" y2="349" stroke="#2f9e44" stroke-width="1.2" marker-end="url(#arr-green)"/>
+<rect x="362" y="271" width="56" height="20" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<circle cx="390" cy="281" r="2.5" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<rect x="366" y="302" width="48" height="20" rx="6" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="390" y="312" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">P3</text>
+<line x1="390" y1="284" x2="390" y2="299" stroke="#1c7ed6" stroke-width="1.2" marker-end="url(#arr-blue)"/>
+<rect x="366" y="326" width="48" height="20" rx="6" fill="#d3f9d8" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="390" y="336" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">P3'</text>
+<rect x="362" y="353" width="56" height="20" rx="2" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.2"/>
+<circle cx="390" cy="363" r="2.5" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<line x1="390" y1="360" x2="390" y2="349" stroke="#2f9e44" stroke-width="1.2" marker-end="url(#arr-green)"/>
+<rect x="454" y="268" width="370" height="106" rx="4" fill="#ffffff" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="466" y="286" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">// 객체 배열 깊은 복사</text>
+<text x="466" y="302" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">for (int k = 0; k &lt; contacts.length; k++)</text>
+<text x="478" y="318" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="start" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">guests[k] = (Person) contacts[k].clone();</text>
+<text x="466" y="340" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="normal">// 2차원 배열 깊은 복사 (행마다 clone)</text>
+<text x="466" y="356" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="start" dominant-baseline="central" fill="#1864ab" font-weight="bold">backup[k] = original[k].clone();</text>
+</svg>
