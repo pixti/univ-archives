@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#495057"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e03131"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#7048e8"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="960" height="560" fill="#ffffff"/>
+<text x="480.0" y="22" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">레드-블랙 트리 연속 삽입 시나리오: 초기 → 70 → 60(LLr) → 65(LRb) → 62(LRr → RLb 전파)</text>
+<rect x="14" y="44" width="294" height="240" rx="8" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.4"/>
+<text x="161" y="62" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">(a) 초기 + 70(R) 삽입 → 정상</text>
+<line x1="146" y1="102" x2="96" y2="148" stroke="#212529" stroke-width="1.8"/>
+<line x1="146" y1="102" x2="196" y2="148" stroke="#212529" stroke-width="1.8"/>
+<line x1="196" y1="148" x2="162" y2="196" stroke="#e03131" stroke-width="1.8"/>
+<line x1="196" y1="148" x2="230" y2="196" stroke="#e03131" stroke-width="1.8"/>
+<circle cx="146" cy="102" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="146" y="102" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">50</text>
+<circle cx="96" cy="148" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="96" y="148" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">10</text>
+<circle cx="196" cy="148" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="196" y="148" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">80</text>
+<circle cx="162" cy="196" r="12" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="162" y="196" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">70</text>
+<circle cx="230" cy="196" r="12" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="230" y="196" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">90</text>
+<text x="161" y="254" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">부모 80이 Black → 추가 수선 불필요</text>
+<line x1="310" y1="160" x2="332" y2="160" stroke="#495057" stroke-width="2.4" marker-end="url(#arr-dark)"/>
+<rect x="334" y="44" width="294" height="240" rx="8" fill="#fff5f5" stroke="#ffa8a8" stroke-width="1.4"/>
+<text x="481" y="62" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">(b) 60(R) 삽입 → LLr 발생!</text>
+<line x1="466" y1="98" x2="416" y2="140" stroke="#212529" stroke-width="1.8"/>
+<line x1="466" y1="98" x2="516" y2="140" stroke="#212529" stroke-width="1.8"/>
+<line x1="516" y1="140" x2="482" y2="184" stroke="#e03131" stroke-width="1.8"/>
+<line x1="516" y1="140" x2="550" y2="184" stroke="#e03131" stroke-width="1.8"/>
+<line x1="482" y1="184" x2="454" y2="226" stroke="#e03131" stroke-width="1.8"/>
+<circle cx="466" cy="98" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="466" y="98" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">50</text>
+<circle cx="416" cy="140" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="416" y="140" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">10</text>
+<circle cx="516" cy="140" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="516" y="140" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">80</text>
+<circle cx="482" cy="184" r="12" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="482" y="184" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">70</text>
+<circle cx="550" cy="184" r="12" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="550" y="184" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">90</text>
+<circle cx="454" cy="226" r="12" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="454" y="226" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">60</text>
+<text x="540" y="134" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold" font-style="italic">gu</text>
+<text x="458" y="178" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold" font-style="italic">pu</text>
+<text x="430" y="226" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold" font-style="italic">u</text>
+<text x="481" y="260" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">삼촌 90이 Red → LLr 색 변경</text>
+<line x1="630" y1="160" x2="652" y2="160" stroke="#e03131" stroke-width="2.4" marker-end="url(#arr-red)"/>
+<text x="641.0" y="146.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#e03131" font-weight="bold">LLr</text>
+<rect x="654" y="44" width="292" height="240" rx="8" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.4"/>
+<text x="800" y="62" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#1971c2" font-weight="bold">(c) LLr 후 + 65(R) 삽입 → LRb!</text>
+<line x1="782" y1="92" x2="732" y2="130" stroke="#212529" stroke-width="1.8"/>
+<line x1="782" y1="92" x2="832" y2="130" stroke="#e03131" stroke-width="1.8"/>
+<line x1="832" y1="130" x2="798" y2="168" stroke="#212529" stroke-width="1.8"/>
+<line x1="832" y1="130" x2="866" y2="168" stroke="#212529" stroke-width="1.8"/>
+<line x1="798" y1="168" x2="770" y2="206" stroke="#e03131" stroke-width="1.8"/>
+<line x1="770" y1="206" x2="796" y2="244" stroke="#e03131" stroke-width="1.8"/>
+<circle cx="782" cy="92" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="782" y="92" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">50</text>
+<circle cx="732" cy="130" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="732" y="130" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">10</text>
+<circle cx="832" cy="130" r="12" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="832" y="130" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">80</text>
+<circle cx="798" cy="168" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="798" y="168" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">70</text>
+<circle cx="866" cy="168" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="866" y="168" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">90</text>
+<circle cx="770" cy="206" r="12" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="770" y="206" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">60</text>
+<circle cx="796" cy="244" r="12" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="796" y="244" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">65</text>
+<text x="774" y="162" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold" font-style="italic">gu</text>
+<text x="746" y="206" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold" font-style="italic">pu</text>
+<text x="820" y="244" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold" font-style="italic">u</text>
+<text x="800" y="270" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#1971c2" font-weight="bold">삼촌 NIL(Black) → LRb 이중 회전</text>
+<rect x="14" y="302" width="294" height="244" rx="8" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.4"/>
+<text x="161" y="320" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">(d) LRb 회전 후 + 62(R) 삽입 → LRr</text>
+<line x1="146" y1="350" x2="96" y2="386" stroke="#212529" stroke-width="1.8"/>
+<line x1="146" y1="350" x2="196" y2="386" stroke="#e03131" stroke-width="1.8"/>
+<line x1="196" y1="386" x2="162" y2="424" stroke="#212529" stroke-width="1.8"/>
+<line x1="196" y1="386" x2="230" y2="424" stroke="#212529" stroke-width="1.8"/>
+<line x1="162" y1="424" x2="132" y2="462" stroke="#e03131" stroke-width="1.8"/>
+<line x1="162" y1="424" x2="192" y2="462" stroke="#e03131" stroke-width="1.8"/>
+<line x1="132" y1="462" x2="154" y2="500" stroke="#e03131" stroke-width="1.8"/>
+<circle cx="146" cy="350" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="146" y="350" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">50</text>
+<circle cx="96" cy="386" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="96" y="386" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">10</text>
+<circle cx="196" cy="386" r="12" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="196" y="386" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">80</text>
+<circle cx="162" cy="424" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="162" y="424" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">65</text>
+<circle cx="230" cy="424" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="230" y="424" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">90</text>
+<circle cx="132" cy="462" r="12" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="132" y="462" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">60</text>
+<circle cx="192" cy="462" r="12" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="192" y="462" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">70</text>
+<circle cx="154" cy="500" r="12" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="154" y="500" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">62</text>
+<text x="138" y="420" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold" font-style="italic">gu</text>
+<text x="108" y="462" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold" font-style="italic">pu</text>
+<text x="178" y="500" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold" font-style="italic">u</text>
+<text x="161" y="528" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">삼촌 70이 Red → LRr 색 변경</text>
+<line x1="310" y1="422" x2="332" y2="422" stroke="#e03131" stroke-width="2.4" marker-end="url(#arr-red)"/>
+<text x="321.0" y="408.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#e03131" font-weight="bold">LRr</text>
+<rect x="334" y="302" width="294" height="244" rx="8" fill="#fff9db" stroke="#f08c00" stroke-width="1.4"/>
+<text x="481" y="320" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#d9480f" font-weight="bold">(e) 전파! 65(R)-80(R) → RLb 발생!</text>
+<line x1="466" y1="350" x2="416" y2="386" stroke="#212529" stroke-width="1.8"/>
+<line x1="466" y1="350" x2="516" y2="386" stroke="#e03131" stroke-width="1.8"/>
+<line x1="516" y1="386" x2="482" y2="424" stroke="#e03131" stroke-width="1.8"/>
+<line x1="516" y1="386" x2="550" y2="424" stroke="#212529" stroke-width="1.8"/>
+<line x1="482" y1="424" x2="452" y2="462" stroke="#212529" stroke-width="1.8"/>
+<line x1="482" y1="424" x2="512" y2="462" stroke="#212529" stroke-width="1.8"/>
+<line x1="452" y1="462" x2="474" y2="500" stroke="#e03131" stroke-width="1.8"/>
+<circle cx="466" cy="350" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="466" y="350" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">50</text>
+<circle cx="416" cy="386" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="416" y="386" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">10</text>
+<circle cx="516" cy="386" r="12" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="516" y="386" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">80</text>
+<circle cx="482" cy="424" r="12" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="482" y="424" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">65</text>
+<circle cx="550" cy="424" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="550" y="424" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">90</text>
+<circle cx="452" cy="462" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="452" y="462" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">60</text>
+<circle cx="512" cy="462" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="512" y="462" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">70</text>
+<circle cx="474" cy="500" r="12" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="474" y="500" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">62</text>
+<text x="442" y="348" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold" font-style="italic">gu</text>
+<text x="542" y="386" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold" font-style="italic">pu</text>
+<text x="458" y="422" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold" font-style="italic">u</text>
+<text x="481" y="528" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#d9480f" font-weight="bold">삼촌 10이 Black → RLb 이중 회전!</text>
+<line x1="630" y1="422" x2="652" y2="422" stroke="#1c7ed6" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+<text x="641.0" y="408.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">RLb</text>
+<rect x="654" y="302" width="292" height="244" rx="8" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.4"/>
+<text x="800" y="320" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">(f) RLb 회전 완료 → 새 루트 65 ✅</text>
+<line x1="800" y1="356" x2="736" y2="400" stroke="#e03131" stroke-width="1.8"/>
+<line x1="800" y1="356" x2="864" y2="400" stroke="#e03131" stroke-width="1.8"/>
+<line x1="736" y1="400" x2="704" y2="448" stroke="#212529" stroke-width="1.8"/>
+<line x1="736" y1="400" x2="768" y2="448" stroke="#212529" stroke-width="1.8"/>
+<line x1="864" y1="400" x2="832" y2="448" stroke="#212529" stroke-width="1.8"/>
+<line x1="864" y1="400" x2="896" y2="448" stroke="#212529" stroke-width="1.8"/>
+<line x1="768" y1="448" x2="792" y2="494" stroke="#e03131" stroke-width="1.8"/>
+<circle cx="800" cy="356" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="800" y="356" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">65</text>
+<circle cx="736" cy="400" r="12" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="736" y="400" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">50</text>
+<circle cx="864" cy="400" r="12" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="864" y="400" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">80</text>
+<circle cx="704" cy="448" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="704" y="448" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">10</text>
+<circle cx="768" cy="448" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="768" y="448" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">60</text>
+<circle cx="832" cy="448" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="832" y="448" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">70</text>
+<circle cx="896" cy="448" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="896" y="448" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">90</text>
+<circle cx="792" cy="494" r="12" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="792" y="494" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">62</text>
+<text x="800" y="528" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">모든 경로 블랙 높이 BH = 2 완벽 유지 ✅</text>
+</svg>

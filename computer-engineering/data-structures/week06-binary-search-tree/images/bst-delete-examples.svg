@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 582" width="920" height="582">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#495057"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e03131"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#ae3ec9"/>
+  </marker>
+  <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#868e96"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="920" height="582" fill="#ffffff"/>
+<text x="460" y="22" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">이진 탐색 트리 삭제 구체적 예제 (Case 1 · Case 2 · Case 3 후속자/선행자)</text>
+<rect x="16" y="44" width="434" height="258" rx="8" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.2"/>
+<text x="233" y="64" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">① Case 1 (18 삭제) 및 Case 2 (30 삭제 → 48 승격)</text>
+<line x1="126.8" y1="102.1" x2="97.2" y2="121.9" stroke="#495057" stroke-width="1.2"/>
+<line x1="145.2" y1="102.1" x2="174.8" y2="121.9" stroke="#495057" stroke-width="1.2"/>
+<line x1="80.5" y1="136.0" x2="63.5" y2="154.0" stroke="#495057" stroke-width="1.2"/>
+<line x1="95.3" y1="136.2" x2="110.7" y2="153.8" stroke="#495057" stroke-width="1.2"/>
+<line x1="190.7" y1="136.7" x2="203.3" y2="153.3" stroke="#495057" stroke-width="1.2"/>
+<line x1="111.2" y1="170.7" x2="96.8" y2="189.3" stroke="#495057" stroke-width="1.2"/>
+<line x1="125.0" y1="170.5" x2="141.0" y2="189.5" stroke="#495057" stroke-width="1.2"/>
+<line x1="155.0" y1="206.5" x2="169.0" y2="223.5" stroke="#495057" stroke-width="1.2"/>
+<line x1="169.1" y1="240.5" x2="156.9" y2="255.5" stroke="#495057" stroke-width="1.2"/>
+<line x1="182.9" y1="240.5" x2="195.1" y2="255.5" stroke="#495057" stroke-width="1.2"/>
+<circle cx="136" cy="96" r="11" fill="#ffffff" stroke="#495057" stroke-width="1.2"/>
+<text x="136" y="96" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">55</text>
+<circle cx="88" cy="128" r="11" fill="#ffffff" stroke="#495057" stroke-width="1.2"/>
+<text x="88" y="128" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">15</text>
+<circle cx="184" cy="128" r="11" fill="#ffffff" stroke="#495057" stroke-width="1.2"/>
+<text x="184" y="128" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">60</text>
+<circle cx="56" cy="162" r="11" fill="#ffffff" stroke="#495057" stroke-width="1.2"/>
+<text x="56" y="162" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">8</text>
+<circle cx="118" cy="162" r="11" fill="#ffffff" stroke="#495057" stroke-width="1.2"/>
+<text x="118" y="162" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">28</text>
+<circle cx="210" cy="162" r="11" fill="#ffffff" stroke="#495057" stroke-width="1.2"/>
+<text x="210" y="162" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">90</text>
+<circle cx="90" cy="198" r="11.5" fill="#d3f9d8" stroke="#2f9e44" stroke-width="2.0"/>
+<text x="90" y="198" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">18</text>
+<circle cx="148" cy="198" r="11.5" fill="#ffe3e3" stroke="#e03131" stroke-width="2.0"/>
+<text x="148" y="198" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">30</text>
+<circle cx="176" cy="232" r="11" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="176" y="232" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#d9480f" font-weight="bold">48</text>
+<circle cx="150" cy="264" r="11" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="150" y="264" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#d9480f" font-weight="bold">38</text>
+<circle cx="202" cy="264" r="11" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="202" y="264" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#d9480f" font-weight="bold">50</text>
+<line x1="226.0" y1="178.0" x2="256.0" y2="178.0" stroke="#e8590c" stroke-width="2.0" marker-end="url(#arr-orange)"/>
+<text x="241" y="153.8" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#d9480f" font-weight="bold">18, 30</text>
+<text x="241" y="166.2" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#d9480f" font-weight="bold">삭제</text>
+<line x1="346.8" y1="102.1" x2="317.2" y2="121.9" stroke="#495057" stroke-width="1.2"/>
+<line x1="365.2" y1="102.1" x2="394.8" y2="121.9" stroke="#495057" stroke-width="1.2"/>
+<line x1="300.5" y1="136.0" x2="283.5" y2="154.0" stroke="#495057" stroke-width="1.2"/>
+<line x1="315.3" y1="136.2" x2="330.7" y2="153.8" stroke="#495057" stroke-width="1.2"/>
+<line x1="410.7" y1="136.7" x2="423.3" y2="153.3" stroke="#495057" stroke-width="1.2"/>
+<line x1="344.8" y1="170.6" x2="359.3" y2="189.0" stroke="#e8590c" stroke-width="2.0" marker-end="url(#arr-orange)"/>
+<line x1="361.2" y1="208.7" x2="346.8" y2="227.3" stroke="#495057" stroke-width="1.2"/>
+<line x1="374.8" y1="208.7" x2="389.2" y2="227.3" stroke="#495057" stroke-width="1.2"/>
+<circle cx="356" cy="96" r="11" fill="#ffffff" stroke="#495057" stroke-width="1.2"/>
+<text x="356" y="96" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">55</text>
+<circle cx="308" cy="128" r="11" fill="#ffffff" stroke="#495057" stroke-width="1.2"/>
+<text x="308" y="128" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">15</text>
+<circle cx="404" cy="128" r="11" fill="#ffffff" stroke="#495057" stroke-width="1.2"/>
+<text x="404" y="128" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">60</text>
+<circle cx="276" cy="162" r="11" fill="#ffffff" stroke="#495057" stroke-width="1.2"/>
+<text x="276" y="162" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">8</text>
+<circle cx="338" cy="162" r="11" fill="#ffffff" stroke="#495057" stroke-width="1.2"/>
+<text x="338" y="162" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">28</text>
+<circle cx="430" cy="162" r="11" fill="#ffffff" stroke="#495057" stroke-width="1.2"/>
+<text x="430" y="162" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">90</text>
+<circle cx="368" cy="200" r="11" fill="#fff4e6" stroke="#e8590c" stroke-width="1.6"/>
+<text x="368" y="200" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#d9480f" font-weight="bold">48</text>
+<circle cx="340" cy="236" r="11" fill="#fff4e6" stroke="#e8590c" stroke-width="1.6"/>
+<text x="340" y="236" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#d9480f" font-weight="bold">38</text>
+<circle cx="396" cy="236" r="11" fill="#fff4e6" stroke="#e8590c" stroke-width="1.6"/>
+<text x="396" y="236" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#d9480f" font-weight="bold">50</text>
+<text x="233" y="290" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="bold">18(리프)은 제거, 30(자식 1개) 자리에 48 서브트리가 통째로 승격</text>
+<rect x="466" y="44" width="438" height="258" rx="8" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.2"/>
+<text x="685" y="64" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">② Case 3 — 왼쪽 최댓값(중위 선행자) 대체 (교안 p.28: 88 삭제)</text>
+<line x1="532.8" y1="102.9" x2="503.2" y2="125.1" stroke="#495057" stroke-width="1.2"/>
+<line x1="551.5" y1="102.5" x2="584.5" y2="125.5" stroke="#495057" stroke-width="1.2"/>
+<line x1="585.7" y1="139.9" x2="562.3" y2="162.1" stroke="#495057" stroke-width="1.2"/>
+<line x1="602.3" y1="139.9" x2="625.7" y2="162.1" stroke="#495057" stroke-width="1.2"/>
+<line x1="546.9" y1="179.0" x2="531.1" y2="199.0" stroke="#495057" stroke-width="1.2"/>
+<line x1="561.1" y1="179.0" x2="576.9" y2="199.0" stroke="#495057" stroke-width="1.2"/>
+<line x1="577.2" y1="217.3" x2="562.8" y2="236.7" stroke="#495057" stroke-width="1.2"/>
+<path d="M 596 202 Q 616 170 604 142" fill="none" stroke="#ae3ec9" stroke-width="1.8" stroke-dasharray="3,2" marker-end="url(#arr-purple)"/>
+<circle cx="542" cy="96" r="11.5" fill="#ffffff" stroke="#495057" stroke-width="1.2"/>
+<text x="542" y="96" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">44</text>
+<circle cx="494" cy="132" r="11.5" fill="#ffffff" stroke="#495057" stroke-width="1.2"/>
+<text x="494" y="132" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">17</text>
+<circle cx="594" cy="132" r="12" fill="#ffe3e3" stroke="#e03131" stroke-width="2.0"/>
+<text x="594" y="132" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">88</text>
+<circle cx="554" cy="170" r="11.5" fill="#ffffff" stroke="#495057" stroke-width="1.2"/>
+<text x="554" y="170" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">65</text>
+<circle cx="634" cy="170" r="11.5" fill="#ffffff" stroke="#495057" stroke-width="1.2"/>
+<text x="634" y="170" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">97</text>
+<circle cx="524" cy="208" r="11.5" fill="#ffffff" stroke="#495057" stroke-width="1.2"/>
+<text x="524" y="208" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">54</text>
+<circle cx="584" cy="208" r="12" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="2.0"/>
+<text x="584" y="208" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#862e9c" font-weight="bold">82</text>
+<circle cx="556" cy="246" r="12" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="556" y="246" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#1864ab" font-weight="bold">76</text>
+<line x1="658.0" y1="178.0" x2="692.0" y2="178.0" stroke="#ae3ec9" stroke-width="2.0" marker-end="url(#arr-purple)"/>
+<line x1="764.8" y1="102.9" x2="735.2" y2="125.1" stroke="#495057" stroke-width="1.2"/>
+<line x1="783.3" y1="102.7" x2="814.7" y2="125.3" stroke="#495057" stroke-width="1.2"/>
+<line x1="815.7" y1="139.9" x2="792.3" y2="162.1" stroke="#495057" stroke-width="1.2"/>
+<line x1="832.3" y1="139.9" x2="855.7" y2="162.1" stroke="#495057" stroke-width="1.2"/>
+<line x1="776.9" y1="179.0" x2="761.1" y2="199.0" stroke="#495057" stroke-width="1.2"/>
+<line x1="791.1" y1="179.0" x2="805.0" y2="196.6" stroke="#1c7ed6" stroke-width="2.0" marker-end="url(#arr-blue)"/>
+<circle cx="774" cy="96" r="11.5" fill="#ffffff" stroke="#495057" stroke-width="1.2"/>
+<text x="774" y="96" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">44</text>
+<circle cx="726" cy="132" r="11.5" fill="#ffffff" stroke="#495057" stroke-width="1.2"/>
+<text x="726" y="132" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">17</text>
+<circle cx="824" cy="132" r="12" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="2.0"/>
+<text x="824" y="132" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#862e9c" font-weight="bold">82</text>
+<circle cx="784" cy="170" r="11.5" fill="#ffffff" stroke="#495057" stroke-width="1.2"/>
+<text x="784" y="170" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">65</text>
+<circle cx="864" cy="170" r="11.5" fill="#ffffff" stroke="#495057" stroke-width="1.2"/>
+<text x="864" y="170" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">97</text>
+<circle cx="754" cy="208" r="11.5" fill="#ffffff" stroke="#495057" stroke-width="1.2"/>
+<text x="754" y="208" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">54</text>
+<circle cx="814" cy="208" r="12" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.8"/>
+<text x="814" y="208" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#1864ab" font-weight="bold">76</text>
+<text x="685" y="290" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#862e9c" font-weight="bold">88의 왼쪽 최댓값 82를 올리고, 82의 유일한 왼쪽 자식 76을 65에 연결</text>
+<rect x="16" y="318" width="888" height="250" rx="8" fill="#ffffff" stroke="#ced4da" stroke-width="1.2"/>
+<text x="36" y="338" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="start" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">③ Case 3 — 오른쪽 최솟값(중위 후속자) 대체 (교안 p.25: 28 삭제 → 직후 원소 30 이동 → 38 서브트리 연결)</text>
+<line x1="135.3" y1="377.8" x2="110.7" y2="394.2" stroke="#495057" stroke-width="1.2"/>
+<line x1="152.7" y1="377.8" x2="177.3" y2="394.2" stroke="#495057" stroke-width="1.2"/>
+<line x1="94.3" y1="407.2" x2="79.7" y2="420.8" stroke="#495057" stroke-width="1.2"/>
+<line x1="109.9" y1="406.9" x2="126.1" y2="421.1" stroke="#495057" stroke-width="1.2"/>
+<line x1="193.1" y1="407.7" x2="204.9" y2="420.3" stroke="#495057" stroke-width="1.2"/>
+<line x1="126.8" y1="435.7" x2="113.2" y2="450.3" stroke="#495057" stroke-width="1.2"/>
+<line x1="141.4" y1="435.4" x2="156.6" y2="450.6" stroke="#1c7ed6" stroke-width="1.8"/>
+<line x1="157.4" y1="466.2" x2="146.6" y2="479.8" stroke="#1c7ed6" stroke-width="1.8"/>
+<line x1="171.2" y1="465.7" x2="184.8" y2="480.3" stroke="#495057" stroke-width="1.2"/>
+<line x1="132.6" y1="495.4" x2="121.4" y2="506.6" stroke="#1c7ed6" stroke-width="1.8"/>
+<line x1="121.4" y1="521.4" x2="132.6" y2="532.6" stroke="#495057" stroke-width="1.2"/>
+<circle cx="144" cy="372" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="144" y="372" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">55</text>
+<circle cx="102" cy="400" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="102" y="400" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">15</text>
+<circle cx="186" cy="400" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="186" y="400" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">60</text>
+<circle cx="72" cy="428" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="72" y="428" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">8</text>
+<circle cx="134" cy="428" r="11" fill="#ffe3e3" stroke="#e03131" stroke-width="2.0"/>
+<text x="134" y="428" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">28</text>
+<circle cx="212" cy="428" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="212" y="428" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">90</text>
+<circle cx="106" cy="458" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="106" y="458" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">18</text>
+<circle cx="164" cy="458" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="164" y="458" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">45</text>
+<circle cx="140" cy="488" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="140" y="488" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">41</text>
+<circle cx="192" cy="488" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="192" y="488" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">48</text>
+<circle cx="114" cy="514" r="11" fill="#d3f9d8" stroke="#2f9e44" stroke-width="2.0"/>
+<text x="114" y="514" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">30</text>
+<circle cx="140" cy="540" r="11" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="140" y="540" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#1864ab" font-weight="bold">38</text>
+<text x="152" y="420" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">r</text>
+<text x="94" y="514" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">s</text>
+<text x="142" y="558" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="bold">(a) 직후 원소 s=30 탐색 (왼쪽 자식 없음)</text>
+<line x1="268.0" y1="456.0" x2="314.0" y2="456.0" stroke="#1c7ed6" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+<line x1="437.3" y1="377.8" x2="412.7" y2="394.2" stroke="#495057" stroke-width="1.2"/>
+<line x1="454.7" y1="377.8" x2="479.3" y2="394.2" stroke="#495057" stroke-width="1.2"/>
+<line x1="396.3" y1="407.2" x2="381.7" y2="420.8" stroke="#495057" stroke-width="1.2"/>
+<line x1="411.9" y1="406.9" x2="428.1" y2="421.1" stroke="#495057" stroke-width="1.2"/>
+<line x1="495.1" y1="407.7" x2="506.9" y2="420.3" stroke="#495057" stroke-width="1.2"/>
+<line x1="428.8" y1="435.7" x2="415.2" y2="450.3" stroke="#495057" stroke-width="1.2"/>
+<line x1="443.4" y1="435.4" x2="458.6" y2="450.6" stroke="#495057" stroke-width="1.2"/>
+<line x1="459.4" y1="466.2" x2="448.6" y2="479.8" stroke="#495057" stroke-width="1.2"/>
+<line x1="473.2" y1="465.7" x2="486.8" y2="480.3" stroke="#495057" stroke-width="1.2"/>
+<line x1="434.6" y1="495.4" x2="423.4" y2="506.6" stroke="#adb5bd" stroke-width="1.2" stroke-dasharray="3,2"/>
+<line x1="423.4" y1="521.4" x2="434.6" y2="532.6" stroke="#1c7ed6" stroke-width="1.5"/>
+<circle cx="446" cy="372" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="446" y="372" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">55</text>
+<circle cx="404" cy="400" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="404" y="400" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">15</text>
+<circle cx="488" cy="400" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="488" y="400" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">60</text>
+<circle cx="374" cy="428" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="374" y="428" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">8</text>
+<circle cx="436" cy="428" r="11" fill="#d3f9d8" stroke="#2f9e44" stroke-width="2.0"/>
+<text x="436" y="428" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">30</text>
+<circle cx="514" cy="428" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="514" y="428" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">90</text>
+<circle cx="408" cy="458" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="408" y="458" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">18</text>
+<circle cx="466" cy="458" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="466" y="458" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">45</text>
+<circle cx="442" cy="488" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="442" y="488" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">41</text>
+<circle cx="494" cy="488" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="494" y="488" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">48</text>
+<circle cx="416" cy="514" r="10" fill="#ffffff" stroke="#868e96" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="416" y="514" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold"></text>
+<circle cx="442" cy="540" r="11" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.8"/>
+<text x="442" y="540" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#1864ab" font-weight="bold">38</text>
+<text x="444" y="558" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="bold">(b) r(28) 자리에 s(30) 복사/이동</text>
+<line x1="572.0" y1="456.0" x2="618.0" y2="456.0" stroke="#1c7ed6" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+<line x1="741.3" y1="377.8" x2="716.7" y2="394.2" stroke="#495057" stroke-width="1.2"/>
+<line x1="758.7" y1="377.8" x2="783.3" y2="394.2" stroke="#495057" stroke-width="1.2"/>
+<line x1="700.3" y1="407.2" x2="685.7" y2="420.8" stroke="#495057" stroke-width="1.2"/>
+<line x1="715.9" y1="406.9" x2="732.1" y2="421.1" stroke="#495057" stroke-width="1.2"/>
+<line x1="799.1" y1="407.7" x2="810.9" y2="420.3" stroke="#495057" stroke-width="1.2"/>
+<line x1="732.8" y1="435.7" x2="719.2" y2="450.3" stroke="#495057" stroke-width="1.2"/>
+<line x1="747.4" y1="435.4" x2="762.6" y2="450.6" stroke="#495057" stroke-width="1.2"/>
+<line x1="763.4" y1="466.2" x2="752.6" y2="479.8" stroke="#495057" stroke-width="1.2"/>
+<line x1="777.2" y1="465.7" x2="790.8" y2="480.3" stroke="#495057" stroke-width="1.2"/>
+<line x1="738.6" y1="495.4" x2="729.5" y2="504.5" stroke="#1c7ed6" stroke-width="2.0" marker-end="url(#arr-blue)"/>
+<circle cx="750" cy="372" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="750" y="372" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">55</text>
+<circle cx="708" cy="400" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="708" y="400" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">15</text>
+<circle cx="792" cy="400" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="792" y="400" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">60</text>
+<circle cx="678" cy="428" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="678" y="428" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">8</text>
+<circle cx="740" cy="428" r="11" fill="#d3f9d8" stroke="#2f9e44" stroke-width="2.0"/>
+<text x="740" y="428" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">30</text>
+<circle cx="818" cy="428" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="818" y="428" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">90</text>
+<circle cx="712" cy="458" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="712" y="458" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">18</text>
+<circle cx="770" cy="458" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="770" y="458" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">45</text>
+<circle cx="746" cy="488" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="746" y="488" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">41</text>
+<circle cx="798" cy="488" r="10.5" fill="#ffffff" stroke="#495057" stroke-width="1.1"/>
+<text x="798" y="488" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">48</text>
+<circle cx="720" cy="514" r="11" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.9"/>
+<text x="720" y="514" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#1864ab" font-weight="bold">38</text>
+<text x="748" y="558" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#1864ab" font-weight="bold">(c) s의 오른자식(38)을 41.left에 연결</text>
+</svg>

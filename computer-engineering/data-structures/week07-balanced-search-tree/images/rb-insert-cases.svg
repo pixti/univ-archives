@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 490" width="960" height="490">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#495057"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e03131"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#7048e8"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="960" height="490" fill="#ffffff"/>
+<text x="480.0" y="22" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">레드-블랙 트리 삽입 수선: 삼촌 색 기준 XYr(Recoloring) vs XYb(Rotation)</text>
+<rect x="16" y="44" width="928" height="206" rx="8" fill="#fff5f5" stroke="#ffa8a8" stroke-width="1.4"/>
+<text x="480" y="64" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">① 삼촌(guR)이 RED인 경우: XYr → Recoloring (회전 없음, 루트 방향 전파 가능)</text>
+<line x1="126" y1="102" x2="86" y2="144" stroke="#e03131" stroke-width="2.2"/>
+<line x1="126" y1="102" x2="166" y2="144" stroke="#e03131" stroke-width="2.2"/>
+<line x1="86" y1="144" x2="54" y2="186" stroke="#e03131" stroke-width="2.2"/>
+<line x1="86" y1="144" x2="114" y2="186" stroke="#495057" stroke-width="1.5"/>
+<circle cx="126" cy="102" r="14" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="126" y="102" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">gu</text>
+<circle cx="86" cy="144" r="14" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="86" y="144" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">pu</text>
+<circle cx="166" cy="144" r="14" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="166" y="144" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">u'</text>
+<circle cx="54" cy="186" r="14" fill="#e03131" stroke="#f08c00" stroke-width="2.6"/>
+<text x="54" y="186" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">u</text>
+<text x="114" y="198" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">puR</text>
+<text x="110" y="224" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">LLr (Double Red)</text>
+<line x1="194" y1="144" x2="260" y2="144" stroke="#e03131" stroke-width="2.4" marker-end="url(#arr-red)"/>
+<text x="227.0" y="130.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#e03131" font-weight="bold">색 변경</text>
+<line x1="340" y1="102" x2="300" y2="144" stroke="#212529" stroke-width="2.0"/>
+<line x1="340" y1="102" x2="380" y2="144" stroke="#212529" stroke-width="2.0"/>
+<line x1="300" y1="144" x2="268" y2="186" stroke="#e03131" stroke-width="2.2"/>
+<line x1="300" y1="144" x2="328" y2="186" stroke="#495057" stroke-width="1.5"/>
+<circle cx="340" cy="102" r="14" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="340" y="102" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">gu</text>
+<circle cx="300" cy="144" r="14" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="300" y="144" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">pu</text>
+<circle cx="380" cy="144" r="14" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="380" y="144" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">u'</text>
+<circle cx="268" cy="186" r="14" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="268" y="186" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">u</text>
+<text x="332" y="224" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">pu, 삼촌 → B / gu → R</text>
+<line x1="446" y1="82" x2="446" y2="236" stroke="#ffa8a8" stroke-width="1.2" stroke-dasharray="4,4"/>
+<line x1="530" y1="102" x2="490" y2="144" stroke="#e03131" stroke-width="2.2"/>
+<line x1="530" y1="102" x2="570" y2="144" stroke="#e03131" stroke-width="2.2"/>
+<line x1="490" y1="144" x2="464" y2="186" stroke="#495057" stroke-width="1.5"/>
+<line x1="490" y1="144" x2="520" y2="186" stroke="#e03131" stroke-width="2.2"/>
+<circle cx="530" cy="102" r="14" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="530" y="102" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">gu</text>
+<circle cx="490" cy="144" r="14" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="490" y="144" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">pu</text>
+<circle cx="570" cy="144" r="14" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="570" y="144" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">u'</text>
+<circle cx="520" cy="186" r="14" fill="#e03131" stroke="#f08c00" stroke-width="2.6"/>
+<text x="520" y="186" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">u</text>
+<text x="520" y="224" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">LRr (꺾임 무관!)</text>
+<line x1="594" y1="144" x2="650" y2="144" stroke="#e03131" stroke-width="2.4" marker-end="url(#arr-red)"/>
+<text x="622.0" y="130.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#e03131" font-weight="bold">동일!</text>
+<line x1="724" y1="102" x2="684" y2="144" stroke="#212529" stroke-width="2.0"/>
+<line x1="724" y1="102" x2="764" y2="144" stroke="#212529" stroke-width="2.0"/>
+<line x1="684" y1="144" x2="658" y2="186" stroke="#495057" stroke-width="1.5"/>
+<line x1="684" y1="144" x2="714" y2="186" stroke="#e03131" stroke-width="2.2"/>
+<circle cx="724" cy="102" r="14" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="724" y="102" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">gu</text>
+<circle cx="684" cy="144" r="14" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="684" y="144" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">pu</text>
+<circle cx="764" cy="144" r="14" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="764" y="144" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">u'</text>
+<circle cx="714" cy="186" r="14" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="714" y="186" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">u</text>
+<rect x="790" y="92" width="142" height="134" rx="6" fill="#ffffff" stroke="#e03131" stroke-width="1.2"/>
+<text x="861" y="112" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">주의 (전파 규칙)</text>
+<text x="861" y="136" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">• gu가 루트이면</text>
+<text x="861" y="152" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#1971c2" font-weight="bold">  → Black 복원 (BH+1)</text>
+<text x="861" y="178" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">• gu의 부모가 Red면</text>
+<text x="861" y="194" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">  → gu를 새 u로 보고</text>
+<text x="861" y="210" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">  루트 방향 반복 수선</text>
+<rect x="16" y="266" width="928" height="208" rx="8" fill="#e7f5ff" stroke="#74c0fc" stroke-width="1.4"/>
+<text x="480" y="286" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#1864ab" font-weight="bold">② 삼촌(guR)이 BLACK(또는 NIL)인 경우: XYb → Rotation + 색 재지정 (서브트리 루트가 Black → 즉시 종료!)</text>
+<line x1="124" y1="326" x2="84" y2="368" stroke="#e03131" stroke-width="2.2"/>
+<line x1="124" y1="326" x2="162" y2="368" stroke="#212529" stroke-width="2.0"/>
+<line x1="84" y1="368" x2="52" y2="410" stroke="#e03131" stroke-width="2.2"/>
+<line x1="84" y1="368" x2="112" y2="410" stroke="#495057" stroke-width="1.5"/>
+<circle cx="124" cy="326" r="14" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="124" y="326" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">gu</text>
+<circle cx="84" cy="368" r="14" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="84" y="368" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">pu</text>
+<circle cx="162" cy="368" r="14" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="162" y="368" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">u'</text>
+<circle cx="52" cy="410" r="14" fill="#e03131" stroke="#f08c00" stroke-width="2.6"/>
+<text x="52" y="410" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">u</text>
+<text x="106" y="452" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#1864ab" font-weight="bold">LLb (직선)</text>
+<line x1="188" y1="368" x2="256" y2="368" stroke="#1c7ed6" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+<text x="222.0" y="354.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">우회전</text>
+<line x1="338" y1="336" x2="294" y2="384" stroke="#e03131" stroke-width="2.2"/>
+<line x1="338" y1="336" x2="382" y2="384" stroke="#e03131" stroke-width="2.2"/>
+<line x1="382" y1="384" x2="412" y2="424" stroke="#212529" stroke-width="1.6"/>
+<circle cx="338" cy="336" r="14" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="338" y="336" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">pu</text>
+<circle cx="294" cy="384" r="14" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="294" y="384" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">u</text>
+<circle cx="382" cy="384" r="14" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="382" y="384" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">gu</text>
+<circle cx="412" cy="424" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="412" y="424" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">u'</text>
+<text x="338" y="452" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">중간값 pu → B, 자식 u, gu → R ✅</text>
+<line x1="468" y1="304" x2="468" y2="462" stroke="#74c0fc" stroke-width="1.2" stroke-dasharray="4,4"/>
+<line x1="564" y1="326" x2="524" y2="368" stroke="#e03131" stroke-width="2.2"/>
+<line x1="564" y1="326" x2="602" y2="368" stroke="#212529" stroke-width="2.0"/>
+<line x1="524" y1="368" x2="496" y2="410" stroke="#495057" stroke-width="1.5"/>
+<line x1="524" y1="368" x2="554" y2="410" stroke="#e03131" stroke-width="2.2"/>
+<circle cx="564" cy="326" r="14" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="564" y="326" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">gu</text>
+<circle cx="524" cy="368" r="14" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="524" y="368" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">pu</text>
+<circle cx="602" cy="368" r="14" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="602" y="368" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">u'</text>
+<circle cx="554" cy="410" r="14" fill="#e03131" stroke="#f08c00" stroke-width="2.6"/>
+<text x="554" y="410" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">u</text>
+<text x="550" y="452" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#1864ab" font-weight="bold">LRb (꺾임)</text>
+<line x1="628" y1="368" x2="708" y2="368" stroke="#1c7ed6" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+<text x="668.0" y="354.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">좌→우회전</text>
+<line x1="802" y1="336" x2="756" y2="384" stroke="#e03131" stroke-width="2.2"/>
+<line x1="802" y1="336" x2="848" y2="384" stroke="#e03131" stroke-width="2.2"/>
+<line x1="848" y1="384" x2="880" y2="424" stroke="#212529" stroke-width="1.6"/>
+<circle cx="802" cy="336" r="14" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="802" y="336" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">u</text>
+<circle cx="756" cy="384" r="14" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="756" y="384" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">pu</text>
+<circle cx="848" cy="384" r="14" fill="#e03131" stroke="#a61e4d" stroke-width="1.5"/>
+<text x="848" y="384" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">gu</text>
+<circle cx="880" cy="424" r="12" fill="#212529" stroke="#000000" stroke-width="1.5"/>
+<text x="880" y="424" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-weight="bold">u'</text>
+<text x="802" y="452" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">중간값 u → B, 자식 pu, gu → R ✅</text>
+</svg>

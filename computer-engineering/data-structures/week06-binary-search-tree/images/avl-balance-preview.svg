@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 294" width="900" height="294">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#495057"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e03131"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#ae3ec9"/>
+  </marker>
+  <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#868e96"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="900" height="294" fill="#ffffff"/>
+<text x="450" y="22" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">7주차 예고: BST의 한계를 극복하는 균형 이진 탐색 트리 (AVL 트리 조건)</text>
+<rect x="16" y="46" width="280" height="232" rx="8" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.3"/>
+<text x="156" y="66" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">✅ AVL 트리 (모든 노드 |hL - hR| ≤ 1)</text>
+<line x1="145.8" y1="112.0" x2="110.2" y2="140.0" stroke="#2f9e44" stroke-width="1.5"/>
+<line x1="166.2" y1="112.0" x2="201.8" y2="140.0" stroke="#2f9e44" stroke-width="1.5"/>
+<line x1="92.5" y1="158.6" x2="73.5" y2="185.4" stroke="#2f9e44" stroke-width="1.5"/>
+<line x1="107.2" y1="158.8" x2="124.8" y2="185.2" stroke="#2f9e44" stroke-width="1.5"/>
+<line x1="219.2" y1="158.8" x2="236.8" y2="185.2" stroke="#2f9e44" stroke-width="1.5"/>
+<line x1="60.4" y1="207.7" x2="49.6" y2="230.3" stroke="#2f9e44" stroke-width="1.5"/>
+<circle cx="156" cy="104" r="13" fill="#ffffff" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="156" y="104" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">40</text>
+<circle cx="100" cy="148" r="13" fill="#ffffff" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="100" y="148" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">20</text>
+<circle cx="212" cy="148" r="13" fill="#ffffff" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="212" y="148" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">60</text>
+<circle cx="66" cy="196" r="13" fill="#ffffff" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="66" y="196" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">10</text>
+<circle cx="132" cy="196" r="13" fill="#ffffff" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="132" y="196" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">30</text>
+<circle cx="244" cy="196" r="13" fill="#ffffff" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="244" y="196" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">70</text>
+<circle cx="44" cy="242" r="13" fill="#ffffff" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="44" y="242" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">5</text>
+<text x="156" y="126" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">hL=3, hR=2 (차 1)</text>
+<text x="100" y="170" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">2 vs 1</text>
+<text x="212" y="170" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">0 vs 1</text>
+<text x="156" y="264" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">항상 높이 O(log N) 보장!</text>
+<rect x="310" y="46" width="280" height="232" rx="8" fill="#fff5f5" stroke="#e03131" stroke-width="1.3"/>
+<text x="450" y="66" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">❌ AVL 아님 (서브트리 균형 붕괴!)</text>
+<line x1="439.8" y1="112.0" x2="404.2" y2="140.0" stroke="#495057" stroke-width="1.4"/>
+<line x1="460.2" y1="112.0" x2="495.8" y2="140.0" stroke="#495057" stroke-width="1.4"/>
+<line x1="402.3" y1="158.0" x2="423.7" y2="184.0" stroke="#e03131" stroke-width="2.0"/>
+<line x1="438.6" y1="205.2" x2="451.4" y2="226.8" stroke="#e03131" stroke-width="2.0"/>
+<line x1="499.2" y1="159.1" x2="484.8" y2="182.9" stroke="#495057" stroke-width="1.4"/>
+<line x1="513.1" y1="158.9" x2="528.9" y2="183.1" stroke="#495057" stroke-width="1.4"/>
+<circle cx="450" cy="104" r="13" fill="#ffffff" stroke="#495057" stroke-width="1.3"/>
+<text x="450" y="104" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">40</text>
+<circle cx="394" cy="148" r="13" fill="#ffe3e3" stroke="#e03131" stroke-width="2.1"/>
+<text x="394" y="148" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">10</text>
+<circle cx="506" cy="148" r="13" fill="#ffffff" stroke="#495057" stroke-width="1.3"/>
+<text x="506" y="148" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">60</text>
+<circle cx="432" cy="194" r="13" fill="#ffffff" stroke="#495057" stroke-width="1.3"/>
+<text x="432" y="194" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">20</text>
+<circle cx="478" cy="194" r="13" fill="#ffffff" stroke="#495057" stroke-width="1.3"/>
+<text x="478" y="194" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">50</text>
+<circle cx="536" cy="194" r="13" fill="#ffffff" stroke="#495057" stroke-width="1.3"/>
+<text x="536" y="194" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">70</text>
+<circle cx="458" cy="238" r="13" fill="#ffffff" stroke="#495057" stroke-width="1.3"/>
+<text x="458" y="238" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">30</text>
+<text x="450" y="126" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">루트: hL=3, hR=2 (OK)</text>
+<text x="348" y="175.7" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">노드 10:</text>
+<text x="348" y="188.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">hL=0, hR=2</text>
+<text x="348" y="200.3" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">(차 2 ❌)</text>
+<text x="450" y="264" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="bold">루트뿐 아니라 모든 서브트리에서 성립해야 함!</text>
+<rect x="604" y="46" width="280" height="232" rx="8" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.3"/>
+<text x="744" y="66" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#1864ab" font-weight="bold">포함 관계 및 균형 회복(회전)</text>
+<rect x="634" y="88" width="220" height="32" rx="5" fill="#ffffff" stroke="#868e96" stroke-width="1.3"/>
+<text x="744.0" y="104.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">이진 트리 (Binary Tree)</text>
+<line x1="744.0" y1="120.0" x2="744.0" y2="136.0" stroke="#1c7ed6" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+<rect x="634" y="138" width="220" height="32" rx="5" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="744.0" y="154.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#1864ab" font-weight="bold">이진 탐색 트리 (BST: L &lt; n &lt; R)</text>
+<line x1="744.0" y1="170.0" x2="744.0" y2="186.0" stroke="#2f9e44" stroke-width="1.5" marker-end="url(#arr-green)"/>
+<rect x="634" y="188" width="220" height="34" rx="5" fill="#d3f9d8" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="744.0" y="205.0" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">AVL 트리 (|hL - hR| ≤ 1)</text>
+<text x="744" y="242" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#1864ab" font-weight="bold">불균형(|hL - hR| ≥ 2) 발생 시</text>
+<text x="744" y="260" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">회전(Rotation)으로 O(1) 복원 → 7주차!</text>
+</svg>

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340">
+<defs>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="880" height="340" fill="#ffffff"/>
+<text x="440" y="24" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">포리스트(Forest)와 이진 트리(Binary Tree)의 1:1 상호 변환</text>
+
+<!-- Left panel: Forest with 3 disjoint trees -->
+<rect x="20" y="48" width="404" height="272" rx="8" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.2"/>
+<text x="222" y="68" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" fill="#1864ab" font-weight="bold">(a) 3개의 분리된 트리로 구성된 포리스트 F = {T1, T2, T3}</text>
+
+<!-- T1: A -> B, C, D -->
+<rect x="34" y="88" width="134" height="148" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2" stroke-dasharray="4,3"/>
+<text x="101" y="104" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" fill="#1864ab" font-weight="bold">T1</text>
+<line x1="101" y1="134" x2="58" y2="196" stroke="#1c7ed6" stroke-width="1.6"/>
+<line x1="101" y1="134" x2="101" y2="196" stroke="#1c7ed6" stroke-width="1.6"/>
+<line x1="101" y1="134" x2="144" y2="196" stroke="#1c7ed6" stroke-width="1.6"/>
+<circle cx="101" cy="134" r="14" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.8"/>
+<text x="101" y="134" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">A</text>
+<circle cx="58" cy="196" r="14" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="58" y="196" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">B</text>
+<circle cx="101" cy="196" r="14" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="101" y="196" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">C</text>
+<circle cx="144" cy="196" r="14" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="144" y="196" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">D</text>
+
+<!-- T2: E -> F -->
+<rect x="182" y="88" width="90" height="148" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.2" stroke-dasharray="4,3"/>
+<text x="227" y="104" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" fill="#2b8a3e" font-weight="bold">T2</text>
+<line x1="227" y1="134" x2="227" y2="196" stroke="#2f9e44" stroke-width="1.6"/>
+<circle cx="227" cy="134" r="14" fill="#ffffff" stroke="#2f9e44" stroke-width="1.8"/>
+<text x="227" y="134" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">E</text>
+<circle cx="227" cy="196" r="14" fill="#ffffff" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="227" y="196" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">F</text>
+
+<!-- T3: G -> H, I -->
+<rect x="286" y="88" width="124" height="148" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2" stroke-dasharray="4,3"/>
+<text x="348" y="104" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" fill="#d9480f" font-weight="bold">T3</text>
+<line x1="348" y1="134" x2="316" y2="196" stroke="#e8590c" stroke-width="1.6"/>
+<line x1="348" y1="134" x2="380" y2="196" stroke="#e8590c" stroke-width="1.6"/>
+<circle cx="348" cy="134" r="14" fill="#ffffff" stroke="#e8590c" stroke-width="1.8"/>
+<text x="348" y="134" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">G</text>
+<circle cx="316" cy="196" r="14" fill="#ffffff" stroke="#e8590c" stroke-width="1.6"/>
+<text x="316" y="196" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">H</text>
+<circle cx="380" cy="196" r="14" fill="#ffffff" stroke="#e8590c" stroke-width="1.6"/>
+<text x="380" y="196" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">I</text>
+
+<rect x="34" y="250" width="376" height="58" rx="6" fill="#ffffff" stroke="#dee2e6"/>
+<text x="48" y="270" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" fill="#212529">1. 각 트리를 LCRS 규칙으로 이진 트리로 변환 (루트의 right는 비어 있음)</text>
+<text x="48" y="292" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" fill="#e8590c" font-weight="bold">2. 각 트리의 루트(A, E, G)를 형제처럼 rightChild로 연쇄 연결</text>
+
+<!-- Center bidirectional arrow -->
+<line x1="432" y1="184" x2="478" y2="184" stroke="#1c7ed6" stroke-width="2.2" marker-start="url(#arr-blue)" marker-end="url(#arr-blue)"/>
+<text x="455" y="166" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" fill="#1864ab" font-weight="bold">1:1 변환</text>
+
+<!-- Right panel: Resulting Binary Tree -->
+<rect x="486" y="48" width="374" height="272" rx="8" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.2"/>
+<text x="673" y="68" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" fill="#2b8a3e" font-weight="bold">(b) 변환된 단일 이진 트리 B(T1, T2, T3)</text>
+
+<!-- Edges -->
+<!-- A(614,104) -> B(542,148) [L], E(692,148) [R: root link] -->
+<line x1="614" y1="104" x2="542" y2="148" stroke="#1c7ed6" stroke-width="1.8"/>
+<line x1="614" y1="104" x2="692" y2="148" stroke="#e03131" stroke-width="2.2" stroke-dasharray="5,3"/>
+<!-- B -> C(576,194) [R], C -> D(610,240) [R] -->
+<line x1="542" y1="148" x2="576" y2="194" stroke="#e8590c" stroke-width="1.8"/>
+<line x1="576" y1="194" x2="610" y2="240" stroke="#e8590c" stroke-width="1.8"/>
+<!-- E -> F(656,194) [L], G(734,194) [R: root link] -->
+<line x1="692" y1="148" x2="656" y2="194" stroke="#1c7ed6" stroke-width="1.8"/>
+<line x1="692" y1="148" x2="734" y2="194" stroke="#e03131" stroke-width="2.2" stroke-dasharray="5,3"/>
+<!-- G -> H(702,240) [L], H -> I(742,282) [R] -->
+<line x1="734" y1="194" x2="702" y2="240" stroke="#1c7ed6" stroke-width="1.8"/>
+<line x1="702" y1="240" x2="742" y2="282" stroke="#e8590c" stroke-width="1.8"/>
+
+<!-- Nodes (b) -->
+<circle cx="614" cy="104" r="14" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+<text x="614" y="104" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">A</text>
+<circle cx="542" cy="148" r="14" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="542" y="148" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">B</text>
+<circle cx="576" cy="194" r="14" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="576" y="194" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">C</text>
+<circle cx="610" cy="240" r="14" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="610" y="240" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">D</text>
+
+<circle cx="692" cy="148" r="14" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
+<text x="692" y="148" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">E</text>
+<circle cx="656" cy="194" r="14" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="656" y="194" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">F</text>
+
+<circle cx="734" cy="194" r="14" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+<text x="734" y="194" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">G</text>
+<circle cx="702" cy="240" r="14" fill="#fff4e6" stroke="#e8590c" stroke-width="1.6"/>
+<text x="702" y="240" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">H</text>
+<circle cx="742" cy="282" r="14" fill="#fff4e6" stroke="#e8590c" stroke-width="1.6"/>
+<text x="742" y="282" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">I</text>
+
+<!-- Legend in (b) -->
+<line x1="504" y1="296" x2="526" y2="296" stroke="#1c7ed6" stroke-width="2"/>
+<text x="532" y="296" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" dominant-baseline="central" fill="#1864ab">첫 자식</text>
+<line x1="582" y1="296" x2="604" y2="296" stroke="#e8590c" stroke-width="2"/>
+<text x="610" y="296" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" dominant-baseline="central" fill="#d9480f">형제</text>
+<line x1="772" y1="150" x2="800" y2="150" stroke="#e03131" stroke-width="2" stroke-dasharray="4,2"/>
+<text x="772" y="168" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" fill="#c92a2a" font-weight="bold">루트 간 연결</text>
+<text x="772" y="182" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" fill="#c92a2a">(역변환 시 절단)</text>
+</svg>
