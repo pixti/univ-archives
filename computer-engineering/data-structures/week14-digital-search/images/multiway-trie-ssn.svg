@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" width="900" height="410">
+<rect x="0" y="0" width="900" height="410" fill="#ffffff"/>
+<text x="450" y="24" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">사회보장번호(SS#) 10진 다원 트라이 및 가변 길이 키(data 필드) 확장</text>
+
+<!-- Vertical divider -->
+<line x1="636" y1="48" x2="636" y2="394" stroke="#dee2e6" stroke-width="1.3" stroke-dasharray="4,4"/>
+
+<!-- ==================== LEFT: (a) 10진 다원 트라이 (A~K) ==================== -->
+<text x="318" y="50" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="bold">(a) 5개 레코드(SS#)의 다원 트라이 (노드 A ~ K)</text>
+
+<!-- Node A (0..9, 10 cells * 18px = 180px, x=230..410, y=78..100) -->
+<text x="216" y="89" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">A</text>
+<g font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" fill="#495057">
+  <text x="239" y="72">0</text><text x="257" y="72">1</text><text x="275" y="72" fill="#1c7ed6" font-weight="bold">2</text><text x="293" y="72">3</text><text x="311" y="72">4</text>
+  <text x="329" y="72" fill="#1c7ed6" font-weight="bold">5</text><text x="347" y="72">6</text><text x="365" y="72">7</text><text x="383" y="72">8</text><text x="401" y="72" fill="#1c7ed6" font-weight="bold">9</text>
+</g>
+<rect x="230" y="78" width="180" height="22" fill="#ffffff" stroke="#495057" stroke-width="1.3"/>
+<rect x="266" y="78" width="18" height="22" fill="#e7f5ff"/>
+<rect x="320" y="78" width="18" height="22" fill="#e7f5ff"/>
+<rect x="392" y="78" width="18" height="22" fill="#e7f5ff"/>
+<path d="M248,78v22 M266,78v22 M284,78v22 M302,78v22 M320,78v22 M338,78v22 M356,78v22 M374,78v22 M392,78v22" stroke="#495057" stroke-width="1"/>
+
+<!-- Links from A -->
+<line x1="275" y1="100" x2="140" y2="148" stroke="#495057" stroke-width="1.3"/>
+<line x1="329" y1="100" x2="329" y2="148" stroke="#495057" stroke-width="1.3"/>
+<line x1="401" y1="100" x2="508" y2="148" stroke="#495057" stroke-width="1.3"/>
+
+<!-- Node B (x=50..230, y=148..170) -->
+<text x="36" y="159" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">B</text>
+<rect x="50" y="148" width="180" height="22" fill="#ffffff" stroke="#495057" stroke-width="1.3"/>
+<rect x="176" y="148" width="18" height="22" fill="#fff4e6"/>
+<path d="M68,148v22 M86,148v22 M104,148v22 M122,148v22 M140,148v22 M158,148v22 M176,148v22 M194,148v22 M212,148v22" stroke="#495057" stroke-width="1"/>
+<text x="185" y="142" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" fill="#e8590c" font-weight="bold">7</text>
+
+<!-- Node C (element 562-44-2169) -->
+<text x="260" y="160" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">C</text>
+<rect x="272" y="148" width="114" height="26" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="329" y="161" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">562-44-2169</text>
+
+<!-- Node D (x=420..600, y=148..170) -->
+<text x="406" y="159" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">D</text>
+<rect x="420" y="148" width="180" height="22" fill="#ffffff" stroke="#495057" stroke-width="1.3"/>
+<rect x="510" y="148" width="18" height="22" fill="#fff4e6"/>
+<path d="M438,148v22 M456,148v22 M474,148v22 M492,148v22 M510,148v22 M528,148v22 M546,148v22 M564,148v22 M582,148v22" stroke="#495057" stroke-width="1"/>
+<text x="519" y="142" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" fill="#e8590c" font-weight="bold">5</text>
+
+<!-- Links B->E, D->F -->
+<line x1="185" y1="170" x2="210" y2="214" stroke="#495057" stroke-width="1.3"/>
+<line x1="519" y1="170" x2="508" y2="214" stroke="#495057" stroke-width="1.3"/>
+
+<!-- Node E (x=120..300, y=214..236) -->
+<text x="106" y="225" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">E</text>
+<rect x="120" y="214" width="180" height="22" fill="#ffffff" stroke="#495057" stroke-width="1.3"/>
+<rect x="138" y="214" width="18" height="22" fill="#e7f5ff"/>
+<rect x="264" y="214" width="18" height="22" fill="#e7f5ff"/>
+<path d="M138,214v22 M156,214v22 M174,214v22 M192,214v22 M210,214v22 M228,214v22 M246,214v22 M264,214v22 M282,214v22" stroke="#495057" stroke-width="1"/>
+<text x="147" y="208" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" fill="#1c7ed6" font-weight="bold">1</text>
+<text x="273" y="208" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" fill="#1c7ed6" font-weight="bold">8</text>
+
+<!-- Node F (x=420..600, y=214..236) -->
+<text x="406" y="225" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">F</text>
+<rect x="420" y="214" width="180" height="22" fill="#ffffff" stroke="#495057" stroke-width="1.3"/>
+<rect x="438" y="214" width="18" height="22" fill="#fff4e6"/>
+<path d="M438,214v22 M456,214v22 M474,214v22 M492,214v22 M510,214v22 M528,214v22 M546,214v22 M564,214v22 M582,214v22" stroke="#495057" stroke-width="1"/>
+<text x="447" y="208" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" fill="#e8590c" font-weight="bold">1</text>
+
+<!-- Links E->G, E->H, F->I -->
+<line x1="147" y1="236" x2="108" y2="282" stroke="#495057" stroke-width="1.3"/>
+<line x1="273" y1="236" x2="273" y2="282" stroke="#495057" stroke-width="1.3"/>
+<line x1="447" y1="236" x2="478" y2="282" stroke="#495057" stroke-width="1.3"/>
+
+<!-- Node G, H -->
+<text x="36" y="295" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">G</text>
+<rect x="50" y="282" width="114" height="26" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="107" y="295" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">271-16-3624</text>
+
+<text x="202" y="295" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">H</text>
+<rect x="216" y="282" width="114" height="26" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="273" y="295" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">278-49-1515</text>
+
+<!-- Node I (x=420..600, y=282..304) -->
+<text x="406" y="293" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">I</text>
+<rect x="420" y="282" width="180" height="22" fill="#ffffff" stroke="#495057" stroke-width="1.3"/>
+<rect x="456" y="282" width="18" height="22" fill="#e7f5ff"/>
+<rect x="582" y="282" width="18" height="22" fill="#e7f5ff"/>
+<path d="M438,282v22 M456,282v22 M474,282v22 M492,282v22 M510,282v22 M528,282v22 M546,282v22 M564,282v22 M582,282v22" stroke="#495057" stroke-width="1"/>
+<text x="465" y="276" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" fill="#1c7ed6" font-weight="bold">2</text>
+<text x="591" y="276" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" fill="#1c7ed6" font-weight="bold">9</text>
+
+<!-- Links I->J, I->K -->
+<line x1="465" y1="304" x2="394" y2="348" stroke="#495057" stroke-width="1.3"/>
+<line x1="591" y1="304" x2="554" y2="348" stroke="#495057" stroke-width="1.3"/>
+
+<!-- Node J, K -->
+<text x="322" y="361" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">J</text>
+<rect x="336" y="348" width="114" height="26" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="393" y="361" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">951-23-7625</text>
+
+<text x="484" y="361" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">K</text>
+<rect x="498" y="348" width="114" height="26" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="555" y="361" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">951-94-1654</text>
+
+<text x="174" y="388" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" fill="#868e96">※ 주황색 노드(B, D, F)는 자식이 1개뿐인 분기 노드</text>
+
+<!-- ==================== RIGHT: (b) 상이한 길이의 키 (data 필드) ==================== -->
+<text x="768" y="50" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" fill="#e8590c" font-weight="bold">(b) 가변 길이 키: data 필드 추가</text>
+
+<rect x="654" y="72" width="228" height="296" rx="8" fill="#fff9f2" stroke="#f08c00" stroke-width="1.2"/>
+<text x="768" y="96" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" fill="#495057">접두어 '27' 자체가 키로 존재할 때</text>
+
+<!-- Incoming edge to E -->
+<line x1="744" y1="112" x2="758" y2="148" stroke="#495057" stroke-width="1.4"/>
+
+<!-- Node E with 0..9 + data -->
+<text x="666" y="160" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">E</text>
+<g font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" fill="#495057">
+  <text x="683" y="142">0</text><text x="699" y="142" fill="#1c7ed6" font-weight="bold">1</text><text x="715" y="142">2</text><text x="731" y="142">3</text><text x="747" y="142">4</text>
+  <text x="763" y="142">5</text><text x="779" y="142">6</text><text x="795" y="142">7</text><text x="811" y="142" fill="#1c7ed6" font-weight="bold">8</text><text x="827" y="142">9</text>
+  <text x="854" y="142" fill="#e8590c" font-weight="bold">data</text>
+</g>
+<rect x="675" y="148" width="160" height="22" fill="#ffffff" stroke="#495057" stroke-width="1.2"/>
+<rect x="691" y="148" width="16" height="22" fill="#e7f5ff"/>
+<rect x="803" y="148" width="16" height="22" fill="#e7f5ff"/>
+<rect x="835" y="148" width="38" height="22" fill="#ffe8cc" stroke="#e8590c" stroke-width="1.4"/>
+<path d="M691,148v22 M707,148v22 M723,148v22 M739,148v22 M755,148v22 M771,148v22 M787,148v22 M803,148v22 M819,148v22" stroke="#495057" stroke-width="1"/>
+
+<!-- Links from E -->
+<line x1="699" y1="170" x2="704" y2="230" stroke="#495057" stroke-width="1.3"/>
+<line x1="811" y1="170" x2="778" y2="274" stroke="#495057" stroke-width="1.3"/>
+<line x1="854" y1="170" x2="854" y2="230" stroke="#e8590c" stroke-width="1.6"/>
+
+<rect x="664" y="230" width="96" height="24" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.3"/>
+<text x="712" y="242" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">271-16-3624</text>
+
+<rect x="726" y="274" width="96" height="24" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.3"/>
+<text x="774" y="286" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">278-49-1515</text>
+
+<rect x="832" y="230" width="42" height="24" rx="3" fill="#ffe8cc" stroke="#e8590c" stroke-width="1.6"/>
+<text x="853" y="242" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">27</text>
+
+<text x="768" y="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" fill="#495057">분기 노드에 전용 data 슬롯을 두어</text>
+<text x="768" y="348" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" fill="#495057">특수 종료 문자 없이 접두어 키 저장</text>
+</svg>

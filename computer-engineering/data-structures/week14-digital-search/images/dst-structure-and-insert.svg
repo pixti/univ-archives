@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#495057"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="880" height="340" fill="#ffffff"/>
+<text x="440" y="24" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">디지털 탐색 트리(DST): 구조 및 키 0011 삽입 과정</text>
+
+<!-- Left panel: (a) 초기 트리 -->
+<text x="44" y="64" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" fill="#868e96" font-weight="bold">level</text>
+<text x="44" y="96" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" fill="#495057">0</text>
+<text x="44" y="158" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" fill="#495057">1</text>
+<text x="44" y="220" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" fill="#495057">2</text>
+<text x="44" y="282" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" fill="#495057">3</text>
+
+<!-- Edges (a) -->
+<line x1="230" y1="92" x2="170" y2="154" stroke="#495057" stroke-width="1.5"/>
+<line x1="230" y1="92" x2="290" y2="154" stroke="#495057" stroke-width="1.5"/>
+<line x1="170" y1="154" x2="132" y2="216" stroke="#495057" stroke-width="1.5"/>
+<line x1="290" y1="154" x2="328" y2="216" stroke="#495057" stroke-width="1.5"/>
+<line x1="132" y1="216" x2="94" y2="278" stroke="#495057" stroke-width="1.5"/>
+<text x="190" y="118" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#868e96">0</text>
+<text x="268" y="118" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#868e96">1</text>
+<text x="142" y="182" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#868e96">0</text>
+<text x="316" y="182" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#868e96">1</text>
+<text x="104" y="246" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#868e96">0</text>
+
+<!-- Nodes (a) -->
+<ellipse cx="230" cy="92" rx="30" ry="16" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/>
+<text x="230" y="92" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529">1000</text>
+<text x="200" y="74" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" fill="#495057" font-weight="bold">a</text>
+
+<ellipse cx="170" cy="154" rx="30" ry="16" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/>
+<text x="170" y="154" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529"><tspan fill="#e03131" font-weight="bold">0</tspan>010</text>
+<text x="138" y="138" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" fill="#495057" font-weight="bold">b</text>
+
+<ellipse cx="290" cy="154" rx="30" ry="16" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/>
+<text x="290" y="154" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529"><tspan fill="#e03131" font-weight="bold">1</tspan>001</text>
+<text x="318" y="138" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" fill="#495057" font-weight="bold">c</text>
+
+<ellipse cx="132" cy="216" rx="30" ry="16" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/>
+<text x="132" y="216" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529"><tspan fill="#1c7ed6">0</tspan><tspan fill="#e03131" font-weight="bold">0</tspan>01</text>
+<text x="98" y="200" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" fill="#495057" font-weight="bold">d</text>
+
+<ellipse cx="328" cy="216" rx="30" ry="16" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/>
+<text x="328" y="216" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529"><tspan fill="#1c7ed6">1</tspan><tspan fill="#e03131" font-weight="bold">1</tspan>00</text>
+<text x="358" y="200" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" fill="#495057" font-weight="bold">e</text>
+
+<ellipse cx="94" cy="278" rx="30" ry="16" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/>
+<text x="94" y="278" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529"><tspan fill="#1c7ed6">00</tspan><tspan fill="#e03131" font-weight="bold">0</tspan>0</text>
+<text x="64" y="262" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" fill="#495057" font-weight="bold">f</text>
+
+<text x="215" y="320" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="bold">(a) 초기 디지털 탐색 트리</text>
+
+<!-- Transition arrow -->
+<line x1="392" y1="184" x2="460" y2="184" stroke="#1c7ed6" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+<text x="426" y="166" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" fill="#1c7ed6" font-weight="bold">insert(0011)</text>
+<text x="426" y="204" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" fill="#868e96">0 → 0 → 1 이동</text>
+
+<!-- Right panel: (b) 0011 삽입 후 -->
+<line x1="655" y1="92" x2="595" y2="154" stroke="#1c7ed6" stroke-width="1.8"/>
+<line x1="655" y1="92" x2="715" y2="154" stroke="#495057" stroke-width="1.5"/>
+<line x1="595" y1="154" x2="557" y2="216" stroke="#1c7ed6" stroke-width="1.8"/>
+<line x1="715" y1="154" x2="753" y2="216" stroke="#495057" stroke-width="1.5"/>
+<line x1="557" y1="216" x2="516" y2="278" stroke="#495057" stroke-width="1.5"/>
+<line x1="557" y1="216" x2="604" y2="278" stroke="#1c7ed6" stroke-width="2.0"/>
+
+<text x="615" y="118" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#1c7ed6" font-weight="bold">0</text>
+<text x="693" y="118" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#868e96">1</text>
+<text x="566" y="182" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#1c7ed6" font-weight="bold">0</text>
+<text x="742" y="182" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#868e96">1</text>
+<text x="526" y="246" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#868e96">0</text>
+<text x="588" y="246" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#1c7ed6" font-weight="bold">1</text>
+
+<!-- Nodes (b) -->
+<ellipse cx="655" cy="92" rx="30" ry="16" fill="#f8f9fa" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="655" y="92" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529">1000</text>
+<text x="625" y="74" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" fill="#495057" font-weight="bold">a</text>
+
+<ellipse cx="595" cy="154" rx="30" ry="16" fill="#f8f9fa" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="595" y="154" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529">0010</text>
+<text x="563" y="138" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" fill="#495057" font-weight="bold">b</text>
+
+<ellipse cx="715" cy="154" rx="30" ry="16" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/>
+<text x="715" y="154" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529">1001</text>
+<text x="743" y="138" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" fill="#495057" font-weight="bold">c</text>
+
+<ellipse cx="557" cy="216" rx="30" ry="16" fill="#f8f9fa" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="557" y="216" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529">0001</text>
+<text x="523" y="200" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" fill="#495057" font-weight="bold">d</text>
+
+<ellipse cx="753" cy="216" rx="30" ry="16" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/>
+<text x="753" y="216" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529">1100</text>
+<text x="783" y="200" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" fill="#495057" font-weight="bold">e</text>
+
+<ellipse cx="516" cy="278" rx="30" ry="16" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/>
+<text x="516" y="278" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529">0000</text>
+<text x="486" y="262" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" fill="#495057" font-weight="bold">f</text>
+
+<ellipse cx="604" cy="278" rx="30" ry="16" fill="#d0ebff" stroke="#1c7ed6" stroke-width="2"/>
+<text x="604" y="278" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#212529"><tspan fill="#1c7ed6" font-weight="bold">00</tspan><tspan fill="#e03131" font-weight="bold">1</tspan>1</text>
+<text x="638" y="262" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" fill="#1c7ed6" font-weight="bold">g (신규)</text>
+
+<text x="838" y="64" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" fill="#868e96" font-weight="bold">level</text>
+<text x="838" y="96" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" fill="#495057">0</text>
+<text x="838" y="158" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" fill="#495057">1</text>
+<text x="838" y="220" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" fill="#495057">2</text>
+<text x="838" y="282" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" fill="#495057">3</text>
+
+<text x="645" y="320" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="bold">(b) 0011을 삽입한 후</text>
+</svg>

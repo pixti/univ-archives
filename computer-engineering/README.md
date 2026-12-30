@@ -6,7 +6,7 @@
 
 | 과목 | 학기 | 내용 | 시험 대비 |
 |---|:-:|---|---|
-| [자료구조 (GA1004)](data-structures/README.md) | 2026-1 | 복잡도(Big-O), ArrayList · 다항식 · 행렬, LinkedList, Stack · Queue · Deque, Tree · DisjointSet, BST · AVL · RB · B-Tree, Hash · PriorityQueue, 과제 | - |
+| [자료구조 (GA1004)](data-structures/README.md) | 2026-1 | ADT · 재귀 · 복잡도(Big-O), 배열 · 연결 리스트, 스택 · 큐 · 데크, 트리 · BST · 균형 트리(AVL/RB/B/B+), 해시 · 힙 · 허프만, 정렬 · 외부 정렬, 그래프(위상정렬 · MST · 최단경로 · AOE), 디지털 탐색 구조(Trie · PATRICIA), 과제 1\~5 | [과제 리팩터링](data-structures/README.md#-과제-및-피드백-반영-리팩터링-assignments) |
 | [자바프로그래밍 (GA1001)](java-programming/README.md) | 2026-2 | 자바 기초(변수 · 자료형 · 수식), 조건문, 반복문, 배열, 문자열과 정규식, 클래스, 생성자 · DateTime · 열거형, 상속 · 추상 클래스 · 인터페이스, 예외 처리, 지네릭과 컬렉션, 파일 입출력 | [기말 대비](java-programming/final-exam/README.md) · [총정리](java-programming/exam-review.md) |
 | [논리회로 (GA1003)](digital-logic/README.md) | 2026-2 | 수의 체계와 보수, 디지털 코드(BCD, 그레이, 해밍), 논리 게이트와 전기적 특성, 불 대수, 카르노 맵, NAND · NOR 변환, 조합논리회로(가산기, 비교기, 디코더, 인코더, MUX, 코드 변환기), 래치 · 플립플롭, 순서논리회로 설계, 카운터 · 레지스터, 메모리 | [시험 총정리](digital-logic/exam-review.md) |
 | [운영체제 (GA1009)](operating-systems/README.md) | 2026-2 | 운영체제 개요, 하드웨어와 캐시, 프로세스 · 스레드, CPU 스케줄링, 교착 상태(은행가 알고리즘), 프로세스 동기화, 물리 메모리, 가상 메모리와 페이지 교체, 입출력 · 저장장치, 디스크 스케줄링, RAID, 파일 시스템 | [기말 대비](operating-systems/final-exam/README.md) |

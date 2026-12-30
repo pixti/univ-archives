@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#495057"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e03131"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="900" height="400" fill="#ffffff"/>
+<text x="450" y="24" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">패트리샤(PATRICIA) 구조 및 탐색 과정 비교</text>
+
+<!-- Vertical Divider -->
+<line x1="450" y1="48" x2="450" y2="386" stroke="#dee2e6" stroke-width="1.3" stroke-dasharray="4,4"/>
+
+<!-- ==================== LEFT PANEL: k = 0000 (성공) ==================== -->
+<text x="225" y="52" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="bold">(a) k = 0000 탐색 (성공)</text>
+
+<!-- Non-highlighted edges -->
+<line x1="252" y1="158" x2="310" y2="206" stroke="#495057" stroke-width="1.3" marker-end="url(#arr-dark)"/>
+<line x1="306" y1="236" x2="262" y2="276" stroke="#495057" stroke-width="1.3" marker-end="url(#arr-dark)"/>
+<!-- N3 right self-loop -->
+<path d="M 164,234 C 194,256 218,224 180,218" fill="none" stroke="#495057" stroke-width="1.2" marker-end="url(#arr-dark)"/>
+<!-- N4L right self-loop -->
+<path d="M 96,308 C 122,334 152,302 115,294" fill="none" stroke="#495057" stroke-width="1.2" marker-end="url(#arr-dark)"/>
+<!-- N4R left self-loop -->
+<path d="M 224,308 C 194,334 174,264 218,280" fill="none" stroke="#495057" stroke-width="1.2" marker-end="url(#arr-dark)"/>
+<!-- N4R right back-pointer to N2 -->
+<path d="M 272,306 C 322,332 364,290 348,236" fill="none" stroke="#495057" stroke-width="1.2" marker-end="url(#arr-dark)"/>
+<!-- N2 right back-pointer to H -->
+<path d="M 358,218 C 412,188 408,108 352,86" fill="none" stroke="#495057" stroke-width="1.2" marker-end="url(#arr-dark)"/>
+
+<!-- Highlighted search path for k = 0000 -->
+<!-- (1) H -> N1 -->
+<line x1="296" y1="98" x2="256" y2="132" stroke="#e03131" stroke-width="2" marker-end="url(#arr-red)"/>
+<!-- (2) N1 -> N3 (bit 1 = 0) -->
+<line x1="208" y1="158" x2="164" y2="206" stroke="#e03131" stroke-width="2" marker-end="url(#arr-red)"/>
+<!-- (3) N3 -> N4L (bit 3 = 0) -->
+<line x1="126" y1="236" x2="94" y2="276" stroke="#e03131" stroke-width="2" marker-end="url(#arr-red)"/>
+<!-- (4) N4L left back-pointer -> N1 (bit 4 = 0) -->
+<path d="M 52,286 C 24,224 72,118 198,140" fill="none" stroke="#1c7ed6" stroke-width="2.1" marker-end="url(#arr-blue)"/>
+
+<!-- Nodes (Left) -->
+<!-- Header H (0: 1100) -->
+<ellipse cx="320" cy="86" rx="30" ry="15" fill="#fff5f5" stroke="#e03131" stroke-width="1.8"/>
+<text x="320" y="86" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529">1100</text>
+<text x="282" y="76" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" fill="#e03131" font-weight="bold">0</text>
+
+<!-- N1 (1: 0000) - match target -->
+<ellipse cx="232" cy="148" rx="31" ry="16" fill="#d0ebff" stroke="#1c7ed6" stroke-width="2.4"/>
+<text x="232" y="148" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">0000</text>
+<text x="195" y="136" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" fill="#1c7ed6" font-weight="bold">1</text>
+
+<!-- N3 (3: 0010) -->
+<ellipse cx="148" cy="222" rx="30" ry="15" fill="#fff5f5" stroke="#e03131" stroke-width="1.8"/>
+<text x="148" y="222" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529">0010</text>
+<text x="112" y="208" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" fill="#e03131" font-weight="bold">3</text>
+
+<!-- N2 (2: 1001) -->
+<ellipse cx="328" cy="222" rx="30" ry="15" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/>
+<text x="328" y="222" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529">1001</text>
+<text x="358" y="204" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" fill="#495057" font-weight="bold">2</text>
+
+<!-- N4L (4: 0001) -->
+<ellipse cx="82" cy="294" rx="30" ry="15" fill="#fff5f5" stroke="#e03131" stroke-width="1.8"/>
+<text x="82" y="294" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529">0001</text>
+<text x="48" y="274" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" fill="#e03131" font-weight="bold">4</text>
+
+<!-- N4R (4: 1000) -->
+<ellipse cx="246" cy="294" rx="30" ry="15" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/>
+<text x="246" y="294" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529">1000</text>
+<text x="218" y="272" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" fill="#495057" font-weight="bold">4</text>
+
+<!-- Step caption (Left) -->
+<rect x="20" y="340" width="410" height="44" rx="5" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="225" y="356" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" fill="#212529">① H(0)→0000(1) → ② bit₁=0→0010(3) → ③ bit₃=0→0001(4)</text>
+<text x="225" y="373" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" fill="#2f9e44" font-weight="bold">④ bit₄=0→0000(1) [1 ≤ 4 종료] → 키 비교 0000 == 0000 (성공)</text>
+
+<!-- ==================== RIGHT PANEL: k = 1011 (실패) ==================== -->
+<text x="675" y="52" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="13" text-anchor="middle" fill="#e03131" font-weight="bold">(b) k = 1011 탐색 (실패)</text>
+
+<!-- Non-highlighted edges -->
+<line x1="658" y1="158" x2="614" y2="206" stroke="#495057" stroke-width="1.3" marker-end="url(#arr-dark)"/>
+<line x1="576" y1="236" x2="544" y2="276" stroke="#495057" stroke-width="1.3" marker-end="url(#arr-dark)"/>
+<path d="M 502,286 C 474,224 522,118 648,140" fill="none" stroke="#495057" stroke-width="1.2" marker-end="url(#arr-dark)"/>
+<path d="M 614,234 C 644,256 668,224 630,218" fill="none" stroke="#495057" stroke-width="1.2" marker-end="url(#arr-dark)"/>
+<path d="M 546,308 C 572,334 602,302 565,294" fill="none" stroke="#495057" stroke-width="1.2" marker-end="url(#arr-dark)"/>
+<path d="M 674,308 C 644,334 624,264 668,280" fill="none" stroke="#495057" stroke-width="1.2" marker-end="url(#arr-dark)"/>
+<path d="M 808,218 C 862,188 858,108 802,86" fill="none" stroke="#495057" stroke-width="1.2" marker-end="url(#arr-dark)"/>
+
+<!-- Highlighted search path for k = 1011 -->
+<!-- (1) H -> N1 -->
+<line x1="746" y1="98" x2="706" y2="132" stroke="#e03131" stroke-width="2" marker-end="url(#arr-red)"/>
+<!-- (2) N1 -> N2 (bit 1 = 1) -->
+<line x1="702" y1="158" x2="760" y2="206" stroke="#e03131" stroke-width="2" marker-end="url(#arr-red)"/>
+<!-- (3) N2 -> N4R (bit 2 = 0) -->
+<line x1="756" y1="236" x2="712" y2="276" stroke="#e03131" stroke-width="2" marker-end="url(#arr-red)"/>
+<!-- (4) N4R right back-pointer -> N2 (bit 4 = 1) -->
+<path d="M 722,306 C 772,332 814,290 798,236" fill="none" stroke="#1c7ed6" stroke-width="2.1" marker-end="url(#arr-blue)"/>
+
+<!-- Nodes (Right) -->
+<ellipse cx="770" cy="86" rx="30" ry="15" fill="#fff5f5" stroke="#e03131" stroke-width="1.8"/>
+<text x="770" y="86" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529">1100</text>
+<text x="732" y="76" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" fill="#e03131" font-weight="bold">0</text>
+
+<ellipse cx="682" cy="148" rx="30" ry="15" fill="#fff5f5" stroke="#e03131" stroke-width="1.8"/>
+<text x="682" y="148" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529">0000</text>
+<text x="645" y="136" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" fill="#e03131" font-weight="bold">1</text>
+
+<ellipse cx="598" cy="222" rx="30" ry="15" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/>
+<text x="598" y="222" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529">0010</text>
+<text x="562" y="208" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" fill="#495057" font-weight="bold">3</text>
+
+<!-- N2 (2: 1001) - mismatch stop -->
+<ellipse cx="778" cy="222" rx="31" ry="16" fill="#d0ebff" stroke="#1c7ed6" stroke-width="2.4"/>
+<text x="778" y="222" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">1001</text>
+<text x="812" y="204" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" fill="#1c7ed6" font-weight="bold">2</text>
+
+<ellipse cx="532" cy="294" rx="30" ry="15" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/>
+<text x="532" y="294" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529">0001</text>
+<text x="498" y="274" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" fill="#495057" font-weight="bold">4</text>
+
+<ellipse cx="696" cy="294" rx="30" ry="15" fill="#fff5f5" stroke="#e03131" stroke-width="1.8"/>
+<text x="696" y="294" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#212529">1000</text>
+<text x="668" y="272" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" fill="#e03131" font-weight="bold">4</text>
+
+<!-- Step caption (Right) -->
+<rect x="470" y="340" width="410" height="44" rx="5" fill="#fff5f5" stroke="#e03131" stroke-width="1.2"/>
+<text x="675" y="356" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" fill="#212529">① H(0)→0000(1) → ② bit₁=1→1001(2) → ③ bit₂=0→1000(4)</text>
+<text x="675" y="373" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" fill="#e03131" font-weight="bold">④ bit₄=1→1001(2) [2 ≤ 4 종료] → 키 비교 1001 ≠ 1011 (실패)</text>
+</svg>

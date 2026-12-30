@@ -8,7 +8,7 @@ Archive of university lecture notes and assignments, structured and refined for 
 
 | 과목 | 학기 | 주요 내용 | 시험 대비 |
 |---|:-:|---|---|
-| [자료구조 (GA1004)](computer-engineering/data-structures/README.md) | 2026-1 | 복잡도 · Big-O, ArrayList · LinkedList, Stack · Queue · Deque, Tree · BST · AVL · RB · B-Tree, Hash · PriorityQueue, 과제 | - |
+| [자료구조 (GA1004)](computer-engineering/data-structures/README.md) | 2026-1 | ADT · 재귀 · 복잡도, 리스트 · 스택 · 큐, 트리 · BST · 균형 트리, 해시 · 힙, 정렬, 그래프, 트라이, 과제 1\~5 | [과제 리팩터링](computer-engineering/data-structures/README.md#-과제-및-피드백-반영-리팩터링-assignments) |
 | [자바프로그래밍 (GA1001)](computer-engineering/java-programming/README.md) | 2026-2 | 기초 문법, 배열 · 문자열, 클래스 · 상속 · 인터페이스, 예외, 지네릭 · 컬렉션, 파일 입출력 | [기말 대비](computer-engineering/java-programming/final-exam/README.md) · [총정리](computer-engineering/java-programming/exam-review.md) |
 | [논리회로 (GA1003)](computer-engineering/digital-logic/README.md) | 2026-2 | 수의 체계 · 코드, 논리 게이트, 불 대수 · 카르노 맵, 조합논리회로, 플립플롭, 카운터 · 레지스터 · 메모리 | [시험 총정리](computer-engineering/digital-logic/exam-review.md) |
 | [운영체제 (GA1009)](computer-engineering/operating-systems/README.md) | 2026-2 | 프로세스 · 스레드, CPU 스케줄링, 교착 상태, 동기화, 메모리, 디스크 · RAID · 파일 시스템 | [기말 대비](computer-engineering/operating-systems/final-exam/README.md) |

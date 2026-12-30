@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 490" width="920" height="490">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#495057"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e03131"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#ae3ec9"/>
+  </marker>
+  <marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#adb5bd"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="920" height="490" fill="#ffffff"/>
+<text x="460.0" y="22" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">위상 정렬 (Topological Sort) — AOV 네트워크: 순방향 vs 역방향(DFS)</text>
+<rect x="16" y="44" width="434" height="198" rx="6" fill="#f8f9fa" stroke="#e8590c" stroke-width="1.3"/>
+<text x="233" y="62" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">AOV 네트워크 예: 라면 끓이기 (사이클 없는 방향 그래프, DAG)</text>
+<line x1="99.0" y1="111.0" x2="146.1" y2="97.8" stroke="#495057" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+<line x1="196.3" y1="103.4" x2="219.1" y2="117.1" stroke="#495057" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+<line x1="189.7" y1="110.7" x2="226.4" y2="158.9" stroke="#495057" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+<line x1="199.0" y1="97.2" x2="346.1" y2="139.9" stroke="#495057" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+<line x1="99.1" y1="171.2" x2="216.0" y2="139.6" stroke="#495057" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+<line x1="100.0" y1="178.6" x2="215.0" y2="181.3" stroke="#495057" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+<line x1="269.8" y1="135.2" x2="345.2" y2="144.5" stroke="#495057" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+<line x1="269.2" y1="175.4" x2="345.9" y2="155.3" stroke="#495057" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+<rect x="42" y="104" width="64" height="28" rx="14" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="74" y="118" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">물붓기</text>
+<rect x="42" y="164" width="64" height="28" rx="14" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="74" y="178" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">봉지뜯기</text>
+<rect x="142" y="76" width="64" height="28" rx="14" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="174" y="90" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">점화</text>
+<rect x="212" y="118" width="64" height="28" rx="14" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="244" y="132" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">라면넣기</text>
+<rect x="212" y="168" width="64" height="28" rx="14" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="244" y="182" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">수프넣기</text>
+<rect x="342" y="134" width="64" height="28" rx="14" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="374" y="148" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">계란풀기</text>
+<text x="233" y="214" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">✅ 물붓기→봉지뜯기→점화→라면넣기→수프넣기→계란풀기</text>
+<text x="233" y="231" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#e03131" font-weight="normal">❌ 물붓기→라면넣기→점화… (선행자 '봉지뜯기·점화' 위반)</text>
+<rect x="464" y="44" width="440" height="198" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="684" y="62" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">방법 1: 순방향 (진입 차수 0 정점을 스택/큐에 push)</text>
+<line x1="515.4" y1="127.7" x2="562.0" y2="101.8" stroke="#1c7ed6" stroke-width="1.4" marker-end="url(#arr-blue)"/>
+<line x1="517.0" y1="134.0" x2="560.0" y2="134.0" stroke="#1c7ed6" stroke-width="1.4" marker-end="url(#arr-blue)"/>
+<line x1="515.4" y1="140.3" x2="562.0" y2="166.2" stroke="#1c7ed6" stroke-width="1.4" marker-end="url(#arr-blue)"/>
+<line x1="588.7" y1="96.9" x2="640.4" y2="108.5" stroke="#1c7ed6" stroke-width="1.4" marker-end="url(#arr-blue)"/>
+<line x1="588.5" y1="130.6" x2="640.6" y2="116.2" stroke="#1c7ed6" stroke-width="1.4" marker-end="url(#arr-blue)"/>
+<line x1="588.3" y1="138.3" x2="640.9" y2="156.7" stroke="#1c7ed6" stroke-width="1.4" marker-end="url(#arr-blue)"/>
+<line x1="586.3" y1="166.0" x2="643.4" y2="121.8" stroke="#1c7ed6" stroke-width="1.4" marker-end="url(#arr-blue)"/>
+<line x1="588.9" y1="172.1" x2="640.2" y2="164.4" stroke="#1c7ed6" stroke-width="1.4" marker-end="url(#arr-blue)"/>
+<circle cx="504" cy="134" r="13" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="504" y="134" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">0</text>
+<text x="504" y="154" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">in=0</text>
+<circle cx="576" cy="94" r="13" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="576" y="94" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">1</text>
+<text x="576" y="74" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">in=1</text>
+<circle cx="576" cy="134" r="13" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="576" y="134" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">2</text>
+<text x="576" y="154" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">in=1</text>
+<circle cx="576" cy="174" r="13" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="576" y="174" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">3</text>
+<text x="576" y="194" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">in=1</text>
+<circle cx="656" cy="112" r="13" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="656" y="112" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">4</text>
+<text x="656" y="92" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">in=3</text>
+<circle cx="656" cy="162" r="13" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="656" y="162" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">5</text>
+<text x="656" y="182" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">in=2</text>
+<rect x="696" y="82" width="194" height="118" rx="5" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="793" y="98" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">스택(LIFO) 추적</text>
+<text x="704" y="116" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.8" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">초기: stack=[0]</text>
+<text x="704" y="132" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.8" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">pop 0 → in[1,2,3]=0 → [1,2,3]</text>
+<text x="704" y="148" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.8" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">pop 3 → in[4]=2, in[5]=1</text>
+<text x="704" y="164" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.8" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">pop 2 → in[4]=1, in[5]=0→[1,5]</text>
+<text x="704" y="180" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.8" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">pop 5 → pop 1 → in[4]=0→[4]</text>
+<text x="684" y="224" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">위상 정렬 결과:  0 → 3 → 2 → 5 → 1 → 4</text>
+<rect x="16" y="256" width="888" height="218" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.4"/>
+<text x="460" y="275" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">방법 2: 역방향 (변형 DFS 수행 → 방문 완료(pop) 시 리스트 추가 → 역순 출력) ★ O(N+M)</text>
+<line x1="129.7" y1="314.7" x2="108.3" y2="337.1" stroke="#2f9e44" stroke-width="1.4" marker-end="url(#arr-green)"/>
+<line x1="146.7" y1="314.3" x2="171.1" y2="337.6" stroke="#2f9e44" stroke-width="1.4" marker-end="url(#arr-green)"/>
+<line x1="170.0" y1="348.0" x2="113.0" y2="348.0" stroke="#2f9e44" stroke-width="1.4" marker-end="url(#arr-green)"/>
+<line x1="89.7" y1="356.7" x2="66.4" y2="381.1" stroke="#2f9e44" stroke-width="1.4" marker-end="url(#arr-green)"/>
+<line x1="106.5" y1="356.5" x2="131.4" y2="381.4" stroke="#2f9e44" stroke-width="1.4" marker-end="url(#arr-green)"/>
+<line x1="56.0" y1="404.0" x2="56.0" y2="423.0" stroke="#2f9e44" stroke-width="1.4" marker-end="url(#arr-green)"/>
+<line x1="66.6" y1="432.3" x2="128.8" y2="399.1" stroke="#2f9e44" stroke-width="1.4" marker-end="url(#arr-green)"/>
+<line x1="68.0" y1="438.0" x2="199.0" y2="438.0" stroke="#2f9e44" stroke-width="1.4" marker-end="url(#arr-green)"/>
+<line x1="154.0" y1="392.0" x2="199.0" y2="392.0" stroke="#2f9e44" stroke-width="1.4" marker-end="url(#arr-green)"/>
+<line x1="214.0" y1="404.0" x2="214.0" y2="423.0" stroke="#2f9e44" stroke-width="1.4" marker-end="url(#arr-green)"/>
+<line x1="226.0" y1="438.0" x2="269.0" y2="438.0" stroke="#2f9e44" stroke-width="1.4" marker-end="url(#arr-green)"/>
+<circle cx="138" cy="306" r="12" fill="#ffffff" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="138" y="306" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">2</text>
+<circle cx="98" cy="348" r="12" fill="#ffffff" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="98" y="348" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">1</text>
+<circle cx="182" cy="348" r="12" fill="#ffffff" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="182" y="348" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">0</text>
+<circle cx="56" cy="392" r="12" fill="#ffffff" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="56" y="392" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">4</text>
+<circle cx="56" cy="438" r="12" fill="#ffffff" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="56" y="438" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">5</text>
+<circle cx="142" cy="392" r="12" fill="#ffffff" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="142" y="392" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">3</text>
+<circle cx="214" cy="392" r="12" fill="#ffffff" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="214" y="392" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">6</text>
+<circle cx="214" cy="438" r="12" fill="#ffffff" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="214" y="438" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">7</text>
+<circle cx="284" cy="438" r="12" fill="#ffffff" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="284" y="438" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">8</text>
+<rect x="316" y="300" width="250" height="152" rx="6" fill="#ffffff" stroke="#2f9e44" stroke-width="1.1"/>
+<text x="441" y="318" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">정점 2에서 DFS 시작 시</text>
+<text x="328" y="342" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">1. 진출 간선 탐색: 2→1→4→5→7→8</text>
+<text x="328" y="362" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">2. 더 갈 곳 없으면 완료(pop) 기록:</text>
+<text x="336" y="381" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.8" text-anchor="start" dominant-baseline="central" fill="#e03131" font-weight="bold">pop 순서: 8, 7, 6, 3, 5, 4, 1, 0, 2</text>
+<text x="328" y="405" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" text-anchor="start" dominant-baseline="central" fill="#212529" font-weight="normal">3. 완료 순서를 역순(reverse) 변환:</text>
+<text x="336" y="424" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="bold">위상 정렬: 2 0 1 4 5 3 6 7 8</text>
+<text x="328" y="443" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.5" text-anchor="start" dominant-baseline="central" fill="#495057" font-weight="normal">💡 아무 정점(예: 3)에서 시작해도 성립!</text>
+<rect x="580" y="300" width="310" height="152" rx="6" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.1"/>
+<text x="735" y="318" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">DFS 종료 시각 내림차순 (CLRS 옷 입기)</text>
+<rect x="592" y="336" width="90" height="28" rx="5" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.1"/>
+<text x="637" y="346" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">socks</text>
+<text x="637" y="357" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.5" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="normal">[17/18]</text>
+<rect x="690" y="336" width="90" height="28" rx="5" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.1"/>
+<text x="735" y="346" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">undershorts</text>
+<text x="735" y="357" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.5" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="normal">[11/16]</text>
+<rect x="788" y="336" width="90" height="28" rx="5" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.1"/>
+<text x="833" y="346" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">pants</text>
+<text x="833" y="357" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.5" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="normal">[12/15]</text>
+<rect x="592" y="372" width="90" height="28" rx="5" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.1"/>
+<text x="637" y="382" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">shoes</text>
+<text x="637" y="393" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.5" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="normal">[13/14]</text>
+<rect x="690" y="372" width="90" height="28" rx="5" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.1"/>
+<text x="735" y="382" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">watch</text>
+<text x="735" y="393" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.5" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="normal">[9/10]</text>
+<rect x="788" y="372" width="90" height="28" rx="5" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.1"/>
+<text x="833" y="382" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">shirt</text>
+<text x="833" y="393" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.5" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="normal">[1/8]</text>
+<rect x="592" y="408" width="90" height="28" rx="5" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.1"/>
+<text x="637" y="418" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">belt</text>
+<text x="637" y="429" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.5" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="normal">[6/7]</text>
+<rect x="690" y="408" width="90" height="28" rx="5" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.1"/>
+<text x="735" y="418" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">tie</text>
+<text x="735" y="429" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.5" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="normal">[2/5]</text>
+<rect x="788" y="408" width="90" height="28" rx="5" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.1"/>
+<text x="833" y="418" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">jacket</text>
+<text x="833" y="429" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.5" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="normal">[3/4]</text>
+<text x="735" y="446" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">종료 시각 18 → 16 → 15 → 14 → 10 → 8 → 7 → 5 → 4</text>
+</svg>

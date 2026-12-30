@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#495057"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e03131"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#ae3ec9"/>
+  </marker>
+  <marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#adb5bd"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="920" height="420" fill="#ffffff"/>
+<text x="460.0" y="22" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">13주차 실습 자료 풀이 (2): Dijkstra 최단 경로 예제 1 · 2 · 3 해답</text>
+<rect x="16" y="44" width="280" height="360" rx="6" fill="#f8f9fa" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="156" y="62" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">최단거리 예제 1 (출발점: 0)</text>
+<line x1="69.0" y1="120.0" x2="140.0" y2="120.0" stroke="#ced4da" stroke-width="1.2" marker-end="url(#arr-gray)"/>
+<rect x="96.0" y="102.5" width="20.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="106.0" y="110.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.8" text-anchor="middle" dominant-baseline="central" fill="#adb5bd" font-weight="bold">50</text>
+<path d="M68.2,115.4 Q156.0,82.0 241.0,114.3" fill="none" stroke="#1c7ed6" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+<rect x="146.0" y="65.5" width="20.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="156.0" y="73.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">45</text>
+<path d="M53.2,132.7 Q46.0,165.0 52.5,194.4" fill="none" stroke="#1c7ed6" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+<rect x="53.0" y="157.5" width="20.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="63.0" y="165.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">10</text>
+<path d="M58.8,197.3 Q66.0,165.0 59.5,135.6" fill="none" stroke="#ced4da" stroke-width="1.2" marker-end="url(#arr-gray)"/>
+<rect x="63.0" y="157.5" width="20.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="73.0" y="165.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.8" text-anchor="middle" dominant-baseline="central" fill="#adb5bd" font-weight="bold">20</text>
+<line x1="169.0" y1="120.0" x2="240.0" y2="120.0" stroke="#ced4da" stroke-width="1.2" marker-end="url(#arr-gray)"/>
+<rect x="196.0" y="102.5" width="20.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="206.0" y="110.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.8" text-anchor="middle" dominant-baseline="central" fill="#adb5bd" font-weight="bold">10</text>
+<line x1="146.3" y1="128.7" x2="67.9" y2="199.3" stroke="#ced4da" stroke-width="1.2" marker-end="url(#arr-gray)"/>
+<rect x="102.7" y="164.9" width="20.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="112.6896473162245" y="172.43294146247166" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.8" text-anchor="middle" dominant-baseline="central" fill="#adb5bd" font-weight="bold">15</text>
+<line x1="69.0" y1="210.0" x2="140.0" y2="210.0" stroke="#1c7ed6" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+<rect x="96.0" y="213.5" width="20.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="106.0" y="221.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">15</text>
+<line x1="156.0" y1="197.0" x2="156.0" y2="136.0" stroke="#1c7ed6" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+<rect x="136.0" y="157.5" width="20.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="146.0" y="165.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">20</text>
+<path d="M166.8,202.8 Q212.7,172.4 245.8,132.3" fill="none" stroke="#ced4da" stroke-width="1.2" marker-end="url(#arr-gray)"/>
+<rect x="191.3" y="152.3" width="20.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="201.31724687864286" y="159.79694097626984" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.8" text-anchor="middle" dominant-baseline="central" fill="#adb5bd" font-weight="bold">35</text>
+<path d="M245.2,127.2 Q199.3,157.6 166.2,197.7" fill="none" stroke="#ced4da" stroke-width="1.2" marker-end="url(#arr-gray)"/>
+<rect x="184.6" y="144.9" width="20.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="194.62759956241837" y="152.36399951379818" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.8" text-anchor="middle" dominant-baseline="central" fill="#adb5bd" font-weight="bold">30</text>
+<line x1="243.0" y1="210.0" x2="172.0" y2="210.0" stroke="#ced4da" stroke-width="1.2" marker-end="url(#arr-gray)"/>
+<rect x="199.0" y="191.5" width="14.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="206.0" y="199.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.8" text-anchor="middle" dominant-baseline="central" fill="#adb5bd" font-weight="bold">3</text>
+<circle cx="56" cy="120" r="13" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.8"/>
+<text x="56" y="120" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">0</text>
+<text x="56" y="98" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">d=0</text>
+<circle cx="156" cy="120" r="13" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.8"/>
+<text x="156" y="120" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">1</text>
+<text x="156" y="98" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">d=45</text>
+<circle cx="256" cy="120" r="13" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.8"/>
+<text x="256" y="120" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">2</text>
+<text x="256" y="98" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">d=45</text>
+<circle cx="56" cy="210" r="13" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.8"/>
+<text x="56" y="210" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">3</text>
+<text x="56" y="232" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">d=10</text>
+<circle cx="156" cy="210" r="13" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.8"/>
+<text x="156" y="210" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">4</text>
+<text x="156" y="232" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">d=25</text>
+<circle cx="256" cy="210" r="13" fill="#ffe3e3" stroke="#e03131" stroke-width="1.8"/>
+<text x="256" y="210" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">5</text>
+<text x="256" y="232" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#e03131" font-weight="bold">d=∞</text>
+<text x="156" y="268" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.4" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">확정 순서: 0(0)→3(10)→4(25)→1(45),2(45)</text>
+<text x="156" y="290" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="normal">• 0→1: 0→3→4→1 (50 → 45 갱신!)</text>
+<text x="156" y="310" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">• 0→2: 0→2 (45)</text>
+<text x="156" y="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">• 0→4: 0→3→4 (25)</text>
+<text x="156" y="354" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#e03131" font-weight="bold">⚠ 정점 5는 진입 차수=0 → 도달 불가(∞)</text>
+<rect x="310" y="44" width="300" height="360" rx="6" fill="#f8f9fa" stroke="#2f9e44" stroke-width="1.4"/>
+<text x="460" y="62" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">최단거리 예제 2 (출발점: B)</text>
+<line x1="401.0" y1="104.0" x2="360.0" y2="104.0" stroke="#2f9e44" stroke-width="2.3" marker-end="url(#arr-green)"/>
+<rect x="369.0" y="107.5" width="20.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="379.0" y="115.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.2" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">35</text>
+<line x1="426.9" y1="105.3" x2="480.1" y2="110.4" stroke="#2f9e44" stroke-width="2.3" marker-end="url(#arr-green)"/>
+<rect x="442.6" y="89.6" width="27.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="456.0680996071397" y="97.05197902681823" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.2" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">126</text>
+<line x1="508.9" y1="110.1" x2="562.2" y2="102.3" stroke="#2f9e44" stroke-width="2.3" marker-end="url(#arr-green)"/>
+<rect x="521.9" y="87.6" width="27.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="535.407209018711" y="95.11592829452488" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.2" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">117</text>
+<line x1="344.0" y1="117.0" x2="344.0" y2="194.0" stroke="#ced4da" stroke-width="1.2" marker-end="url(#arr-gray)"/>
+<rect x="343.5" y="149.5" width="27.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="357.0" y="157.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.4" text-anchor="middle" dominant-baseline="central" fill="#adb5bd" font-weight="bold">247</text>
+<line x1="415.2" y1="116.9" x2="420.5" y2="172.1" stroke="#2f9e44" stroke-width="2.3" marker-end="url(#arr-green)"/>
+<rect x="392.6" y="139.6" width="27.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="406.05405432887255" y="147.13770911153594" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.2" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">150</text>
+<line x1="486.9" y1="121.3" x2="433.2" y2="176.5" stroke="#ced4da" stroke-width="1.2" marker-end="url(#arr-gray)"/>
+<rect x="453.4" y="150.2" width="27.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="466.88118306915266" y="157.67378351470128" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.4" text-anchor="middle" dominant-baseline="central" fill="#adb5bd" font-weight="bold">162</text>
+<line x1="497.1" y1="124.9" x2="506.6" y2="232.1" stroke="#ced4da" stroke-width="1.2" marker-end="url(#arr-gray)"/>
+<rect x="476.5" y="173.6" width="27.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="490.0464417996954" y="181.0547257235563" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.4" text-anchor="middle" dominant-baseline="central" fill="#adb5bd" font-weight="bold">220</text>
+<line x1="409.5" y1="191.5" x2="359.4" y2="205.7" stroke="#2f9e44" stroke-width="2.3" marker-end="url(#arr-green)"/>
+<rect x="375.7" y="201.1" width="20.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="385.71460165021807" y="208.62449675986403" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.2" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">82</text>
+<line x1="346.1" y1="222.8" x2="353.4" y2="266.2" stroke="#ced4da" stroke-width="1.2" marker-end="url(#arr-gray)"/>
+<rect x="351.8" y="236.5" width="20.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="361.83672708598573" y="244.02721215233572" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.4" text-anchor="middle" dominant-baseline="central" fill="#adb5bd" font-weight="bold">98</text>
+<line x1="414.5" y1="198.6" x2="365.2" y2="268.9" stroke="#2f9e44" stroke-width="2.3" marker-end="url(#arr-green)"/>
+<rect x="365.7" y="220.6" width="27.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="379.17904370568374" y="228.1044349422886" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.2" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">120</text>
+<line x1="432.7" y1="195.4" x2="494.9" y2="238.8" stroke="#2f9e44" stroke-width="2.3" marker-end="url(#arr-green)"/>
+<rect x="457.2" y="202.3" width="27.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="470.7218159602408" y="209.79873045698815" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.2" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">154</text>
+<line x1="518.2" y1="256.1" x2="553.5" y2="284.1" stroke="#2f9e44" stroke-width="2.3" marker-end="url(#arr-green)"/>
+<rect x="516.0" y="272.9" width="27.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="529.5432634679755" y="280.4019721490744" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.2" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">106</text>
+<circle cx="344" cy="104" r="13" fill="#ffffff" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="344" y="104" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">A</text>
+<text x="344" y="83" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">35</text>
+<circle cx="414" cy="104" r="13" fill="#d3f9d8" stroke="#2f9e44" stroke-width="1.8"/>
+<text x="414" y="104" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">B</text>
+<text x="414" y="83" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">0</text>
+<circle cx="496" cy="112" r="13" fill="#ffffff" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="496" y="112" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">C</text>
+<text x="496" y="91" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">126</text>
+<circle cx="578" cy="100" r="13" fill="#ffffff" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="578" y="100" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">D</text>
+<text x="578" y="79" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">243</text>
+<circle cx="344" cy="210" r="13" fill="#ffffff" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="344" y="210" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">E</text>
+<text x="344" y="231" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">232</text>
+<circle cx="422" cy="188" r="13" fill="#ffffff" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="422" y="188" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">F</text>
+<text x="422" y="209" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">150</text>
+<circle cx="356" cy="282" r="13" fill="#ffffff" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="356" y="282" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">H</text>
+<text x="356" y="303" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">270</text>
+<circle cx="508" cy="248" r="13" fill="#ffffff" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="508" y="248" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">G</text>
+<text x="508" y="269" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">304</text>
+<circle cx="566" cy="294" r="13" fill="#ffffff" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="566" y="294" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">I</text>
+<text x="566" y="315" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">410</text>
+<text x="460" y="332" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.4" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">확정 순: B(0)→A(35)→C(126)→F(150)</text>
+<text x="460" y="350" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.4" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">→E(232)→D(243)→H(270)→G(304)→I(410)</text>
+<text x="460" y="372" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.2" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">핵심 완화: E(282→232 via F), G(346→304 via F)</text>
+<text x="460" y="390" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.6" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">B→I 최단 경로: B→F→G→I (410)</text>
+<rect x="624" y="44" width="280" height="360" rx="6" fill="#f8f9fa" stroke="#ae3ec9" stroke-width="1.4"/>
+<text x="764" y="62" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">최단거리 예제 3 (출발점: A)</text>
+<line x1="673.1" y1="141.2" x2="726.4" y2="108.4" stroke="#ae3ec9" stroke-width="2.3" marker-end="url(#arr-purple)"/>
+<rect x="688.8" y="108.0" width="14.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="695.7590257433567" y="115.48341683295456" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">8</text>
+<line x1="662.0" y1="161.0" x2="662.0" y2="222.0" stroke="#ae3ec9" stroke-width="2.3" marker-end="url(#arr-purple)"/>
+<rect x="663.0" y="185.5" width="20.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="673.0" y="193.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">11</text>
+<line x1="673.3" y1="154.4" x2="726.1" y2="184.1" stroke="#ae3ec9" stroke-width="2.3" marker-end="url(#arr-purple)"/>
+<rect x="689.1" y="171.2" width="14.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="696.0867881306809" y="178.7097846774293" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">9</text>
+<line x1="740.0" y1="179.0" x2="740.0" y2="116.0" stroke="#ced4da" stroke-width="1.2" marker-end="url(#arr-gray)"/>
+<rect x="742.0" y="138.5" width="14.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="749.0" y="146.0" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.5" text-anchor="middle" dominant-baseline="central" fill="#adb5bd" font-weight="bold">6</text>
+<line x1="728.8" y1="198.6" x2="675.8" y2="229.9" stroke="#ced4da" stroke-width="1.2" marker-end="url(#arr-gray)"/>
+<rect x="699.1" y="216.1" width="14.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="706.079850199443" y="223.61365903383802" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.5" text-anchor="middle" dominant-baseline="central" fill="#adb5bd" font-weight="bold">3</text>
+<line x1="750.9" y1="184.9" x2="802.6" y2="150.8" stroke="#ae3ec9" stroke-width="2.3" marker-end="url(#arr-purple)"/>
+<rect x="776.5" y="167.9" width="14.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="783.4961650147627" y="175.35417082243941" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">1</text>
+<line x1="751.4" y1="106.3" x2="802.0" y2="134.3" stroke="#ced4da" stroke-width="1.2" marker-end="url(#arr-gray)"/>
+<rect x="772.8" y="104.7" width="20.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="782.8368611169012" y="112.2475846456073" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.5" text-anchor="middle" dominant-baseline="central" fill="#adb5bd" font-weight="bold">10</text>
+<line x1="826.4" y1="149.9" x2="861.3" y2="176.3" stroke="#ae3ec9" stroke-width="2.3" marker-end="url(#arr-purple)"/>
+<rect x="844.0" y="148.5" width="14.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="851.0438648137423" y="156.03308729097603" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">2</text>
+<line x1="673.3" y1="244.4" x2="726.1" y2="274.1" stroke="#ced4da" stroke-width="1.2" marker-end="url(#arr-gray)"/>
+<rect x="689.1" y="261.2" width="14.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="696.0867881306809" y="268.7097846774293" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.5" text-anchor="middle" dominant-baseline="central" fill="#adb5bd" font-weight="bold">8</text>
+<line x1="675.0" y1="237.5" x2="800.0" y2="232.6" stroke="#ae3ec9" stroke-width="2.3" marker-end="url(#arr-purple)"/>
+<rect x="732.4" y="237.5" width="14.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="739.3893150188476" y="244.99241881708826" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">8</text>
+<line x1="750.9" y1="274.9" x2="802.6" y2="240.8" stroke="#ced4da" stroke-width="1.2" marker-end="url(#arr-gray)"/>
+<rect x="776.5" y="257.9" width="14.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="783.4961650147627" y="265.3541708224394" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.5" text-anchor="middle" dominant-baseline="central" fill="#adb5bd" font-weight="bold">7</text>
+<line x1="804.5" y1="225.9" x2="754.2" y2="199.5" stroke="#ced4da" stroke-width="1.2" marker-end="url(#arr-gray)"/>
+<rect x="763.3" y="213.3" width="20.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="773.3425356716738" y="220.8491822238198" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.5" text-anchor="middle" dominant-baseline="central" fill="#adb5bd" font-weight="bold">12</text>
+<line x1="826.2" y1="223.9" x2="861.5" y2="195.9" stroke="#ced4da" stroke-width="1.2" marker-end="url(#arr-gray)"/>
+<rect x="844.2" y="209.3" width="14.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="851.2139471100204" y="216.83497679089533" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.5" text-anchor="middle" dominant-baseline="central" fill="#adb5bd" font-weight="bold">5</text>
+<path d="M861.4,189.2 Q788.4,208.0 748.8,268.6" fill="none" stroke="#ae3ec9" stroke-width="2.3" marker-end="url(#arr-purple)"/>
+<rect x="781.4" y="200.5" width="14.0" height="15" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+<text x="788.3636692983122" y="207.9867883955608" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">4</text>
+<circle cx="662" cy="148" r="13" fill="#f3d9fa" stroke="#ae3ec9" stroke-width="1.8"/>
+<text x="662" y="148" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">A</text>
+<text x="662" y="128" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.8" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">d=0</text>
+<circle cx="740" cy="100" r="13" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.5"/>
+<text x="740" y="100" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">B</text>
+<text x="740" y="79" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.8" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">d=8</text>
+<circle cx="662" cy="238" r="13" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.5"/>
+<text x="662" y="238" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">C</text>
+<text x="662" y="259" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.8" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">d=11</text>
+<circle cx="740" cy="192" r="13" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.5"/>
+<text x="740" y="192" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">D</text>
+<text x="740" y="212" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.8" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">d=9</text>
+<circle cx="816" cy="142" r="13" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.5"/>
+<text x="816" y="142" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">E</text>
+<text x="816" y="121" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.8" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">d=10</text>
+<circle cx="740" cy="282" r="13" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.5"/>
+<text x="740" y="282" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">F</text>
+<text x="740" y="303" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.8" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">d=16</text>
+<circle cx="816" cy="232" r="13" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.5"/>
+<text x="816" y="232" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">G</text>
+<text x="816" y="252" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.8" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">d=19</text>
+<circle cx="874" cy="186" r="13" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.5"/>
+<text x="874" y="186" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">H</text>
+<text x="890" y="206" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="8.8" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">d=12</text>
+<text x="764" y="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.4" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">확정: A(0)→B(8)→D(9)→E(10)</text>
+<text x="764" y="348" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.4" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">→C(11)→H(12)→F(16)→G(19)</text>
+<text x="764" y="370" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.2" text-anchor="middle" dominant-baseline="central" fill="#e8590c" font-weight="bold">핵심 완화: E(18→10 via D), F(19→16 via H)</text>
+<text x="764" y="390" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="9.6" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="bold">A→F 최단 경로: A→D→E→H→F (16)</text>
+</svg>
