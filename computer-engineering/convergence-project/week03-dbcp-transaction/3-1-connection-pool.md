@@ -449,4 +449,77 @@ JDBMProgramming
 
 ---
 
+## 종합 연습문제
+
+### 문제 1. 커넥션 풀 설정과 커넥션 누수
+
+> ① 커넥션 풀(DBCP)의 4가지 핵심 크기 속성(`initialSize`, `maxTotal`, `maxIdle`, `minIdle`)이 지켜야 할 대소 관계 2가지와 권장 설정 1가지를 쓰라.
+> ② `maxIdle = 10`, `maxTotal = 15`일 때, 15개를 모두 빌려 쓴 뒤 차례로 반납하면 어떤 일이 생기는가? 바람직한 설정은?
+> ③ 다음 설정 중 논리적으로 잘못된 것을 모두 고르라.
+> (a) `initialSize = 10, maxTotal = 5`  (b) `maxIdle = 3, minIdle = 5`  (c) `initialSize = 10, maxTotal = 10, maxIdle = 10, minIdle = 5`
+> ④ 풀에서 빌린 커넥션을 `close()`하지 않으면 어떻게 되는가?
+
+<details><summary><b>정답 보기</b></summary>
+
+① 대소 관계: **`maxTotal ≥ initialSize`**, **`maxIdle ≥ minIdle`** (또한 `maxTotal ≥ maxIdle`) / 권장 설정: **`maxTotal = maxIdle`**
+② 10개까지는 풀에 남지만 11\~15번째는 반납될 때 Idle이 꽉 차 **닫혀 삭제**된다. 다시 많이 필요해지면 또 만들어야 해서 **생성 · 삭제가 반복**된다. **`maxTotal = maxIdle`** 로 맞춘다.
+③ **(a), (b)**
+④ 반납되지 않아 풀의 커넥션이 바닥난다(`maxTotal`개를 모두 빌려 간 상태). 다음 요청은 커넥션을 얻지 못하고 기다리거나 시간 초과로 실패한다(**커넥션 누수**).
+
+</details>
+
+<details><summary><b>풀이 보기</b></summary>
+
+**① 네 설정값의 뜻**
+
+| 설정 | 뜻 | 관계가 깨지면 |
+|---|---|---|
+| `initialSize` | 풀을 만들 때 **처음 만들어 두는** 커넥션 수 | `maxTotal`보다 크면 최대보다 많이 만들라는 모순 |
+| `maxTotal` | 동시에 존재할 수 있는(Active + Idle) **최대** 커넥션 수 | |
+| `maxIdle` | 반납되어 **쉬고 있을 수 있는**(Idle) 최대 수. 넘으면 반납 시 닫음 | `minIdle`보다 작으면 최소 유지 수를 지킬 수 없음 |
+| `minIdle` | 최소한 쉬고 있게 유지하는 수 | |
+
+**② 상황 추적** (`maxIdle = 10`, `maxTotal = 15`)
+
+| 순서 | 일 | Active (빌려줌) | Idle (쉼) | 비고 |
+|:-:|---|:-:|:-:|---|
+| 1 | 15개 모두 대여 | 15 | 0 | 10개로 모자라 5개를 새로 만듦 |
+| 2 | 10개 반납 | 5 | 10 | Idle이 `maxIdle`에 도달 |
+| 3 | 나머지 5개 반납 | 0 | 10 | Idle 자리가 없어 5개는 **닫혀 삭제** |
+| 4 | 다시 15개 필요 | 15 | 0 | 5개를 **또 새로 만듦** → 반복 |
+
+- 커넥션 생성은 네트워크 연결과 인증이 필요해 비싸다. `maxTotal = maxIdle`(= 15)이면 만든 커넥션을 버리지 않는다.
+
+**③ 설정 판단**
+
+| 설정 | 판단 |
+|---|---|
+| (a) | 처음 만드는 개수(10)가 최대(5)보다 크다 → `maxTotal ≥ initialSize` 위반 |
+| (b) | 최대 Idle(3)이 최소 Idle(5)보다 작다 → `maxIdle ≥ minIdle` 위반 |
+| (c) | 10 ≥ 10, 10 ≥ 5를 모두 만족하고 `maxTotal = maxIdle`이므로 바람직하다 |
+
+**④** `getConnection()`은 대여(Idle → Active), `close()`는 TCP 연결을 끊는 것이 아니라 풀에 **반납**(Active → Idle)이다. `close()`를 호출하지 않으면 계속 Active로 남아 커넥션 풀이 고갈된다. try-with-resources로 닫는 이유이다.
+
+</details>
+
+### 문제 2. O / X 함정 확인
+
+> 1. 커넥션 풀(DBCP)에서 빌린 `Connection`은 연결을 재사용해야 하므로 사용이 끝나도 `close()`를 호출하면 안 된다.
+> 2. Runnable JAR(Fat JAR) 안에 포함된 `db.properties`를 읽을 때는 `new FileInputStream("src/main/resources/config/db.properties")`를 써야 한다.
+
+<details><summary><b>정답 · 풀이 보기</b></summary>
+
+| 1 | 2 |
+|:-:|:-:|
+| **X** | **X** |
+
+| # | 답 | 근거 | 바른 문장 |
+|:-:|:-:|---|---|
+| 1 | X | 풀에서 빌린 `Connection`의 `close()`는 연결을 끊지 않고 **풀에 반납**한다. 부르지 않으면 커넥션이 누수되어 풀이 고갈된다. | 커넥션 풀을 써도 다 쓰면 **반드시 `close()`** 를 호출해 반납한다. |
+| 2 | X | `FileInputStream`은 현재 작업 폴더 기준 파일 시스템 경로이므로 JAR로 배포하면 `FileNotFoundException`이 난다. | `getClassLoader().getResourceAsStream("config/db.properties")`처럼 **클래스패스**에서 읽는다. |
+
+</details>
+
+---
+
 [🏠 3주차 학습 가이드](README.md) · 다음: [3-2. 트랜잭션과 SQL 예외 처리 ▶](3-2-transaction-and-sql-exception.md)

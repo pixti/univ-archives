@@ -312,4 +312,145 @@ RX message(4): Good bye
 
 ---
 
+## 컴퓨터네트워크 원리 ↔ 자바 소켓 대조 (바이트 스트림과 크기 제한)
+
+| 개념 | 🌐 컴퓨터네트워크 (원리) | 🔌 융합프로젝트 (자바 소켓 코드) | 연결 포인트 |
+|---|---|---|---|
+| ★ 바이트 스트림 | TCP 순서 번호는 메시지가 아니라 **바이트**마다 붙는다 ([9-1](../../computer-network/week09-tcp-control/9-1-tcp-overview-and-segment.md#바이트-스트림과-메시지-경계)) | **데이터 경계**가 없다 → 구분자 · 길이 헤더(TLV) | TCP가 바이트 단위로 자르거나 모으므로 응용이 경계를 직접 만든다. |
+| 크기 제한과 분할 | 이더넷 MTU 1,500 → TCP MSS 1,460, IP 단편화 ([11-3](../../computer-network/week11-ip-protocol/11-3-ip-datagram-and-ipv6.md)) | 팀 프로젝트 `LENGTH` 2바이트 → 최대 65,535B, 이미지 32 KB 분할 | TCP는 큰 `write()`도 MSS로 알아서 자른다. 프로젝트의 32 KB 분할은 **응용 패킷 헤더의 크기 제한** 때문이다. |
+
+---
+
+## 종합 연습문제
+
+### 문제 1. TCP 데이터 경계와 TLV 해결 원리
+
+> ① 클라이언트가 키보드 입력 문자열을 **세 번에 나누어** 보낸다: (1) 문자열 (2) 같은 문자열 (3) `"\r\n"`. 서버는 `readLine()`으로 받아 출력한다. 사용자가 `Hello`를 입력했을 때 서버의 출력과 출력 횟수는?
+> ② 송신 측이 `write("Hello")`와 `write("World")`를 두 번 호출했을 때 수신 측이 `read()` 한 번으로 `"HelloWorld"`를 받을 수 있는 이유와, 지금까지의 에코 예제에서 이 문제가 드러나지 않았던 이유를 설명하라.
+> ③ TLV(Type-Length-Value) 방식이 이를 어떻게 해결하는지 수신 측 읽기 절차(TYPE 1B, LENGTH 2B 기준)와 함께 설명하라.
+
+<details><summary><b>정답 보기</b></summary>
+
+① **`HelloHello`**, **한 번** 출력한다.
+② TCP는 **데이터 경계가 없는 바이트 스트림**이라 여러 번의 `write()` 바이트가 수신 버퍼에 경계 없이 이어져 쌓이고, `read()`는 그 순간 버퍼에 있는 만큼 읽어 오기 때문이다. 기존 에코 예제는 항상 `\r\n`으로 끝나고 `readLine()`으로 읽어 **개행 문자가 구분자** 역할을 했기 때문에 문제가 드러나지 않았다.
+③ 메시지마다 **고정 길이 헤더(TYPE, LENGTH)** 뒤에 **가변 길이 본문(VALUE)** 을 붙인다. 수신자는 고정 길이 헤더를 먼저 읽어 길이를 파악한 뒤, 정확히 그 길이만큼 `readFully()`로 읽어 경계를 되살린다.
+
+</details>
+
+<details><summary><b>풀이 보기</b></summary>
+
+**바이트 흐름 비교**
+
+```text
+경계 없음   송신: write("Hello") write("World")
+            수신 버퍼: [H e l l o W o r l d]          → read() 한 번에 "HelloWorld"
+
+TLV        송신: [01 | 00 05 | H e l l o] [01 | 00 05 | W o r l d]
+            수신 버퍼: [01 00 05 H e l l o 01 00 05 W o r l d]
+                         └ 헤더 3 ┘└ 5바이트 ┘└ 헤더 3 ┘└ 5바이트 ┘
+```
+
+**TLV 수신 절차 (TYPE 1B, LENGTH 2B)**
+
+| 단계 | 수신 코드 | 읽는 바이트 | 결과 |
+|:-:|---|---|---|
+| 1 | `int type = in.readUnsignedByte();` | `01` | TYPE = 1 |
+| 2 | `int len = in.readUnsignedShort();` | `00 05` | LENGTH = 5 |
+| 3 | `byte[] v = new byte[len]; in.readFully(v);` | `48 65 6C 6C 6F` | `"Hello"` |
+| 4 | 1로 돌아감 | `01 00 05 57 6F 72 6C 64` | `"World"` |
+
+- 헤더가 **고정 길이**이므로 수신자는 어디까지가 헤더인지 헷갈리지 않는다. 구분자 방식은 데이터 안에 구분자가 들어가면 깨지지만 길이 명시 방식은 어떤 바이너리 데이터든 보낼 수 있다.
+
+</details>
+
+### 문제 2. 길이 헤더로 메시지 주고받기 빈칸
+
+> 빈칸을 채워 "4바이트 길이 + UTF-8 문자열"을 주고받는 코드를 완성하라.
+>
+> ```java
+> // 송신
+> byte[] body = msg.getBytes(StandardCharsets.UTF_8);
+> out.①(body.length);       // DataOutputStream
+> out.write(body);
+> out.②();
+>
+> // 수신
+> int len = in.③();         // DataInputStream
+> byte[] buf = new byte[len];
+> in.④(buf);               // len 바이트를 다 채울 때까지 읽음
+> String msg = new String(buf, StandardCharsets.UTF_8);
+> ```
+> ⑤ ④ 대신 `in.read(buf)`를 쓰면 어떤 문제가 생길 수 있는가?
+
+<details><summary><b>정답 보기</b></summary>
+
+| ① | ② | ③ | ④ |
+|:-:|:-:|:-:|:-:|
+| `writeInt` | `flush` | `readInt` | `readFully` |
+
+⑤ `read(buf)`는 **그 순간 수신 버퍼에 있는 만큼만** 읽고 리턴하므로 `len`보다 적게 읽을 수 있다. 나머지 바이트는 다음 메시지의 헤더로 잘못 해석된다.
+
+</details>
+
+<details><summary><b>풀이 보기</b></summary>
+
+- 쓰는 메소드와 읽는 메소드는 짝이다(`writeInt` ↔ `readInt`, `writeShort` ↔ `readShort`, `writeUTF` ↔ `readUTF`). `writeInt`는 네트워크 바이트 순서(**빅 엔디안**)로 쓴다.
+- **⑤ `read(buf)`가 덜 읽는 예**: 1,000바이트 메시지가 300 + 700으로 나뉘어 도착했을 때:
+  - `read(buf)`: 첫 호출에서 300만 읽고 리턴 → 다음 `readInt()`가 남은 700바이트의 앞 4바이트를 **길이로 잘못 해석**.
+  - `readFully(buf)`: 300을 채운 뒤 나머지 700이 도착할 때까지 기다려 1,000바이트를 다 채우고 리턴.
+- 상대가 도중에 끊으면 `readFully()`는 **`EOFException`** 을 던지고, `readNBytes(buf, 0, len)`은 읽은 만큼의 개수를 반환한다.
+
+</details>
+
+### 문제 3. 팀 프로젝트 패킷 설계와 조립
+
+> [팀 프로젝트](../project/README.md) 패킷은 `TYPE(1) · CODE(1) · LENGTH(2, 부호 없음) · DATA(LENGTH 바이트)`이고 정수는 빅 엔디안이다. 문자열은 `[UTF-8 바이트 길이 2바이트][UTF-8 바이트]`로 담는다.
+> ① 요청(TYPE 1), 로그인(CODE `0x10`), DATA가 문자열 `"Hi안녕"` 하나일 때 `LENGTH`와 헤더 4바이트(16진수)는?
+> ② 한 패킷에 담을 수 있는 DATA의 최대 크기는? 5 MB 이미지는 어떻게 보냈는가?
+> ③ 서버가 클라이언트가 보낸 회원 번호를 믿지 않고 `ClientHandler`에 로그인 정보를 저장한 이유는?
+
+<details><summary><b>정답 · 풀이 보기</b></summary>
+
+① `LENGTH` = **10**, 헤더 = **`01 10 00 0A`**
+② **65,535바이트**. 이미지는 **32 KB 조각**(`IMAGE_CHUNK`, 순번 4바이트 + 조각)으로 나눠 보냈다.
+③ 클라이언트는 패킷을 조작해 다른 회원 번호를 보낼 수 있다. 서버가 로그인할 때 확인한 번호와 역할을 **자기 쪽(`ClientHandler`)** 에 보관해야 권한을 지킬 수 있다.
+
+**① 패킷 조립 과정**
+1. `"Hi안녕"`의 UTF-8 바이트 = H(1) + i(1) + 안(3) + 녕(3) = **8**
+2. DATA = `[문자열 길이 2바이트]` + `[문자열 8바이트]` = `2 + 8 = 10` = `0x000A`
+3. 헤더 = TYPE `01`, CODE `10`, LENGTH `00 0A` (빅 엔디안)
+
+```text
+| TYPE | CODE | LENGTH | DATA (10바이트)                              |
+|  01  |  10  | 00 0A  | 00 08 | 48 69 | EC 95 88 | EB 85 95         |
+                         ↑길이8  ↑"Hi"   ↑"안"      ↑"녕"
+전체 = 헤더 4 + DATA 10 = 14바이트
+```
+
+- ⚠ `LENGTH`는 **DATA의 크기**이며 헤더 4바이트는 포함하지 않는다. 자바 `short`는 부호가 있으므로 2바이트 부호 없는 길이(0\~65,535)는 `readUnsignedShort()`나 `& 0xFFFF`로 읽는다.
+
+</details>
+
+### 문제 4. O / X 함정 확인
+
+> 1. TCP에서 `write()`를 세 번 호출하면 수신 측도 `read()`를 세 번 호출해야 모두 받는다.
+> 2. TCP는 응용이 `write()`한 단위를 그대로 한 세그먼트로 보낸다.
+> 3. UDP는 `send()` 한 번으로 보낸 데이터를 `receive()` 한 번으로 받는다.
+
+<details><summary><b>정답 · 풀이 보기</b></summary>
+
+| 1 | 2 | 3 |
+|:-:|:-:|:-:|
+| **X** | **X** | **O** |
+
+| # | 답 | 근거 | 바른 문장 |
+|:-:|:-:|---|---|
+| 1 | X | TCP는 경계가 없는 바이트 스트림이라 세 번 보낸 것이 한 번에 읽힐 수도, 한 번 보낸 것이 나뉘어 읽힐 수도 있다. | `write()` 횟수와 `read()` 횟수는 **같다는 보장이 없다**. |
+| 2 | X | TCP는 Nagle 알고리즘으로 모으거나 MSS 크기로 나누어 보낸다. | TCP는 바이트 스트림이므로 `write()` 단위와 세그먼트 단위가 다르다. |
+| 3 | O | UDP는 데이터그램 경계가 유지된다. 단, 수신 버퍼가 데이터그램보다 작으면 넘치는 부분은 잘린다. | |
+
+</details>
+
+---
+
 [🏠 10주차 학습 가이드](README.md) · 다음: [10-2. TCP 소켓 종료 ▶](10-2-socket-close-and-half-close.md)

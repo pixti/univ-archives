@@ -388,9 +388,22 @@ static int f(int n) {
 System.out.println(f(0) + " " + f(1));
 ```
 
-<details><summary>풀이</summary>
+<details><summary>풀이 (한 줄씩 따라가기)</summary>
 
-`F F 2 1` — `finally`는 `return`이 있어도 반드시 실행된다. `println`의 인자를 모두 계산하는 동안 두 번의 `F `가 먼저 출력된다.
+**정답**: `F F 2 1`
+
+`println`은 **인자를 다 계산한 뒤** 출력하므로, 계산 중에 `f` 안의 `print("F ")`가 먼저 화면에 나온다.
+
+| 단계 | 실행 | 메모한 반환값 | 화면 출력 누적 |
+|:-:|---|:-:|---|
+| 1 | `f(0)`: `n == 0` → 예외 던짐, `return 1` 건너뜀 | | |
+| 2 | catch: `return 2` → 반환값 **2 메모** | 2 | |
+| 3 | finally 실행 → 메소드 종료 | 2 | `F ` |
+| 4 | `f(1)`: 예외 없음, `return 1` → **1 메모** | 1 | `F ` |
+| 5 | finally 실행 → 메소드 종료 | 1 | `F F ` |
+| 6 | 인자 완성 `"2 1"` → `println` | | `F F 2 1` |
+
+- ⚠ `2 F 1 F`나 `2 1 F F`로 쓰지 않도록 주의한다.
 
 </details>
 
@@ -429,7 +442,7 @@ catch (ArithmeticException e) { ... }
 
 <details><summary>풀이</summary>
 
-부모 예외 `Exception`이 먼저 오면 자식 예외 `ArithmeticException`의 catch에는 도달할 수 없어서 컴파일 오류이다. **자식 예외를 먼저**, 부모 예외를 나중에 쓴다.
+부모 예외 `Exception`이 먼저 오면 자식 예외 `ArithmeticException`의 catch에는 도달할 수 없어서 컴파일 오류(`exception ArithmeticException has already been caught`)이다. **그물망 비유**: 구멍이 큰 그물(`Exception`)을 맨 위에 두면 모든 예외가 거기서 걸려 아래의 촘촘한 그물(`ArithmeticException`)에는 아무것도 오지 않는다. **자식 예외를 먼저**, 부모 예외를 마지막에 쓴다.
 
 </details>
 
@@ -454,9 +467,21 @@ static int t2() { int x = 1; try { return x; } finally { x = 2; } }
 static int t3() { try { return 1; } finally { return 3; } }
 ```
 
-<details><summary>풀이</summary>
+<details><summary>풀이 (반환 상자 추적)</summary>
 
-`t1()` → `"TC"`, `t2()` → `1`, `t3()` → `3` — 돌려줄 값은 `finally` 전에 정해진다(`t1`은 `toString()`으로 이미 문자열을 만들었다). `finally`에 `return`이 있으면 그 값이 덮어쓴다.
+**정답**: `t1()` → `"TC"`, `t2()` → `1`, `t3()` → `3`
+
+`return 식;`을 만나면 ① 식의 값을 계산해 **반환 상자에 넣고** ② `finally`를 실행한 뒤 ③ 상자 안의 값을 돌려준다.
+
+| 단계 (`t1`) | 실행 | `sb` | 반환 상자 |
+|:-:|---|---|---|
+| 1 | `append("T")` → 예외 → catch `append("C")` | `TC` | |
+| 2 | `return sb.toString()` → 새 문자열 `"TC"` 생성 | `TC` | `"TC"` |
+| 3 | finally `append("F")` (`sb`만 바뀜) | `TCF` | `"TC"` |
+| 4 | 반환 | | **`"TC"`** |
+
+- `t2`: `x`(1)를 반환 상자에 넣은 뒤 `finally`에서 `x = 2`로 바꿔도 상자 안의 `1`이 반환된다.
+- `t3`: `finally` 안의 `return 3`이 반환 상자를 `3`으로 덮어쓴다(예외까지 삼켜 실무에서는 금지).
 
 </details>
 
@@ -489,9 +514,18 @@ catch (ArrayIndexOutOfBoundsException e) {
 }
 ```
 
-<details><summary>풀이</summary>
+<details><summary>풀이 (호출 스택 전파)</summary>
 
-`caught ArrayIndexOutOfBoundsException` — `b()`에서 난 예외가 처리되지 않아 `a()`로, 다시 `main`의 `try`로 전달된다. `a-end`는 출력되지 않는다.
+**정답**: `caught ArrayIndexOutOfBoundsException`
+
+```text
+main ─호출─▶ a() ─호출─▶ b()   arr[1] ✖ 예외 발생
+                          │ b에 catch 없음 → b 즉시 종료
+              a() ◀───────┘ a에도 catch 없음 → "a-end" 출력 못 하고 종료
+main ◀────────┘ try-catch 있음 → 여기서 잡힘
+```
+
+`getSimpleName()`은 패키지명을 뺀 클래스 이름만 돌려준다.
 
 </details>
 
@@ -524,6 +558,73 @@ System.out.println(parse("12") + parse("x") + parse(""));
 <details><summary>풀이</summary>
 
 `msg`, `java.lang.Exception: msg`
+
+</details>
+
+**11.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+static int test(String s) {
+    try {
+        int n = Integer.parseInt(s);
+        return 10 / n;
+    } catch (NumberFormatException e) {
+        System.out.print("NFE "); return -1;
+    } catch (ArithmeticException e) {
+        System.out.print("AE "); return -2;
+    } finally {
+        System.out.print("F ");
+    }
+}
+
+System.out.println(test("5"));
+System.out.println(test("x"));
+System.out.println(test("0"));
+```
+
+<details><summary>풀이</summary>
+
+```text
+F 2
+NFE F -1
+AE F -2
+```
+
+`finally`는 `return` 값이 정해진 뒤 메소드가 끝나기 전에 실행된다. `test("x")`는 `parseInt`에서 `NumberFormatException`, `test("0")`은 `10 / 0`에서 `ArithmeticException`이 난다.
+
+</details>
+
+**12.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+static int g() {
+    try { System.out.print("T "); return 1; }
+    finally { System.out.print("F "); }
+}
+System.out.println(g());
+```
+
+<details><summary>풀이</summary>
+
+`T F 1` — `T ` 출력 → 반환값 `1` 메모 → `finally`에서 `F ` 출력 → `println(1)` 실행.
+
+</details>
+
+**13.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+try {
+    String s = null;
+    s.length();
+} catch (ArithmeticException e) { System.out.print("A"); }
+  catch (RuntimeException e)    { System.out.print("R"); }
+  catch (Exception e)           { System.out.print("E"); }
+  finally                       { System.out.println("F"); }
+```
+
+<details><summary>풀이</summary>
+
+`RF` — `s.length()`에서 `NullPointerException`이 나고, 위에서부터 처음 맞는 부모 타입 `RuntimeException` catch **하나만** 실행된 뒤 `finally`가 실행된다.
 
 </details>
 

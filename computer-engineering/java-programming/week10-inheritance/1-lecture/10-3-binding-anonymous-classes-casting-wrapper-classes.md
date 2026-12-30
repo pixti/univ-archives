@@ -618,9 +618,26 @@ a.s();
 System.out.println(((B) a).v);
 ```
 
-<details><summary>풀이</summary>
+<details><summary>풀이 (객체 구조 · 한 줄씩 따라가기)</summary>
 
-`B2 1 sA 2` — 인스턴스 메소드는 실제 객체(B)로 정해지고(동적 바인딩), 필드와 static 메소드는 변수 타입(A)으로 정해진다(정적 바인딩).
+**정답**: `B2 1 sA 2`
+
+```text
+a (타입 A) ──▶ ┌─ B 객체 ─────────────┐
+               │ A 부분:  v = 1       │  ← A 타입으로 보면 이 v
+               │ B 부분:  v = 2       │  ← B 타입으로 보면 이 v
+               │ show() → B의 것       │  ← 재정의되어 하나로 덮임
+               └──────────────────────┘
+```
+
+| 문장 | 종류 | 기준 | 결과 |
+|---|---|---|---|
+| `a.show()` | 인스턴스 메소드 | **실제 객체 B** | `B.show()` 안의 `v`는 B의 `v` → `B2 ` |
+| `a.v` | 필드 | **변수 타입 A** | A의 `v` → `1 ` |
+| `a.s()` | static 메소드 | **변수 타입 A** | `A.s()` → `sA ` |
+| `((B) a).v` | 필드 | 변수 타입 **B** | B의 `v` → `2` |
+
+- ⚠ `a.show()`를 `B1`로 쓰지 않도록 주의한다. 메소드 안의 `v`는 그 메소드가 선언된 클래스(`B`) 기준으로 정해진다. static 메소드는 재정의가 아니라 숨김(hiding)이다.
 
 </details>
 
@@ -705,9 +722,17 @@ p.f(o);
 p.f(1);
 ```
 
-<details><summary>풀이</summary>
+<details><summary>풀이 (2단계 판별)</summary>
 
-`P.str C.obj C.obj ` — 어떤 오버로딩을 쓸지는 인자의 컴파일 타입으로 정하고(`o`는 `Object`), 그 메소드의 어느 버전을 실행할지는 실제 객체로 정한다. `1`은 `Integer`로 박싱되어 `f(Object)`가 선택된다.
+**정답**: `P.str C.obj C.obj `
+
+| 호출 | 인자의 컴파일 타입 | 1단계: 고른 시그니처 | 2단계: `C`가 재정의? | 출력 |
+|---|---|---|:-:|---|
+| `p.f("x")` | `String` | `f(String)` | X | `P.str ` |
+| `p.f(o)` | `Object` (실제값 무시) | `f(Object)` | O | `C.obj ` |
+| `p.f(1)` | `int` → `Integer` 박싱 | `f(Object)` | O | `C.obj ` |
+
+- ⚠ **오버로딩 선택은 인자의 선언(컴파일) 타입**, 실제 객체를 보는 것은 재정의(오버라이딩)뿐이다.
 
 </details>
 
@@ -718,12 +743,22 @@ p.f(1);
 3. `Dog d = new Dog(); Cat c = (Cat) d;`
 4. `Animal a = new Dog(); a.fetch();` (`fetch`는 `Dog`에만 있음)
 
-<details><summary>풀이</summary>
+<details><summary>풀이 (형변환 판별 순서도)</summary>
 
-1. 정상
-2. 실행 중 `ClassCastException` (실제 객체가 `Cat`)
-3. 컴파일 오류 (`Dog`와 `Cat`은 서로 형변환할 수 없는 관계)
-4. 컴파일 오류 (컴파일 타입 `Animal`에 `fetch`가 없음)
+```text
+① 컴파일러: 두 타입이 상속 관계(위아래)인가?   ── 아니다 ──▶ 컴파일 오류
+                      │ 그렇다
+② 컴파일러: 변수 타입에 그 메소드가 있는가?     ── 없다 ────▶ 컴파일 오류
+                      │ 있다
+③ 실행 시: 실제 객체가 그 타입(또는 자식)인가?  ── 아니다 ──▶ ClassCastException
+                      │ 그렇다
+                    정상
+```
+
+1. **정상** (원래 `Dog`였던 것을 되돌림)
+2. **실행 중 `ClassCastException`** (위아래 관계라 컴파일 통과, 실제 객체가 `Cat`)
+3. **컴파일 오류** (`Dog`와 `Cat`은 형제 관계라 형변환 불가)
+4. **컴파일 오류** (변수 타입 `Animal`에 `fetch()`가 없음 → `((Dog) a).fetch()`)
 
 </details>
 
@@ -757,6 +792,69 @@ Arrays.sort(arr, byLen);
 ```
 
 </details>
+
+**11.** 다음 두 코드의 실행 결과를 각각 쓰시오.
+
+```java
+// ❶
+class P {
+    void show() { System.out.print("P "); }
+    void call() { show(); }
+}
+class C extends P {
+    void show() { System.out.print("C "); }
+}
+P p = new C();
+p.call();
+((P) p).show();
+
+// ❷
+class A { int v = 1; int get() { return v; } }
+class B extends A { int v = 2; int get() { return v; } }
+A a = new B();
+System.out.println(a.v + " " + a.get() + " " + ((B) a).v);
+```
+
+<details><summary>풀이</summary>
+
+- ❶ **`C C `** — `call()` 안에서 부르는 `show()`도 실제 객체(`C`)의 메소드가 실행된다(동적 바인딩). `(P) p`로 형변환해도 객체 자체는 `C` 그대로이다.
+- ❷ **`1 2 2`** — `a.v`는 변수 타입 `A`의 필드(1), `a.get()`은 실제 객체 `B`의 메소드(B의 `v` = 2), `((B) a).v`는 `B` 타입의 필드(2)이다.
+
+</details>
+
+**12.** `Dog extends Animal`, `Cat extends Animal`일 때 다음 코드의 실행 결과를 쓰고, 안전하게 고치시오.
+
+```java
+Animal an = new Cat();
+Dog d = (Dog) an;
+```
+
+<details><summary>풀이</summary>
+
+컴파일은 되지만 실행 중 **`ClassCastException`**이 난다(`Animal` → `Dog`는 상속 관계라 문법은 통과하지만 실제 객체가 `Cat`이기 때문). `instanceof`로 먼저 검사한다.
+
+```java
+if (an instanceof Dog) {        // Java 16+: if (an instanceof Dog d) { ... }
+    Dog d = (Dog) an;
+}
+```
+
+</details>
+
+---
+
+## 10주차 핵심 요약 및 함정
+
+- **생성 순서 (1층 → 2층 비유)**: 자식 생성자 첫 줄에 `super(...)`가 없으면 **`super()` 자동 삽입** → 생성은 **부모 → 자식**, 소멸은 반대. ⚠ 부모에 기본 생성자 `P()`가 없으면 자식 생성자에서 `super(값)`을 직접 불러야 한다.
+- **재정의와 `super`**: 재정의할 때 접근 범위(`public` > `protected` > default > `private`)를 **좁힐 수 없고**, `final` 메소드는 재정의 불가, `final` 클래스는 상속 불가. 재정의한 메소드 안에서 부모 메소드를 부를 때 `super.`를 빼면 **무한 재귀**(`StackOverflowError`).
+- **추상 클래스 vs 인터페이스**: 둘 다 `new` 불가, **변수 타입으로는 사용 가능**. 추상 클래스는 `extends` **1개**(일반 필드 · 생성자 가능), 인터페이스는 `implements` **여러 개**(`public static final` 상수만, 추상 · `default` · `static` 메소드). ⚠ 인터페이스 메소드 구현 시 **`public` 필수**.
+- **바인딩 한 줄 공식** (`A a = new B();` — 리모컨/TV 비유):
+  - 호출 가능 여부 · 필드 · `static` 메소드 · 오버로딩 선택 → **왼쪽(변수 타입 A)** (리모컨 버튼 목록)
+  - 재정의된 인스턴스 메소드 실행 → **오른쪽(실제 객체 B)** (TV 본체의 반응, 동적 바인딩)
+- **형변환 & Wrapper**: 업캐스팅은 자동, 다운캐스팅은 원래 그 타입일 때만 성공(아니면 `ClassCastException`, 형제끼리는 컴파일 오류) → `instanceof` 검사. `Integer`는 -128\~127만 캐시하므로 **비교는 `equals()`**, `null` 언박싱은 `NullPointerException`.
+- **★ 10주차 퀴즈 O/X (1)\~(9) 핵심 답**: **X X X O O O X O O** ([10주차 퀴즈](../2-quiz/README.md))
+  - (1)\~(4) 상속 · 생성자: 숨은 `super()` 존재(X), 부모가 자식 `private` 접근 불가(X), 부모 → 자식 순 생성(X), 소멸은 자식 → 부모(O)
+  - (5)\~(9) 추상 클래스 · 인터페이스: 추상 메소드 있으면 추상 클래스(O), 자식은 구현하거나 `abstract`(O), 인터페이스에 상수 · `default` · `static` 가능(X), 정적 메소드 가능(O), 필드는 암묵적 `public static final`이라 선언 시 초기화(O)
 
 ---
 

@@ -491,14 +491,24 @@ static void withdraw(int a) throws InsufficientException {
 try {
     withdraw(30);
     withdraw(100);
+    withdraw(10);
 } catch (InsufficientException e) {
     System.out.println(e.getMessage() + " " + e.need + " " + bal);
 }
 ```
 
-<details><summary>풀이</summary>
+<details><summary>풀이 (한 줄씩 따라가기)</summary>
 
-`잔액 부족 30 70` — 첫 출금 후 잔액 70, 두 번째에서 30이 모자라 예외가 난다.
+**정답**: `잔액 부족 30 70`
+
+| 문장 | 조건 `a > bal` | 결과 | `bal` |
+|---|---|---|:-:|
+| 시작 | | | 100 |
+| `withdraw(30)` | 30 > 100 거짓 | `bal -= 30` | **70** |
+| `withdraw(100)` | 100 > 70 **참** | 예외 생성: 메시지 `"잔액 부족"`, `need = 100 - 70 = 30` | 70 (`bal -= a` 실행 안 됨) |
+| `withdraw(10)` | — | **건너뜀** (try의 나머지) | 70 |
+
+- ⚠ 예외가 나면 `throw` 뒤의 `bal -= a`가 실행되지 않으므로 `bal`은 `-30`이 아니라 `70`이다.
 
 </details>
 
@@ -567,6 +577,74 @@ catch (Exception e) { System.out.println(e.getCause().getMessage()); }
 `근본` — 생성자의 두 번째 인수로 넘긴 원인 예외를 `getCause()`로 꺼낸다.
 
 </details>
+
+**12.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+static void check(int age) throws Exception {
+    if (age < 0) throw new Exception("음수");
+    System.out.print("OK ");
+}
+
+try {
+    check(5);
+    check(-1);
+    check(3);
+} catch (Exception e) {
+    System.out.print(e.getMessage());
+}
+```
+
+<details><summary>풀이</summary>
+
+`OK 음수` — `check(-1)`에서 예외가 발생해 즉시 `catch`로 이동하므로 뒤의 `check(3)`은 실행되지 않는다.
+
+</details>
+
+**13.** 나이가 음수이면 checked 예외 `AgeException`을 던지고 `main`에서 처리한다. 빈칸 ①\~⑤를 채우시오.
+
+```java
+class AgeException extends ______①______ {
+    AgeException(String msg) { ______②______; }
+}
+static void check(int age) ______③______ {
+    if (age < 0) ______④______;
+}
+// main
+try { check(-1); }
+catch (AgeException e) { System.out.println(e.______⑤______); }   // "음수 나이" 출력
+```
+
+<details><summary>풀이</summary>
+
+| 빈칸 | 정답 | 이유 |
+|:-:|---|---|
+| ① | `Exception` | checked 예외는 `Exception` 상속 (`RuntimeException`이면 unchecked) |
+| ② | `super(msg)` | 메시지는 부모(`Throwable`)의 `private` 필드라 부모 생성자로 전달 |
+| ③ | `throws AgeException` | checked 예외라 메소드 선언부에 필수 |
+| ④ | `throw new AgeException("음수 나이")` | 메소드 몸체에서 객체를 생성해 직접 던짐 |
+| ⑤ | `getMessage()` | `super(msg)`로 넘긴 메시지를 꺼냄 |
+
+</details>
+
+---
+
+## 11주차 핵심 요약 및 함정
+
+- **던질 수 있는 타입**: `Throwable` 계열(`Error`, `Exception`)만 `throw` · `catch` 가능. ⚠ `throw "문자열"` 불가(C++과 다름).
+- **checked vs unchecked 외우는 법**:
+  - **checked** (`IOException`, `FileNotFoundException`, `ClassNotFoundException`): 프로그램 **밖**(파일 · 네트워크 · 클래스 로딩) 문제 → `try-catch` 또는 `throws` **필수**.
+  - **unchecked** (`RuntimeException` 계열: NPE, 0 나누기, 인덱스, `NumberFormat`, `ClassCast`, `IllegalArgument`): 프로그래머 **실수** → 처리 강제 안 함.
+- **`throw` vs `throws`**: `throw`는 몸체 안에서 예외 **객체**를 직접 던짐(`throw new X();` — `new X();`만 쓰면 안 던져짐), `throws`는 선언부에서 예외 **클래스명**을 나열해 떠넘김.
+- ⚠ **다중 catch 순서**: **자식 먼저, 부모 나중**(반대면 컴파일 오류). 처음 맞는 catch **하나만** 실행되며, 예외가 난 줄 이후의 `try` 문장은 건너뛴다.
+- ⚠ **`finally`와 `return`**: `finally`는 `return`이 있어도 반드시 실행된다. 반환값은 `finally` **전에** 정해지며, `finally` 안의 `return`은 기존 반환값과 예외를 덮어쓴다.
+- **사용자 정의 예외**: `extends Exception`(checked) / `extends RuntimeException`(unchecked), 메시지는 **`super(msg)`** → `getMessage()`. `println(e)` → `클래스명: msg`.
+
+> ⚡ **`try-catch-finally` 출력 문제 푸는 법**
+> 1. 예외가 나는 줄에 ✖ 표시 → 그 아래 `try` 안 문장은 **모두 건너뛴다**.
+> 2. 위에서부터 `catch`를 보며 **처음 맞는 하나만** 실행한다(없으면 바깥으로 전파).
+> 3. 어떤 경우든 마지막에 `finally`를 실행한다.
+> 4. `return`을 만나면 **반환값을 먼저 메모**해 두고 `finally`를 실행한 뒤 돌아간다.
 
 ---
 

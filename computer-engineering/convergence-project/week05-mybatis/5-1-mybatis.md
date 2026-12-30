@@ -682,4 +682,86 @@ WHERE (title LIKE CONCAT('%', #{title}, '%') AND writer = #{writer})
 
 ---
 
+## 종합 연습문제
+
+### 문제 1. MyBatis 커밋 · 매핑 · JDBC 비교
+
+> ① 다음 코드를 실행했는데 DB에 행이 추가되지 않았다. 이유와 해결 방법은?
+>
+> ```java
+> try (SqlSession session = sqlSessionFactory.openSession()) {
+>     session.insert("board.insert", dto);
+> }
+> ```
+> ② 테이블 컬럼은 `reg_date`, DTO 프로퍼티는 `regDate`이다. `resultType`과 `resultMap` 중 무엇을 써야 하는가?
+> ③ JDBC와 비교해 MyBatis가 대신해 주는 일 세 가지를 쓰라.
+
+<details><summary><b>정답 보기</b></summary>
+
+① `openSession()`은 `autoCommit`이 **false**인 세션을 연다. 커밋 없이 `close()`하면 롤백된다. `insert` 뒤에 **`session.commit()`** 을 호출한다.
+② 이름이 다르므로 **`resultMap`** 으로 `column="reg_date"`와 `property="regDate"`를 직접 매핑한다. (`resultType`과 `resultMap` 중 **하나만** 쓴다.)
+③ 결과를 DTO로 **자동 매핑**, `#{이름}`으로 **파라미터 바인딩**, 자원 해제를 `session.close()` 하나로, `SQLException`을 언체크 예외(`PersistenceException`)로 전환, SQL을 XML · 어노테이션에 **모아 관리** 중 세 가지
+
+</details>
+
+<details><summary><b>풀이 보기</b></summary>
+
+**① 왜 반영되지 않았나**
+
+| 순서 | 일 |
+|:-:|---|
+| 1 | `openSession()` → `autoCommit = false`인 세션(= `conn.setAutoCommit(false)`) |
+| 2 | `session.insert(...)` → INSERT 실행, 아직 커밋 전 |
+| 3 | try-with-resources가 `session.close()` → 커밋되지 않은 변경은 **롤백** |
+
+- 해결: `session.insert(...);` 다음 줄에 `session.commit();`을 넣는다. 트랜잭션으로 묶을 필요가 없을 때는 `openSession(true)`로 auto-commit 세션을 열 수도 있다.
+
+**⚡ 헷갈리는 기본값 짝 (JDBC vs MyBatis)**
+
+| 대상 | 기본값 | 반대로 바꾸려면 |
+|---|---|---|
+| JDBC `Connection` | `autoCommit = true` | `conn.setAutoCommit(false)` |
+| MyBatis `openSession()` | `autoCommit = false` | `openSession(true)` |
+
+**② `resultType`과 `resultMap`**
+
+```xml
+<!-- 이름이 같을 때: resultType 하나로 자동 매핑 -->
+<select id="list" resultType="BoardDTO">SELECT * FROM board</select>
+
+<!-- 이름이 다를 때: resultMap으로 직접 연결 -->
+<resultMap id="boardMap" type="BoardDTO">
+  <result column="reg_date" property="regDate"/>
+</resultMap>
+<select id="list" resultMap="boardMap">SELECT * FROM board</select>
+```
+
+- 대안으로 SQL에서 `SELECT reg_date AS regDate`처럼 별칭을 주거나, 설정에 `mapUnderscoreToCamelCase=true`를 켜면 `resultType`으로도 매핑된다.
+
+**③** JDBC에서 직접 하던 `pstmt.setString(1, …)`, `rs.getString(…)`으로 DTO 채우기, `rs · pstmt · conn` 역순 닫기, `SQLException` 처리를 MyBatis가 대신한다. MyBatis도 내부적으로 JDBC를 쓰므로 여러 DAO 작업을 묶으려면 **같은 `SqlSession`** 을 공유하고 마지막에 한 번 커밋한다.
+
+</details>
+
+### 문제 2. O / X 함정 확인
+
+> 1. MyBatis의 `openSession()`을 인자 없이 호출하면 `autoCommit`이 `true`인 세션을 연다.
+> 2. `mybatis-config.xml`에서는 `<environments>`를 `<typeAliases>`보다 앞에 적을 수 있다.
+> 3. `@SelectProvider`의 Mapper 메소드 파라미터가 여러 개일 때, Provider 메소드에도 `@Param`을 붙이지 않으면 `BindingException`이 날 수 있다.
+
+<details><summary><b>정답 · 풀이 보기</b></summary>
+
+| 1 | 2 | 3 |
+|:-:|:-:|:-:|
+| **X** | **X** | **O** |
+
+| # | 답 | 근거 | 바른 문장 |
+|:-:|:-:|---|---|
+| 1 | X | `openSession()`은 트랜잭션 관리를 위해 `autoCommit = false`인 세션을 연다. | `openSession()`은 `autoCommit`이 **false**이므로 `INSERT`/`UPDATE`/`DELETE` 뒤 `session.commit()`이 필요하다. |
+| 2 | X | DTD가 `properties → settings → typeAliases → … → environments → mappers` 순서를 강제한다. | 설정 XML은 정해진 **요소 순서**를 지켜야 한다(URL의 `&`도 `&amp;`로 표기). |
+| 3 | O | 기본 컴파일에서는 파라미터 이름이 `arg0`, `arg1`로 바뀌므로 Provider 메소드에도 `@Param`을 붙이거나 `-parameters` 옵션을 켜야 한다. | |
+
+</details>
+
+---
+
 [🏠 5주차 학습 가이드](README.md) · 다음 주차: [6주차 네트워크 프로그래밍 개요와 소켓 기초 ▶](../week06-socket-overview/README.md)

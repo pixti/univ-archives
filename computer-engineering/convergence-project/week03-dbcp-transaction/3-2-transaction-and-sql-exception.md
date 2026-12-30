@@ -518,4 +518,132 @@ java.lang.Object                  java.lang.Object             java.lang.Object
 
 ---
 
+## 종합 연습문제
+
+### 문제 1. ACID와 격리 수준
+
+> ① 다음 설명에 해당하는 ACID 성질은?
+> (가) 계좌 이체 중 출금만 되고 입금은 실패하면 출금도 취소한다.
+> (나) 커밋된 결과는 정전이 나도 로그로 복구된다.
+> (다) 여러 트랜잭션을 동시에 실행한 결과가 순서대로 실행한 결과와 같다.
+> (라) 잔액은 음수가 될 수 없다는 규칙이 트랜잭션 전후에 유지된다.
+> ② 다음 표를 O(발생 가능) / X(막음)로 채워라.
+>
+> | 격리 수준 | Dirty Read | Non-Repeatable Read | Phantom Read |
+> |---|:-:|:-:|:-:|
+> | Read Uncommitted | | | |
+> | Read Committed | | | |
+> | Repeatable Read | | | |
+> | Serializable | | | |
+>
+> ③ 앨리스가 제목을 'ACID'로 UPDATE했지만 커밋하기 전에 밥이 'ACID'를 읽었고, 그 뒤 앨리스가 롤백했다. 이 현상의 이름과, 이것을 막는 가장 낮은 격리 수준은?
+
+<details><summary><b>정답 보기</b></summary>
+
+① (가) **원자성** (나) **지속성** (다) **격리성** (라) **일관성**
+
+②
+
+| 격리 수준 | Dirty Read | Non-Repeatable Read | Phantom Read |
+|---|:-:|:-:|:-:|
+| Read Uncommitted | O | O | O |
+| Read Committed | X | O | O |
+| Repeatable Read | X | X | O |
+| Serializable | X | X | X |
+
+③ **Dirty Read**, **Read Committed**
+
+</details>
+
+<details><summary><b>풀이 보기</b></summary>
+
+**① ACID 판단 기준**
+
+| 성질 | 핵심 질문 | 문항 |
+|---|---|:-:|
+| 원자성 (Atomicity) | 전부 되거나 **전부 안 되는가**? (all or nothing) | (가) 출금만 되면 출금도 취소 |
+| 일관성 (Consistency) | 트랜잭션 전후로 **규칙(제약 조건)** 이 지켜지는가? | (라) 잔액 ≥ 0 |
+| 격리성 (Isolation) | 동시에 실행해도 **차례로 실행한 것과 같은가**? | (다) |
+| 지속성 (Durability) | **커밋한 결과는** 장애가 나도 남는가? | (나) 정전 후 로그로 복구 |
+
+**② 격리 수준 표**: 위로 갈수록 O가 많은 **계단 모양**이다. 수준이 하나 올라갈 때마다 왼쪽부터 문제를 하나씩 막는다.
+
+| 현상 | 뜻 | 막는 가장 낮은 격리 수준 |
+|---|---|---|
+| Dirty Read | **커밋되지 않은** 값을 읽음 (롤백되면 존재한 적 없는 값) | Read Committed |
+| Non-Repeatable Read | 같은 행을 두 번 읽었는데 그 사이 다른 트랜잭션이 **수정 · 커밋**해 값이 다름 | Repeatable Read |
+| Phantom Read | 같은 조건으로 두 번 조회했는데 그 사이 **추가된 행**이 나타남 | Serializable |
+
+- 격리 수준을 높일수록 무결성은 좋아지지만 성능은 떨어진다(반비례).
+
+**③** 밥이 읽은 'ACID'는 앨리스가 롤백해 존재한 적 없는 값이 되었다. 커밋되지 않은 값을 읽은 **Dirty Read**이며, 커밋된 값만 읽게 하는 **Read Committed**부터 막을 수 있다.
+
+</details>
+
+### 문제 2. JDBC 트랜잭션 코드 빈칸
+
+> 빈칸 ①\~⑤를 채워 두 개의 UPDATE를 하나의 트랜잭션으로 만들어라.
+>
+> ```java
+> Connection conn = null;
+> try {
+>     conn = dataSource.getConnection();
+>     conn.①;
+>     accountDAO.withdraw(conn, from, money);
+>     accountDAO.deposit(conn, to, money);
+>     conn.②;
+> } catch (SQLException e) {
+>     if (conn != null) try { conn.③; } catch (SQLException ex) { }
+> } finally {
+>     try {
+>         if (conn != null) conn.④;
+>         if (conn != null) conn.⑤;
+>     } catch (SQLException ex) { }
+> }
+> ```
+
+<details><summary><b>정답 보기</b></summary>
+
+| ① | ② | ③ | ④ | ⑤ |
+|:-:|:-:|:-:|:-:|:-:|
+| `setAutoCommit(false)` | `commit()` | `rollback()` | `setAutoCommit(true)` | `close()` |
+
+</details>
+
+<details><summary><b>풀이 보기</b></summary>
+
+| 칸 | 코드 | 위치 | 이유 |
+|:-:|---|---|---|
+| ① | `setAutoCommit(false)` | SQL 실행 **전** | 새 연결은 auto-commit 모드(`true`)라 SQL마다 바로 커밋된다. 꺼야 두 SQL이 하나의 트랜잭션이 된다. |
+| ② | `commit()` | try의 **마지막** | 두 SQL이 모두 성공했을 때만 여기까지 온다 → 확정 |
+| ③ | `rollback()` | catch | 하나라도 실패하면 이미 실행한 것까지 취소한다(원자성) |
+| ④ | `setAutoCommit(true)` | finally | 풀의 커넥션은 반납 후 다른 코드가 다시 쓴다. `false`인 채로 반납되면 다음 사용자의 변경이 커밋되지 않을 수 있으므로 원래대로 돌린다. |
+| ⑤ | `close()` | finally 마지막 | 풀에 반납한다. 성공 · 실패와 상관없이 반드시 실행되도록 `finally`에 둔다. |
+
+- ★ 트랜잭션은 **커넥션 단위**이므로 `withdraw`와 `deposit`에 **같은 `conn`** 을 넘겨야 한다. 커넥션을 받은 DAO는 커넥션을 닫지 않고 `PreparedStatement`만 닫는다.
+
+</details>
+
+### 문제 3. O / X 함정 확인
+
+> 1. JDBC에서 새로 얻은 `Connection`의 기본 `autoCommit` 설정은 `false`이다.
+> 2. 트랜잭션은 DAO 단위로 관리된다.
+> 3. `SQLException`은 대부분 복구할 수 없으므로 정보를 남기고 `RuntimeException`으로 감싸 던진다.
+
+<details><summary><b>정답 · 풀이 보기</b></summary>
+
+| 1 | 2 | 3 |
+|:-:|:-:|:-:|
+| **X** | **X** | **O** |
+
+| # | 답 | 근거 | 바른 문장 |
+|:-:|:-:|---|---|
+| 1 | X | JDBC 새 연결은 기본적으로 **`autoCommit = true`** 이다(MyBatis `openSession()`의 기본값 `false`와 헷갈리지 말 것). | JDBC `Connection`의 기본값은 **`autoCommit = true`** 이다. |
+| 2 | X | `commit()` · `rollback()`이 `Connection`의 메소드이므로 같은 커넥션에서 실행한 SQL끼리 묶인다. | 트랜잭션은 **커넥션 단위**로 관리된다. 여러 DAO를 묶으려면 Service가 같은 커넥션을 넘긴다. |
+| 3 | O | `SQLException`은 checked 예외라 그대로 두면 Service · View까지 `throws`가 퍼진다. 로그를 남기고 언체크 예외(`RuntimeException`)로 감싸 던진다. | |
+
+</details>
+
+---
+
 [🏠 3주차 학습 가이드](README.md) · [◀ 3-1. 커넥션 풀](3-1-connection-pool.md) · 다음 주차: [4주차 트랜잭션 관리와 DB 설계 기초 ▶](../week04-db-design/README.md)

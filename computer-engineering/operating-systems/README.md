@@ -2,26 +2,7 @@
 
 [🏠 컴퓨터공학](../README.md)
 
-2026학년도 2학기 운영체제 정리본이다. 강의 자료(PDF)와 수업 녹음, 수업 중 문제 풀이를 합쳐 정리했다. 강의 자료에서 비워 두고 수업에서 설명한 내용과, 수업에서 푼 문제의 풀이 과정을 함께 담았다.
-
-## 📌 기말고사 대비: [여기서 시작](final-exam/README.md)
-
-기말에 나오는 유형만 순서대로 모았다. 교수님이 공개한 **답안지 양식**에 맞춰 칸마다 어떤 문제가 나올지 정리했다. 1번부터 차례로 풀고, 각 문서 위 · 아래의 "다음 ▶" 링크로 넘어가면 된다.
-
-| # | 풀 것 |
-|:-:|---|
-| 1 | [페이지 교체 (FIFO · OPT · LRU · LFU · Clock)](final-exam/1-page-replacement.md) |
-| 2 | [디스크 스케줄링](final-exam/2-disk-scheduling.md) |
-| 3 | [디스크 용량 · 접근 시간 (연속 vs 임의)](final-exam/3-disk-access-time.md) |
-| 4 | [메모리 할당 (최초 · 최적 · 최악 적합)](final-exam/4-memory-allocation.md) |
-| 5 | [메모리 주소 계산 (비트 나누기 · TLB · 물리 메모리)](final-exam/5-virtual-address.md) |
-| 6 | [RAID (단답형)](final-exam/6-raid.md) |
-| 7 | [파일 시스템 (블록 수 · chmod)](final-exam/7-file-system.md) |
-| 8 | [**실전 모의고사** (답안지 양식 그대로)](final-exam/8-mock-exam.md) |
-| 9 | [**기말고사 공식 정답** (공개본 · 정정 반영)](final-exam/9-official-answers.md) |
-| 9 | [**기말고사 공식 정답** (공개본)](final-exam/9-official-answers.md) |
-
-- 8주차 동기화(임계 구역 · 피터슨)는 **출제되지 않는다**.
+2026학년도 2학기 운영체제 정리본이다. 강의 자료(PDF)와 수업 녹음, 수업 중 문제 풀이를 합쳐 정리했다. 강의 자료에서 비워 두고 수업에서 설명한 내용과, 수업에서 푼 문제의 풀이 과정 및 시각 자료를 각 주차 노트에 함께 담았다.
 
 ## 표시
 
@@ -50,10 +31,8 @@
 | 13 | [RAID](week13-raid/README.md) | 스트라이핑 · 미러링 · 패리티, RAID 0\~6, 01 · 10 · 50 · 60, 용량 공식 | 기말 |
 | 14 | [파일 시스템](week14-file-system/README.md) | 파일 시스템 종류와 구조, 연결 · 인덱스 할당, i-node 다단계 인덱스, 파티션 · 포맷, 파일 구조, chmod | 기말 |
 
-- **주차 폴더 = 개념 노트**, **[기말 대비](final-exam/README.md) = 기말에 나오는 계산 문제**로 나누었다. 같은 문제를 여러 곳에 두지 않는다.
-  - 기말 계산 유형(12-1 · 14-2 · 14-3강 등에서 푼 문제)은 모두 `final-exam/`에 있다. 주차 노트에서는 해당 문제로 링크만 건다.
-  - 중간고사 계산 유형(스케줄링, 은행가 알고리즘)은 5 · 6주차 풀이 노트에 있다.
-- 각 노트 끝에는 개념을 확인하는 **연습문제**가 있다. 풀이는 "풀이"를 눌러 펼쳐 본다.
+- 각 주차 폴더에 **개념 노트 · 계산 공식 · 수업/연습문제 풀이 · SVG 그림**을 한곳에 통합했다.
+- 각 노트 끝에는 개념 확인 문제와 계산 연습문제가 있으며, 풀이는 "풀이"를 눌러 펼쳐 본다.
 - 7주차는 중간고사이다. 중간고사 범위는 6주차(교착 상태)까지, 기말고사 범위는 8주차(프로세스 동기화)부터이다.
 - 8주차의 임계 구역 · 피터슨 같은 동기화 알고리즘은 기말 출제에서 **제외**한다. 11주차는 출제 유형에 따로 나오지 않았지만 디스크 구조가 12주차 접근 시간 계산의 바탕이다.
 
@@ -65,10 +44,12 @@
 | 스케줄링 | [5-3. 스케줄링 예제 풀이](week05-process-scheduling/5-3-scheduling-exercises.md) | 중간 |
 | 교착 상태 | [6-2. 은행가 알고리즘 예제 풀이](week06-deadlock/6-2-bankers-algorithm.md) | 중간 |
 | 동기화 | [8-2. 임계 구역 해결 방법](week08-process-synchronization/8-2-critical-section-solutions.md) | 출제 제외 |
-| 페이지 교체 | [기말 1](final-exam/1-page-replacement.md) | 기말 |
-| 디스크 스케줄링 · 접근 시간 | [기말 2](final-exam/2-disk-scheduling.md) · [기말 3](final-exam/3-disk-access-time.md) | 기말 |
-| 메모리 할당 · 주소 계산 | [기말 4](final-exam/4-memory-allocation.md) · [기말 5](final-exam/5-virtual-address.md) | 기말 |
-| RAID · 파일 시스템 | [기말 6](final-exam/6-raid.md) · [기말 7](final-exam/7-file-system.md) | 기말 |
+| 메모리 할당 (최초 · 최적 · 최악) | [9-2. 메모리 분할 방식](week09-physical-memory/9-2-memory-partitioning.md#계산-연습문제-연속-메모리-할당) | 기말 |
+| 주소 변환 · 비트 나누기 · TLB | [10-2. 페이징과 세그멘테이션](week10-virtual-memory/10-2-paging-segmentation.md#4--주소-변환--비트-나누기--tlb-계산-정리) | 기말 |
+| 페이지 교체 | [10-3. 페이지 교체 알고리즘](week10-virtual-memory/10-3-page-replacement.md#계산-연습문제-수업--온라인--심화-풀이) | 기말 |
+| 디스크 용량 · 접근 시간 · 스케줄링 | [12-1. 디스크 접근 시간](week12-disk-scheduling/12-1-disk-access-time.md#2--디스크-용량-및-접근-시간-계산) · [12-2. 디스크 스케줄링](week12-disk-scheduling/12-2-disk-scheduling.md#계산-연습문제-트랙-이동-거리-종합) | 기말 |
+| RAID | [13-1. RAID](week13-raid/13-1-raid.md#계산--심화-연습문제-14-2--14-3강-풀이-포함) | 기말 |
+| 파일 시스템 (블록 · 비트맵 · i-node · chmod) | [14-1. 파일과 파일 시스템](week14-file-system/14-1-file-system.md#5--파일-시스템-계산-정리-블록--비트맵--i-node) · [14-2. chmod](week14-file-system/14-2-partition-file-structure.md#3-유닉스-chmod) | 기말 |
 
 ## 과제
 
@@ -96,15 +77,17 @@ flowchart TD
 ```
 operating-systems/
 ├── README.md                   과목 가이드 (이 문서)
-├── final-exam/                 기말고사 대비 (답안지 칸별 문제 · 풀이 · 모의고사 · 공식 정답 · SVG 그림)
 ├── week02-os-introduction/
 │   ├── README.md               주차 가이드 (노트 목록, 핵심 정리)
-│   └── 2-1-....md              노트 (차시 단위)
+│   └── 2-1-....md              노트 (차시 단위, 연습문제 · 풀이 포함)
+├── week09-physical-memory/
+│   ├── images/                 주차별 SVG 그림
+│   └── ...
 ├── ...
 └── assignment/                 과제 코드
 ```
 
-- 그림은 SVG 파일(`final-exam/images/`), Mermaid 다이어그램, 텍스트 도식으로 그렸다. Mermaid는 GitHub에서 바로 렌더링된다.
+- 그림은 각 주차 폴더의 SVG 파일(`week*/images/`), Mermaid 다이어그램, 텍스트 도식으로 그렸다. Mermaid는 GitHub에서 바로 렌더링된다.
 
 ---
 

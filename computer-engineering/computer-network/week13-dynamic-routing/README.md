@@ -22,19 +22,33 @@
 
 ## 핵심 정리
 
+![라우팅 테이블 작성 한 장 치트시트: RIP · OSPF · BGP 비교 및 4단계 작성 공식](images/routing-cheat-sheet.svg)
+
 | 항목 | RIP | OSPF | BGP |
 |---|---|---|---|
 | 분류 | IGP, Distance Vector | IGP, Link State | EGP, Path Vector |
 | 교환 대상 | 이웃 라우터 | 모든 라우터(같은 Area) | 다른 AS(eBGP), 같은 AS 전체(iBGP) |
 | 전송·계층 | UDP 520, 응용 계층 | IP(89), 네트워크 계층 | TCP 179, 응용 계층 |
 | 목적지 주소 | 255.255.255.255 (v2: 224.0.0.9) | 224.0.0.5, 224.0.0.6 | 상대 라우터(유니캐스트 TCP) |
-| 메트릭 | 홉 수(최대 15) | 대역폭(10<sup>8</sup>/bps) | 정책(Local Preference) → AS-PATH 길이 → NEXT-HOP |
+| 메트릭 | 홉 수(직접 연결 0, 최대 15) | 대역폭(10<sup>8</sup>/bps) | 정책(Local Preference) → AS-PATH 길이 → NEXT-HOP |
 | 갱신 | 30초마다 테이블 전체 | 변경 시 변경분만 | 점진적 갱신 |
-| 규모·수렴 | 소규모, 느림 | 대규모, 빠름 | 인터넷 전체 |
+| 규모·수렴 | 소규모, **느림** | 대규모, **빠름** | 인터넷 전체 |
 
-- RIP의 Next Hop은 **그 정보를 보내 준 이웃 인터페이스의 IP**이다. 같은 Next Hop이면 무조건 교체하고, 다른 Next Hop이면 홉 수가 더 작을 때만 교체한다.
-- OSPF는 링크 상태를 모아 토폴로지 DB를 만들고 **Dijkstra**로 최단 경로를 계산한다. 여러 Area로 나눌 때 **Area 0**이 반드시 있어야 하고, 다른 Area는 Area 0에 직접 붙어야 한다.
-- BGP는 네트워크 주소·마스크와 **AS-PATH**, **NEXT-HOP**(다음 AS의 경계 인터페이스 IP)을 전달한다. 비용은 전달하지 않는다. NEXT-HOP은 eBGP에서만 바뀌고 iBGP에서는 그대로이며, 내부 라우터는 IGP 테이블로 NEXT-HOP까지 가는 Next Hop을 찾아 엔트리를 만든다.
+### 라우팅 테이블 칸 채우는 법 & 핵심 규칙
+
+| 라우팅 테이블 칸 | 채우는 법 |
+|---|---|
+| Network · Mask | 목적지 네트워크 주소와 마스크 |
+| Cost | RIP: 중간에 낀 라우터 수(직접 연결 0) / OSPF: 경로상 링크 비용 합 + 목적지 네트워크 링크 비용 / BGP로 받은 경로: **`-`** (환산 불가) |
+| Next Hop | 직접 연결이면 **C**. 아니면 **그 정보를 보내 준 이웃의, 나와 직접 연결된 인터페이스 IP** |
+| Interface | Next Hop이 있는 (또는 네트워크가 붙은) 내 인터페이스 이름 |
+
+- **RIP 갱신 규칙**: 받은 홉 수 + 1 → 없으면 추가 / Next Hop 같으면 **무조건 교체** / Next Hop 다르면 **더 작을 때만** 교체.
+- **관리 거리** (작을수록 우선): Connected 0, Static 1, eBGP 20, OSPF 110, RIP 120, iBGP 200.
+- **OSPF 비용** (10<sup>8</sup> ÷ bps, 소수점 버림, 1 미만은 1): FE 이상 **1**, Ethernet **10**, E1 **48**, T1 **64**, 128k **781**, 64k **1562**, 56k **1785**.
+- **OSPF Area**: 여러 Area로 나눌 때 **Area 0**(백본)이 반드시 있어야 하고, 다른 Area는 Area 0에 직접 붙어야 한다.
+- **BGP 경로를 IGP 테이블에 넣기**: BGP는 네트워크 주소 · 마스크 + **AS-PATH** + **NEXT-HOP**(비용 없음)을 전달한다. NEXT-HOP은 **eBGP에서만** 바뀌고 iBGP에서는 그대로이며, 내부 라우터는 ⚡ **자기 IGP 테이블에서 BGP NEXT-HOP이 속한 네트워크의 줄(Next Hop · Interface)을 그대로 복사**하고 Cost는 `-`로 둔다.
+- **BGP 경로 선택**: ① LOCAL_PREF **높은** 것 ② AS-PATH **짧은** 것 ③ NEXT-HOP까지 IGP 비용 **작은** 것(hot potato).
 
 ---
 

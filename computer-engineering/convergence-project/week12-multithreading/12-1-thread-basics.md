@@ -407,4 +407,63 @@ sequenceDiagram
 
 ---
 
+## 종합 연습문제
+
+### 문제 1. JVM 메모리 영역 · 쓰레드 생성과 종료
+
+> ① JVM 메모리 영역(**Stack · Heap · Method**) 중 멀티쓰레드 환경에서 **쓰레드마다 따로 가지는 영역**과 **모든 쓰레드가 공유하여 동기화 대상이 되는 영역**을 구분해 쓰라.
+> ② `Thread th = new MyThread(); th.run();`의 문제는?
+> ③ `Thread` 상속보다 `Runnable` 구현을 권장하는 이유는?
+> ④ `main` 쓰레드가 작업 쓰레드의 계산 결과를 써야 한다. 무엇을 호출하는가? 작업 쓰레드를 멈추게 하려면?
+
+<details><summary><b>정답 보기</b></summary>
+
+① 따로: **Stack**(지역 변수 · 매개변수), Native Method Stack, PC Register / 공유(동기화 대상): **Heap**(`new`로 만든 객체와 인스턴스 필드), **Method 영역**(`static` 변수)
+② 새 쓰레드가 생기지 않고 **`main` 쓰레드가 `run()`을 일반 메소드처럼 호출**한다. **`th.start()`** 를 써야 한다.
+③ 자바는 **다중 상속이 안 되므로** `Thread`를 상속하면 다른 클래스를 상속할 수 없다.
+④ **`join()`** 으로 끝날 때까지 기다린다. 멈추게 하려면 **`interrupt()`** 나 flag로 **요청**하고, 그 쓰레드가 스스로 `return`한다.
+
+</details>
+
+<details><summary><b>풀이 보기</b></summary>
+
+**① JVM 메모리 영역**
+
+| 영역 | 저장하는 것 | 쓰레드마다? | 동기화 대상? |
+|---|---|:-:|:-:|
+| **Stack** | 지역 변수, 매개변수, 메소드 호출 프레임 | **따로** | X |
+| PC Register · Native Method Stack | 실행 위치, 네이티브 호출 | 따로 | X |
+| **Heap** | `new`로 만든 객체와 그 필드 | **공유** | **O** |
+| **Method 영역** | 클래스 정보, **`static` 변수** | **공유** | **O** |
+
+- 지역 변수는 쓰레드마다 따로라 안전하지만, 지역 변수가 가리키는 **Heap 객체**가 여러 쓰레드에 공유되면 동기화 대상이다.
+
+**② `run()` vs `start()`**: `start()`만이 JVM에게 새 쓰레드(새 Stack)를 만들어 `run()`을 실행하게 요청한다. `run()`을 직접 부르면 `main`의 Stack에서 순차적으로 실행된다.
+
+**③ `Runnable` 권장**: `class MyTask extends Base implements Runnable`처럼 다른 클래스를 상속하면서 쓰레드 작업도 정의할 수 있다.
+
+**④ `join()`과 종료**: `stop()`은 락 · 자원을 정리하지 못해 쓰지 않는다. `interrupt()`로 신호를 보내면 `sleep()` 중 `InterruptedException`을 받아 쓰레드가 스스로 정리하고 `return`한다. 자바 프로그램은 **마지막 일반 쓰레드가 끝날 때** 종료된다.
+
+</details>
+
+### 문제 2. O / X 함정 확인
+
+> 1. `static` 변수는 쓰레드마다 따로 있다.
+> 2. 자바에서 `Thread`의 `start()` 대신 `run()`을 직접 호출하면 새 쓰레드가 생성되지 않고 현재 쓰레드에서 일반 메소드처럼 실행된다.
+
+<details><summary><b>정답 · 풀이 보기</b></summary>
+
+| 1 | 2 |
+|:-:|:-:|
+| **X** | **O** |
+
+| # | 답 | 근거 | 바른 문장 |
+|:-:|:-:|---|---|
+| 1 | X | `static` 변수는 클래스에 하나뿐이며 Method 영역에 있어 모든 쓰레드가 공유한다. | `static` 변수는 **공유**된다. 쓰레드마다 따로 있는 것은 Stack(지역 변수)이다. |
+| 2 | O | 새 쓰레드(새 Stack)를 생성하는 것은 `start()`뿐이다. | |
+
+</details>
+
+---
+
 [🏠 12주차 학습 가이드](README.md) · 다음: [12-2. 쓰레드 동기화 ▶](12-2-thread-synchronization.md)

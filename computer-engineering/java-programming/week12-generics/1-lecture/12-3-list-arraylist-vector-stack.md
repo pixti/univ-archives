@@ -321,9 +321,16 @@ list.add(0, 5);
 System.out.println(list + " " + list.indexOf(30) + " " + list.contains(20));
 ```
 
-<details><summary>풀이</summary>
+<details><summary>풀이 (한 줄씩 따라가기)</summary>
 
-`[5, 10, 30] 2 false` — `remove(1)`은 **1번 위치**를, `remove(Integer.valueOf(40))`은 **값 40**을 지운다.
+**정답**: `[5, 10, 30] 2 false`
+
+| 문장 | 의미 | 리스트 상태 |
+|---|---|---|
+| 생성 | | `[10, 20, 30, 40]` |
+| `remove(1)` | `int` 인자 → **1번 위치**(20) 삭제 | `[10, 30, 40]` |
+| `remove(Integer.valueOf(40))` | 객체 인자 → **값 40** 삭제 | `[10, 30]` |
+| `add(0, 5)` | 0번 위치에 끼워 넣기 (뒤는 밀림) | `[5, 10, 30]` |
 
 </details>
 
@@ -335,9 +342,16 @@ st.push(1); st.push(2); st.push(3);
 System.out.println(st.pop() + " " + st.peek() + " " + st + " " + st.search(1));
 ```
 
-<details><summary>풀이</summary>
+<details><summary>풀이 (한 줄씩 따라가기)</summary>
 
-`3 2 [1, 2] 2` — `pop()`은 꺼내고 지우고, `peek()`은 보기만 한다. `search()`는 맨 위에서부터 1로 시작하는 위치이다.
+**정답**: `3 2 [1, 2] 2`
+
+| 단계 | 실행 | 스택 (오른쪽이 맨 위) | 반환값 |
+|:-:|---|---|---|
+| 1 | `push(1)`, `push(2)`, `push(3)` | `[1, 2, 3]` | |
+| 2 | `pop()` — 맨 위를 **꺼내고 삭제** | `[1, 2]` | `3` |
+| 3 | `peek()` — 맨 위를 **보기만** | `[1, 2]` | `2` |
+| 4 | `search(1)` — 맨 위(2)가 1번, 그 아래(1)가 2번 | `[1, 2]` | `2` |
 
 </details>
 
@@ -421,6 +435,29 @@ int c1 = Collections.frequency(names, "kim");
 int c2 = 0;
 for (String s : names) if (s.equals("kim")) c2++;
 ```
+
+</details>
+
+**10.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+List<Integer> l = new ArrayList<>(List.of(1, 2, 3, 4));
+l.remove(1);
+l.remove(Integer.valueOf(1));
+l.add(0, 9);
+System.out.println(l);
+```
+
+<details><summary>풀이 (한 줄씩 따라가기)</summary>
+
+**정답**: `[9, 3, 4]`
+
+| 문장 | 의미 | 상태 |
+|---|---|---|
+| 생성 | | `[1, 2, 3, 4]` |
+| `remove(1)` | `int` → **1번 위치**(값 2) 삭제 | `[1, 3, 4]` |
+| `remove(Integer.valueOf(1))` | 객체 → **값 1** 삭제 | `[3, 4]` |
+| `add(0, 9)` | 0번 위치에 끼워 넣기 | `[9, 3, 4]` |
 
 </details>
 

@@ -30,21 +30,37 @@
   - 버전 관리는 같은 정보의 여러 버전을 관리하며, 변경 사항과 작성자를 시간순으로 추적한다.
   - 대표적인 버전 관리 시스템은 Git, SVN, Mercurial, Bazaar이며, 가장 많이 쓰이는 것은 Git이다.
 - **VCS의 형태**
-  - Local VCS는 로컬에서만 관리하므로 협업이 불가능하다.
-  - Centralized VCS(SVN)는 중앙 서버에 저장소를 두므로 서버에 문제가 생기면 협업이 불가능하다.
-  - Distributed VCS(Git)는 클라이언트와 서버 모두 저장소를 가지고 동기화하므로 오프라인에서도 작업할 수 있다.
+
+| 형태 | 저장소 위치 | 특징 | 예 |
+|---|---|---|---|
+| **Local VCS** | 로컬 컴퓨터 | 로컬에서만 관리하므로 **협업이 불가능**하다. | — |
+| **Centralized VCS (CVCS)** | 중앙 서버 | 중앙 서버에 저장소를 둔다. 서버 장애 시 **협업이 불가능**하다. | SVN |
+| **Distributed VCS (DVCS)** | 클라이언트 · 서버 모두 | 모든 클라이언트가 저장소 전체(이력 포함)를 복제하므로 **오프라인 작업이 가능**하다. | Git |
+
 - **Git**
   - 2005년 BitKeeper 유료화를 계기로 리누스 토발즈가 리눅스 커널 관리를 위해 만들었다.
   - Git은 로컬 버전 관리 도구이고, GitHub은 Git 저장소를 제공하는 클라우드 서비스이다.
 - **데이터 관리**
   - 기존 VCS는 파일별 차이(델타)를 저장하고, Git은 커밋 시점의 스냅샷을 저장하며 바뀌지 않은 파일은 링크만 저장한다.
   - 데이터는 SHA-1 해시(40자 16진수 체크섬)로 저장하여 무결성을 보장한다.
-- **세 가지 상태와 영역**
-  - 파일은 Modified → Staged → Committed 순서로 상태가 바뀐다.
-  - 각각 Working Directory, Staging Area(Index), .git directory(Repository)에 대응한다.
-- **파일 라이프사이클**
-  - 파일은 Untracked와 Tracked로 나뉘고, Tracked 파일은 Unmodified, Modified, Staged 중 하나의 상태에 있다.
-  - pull은 fetch와 merge를 합친 것이다.
+- **세 가지 상태와 영역** (Modified → Staged → Committed)
+
+| 상태 | 대응 영역 | 설명 |
+|---|---|---|
+| **Modified** | **Working Directory** (워킹 트리) | checkout한 파일을 수정했으나 아직 커밋 대상으로 표시하지 않은 상태 |
+| **Staged** | **Staging Area** (`Index`) | 수정한 파일을 곧 커밋할 대상으로 표시해 둔 상태 |
+| **Committed** | **`.git directory`** (Repository) | 스냅샷이 로컬 데이터베이스에 안전하게 저장된 상태 |
+
+- **파일 라이프사이클과 핵심 용어**
+  - 파일은 Untracked와 Tracked로 나뉘고, Tracked 파일은 Unmodified → Modified → Staged → (Commit) → Unmodified 순환을 반복한다.
+  - `fast-forward`(병합 커밋 없이 포인터만 앞으로 이동), `head`(브랜치 최신 커밋 참조) vs `HEAD`(현재 작업 중인 브랜치 지칭), `rebase`(현재 브랜치를 다른 브랜치의 head로 이동).
+
+### 헷갈리는 용어 비교
+
+| 비교 | 차이 |
+|---|---|
+| `clone` vs `checkout` | `clone`은 원격 저장소 전체를 복제해 새 로컬 저장소를 만들고, `checkout`은 기존 저장소에서 특정 브랜치 · 버전 내용을 워킹 트리로 꺼낸다. |
+| `fetch` vs `pull` | `fetch`는 원격 저장소의 최신 이력만 로컬 저장소로 가져오고, `pull`은 `fetch` 후 현재 브랜치에 `merge`까지 수행한다. |
 - **명령과 상태의 대응** (참고용, 출제 안 됨)
   - Git 설정은 시스템(`/etc/gitconfig`), 사용자(`~/.gitconfig`), 저장소(`.git/config`)의 세 단계로 적용된다.
   - `git add`는 Untracked 파일을 추적하거나 Modified 파일을 Staged로 만들고, `git commit`은 Staged 내용을 저장소에 기록한다.

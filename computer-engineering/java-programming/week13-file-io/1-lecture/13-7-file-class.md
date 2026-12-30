@@ -311,6 +311,51 @@ static long totalSize(File dir) {
 
 ---
 
+## 13주차 핵심 요약 및 함정
+
+### 스트림 계층과 이름 규칙
+
+| 목적 | 바이트 스트림 (`~Stream`) | 문자 스트림 (`~Reader` · `~Writer`) |
+|---|---|---|
+| 최상위 추상 클래스 | `InputStream` · `OutputStream` | `Reader` · `Writer` |
+| 파일 기본 (파일명만) | `FileInputStream` · `FileOutputStream` | `FileReader` · `FileWriter` (기본 인코딩 고정) |
+| 기본형 그대로 저장 | `DataInputStream` · `DataOutputStream` | — |
+| 바이트 ↔ 문자 변환 (인코딩 지정) | — | `InputStreamReader` · `OutputStreamWriter` |
+| 버퍼 | `BufferedInputStream` · `BufferedOutputStream` | `BufferedReader` · `BufferedWriter` |
+| 서식 출력 | — | `PrintWriter` (`println(3.14)` 바로 가능) |
+| 객체 저장 (직렬화) | `ObjectInputStream` · `ObjectOutputStream` | — |
+
+![바이트 스트림과 문자 스트림 계층](images/stream-hierarchy.svg)
+
+- **이름으로 암기하기**: `File~`은 파일명 직접 연결, `Data~` · `Buffered~` · `Object~`는 다른 스트림을 **감싸는** 보조 스트림, `~StreamReader` · `~StreamWriter`는 바이트↔문자 다리(인코딩 지정).
+- **짝 맞추기**: `FileOutputStream` ↔ `FileInputStream`, `OutputStreamWriter` ↔ `InputStreamReader`, `writeInt` ↔ `readInt`. `DataOutputStream`으로 쓴 값은 **쓴 순서 · 같은 타입 그대로** 읽는다.
+
+![스트림 연결](images/stream-chaining.svg)
+
+### 크기 · 인코딩 · 자주 나오는 함정
+
+| 항목 | 핵심 규칙 / 함정 |
+|---|---|
+| `write(int)` · `read()` | `write(int)`는 **하위 1바이트**만 저장. `read()`는 `0~255`, 파일 끝이면 **`-1`** |
+| 255 저장 크기 | 바이트 형태(`writeInt`) **4바이트**, 문자 형태 **3바이트**(MS949/UTF-8) · 유니코드(UTF-16) 기준 6바이트 |
+| `writeChars` vs `writeUTF` | ⚠ **`readChars()`는 없다**(길이 정보가 없어 경계 구분 불가). 문자열 저장은 길이(2바이트) + UTF-8을 쓰는 `writeUTF` / `readUTF` |
+| 자바 `char` & 인코딩 | `char` = 유니코드 **2바이트**. `'가'`는 MS949 2바이트, UTF-8 3바이트. 영문 · 숫자는 둘 다 1바이트 |
+| `getEncoding()` | `OutputStreamWriter` 기본 인코딩 = **`MS949`**(수업 환경, JDK 18+는 `UTF8`). ⚠ `"UTF-8"`을 지정해도 **`UTF8`**(하이픈 없음) 반환 |
+| 한글 깨짐 공식 | **저장 인코딩 ≠ 읽기 인코딩 → 한글 깨짐** (영문 · 숫자는 정상) |
+| `Scanner` 구분자 · 줄바꿈 | `useDelimiter("\\s*또는\\s*")`처럼 앞뒤 공백 포함 필수(`"또는"`만 쓰면 `"1 "` 공백 남아 `InputMismatchException`). ⚠ `nextInt()` 뒤 `nextLine()`은 남은 줄바꿈만 읽어 **빈 문자열** |
+| 버퍼 · `close()` | 버퍼 스트림과 `PrintWriter`는 `close()` · `flush()`를 해야 기록된다. `try (...)`는 연 순서의 **반대**로 자동 닫기(`catch`보다 먼저) |
+| 직렬화 | `Serializable` 구현 + `writeObject` / `readObject`, **`transient` · `static` 필드는 제외**(복원 시 기본값). 미구현 시 `NotSerializableException`(checked) |
+| `File` 클래스 | **경로 정보**일 뿐 내용을 읽고 쓰지 않는다. 없는 경로는 `exists()` · `isFile()` · `isDirectory()` 모두 `false`, `length()`는 `0` |
+
+```text
+writeChars("AB"); writeChars("CD");  →  파일: 00 41 00 42 00 43 00 44  (경계 없음 → readChars() 없음)
+writeUTF("AB");                      →  파일: 00 02 41 42              (길이 2 + "AB" → readUTF() 가능)
+```
+
+> 📝 **13주차 퀴즈 필수 확인**: 빈칸 채우기 (a)\~(o), O/X 3문항(`readChars()` 없음), 실행 결과 3문항(`getEncoding()` · `useDelimiter("\\s*또는\\s*")`) 전체 풀이는 [13주차 퀴즈](../2-quiz/README.md)에 정리되어 있다.
+
+---
+
 [🏠 13주차 학습 가이드](../README.md) · **[📖 강의 노트](13-1-stream-byte-stream.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/files1/README.md) · [📮 과제](../4-assignment/files1/README.md)
 
 [◀ 13-6. 파일 6: 객체 직렬화](13-6-serialization.md) · 다음: [13주차 강의 예제 코드 ▶](code/README.md)

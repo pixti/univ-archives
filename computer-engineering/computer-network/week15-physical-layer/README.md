@@ -23,6 +23,8 @@
 
 ## 핵심 정리
 
+![물리 계층 한 장 치트시트: 주파수 특징 · 맨체스터 · QAM · PCM](images/physical-cheat-sheet.svg)
+
 ```mermaid
 flowchart TD
     P["물리 계층<br/>비트 ↔ 신호"] --> MD["전송 매체"]

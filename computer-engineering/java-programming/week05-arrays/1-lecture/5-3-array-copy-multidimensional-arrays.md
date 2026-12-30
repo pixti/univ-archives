@@ -370,6 +370,61 @@ for (int i = 0; i < src.length; i++)
 
 </details>
 
+**06.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+int[] a = {4, 1, 3};
+int[] b = a;
+int[] c = a.clone();
+Arrays.sort(b);
+c[0] = 9;
+System.out.println(Arrays.toString(a) + " " + Arrays.toString(c) + " " + Arrays.binarySearch(a, 2));
+```
+
+<details><summary>풀이</summary>
+
+`[1, 3, 4] [9, 1, 3] -2` — `b`는 `a`와 같은 배열이라 `Arrays.sort(b)`를 하면 `a`도 정렬된다. `c`는 정렬 전에 복사한 별개의 배열이다. `2`는 `[1, 3, 4]`의 1번 자리에 들어가므로 `-(1) - 1 = -2`를 돌려준다.
+
+</details>
+
+**07.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+int[][] m = new int[3][];
+m[0] = new int[2];
+m[1] = new int[]{1, 2, 3};
+System.out.println(m.length + " " + m[1].length + " " + m[0][1] + " " + m[2]);
+```
+
+<details><summary>풀이</summary>
+
+`3 3 0 null` — `m[2]`는 아직 행 배열을 만들지 않아 `null`이다. 이때 `m[2][0]`에 접근하면 `NullPointerException`이 난다.
+
+</details>
+
+**08.** 정수 10개를 입력받아 배열에 저장하고, 짝수만 입력의 **역순**으로 출력하는 프로그램을 작성하시오.
+
+<details><summary>풀이</summary>
+
+```java
+Scanner sc = new Scanner(System.in);
+int[] a = new int[10];
+for (int i = 0; i < a.length; i++) a[i] = sc.nextInt();
+for (int i = a.length - 1; i >= 0; i--)
+    if (a[i] % 2 == 0) System.out.print(a[i] + " ");
+```
+
+</details>
+
+---
+
+## 5주차 핵심 요약 및 함정
+
+- ⚠ **배열 선언 · 생성 오류**: 선언에 크기 쓰기(`int[3] a;`), 크기와 초기값 동시 지정(`new int[3]{1, 2, 3}`), 2차원 배열 행 크기 생략(`new int[][3]`)은 모두 컴파일 오류이다.
+- ⚠ **공유 vs 복사**: `b = a`는 같은 배열 공유, `a.clone()`은 1차원에서 새 배열이다. 단, **2차원 배열의 `clone()`은 얕은 복사**이므로 행마다 `clone()`해야 깊은 복사가 된다.
+- ⚠ **`Arrays.binarySearch`**: 반드시 **정렬 후** 호출한다. 찾는 값이 없으면 `-(삽입 위치) - 1`을 반환한다.
+- ⚠ **Jagged 배열**: 행마다 길이가 다르므로 안쪽 반복은 반드시 `data[r].length`를 쓰고, 생성하지 않은 행은 `null`이다.
+
 ---
 
 [🏠 5주차 학습 가이드](../README.md) · **[📖 강의 노트](5-1-array-declaration-creation-usage.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)

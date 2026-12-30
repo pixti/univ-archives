@@ -30,7 +30,7 @@ flowchart LR
 ```
 
 - **전파 지연 시간**
-  - t<sub>PLH</sub>는 출력이 Low → High, t<sub>PHL</sub>는 High → Low로 바뀔 때의 지연이다.
+  - t<sub>PLH</sub>는 출력이 Low → High, t<sub>PHL</sub>는 High → Low로 바뀔 때의 지연이며, 평균 전파 지연 시간은 t<sub>pd</sub> = (t<sub>PLH</sub> + t<sub>PHL</sub>) / 2이다.
   - 입력 50% 지점부터 출력 50% 지점까지 잰다. 지연이 짧을수록 높은 주파수에서 동작한다.
 - **전력 소모**
   - P<sub>CC</sub> = V<sub>CC</sub> × I<sub>CC</sub>이다.

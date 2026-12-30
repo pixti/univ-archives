@@ -18,19 +18,61 @@
 
 - **패키지 관리**
   - 패키지 관리는 소프트웨어의 설치, 업데이트, 삭제이며, 핵심은 의존성 문제를 해결하는 것이다.
-  - Debian 계열은 `.deb`를 저수준 `dpkg`, 고수준 `apt`로 관리하고, RedHat 계열은 `.rpm`을 `rpm`과 `yum` · `dnf`로 관리한다.
+
+| 배포판 계열 | 패키지 형식 | 저수준 도구 | 고수준 도구 |
+|---|---|---|---|
+| Debian 계열 (Ubuntu) | `.deb` | `dpkg` (Debian Package) | `apt` (Advanced Package Tool), `apt-get`, `apt-cache` |
+| RedHat 계열 (Fedora, CentOS) | `.rpm` | `rpm` (Red Hat Package Manager) | `yum`, `dnf` (Dandified Yum) |
+| Slackware 계열 (openSUSE) | `.rpm` | `rpm` | `zypper` |
+
 - **아카이브와 압축**
-  - `tar`는 여러 파일을 하나로 묶으며, `c`(생성) · `t`(목록) · `x`(추출) · `r`(추가) · `u`(업데이트) 기능과 `f` · `v` · `z` · `j` 옵션을 조합한다.
+  - `tar`는 여러 파일을 하나로 묶으며, `c`(생성) · `t`(목록) · `x`(추출) · `r`(추가) · `u`(업데이트) 기능과 `f` · `v` · `p` · `z` · `j` 옵션을 조합한다.
   - `gzip` · `bzip2`는 파일을 압축하고 `gunzip` · `bunzip2`로 풀며, `zcat` · `bzcat`으로 내용을 본다.
 - **gcc**
   - `gcc -c`는 컴파일만 하여 `.o`를 만들고, `gcc -o 이름`은 출력 파일 이름을 지정한다. 이름을 생략하면 `a.out`이다.
   - 다중 모듈 프로그램에서 헤더가 서로를 포함하면 오류가 나므로 `#pragma once`나 `#ifndef` · `#define` · `#endif`로 막는다.
 - **make**
   - make는 파일 사이의 의존 관계를 파악하여 필요한 부분만 다시 빌드한다.
-  - makefile은 `대상: 의존파일` 아래 줄에 탭으로 시작하는 명령을 쓰고, `make clean`으로 산출물을 지운다.
+  - makefile은 `대상: 의존파일` 아래 줄에 **반드시 탭(Tab)** 으로 시작하는 명령을 쓰고(공백 사용 시 `missing separator` 오류), `make clean`으로 산출물을 지운다.
 - **gdb**
   - `gcc -g`로 컴파일해야 디버깅 정보가 포함된다.
   - `b`로 중단점을 걸고 `r`로 실행한 뒤, `n`(함수 건너뜀) · `s`(함수 진입) · `c`(다음 중단점까지)로 진행하며 `p` · `display` · `info locals`로 변수를 확인한다.
+
+## 상황별 명령
+
+### 패키지 · 아카이브 · gcc · make
+
+| 하고 싶은 일 | 명령 |
+|---|---|
+| 패키지 목록 갱신 / 설치 / 삭제 / 업그레이드 / 검색 (Ubuntu) | `sudo apt update` / `install` / `remove` / `upgrade` / `apt search 키워드` |
+| `.deb` 파일 직접 설치 | `sudo dpkg -i 파일.deb` |
+| 여러 파일을 tar로 묶기 / 내용 확인 / 풀기 | `tar cvf a.tar 파일들` / `tar tvf a.tar` / `tar xvf a.tar` |
+| tar에 파일 추가 / 수정된 파일 갱신 | `tar rvf a.tar 파일` / `tar uvf a.tar 파일` |
+| 묶으면서 gzip / bzip2 압축 | `tar cvzf a.tar.gz 디렉터리` / `tar cvjf a.tar.bz2 디렉터리` |
+| gzip / bzip2로 압축된 tar 풀기 | `tar xvzf a.tar.gz` / `tar xvjf a.tar.bz2` |
+| 파일 압축 / 해제 / 풀지 않고 내용 보기 (gzip · bzip2) | `gzip` · `gunzip` · `zcat` / `bzip2` · `bunzip2` · `bzcat` |
+| gcc 버전 확인 / 컴파일만(`.o`) / 실행 파일 이름 지정 / 디버깅 정보 포함 | `gcc -v` / `gcc -c a.c` / `gcc -o prog a.c b.c` / `gcc -g -o prog a.c` |
+| makefile로 빌드 / 산출물 정리 / 다른 이름의 makefile 사용 | `make` / `make clean` / `make -f mybuild.mak` |
+
+### gdb 디버깅
+
+| gdb에서 하고 싶은 일 | 명령 |
+|---|---|
+| 소스 보기 / 한 번에 보는 줄 수 바꾸기 (기본 10줄) | `l` (`l main`, `l 줄번호`) / `set listsize n` |
+| 중단점 설정 / 목록 / 삭제 | `b 10`, `b main`, `b +n`, `b -n` / `info b` / `clear 10`, `d` |
+| 실행 / 한 줄 실행 (함수 건너뜀 · 함수 안으로) / 계속 | `r [인수]` / `n` · `s` / `c` |
+| 반복문 빠져나오기 / 함수 끝까지 실행 / 현재 함수 즉시 복귀 | `u` / `finish` / `return` |
+| 변수 값 / 자료형 / 지역 변수 전체 / 멈출 때마다 자동 표시 | `p 변수` (`p 파일::변수`) / `whatis 변수` / `info locals` / `display 변수` |
+| 프로그램 강제 종료 / gdb 종료 | `k` / `quit` |
+
+## 헷갈리는 명령 비교
+
+| 비교 | 차이 |
+|---|---|
+| `tar` vs `gzip` | `tar`는 여러 파일을 **묶고**, `gzip`은 파일 하나를 **압축**한다. 디렉터리는 `tar`로 묶은 뒤 압축한다. |
+| `dpkg` vs `apt` | `dpkg`는 패키지를 실제로 설치하는 **저수준** 도구, `apt`는 **의존성을 해결**하는 고수준 도구이다. |
+| `gcc -c` vs `gcc -o` | `-c`는 컴파일만 하여 `.o`를 만들고, `-o`는 출력 파일 이름을 정한다. |
+| gdb `n` vs `s` | `n`은 함수 호출을 한 줄로 실행하고, `s`는 함수 안으로 들어간다. |
 
 ## 과제 #7: LINUX C/C++ 프로그래밍 실습
 

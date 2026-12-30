@@ -573,9 +573,18 @@ new C();
 new C(5);
 ```
 
-<details><summary>풀이</summary>
+<details><summary>풀이 (한 줄씩 따라가기)</summary>
 
-`P C P5 C5 ` — 자식 생성자에 `super(...)`가 없으면 컴파일러가 `super()`를 넣는다. 부모 생성자가 먼저 실행된다.
+**정답**: `P C P5 C5 `
+
+| 단계 | 실행 | 출력 누적 |
+|:-:|---|---|
+| 1 | `new C()` → `C()` 첫 줄 숨은 `super()` → `P()` 몸체 | `P ` |
+| 2 | `C()` 나머지 몸체 | `P C ` |
+| 3 | `new C(5)` → `C(5)` 첫 줄 `super(5)` → `P(int)` 몸체 | `P C P5 ` |
+| 4 | `C(5)` 나머지 몸체 | `P C P5 C5 ` |
+
+- ⚠ `new C(5)`에서는 `super(x)`를 직접 썼으므로 `P()`가 아니라 `P(int)`만 불린다. 숨은 `super()`는 `super(...)`를 안 썼을 때만 들어간다.
 
 </details>
 
@@ -633,9 +642,19 @@ class Dog extends Animal {
 }
 ```
 
-<details><summary>풀이</summary>
+<details><summary>풀이 (한 줄씩 따라가기)</summary>
 
-`A null D ` — 부모 생성자에서 호출한 `speak()`는 재정의된 `Dog`의 것이 실행되지만(동적 바인딩), 그때는 아직 `Dog`의 필드 초기화(`sound = "멍"`)가 실행되기 전이라 `sound`가 `null`이다.
+**정답**: `A null D `
+
+| 단계 | 실행 | `sound` 값 | 출력 누적 |
+|:-:|---|:-:|---|
+| 1 | `new Dog()` — 메모리 할당, 모든 필드 기본값 | `null` | |
+| 2 | `Dog()` 첫 줄 `super()` → `Animal()` 몸체 | `null` | `A ` |
+| 3 | `Animal()` 안의 `speak()` → 실제 객체 `Dog`의 **`Dog.speak()`** (동적 바인딩) | `null` | `A null ` |
+| 4 | `Animal()` 종료 → `Dog`의 필드 초기화 `sound = "멍"` | `"멍"` | |
+| 5 | `Dog()` 나머지 몸체 | `"멍"` | `A null D ` |
+
+- ⚠ "부모 생성자 안이니까 `Animal.speak()`"라고 보면 `A ... D `로 틀린다. 자식의 필드 초기화는 부모 생성자가 끝난 뒤에 실행된다.
 
 </details>
 
@@ -681,6 +700,60 @@ class Manager extends Employee {
 <details><summary>풀이</summary>
 
 부모가 제공하는 `public` · `protected` getter / setter 메소드를 쓰거나, 자식 생성자에서 `super(값)`으로 부모 생성자에 넘겨 부모가 초기화하게 한다.
+
+</details>
+
+**11.** 다음 두 코드에서 각각 `new B(2);`와 `new C();`의 실행 결과를 쓰시오.
+
+```java
+// ❶
+class A {
+    A()      { this(1); System.out.print("A "); }
+    A(int x) { System.out.print("A" + x + " "); }
+}
+class B extends A {
+    B()      { System.out.print("B "); }
+    B(int y) { this(); System.out.print("B" + y + " "); }
+}
+// new B(2);
+
+// ❷
+class P { P() { System.out.print("P "); } }
+class C extends P {
+    C()      { this(0); System.out.print("C "); }
+    C(int x) { System.out.print("C" + x + " "); }
+}
+// new C();
+```
+
+<details><summary>풀이 (한 줄씩 따라가기)</summary>
+
+- ❶ **`A1 A B B2 `** — `B(2)` → `this()` → `B()`의 숨은 `super()` → `A()` → `this(1)` → `A(1)`. 가장 안쪽부터 출력된다.
+- ❷ **`P C0 C `**
+
+| 단계 | 실행 | 출력 누적 |
+|:-:|---|---|
+| 1 | `C()` 진입 → 첫 줄 `this(0)` (`this`가 있으므로 `super()`는 여기 안 들어감) | |
+| 2 | `C(int)` 진입 → 숨은 `super()` → `P()` | `P ` |
+| 3 | `C(int)` 나머지 | `P C0 ` |
+| 4 | `C()` 나머지 | `P C0 C ` |
+
+- 한 생성자의 첫 줄에는 `this(...)`와 `super(...)` 중 **하나만** 올 수 있으며, `this(...)`로 넘긴 생성자 쪽에서 `super()`가 실행되므로 부모 생성자는 **정확히 한 번** 불린다.
+
+</details>
+
+**12.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+class A { String name() { return "A"; } }
+class B extends A { @Override String name() { return super.name() + "B"; } }
+A x = new B();
+System.out.println(x.name());
+```
+
+<details><summary>풀이</summary>
+
+`AB` — 변수 타입은 `A`이지만 실제 객체가 `B`이므로 `B.name()`이 실행되고(동적 바인딩), `super.name()`이 부모 `A.name()`(`"A"`)을 돌려주어 `"AB"`가 된다. `super.`를 빼면 자기 자신을 무한 호출해 `StackOverflowError`가 난다.
 
 </details>
 

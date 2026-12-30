@@ -329,4 +329,71 @@ for (ClientInfo aClient : cliList) {
 
 ---
 
+## DB 트랜잭션 ↔ 쓰레드 동기화 대조
+
+융합프로젝트 전반부(DB)와 후반부(멀티쓰레드)는 **동시 접근 시 데이터 정합성을 지킨다**는 같은 문제를 서로 다른 계층에서 푼다.
+
+| 개념 | 🗄 DB 파트 (3\~4주차) | 🔌 쓰레드 파트 (12주차) | 연결 포인트 |
+|---|---|---|---|
+| 동시 접근 제어 | 격리성, 격리 수준 ([3-2](../week03-dbcp-transaction/3-2-transaction-and-sql-exception.md#3-격리-수준-isolation-level-)) | 임계 영역, `synchronized` ([12-2](12-2-thread-synchronization.md)) | 같은 문제(동시에 같은 데이터를 바꿈)를 DB와 JVM에서 각각 푼다. |
+| 묶어서 실행 | 원자성, `commit` · `rollback` ([3-2](../week03-dbcp-transaction/3-2-transaction-and-sql-exception.md#4-jdbc로-트랜잭션-관리-auto-commit-)) | 검사 + 변경을 한 lock 안에 | 잔액 검사와 출금을 쪼개면 DB든 쓰레드든 둘 다 깨진다. |
+| 팀 프로젝트 적용 | `SELECT … FOR UPDATE` 행 잠금 ([project](../project/README.md)) | `ClientHandler` 쓰레드마다 커넥션 하나 | 서버가 여러 대여도 지켜지는 쪽은 DB 행 잠금이다. |
+
+---
+
+## 종합 연습문제
+
+### 문제 1. 멀티쓰레드 서버 구조 · 채팅 동기화 · DB 행 잠금
+
+> ① 멀티쓰레드 에코 서버에서 `main` 쓰레드와 작업 쓰레드(`ClientHandler`)가 하는 일은?
+> ② 다중 채팅 서버에서 동기화해야 하는 공유 데이터와 세 가지 작업은?
+> ③ [팀 프로젝트](../project/README.md)는 남은 수량 1개인 리워드에 두 서포터가 동시에 신청하는 문제를 `synchronized`가 아니라 무엇으로 해결했는가? 그 이유는?
+
+<details><summary><b>정답 보기</b></summary>
+
+① `main` 쓰레드는 `while (true)`로 **`accept()`를 반복**하고, 연결마다 통신 소켓을 넘겨 **작업 쓰레드를 생성 · 시작**한다. 작업 쓰레드(`ClientHandler`)는 그 클라이언트와 읽기 · 쓰기를 담당한다.
+② 모든 쓰레드가 공유하는 **클라이언트 목록(`ClientsList`)** 의 **추가 · 삭제 · 전체 전송(검색)**
+③ **DB 행 잠금(`SELECT … FOR UPDATE`)** 을 트랜잭션 안에서 걸었다. `synchronized`는 한 서버 프로세스(JVM) 안의 쓰레드끼리만 막지만, 행 잠금은 **서버가 여러 대여도** 정합성을 지킨다.
+
+</details>
+
+<details><summary><b>풀이 보기</b></summary>
+
+**① 멀티쓰레드 서버 구조**
+
+```java
+ServerSocket ss = new ServerSocket(9000);
+while (true) {
+    Socket s = ss.accept();                    // main 쓰레드: 연결만 수락
+    new Thread(new ClientHandler(s)).start();  // 연결마다 작업 쓰레드를 만들어 넘김
+}
+// ClientHandler.run(): s의 입출력 스트림으로 read/write 반복, 끝나면 s.close()
+```
+
+- `main`이 곧바로 `accept()`로 돌아가므로 한 클라이언트와 대화하는 동안에도 새 연결을 동시에 받을 수 있다.
+
+**② 채팅 서버의 공유 데이터**
+
+| 작업 | 언제 | 동기화하지 않으면 |
+|---|---|---|
+| 목록에 추가 | 클라이언트 접속 | 두 쓰레드가 동시에 추가하면 하나가 유실될 수 있음 |
+| 목록에서 삭제 | 클라이언트 퇴장 | 전송 반복 중 삭제되면 반복이 깨짐(`ConcurrentModificationException`) |
+| 전체 전송 | 메시지 수신 | 위와 같음 |
+
+- 세 메소드를 같은 목록 객체(`this`)로 `synchronized` 해야 한 순간에 하나만 실행된다.
+
+**③ `synchronized` vs `SELECT … FOR UPDATE`**
+
+| 구분 | `synchronized` | `SELECT … FOR UPDATE` |
+|---|---|---|
+| 막는 범위 | 같은 **JVM 안**의 쓰레드 | 같은 **DB**를 쓰는 모든 트랜잭션 (서버 여러 대, 다른 프로그램 포함) |
+| 잠그는 대상 | 자바 객체 | DB의 **행** (해당 리워드만) |
+| 끝나는 시점 | 블록 · 메소드 종료 | 트랜잭션 `commit()` · `rollback()` |
+
+- 팀 프로젝트 흐름: 트랜잭션 시작 → 서포터 행과 리워드 행을 `FOR UPDATE`로 잠금 → 재고 확인 → 차감 · 후원 저장 → 커밋. 다른 트랜잭션은 잠금에서 기다렸다가 재고 0을 확인하고 롤백된다([4-1 트랜잭션 경계 설계](../week04-db-design/4-1-transaction-and-db-design.md#문제-1-트랜잭션-경계-설계-서포터-후원-시나리오) 참고).
+
+</details>
+
+---
+
 [🏠 12주차 학습 가이드](README.md) · [◀ 12-2. 쓰레드 동기화](12-2-thread-synchronization.md)

@@ -264,4 +264,120 @@ Socket closing                        RX Message: Good bye
 
 ---
 
+## 컴퓨터네트워크 원리 ↔ 자바 소켓 대조 (연결 종료)
+
+| 개념 | 🌐 컴퓨터네트워크 (원리) | 🔌 융합프로젝트 (자바 소켓 코드) | 연결 포인트 |
+|---|---|---|---|
+| ★ FIN과 half close | FIN도 순서 번호 1 소비, `FIN_WAIT` · `CLOSE_WAIT`에서 한쪽만 닫힌 상태 ([9-3](../../computer-network/week09-tcp-control/9-3-tcp-flow-control-and-connection.md#연결-종료)) | `shutdownOutput()` = FIN 전송, 상대 `read()` = **−1** (`readLine()` `null`, `readFully()` `EOFException`) | `−1`(EOF)은 "상대의 FIN을 받았다"는 뜻이다. |
+| ★ RST | 비정상 종료 · 모르는 연결에 대한 리셋 ([9-3](../../computer-network/week09-tcp-control/9-3-tcp-flow-control-and-connection.md#연결-리셋-rst)) | RST 수신 시 **`SocketException`**, `SO_LINGER(true, 0)`으로 `close()`하면 RST 전송 ([10-4](10-4-socket-options.md#3-so_linger-소켓-종료-지연)) | FIN = 정상 종료(`−1`/EOF), RST = 비정상 종료(`SocketException`)로 구분한다. |
+
+---
+
+## 종합 연습문제
+
+### 문제 1. 소켓 종료 · Half-Close · 종료 감지
+
+> 클라이언트가 파일을 다 보낸 뒤 서버의 "수신 완료" 응답을 받으려 한다.
+> ① 클라이언트가 파일을 보내고 바로 `close()`하면 어떤 문제가 생기는가?
+> ② 어떻게 해야 하는가? 서버는 파일의 끝을 어떻게 아는가?
+> ③ `shutdownInput()`과 `shutdownOutput()` 중 FIN을 보내는 것은?
+> ④ 상대가 정상 종료(FIN)했을 때 다음 세 메소드의 반환값 또는 발생하는 예외를 쓰라: (가) `InputStream.read()`  (나) `BufferedReader.readLine()`  (다) `DataInputStream.readFully(buf)`. 비정상 종료(RST)일 때는?
+> ⑤ `while (!socket.isClosed()) { ... }`로 상대의 종료를 감지하려는 코드의 문제는?
+
+<details><summary><b>정답 보기</b></summary>
+
+① `close()`는 입력 · 출력을 **모두** 닫으므로 서버의 응답을 **받을 수 없다**(닫힌 소켓에 온 데이터로 RST가 갈 수 있음).
+② 파일을 다 보낸 뒤 **`shutdownOutput()`**(Half-Close)으로 출력만 닫는다. FIN이 가서 서버의 `read()`가 **`−1`(EOF)** 을 반환하므로 서버는 파일의 끝을 안다. 클라이언트는 입력 스트림이 열려 있으므로 응답을 끝까지 읽은 뒤 `close()`한다.
+③ **`shutdownOutput()`**
+④ 정상 종료(FIN): (가) **`−1`**  (나) **`null`**  (다) **`EOFException`** / 비정상 종료(RST): 모두 **`SocketException`**
+⑤ `isClosed()`는 **내가 `close()`를 호출했는지**만 알려 준다. 상대가 끊어도 `false`이므로 반복문이 끝나지 않는다.
+
+</details>
+
+<details><summary><b>풀이 보기</b></summary>
+
+**메소드별 비교**
+
+| 메소드 | 동작 | FIN | 이후 받기 |
+|---|---|:-:|:-:|
+| `close()` | 입력 · 출력 · 소켓 모두 종료 | 보냄 | X |
+| `shutdownOutput()` | 출력만 종료, 송신 버퍼 남은 데이터 전송 후 FIN | **보냄** | **O** |
+| `shutdownInput()` | 입력만 종료, 이후 `read()`는 EOF, 받은 데이터 폐기 | **안 보냄** | X |
+
+**상대 종료 방식별 반환 · 예외**
+
+| 상대의 종료 | 세그먼트 | `read()` | `readLine()` | `readInt()` · `readFully()` |
+|---|:-:|:-:|:-:|:-:|
+| 정상 (`close()` · `shutdownOutput()`) | FIN | **−1** | **`null`** | **`EOFException`** |
+| 비정상 (강제 종료, `SO_LINGER(true, 0)`) | RST | `SocketException` | `SocketException` | `SocketException` |
+
+- `read()` · `readLine()`은 "더 없음"을 특별한 반환값으로 알리고, `readInt()` · `readFully()`는 정해진 바이트를 다 채우지 못하고 끝났으므로 `EOFException`을 던진다.
+- `isConnected()` · `isClosed()`는 로컬 소켓의 이력일 뿐 상대와의 현재 연결 상태가 아니므로, 반복 조건은 반드시 `read()`의 반환값(`−1` · `null`)으로 정한다.
+
+</details>
+
+### 문제 2. [네트워크 연계] 소켓 호출과 TCP 세그먼트 추적
+
+> 클라이언트(ISN `3000`)가 `new Socket(서버, 9000)`으로 서버(ISN `8000`)에 접속한다. 이어서 `"Hello"`(5바이트)를 `write()`하고 `shutdownOutput()`을 호출한다. 서버는 FIN을 받은 뒤 `"OK"`(2바이트)를 보내고 `close()`한다. 데이터 세그먼트는 ACK를 따로 받는다.
+> ① 각 세그먼트의 Seq와 ACK 번호를 순서대로 쓰라.
+> ② 서버의 `accept()`가 리턴되는 시점과 클라이언트의 `new Socket()`이 리턴되는 시점은?
+> ③ 서버의 `read()`가 `−1`을 반환하게 만드는 세그먼트는?
+> ④ `TIME_WAIT`에 들어가는 쪽은?
+
+<details><summary><b>정답 보기</b></summary>
+
+①
+
+| # | 방향 | 소켓 호출 | 세그먼트 | Seq | ACK |
+|:-:|:-:|---|---|:-:|:-:|
+| 1 | C → S | `new Socket()` | SYN | 3000 | - |
+| 2 | S → C | (운영체제) | SYN + ACK | 8000 | 3001 |
+| 3 | C → S | (운영체제) | ACK | 3001 | 8001 |
+| 4 | C → S | `write("Hello")` | 데이터 5바이트 | 3001 | 8001 |
+| 5 | S → C | (운영체제) | ACK | 8001 | 3006 |
+| 6 | C → S | `shutdownOutput()` | FIN | 3006 | 8001 |
+| 7 | S → C | (운영체제) | ACK | 8001 | 3007 |
+| 8 | S → C | `write("OK")` | 데이터 2바이트 | 8001 | 3007 |
+| 9 | C → S | (운영체제) | ACK | 3007 | 8003 |
+| 10 | S → C | `close()` | FIN | 8003 | 3007 |
+| 11 | C → S | (운영체제) | ACK | 3007 | 8004 |
+
+② 클라이언트의 `new Socket()`은 **SYN+ACK(2번)를 받고 ACK(3번)를 보낸 뒤** 리턴한다. 서버의 `accept()`는 핸드셰이크가 끝나 accept 큐에 들어간 연결을 **꺼낼 때** 리턴한다(3번 이후).
+③ **6번 FIN**. 서버가 `"Hello"`를 다 읽은 뒤의 `read()`가 `−1`을 반환한다.
+④ 먼저 FIN을 보낸 **클라이언트** (active close)
+
+</details>
+
+<details><summary><b>풀이 보기</b></summary>
+
+- ⚡ `ACK = 상대 Seq + 소비한 길이`. SYN · FIN은 1, 데이터는 바이트 수, 빈 ACK는 0을 소비한다.
+- 3번 ACK는 빈 ACK이므로 Seq를 소비하지 않아 4번 데이터의 Seq도 그대로 `3001`이다. 5바이트(3001\~3005) → ACK `3006`, 6번 FIN이 `3006`을 소비 → ACK `3007`.
+- 서버는 8001부터 `"OK"` 2바이트(8001\~8002) → ACK `8003`, 10번 FIN이 `8003`을 소비 → ACK `8004`.
+- 6번과 8번 사이가 **Half-Close** 상태이며, 클라이언트는 출력만 닫았으므로 서버의 `"OK"`를 받을 수 있다.
+- `TIME_WAIT`(2 × MSL)는 **먼저 닫은 쪽**이 들어간다. 서버가 먼저 닫는 구조였다면 서버 포트가 `TIME_WAIT`에 남아 재시작 시 `SO_REUSEADDR`이 필요하다([10-4](10-4-socket-options.md#8-so_reuseaddr-주소-재사용)).
+
+</details>
+
+### 문제 3. O / X 함정 확인
+
+> 1. TCP 소켓에서 `shutdownInput()`을 호출하면 상대방에게 FIN 패킷이 전송된다.
+> 2. 상대가 보낸 FIN을 받으면 내 `read()`는 `−1`을 반환한다.
+> 3. `Socket.isConnected()`는 현재 상대방과 네트워크 연결이 살아 있는지 실시간으로 확인하여 반환한다.
+
+<details><summary><b>정답 · 풀이 보기</b></summary>
+
+| 1 | 2 | 3 |
+|:-:|:-:|:-:|
+| **X** | **O** | **X** |
+
+| # | 답 | 근거 | 바른 문장 |
+|:-:|:-:|---|---|
+| 1 | X | 입력을 닫는 것은 내 쪽 결정이라 상대에게 보낼 세그먼트가 없다. | FIN은 **`shutdownOutput()`** 이나 `close()`가 보낸다. |
+| 2 | O | FIN = 정상 종료 = EOF(`−1` / `null` / `EOFException`). RST이면 `SocketException`이다. | |
+| 3 | X | `isConnected()`는 이 소켓이 연결된 **적이 있는지**(이력)를 돌려주므로 상대가 끊어도 `true`로 남는다. | 상대의 종료는 `read()`의 **`−1` · `null` · 예외**로만 알 수 있다. |
+
+</details>
+
+---
+
 [🏠 10주차 학습 가이드](README.md) · [◀ 10-1. 데이터 경계](10-1-data-boundary.md) · 다음: [10-3. 데이터 직렬화 ▶](10-3-serialization-and-packet.md)

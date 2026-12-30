@@ -532,4 +532,215 @@ rs.updateRow();                          // 이때 DB에 UPDATE가 실행된다
 
 ---
 
+## 종합 연습문제
+
+### 문제 1. JDBC 절차와 try-with-resources 자원 해제
+
+> ① JDBC 프로그램의 6단계를 순서대로 쓰고, 자원을 닫는 순서를 쓰라.
+> ② 다음 코드의 출력 순서를 쓰라. (`R`은 생성될 때 `open 이름`, 닫힐 때 `close 이름`을 출력하는 `AutoCloseable` 클래스이다.)
+>
+> ```java
+> try (R r1 = new R("conn"); R r2 = new R("pstmt"); R r3 = new R("rs")) {
+>     System.out.println("body");
+> }
+> ```
+
+<details><summary><b>정답 보기</b></summary>
+
+① 드라이버 로드 → `Connection` 연결 → `Statement`(`PreparedStatement`) 생성 → SQL 실행 → `ResultSet`으로 결과 수신 → 닫기. 닫는 순서는 **`ResultSet` → `Statement` → `Connection`** (연 순서의 역순)
+
+②
+```text
+open conn
+open pstmt
+open rs
+body
+close rs
+close pstmt
+close conn
+```
+
+</details>
+
+<details><summary><b>풀이 보기</b></summary>
+
+**① JDBC 6단계와 각 단계의 코드**
+
+| 단계 | 하는 일 | 코드 | 결과 객체 |
+|:-:|---|---|---|
+| 1 | 드라이버 로드 | `Class.forName("com.mysql.cj.jdbc.Driver")` (JDBC 4.0부터 생략 가능) | |
+| 2 | DB 연결 | `DriverManager.getConnection(url, user, pw)` 또는 `dataSource.getConnection()` | `Connection` |
+| 3 | SQL 문 객체 생성 | `conn.prepareStatement(sql)` | `PreparedStatement` |
+| 4 | SQL 실행 | `pstmt.executeQuery()` / `executeUpdate()` | |
+| 5 | 결과 받기 | `while (rs.next()) { rs.getString(1); … }` | `ResultSet` |
+| 6 | 닫기 | `rs.close()` → `pstmt.close()` → `conn.close()` | |
+
+- 나중에 만든 자원은 먼저 만든 자원에 **의존**한다(`rs`는 `pstmt`로, `pstmt`는 `conn`으로 만든다). 바깥 자원(`conn`)을 먼저 닫으면 안쪽 자원이 쓸 수 없게 되므로 **역순**으로 닫는다.
+
+**② 출력 순서 추적**
+
+| 순서 | 일어나는 일 | 출력 |
+|:-:|---|---|
+| 1 | `r1` 생성 (선언 1번째) | `open conn` |
+| 2 | `r2` 생성 (선언 2번째) | `open pstmt` |
+| 3 | `r3` 생성 (선언 3번째) | `open rs` |
+| 4 | 블록 본문 실행 | `body` |
+| 5 | 블록 종료 → 마지막 선언부터 `close()` | `close rs` |
+| 6 | | `close pstmt` |
+| 7 | | `close conn` |
+
+- try-with-resources는 괄호 안 **선언 순서대로** 만들고, 블록이 끝나면 **선언의 역순**으로 `close()`를 자동 호출한다. 괄호 안 객체는 `AutoCloseable`을 구현해야 한다.
+- 블록에서 **예외가 나도** 먼저 자원을 역순으로 닫은 뒤 catch로 간다. `finally`가 있으면 그다음이다.
+- 커넥션 풀을 쓰면 `conn.close()`는 연결을 끊는 것이 아니라 풀에 **반납**하는 것이다([3-1 커넥션 풀](../week03-dbcp-transaction/3-1-connection-pool.md)).
+
+</details>
+
+### 문제 2. Statement와 SQL 인젝션
+
+> 로그인 코드가 다음과 같다. 사용자가 아이디에 `admin`, 비밀번호에 `' OR '1'='1`을 입력했다.
+>
+> ```java
+> String sql = "SELECT * FROM member WHERE id='" + id + "' AND pw='" + pw + "'";
+> ResultSet rs = stmt.executeQuery(sql);
+> ```
+> ① 실제로 실행되는 SQL은? ② 어떤 문제가 생기는가? ③ `PreparedStatement`로 고친 코드를 쓰라.
+
+<details><summary><b>정답 보기</b></summary>
+
+① `SELECT * FROM member WHERE id='admin' AND pw='' OR '1'='1'`
+
+② WHERE 조건이 `(id='admin' AND pw='') OR '1'='1'`이 되어 **항상 참**이므로, 비밀번호를 몰라도 로그인된다(**SQL 인젝션**).
+
+③
+```java
+String sql = "SELECT * FROM member WHERE id = ? AND pw = ?";
+try (PreparedStatement pstmt = conn.prepareStatement(sql)) {
+    pstmt.setString(1, id);
+    pstmt.setString(2, pw);
+    try (ResultSet rs = pstmt.executeQuery()) {
+        if (rs.next()) { /* 로그인 성공 */ }
+    }
+}
+```
+
+</details>
+
+<details><summary><b>풀이 보기</b></summary>
+
+**① SQL 문자열 만들기**: 문자열 덧셈을 한 조각씩 이어 붙인다.
+
+| 조각 | 내용 |
+|---|---|
+| `"SELECT * FROM member WHERE id='"` | `SELECT * FROM member WHERE id='` |
+| `+ id` | `admin` |
+| `+ "' AND pw='"` | `' AND pw='` |
+| `+ pw` | `' OR '1'='1` ← 입력값의 첫 `'`가 pw 값을 **닫아 버림** |
+| `+ "'"` | `'` ← 입력값 끝의 `'1`과 짝이 됨 |
+| 결과 | `SELECT * FROM member WHERE id='admin' AND pw='' OR '1'='1'` |
+
+**② 조건 해석**: SQL에서 AND가 OR보다 먼저 계산된다.
+
+```text
+WHERE ( id='admin' AND pw='' )  OR  ( '1'='1' )
+        ───── 거짓(비밀번호 틀림) ─────     ── 항상 참 ──
+      → 거짓 OR 참 = 참  → 모든 행이 조회됨 → rs.next()가 true → 로그인 성공
+```
+
+**③ PreparedStatement가 막는 원리**
+
+- `prepareStatement(sql)` 시점에 SQL의 **구조**(`WHERE id = ? AND pw = ?`)가 먼저 확정된다.
+- `setString(2, pw)`로 넣은 `' OR '1'='1`은 "그런 비밀번호"라는 **문자열 값 하나**로 취급된다. 드라이버가 따옴표를 이스케이프하거나 값을 SQL과 따로 보내므로 SQL 문법으로 해석되지 않는다.
+- ⚠ `?` 번호는 **1부터**이다. `pstmt.executeQuery(sql)`처럼 SQL을 다시 넘기면 안 된다(`Statement`에서 물려받은 메소드라 컴파일은 되지만 `SQLException`이 난다). 인자 없는 `executeQuery()`를 쓴다.
+
+</details>
+
+### 문제 3. PreparedStatement 조회 빈칸
+
+> JDBC `PreparedStatement`로 회원을 조회하는 코드의 빈칸 ①\~④를 채우라.
+>
+> ```java
+> String sql = "SELECT id, name FROM member WHERE id = ①";
+> try (PreparedStatement pstmt = conn.prepareStatement(sql)) {
+>     pstmt.②(1, "user1");
+>     try (ResultSet rs = pstmt.③()) {
+>         if (rs.④()) {
+>             System.out.println(rs.getString("name"));
+>         }
+>     }
+> }
+> ```
+
+<details><summary><b>정답 · 풀이 보기</b></summary>
+
+① **`?`**  ② **`setString`**  ③ **`executeQuery`**  ④ **`next`**
+
+| 빈칸 | 답 | 판단 근거 |
+|:-:|---|---|
+| ① | `?` | 값이 들어갈 자리는 **자리 표시자**로 둔다. 따옴표로 감싸지 않는다(`'?'`는 문자 그대로가 됨). |
+| ② | `setString` | 넣는 값 `"user1"`이 문자열이다. 첫 인자 `1`은 첫 번째 `?`(번호는 **1부터**). |
+| ③ | `executeQuery` | `SELECT`는 결과 표를 돌려받으므로 `ResultSet`을 반환하는 메소드. |
+| ④ | `next` | 커서는 처음에 첫 행 **앞(BOF)** 에 있다. `next()`가 다음 행으로 옮기고 행이 있으면 `true`. |
+
+- 결과가 한 행이면 `if (rs.next())`, 여러 행이면 `while (rs.next())`로 읽는다.
+
+</details>
+
+### 문제 4. SQL 실행 메소드
+
+> 빈칸에 알맞은 메소드와 반환형을 쓰라.
+>
+> | SQL | 메소드 | 반환형 | 반환값의 의미 |
+> |---|---|---|---|
+> | `SELECT * FROM board` | (가) | (나) | 조회 결과 |
+> | `UPDATE board SET title = ? WHERE id = ?` | (다) | (라) | (마) |
+> | 종류를 모르는 SQL | (바) | (사) | (아) |
+
+<details><summary><b>정답 보기</b></summary>
+
+| (가) | (나) | (다) | (라) | (마) | (바) | (사) | (아) |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| `executeQuery` | `ResultSet` | `executeUpdate` | `int` | 적용된 행 수 | `execute` | `boolean` | true면 ResultSet이 있음 |
+
+</details>
+
+<details><summary><b>풀이 보기</b></summary>
+
+| 메소드 | 쓰는 SQL | 반환 | 반환값 사용 예 |
+|---|---|---|---|
+| `executeQuery()` | **SELECT** (결과 행이 있는 SQL) | `ResultSet` | `while (rs.next()) { … }` |
+| `executeUpdate()` | **INSERT · UPDATE · DELETE** (+ CREATE 등 DDL은 0) | `int` (적용된 행 수) | `if (n == 1) 성공` |
+| `execute()` | 아무 SQL (종류를 모를 때) | `boolean` | true → `getResultSet()`, false → `getUpdateCount()` |
+
+- ⚡ 외우는 법: 결과를 **조회(Query)** 하면 `ResultSet`, 데이터를 **바꾸면(Update)** 바뀐 행 수(`int`).
+- `execute()`가 `false`를 반환하는 것은 **실패가 아니라** "결과가 `ResultSet`이 아니다"(UPDATE 등)라는 뜻이다. 실패는 `SQLException`으로 알린다.
+- ⚠ `executeQuery`로 INSERT를, `executeUpdate`로 SELECT를 실행하면 `SQLException`이 난다. `UPDATE`가 `0`을 반환하면 조건에 맞는 행이 없었다는 뜻이며 예외는 나지 않는다.
+
+</details>
+
+### 문제 5. O / X 함정 확인
+
+> 1. JDBC 4.0 이상에서는 `Class.forName()`으로 드라이버를 명시적으로 로드하지 않아도 자동으로 등록된다.
+> 2. `rs.getString(0)`은 첫 번째 열을 읽는다.
+> 3. `PreparedStatement`의 `?` 자리 번호는 0부터 시작한다.
+> 4. `ResultSet`의 커서는 처음에 첫 번째 행에 있다.
+> 5. `executeUpdate()`는 `ResultSet`을 돌려준다.
+
+<details><summary><b>정답 · 풀이 보기</b></summary>
+
+| 1 | 2 | 3 | 4 | 5 |
+|:-:|:-:|:-:|:-:|:-:|
+| **O** | **X** | **X** | **X** | **X** |
+
+| # | 답 | 근거 | 바른 문장 |
+|:-:|:-:|---|---|
+| 1 | O | JDBC 4.0(Java 6)부터 드라이버 jar 안의 서비스 등록 정보를 `ServiceLoader`가 읽어 자동 등록한다. | |
+| 2 | X | JDBC의 열 번호 · `?` 번호는 SQL 관례를 따라 **1부터** 센다. 0을 넣으면 `SQLException`이 난다. | `rs.getString(1)`이 첫 번째 열을 읽는다. |
+| 3 | X | `?` 번호도 1부터이다(`pstmt.setString(1, …)`). | `?` 번호는 **1부터** 시작한다. |
+| 4 | X | 커서는 처음에 첫 행 **앞(BOF)** 에 있다. | 읽기 전에 반드시 **`next()`** 를 먼저 부른다. |
+| 5 | X | `executeUpdate()`는 INSERT · UPDATE · DELETE용이다. | `executeUpdate()`는 적용된 **행 수(`int`)** 를 돌려준다. |
+
+</details>
+
+---
+
 [🏠 2주차 학습 가이드](README.md) · 다음: [2-2. MVC 모델 (DAO · DTO · Service · View) ▶](2-2-mvc-dao-dto.md)

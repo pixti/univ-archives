@@ -2,7 +2,7 @@
 
 [🏠 13주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/13-1-stream-byte-stream.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/files1/README.md) · **[📮 과제](../files1/README.md)**
 
-[◀ 13주차 과제 · files1](../files1/README.md) · 다음: [자바프로그래밍 시험 대비 정리 ▶](../../../exam-review.md)
+[◀ 13주차 과제 · files1](../files1/README.md) · [🏠 자바프로그래밍](../../../README.md)
 
 | 파일 | 내용 |
 |---|---|
@@ -292,4 +292,4 @@ tmp/data2.txt can read.
 
 [🏠 13주차 학습 가이드](../../README.md) · [📖 강의 노트](../../1-lecture/13-1-stream-byte-stream.md) · [💻 예제 코드](../../1-lecture/code/README.md) · [📝 퀴즈](../../2-quiz/README.md) · [🧪 실습](../../3-practice/files1/README.md) · **[📮 과제](../files1/README.md)**
 
-[◀ 13주차 과제 · files1](../files1/README.md) · 다음: [자바프로그래밍 시험 대비 정리 ▶](../../../exam-review.md)
+[◀ 13주차 과제 · files1](../files1/README.md) · [🏠 자바프로그래밍](../../../README.md)

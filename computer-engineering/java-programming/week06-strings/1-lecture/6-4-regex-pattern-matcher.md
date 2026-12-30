@@ -400,6 +400,56 @@ if (m2.find()) System.out.println(m2.group() + " " + m2.group(1) + " " + m2.star
 
 </details>
 
+**10.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+String s = "Java Programming";
+System.out.println(s.indexOf("a", 2) + " " + s.substring(5, 8).toUpperCase()
+        + " " + s.replace("a", "") + " " + s.split(" ")[1].charAt(0));
+```
+
+<details><summary>풀이</summary>
+
+`3 PRO Jv Progrmming P` — `indexOf("a", 2)`는 2번 인덱스부터 찾고(`3`), `substring(5, 8)`은 5\~7번(`"Pro"`), `replace`는 모든 `a`를 지운 새 문자열을 돌려준다.
+
+</details>
+
+**11.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+StringBuilder sb = new StringBuilder("12345");
+sb.insert(2, "ab").deleteCharAt(0).reverse();
+String t = "x";
+t.concat("y");
+System.out.println(sb + " " + sb.length() + " " + t);
+```
+
+<details><summary>풀이</summary>
+
+`543ba2 6 x` — `sb`는 제자리에서 `"12ab345"` → `"2ab345"` → `"543ba2"`로 바뀐다. 반면 `String`은 불변이므로 `t.concat("y")`는 새 문자열을 돌려주고 `t`는 `"x"` 그대로이다.
+
+</details>
+
+**12.** 다음 식의 값을 쓰시오.
+
+`"abc".matches("[a-c]{3}")`, `"A12".matches("[A-Z][0-9]+")`, `"a12".matches("[A-Z][0-9]+")`
+
+<details><summary>풀이</summary>
+
+`true`, `true`, `false`
+
+</details>
+
+---
+
+## 6주차 핵심 요약 및 함정
+
+- ⚠ **문자열 비교는 항상 `equals()`**: `==`는 참조(주소) 비교이므로 `new String("hi") == "hi"`는 `false`이다.
+- ⚠ **`String`은 불변(immutable)**: `s.trim();`이나 `t.concat("y");`만 호출하고 결과를 받지 않으면 원본 변수는 바뀌지 않는다.
+- ⚠ **`substring(a, b)` 범위**: `a`부터 **`b - 1`**까지(끝 인덱스 `b`는 미포함)이다. 범위를 벗어나면 `StringIndexOutOfBoundsException`.
+- ⚠ **`StringBuilder` vs `String`**: `StringBuilder`는 자기 자신을 수정하므로 반환값을 다시 대입하지 않아도 내용이 바뀐다.
+- ⚠ **정규식 이스케이프와 일치 범위**: 자바 문자열 안에서는 `\d`, `\s`, `\.`를 `\\d`, `\\s`, `\\.`처럼 두 번 쓴다. `matches()`는 전체 일치, `find()`는 부분 탐색이다.
+
 ---
 
 [🏠 6주차 학습 가이드](../README.md) · **[📖 강의 노트](6-1-string-creation-comparison-search-manipulation.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)

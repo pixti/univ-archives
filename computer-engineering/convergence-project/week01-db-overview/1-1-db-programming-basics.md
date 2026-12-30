@@ -367,4 +367,28 @@ String url = "jdbc:mysql://localhost/mydb?characterEncoding=utf8&serverTimezone=
 
 ---
 
+## 종합 연습문제
+
+### 문제 1. JDBC 기본 흐름과 드라이버 로드
+
+> ① JDBC 프로그램이 DB에 접속해 조회하고 종료하기까지의 6단계를 순서대로 쓰고, 자원을 닫는 순서를 쓰라.
+> ② 다음 O / X 문항을 판단하라.
+> 1. JDBC 4.0 이후에는 `Class.forName()`을 생략해도 드라이버가 자동으로 등록된다.
+> 2. `Class.forName()`을 생략한 경우에도 `catch (ClassNotFoundException e)` 블록은 그대로 두어야 한다.
+
+<details><summary><b>정답 · 풀이 보기</b></summary>
+
+① **JDBC 6단계**: 드라이버 로드 → `Connection` 연결 → `Statement`(`PreparedStatement`) 생성 → SQL 실행 → `ResultSet`으로 결과 수신 → 닫기. 닫는 순서는 연 순서의 **역순**(`ResultSet` → `Statement` → `Connection`)이다. (상세 코드와 `try-with-resources` 실행 추적은 [2-1 JDBC 프로그래밍](../week02-jdbc-mvc/2-1-jdbc-programming.md#종합-연습문제) 참고)
+
+② **1: O / 2: X**
+
+| # | 답 | 근거 |
+|:-:|:-:|---|
+| 1 | O | JDBC 4.0(Java 6)부터 드라이버 jar 안의 서비스 설정 파일(`META-INF/services/java.sql.Driver`)을 `ServiceLoader`가 읽어 자동 등록한다. |
+| 2 | X | `try` 블록에서 던질 일이 없는 checked 예외(`ClassNotFoundException`)를 `catch`하면 컴파일 오류가 난다. `Class.forName()`을 지우면 해당 `catch`도 함께 지운다. |
+
+</details>
+
+---
+
 [🏠 1주차 학습 가이드](README.md) · 다음 주차: [2주차 JDBC 프로그래밍과 MVC 모델 ▶](../week02-jdbc-mvc/README.md)

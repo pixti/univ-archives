@@ -9,22 +9,7 @@
 | 🗄 **DB 프로그래밍** | 1 \~ 5 | MySQL, JDBC, MVC 계층(DAO · DTO · Service · View), 커넥션 풀(DBCP), 트랜잭션, DB 설계, MyBatis |
 | 🔌 **네트워크 프로그래밍** | 6 \~ 12 | 프로토콜 설계, 자바 IO 스트림, 소켓, TCP 클라이언트 · 서버, UDP, 데이터 경계 · 직렬화 · 소켓 옵션, 멀티쓰레드 |
 
-> 💡 네트워크 프로그래밍 파트는 같은 폴더의 [컴퓨터네트워크](../computer-network/README.md) 과목과 이어진다. 컴퓨터네트워크에서 배운 TCP · UDP · 포트 · 연결 관리를 자바 소켓으로 직접 구현하는 수업이라, 노트마다 관련된 컴퓨터네트워크 노트로 링크를 걸어 두었다.
-
-## 📌 기말고사 대비: [여기서 시작](final-exam/README.md)
-
-> ⏱ **시험 직전이면 [컴퓨터네트워크 · 융합프로젝트 한 파일 요약](../final-exam-cram.md)부터 본다.** 두 과목의 핵심 규칙, 계산 예시, RIP + BGP 예제, OX 함정을 한 파일에 모았다.
-
-DB 프로그래밍(1\~5주차)과 네트워크 프로그래밍(6\~12주차) 전 범위의 핵심 규칙, 유형별 문제, 실전 모의고사를 모았다.
-
-| # | 문서 | 핵심 범위 |
-|:-:|---|---|
-| 1 | [DB 프로그래밍](final-exam/1-db-programming.md) | JDBC, `PreparedStatement`, DBCP, 트랜잭션 · 격리 수준, DB 설계, MyBatis |
-| 2 | [소켓 기초](final-exam/2-socket-basics.md) | 프로토콜 · TLV, IO 스트림, 포트 · 엔디안, `ServerSocket` · 큐, UDP |
-| 3 | [데이터 경계 · 옵션 · 멀티쓰레드](final-exam/3-boundary-options-thread.md) | 바이트 스트림과 길이 헤더, Half-Close, 직렬화, 소켓 옵션, `synchronized` |
-| 4 | [**실전 모의고사**](final-exam/4-mock-exam.md) | O/X · 코드/빈칸 · 서술/설계 24문항 |
-
-- 🔗 [컴퓨터네트워크 ↔ 융합프로젝트 연결 학습 지도](../final-exam-bridge.md)
+> 💡 네트워크 프로그래밍 파트는 같은 폴더의 [컴퓨터네트워크](../computer-network/README.md) 과목과 이어진다. 컴퓨터네트워크에서 배운 TCP · UDP · 포트 · 연결 관리를 자바 소켓으로 직접 구현하는 수업이라, 노트마다 관련된 컴퓨터네트워크 노트로 링크를 걸고 원리 ↔ 자바 소켓 대조와 연습문제를 함께 정리해 두었다.
 
 ## 표시
 
@@ -85,7 +70,6 @@ flowchart LR
 ```
 convergence-project/
 ├── README.md                     과목 가이드 (이 문서)
-├── final-exam/                   기말고사 대비 (단원별 문제 · 풀이 · 모의고사)
 ├── week06-socket-overview/
 │   ├── README.md                 주차 가이드 (노트 목록, 핵심 정리, 예제 코드)
 │   ├── 6-1-....md                노트 (주제 단위)

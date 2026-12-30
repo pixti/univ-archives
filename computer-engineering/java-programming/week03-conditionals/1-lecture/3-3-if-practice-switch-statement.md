@@ -491,6 +491,34 @@ switch (day) {
 
 </details>
 
+**12.** 다음 코드를 실행한 뒤 `score`의 값을 쓰시오.
+
+```java
+String s = "B";
+int score = 0;
+switch (s) {
+    case "A": score += 10;
+    case "B": score += 5;
+    case "C": score += 1; break;
+    default: score = -1;
+}
+```
+
+<details><summary>풀이</summary>
+
+`6` — `case "B"`부터 시작해 `break`를 만날 때까지 아래로 흘러간다(fall-through: `5 + 1 = 6`).
+
+</details>
+
+---
+
+## 3주차 핵심 요약 및 함정
+
+- ⚠ **조건식은 `boolean`만 가능**: `if (x = 5)`는 대입식(`int`)이라 컴파일 오류(정답은 `==`).
+- ⚠ **세미콜론과 `else` 짝짓기**: `if (cond); { ... }`처럼 조건 뒤에 `;`을 붙이면 빈 문장이 실행되고 블록은 무조건 실행된다. `else`는 중괄호가 없으면 **가장 가까운 `if`**와 짝을 이룬다.
+- ⚠ **조건 검사 순서(논리 오류)**: `score >= 60`을 `score >= 90`보다 먼저 쓰면 95점도 D로 걸린다. 좁은 조건(높은 점수)부터 검사한다.
+- ⚠ **switch 함정**: 처음 한 번만 점프하고 `break`가 없으면 아래 `case`까지 계속 실행된다(fall-through). `long` · `double` · `boolean`은 switch 식으로 쓸 수 없다.
+
 ---
 
 [🏠 3주차 학습 가이드](../README.md) · **[📖 강의 노트](3-1-if-statement.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)

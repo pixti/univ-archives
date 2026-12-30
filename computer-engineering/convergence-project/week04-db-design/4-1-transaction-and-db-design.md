@@ -551,4 +551,103 @@ CREATE TABLE image_file (
 
 ---
 
+## 종합 연습문제
+
+### 문제 1. 트랜잭션 경계 설계 (서포터 후원 시나리오)
+
+> 서포터가 리워드를 후원할 때 ① `funding` 테이블에 `INSERT`하고, ② `reward` 테이블의 잔여 수량을 `UPDATE`해야 한다. 두 작업을 각각 `FundingDAO`와 `RewardDAO`가 담당할 때, 각 DAO가 내부에서 `ds.getConnection()`을 따로 호출하면 어떤 문제가 생기며 어떻게 고쳐야 하는지 설명하고, 고친 Service 코드를 쓰라.
+
+<details><summary><b>정답 · 풀이 보기</b></summary>
+
+- **문제점**: 트랜잭션은 **커넥션 단위**로 묶인다. 두 DAO가 각자 `Connection`을 얻으면 서로 다른 트랜잭션이 되므로, ① `INSERT`가 이미 커밋된 뒤 ② `UPDATE`가 실패해도 ①을 롤백할 수 없어 데이터가 어긋난다(원자성 위반).
+- **해결책**: **Service 계층**에서 커넥션을 하나만 빌려 `setAutoCommit(false)`로 두고, **같은 `conn`을 두 DAO 메소드에 넘긴다**. 모두 성공하면 `commit()`, 예외면 `rollback()`, 끝나면 `setAutoCommit(true)` 복구 후 `close()`로 풀에 반납한다.
+
+**실패 흐름 비교** (잔여 수량 0인 리워드에 후원)
+
+| 단계 | 각 DAO가 따로 연결 | Service가 연결 하나를 넘김 |
+|:-:|---|---|
+| 1 | FundingDAO: conn A로 `INSERT` → autoCommit이라 **즉시 커밋** | `INSERT` (아직 커밋 안 됨) |
+| 2 | RewardDAO: conn B로 `UPDATE` → 수량 부족으로 실패 | `UPDATE` 실패 → 예외 |
+| 3 | conn B만 롤백 가능, conn A의 `INSERT`는 **이미 반영** | `rollback()` → `INSERT`까지 **함께 취소** |
+| 결과 | 수량은 그대로인데 후원 기록만 남음 (원자성 위반) | 아무 일도 없었던 상태 |
+
+```java
+public void fund(Funding f, long rewardId) throws SQLException {
+    try (Connection conn = ds.getConnection()) {
+        conn.setAutoCommit(false);                    // 트랜잭션 시작
+        try {
+            fundingDAO.insert(conn, f);               // 같은 conn
+            rewardDAO.decreaseStock(conn, rewardId);  // 같은 conn
+            conn.commit();                            // 둘 다 성공
+        } catch (SQLException e) {
+            conn.rollback();                          // 하나라도 실패하면 모두 취소
+            throw e;
+        } finally {
+            conn.setAutoCommit(true);                 // 풀에 돌려줄 때 기본값으로 복구
+        }
+    }                                                 // close() = 풀에 반납
+}
+```
+
+- 두 서포터가 동시에 마지막 1개를 신청하는 동시성 문제는 이 트랜잭션 안에서 `SELECT … FOR UPDATE`로 리워드 행을 잠가 막는다([12-3 멀티쓰레드 서버](../week12-multithreading/12-3-multithreaded-servers.md#종합-연습문제)).
+
+</details>
+
+### 문제 2. DB 설계 (FK 위치 · N:M · 인조키)
+
+> ① 회원(`member`)과 게시글(`board`)은 1:N이다. FK는 어느 테이블에 두고 이름은 무엇으로 하는가? (회원의 PK는 `member_id`)
+> ② 학생과 강의는 N:M이다. 어떻게 테이블을 만드는가?
+> ③ 주민등록번호가 유일하더라도 PK로 쓰지 않고 인조키를 쓰는 이유는?
+
+<details><summary><b>정답 보기</b></summary>
+
+① **`board`(N 쪽)** 에 `member_id`라는 이름으로 둔다.
+② 학생과 강의 사이에 **중간 테이블**(예: 수강 `enrollment(enrollment_id, student_id, lecture_id, …)`)을 두어 1:N 두 개로 푼다.
+③ 비즈니스 값은 바뀔 수 있다(보안 정책으로 저장 금지 등). 인조키는 의미가 없어 **비즈니스 변경에 유연**하다.
+
+</details>
+
+<details><summary><b>풀이 보기</b></summary>
+
+**① 1:N에서 FK 위치**
+
+```text
+member (1)                       board (N)
+┌───────────┬──────┐            ┌──────────┬────────┬───────────┐
+│ member_id │ name │            │ board_id │ title  │ member_id │ ← FK (PK와 같은 이름)
+├───────────┼──────┤            ├──────────┼────────┼───────────┤
+│ 1         │ kim  │ ◀───────── │ 10       │ 안녕   │ 1         │
+│           │      │ ◀───────── │ 11       │ 질문   │ 1         │
+└───────────┴──────┘            └──────────┴────────┴───────────┘
+```
+
+- 1:N의 FK는 항상 **"다(N)" 쪽**에 둔다. 반대로 `member`에 `board_id`를 두면 한 칸에 여러 값이 들어가 다중값(정규화 위반)이 된다.
+- ★ PK와 FK의 이름을 **같게** 한다.
+
+**② N:M**: 어느 쪽에 FK를 두어도 다중값이 생기므로 중간 테이블을 만들어 `student 1:N enrollment N:1 lecture`로 푼다. 이때 복합 PK(식별 관계)보다 **인조키 PK를 이용한 비식별 관계**를 권장한다.
+
+**③ 인조키**: 주민등록번호 같은 자연키는 정책이 바뀌면 저장 금지나 형식 변경이 생길 수 있고, PK가 바뀌면 참조하는 모든 FK를 고쳐야 한다. 의미 없는 일련번호(`BIGINT AUTO_INCREMENT`)는 비즈니스 변경의 영향을 받지 않는다.
+
+</details>
+
+### 문제 3. O / X 함정 확인
+
+> 1. 1:N 관계의 FK는 1 쪽 테이블에 둔다.
+> 2. Service에서 커넥션을 넘겨받은 DAO 메소드는 작업이 끝나면 `conn.close()`를 호출해야 한다.
+
+<details><summary><b>정답 · 풀이 보기</b></summary>
+
+| 1 | 2 |
+|:-:|:-:|
+| **X** | **X** |
+
+| # | 답 | 근거 | 바른 문장 |
+|:-:|:-:|---|---|
+| 1 | X | 1 쪽에 두면 한 칸에 여러 값이 들어가야 한다(정규화 위반). | 1:N 관계의 FK는 **N 쪽**에 둔다. |
+| 2 | X | DAO가 커넥션을 닫으면 같은 트랜잭션의 다음 DAO 작업과 `commit()`/`rollback()`을 실행할 수 없다. | 커넥션을 받은 DAO는 `PreparedStatement`만 닫고, `conn.close()`는 커넥션을 얻은 **Service**가 한다. |
+
+</details>
+
+---
+
 [🏠 4주차 학습 가이드](README.md) · 다음 주차: [5주차 SQL 매퍼 MyBatis ▶](../week05-mybatis/README.md)

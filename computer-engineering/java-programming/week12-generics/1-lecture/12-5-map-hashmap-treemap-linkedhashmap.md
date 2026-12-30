@@ -343,9 +343,16 @@ tm.put("b", 2); tm.put("a", 1); tm.put("b", 3);
 System.out.println(tm + " " + tm.get("c") + " " + tm.getOrDefault("c", 0) + " " + tm.containsKey("a"));
 ```
 
-<details><summary>풀이</summary>
+<details><summary>풀이 (한 줄씩 따라가기)</summary>
 
-`{a=1, b=3} null 0 true` — 같은 키로 `put`하면 값이 바뀐다. 없는 키의 `get`은 `null`이다.
+**정답**: `{a=1, b=3} null 0 true`
+
+| 문장 | 처리 | 맵 (키 정렬) |
+|---|---|---|
+| `put("b", 2)` | 새 키 | `{b=2}` |
+| `put("a", 1)` | 새 키 | `{a=1, b=2}` |
+| `put("b", 3)` | **같은 키 → 값 덮어쓰기** | `{a=1, b=3}` |
+| `get("c")` / `getOrDefault("c", 0)` | 없는 키 | `null` / `0` |
 
 </details>
 
@@ -383,6 +390,55 @@ for (String w : words) {
 - `LinkedHashMap`: 추가한 순서, 키는 `hashCode()` · `equals()`
 
 </details>
+
+**05.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+List<Integer> list = new ArrayList<>(List.of(3, 1, 4, 1, 5));
+Set<Integer> set = new TreeSet<>(list);
+Map<Integer, Integer> freq = new TreeMap<>();
+for (int v : list) freq.put(v, freq.getOrDefault(v, 0) + 1);
+list.remove(Integer.valueOf(1));
+System.out.println(list + " " + set + " " + freq);
+```
+
+<details><summary>풀이</summary>
+
+`[3, 4, 1, 5] [1, 3, 4, 5] {1=2, 3=1, 4=1, 5=1}` — `remove(Integer.valueOf(1))`은 **처음 나오는** 값 `1` 하나만 지운다. `TreeSet`은 중복 제거 + 정렬, `TreeMap`은 키 오름차순으로 빈도를 저장한다.
+
+</details>
+
+**06.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+Map<String, Integer> m = new HashMap<>();
+m.put("a", 1); m.put("b", 2); m.put("a", 3);
+System.out.println(m.size() + " " + m.get("a") + " " + new TreeMap<>(m));
+```
+
+<details><summary>풀이</summary>
+
+`2 3 {a=3, b=2}` — `"a"` 키에 `put`을 다시 하면 새 항목이 생기지 않고 값만 `3`으로 덮어씌워져 크기는 `2`이다.
+
+</details>
+
+---
+
+## 12주차 핵심 요약 및 함정
+
+- **지네릭 핵심**:
+  - ⚠ **기본형 불가**: `ArrayList<int>` ❌ → `ArrayList<Integer>`, `int[]`는 `T[]`에 못 넘김 → `Integer[]`.
+  - 지네릭 메소드: `public static <T> void f(T[] a)` — `<T>`는 반환형 **앞**. 크기 비교는 `<T extends Comparable<T>>` + `compareTo()`. ⚠ `max(6, 3.52)`는 `Integer`와 `Double`이라 컴파일 오류.
+  - **불공변 & 와일드카드 (PECS)**: `List<Integer>`는 `List<Number>`의 자식이 아니다. 꺼내 읽기는 `? extends`, 넣기는 `? super`. `new T[]` 불가 → `(T[]) new Object[n]`.
+- **컬렉션 핵심**:
+  - ⚠ `list.remove(1)` = **1번 위치**, `list.remove(Integer.valueOf(1))` = **값 1** (처음 것 하나만 삭제). `add(i, v)`는 끼워 넣기(크기 +1), `set(i, v)`는 바꾸기.
+  - `Stack` = LIFO(`push` · `pop` · `peek`), `Queue` = FIFO(`offer` · `poll`), `PriorityQueue` = **작은 값부터**(`println(pq)`는 정렬 순서가 아님, `poll()`로 확인).
+  - `Set`은 중복 불가, `Map`은 **같은 키로 `put`하면 값 덮어쓰기**. `Hash~` 순서 없음 / `Linked~` 넣은 순서 / `Tree~` 정렬 순서.
+  - ⚠ `HashSet` · `HashMap`에 직접 만든 객체를 넣으면 **`hashCode()`와 `equals()`를 함께** 재정의.
+  - ⚠ **반복 중 삭제**: for-each 안에서 `list.remove()`하면 `ConcurrentModificationException` → 반드시 `Iterator`의 **`it.remove()`** 사용.
+  - `Comparable`(`compareTo`, 클래스 자신의 기본 기준) vs `Comparator`(`compare`, 외부 기준).
+
+> ⚡ **컬렉션 출력 문제 푸는 법**: 문장마다 **리스트 · 맵 상태를 한 줄씩 새로 적는다**(`[10, 20, 30]` → `[10, 30]` …). 인덱스를 묻는 문제는 상태 아래에 `0 1 2 3` 번호를 붙여 두면 실수가 줄어든다.
 
 ---
 

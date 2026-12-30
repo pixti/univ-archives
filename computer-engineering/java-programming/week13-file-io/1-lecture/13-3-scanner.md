@@ -337,6 +337,45 @@ try (BufferedReader br = new BufferedReader(new FileReader("nums.txt"))) {
 
 </details>
 
+**10.** 다음 코드를 실행한 뒤 `n`, `a`, `b`의 값을 쓰시오.
+
+```java
+Scanner sc = new Scanner("10\nhello world\n");
+int n = sc.nextInt();
+String a = sc.nextLine();
+String b = sc.next();
+```
+
+<details><summary>풀이</summary>
+
+`n = 10`, `a = ""`(10 뒤의 줄바꿈 `\n`만 읽음), `b = "hello"`
+
+</details>
+
+**11.** 텍스트 파일 `nums.txt`의 각 줄에 정수가 하나씩 들어 있다. 합계와 평균을 출력하고, 숫자가 아닌 줄은 건너뛰는 프로그램을 작성하시오.
+
+<details><summary>풀이</summary>
+
+```java
+int sum = 0, cnt = 0;
+try (BufferedReader br = new BufferedReader(new FileReader("nums.txt"))) {
+    String line;
+    while ((line = br.readLine()) != null) {
+        try {
+            sum += Integer.parseInt(line.trim());
+            cnt++;
+        } catch (NumberFormatException e) {
+            // 숫자가 아닌 줄은 건너뛴다
+        }
+    }
+} catch (IOException e) {
+    e.printStackTrace();
+}
+System.out.println("합계 : " + sum + ", 평균 : " + (cnt == 0 ? 0 : (double) sum / cnt));
+```
+
+</details>
+
 ---
 
 [🏠 13주차 학습 가이드](../README.md) · **[📖 강의 노트](13-1-stream-byte-stream.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/files1/README.md) · [📮 과제](../4-assignment/files1/README.md)

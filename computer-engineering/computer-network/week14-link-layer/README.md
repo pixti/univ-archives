@@ -24,6 +24,8 @@
 
 ## 핵심 정리
 
+![링크 계층 · 무선 MAC · VLAN · L4/L7 한 장 치트시트](images/link-cheat-sheet.svg)
+
 ```mermaid
 flowchart TD
     L["링크 계층<br/>이웃한 두 장치 사이의 프레임 전달"] --> E["오류 검출<br/>패리티, CRC"]

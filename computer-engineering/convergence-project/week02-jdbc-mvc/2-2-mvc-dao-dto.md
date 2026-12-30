@@ -338,4 +338,26 @@ src/main/java/org/example/
 
 ---
 
+## 종합 연습문제
+
+### 문제 1. MVC 계층과 싱글톤 · 의존성 주입 (O / X)
+
+> 1. 싱글톤 패턴 대신 `main`에서 DAO · Service 객체를 한 번만 만들어 생성자로 주입해 공유하는 방식을 사용한다.
+> 2. View 계층은 DAO를 직접 호출해 데이터를 조회한 뒤 화면에 출력한다.
+
+<details><summary><b>정답 · 풀이 보기</b></summary>
+
+| 1 | 2 |
+|:-:|:-:|
+| **O** | **X** |
+
+| # | 답 | 근거 |
+|:-:|:-:|---|
+| 1 | O | 싱글톤은 전역 상태라 의존 관계가 숨고 테스트 · 교체가 어려워 안티패턴으로 여긴다. `main`에서 DAO · Service를 한 번만 만들어 생성자로 넘기는(의존성 주입) 방식으로 공유한다. |
+| 2 | X | View는 DTO만 받아 출력할 뿐 DAO를 모른다(계층을 건너뛰지 않는다). 요청은 `Main`(Controller) → `Service` → `DAO` → `DB` 순으로 흐른다. |
+
+</details>
+
+---
+
 [🏠 2주차 학습 가이드](README.md) · [◀ 2-1. JDBC 프로그래밍](2-1-jdbc-programming.md) · 다음 주차: [3주차 커넥션 풀과 트랜잭션 ▶](../week03-dbcp-transaction/README.md)

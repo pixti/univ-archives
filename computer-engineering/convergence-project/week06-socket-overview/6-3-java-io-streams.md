@@ -530,4 +530,85 @@ while ((data = br.readLine()) != null) {   // 끝이면 null
 
 ---
 
+## 종합 연습문제
+
+### 문제 1. IO 스트림 분류와 `read()` / `readLine()` 동작
+
+> ① 다음 스트림을 **바이트/문자**, **기반/보조**로 분류하라: `FileInputStream`, `BufferedInputStream`, `InputStreamReader`, `BufferedReader`, `DataOutputStream`, `ObjectOutputStream`
+> ② 다음 코드의 출력은?
+>
+> ```java
+> InputStream in = new ByteArrayInputStream(new byte[]{65, 66});
+> System.out.println(in.read() + " " + in.read() + " " + in.read());
+> BufferedReader br = new BufferedReader(new StringReader("Hello\r\nWorld"));
+> System.out.println(br.readLine() + "|" + br.readLine() + "|" + br.readLine());
+> ```
+> ③ 소켓에서 `read()`가 `−1`을 반환하면 무슨 뜻이고, 응용은 무엇을 해야 하는가?
+
+<details><summary><b>정답 보기</b></summary>
+
+①
+
+| 스트림 | 데이터 | 기능 |
+|---|:-:|:-:|
+| `FileInputStream` | 바이트 | 기반 |
+| `BufferedInputStream` | 바이트 | 보조 |
+| `InputStreamReader` | 바이트 → 문자 변환 | 보조 |
+| `BufferedReader` | 문자 | 보조 |
+| `DataOutputStream` | 바이트 | 보조 |
+| `ObjectOutputStream` | 바이트 | 보조 |
+
+②
+```text
+65 66 -1
+Hello|World|null
+```
+
+③ **상대방이 연결을 끊었다**(FIN을 받음)는 뜻이다. 나도 `close()`한다.
+
+</details>
+
+<details><summary><b>풀이 보기</b></summary>
+
+**① 분류 기준**
+- **바이트 / 문자**: 이름이 `…Stream`이면 바이트, `…Reader` · `…Writer`이면 문자. `InputStreamReader`는 바이트 스트림을 문자 스트림으로 바꾸는 다리 역할이다.
+- **기반 / 보조**: 생성자에 입출력 대상(파일 이름, 배열, 소켓 스트림의 원천)을 직접 받으면 기반, 다른 스트림을 받으면 보조이다. 보조 스트림은 단독으로 쓸 수 없고 기반 스트림에 연결한다.
+
+**② 출력 추적**
+
+| 호출 | 남은 데이터 | 반환 |
+|---|---|---|
+| `in.read()` 1번째 | `{65, 66}` | **65** (`'A'`의 코드) |
+| `in.read()` 2번째 | `{66}` | **66** |
+| `in.read()` 3번째 | 없음 | **−1** (끝) |
+| `br.readLine()` 1번째 | `Hello\r\nWorld` | **`Hello`** (`\r\n`은 제거됨) |
+| `br.readLine()` 2번째 | `World` | **`World`** (구분자 없이 끝났어도 남은 내용을 한 줄로) |
+| `br.readLine()` 3번째 | 없음 | **`null`** |
+
+- `read()`가 `byte`가 아니라 `int`(0\~255)를 반환하는 이유는 데이터 `255`(`0xFF`)와 끝(`−1`)을 구분하기 위해서이다.
+
+**③** 데이터가 없는데도 `read()`가 리턴하는 유일한 경우가 연결 종료이다. 상대의 **FIN**이 응용 계층에 `−1`(`readLine()`은 `null`)로 전달된다.
+
+</details>
+
+### 문제 2. O / X 함정 확인
+
+> 1. 보조 스트림은 단독으로 파일을 읽을 수 있다.
+> 2. `BufferedReader.readLine()`이 돌려준 문자열에는 줄 끝의 `\n`이 포함되어 있다.
+
+<details><summary><b>정답 · 풀이 보기</b></summary>
+
+| 1 | 2 |
+|:-:|:-:|
+| **X** | **X** |
+
+| # | 답 | 근거 | 바른 문장 |
+|:-:|:-:|---|---|
+| 1 | X | 보조 스트림은 데이터 원천(파일 · 소켓)을 모르고 버퍼 · 형 변환 같은 기능만 더한다. | 보조 스트림은 **기반 스트림에 연결해야** 쓸 수 있다. |
+| 2 | X | `readLine()`은 줄 구분자(`\r\n`, `\n`)를 떼고 돌려준다. 그래서 보낼 때 `"\n"`을 직접 붙이거나 `newLine()`을 부른다. | 반환 문자열에는 줄 구분자가 **포함되지 않는다**. |
+
+</details>
+
+---
+
 [🏠 6주차 학습 가이드](README.md) · [◀ 6-2. 프로토콜 설계](6-2-protocol-design.md) · 다음: [6-4. 소켓 기초 ▶](6-4-socket-basics.md)

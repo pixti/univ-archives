@@ -514,6 +514,52 @@ for-each에는 첨자가 없어 몇 번째 원소인지 알 수 없다. 위치�
 
 </details>
 
+**11.** 다음 코드를 실행한 뒤 `count`의 값을 쓰시오.
+
+```java
+int count = 0;
+for (int i = 1; i <= 20; i++) {
+    if (i % 3 == 0) continue;
+    if (i > 10) break;
+    count++;
+}
+```
+
+<details><summary>풀이</summary>
+
+`7` — 1\~10 중 3의 배수(3, 6, 9)를 건너뛴 7개(1, 2, 4, 5, 7, 8, 10)를 세고 `i = 11`에서 `break`로 종료한다.
+
+</details>
+
+**12.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+for (int i = 1; i <= 4; i++) {
+    for (int j = 1; j <= i; j++) System.out.print(j);
+    System.out.println();
+}
+```
+
+<details><summary>풀이</summary>
+
+```text
+1
+12
+123
+1234
+```
+
+</details>
+
+---
+
+## 4주차 핵심 요약 및 함정
+
+- ⚠ **`break`와 증감식**: `break`를 만나면 `for` 문의 증감식도 실행되지 않고 즉시 반복문을 빠져나온다.
+- ⚠ **`while`에서의 `continue`**: `while` 문에서 반복 변수를 바꾸는 문장이 `continue` 아래에 있으면 건너뛰어져 무한 반복이 된다(`for` 문은 증감식으로 이동).
+- ⚠ **for-each 변수는 복사본**: `for (int v : arr) v = 0;`처럼 변수를 바꿔도 원본 배열은 바뀌지 않는다.
+- ⚠ **반복 변수의 범위**: `for (int i = 0; ...)` 안에서 선언한 `i`는 반복문이 끝나면 사라진다.
+
 ---
 
 [🏠 4주차 학습 가이드](../README.md) · **[📖 강의 노트](4-1-while-loop.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)

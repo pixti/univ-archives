@@ -363,4 +363,120 @@ flowchart TD
 
 ---
 
+## 종합 연습문제
+
+### 문제 1. 임계 영역과 출금 동기화
+
+> 다음 코드에서 두 쓰레드가 같은 `Withdraw` 객체(`r`)로 만들어졌다.
+>
+> ```java
+> class Account {
+>     int balance = 1000;
+>     void withdraw(int money) {
+>         if (balance >= money) {
+>             try { Thread.sleep(1000); } catch (Exception e) {}
+>             balance -= money;
+>         }
+>     }
+> }
+> class Withdraw implements Runnable {
+>     Account acc = new Account();
+>     public void run() {
+>         while (acc.balance > 0) {
+>             int money = (int)(Math.random() * 3 + 1) * 100;
+>             acc.withdraw(money);
+>             System.out.println("balance:" + acc.balance);
+>         }
+>     }
+> }
+> // main: Runnable r = new Withdraw(); new Thread(r).start(); new Thread(r).start();
+> ```
+> ① 잔액이 음수가 될 수 있는 이유는?
+> ② 임계 영역은 어디이고 어떻게 고치는가?
+> ③ `main`에서 `new Thread(new Withdraw())`로 쓰레드를 두 개 만들면 동기화가 필요한가?
+
+<details><summary><b>정답 보기</b></summary>
+
+① 한 쓰레드가 `if (balance >= money)`를 **통과한 뒤 출금하기 전에** 다른 쓰레드가 끼어들어 먼저 출금하기 때문이다. 예: 잔액 100원에서 두 쓰레드가 모두 `100 >= 100`을 통과 → 둘 다 100원을 빼 **−100**.
+② `withdraw()`의 **검사 + 출금** 전체가 임계 영역이다. `synchronized void withdraw(int money)`로 바꾸거나 블록을 `synchronized (this) { ... }`로 감싼다.
+③ **필요 없다.** `Withdraw` 객체가 둘이므로 `Account`도 둘이 되어 공유하는 객체가 없다.
+
+</details>
+
+<details><summary><b>풀이 보기</b></summary>
+
+**① 잔액이 음수가 되는 순서** (잔액 100, 두 쓰레드 모두 100원 출금)
+
+| 시점 | 쓰레드 A | 쓰레드 B | `balance` |
+|:-:|---|---|:-:|
+| 1 | `if (100 >= 100)` → 통과 | | 100 |
+| 2 | `sleep(1000)` | | 100 |
+| 3 | | `if (100 >= 100)` → 통과 (A가 아직 안 뺌) | 100 |
+| 4 | | `sleep(1000)` | 100 |
+| 5 | `balance -= 100` | | 0 |
+| 6 | | `balance -= 100` | **−100** |
+
+**②** `if`만 잠그거나 `balance -= money`만 잠그면 검사와 변경 사이에 여전히 끼어들 수 있다. **검사 + 변경 전체**를 하나의 `synchronized`로 묶어야 한다.
+
+**③** `Runnable` 객체 **하나**로 `Thread`를 여러 개 만들면 그 필드(`acc`)를 공유한다. `new Withdraw()`를 두 번 하면 각자 별개의 `Account`를 쓰므로 공유 자원이 없다.
+
+</details>
+
+### 문제 2. `synchronized`와 객체 락 함정 (서술 · 코드 추적)
+
+> 아래 코드에서 두 쓰레드 `t1`, `t2`가 동시에 `inc()`를 10,000번씩 호출한다. 이 코드가 기대값 `20000`을 보장하는지 판단하고, 이유와 올바른 수정 방법을 쓰라.
+>
+> ```java
+> class Counter {
+>     static int count = 0;
+>     synchronized void inc() {
+>         count++;
+>     }
+> }
+> // main:
+> Thread t1 = new Thread(() -> { Counter c1 = new Counter(); for (int i = 0; i < 10000; i++) c1.inc(); });
+> Thread t2 = new Thread(() -> { Counter c2 = new Counter(); for (int i = 0; i < 10000; i++) c2.inc(); });
+> t1.start(); t2.start();
+> t1.join();  t2.join();
+> ```
+
+<details><summary><b>정답 보기</b></summary>
+
+- **보장 여부**: **보장하지 않는다**. 실행할 때마다 20000보다 작은 값이 나올 수 있다.
+- **이유**: 인스턴스 메소드의 `synchronized`는 **`this` 객체의 락**을 잡는다. `t1`은 `c1`의 락을, `t2`는 `c2`의 락을 잡으므로 서로 기다리지 않는다. 그런데 `count`는 `static`이라 Method 영역에서 **하나를 공유**하므로 경쟁 조건이 생긴다.
+- **수정 방법** (둘 중 하나):
+  1. `inc()`를 **`static synchronized void inc()`** 로 바꾸어 클래스 락(`Counter.class`)을 쓰게 한다(또는 `synchronized (Counter.class) { count++; }`).
+  2. `Counter` 객체를 **하나만 만들어** `t1`과 `t2`가 같은 인스턴스를 공유하게 한다.
+
+</details>
+
+<details><summary><b>풀이 보기</b></summary>
+
+`count++`는 한 줄이지만 **읽기 → 더하기 → 쓰기** 세 단계이다. 두 쓰레드가 서로 다른 락(`c1`, `c2`)을 잡고 동시에 `count`(예: 5)를 읽으면 둘 다 6을 써서 증가 1번이 사라진다.
+
+**어떤 락을 잡는가**
+
+| 코드 | 잡는 락 | `t1`과 `t2`가 서로 기다리는가 |
+|---|---|:-:|
+| `synchronized void inc()` + 객체 `c1`, `c2` | `c1`, `c2` (다른 락) | **X** |
+| `synchronized void inc()` + 객체 하나 `c` | `c` (같은 락) | **O** |
+| `static synchronized void inc()` | `Counter.class` (클래스에 하나) | **O** |
+| `synchronized (Counter.class) { count++; }` | `Counter.class` | **O** |
+
+- ⚡ 판단 순서: ① 공유 데이터가 어디 있는가(`static` → Method 영역 공유) → ② 각 쓰레드가 잡는 락은 무엇인가 → ③ 락이 같은가. `join()`은 `main`이 끝난 뒤 결과를 읽게 할 뿐 쓰레드 간 경쟁을 막지 않는다.
+
+</details>
+
+### 문제 3. O / X 함정 확인
+
+> 1. `synchronized` 메소드끼리는 객체가 달라도 서로 기다린다.
+
+<details><summary><b>정답 · 풀이 보기</b></summary>
+
+**X** — `synchronized` 인스턴스 메소드는 `this`의 락을 잡는다. 객체가 다르면 락도 다르므로 **같은 객체**일 때만 서로 기다린다.
+
+</details>
+
+---
+
 [🏠 12주차 학습 가이드](README.md) · [◀ 12-1. 쓰레드 기초](12-1-thread-basics.md) · 다음: [12-3. 멀티쓰레드 서버 ▶](12-3-multithreaded-servers.md)

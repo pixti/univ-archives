@@ -301,7 +301,7 @@ try (FileInputStream in = new FileInputStream("a.txt");
 
 </details>
 
-**02.** 다음 코드를 실행한 뒤 `a.out`을 `FileInputStream`의 `read()`로 4번 읽은 값을 쓰시오.
+**02.** 다음 코드를 실행한 뒤 `a.out`을 `FileInputStream`의 `read()`로 5번 읽은 값을 쓰시오.
 
 ```java
 FileOutputStream out = new FileOutputStream("a.out");
@@ -312,11 +312,19 @@ out.write(300);
 out.close();
 ```
 
-<details><summary>풀이</summary>
+<details><summary>풀이 (하위 1바이트 추적)</summary>
 
-`65`, `255`, `0`, `44`
+**정답**: `65`, `255`, `0`, `44`, `-1`
 
-`write(int)`는 맨 끝 1바이트만 저장하고 `read()`는 0\~255로 돌려준다. -1은 `11111111` → 255, 256은 `1 00000000` → 0, 300은 300 - 256 = 44이다.
+`write(int b)`는 4바이트 중 **맨 끝 1바이트(하위 8비트)**만 저장하고, `read()`는 0\~255(파일 끝은 `-1`)로 돌려준다.
+
+| 호출 | 2진수 (오른쪽 8비트만 저장) | 저장되는 1바이트 | `read()` 값 |
+|---|---|---|:-:|
+| `write(65)` | `0100 0001` | `0x41` | `65` |
+| `write(-1)` | `1111 … 1111 1111` | `0xFF` | `255` |
+| `write(256)` | `1 0000 0000` | `0x00` | `0` |
+| `write(300)` | `1 0010 1100` (300 − 256 = 44) | `0x2C` | `44` |
+| (5번째 읽기) | 파일 끝 (EOF) | — | **`-1`** |
 
 </details>
 
@@ -383,14 +391,21 @@ try (R a = new R("x")) { throw new IllegalStateException(); }
 catch (IllegalStateException e) { System.out.println("catch"); }
 ```
 
-<details><summary>풀이</summary>
+<details><summary>풀이 (단계별 추적)</summary>
+
+**정답**
 
 ```text
 open-a open-b body close-b close-a
 open-x close-x catch
 ```
 
-자원은 연 순서의 반대로 닫히고, 예외가 나면 자원을 먼저 닫은 뒤 `catch`가 실행된다.
+| 단계 | 첫 번째 `try` | 두 번째 `try` |
+|:-:|---|---|
+| 1 | 자원 `a` 생성 → `open-a` | 자원 `x` 생성 → `open-x` |
+| 2 | 자원 `b` 생성 → `open-b` | 본문에서 예외 발생 |
+| 3 | 본문 → `body` | **`catch`보다 먼저** 자원 닫기 → `close-x` |
+| 4 | **연 순서의 반대**로 닫기 → `close-b`, `close-a` | `catch` → `catch` |
 
 </details>
 
@@ -424,6 +439,20 @@ try (DataInputStream d = new DataInputStream(new FileInputStream(f))) {
 
 1. `close()`를 깜빡해도 블록이 끝나면 자동으로 닫힌다(예외가 나도).
 2. `finally` 안에서 다시 `try-catch`로 `close()`를 감싸는 긴 코드가 필요 없어 짧고 읽기 쉽다.
+
+</details>
+
+**11.** `DataOutputStream`으로 다음 데이터를 차례로 썼을 때 각 파일의 크기와 읽는 메소드 순서를 쓰시오.
+
+1. `writeInt(1)`, `writeDouble(2.0)`, `writeBoolean(true)`, `writeUTF("자바")`
+2. `writeInt(7)`, `writeChar('A')`, `writeUTF("AB")`
+
+<details><summary>풀이</summary>
+
+1. **21바이트** — `int`(4) + `double`(8) + `boolean`(1) + `writeUTF("자바")`(길이 정보 2 + 한글 2자 × UTF-8 3바이트 = 8) = `21` / 읽기: `readInt()` → `readDouble()` → `readBoolean()` → `readUTF()`
+2. **10바이트** — `int`(4) + `char`(2) + `writeUTF("AB")`(길이 정보 2 + 영문 2바이트 = 4) = `10` / 읽기: `readInt()` → `readChar()` → `readUTF()`
+
+- ⚠ `writeChars("AB")`였다면 4바이트이고 `readChars()`는 **없으므로** `readChar()`를 두 번 불러야 한다.
 
 </details>
 

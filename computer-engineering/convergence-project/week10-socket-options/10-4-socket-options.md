@@ -400,4 +400,96 @@ commSocket.setSoTimeout(5000);
 
 ---
 
+## 컴퓨터네트워크 원리 ↔ 자바 소켓 옵션 1:1 대조
+
+| 개념 | 🌐 컴퓨터네트워크 (원리) | 🔌 융합프로젝트 (소켓 옵션) | 연결 포인트 |
+|---|---|---|---|
+| 버퍼 크기 | 수신 버퍼 크기가 `rwnd`의 상한 | `SO_RCVBUF` · `SO_SNDBUF` (연결 **전** 설정) | 버퍼 크기는 3-way 핸드셰이크 때 알리므로 `connect()` · `bind()` 전에 정한다. |
+| 작은 데이터 모으기 | 지연 ACK ([9-2](../../computer-network/week09-tcp-control/9-2-tcp-reliable-transfer.md#지연-ack-delayed-ack)) | **Nagle** 알고리즘, `TCP_NODELAY = true`이면 끔 | 지연 ACK와 Nagle이 겹치면 지연이 커진다. |
+| ★ RST | 비정상 종료 · 리셋 ([9-3](../../computer-network/week09-tcp-control/9-3-tcp-flow-control-and-connection.md#연결-리셋-rst)) | `SO_LINGER(true, 0)` → `close()` 시 버퍼 버리고 RST 전송 | RST를 받은 쪽은 `SocketException`이 발생한다. |
+| ★ TIME_WAIT | 먼저 닫은 쪽이 `2 × MSL` 대기 ([9-3](../../computer-network/week09-tcp-control/9-3-tcp-flow-control-and-connection.md#time_wait과-자원-반납)) | 서버 재시작 시 `Address already in use` → **`SO_REUSEADDR`** | 서버가 먼저 `close()`하면 서버 포트가 `TIME_WAIT`에 남는다. |
+| Keep-alive | 연결 유지 타이머: 7200초 무통신 → 75초 간격 9번 probe ([9-3](../../computer-network/week09-tcp-control/9-3-tcp-flow-control-and-connection.md#2-tcp-타이머의-종류)) | **`SO_KEEPALIVE`** | 같은 TCP 연결 유지 타이머를 켜는 옵션이다. |
+| ⚠ 타이머 이름 주의 | **RTO** = TCP 내부 재전송 타이머 (`S + 4D`, [9-2](../../computer-network/week09-tcp-control/9-2-tcp-reliable-transfer.md)) | **`SO_TIMEOUT`** = 응용의 `read()` · `accept()` 대기 한도 | 이름이 비슷하지만 **완전히 다르다**. |
+
+**⚡ 헷갈리는 기본값 짝**
+
+| 옵션 | 기본값 | 반대로 바꾸려면 |
+|---|---|---|
+| `TCP_NODELAY` | `false` (Nagle **켬**) | `setTcpNoDelay(true)` → Nagle **끔** |
+| `SO_TIMEOUT` | `0` (**무한** 대기) | `setSoTimeout(ms)` → 시간 초과 시 `SocketTimeoutException` |
+
+---
+
+## 종합 연습문제
+
+### 문제 1. 소켓 옵션 5종과 설정 시점
+
+> ① 다음 상황에 알맞은 소켓 옵션 이름과 자바 설정 메소드를 쓰라.
+> (가) 실시간 게임에서 Nagle 알고리즘을 꺼서 작은 데이터를 모으지 않고 즉시 보내고 싶다.
+> (나) 서버를 재시작했더니 `Address already in use`(`TIME_WAIT`)로 같은 포트에 bind할 수 없다.
+> (다) 상대가 응답하지 않아도 `read()`나 `accept()`에서 10초 이상 기다리지 않게 하고 싶다.
+> (라) 두 시간 동안 아무 통신이 없을 때 상대가 살아 있는지 확인하고 싶다.
+> (마) `close()`할 때 송신 버퍼의 데이터를 버리고 `RST`를 보내 즉시 강제 종료하고 싶다.
+> ② 다음 소켓의 올바른 옵션 설정 시점을 쓰라.
+> (가) 클라이언트 `Socket`  (나) 서버 대기 `ServerSocket`  (다) 서버 통신 `Socket`
+
+<details><summary><b>정답 보기</b></summary>
+
+①
+
+| (가) | (나) | (다) | (라) | (마) |
+|---|---|---|---|---|
+| `TCP_NODELAY`<br/>`setTcpNoDelay(true)` | `SO_REUSEADDR`<br/>`setReuseAddress(true)` | `SO_TIMEOUT`<br/>`setSoTimeout(10000)` | `SO_KEEPALIVE`<br/>`setKeepAlive(true)` | `SO_LINGER`<br/>`setSoLinger(true, 0)` |
+
+② (가) 빈 `new Socket()` 후 **`connect()` 전**  (나) 빈 `new ServerSocket()` 후 **`bind()` 전**  (다) **`accept()` 반환 직후**
+
+</details>
+
+<details><summary><b>풀이 보기</b></summary>
+
+**① 핵심어로 옵션 고르기**
+- 즉시 · 실시간 · 작은 데이터 · Nagle 끔 → **`TCP_NODELAY`**
+- 재시작 · `Address already in use` · `TIME_WAIT` → **`SO_REUSEADDR`**
+- 제한 시간 · 무한 대기 방지 · `SocketTimeoutException` → **`SO_TIMEOUT`**
+- 2시간 무통신 · 생존 확인 · probe → **`SO_KEEPALIVE`**
+- `close()` 시 버퍼 버림 · 강제 종료 · RST → **`SO_LINGER(true, 0)`** (`(true, n)`이면 최대 n초 대기 후 닫음)
+
+**② 설정 시점의 원리**
+
+| 소켓 | 만드는 방법 | 설정 시점 | 이유 |
+|---|---|---|---|
+| 클라이언트 | `new Socket()` → 옵션 → `connect(addr)` | **`connect()` 전** | `connect()`가 핸드셰이크를 하며 버퍼 크기 등을 교환 |
+| 서버 대기 | `new ServerSocket()` → 옵션 → `bind(port)` | **`bind()` 전** | `SO_REUSEADDR`는 `bind()`할 때 검사됨 |
+| 서버 통신 | `Socket s = ss.accept();` → 옵션 | **`accept()` 직후** | 통신 소켓은 `accept()`가 만들어 주므로 그 전에는 대상이 없음 |
+
+- ⚠ `new Socket(host, port)`나 `new ServerSocket(port)`는 생성자 안에서 바로 연결/바인딩하므로 연결 전 옵션을 줄 틈이 없다. `ServerSocket`은 `SO_TIMEOUT`, `SO_REUSEADDR`, `SO_RCVBUF` 3가지만 지원한다.
+
+</details>
+
+### 문제 2. O / X 함정 확인
+
+> 1. `TCP_NODELAY`의 기본값은 `false`이며, 이는 Nagle 알고리즘을 쓴다는 뜻이다.
+> 2. `SO_TIMEOUT` 시간이 지나면 `read()`는 `−1`을 반환한다.
+> 3. `SO_TIMEOUT`은 TCP 재전송 타이머(RTO)의 값을 바꾸는 옵션이다.
+> 4. `SO_KEEPALIVE`를 켜면 TCP의 연결 유지 타이머가 동작한다.
+> 5. 서버 통신 소켓의 옵션은 `accept()` 직후에 설정한다.
+
+<details><summary><b>정답 · 풀이 보기</b></summary>
+
+| 1 | 2 | 3 | 4 | 5 |
+|:-:|:-:|:-:|:-:|:-:|
+| **O** | **X** | **X** | **O** | **O** |
+
+| # | 답 | 근거 | 바른 문장 |
+|:-:|:-:|---|---|
+| 1 | O | TCP는 기본으로 Nagle이 켜져 있고, `setTcpNoDelay(true)`가 Nagle을 **끈다**. | |
+| 2 | X | 시간 초과는 "아직 안 왔다"이지 정상 종료(FIN)가 아니다. | `SO_TIMEOUT`이 지나면 **`SocketTimeoutException`** 이 발생한다(`−1`은 FIN). |
+| 3 | X | RTO는 TCP 커널 내부의 재전송 타이머이다. | `SO_TIMEOUT`은 응용의 `read()` · `accept()` 대기 한도이다. |
+| 4 | O | 7200초(2시간) 무통신 시 75초 간격으로 9번 probe를 보낸다. | |
+| 5 | O | 통신 소켓은 `accept()`가 반환하므로 직후가 가장 빠른 설정 시점이다. | |
+
+</details>
+
+---
+
 [🏠 10주차 학습 가이드](README.md) · [◀ 10-3. 데이터 직렬화](10-3-serialization-and-packet.md) · 다음 주차: [12주차 멀티쓰레드 ▶](../week12-multithreading/README.md)

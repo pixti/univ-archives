@@ -496,9 +496,20 @@ ll.add("a"); ll.addFirst("b"); ll.push("c"); ll.addLast("d");
 System.out.println(ll + " " + ll.pop() + " " + ll.pollLast() + " " + ll);
 ```
 
-<details><summary>풀이</summary>
+<details><summary>풀이 (한 줄씩 따라가기)</summary>
 
-`[c, b, a, d] c d [b, a]` — `push` / `pop`은 **맨 앞**에서 넣고 뺀다.
+**정답**: `[c, b, a, d] c d [b, a]`
+
+| 단계 | 실행 | 위치 | 리스트 상태 |
+|:-:|---|---|---|
+| 1 | `add("a")` | 맨 뒤 | `[a]` |
+| 2 | `addFirst("b")` | 맨 앞 | `[b, a]` |
+| 3 | `push("c")` | 맨 앞 (스택처럼) | `[c, b, a]` |
+| 4 | `addLast("d")` | 맨 뒤 | `[c, b, a, d]` |
+| 5 | `pop()` → `c` 꺼냄 | 맨 앞 | `[b, a, d]` |
+| 6 | `pollLast()` → `d` 꺼냄 | 맨 뒤 | `[b, a]` |
+
+- ⚠ 첫 번째 `ll`은 `pop()` **전에** 문자열로 바뀌므로 `[c, b, a, d]`, 마지막 `ll`은 두 번 꺼낸 뒤라 `[b, a]`이다.
 
 </details>
 
@@ -596,6 +607,63 @@ ok = ok && st.isEmpty();
 <details><summary>풀이</summary>
 
 스택은 나중에 넣은 것을 먼저 꺼내고(LIFO), 큐는 먼저 넣은 것을 먼저 꺼낸다(FIFO). 번호표 대기는 큐, 뒤로 가기는 가장 최근에 본 페이지부터 돌아가므로 스택이다.
+
+</details>
+
+**11.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+Queue<Integer> q = new LinkedList<>();
+Stack<Integer> st = new Stack<>();
+PriorityQueue<Integer> pq = new PriorityQueue<>();
+for (int v : new int[] {3, 1, 2}) { q.offer(v); st.push(v); pq.offer(v); }
+System.out.println(q.poll() + " " + st.pop() + " " + pq.poll());
+```
+
+<details><summary>풀이</summary>
+
+**정답**: `3 2 1`
+
+| 자료구조 | 규칙 | 3, 1, 2 삽입 후 첫 번째로 나오는 값 |
+|---|---|:-:|
+| `Queue` | FIFO — **먼저 넣은 것** | `3` |
+| `Stack` | LIFO — **나중에 넣은 것** | `2` |
+| `PriorityQueue` | **가장 작은 것** (자연 순서) | `1` |
+
+</details>
+
+**12.** 다음 코드의 실행 결과를 쓰시오.
+
+```java
+LinkedList<Integer> q = new LinkedList<>();
+q.offer(1); q.push(2); q.offer(3); q.addFirst(4);
+System.out.println(q + " " + q.poll() + " " + q.pollLast() + " " + q);
+```
+
+<details><summary>풀이</summary>
+
+`[4, 2, 1, 3] 4 3 [2, 1]` — `offer`는 맨 뒤, `push` · `addFirst`는 맨 앞에 넣는다.
+
+</details>
+
+**13.** `Student`(이름 `name`, 점수 `score`)가 점수 **내림차순**, 점수가 같으면 이름 오름차순으로 정렬되도록 `Comparable<Student>`를 구현하시오.
+
+<details><summary>풀이</summary>
+
+```java
+class Student implements Comparable<Student> {
+    String name;
+    int score;
+
+    @Override
+    public int compareTo(Student o) {
+        if (score != o.score) return o.score - score;   // 큰 점수가 앞
+        return name.compareTo(o.name);
+    }
+}
+```
+
+`Collections.sort(list)`나 `TreeSet`, `PriorityQueue`가 이 기준을 쓴다.
 
 </details>
 

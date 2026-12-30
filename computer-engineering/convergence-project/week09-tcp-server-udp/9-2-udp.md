@@ -543,4 +543,93 @@ After disconnect() ==> Socket Remote: null, -1
 
 ---
 
+## 컴퓨터네트워크 원리 ↔ UDP 소켓 API 1:1 대조
+
+| 개념 | 🌐 컴퓨터네트워크 (원리) | 🔌 융합프로젝트 (자바 소켓 코드) | 연결 포인트 |
+|---|---|---|---|
+| ★ UDP 역다중화 | 비연결, 헤더 8바이트, **수신 포트 하나**로 역다중화 ([6-2](../../computer-network/week06-transport-layer/6-2-udp-and-checksum.md)) | `DatagramSocket` 하나로 1:N, `DatagramPacket`에 매번 주소 포함, **경계 유지** | 연결이 없으므로 Connected UDP의 `connect()`도 핸드셰이크를 하지 않는다. |
+| UDP 응용 프로토콜 | DHCP UDP 67/68 ([11-2](../../computer-network/week11-ip-protocol/11-2-dhcp.md)), RIP UDP 520 ([13-1](../../computer-network/week13-dynamic-routing/13-1-rip.md)) | `new DatagramSocket(67)` / `new DatagramSocket(520)` | 요청 1 · 응답 1, 브로드캐스트 특성에 맞춘 UDP 소켓 사용. |
+| IP 단편화와 경계 | 이더넷 MTU 1500 초과 시 IP 계층 단편화, **최종 목적지에서만 재조립** ([11-3](../../computer-network/week11-ip-protocol/11-3-ip-datagram-and-ipv6.md)) | `receive()`는 재조립된 데이터그램 전체를 **한 번에** 받음 (단, 버퍼보다 크면 잘림) | 단편화는 IP 계층에서 숨겨지지만 조각 하나라도 잃으면 데이터그램 전체가 버려진다. |
+
+---
+
+## 종합 연습문제
+
+### 문제 1. TCP와 UDP 프로그래밍 비교 · Connected UDP
+
+> ① 빈칸을 채워라.
+>
+> | 구분 | TCP | UDP |
+> |---|---|---|
+> | 서버 클래스 | (가) + `Socket` | (나) |
+> | 보낼 때 응용이 주는 것 | 데이터만 | (다) |
+> | 데이터 단위 | (라) | 데이터그램 (경계 보존) |
+> | 서버 소켓 수 (클라이언트 n개) | (마) | 1개 |
+> | 서버가 꺼져 있을 때 클라이언트 | (바) | `send()`는 성공, `receive()`에서 계속 대기 |
+>
+> ② Connected UDP에서 `connect()`에 존재하지 않는 서버 주소를 넣으면 어떻게 되는가? Connected UDP를 쓰는 이유는?
+
+<details><summary><b>정답 보기</b></summary>
+
+① (가) `ServerSocket` (나) `DatagramSocket` (+ `DatagramPacket`) (다) **데이터 + 상대 IP + 상대 포트** (라) **바이트 스트림**(경계 없음) (마) **n + 1개** (바) **`ConnectException: Connection refused`**
+
+② **오류가 나지 않는다.** `connect()`가 연결 과정을 수행하지 않고 원격 IP · 포트를 소켓에 **저장만** 하기 때문이다. 보낼 때마다 상대 정보를 설정 · 삭제하는 단계(처리 시간의 약 1/3)를 줄이려고 쓴다.
+
+</details>
+
+<details><summary><b>풀이 보기</b></summary>
+
+- UDP는 연결이 없으므로 소켓에 상대 정보를 저장하지 않는다. 보낼 때 그 순간만 상대 정보가 채워졌다가 **삭제**된다. 그래서 매번 `DatagramPacket`에 상대 IP · 포트를 담는다.
+- 서버가 꺼져 있을 때 TCP는 SYN에 RST가 돌아와 즉시 `ConnectException`이 나지만, UDP는 확인 과정이 없어 `send()`가 성공한 것처럼 보이고 `receive()`에서 계속 대기한다.
+- Connected UDP 소켓으로 다른 주소에 보내면 예외(`IllegalArgumentException`)가 나고, 다른 주소에서 온 데이터그램은 버린다. 끝나면 `disconnect()`한다.
+
+</details>
+
+### 문제 2. [네트워크 연계] 큰 UDP 데이터그램과 IP 단편화
+
+> 자바 프로그램이 `DatagramPacket`에 2,000바이트를 담아 `send()`했다. 경로의 MTU는 1,500바이트이고 IP 헤더는 20바이트이다.
+> ① UDP 세그먼트의 크기는?
+> ② IP 조각 각각의 Total Length, Fragment Offset, MF는?
+> ③ 수신 프로그램의 `receive()`는 몇 번 호출되어야 이 데이터를 모두 받는가?
+
+<details><summary><b>정답 · 풀이 보기</b></summary>
+
+① **2,008바이트** (UDP 헤더 8 + 데이터 2,000)
+②
+
+| 조각 | 데이터 | Total Length | Fragment Offset | MF |
+|:-:|:-:|:-:|:-:|:-:|
+| 1 | 1,480 | 1,500 | 0 | 1 |
+| 2 | 528 | 548 | 185 | 0 |
+
+③ **한 번**. 수신 버퍼(`DatagramPacket`의 배열)가 2,000바이트 이상이면 `receive()` 한 번으로 2,000바이트를 모두 받는다.
+
+- IP가 나르는 데이터는 UDP 세그먼트 전체(2,008바이트)이다. 조각당 데이터 = `1500 − 20 = 1480`(8의 배수).
+- 두 번째 조각: `2008 − 1480 = 528`, Total Length = `528 + 20 = 548`, Offset = `1480 ÷ 8 = 185`.
+- 단편화는 IP 계층에서 일어나고 **목적지 호스트에서 재조립**되므로, 응용 계층의 `receive()`는 데이터그램 경계(`send` 1번 = `receive` 1번)를 그대로 유지한다. 단, 수신 버퍼가 2,000바이트보다 작으면 남는 부분은 **잘린다**.
+
+</details>
+
+### 문제 3. O / X 함정 확인
+
+> 1. UDP는 소켓 하나로 여러 클라이언트와 통신할 수 있다.
+> 2. Connected UDP에서 `DatagramSocket.connect()`를 호출할 때 존재하지 않는 IP나 닫힌 포트를 넣으면 즉시 `ConnectException`이 발생한다.
+> 3. RIP 라우터 프로그램을 자바로 만든다면 `DatagramSocket`을 쓴다.
+
+<details><summary><b>정답 · 풀이 보기</b></summary>
+
+| 1 | 2 | 3 |
+|:-:|:-:|:-:|
+| **O** | **X** | **O** |
+
+| # | 답 | 근거 | 바른 문장 |
+|:-:|:-:|---|---|
+| 1 | O | UDP 소켓은 상대가 고정되지 않아 하나로 여러 상대와 주고받는다(1:N). TCP는 클라이언트마다 통신 소켓이 1:1로 생긴다. | |
+| 2 | X | UDP에는 연결 과정(핸드셰이크)이 없다. `connect()`는 상대 주소를 소켓에 기록만 한다. | Connected UDP의 `connect()`는 잘못된 주소를 넣어도 **오류가 나지 않는다**. |
+| 3 | O | RIP는 전송 계층으로 **UDP 520**을 사용한다. | |
+
+</details>
+
+---
+
 [🏠 9주차 학습 가이드](README.md) · [◀ 9-1. TCP 서버](9-1-tcp-server.md) · 다음 주차: [10주차 프로그램 구현 개선과 소켓 옵션 ▶](../week10-socket-options/README.md)

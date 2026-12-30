@@ -477,7 +477,15 @@ System.out.println(s.area() + " " + s.info());
 
 <details><summary>풀이</summary>
 
-`6.0 Rect:6.0` — `Base`가 인터페이스의 `default` 메소드 `info()`를 재정의했으므로 그 버전이 실행된다.
+**정답**: `6.0 Rect:6.0`
+
+| 메소드 | `Shape` | `Base` | `Rect` | 실제 실행 |
+|---|:-:|:-:|:-:|---|
+| `area()` | 추상 | — | **구현** | `Rect.area()` → `6.0` |
+| `info()` | default | **재정의** | — | `Base.info()` → `"Rect:6.0"` |
+| `name()` | — | 추상 | **구현** | `Rect.name()` → `"Rect"` |
+
+- ⚠ `default` 메소드는 기본 구현일 뿐이므로 구현 클래스(`Base`)가 재정의하면 그 버전이 우선한다(`도형 6.0`은 오답).
 
 </details>
 
@@ -529,6 +537,39 @@ Shape[] shapes = { new Circle(1), new Square(2) };
 double sum = 0;
 for (Shape sh : shapes) sum += sh.area();
 ```
+
+</details>
+
+**10.** 다음 두 코드에서 컴파일 오류가 나는 줄을 모두 찾아 이유와 수정 방법을 쓰시오.
+
+```java
+// ❶
+abstract class Shape { abstract double area(); }    // ①
+interface Movable { int SPEED = 5; void move(); }   // ②
+class Car implements Movable { void move() { } }    // ③
+Shape s = new Shape();                               // ④
+Movable.SPEED = 10;                                  // ⑤
+
+// ❷
+interface Run { void run(); }
+abstract class Base { abstract void go(); }
+class X extends Base implements Run {
+    void go() { }
+    void run() { }
+}
+Base b = new Base();
+```
+
+<details><summary>풀이</summary>
+
+- ❶ **③, ④, ⑤**
+  - ③ 인터페이스 메소드는 `public`이므로 구현할 때 `public void move()`여야 한다(접근 범위 축소 불가).
+  - ④ 추상 클래스는 `new`로 객체를 만들 수 없다.
+  - ⑤ 인터페이스 필드는 `public static final` 상수라 값을 바꿀 수 없다.
+- ❷ **`void run() { }`**, **`new Base()`**
+  - `void run() { }` → `public void run() { }` (`Base`의 `go()`는 default이므로 `void go()`는 정상).
+  - `Base b = new Base();` → `Base b = new X();`
+  - `extends`와 `implements`를 함께 쓸 때는 **`extends`가 먼저** 온다.
 
 </details>
 

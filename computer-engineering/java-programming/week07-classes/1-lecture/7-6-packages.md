@@ -243,6 +243,217 @@ java com.univ.util.Calc
 
 ---
 
+## 7주차 핵심 요약 및 함정
+
+| 구분 | static (클래스 변수 · 정적 메소드) | 일반 (인스턴스 변수 · 메소드) |
+|---|---|---|
+| 개수 | 클래스당 **하나** (모든 객체가 공유) | 객체마다 따로 |
+| 생성 시점 | 클래스가 로드될 때 한 번 | `new`로 객체를 만들 때마다 |
+| 접근 | `클래스명.이름` (객체 없이도 됨) | `객체.이름` |
+| 비유 | **공동 통장** — 누가 입금해도 잔액은 하나 | **개인 지갑** — 객체마다 하나씩 |
+
+![정적 필드는 모든 객체가 공유한다](images/static-field.svg)
+
+- ⚠ **static 덮어쓰기 함정**: `ob1.z = 3; ob2.z = 4;`처럼 객체 이름으로 써도 `z`가 static이면 **같은 칸을 덮어쓴다**.
+- ⚠ **static 메소드의 제약**: static 메소드 안에서는 static 멤버만 쓸 수 있다. 일반 필드 · 일반 메소드 · `this` ❌ (객체 없이 호출되어 "어느 객체의 것인지" 정할 수 없기 때문). 반면 일반 메소드는 static 멤버를 자유롭게 쓴다.
+- **필드 vs 지역 변수**: 필드는 기본값(`0`, `false`, `null`)으로 자동 초기화되지만, **지역 변수는 초기화하지 않으면 컴파일 오류**이다.
+- **오버로딩**: 이름 같고 매개변수(개수 · 타입 · 순서)가 달라야 한다. ⚠ **반환형 · 매개변수 이름 · 접근자만 다르면 오류**이며, `int...`와 `int[]`도 시그니처가 같아 충돌한다.
+- **인수 전달 (리모컨 비유)**: 자바는 항상 값 복사이다. 객체의 **내용 변경**은 호출한 쪽에 보이지만, 매개변수에 **새 객체 대입**(`p = null;` 등)은 안 보인다.
+- **파일과 내부 클래스**: 한 `.java` 파일에 `public class`는 **하나**(파일명과 같게). 내부 클래스는 `A.B in = outer.new B();`로 만들며 바깥의 `private` 필드도 바로 쓴다(`new A.B()`는 `static class`일 때만).
+
+> ⚡ **static 출력 문제 푸는 법**: 표를 그리고 **일반 필드는 객체마다 칸을 따로**, **static 필드는 칸을 하나만** 만든다. `객체.z`라고 써 있어도 static이면 그 하나뿐인 칸을 고친다.
+
+---
+
+## 7주차 종합 연습문제
+
+**01.** (★ 7주차 퀴즈 7번 추적 정리) 다음 코드의 출력 결과를 쓰시오.
+
+```java
+class A { public int x; public static int z; }
+
+A ob1 = new A(), ob2 = new A(), ob3 = new A();
+ob1.x = 3;  ob2.x = 4;  ob3.x = 5;
+ob1.x++;    ob2.x++;    ob3.x++;
+System.out.println(ob1.x + ", " + ob2.x + ", " + ob3.x);
+ob1.z = 3;  ob2.z = 4;  ob3.z = 5;
+ob1.z++;    ob2.z++;    ob3.z++;
+System.out.println(ob1.z + ", " + ob2.z + ", " + ob3.z);
+A.z++;
+System.out.println(A.z);
+```
+
+<details><summary>풀이 (한 줄씩 따라가기 · 함정)</summary>
+
+**정답**
+
+```text
+4, 5, 6
+8, 8, 8
+9
+```
+
+| 실행 문장 | ob1.x | ob2.x | ob3.x | 공동 z |
+|---|:-:|:-:|:-:|:-:|
+| 객체 3개 생성 (기본값) | 0 | 0 | 0 | 0 |
+| `ob1.x = 3; ob2.x = 4; ob3.x = 5;` | 3 | 4 | 5 | 0 |
+| `ob1.x++; ob2.x++; ob3.x++;` | **4** | **5** | **6** | 0 |
+| ▶ 첫 번째 `println` | | | | → `4, 5, 6` |
+| `ob1.z = 3; ob2.z = 4; ob3.z = 5;` (같은 칸에 덮어씀) | 4 | 5 | 6 | 5 |
+| `ob1.z++; ob2.z++; ob3.z++;` (같은 칸을 3번 증가) | 4 | 5 | 6 | **8** |
+| ▶ 두 번째 `println` (셋 다 같은 칸) | | | | → `8, 8, 8` |
+| `A.z++;` | 4 | 5 | 6 | **9** |
+| ▶ 세 번째 `println` | | | | → `9` |
+
+```text
+ob1 ──▶ [ x: 3 → 4 ]
+ob2 ──▶ [ x: 4 → 5 ]          A.z (하나뿐) : 3 → 4 → 5 → 6 → 7 → 8 → 9
+ob3 ──▶ [ x: 5 → 6 ]                         대입  대입  대입  ++  ++  ++  A.z++
+```
+
+- ⚠ `ob1.z = 3; ob2.z = 4; ob3.z = 5;`는 같은 칸을 세 번 덮어쓴 것이라 마지막 `5`만 남는다.
+- ⚠ `A ob1, ob2, ob3 = new A();`라고 쓰면 `ob3`만 초기화되어 `ob1`을 쓰는 줄에서 컴파일 오류이다.
+- 자세한 코드와 해설: [7주차 퀴즈 7번](../2-quiz/README.md#7-다음-코드의-출력-결과를-쓰시오--기말고사-출제-유력)
+
+</details>
+
+**02.** 다음 코드의 출력 결과를 쓰시오.
+
+```java
+class B {
+    int x;
+    static int z;
+    B() { x++; z++; }
+}
+
+B p = new B(), q = new B();
+p.x += 10;
+q.z += 10;
+B r = new B();
+System.out.println(p.x + " " + q.x + " " + r.x + " " + B.z);
+```
+
+<details><summary>풀이 (한 줄씩 따라가기)</summary>
+
+**정답**: `11 1 1 13`
+
+| 실행 문장 | 변화 내용 | p.x | q.x | r.x | 공동 z |
+|---|---|:-:|:-:|:-:|:-:|
+| `new B()` → `p` | `p.x` 0→1, `z` 0→1 | **1** | - | - | **1** |
+| `new B()` → `q` | `q.x` 0→1, `z` 1→2 | 1 | **1** | - | **2** |
+| `p.x += 10;` | `p`의 개인 지갑에만 10 추가 | **11** | 1 | - | 2 |
+| `q.z += 10;` | `q.z`라고 썼지만 **공동 통장**에 10 추가 | 11 | 1 | - | **12** |
+| `new B()` → `r` | `r.x` 0→1, `z` 12→13 | 11 | 1 | **1** | **13** |
+
+- ⚠ `r`은 `q.z += 10` **뒤에** 만들어졌으므로 `z`는 12에서 13이 된다(생성 시점 순서를 지킨다).
+
+</details>
+
+**03.** 다음 두 코드의 실행 결과를 각각 쓰시오.
+
+```java
+// ❶
+class Item {
+    static int cnt = 0;
+    int id;
+    Item() { id = ++cnt; }
+}
+Item a = new Item(), b = new Item();
+Item c = b;
+c.id = 10;
+System.out.println(a.id + " " + b.id + " " + Item.cnt);
+
+// ❷
+class Counter {
+    static int total;
+    int value;
+    Counter() { total++; value = total; }
+}
+Counter x = new Counter();
+Counter y = new Counter();
+System.out.println(x.value + "," + y.value + "," + Counter.total);
+```
+
+<details><summary>풀이</summary>
+
+- ❶ `1 10 2` — `c`는 `b`와 같은 객체를 가리키므로 `c.id = 10`이 `b.id`를 바꾼다. `new`는 2번만 실행되어 `Item.cnt`는 `2`.
+- ❷ `1,2,2` — `x.value`는 `x`가 생성될 때의 `total`(1)을 복사해 둔 개인 필드라 나중에 `total`이 2가 되어도 그대로이다.
+
+</details>
+
+**04.** 다음 코드의 출력 결과를 쓰시오.
+
+```java
+static void f(int[] a, int n, StringBuilder sb) {
+    a[0]++;
+    n++;
+    sb.append("!");
+    sb = new StringBuilder("X");
+}
+
+int[] arr = {1};
+int n = 1;
+StringBuilder sb = new StringBuilder("hi");
+f(arr, n, sb);
+System.out.println(arr[0] + " " + n + " " + sb);
+```
+
+<details><summary>풀이</summary>
+
+**정답**: `2 1 hi!`
+
+| 메소드 안의 문장 | 종류 | 호출한 쪽에 보이나 |
+|---|---|:-:|
+| `a[0]++` | 배열 **내용** 변경 | ✅ `arr[0] = 2` |
+| `n++` | 기본형 **값 복사본** 변경 | ❌ `n = 1` |
+| `sb.append("!")` | 객체 **내용** 변경 | ✅ `"hi!"` |
+| `sb = new StringBuilder("X")` | 매개변수에 **새 객체 대입** | ❌ |
+
+![기본형 인수와 배열 인수의 전달](images/argument-passing.svg)
+
+- 참조 변수는 리모컨과 같다. 복제된 리모컨으로 같은 객체의 **내용**을 바꾸면 원래 리모컨에서도 보이지만, 복제된 리모컨에 **다른 객체를 대입**해도 원래 리모컨은 그대로이다([7-4 연습문제](7-4-argument-passing-command-line-arguments.md#연습문제)).
+
+</details>
+
+**05.** (7주차 퀴즈 8번 판별법 정리) static 메소드 오류를 찾을 때의 판별 순서를 정리하고, 아래 메소드들 중 오류가 나는 줄과 수정 후 실행 결과를 쓰시오.
+
+```java
+public class Test {
+    private int x, y;
+    private static int z;
+    public static void f1() {
+        int r = f2();
+        System.out.println("결과 : " + r);
+    }
+    public int f2() { return z++; }
+    public static int f3() { return x + y; }
+    public int f4() { return z--; }
+    public static void main(String[] args) {
+        x = 3; y = 5; z = 0;
+        f1();
+    }
+}
+```
+
+<details><summary>풀이</summary>
+
+**판별 순서**: ① 메소드에 `static`이 붙었는지 확인 ② `static`이면 안에서 쓰는 필드 · 메소드가 모두 `static`인지 확인 ③ 일반 메소드는 무엇이든 쓸 수 있으므로 정상.
+
+| 메소드 | static? | 안에서 쓰는 것 | 판정 | 고치기 |
+|---|:-:|---|:-:|---|
+| `f1()` | O | `f2()` (일반 메소드) | ❌ | `public static int f2()` |
+| `f2()` | X | `z` (static 필드) | ✅ | — |
+| `f3()` | O | `x`, `y` (일반 필드) | ❌ | `private static int x, y;` |
+| `f4()` | X | `z` (static 필드) | ✅ | 그대로 둔다 |
+| `main()` | O | `x`, `y` (일반 필드), `z`, `f1()` | ❌ (`x`, `y`) | 위와 같이 static으로 |
+
+- 고친 뒤 실행 결과: `결과 : 0` — `f2()`의 `return z++`는 후위 증가라 현재 값 `0`을 먼저 돌려준 뒤 `z`를 `1`로 바꾼다.
+- ⚠ `f2()`나 `f4()`가 static 필드 `z`를 쓰는 것은 오류가 아니다. 문제는 static 메소드(`f1`, `f3`, `main`)가 객체 없이 일반 멤버를 쓰는 것이다.
+
+</details>
+
+---
+
 [🏠 7주차 학습 가이드](../README.md) · **[📖 강의 노트](7-1-class-definition-fields-methods.md)** · [💻 예제 코드](code/README.md) · [📝 퀴즈](../2-quiz/README.md) · [🧪 실습](../3-practice/README.md) · [📮 과제](../4-assignment/README.md)
 
 [◀ 7-5. 클래스 5: 내부 클래스](7-5-inner-classes.md) · 다음: [7주차 강의 예제 코드 ▶](code/README.md)

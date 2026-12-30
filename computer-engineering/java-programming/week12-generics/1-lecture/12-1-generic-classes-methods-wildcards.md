@@ -347,17 +347,25 @@ class Stack<T> {
 
 </details>
 
-**02.** 두 값 중 큰 값을 돌려주는 지네릭 메소드 `max`를 작성하시오.
+**02.** 두 값 중 큰 값을 돌려주는 지네릭 메소드 `max`를 작성하고, `max(5, 6)`, `max(6.78, 3.52)`, `max(6, 3.52)` 호출 시 각각 문제가 생기는지 쓰시오.
 
-<details><summary>풀이</summary>
+<details><summary>풀이 (★ 12주차 퀴즈 2번)</summary>
 
 ```java
 public static <T extends Comparable<T>> T max(T a, T b) {
-    return a.compareTo(b) >= 0 ? a : b;
+    return a.compareTo(b) > 0 ? a : b;
 }
 ```
 
-`<T>`는 반환형 앞에 쓰고, `compareTo`를 쓰려면 `T`를 `Comparable`로 제한한다.
+`<T>`는 반환형 앞에 쓰고, 참조형 `T`끼리는 `>`를 못 쓰므로 `Comparable<T>`로 제한해 `compareTo()`로 비교한다.
+
+| 문장 | 박싱 결과 | `T` 추론 | 결과 |
+|---|---|---|---|
+| `max(5, 6)` | `Integer`, `Integer` | `Integer` | 정상 (`6`) |
+| `max(6.78, 3.52)` | `Double`, `Double` | `Double` | 정상 (`6.78`) |
+| `max(6, 3.52)` | `Integer`, **`Double`** | 결정 불가 | **컴파일 오류** |
+
+- ⚠ `max(6, 3.52)`가 오류인 이유: `6`은 `Integer`, `3.52`는 `Double`로 각각 박싱된다. 둘의 공통 부모인 `Number`는 `Comparable`을 구현하지 않아 `T extends Comparable<T>`를 만족하지 못한다(`Integer`는 `Double`로 자동 변환되지 않는다). `max(6.0, 3.52)`로 고친다.
 
 </details>
 
@@ -418,9 +426,19 @@ System.out.println(nums);
 4. `List<? super Integer> c = new ArrayList<Number>();`
 5. `c.add(3);` (4번의 `c`)
 
-<details><summary>풀이</summary>
+<details><summary>풀이 (PECS 규칙)</summary>
 
-1, 3 — 1은 지네릭이 불공변이라 안 된다. 3은 `? extends`로 받은 리스트에는 실제 타입을 몰라 넣을 수 없다. `? super Integer`에는 `Integer`를 넣을 수 있다.
+**정답**: **1, 3**
+
+| 번호 | 판정 | 이유 |
+|:-:|:-:|---|
+| 1 | ❌ | 지네릭은 불공변 (허용하면 `Integer` 리스트에 `Double`이 들어감) |
+| 2 | ✅ | `? extends Number`는 `Integer` 리스트를 받을 수 있다 |
+| 3 | ❌ | 실제가 `List<Integer>`인지 `List<Double>`인지 컴파일러가 모르므로 넣기 불가(`null` 제외) |
+| 4 | ✅ | `? super Integer`는 `Number` · `Object` 리스트를 받는다 |
+| 5 | ✅ | 어떤 부모 리스트든 `Integer`를 담을 수 있어 안전 |
+
+> ⚡ **PECS**: **P**roducer **E**xtends, **C**onsumer **S**uper — 꺼내 읽기만 하면 `extends`, 넣기만 하면 `super`
 
 </details>
 
@@ -449,6 +467,18 @@ static <T> T first(List<T> l) { return l.get(0); }
 ```
 
 `<T>`는 반환형 앞에 써서 이 메소드의 타입 변수임을 선언한다.
+
+</details>
+
+**10.** `List<? extends Number> list = new ArrayList<Integer>(List.of(1, 2));`일 때 다음 문장이 컴파일되는지 O/X로 답하시오.
+
+(1) `Number x = list.get(0);`
+(2) `list.add(3);`
+
+<details><summary>풀이</summary>
+
+- (1) **O** — 무엇이 들어 있든 `Number`의 자식이므로 `Number`로 읽기는 안전하다.
+- (2) **X** — 실제가 `List<Integer>`인지 `List<Double>`인지 컴파일러가 알 수 없어 추가 불가(`null`만 가능). 넣으려면 `List<? super Integer>`를 쓴다.
 
 </details>
 
