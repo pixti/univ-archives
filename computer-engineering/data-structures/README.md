@@ -16,7 +16,7 @@
 
 | 주차 | 학습 주제 | 상세 내용 |
 | :-- | :--- | :--- |
-| **1주차** | [자료구조 개요 (Intro)](week01-intro/) | 시간 복잡도, 공간 복잡도, 상각분석(Amortized Analysis), Big-O |
+| **1주차** | [자료구조 개요 (Intro)](week01-intro/README.md) | 자료구조 · ADT, 재귀와 귀납적 사고, 공간 · 시간 복잡도 · 단계 수 · Big-O, 자바 복습 |
 | **2주차** | [ArrayList](week02-array-list/) | Array, ArrayList, Polynomial, Matrix |
 | **3주차** | [LinkedList](week03-linked-list/) | Singly, Circular, Doubly, DoublyCircular |
 | **4주차** | [Stack](week04-1-stack/) · [Queue](week04-2-queue/) | Stack, Queue, Deque, Expression Notation, Maze Problem |

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 294" width="840" height="294">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#495057"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e03131"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#adb5bd"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="840" height="294" fill="#ffffff"/>
+<text x="420" y="22" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="14.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">점근적 표기법 3종 비교: Big-O (상한), Big-Ω (하한), Big-Θ (밀착 한계)</text>
+<rect x="16" y="44" width="254" height="236" rx="8" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.5"/>
+<text x="143" y="64" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">Big-O (상한, Upper Bound)</text>
+<text x="143" y="84" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">f(N) = O(g(N))</text>
+<line x1="48" y1="248" x2="254" y2="248" stroke="#212529" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+<line x1="48" y1="248" x2="48" y2="104" stroke="#212529" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+<text x="250" y="262" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">N</text>
+<text x="38" y="260" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">0</text>
+<line x1="108" y1="248" x2="108" y2="112" stroke="#495057" stroke-width="1.3" stroke-dasharray="4,4"/>
+<text x="108" y="262" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">N₀</text>
+<path d="M48,244 C72,226 90,238 108,212 C132,160 168,164 200,152 C223,143 240,128 248,110" fill="none" stroke="#e03131" stroke-width="2.2"/>
+<path d="M48,222 C74,206 90,228 108,212 C142,194 176,180 210,184 C230,186 240,162 248,144" fill="none" stroke="#1c7ed6" stroke-width="2.2"/>
+<text x="206" y="118" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#e03131" font-weight="bold">c·g(N)</text>
+<text x="220" y="174" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">f(N)</text>
+<text x="178" y="232" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a" font-weight="normal">f(N) ≤ c·g(N)</text>
+<rect x="293" y="44" width="254" height="236" rx="8" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.5"/>
+<text x="420" y="64" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">Big-Ω (하한, Lower Bound)</text>
+<text x="420" y="84" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">f(N) = Ω(g(N))</text>
+<line x1="325" y1="248" x2="531" y2="248" stroke="#212529" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+<line x1="325" y1="248" x2="325" y2="104" stroke="#212529" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+<text x="527" y="262" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">N</text>
+<text x="315" y="260" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">0</text>
+<line x1="385" y1="248" x2="385" y2="112" stroke="#495057" stroke-width="1.3" stroke-dasharray="4,4"/>
+<text x="385" y="262" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">N₀</text>
+<path d="M325,240 C349,222 367,236 385,212 C411,162 449,170 481,154 C503,144 517,128 525,110" fill="none" stroke="#1c7ed6" stroke-width="2.2"/>
+<path d="M325,214 C349,202 367,230 385,212 C419,196 453,182 485,186 C507,188 517,164 525,148" fill="none" stroke="#2f9e44" stroke-width="2.2"/>
+<text x="481" y="120" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">f(N)</text>
+<text x="497" y="176" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">c·g(N)</text>
+<text x="455" y="232" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="normal">f(N) ≥ c·g(N)</text>
+<rect x="570" y="44" width="254" height="236" rx="8" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.5"/>
+<text x="697" y="64" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">Big-Θ (밀착 한계, Tight Bound)</text>
+<text x="697" y="84" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#495057" font-weight="normal">f(N) = Θ(g(N))</text>
+<line x1="602" y1="248" x2="808" y2="248" stroke="#212529" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+<line x1="602" y1="248" x2="602" y2="104" stroke="#212529" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+<text x="804" y="262" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">N</text>
+<text x="592" y="260" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="normal">0</text>
+<line x1="662" y1="248" x2="662" y2="112" stroke="#495057" stroke-width="1.3" stroke-dasharray="4,4"/>
+<text x="662" y="262" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">N₀</text>
+<path d="M602,242 C624,226 642,234 662,204 C686,154 724,162 758,146 C780,136 794,122 802,108" fill="none" stroke="#e03131" stroke-width="2.0"/>
+<path d="M602,224 C624,208 642,226 662,204 C694,178 730,178 764,168 C784,160 794,144 802,132" fill="none" stroke="#1c7ed6" stroke-width="2.2"/>
+<path d="M602,234 C626,222 644,212 662,204 C696,200 730,194 764,188 C784,182 794,166 802,156" fill="none" stroke="#2f9e44" stroke-width="2.0"/>
+<text x="756" y="114" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#e03131" font-weight="bold">c₁·g(N)</text>
+<text x="764" y="152" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#1c7ed6" font-weight="bold">f(N)</text>
+<text x="776" y="186" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" dominant-baseline="central" fill="#2f9e44" font-weight="bold">c₂·g(N)</text>
+<text x="732" y="232" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="9.8" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9" font-weight="normal">c₂·g(N) ≤ f(N) ≤ c₁·g(N)</text>
+</svg>
