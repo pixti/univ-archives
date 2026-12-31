@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 410" width="880" height="410">
+<defs>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#ae3ec9"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e8590c"/>
+  </marker>
+  <marker id="inherit-tri" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#ffffff" stroke="#2f9e44" stroke-width="1.6"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="880" height="410" fill="#ffffff"/>
+
+<!-- Title -->
+<text x="440" y="24" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#212529">상속 계층(extends) · super() 생성자 체이닝 · @Override 동적 바인딩</text>
+
+<!-- Left Column: Class Hierarchy -->
+<!-- Parent Class: Book -->
+<rect x="24" y="54" width="350" height="122" rx="8" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.8"/>
+<rect x="24" y="54" width="350" height="30" rx="8" fill="#1c7ed6"/>
+<rect x="24" y="72" width="350" height="12" fill="#1c7ed6"/>
+<text x="199" y="69" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#ffffff">class Book (부모 클래스)</text>
+<text x="38" y="102" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#212529">- private String title, author;</text>
+<text x="38" y="118" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#212529">- private int numberOfPages;</text>
+<line x1="34" y1="128" x2="364" y2="128" stroke="#74c0fc" stroke-width="1"/>
+<text x="38" y="146" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#1864ab">+ Book(String title, String author, int pages)</text>
+<text x="38" y="164" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" font-weight="bold" fill="#1864ab">+ String getInitials()  // 예: "J.P."</text>
+
+<!-- Inheritance Arrow -->
+<line x1="199" y1="226" x2="199" y2="180" stroke="#2f9e44" stroke-width="2" marker-end="url(#inherit-tri)"/>
+<text x="210" y="206" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" font-weight="bold" fill="#2f9e44">extends Book</text>
+
+<!-- Child Class: ScienceBook -->
+<rect x="24" y="228" width="350" height="156" rx="8" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.8"/>
+<rect x="24" y="228" width="350" height="30" rx="8" fill="#2f9e44"/>
+<rect x="24" y="246" width="350" height="12" fill="#2f9e44"/>
+<text x="199" y="243" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12.5" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#ffffff">class ScienceBook extends Book (자식)</text>
+<text x="38" y="276" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#212529">- private String area;  // 자식 고유 필드</text>
+<line x1="34" y1="286" x2="364" y2="286" stroke="#8ce99a" stroke-width="1"/>
+<text x="38" y="304" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#2b8a3e">+ ScienceBook(title, author, pages, area):</text>
+<text x="50" y="320" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" font-weight="bold" fill="#e8590c">super(title, author, pages);  // ① 부모 먼저</text>
+<text x="50" y="335" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" fill="#212529">this.area = area;             // ② 자식 초기화</text>
+<text x="38" y="356" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" font-weight="bold" fill="#ae3ec9">@Override public String getInitials()</text>
+<text x="50" y="372" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" fill="#ae3ec9">return super.getInitials() + " [" + area + "]";</text>
+
+<!-- Right Column Top: Heap Memory of ScienceBook -->
+<rect x="404" y="54" width="456" height="172" rx="8" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/>
+<text x="632" y="74" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#212529">Heap 메모리 내부: new ScienceBook("Flutter", "Jimmy Park", 999, "Computer")</text>
+
+<!-- Stack sb2 -->
+<rect x="420" y="122" width="62" height="44" rx="5" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="451" y="144" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#d9480f">sb2</text>
+<line x1="482" y1="144" x2="520" y2="144" stroke="#e8590c" stroke-width="1.8" marker-end="url(#arr-orange)"/>
+
+<!-- Combined Heap Object -->
+<rect x="526" y="90" width="318" height="122" rx="8" fill="#ffffff" stroke="#2f9e44" stroke-width="2"/>
+<!-- Parent part -->
+<rect x="536" y="98" width="298" height="62" rx="5" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.3"/>
+<text x="546" y="113" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" font-weight="bold" fill="#1864ab">① 부모 영역 (Book) ← super()로 초기화</text>
+<text x="546" y="132" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#212529">title="Flutter" | author="Jimmy Park"</text>
+<text x="546" y="149" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#212529">numberOfPages = 999</text>
+<!-- Child part -->
+<rect x="536" y="166" width="298" height="38" rx="5" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.3"/>
+<text x="546" y="181" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" font-weight="bold" fill="#2b8a3e">② 자식 고유 영역 (ScienceBook)</text>
+<text x="546" y="196" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#212529">area = "Computer"</text>
+
+<!-- Right Column Bottom: Dynamic Binding / Override Execution -->
+<rect x="404" y="242" width="456" height="142" rx="8" fill="#f3d9fa" stroke="#ae3ec9" stroke-width="1.6"/>
+<text x="632" y="262" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#862e9c">★ @Override 호출과 동적 바인딩 (Dynamic Binding)</text>
+
+<rect x="420" y="278" width="194" height="34" rx="5" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.3"/>
+<text x="517" y="295" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#212529">Book ref = sb2;</text>
+
+<line x1="614" y1="295" x2="646" y2="295" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#arr-purple)"/>
+
+<rect x="652" y="278" width="192" height="34" rx="5" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.3"/>
+<text x="748" y="295" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#ae3ec9">ref.getInitials()</text>
+
+<rect x="420" y="324" width="424" height="48" rx="6" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.2"/>
+<text x="434" y="342" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" fill="#212529">참조 타입은</text>
+<text x="498" y="342" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" font-weight="bold" fill="#1c7ed6">Book</text>
+<text x="530" y="342" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" fill="#212529">이지만, 실제 Heap 객체가</text>
+<text x="668" y="342" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" font-weight="bold" fill="#2f9e44">ScienceBook</text>
+<text x="748" y="342" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" fill="#212529">이므로</text>
+<text x="434" y="361" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" font-weight="bold" fill="#862e9c">→ 자식 메서드가 실행되어 "J.P. [Computer]" 반환!</text>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 350" width="860" height="350">
+<defs>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#2f9e44"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="860" height="350" fill="#ffffff"/>
+<text x="430" y="24" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">배열 뒤집기 2가지 전략: 새 배열 복사 O(N) 공간 vs 제자리(In-place) 투 포인터 O(1) 공간</text>
+
+<!-- Left: New Array Copy -->
+<rect x="20" y="48" width="400" height="282" rx="8" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.3"/>
+<text x="220" y="70" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#1864ab" font-weight="bold">전략 A: 새 배열 생성 복사 (원본 보존)</text>
+<text x="220" y="90" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" fill="#495057">a2[(N - 1) - i] = a1[i];</text>
+
+<text x="46" y="130" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" fill="#1864ab" font-weight="bold">a1</text>
+<g font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central">
+  <rect x="76" y="112" width="56" height="32" rx="4" fill="#e7f5ff" stroke="#1c7ed6"/><text x="104" y="128">1</text>
+  <rect x="138" y="112" width="56" height="32" rx="4" fill="#e7f5ff" stroke="#1c7ed6"/><text x="166" y="128">3</text>
+  <rect x="200" y="112" width="56" height="32" rx="4" fill="#e7f5ff" stroke="#1c7ed6"/><text x="228" y="128">5</text>
+  <rect x="262" y="112" width="56" height="32" rx="4" fill="#e7f5ff" stroke="#1c7ed6"/><text x="290" y="128">7</text>
+  <rect x="324" y="112" width="56" height="32" rx="4" fill="#e7f5ff" stroke="#1c7ed6"/><text x="352" y="128">9</text>
+</g>
+
+<!-- Crossing arrows -->
+<line x1="104" y1="146" x2="348" y2="206" stroke="#1c7ed6" stroke-width="1.3" marker-end="url(#arr-blue)"/>
+<line x1="166" y1="146" x2="288" y2="206" stroke="#1c7ed6" stroke-width="1.3" marker-end="url(#arr-blue)"/>
+<line x1="228" y1="146" x2="228" y2="206" stroke="#1c7ed6" stroke-width="1.3" marker-end="url(#arr-blue)"/>
+<line x1="290" y1="146" x2="168" y2="206" stroke="#e8590c" stroke-width="1.3" marker-end="url(#arr-orange)"/>
+<line x1="352" y1="146" x2="108" y2="206" stroke="#e8590c" stroke-width="1.3" marker-end="url(#arr-orange)"/>
+
+<text x="46" y="228" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" fill="#e8590c" font-weight="bold">a2</text>
+<g font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central">
+  <rect x="76" y="210" width="56" height="32" rx="4" fill="#fff4e6" stroke="#e8590c"/><text x="104" y="226">9</text>
+  <rect x="138" y="210" width="56" height="32" rx="4" fill="#fff4e6" stroke="#e8590c"/><text x="166" y="226">7</text>
+  <rect x="200" y="210" width="56" height="32" rx="4" fill="#fff4e6" stroke="#e8590c"/><text x="228" y="226">5</text>
+  <rect x="262" y="210" width="56" height="32" rx="4" fill="#fff4e6" stroke="#e8590c"/><text x="290" y="226">3</text>
+  <rect x="324" y="210" width="56" height="32" rx="4" fill="#fff4e6" stroke="#e8590c"/><text x="352" y="226">1</text>
+</g>
+
+<rect x="40" y="260" width="360" height="56" rx="6" fill="#ffffff" stroke="#dee2e6"/>
+<text x="220" y="278" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" fill="#495057">반복 N회 (5회) · Heap에 배열 1개 추가 할당</text>
+<text x="220" y="298" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" fill="#1864ab" font-weight="bold">시간 O(N) · 추가 공간 O(N)</text>
+
+<!-- Right: In-place Two-Pointer Swap -->
+<rect x="440" y="48" width="400" height="282" rx="8" fill="#ebfbee" stroke="#8ce99a" stroke-width="1.3"/>
+<text x="640" y="70" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">전략 B/C: 제자리(In-place) 스왑 (짝수 · 홀수 통일)</text>
+<text x="640" y="90" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" fill="#2b8a3e">while (left &lt; right) { swap; left++; right--; }</text>
+
+<!-- Even example (length=6) -->
+<text x="456" y="114" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" fill="#495057" font-weight="bold">짝수 (N=6 → 3회 교환):</text>
+<g font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" dominant-baseline="central">
+  <rect x="462" y="124" width="54" height="30" rx="4" fill="#d3f9d8" stroke="#2f9e44"/><text x="489" y="139">8</text>
+  <rect x="522" y="124" width="54" height="30" rx="4" fill="#e7f5ff" stroke="#1c7ed6"/><text x="549" y="139">9</text>
+  <rect x="582" y="124" width="54" height="30" rx="4" fill="#f3d9fa" stroke="#ae3ec9"/><text x="609" y="139">7</text>
+  <rect x="642" y="124" width="54" height="30" rx="4" fill="#f3d9fa" stroke="#ae3ec9"/><text x="669" y="139">5</text>
+  <rect x="702" y="124" width="54" height="30" rx="4" fill="#e7f5ff" stroke="#1c7ed6"/><text x="729" y="139">12</text>
+  <rect x="762" y="124" width="54" height="30" rx="4" fill="#d3f9d8" stroke="#2f9e44"/><text x="789" y="139">14</text>
+</g>
+<path d="M489,156 Q639,188 789,156" fill="none" stroke="#2f9e44" stroke-width="1.4" marker-end="url(#arr-green)" marker-start="url(#arr-green)"/>
+<path d="M549,156 Q639,176 729,156" fill="none" stroke="#1c7ed6" stroke-width="1.3"/>
+<path d="M609,156 Q639,166 669,156" fill="none" stroke="#ae3ec9" stroke-width="1.3"/>
+
+<!-- Odd example (length=5) -->
+<text x="456" y="198" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" fill="#495057" font-weight="bold">홀수 (N=5 → 2회 교환, 중앙 원소 고정):</text>
+<g font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" dominant-baseline="central">
+  <rect x="492" y="208" width="54" height="30" rx="4" fill="#d3f9d8" stroke="#2f9e44"/><text x="519" y="223">1</text>
+  <rect x="552" y="208" width="54" height="30" rx="4" fill="#e7f5ff" stroke="#1c7ed6"/><text x="579" y="223">3</text>
+  <rect x="612" y="208" width="54" height="30" rx="4" fill="#fff4e6" stroke="#e8590c" stroke-width="1.6"/><text x="639" y="223" font-weight="bold">5</text>
+  <rect x="672" y="208" width="54" height="30" rx="4" fill="#e7f5ff" stroke="#1c7ed6"/><text x="699" y="223">7</text>
+  <rect x="732" y="208" width="54" height="30" rx="4" fill="#d3f9d8" stroke="#2f9e44"/><text x="759" y="223">9</text>
+</g>
+<text x="639" y="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" text-anchor="middle" fill="#d9480f">left==right(2) 정지</text>
+
+<rect x="460" y="260" width="360" height="56" rx="6" fill="#ffffff" stroke="#b2f2bb"/>
+<text x="640" y="278" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" text-anchor="middle" fill="#495057">반복 ⌊N/2⌋회 · 임시 변수 temp 1개만 사용</text>
+<text x="640" y="298" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" fill="#2b8a3e" font-weight="bold">시간 O(N) · 추가 공간 O(1) ✅</text>
+</svg>

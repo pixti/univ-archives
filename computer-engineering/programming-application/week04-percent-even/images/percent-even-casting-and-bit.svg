@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 370" width="880" height="370">
+<defs>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e03131"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#2f9e44"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="880" height="370" fill="#ffffff"/>
+<text x="440" y="24" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#212529" font-weight="bold">percentEven: 정수 나눗셈 vs float vs double 정밀도 · 짝수 판별(% 2 vs &amp; 1)</text>
+
+<!-- Top Section: Division Casting Comparison for count=1, length=5 -->
+<rect x="20" y="48" width="840" height="170" rx="8" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.3"/>
+<text x="38" y="68" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" fill="#212529" font-weight="bold">1. 나눗셈 형변환 비교 (예: a2 = {8, 11, 3, 23, 33} → 짝수 count = 1, a.length = 5)</text>
+
+<!-- Row 1: int division -->
+<rect x="38" y="84" width="290" height="32" rx="5" fill="#ffe3e3" stroke="#e03131" stroke-width="1.3"/>
+<text x="183" y="100" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a">count / a.length * 100.0</text>
+<line x1="328" y1="100" x2="378" y2="100" stroke="#e03131" stroke-width="1.5" marker-end="url(#arr-red)"/>
+<rect x="382" y="84" width="150" height="32" rx="5" fill="#ffffff" stroke="#e03131" stroke-width="1.2"/>
+<text x="457" y="100" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#c92a2a">1 / 5 = 0 → 0.0</text>
+<text x="548" y="100" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" dominant-baseline="central" fill="#c92a2a" font-weight="bold">❌ 정수 나눗셈 소수점 절삭 버그!</text>
+
+<!-- Row 2: float casting -->
+<rect x="38" y="124" width="290" height="32" rx="5" fill="#fff4e6" stroke="#e8590c" stroke-width="1.3"/>
+<text x="183" y="140" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#d9480f">(float) count / a.length * 100.0</text>
+<line x1="328" y1="140" x2="378" y2="140" stroke="#e8590c" stroke-width="1.5" marker-end="url(#arr-orange)"/>
+<rect x="382" y="124" width="218" height="32" rx="5" fill="#ffffff" stroke="#e8590c" stroke-width="1.2"/>
+<text x="491" y="140" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#d9480f">20.000000298023224</text>
+<text x="614" y="140" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" dominant-baseline="central" fill="#d9480f">⚠ 32-bit 단정밀도 근사 오차</text>
+
+<!-- Row 3: double casting -->
+<rect x="38" y="164" width="290" height="32" rx="5" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="183" y="180" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">(double) count / a.length * 100.0</text>
+<line x1="328" y1="180" x2="378" y2="180" stroke="#2f9e44" stroke-width="1.5" marker-end="url(#arr-green)"/>
+<rect x="382" y="164" width="150" height="32" rx="5" fill="#ffffff" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="457" y="180" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">20.0</text>
+<text x="548" y="180" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" dominant-baseline="central" fill="#2b8a3e" font-weight="bold">✅ 64-bit 배정밀도 (Java 표준 권장)</text>
+
+<!-- Bottom Left: Empty Array Guard -->
+<rect x="20" y="232" width="330" height="120" rx="8" fill="#e7f5ff" stroke="#74c0fc" stroke-width="1.3"/>
+<text x="185" y="254" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" fill="#1864ab" font-weight="bold">2. 빈 배열 경계값 방어 (NaN 방지)</text>
+<rect x="36" y="268" width="298" height="34" rx="5" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="185" y="285" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#1864ab">if (a == null || a.length == 0) return 0.0;</text>
+<text x="185" y="318" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" fill="#495057">미방어 시: 0.0 / 0.0 → NaN (실수 0 나눗셈)</text>
+<text x="185" y="336" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" fill="#2b8a3e" font-weight="bold">사전 차단으로 안전한 0.0 반환 ✅</text>
+
+<!-- Bottom Right: Modulo vs Bitwise AND for Negative Numbers -->
+<rect x="368" y="232" width="492" height="120" rx="8" fill="#f3d9fa" stroke="#da77f2" stroke-width="1.3"/>
+<text x="614" y="254" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="12.5" text-anchor="middle" fill="#862e9c" font-weight="bold">3. 짝수·홀수 판별: % 2 vs &amp; 1 (음수 홀수 n = -3 주의!)</text>
+
+<rect x="386" y="268" width="222" height="70" rx="5" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.2"/>
+<text x="497" y="284" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" fill="#862e9c" font-weight="bold">나머지 연산: n % 2</text>
+<text x="497" y="304" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11" text-anchor="middle" fill="#c92a2a">-3 % 2 == -1 (피제수 부호)</text>
+<text x="497" y="324" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" fill="#212529">홀수 판별은 n % 2 != 0 사용 ✅</text>
+
+<rect x="622" y="268" width="222" height="70" rx="5" fill="#ffffff" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="733" y="284" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="11.5" text-anchor="middle" fill="#2b8a3e" font-weight="bold">비트 AND: n &amp; 1 (1클럭)</text>
+<text x="733" y="304" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" text-anchor="middle" fill="#212529">-3(1111 1101) &amp; 1 == 1</text>
+<text x="733" y="324" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5" text-anchor="middle" fill="#495057">정수 전용 (실수 double 불가 ❌)</text>
+</svg>

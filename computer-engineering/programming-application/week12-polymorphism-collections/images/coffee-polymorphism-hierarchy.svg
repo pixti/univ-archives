@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 410" width="880" height="410">
+<defs>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 Z" fill="#ae3ec9"/>
+  </marker>
+  <marker id="inherit-tri" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.6"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="880" height="410" fill="#ffffff"/>
+
+<!-- Title -->
+<text x="440" y="24" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#212529">Coffee 상속 계층과 List&lt;Coffee&gt; 이중 다형성(Dual Polymorphism)</text>
+
+<!-- Top: Parent Class Coffee -->
+<rect x="260" y="48" width="360" height="114" rx="8" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+<rect x="260" y="48" width="360" height="30" rx="8" fill="#1c7ed6"/>
+<rect x="260" y="66" width="360" height="12" fill="#1c7ed6"/>
+<text x="440" y="63" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="13" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#ffffff">class Coffee (공통 부모 클래스)</text>
+<text x="276" y="96" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#212529">- private String name;  private int price, count;</text>
+<line x1="270" y1="106" x2="610" y2="106" stroke="#74c0fc" stroke-width="1"/>
+<text x="276" y="124" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#1864ab">+ Coffee(String name, int price, int count)</text>
+<text x="276" y="141" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" font-weight="bold" fill="#2b8a3e">+ int getTotalPrice()   // Pull Up 공통 메서드</text>
+<text x="276" y="156" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" fill="#1864ab">+ String showOrder()    // name + ":" + count + "잔"</text>
+
+<!-- Inheritance Lines -->
+<line x1="150" y1="202" x2="150" y2="184" stroke="#1c7ed6" stroke-width="1.6"/>
+<line x1="440" y1="202" x2="440" y2="168" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#inherit-tri)"/>
+<line x1="730" y1="202" x2="730" y2="184" stroke="#1c7ed6" stroke-width="1.6"/>
+<line x1="150" y1="184" x2="730" y2="184" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="454" y="178" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" font-weight="bold" fill="#1c7ed6">extends Coffee</text>
+
+<!-- Child 1: Americano -->
+<rect x="24" y="202" width="252" height="66" rx="8" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="150" y="220" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" font-weight="bold" text-anchor="middle" fill="#2b8a3e">Americano</text>
+<text x="150" y="240" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" fill="#212529">super("아메리카노", 2000, count);</text>
+<text x="150" y="256" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" text-anchor="middle" fill="#495057">5잔 주문 → 10,000원</text>
+
+<!-- Child 2: Decaf -->
+<rect x="314" y="202" width="252" height="66" rx="8" fill="#fff4e6" stroke="#e8590c" stroke-width="1.6"/>
+<text x="440" y="220" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" font-weight="bold" text-anchor="middle" fill="#d9480f">Decaf</text>
+<text x="440" y="240" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" fill="#212529">super("디카페인", 3000, count);</text>
+<text x="440" y="256" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" text-anchor="middle" fill="#495057">3잔 주문 → 9,000원</text>
+
+<!-- Child 3: Latte -->
+<rect x="604" y="202" width="252" height="66" rx="8" fill="#f3d9fa" stroke="#ae3ec9" stroke-width="1.6"/>
+<text x="730" y="220" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" font-weight="bold" text-anchor="middle" fill="#862e9c">Latte</text>
+<text x="730" y="240" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" text-anchor="middle" fill="#212529">super("카페라떼", 4000, count);</text>
+<text x="730" y="256" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" text-anchor="middle" fill="#495057">2잔 주문 → 8,000원</text>
+
+<!-- Upcasting arrows into List<Coffee> -->
+<line x1="150" y1="268" x2="210" y2="306" stroke="#2f9e44" stroke-width="1.6" marker-end="url(#arr-blue)"/>
+<line x1="440" y1="268" x2="365" y2="306" stroke="#e8590c" stroke-width="1.6" marker-end="url(#arr-blue)"/>
+<line x1="730" y1="268" x2="520" y2="306" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#arr-blue)"/>
+
+<!-- Bottom: List<Coffee> orderList = new ArrayList<>() -->
+<rect x="24" y="308" width="832" height="86" rx="8" fill="#f8f9fa" stroke="#ae3ec9" stroke-width="1.8"/>
+<text x="40" y="328" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="12" font-weight="bold" fill="#862e9c">List&lt;Coffee&gt; orderList = new ArrayList&lt;&gt;();</text>
+<text x="392" y="328" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="11" font-weight="bold" fill="#1864ab">← 인터페이스 다형성(List) + 클래스 상속 다형성(Coffee)</text>
+
+<!-- 3 slots in ArrayList -->
+<rect x="130" y="344" width="150" height="36" rx="5" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.4"/>
+<text x="205" y="362" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#212529">[0] Americano(5)</text>
+
+<rect x="290" y="344" width="150" height="36" rx="5" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="365" y="362" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#212529">[1] Decaf(3)</text>
+
+<rect x="450" y="344" width="150" height="36" rx="5" fill="#f3d9fa" stroke="#ae3ec9" stroke-width="1.4"/>
+<text x="525" y="362" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10.5" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#212529">[2] Latte(2)</text>
+
+<line x1="606" y1="362" x2="640" y2="362" stroke="#ae3ec9" stroke-width="1.8" marker-end="url(#arr-purple)"/>
+
+<rect x="646" y="342" width="196" height="40" rx="6" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.4"/>
+<text x="744" y="356" font-family="'Consolas','D2Coding','Menlo',monospace" font-size="10" font-weight="bold" text-anchor="middle" fill="#862e9c">for (Coffee item : orderList)</text>
+<text x="744" y="372" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10" text-anchor="middle" fill="#212529">일괄 출력 &amp; 총액 = 27,000원</text>
+</svg>
