@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="340" viewBox="0 0 820 340" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+  <marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#343a40"/>
+  </marker>
+  <marker id="arr-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#343a40"/>
+  </marker>
+  <marker id="arr-blue" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-blue-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-green" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-green-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#ae3ec9"/>
+  </marker>
+  <marker id="arr-red" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#e03131"/>
+  </marker>
+  
+</defs>
+
+<text x="410" y="32" text-anchor="middle" font-size="17" font-weight="bold" fill="#343a40">데이터 모델의 3요소와 관계 데이터 모델 매핑</text>
+
+<!-- 연결선 -->
+<line x1="360" y1="150" x2="360" y2="108" stroke="#495057" stroke-width="2"/>
+<line x1="292" y1="210" x2="225" y2="242" stroke="#495057" stroke-width="2"/>
+<line x1="428" y1="210" x2="495" y2="242" stroke="#495057" stroke-width="2"/>
+
+<!-- 중앙: 데이터 모델 -->
+<ellipse cx="360" cy="195" rx="88" ry="44" fill="#f8f9fa" stroke="#343a40" stroke-width="2"/>
+<text x="360" y="191" text-anchor="middle" font-size="15" font-weight="bold" fill="#343a40">데이터 모델</text>
+<text x="360" y="210" text-anchor="middle" font-size="11.5" fill="#495057">(Data Model)</text>
+
+<!-- 상단: 연산 -->
+<ellipse cx="360" cy="82" rx="76" ry="32" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.8"/>
+<text x="360" y="79" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#2f9e44">연산</text>
+<text x="360" y="96" text-anchor="middle" font-size="11.5" fill="#495057">(operation)</text>
+<rect x="448" y="64" width="230" height="36" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="563" y="87" text-anchor="middle" font-size="13" font-weight="bold" fill="#1c7ed6">관계대수 (Relational Algebra)</text>
+<line x1="436" y1="82" x2="448" y2="82" stroke="#1c7ed6" stroke-width="1.6"/>
+
+<!-- 좌하단: 데이터 구조 -->
+<ellipse cx="170" cy="256" rx="86" ry="34" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.8"/>
+<text x="170" y="253" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#2f9e44">데이터 구조</text>
+<text x="170" y="270" text-anchor="middle" font-size="11.5" fill="#495057">(data structure)</text>
+<rect x="48" y="298" width="244" height="28" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="170" y="317" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1c7ed6">2차원 테이블: 릴레이션(Relation)</text>
+
+<!-- 우하단: 제약조건 -->
+<ellipse cx="550" cy="256" rx="84" ry="34" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.8"/>
+<text x="550" y="253" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#2f9e44">제약조건</text>
+<text x="550" y="270" text-anchor="middle" font-size="11.5" fill="#495057">(constraint)</text>
+
+<!-- 제약조건 상세 박스 -->
+<rect x="646" y="212" width="154" height="92" rx="8" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="658" y="233" font-size="11.5" font-weight="bold" fill="#e8590c">유효한 릴레이션 조건</text>
+<text x="658" y="253" font-size="11.5" fill="#343a40">✓ 도메인 제약조건</text>
+<text x="658" y="271" font-size="11.5" fill="#343a40">✓ 기본키 제약조건</text>
+<text x="658" y="289" font-size="11.5" fill="#343a40">✓ 외래키 제약조건 등</text>
+<line x1="634" y1="256" x2="646" y2="256" stroke="#e8590c" stroke-width="1.6"/>
+
+</svg>

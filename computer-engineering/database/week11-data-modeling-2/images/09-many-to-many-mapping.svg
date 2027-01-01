@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 500" width="940" height="500" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>[5단계] 이진 M:N 관계의 사상 (그림 6-38)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">[5단계] 이진 M:N 관계의 사상 (그림 6-38)</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">관계를 교차 릴레이션으로 만들고 양쪽 기본키를 합쳐 기본키로 삼는다</text>
+<polyline points="330,110 398,110" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="542,110 610,110" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="240.602,169.097 268.667,127" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="319.398,169.097 291.333,127" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="620.749,168.876 648.667,127" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="699.398,169.097 671.333,127" fill="none" stroke="#495057" stroke-width="1.5"/>
+<rect x="230" y="93" width="100" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="280" y="114.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">교수</text>
+<polygon points="398,110 470,82 542,110 470,138" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="470" y="114.32" font-size="12" text-anchor="middle" fill="#212529">수업</text>
+<rect x="610" y="93" width="100" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="660" y="114.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">과목</text>
+<text x="340" y="105.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">N</text>
+<text x="600" y="105.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">M</text>
+<ellipse cx="230" cy="185" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="230" y="189.32" font-size="12" text-anchor="middle" fill="#212529">사번</text>
+<line x1="218" y1="194" x2="242" y2="194" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="330" cy="185" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="330" y="189.32" font-size="12" text-anchor="middle" fill="#212529">이름</text>
+<ellipse cx="610" cy="185" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="610" y="189.32" font-size="12" text-anchor="middle" fill="#212529">과목코드</text>
+<line x1="586" y1="194" x2="634" y2="194" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="710" cy="185" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="710" y="189.32" font-size="12" text-anchor="middle" fill="#212529">과목명</text>
+<rect x="60" y="225" width="60" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="90" y="245.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">교수</text>
+<rect x="128" y="225" width="48" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="152" y="245.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">사번</text>
+<rect x="176" y="225" width="48" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="200" y="245.68" font-size="13" text-anchor="middle" fill="#212529">이름</text>
+<rect x="620" y="225" width="60" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="650" y="245.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">과목</text>
+<rect x="688" y="225" width="74" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="725" y="245.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">과목코드</text>
+<rect x="762" y="225" width="61" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="792.5" y="245.68" font-size="13" text-anchor="middle" fill="#212529">과목명</text>
+<rect x="310" y="225" width="60" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="340" y="245.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">수업</text>
+<rect x="378" y="225" width="48" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="402" y="245.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">사번</text>
+<text x="402" y="270" font-size="11" text-anchor="middle" fill="#e8590c">→ 교수</text>
+<rect x="426" y="225" width="74" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="463" y="245.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">과목코드</text>
+<text x="463" y="270" font-size="11" text-anchor="middle" fill="#e8590c">→ 과목</text>
+<text x="60" y="303" font-size="13" text-anchor="start" fill="#212529" font-weight="700">교수</text>
+<rect x="60" y="310" width="70" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="95" y="328.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">사번</text>
+<rect x="130" y="310" width="90" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="175" y="328.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">이름</text>
+<rect x="60" y="338" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="95" y="356.68" font-size="13" text-anchor="middle" fill="#212529">P1</text>
+<rect x="130" y="338" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="175" y="356.68" font-size="13" text-anchor="middle" fill="#212529">김교수</text>
+<rect x="60" y="366" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="95" y="384.68" font-size="13" text-anchor="middle" fill="#212529">P2</text>
+<rect x="130" y="366" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="175" y="384.68" font-size="13" text-anchor="middle" fill="#212529">이교수</text>
+<text x="375" y="303" font-size="13" text-anchor="start" fill="#212529" font-weight="700">수업 (교차 릴레이션)</text>
+<rect x="375" y="310" width="80" height="28" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="415" y="328.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">사번</text>
+<rect x="455" y="310" width="100" height="28" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="505" y="328.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">과목코드</text>
+<rect x="375" y="338" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="415" y="356.68" font-size="13" text-anchor="middle" fill="#212529">P1</text>
+<rect x="455" y="338" width="100" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="505" y="356.68" font-size="13" text-anchor="middle" fill="#212529">C1</text>
+<rect x="375" y="366" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="415" y="384.68" font-size="13" text-anchor="middle" fill="#212529">P1</text>
+<rect x="455" y="366" width="100" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="505" y="384.68" font-size="13" text-anchor="middle" fill="#212529">C2</text>
+<rect x="375" y="394" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="415" y="412.68" font-size="13" text-anchor="middle" fill="#212529">P2</text>
+<rect x="455" y="394" width="100" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="505" y="412.68" font-size="13" text-anchor="middle" fill="#212529">C1</text>
+<text x="690" y="303" font-size="13" text-anchor="start" fill="#212529" font-weight="700">과목</text>
+<rect x="690" y="310" width="90" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="735" y="328.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">과목코드</text>
+<rect x="780" y="310" width="120" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="840" y="328.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">과목명</text>
+<rect x="690" y="338" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="356.68" font-size="13" text-anchor="middle" fill="#212529">C1</text>
+<rect x="780" y="338" width="120" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="356.68" font-size="13" text-anchor="middle" fill="#212529">데이터베이스</text>
+<rect x="690" y="366" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="384.68" font-size="13" text-anchor="middle" fill="#212529">C2</text>
+<rect x="780" y="366" width="120" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="384.68" font-size="13" text-anchor="middle" fill="#212529">자료구조</text>
+<polyline points="372,352 224,352" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)"/>
+<polyline points="558,352 686,352" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)"/>
+<text x="470" y="455" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">P1이 두 번, C1이 두 번 나오므로 어느 한쪽만으로는 행을 구별할 수 없다 → (사번, 과목코드)가 기본키</text>
+<text x="470" y="480" font-size="13" text-anchor="middle" fill="#495057">외래키를 교수나 과목 중 어느 쪽에 두어도 다중값이 된다</text>
+</svg>

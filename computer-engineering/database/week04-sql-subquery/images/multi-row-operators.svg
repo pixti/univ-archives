@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 610" width="980" height="610" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f9e44"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e8590c"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ae3ec9"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e03131"/>
+    </marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#495057"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <text x="490" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#212529">다중행 연산자(ALL · ANY/SOME · IN · EXISTS) 수직선 비교 및 NULL 함정</text>
+  <text x="490" y="56" text-anchor="middle" font-size="13" fill="#495057">3번 고객(장미란)의 주문 금액 집합 S = { 6,000, 12,000, 13,000 } 기준 [질의 4-15]</text>
+
+  <!-- Number line panel -->
+  <rect x="25" y="75" width="930" height="255" rx="10" fill="#f8f9fa" stroke="#1c7ed6" stroke-width="2"/>
+  <text x="45" y="102" font-size="14.5" font-weight="700" fill="#1864ab">1. ALL vs ANY(SOME) 비교 경계 — 수직선으로 한 번에 이해하기</text>
+
+  <!-- Number Line -->
+  <line x1="80" y1="168" x2="900" y2="168" stroke="#343a40" stroke-width="3"/>
+  <!-- Ticks: 0(110), 6000(320), 12000(560), 13000(640), 21000(860) -->
+  <circle cx="320" cy="168" r="7" fill="#e8590c"/>
+  <text x="320" y="150" text-anchor="middle" font-size="12.5" font-weight="700" fill="#d9480f">MIN = 6,000</text>
+  <circle cx="560" cy="168" r="6" fill="#495057"/>
+  <text x="560" y="150" text-anchor="middle" font-size="12" font-weight="700" fill="#495057">12,000</text>
+  <circle cx="640" cy="168" r="7" fill="#e03131"/>
+  <text x="640" y="150" text-anchor="middle" font-size="12.5" font-weight="700" fill="#c92a2a">MAX = 13,000</text>
+
+  <!-- > ALL -->
+  <line x1="648" y1="196" x2="895" y2="196" stroke="#1c7ed6" stroke-width="5" marker-end="url(#arr-blue)"/>
+  <circle cx="640" cy="196" r="5" fill="#ffffff" stroke="#1c7ed6" stroke-width="2.5"/>
+  <text x="770" y="218" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1864ab">&gt; ALL(S) ⇔ &gt; MAX(S) (&gt; 13,000)</text>
+
+  <!-- > ANY -->
+  <line x1="328" y1="244" x2="895" y2="244" stroke="#2f9e44" stroke-width="5" marker-end="url(#arr-green)"/>
+  <circle cx="320" cy="244" r="5" fill="#ffffff" stroke="#2f9e44" stroke-width="2.5"/>
+  <text x="610" y="266" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2b8a3e">&gt; ANY(S) ⇔ &gt; MIN(S) (&gt; 6,000)</text>
+
+  <!-- < ALL -->
+  <line x1="312" y1="196" x2="85" y2="196" stroke="#ae3ec9" stroke-width="5" marker-end="url(#arr-purple)"/>
+  <circle cx="320" cy="196" r="5" fill="#ffffff" stroke="#ae3ec9" stroke-width="2.5"/>
+  <text x="195" y="218" text-anchor="middle" font-size="12.5" font-weight="700" fill="#862e9c">&lt; ALL(S) ⇔ &lt; MIN(S) (&lt; 6,000)</text>
+
+  <!-- < ANY -->
+  <line x1="632" y1="292" x2="85" y2="292" stroke="#e8590c" stroke-width="5" marker-end="url(#arr-orange)"/>
+  <circle cx="640" cy="292" r="5" fill="#ffffff" stroke="#e8590c" stroke-width="2.5"/>
+  <text x="360" y="314" text-anchor="middle" font-size="12.5" font-weight="700" fill="#d9480f">&lt; ANY(S) ⇔ &lt; MAX(S) (&lt; 13,000)</text>
+
+  <!-- Bottom Left: IN vs EXISTS -->
+  <rect x="25" y="348" width="455" height="240" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
+  <rect x="25" y="348" width="455" height="34" rx="10" fill="#2f9e44"/>
+  <rect x="25" y="370" width="455" height="12" fill="#2f9e44"/>
+  <text x="252" y="370" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2. IN vs EXISTS 동작 원리 비교</text>
+
+  <text x="43" y="405" font-size="13" font-weight="700" fill="#1864ab">IN (값 일치 비교 — 주로 비상관)</text>
+  <text x="43" y="425" font-size="12" fill="#212529">• 서브쿼리 결과 집합을 먼저 전부 생성 → 좌변 값과 대조</text>
+  <text x="43" y="443" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">  x IN (a, b, c)  ⇔  x=a OR x=b OR x=c</text>
+
+  <line x1="43" y1="458" x2="462" y2="458" stroke="#b2f2bb" stroke-width="1.5"/>
+
+  <text x="43" y="480" font-size="13" font-weight="700" fill="#2b8a3e">EXISTS (행 존재 여부만 검사 — 주로 상관)</text>
+  <text x="43" y="500" font-size="12" fill="#212529">• 조건을 만족하는 행을 단 1건이라도 찾으면 즉시 TRUE 반환</text>
+  <text x="43" y="518" font-size="12" fill="#212529">• SELECT 목록은 평가하지 않음 → SELECT * / SELECT 1 동일</text>
+  <text x="43" y="538" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#2b8a3e">  WHERE EXISTS (SELECT 1 FROM Orders od</text>
+  <text x="43" y="556" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#2b8a3e">                WHERE od.custid = cs.custid)</text>
+  <text x="43" y="576" font-size="11.5" font-weight="700" fill="#495057">★ 좌변 컬럼이 없으며, 대용량 데이터에서 조기 종료로 유리</text>
+
+  <!-- Bottom Right: NOT IN NULL Trap -->
+  <rect x="500" y="348" width="455" height="240" rx="10" fill="#fff5f5" stroke="#e03131" stroke-width="2"/>
+  <rect x="500" y="348" width="455" height="34" rx="10" fill="#e03131"/>
+  <rect x="500" y="370" width="455" height="12" fill="#e03131"/>
+  <text x="727" y="370" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">⚠ 3. 실전 함정: NOT IN 의 NULL 문제 vs NOT EXISTS</text>
+
+  <text x="518" y="405" font-size="13" font-weight="700" fill="#c92a2a">❌ NOT IN 서브쿼리 결과에 NULL이 1개라도 포함되면?</text>
+  <rect x="518" y="415" width="419" height="62" rx="6" fill="#ffffff" stroke="#ffc9c9"/>
+  <text x="528" y="434" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">5 NOT IN (1, 2, NULL)</text>
+  <text x="528" y="452" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">⇔ (5 &lt;&gt; 1) AND (5 &lt;&gt; 2) AND <tspan fill="#e03131" font-weight="700">(5 &lt;&gt; NULL)</tspan></text>
+  <text x="528" y="470" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#e03131" font-weight="700">⇔ TRUE AND TRUE AND UNKNOWN  ⇒  UNKNOWN (0건 출력!)</text>
+
+  <text x="518" y="502" font-size="13" font-weight="700" fill="#2b8a3e">✅ 해결책 2가지</text>
+  <text x="518" y="523" font-size="12" fill="#212529">① 서브쿼리에 <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#1864ab">WHERE col IS NOT NULL</tspan> 명시</text>
+  <text x="518" y="544" font-size="12" fill="#212529">② <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#2b8a3e">NOT EXISTS</tspan> 사용 (행 존재 여부만 판별하므로 NULL 안전)</text>
+  <text x="518" y="568" font-size="11.5" fill="#495057">※ NOT IN 은 드모르간 법칙으로 AND 전개, IN 은 OR 전개라</text>
+  <text x="518" y="582" font-size="11.5" fill="#495057">   TRUE OR UNKNOWN = TRUE 이므로 IN에서는 문제가 드러나지 않는다.</text>
+
+</svg>

@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 620" width="1140" height="620">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <style>
+      .t-title { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 20px; font-weight: 700; fill: #212529; }
+      .t-sub { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 13px; fill: #495057; }
+      .t-sec { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 14.5px; font-weight: 700; fill: #1c7ed6; }
+      .t-b { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 12.5px; font-weight: 700; fill: #212529; }
+      .t-n { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 11.5px; fill: #343a40; }
+      .t-code { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 11.5px; font-weight: 700; fill: #1c7ed6; }
+      .t-ok { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 11.5px; font-weight: 700; fill: #2f9e44; }
+      .t-no { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 11.5px; font-weight: 700; fill: #e03131; }
+    </style>
+  </defs>
+
+  <text x="28" y="34" class="t-title">WHERE 절 조건 연산자 · LIKE 와일드카드 · 인덱스 성능 비교</text>
+  <text x="28" y="54" class="t-sub">비교 · 범위(BETWEEN) · 집합(IN) · 패턴(LIKE % / _ / ESCAPE) · 드모르간 부정 변환과 검색 속도</text>
+  <line x1="28" y1="66" x2="1112" y2="66" stroke="#dee2e6" stroke-width="1.5"/>
+
+  <!-- Left Panel: 6 Predicate Categories -->
+  <rect x="28" y="84" width="516" height="332" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="46" y="108" class="t-sec">1. WHERE 절 6대 술어 및 부정(De Morgan) 변환</text>
+
+  <!-- Table header -->
+  <rect x="44" y="120" width="484" height="24" rx="4" fill="#1c7ed6"/>
+  <text x="86" y="136" text-anchor="middle" class="t-b" style="fill:#ffffff;font-size:11.5px">술어 구분</text>
+  <text x="206" y="136" text-anchor="middle" class="t-b" style="fill:#ffffff;font-size:11.5px">연산자</text>
+  <text x="404" y="136" text-anchor="middle" class="t-b" style="fill:#ffffff;font-size:11.5px">예시 및 동치 변환</text>
+
+  <rect x="44" y="146" width="484" height="32" fill="#ffffff" stroke="#e9ecef"/>
+  <text x="86" y="166" text-anchor="middle" class="t-b" style="font-size:11.5px">비교</text>
+  <text x="206" y="166" text-anchor="middle" class="t-code">=, &lt;&gt;, !=, &lt;, &lt;=, &gt;, &gt;=</text>
+  <text x="294" y="166" class="t-code" style="fill:#212529">price &lt; 20000</text>
+
+  <rect x="44" y="178" width="484" height="44" fill="#f8f9fa" stroke="#e9ecef"/>
+  <text x="86" y="204" text-anchor="middle" class="t-b" style="font-size:11.5px">범위</text>
+  <text x="206" y="198" text-anchor="middle" class="t-code">BETWEEN A AND B</text>
+  <text x="206" y="214" text-anchor="middle" class="t-no">NOT BETWEEN A AND B</text>
+  <text x="294" y="198" class="t-n">⇔ <tspan class="t-code">p &gt;= A AND p &lt;= B</tspan> (경계 포함)</text>
+  <text x="294" y="214" class="t-n">⇔ <tspan class="t-no">p &lt; A OR p &gt; B</tspan> (AND→OR!)</text>
+
+  <rect x="44" y="222" width="484" height="44" fill="#ffffff" stroke="#e9ecef"/>
+  <text x="86" y="248" text-anchor="middle" class="t-b" style="font-size:11.5px">집합</text>
+  <text x="206" y="242" text-anchor="middle" class="t-code">IN (v1, v2)</text>
+  <text x="206" y="258" text-anchor="middle" class="t-no">NOT IN (v1, v2)</text>
+  <text x="294" y="242" class="t-n">⇔ <tspan class="t-code">col=v1 OR col=v2</tspan></text>
+  <text x="294" y="258" class="t-n">⇔ <tspan class="t-no">col&lt;&gt;v1 AND col&lt;&gt;v2</tspan> (OR→AND!)</text>
+
+  <rect x="44" y="266" width="484" height="32" fill="#f8f9fa" stroke="#e9ecef"/>
+  <text x="86" y="286" text-anchor="middle" class="t-b" style="font-size:11.5px">패턴</text>
+  <text x="206" y="286" text-anchor="middle" class="t-code">LIKE / NOT LIKE</text>
+  <text x="294" y="286" class="t-n"><tspan class="t-code">% </tspan>(0개↑ 문자), <tspan class="t-code">_ </tspan>(정확히 1문자)</text>
+
+  <rect x="44" y="298" width="484" height="32" fill="#ffffff" stroke="#e9ecef"/>
+  <text x="86" y="318" text-anchor="middle" class="t-b" style="font-size:11.5px">NULL</text>
+  <text x="206" y="318" text-anchor="middle" class="t-code">IS NULL / IS NOT NULL</text>
+  <text x="294" y="318" class="t-no">col = NULL (❌ 불가!)</text>
+
+  <rect x="44" y="330" width="484" height="32" fill="#f8f9fa" stroke="#e9ecef"/>
+  <text x="86" y="350" text-anchor="middle" class="t-b" style="font-size:11.5px">복합조건</text>
+  <text x="206" y="350" text-anchor="middle" class="t-code">AND, OR, NOT</text>
+  <text x="294" y="350" class="t-n">우선순위: <tspan font-weight="700">() &gt; NOT &gt; AND &gt; OR</tspan></text>
+
+  <!-- Frequent Mistake Callout -->
+  <rect x="44" y="370" width="484" height="36" rx="6" fill="#fff5f5" stroke="#ffa8a8"/>
+  <text x="56" y="385" class="t-no">❌ publisher = '굿스포츠' OR '대한미디어'  (컬럼명 생략 구문 오류!)</text>
+  <text x="56" y="400" class="t-ok">✅ publisher = '굿스포츠' OR publisher = '대한미디어'</text>
+
+  <!-- Right Panel: LIKE Wildcard Pattern Visual Examples -->
+  <rect x="562" y="84" width="550" height="332" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="580" y="108" class="t-sec" style="fill:#2f9e44">2. LIKE 와일드카드 매칭 규칙 &amp; ESCAPE 문자</text>
+
+  <!-- Wildcard legend -->
+  <rect x="578" y="120" width="250" height="44" rx="6" fill="#e7f5ff" stroke="#74c0fc"/>
+  <text x="592" y="139" class="t-code" style="font-size:14px">%  (퍼센트)</text>
+  <text x="592" y="156" class="t-n">0개 이상의 임의 문자열 (길이 무제한)</text>
+
+  <rect x="840" y="120" width="256" height="44" rx="6" fill="#ebfbee" stroke="#8ce99a"/>
+  <text x="854" y="139" class="t-ok" style="font-size:14px">_  (언더스코어)</text>
+  <text x="854" y="156" class="t-n">반드시 정확히 1개 문자 (자리수 고정)</text>
+
+  <!-- Pattern Table -->
+  <rect x="578" y="176" width="518" height="22" rx="4" fill="#2f9e44"/>
+  <text x="646" y="191" text-anchor="middle" class="t-b" style="fill:#ffffff;font-size:11.5px">패턴 식</text>
+  <text x="802" y="191" text-anchor="middle" class="t-b" style="fill:#ffffff;font-size:11.5px">일치 (✅ Match)</text>
+  <text x="996" y="191" text-anchor="middle" class="t-b" style="fill:#ffffff;font-size:11.5px">불일치 (❌ No Match)</text>
+
+  <rect x="578" y="198" width="518" height="28" fill="#ffffff" stroke="#e9ecef"/>
+  <text x="590" y="216" class="t-code">LIKE '_ook'</text>
+  <text x="720" y="216" class="t-ok">book, look (정확히 4글자)</text>
+  <text x="916" y="216" class="t-no">good, books, ook (3/5자)</text>
+
+  <rect x="578" y="226" width="518" height="28" fill="#f8f9fa" stroke="#e9ecef"/>
+  <text x="590" y="244" class="t-code">LIKE '9_7_5'</text>
+  <text x="720" y="244" class="t-ok">98765, 91715, 9a7b5</text>
+  <text x="916" y="244" class="t-no">975, 98754</text>
+
+  <rect x="578" y="254" width="518" height="28" fill="#ffffff" stroke="#e9ecef"/>
+  <text x="590" y="272" class="t-code">LIKE '%k'</text>
+  <text x="720" y="272" class="t-ok">book, milk, ok, k (0자 허용)</text>
+  <text x="916" y="272" class="t-no">books (끝이 s)</text>
+
+  <rect x="578" y="282" width="518" height="28" fill="#f8f9fa" stroke="#e9ecef"/>
+  <text x="590" y="300" class="t-code">LIKE 'b%k'</text>
+  <text x="720" y="300" class="t-ok">book, bblack, bk</text>
+  <text x="916" y="300" class="t-no">kbkbk, bbooks</text>
+
+  <rect x="578" y="310" width="518" height="28" fill="#ffffff" stroke="#e9ecef"/>
+  <text x="590" y="328" class="t-code">LIKE '_구%'</text>
+  <text x="720" y="328" class="t-ok">축구의 역사 (2번째 '구')</text>
+  <text x="916" y="328" class="t-no">구기 종목 (1번째 '구')</text>
+
+  <!-- ESCAPE box -->
+  <rect x="578" y="346" width="518" height="60" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+  <text x="590" y="365" class="t-b" style="fill:#e8590c">ESCAPE 문자 — 리터럴 '%' 또는 '_' 자체를 검색할 때</text>
+  <text x="590" y="383" class="t-code" style="fill:#212529">WHERE bookname LIKE '%N_%' ESCAPE 'N';  <tspan fill="#495057" font-weight="400">→ 문자 '_' 포함 도서</tspan></text>
+  <text x="590" y="399" class="t-code" style="fill:#212529">WHERE bookname LIKE '%N%%' ESCAPE 'N';  <tspan fill="#495057" font-weight="400">→ 문자 '%' 포함 (문자 'N'은 'NN')</tspan></text>
+
+  <!-- Bottom Panel: Index & Search Performance Comparison (Lecture PDF p.16~20) -->
+  <rect x="28" y="434" width="1084" height="166" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="46" y="458" class="t-sec" style="fill:#e8590c">3. 인덱스(Index) 활용 여부와 패턴별 검색 성능 비교 (실무 · 시험 핵심)</text>
+  <text x="46" y="476" class="t-n">인덱스는 책의 색인처럼 정렬된 검색 자료구조이다. 패턴의 <tspan font-weight="700" fill="#e03131">앞부분(Prefix)이 고정되어 있어야</tspan> B-Tree 인덱스를 탈 수 있다.</text>
+
+  <!-- Bar 1: = 'Kim' -->
+  <text x="46" y="508" class="t-code" style="fill:#2f9e44">WHERE name = 'Kim'</text>
+  <rect x="284" y="493" width="600" height="22" rx="5" fill="#e9ecef"/>
+  <rect x="284" y="493" width="570" height="22" rx="5" fill="#2f9e44"/>
+  <text x="896" y="508" class="t-b" style="fill:#2f9e44">매우 빠름 (인덱스 정확 탐색)</text>
+
+  <!-- Bar 2: LIKE 'Kim%' -->
+  <text x="46" y="542" class="t-code" style="fill:#1c7ed6">WHERE name LIKE 'Kim%'</text>
+  <rect x="284" y="527" width="600" height="22" rx="5" fill="#e9ecef"/>
+  <rect x="284" y="527" width="440" height="22" rx="5" fill="#1c7ed6"/>
+  <text x="896" y="542" class="t-b" style="fill:#1c7ed6">빠름 (인덱스 범위 스캔 가능)</text>
+
+  <!-- Bar 3: LIKE '%Kim%' or '%Kim' -->
+  <text x="46" y="576" class="t-code" style="fill:#e03131">WHERE name LIKE '%Kim%'</text>
+  <rect x="284" y="561" width="600" height="22" rx="5" fill="#e9ecef"/>
+  <rect x="284" y="561" width="120" height="22" rx="5" fill="#e03131"/>
+  <text x="416" y="576" class="t-no">매우 느림! 앞 와일드카드 → 인덱스 불가 (Full Table Scan)</text>
+</svg>

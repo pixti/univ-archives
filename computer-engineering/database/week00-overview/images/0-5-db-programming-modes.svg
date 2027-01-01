@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="350" viewBox="0 0 860 350" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+  <marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#343a40"/>
+  </marker>
+  <marker id="arr-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#343a40"/>
+  </marker>
+  <marker id="arr-blue" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-blue-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-green" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-green-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#ae3ec9"/>
+  </marker>
+  <marker id="arr-red" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#e03131"/>
+  </marker>
+  
+</defs>
+
+<text x="430" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#343a40">데이터베이스 응용프로그래밍의 두 가지 방식</text>
+
+<!-- (a) Stored Procedure -->
+<rect x="30" y="52" width="388" height="270" rx="10" fill="#f8f9fa" stroke="#adb5bd" stroke-width="1.4"/>
+<rect x="52" y="74" width="218" height="92" rx="8" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.8"/>
+<text x="161" y="96" text-anchor="middle" font-size="13" font-weight="bold" fill="#1c7ed6">Stored Procedure</text>
+<text x="161" y="113" text-anchor="middle" font-size="11.5" fill="#495057">written in Extended SQL</text>
+<text x="72" y="136" font-size="13" font-weight="bold" fill="#e03131">- PL/SQL <tspan fill="#343a40" font-weight="normal">(Oracle)</tspan></text>
+<text x="72" y="156" font-size="13" font-weight="bold" fill="#e03131">- T-SQL <tspan fill="#343a40" font-weight="normal">(SQL Server)</tspan></text>
+
+<rect x="322" y="92" width="44" height="30" rx="4" fill="#343a40" stroke="#212529" stroke-width="1.5"/>
+<rect x="326" y="96" width="36" height="22" rx="2" fill="#e7f5ff"/>
+<rect x="340" y="122" width="8" height="6" fill="#495057"/>
+<rect x="332" y="128" width="24" height="3" rx="1.5" fill="#495057"/>
+<text x="344" y="146" text-anchor="middle" font-size="12" font-weight="bold" fill="#343a40">개발자/사용자</text>
+<line x1="270" y1="112" x2="318" y2="112" stroke="#495057" stroke-width="1.8"/>
+
+<line x1="161" y1="166" x2="161" y2="194" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+<rect x="111" y="198" width="100" height="34" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="161" y="220" text-anchor="middle" font-size="13" font-weight="bold" fill="#1c7ed6">DBMS</text>
+<line x1="161" y1="232" x2="161" y2="246" stroke="#495057" stroke-width="1.6"/>
+<path d="M126,257 L126,279 A35.0,11 0 0,0 196,279 L196,257 Z" fill="#f8f9fa" stroke="#495057" stroke-width="1.6"/>
+<ellipse cx="161.0" cy="257" rx="35.0" ry="11" fill="#e9ecef" stroke="#495057" stroke-width="1.6"/>
+<text x="161.0" y="277.7" text-anchor="middle" font-size="12" font-weight="bold" fill="#343a40">DB</text>
+<text x="224" y="310" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#1c7ed6">(a) Stored Procedure (저장 프로시저)</text>
+
+<!-- (b) Database Application Program -->
+<rect x="442" y="52" width="388" height="270" rx="10" fill="#f8f9fa" stroke="#adb5bd" stroke-width="1.4"/>
+<rect x="464" y="74" width="218" height="92" rx="8" fill="#ffffff" stroke="#2f9e44" stroke-width="1.8"/>
+<text x="573" y="96" text-anchor="middle" font-size="13" font-weight="bold" fill="#2f9e44">Database Application Program</text>
+<text x="573" y="113" text-anchor="middle" font-size="11.5" fill="#495057">written using:</text>
+<text x="484" y="136" font-size="13" font-weight="bold" fill="#e03131">- Embedded SQL</text>
+<text x="484" y="156" font-size="13" font-weight="bold" fill="#e03131">- Call-Level Interface</text>
+
+<rect x="734" y="92" width="44" height="30" rx="4" fill="#343a40" stroke="#212529" stroke-width="1.5"/>
+<rect x="738" y="96" width="36" height="22" rx="2" fill="#e7f5ff"/>
+<rect x="752" y="122" width="8" height="6" fill="#495057"/>
+<rect x="744" y="128" width="24" height="3" rx="1.5" fill="#495057"/>
+<text x="756" y="146" text-anchor="middle" font-size="12" font-weight="bold" fill="#343a40">개발자/사용자</text>
+<line x1="682" y1="112" x2="730" y2="112" stroke="#495057" stroke-width="1.8"/>
+
+<line x1="573" y1="166" x2="573" y2="194" stroke="#2f9e44" stroke-width="1.8" marker-end="url(#arr-green)"/>
+<rect x="523" y="198" width="100" height="34" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="573" y="220" text-anchor="middle" font-size="13" font-weight="bold" fill="#2f9e44">DBMS</text>
+<line x1="573" y1="232" x2="573" y2="246" stroke="#495057" stroke-width="1.6"/>
+<path d="M538,257 L538,279 A35.0,11 0 0,0 608,279 L608,257 Z" fill="#f8f9fa" stroke="#495057" stroke-width="1.6"/>
+<ellipse cx="573.0" cy="257" rx="35.0" ry="11" fill="#e9ecef" stroke="#495057" stroke-width="1.6"/>
+<text x="573.0" y="277.7" text-anchor="middle" font-size="12" font-weight="bold" fill="#343a40">DB</text>
+<text x="636" y="310" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#2f9e44">(b) Database Application Program</text>
+
+</svg>

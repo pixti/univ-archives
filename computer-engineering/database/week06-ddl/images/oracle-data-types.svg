@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 580" width="980" height="580" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f9e44"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e8590c"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ae3ec9"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e03131"/>
+    </marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#495057"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <text x="490" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#212529">Oracle 주요 자료형 해부: CHAR vs VARCHAR2 · NUMBER(P, S) · DATE/LOB</text>
+  <text x="490" y="56" text-anchor="middle" font-size="13" fill="#495057">저장 공간 구조, UTF-8 한글 바이트 계산, NUMBER 정밀도(P)·스케일(S) 반올림 규칙을 정확히 이해한다</text>
+
+  <!-- Section 1: CHAR vs VARCHAR2 -->
+  <rect x="25" y="74" width="930" height="175" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+  <text x="45" y="100" font-size="14.5" font-weight="700" fill="#1864ab">1. 문자형 저장 구조: CHAR(10) 고정 길이 vs VARCHAR2(10) 가변 길이 (입력값: 'SQL')</text>
+
+  <!-- CHAR(10) cells -->
+  <text x="45" y="135" font-size="12.5" font-weight="700" fill="#e03131">CHAR(10)</text>
+  <text x="45" y="152" font-size="11" fill="#495057">항상 10B 할당</text>
+  <rect x="150" y="118" width="32" height="36" rx="4" fill="#74c0fc" stroke="#1c7ed6"/><text x="166" y="141" text-anchor="middle" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#1864ab">S</text><rect x="184" y="118" width="32" height="36" rx="4" fill="#74c0fc" stroke="#1c7ed6"/><text x="200" y="141" text-anchor="middle" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#1864ab">Q</text><rect x="218" y="118" width="32" height="36" rx="4" fill="#74c0fc" stroke="#1c7ed6"/><text x="234" y="141" text-anchor="middle" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#1864ab">L</text><rect x="252" y="118" width="32" height="36" rx="4" fill="#ffe3e3" stroke="#e03131"/><text x="268" y="141" text-anchor="middle" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#c92a2a">␣</text><rect x="286" y="118" width="32" height="36" rx="4" fill="#ffe3e3" stroke="#e03131"/><text x="302" y="141" text-anchor="middle" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#c92a2a">␣</text><rect x="320" y="118" width="32" height="36" rx="4" fill="#ffe3e3" stroke="#e03131"/><text x="336" y="141" text-anchor="middle" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#c92a2a">␣</text><rect x="354" y="118" width="32" height="36" rx="4" fill="#ffe3e3" stroke="#e03131"/><text x="370" y="141" text-anchor="middle" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#c92a2a">␣</text><rect x="388" y="118" width="32" height="36" rx="4" fill="#ffe3e3" stroke="#e03131"/><text x="404" y="141" text-anchor="middle" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#c92a2a">␣</text><rect x="422" y="118" width="32" height="36" rx="4" fill="#ffe3e3" stroke="#e03131"/><text x="438" y="141" text-anchor="middle" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#c92a2a">␣</text><rect x="456" y="118" width="32" height="36" rx="4" fill="#ffe3e3" stroke="#e03131"/><text x="472" y="141" text-anchor="middle" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#c92a2a">␣</text>
+  <text x="505" y="140" font-size="12" fill="#212529">남는 7칸을 <tspan font-weight="700" fill="#e03131">공백(␣)으로 패딩</tspan> (주민번호·국가코드 등 고정길이)</text>
+
+  <!-- VARCHAR2(10) cells -->
+  <text x="45" y="188" font-size="12.5" font-weight="700" fill="#2b8a3e">VARCHAR2(10)</text>
+  <text x="45" y="205" font-size="11" fill="#495057">실제 3B만 사용</text>
+  <rect x="150" y="170" width="32" height="36" rx="4" fill="#8ce99a" stroke="#2f9e44"/><text x="166" y="193" text-anchor="middle" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#2b8a3e">S</text><rect x="184" y="170" width="32" height="36" rx="4" fill="#8ce99a" stroke="#2f9e44"/><text x="200" y="193" text-anchor="middle" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#2b8a3e">Q</text><rect x="218" y="170" width="32" height="36" rx="4" fill="#8ce99a" stroke="#2f9e44"/><text x="234" y="193" text-anchor="middle" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#2b8a3e">L</text>
+  <rect x="252" y="170" width="32" height="36" rx="4" fill="#f8f9fa" stroke="#ced4da" stroke-dasharray="3,2"/><rect x="286" y="170" width="32" height="36" rx="4" fill="#f8f9fa" stroke="#ced4da" stroke-dasharray="3,2"/><rect x="320" y="170" width="32" height="36" rx="4" fill="#f8f9fa" stroke="#ced4da" stroke-dasharray="3,2"/><rect x="354" y="170" width="32" height="36" rx="4" fill="#f8f9fa" stroke="#ced4da" stroke-dasharray="3,2"/><rect x="388" y="170" width="32" height="36" rx="4" fill="#f8f9fa" stroke="#ced4da" stroke-dasharray="3,2"/><rect x="422" y="170" width="32" height="36" rx="4" fill="#f8f9fa" stroke="#ced4da" stroke-dasharray="3,2"/><rect x="456" y="170" width="32" height="36" rx="4" fill="#f8f9fa" stroke="#ced4da" stroke-dasharray="3,2"/>
+  <text x="505" y="192" font-size="12" fill="#212529">실제 길이만큼만 공간 할당 (주소·이름 등 가변길이, 최대 4000B)</text>
+
+  <text x="45" y="234" font-size="12" fill="#1864ab">★ 길이 단위: <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700">VARCHAR2(60 BYTE)</tspan> [기본] = 영어 60자 / 한글 20자(UTF-8 3B)  |  <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700">VARCHAR2(60 CHAR)</tspan> = <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700">NVARCHAR2(60)</tspan> = 한글 60자</text>
+
+  <!-- Section 2: NUMBER(P, S) -->
+  <rect x="25" y="264" width="930" height="190" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+  <text x="45" y="290" font-size="14.5" font-weight="700" fill="#d9480f">2. 숫자형 NUMBER(P, S) — P: 전체 유효 자릿수(1~38), S: 소수점 자릿수(-84~127)</text>
+
+  <!-- 4 cases -->
+  <rect x="43" y="305" width="215" height="132" rx="8" fill="#ffffff" stroke="#ffd8a8"/>
+  <text x="150" y="328" text-anchor="middle" font-size="13" font-weight="700" fill="#1864ab">Case A: S &gt; 0 (양수)</text>
+  <text x="150" y="348" text-anchor="middle" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#212529">NUMBER(5, 3)</text>
+  <text x="55" y="370" font-size="11.5" fill="#212529">• 정수부 = P−S = <tspan font-weight="700">2자리</tspan></text>
+  <text x="55" y="388" font-size="11.5" fill="#212529">• 소수 (S+1)째서 반올림</text>
+  <text x="55" y="407" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#2b8a3e">12.1234 → 12.123 ✓</text>
+  <text x="55" y="425" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#e03131">123.123 → 오류 ✕</text>
+
+  <rect x="271" y="305" width="215" height="132" rx="8" fill="#ffffff" stroke="#ffd8a8"/>
+  <text x="378" y="328" text-anchor="middle" font-size="13" font-weight="700" fill="#d9480f">Case B: S = 0 (생략)</text>
+  <text x="378" y="348" text-anchor="middle" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#212529">NUMBER(10)</text>
+  <text x="283" y="370" font-size="11.5" fill="#212529">• 정수 10자리 (= 10, 0)</text>
+  <text x="283" y="388" font-size="11.5" fill="#212529">• 소수 첫째 자리서 반올림</text>
+  <text x="283" y="407" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#2b8a3e">10.11 → 10 ✓</text>
+  <text x="283" y="425" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#2b8a3e">10.71 → 11 ✓</text>
+
+  <rect x="499" y="305" width="215" height="132" rx="8" fill="#ffffff" stroke="#ffd8a8"/>
+  <text x="606" y="328" text-anchor="middle" font-size="13" font-weight="700" fill="#862e9c">Case C: S &lt; 0 (음수)</text>
+  <text x="606" y="348" text-anchor="middle" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#212529">NUMBER(5, -2)</text>
+  <text x="511" y="370" font-size="11.5" fill="#212529">• 정수 |S|째 자리서 반올림</text>
+  <text x="511" y="388" font-size="11.5" fill="#212529">  (십의 자리에서 반올림)</text>
+  <text x="511" y="407" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#2b8a3e">123.12 → 100 ✓</text>
+  <text x="511" y="425" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#2b8a3e">12.123 → 0 ✓</text>
+
+  <rect x="727" y="305" width="212" height="132" rx="8" fill="#ffffff" stroke="#ffd8a8"/>
+  <text x="833" y="328" text-anchor="middle" font-size="13" font-weight="700" fill="#c92a2a">Case D: S &gt; P</text>
+  <text x="833" y="348" text-anchor="middle" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#212529">NUMBER(3, 5)</text>
+  <text x="739" y="370" font-size="11.5" fill="#212529">• 정수부는 <tspan font-weight="700">0만 허용</tspan></text>
+  <text x="739" y="388" font-size="11.5" fill="#212529">• 소수 5자리 중 0외 ≤3개</text>
+  <text x="739" y="407" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#2b8a3e">0.00123 ✓ / 0.10203 ✓</text>
+  <text x="739" y="425" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#e03131">1.12345 → 오류 ✕</text>
+
+  <!-- Section 3: DATE & LOB -->
+  <rect x="25" y="468" width="450" height="92" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
+  <text x="45" y="494" font-size="14" font-weight="700" fill="#2b8a3e">3. 날짜형 (DATE vs TIMESTAMP)</text>
+  <text x="45" y="518" font-size="12" fill="#212529">• <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700">DATE</tspan>: 연·월·일·시·분·초 (<tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace">YYYY-MM-DD HH24:MI:SS</tspan>)</text>
+  <text x="45" y="540" font-size="12" fill="#212529">• <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700">TIMESTAMP</tspan>: DATE + <tspan font-weight="700" fill="#e03131">밀리초(.FF)</tspan> 정밀 기록</text>
+
+  <rect x="495" y="468" width="460" height="92" rx="10" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="2"/>
+  <text x="515" y="494" font-size="14" font-weight="700" fill="#862e9c">4. 대용량 LOB (Large Object)</text>
+  <text x="515" y="518" font-size="12" fill="#212529">• <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700">CLOB / NCLOB</tspan>: 대용량 문자(텍스트·유니코드)</text>
+  <text x="515" y="540" font-size="12" fill="#212529">• <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700">BLOB</tspan>: 이진(이미지·동영상) | <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700">BFILE</tspan>: 외부 파일 포인터(읽기전용)</text>
+
+</svg>

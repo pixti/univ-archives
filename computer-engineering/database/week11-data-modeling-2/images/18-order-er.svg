@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>고객주문 ER 다이어그램 (연습문제 08)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">고객주문 ER 다이어그램 (연습문제 08)</text>
+<text x="450" y="51" text-anchor="middle" font-size="12.5" fill="#495057">괄호는 (최솟값, 최댓값)</text>
+<polyline points="385,170 448,170" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="592,170 655,170" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="330,187 330,270" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="330,330 330,403" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="157.448,126.862 275,156.25" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="176.652,173.651 275,171.31" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="160.567,220.83 275,186.5" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="290.015,106.025 319.375,153" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="369.963,106.059 340.625,153" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="207.024,300 248,300" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="453.988,300 412,300" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="200,420 275,420" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="443.506,420 385,420" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="330,493 330,437" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="670.015,106.025 699.375,153" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="749.985,106.025 720.625,153" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="818.415,137.877 765,153.704" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="822.552,198.138 765,183.75" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="625.984,245.614 691.111,187" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="710,248 710,187" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="784.565,240.423 728,187" fill="none" stroke="#495057" stroke-width="1.5"/>
+<rect x="275" y="153" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="330" y="174.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Invoice</text>
+<polygon points="448,170 520,142 592,170 520,198" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="520" y="174.32" font-size="12" text-anchor="middle" fill="#212529">Place</text>
+<rect x="655" y="153" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="710" y="174.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Customer</text>
+<polygon points="248,300 330,270 412,300 330,330" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="330" y="304.32" font-size="12" text-anchor="middle" fill="#212529">LineItem</text>
+<rect x="275" y="403" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="330" y="424.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Product</text>
+<text x="405" y="165.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">(1,1)</text>
+<text x="635" y="165.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">(0,*)</text>
+<text x="353.906" y="201.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">(1,*)</text>
+<text x="353.906" y="397.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">(0,*)</text>
+<ellipse cx="130" cy="120" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="130" y="124.32" font-size="12" text-anchor="middle" fill="#212529">Date</text>
+<ellipse cx="120" cy="175" rx="56.8313" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="120" y="179.32" font-size="12" text-anchor="middle" fill="#212529">TotalOrderAmt</text>
+<ellipse cx="130" cy="230" rx="36.3012" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="130" y="234.32" font-size="12" text-anchor="middle" fill="#212529">Invoice#</text>
+<line x1="104.02" y1="239" x2="155.98" y2="239" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="280" cy="90" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="280" y="94.32" font-size="12" text-anchor="middle" fill="#212529">Terms</text>
+<ellipse cx="380" cy="90" rx="30.5904" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="380" y="94.32" font-size="12" text-anchor="middle" fill="#212529">ShipVia</text>
+<ellipse cx="170" cy="300" rx="37.0241" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="170" y="304.32" font-size="12" text-anchor="middle" fill="#212529">SellPrice</text>
+<ellipse cx="490" cy="300" rx="36.012" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="490" y="304.32" font-size="12" text-anchor="middle" fill="#212529">Quantity</text>
+<ellipse cx="170" cy="420" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="170" y="424.32" font-size="12" text-anchor="middle" fill="#212529">Prod#</text>
+<line x1="152.72" y1="429" x2="187.28" y2="429" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="490" cy="420" rx="46.494" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="490" y="424.32" font-size="12" text-anchor="middle" fill="#212529">Description</text>
+<ellipse cx="330" cy="510" rx="56.5422" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="330" y="514.32" font-size="12" text-anchor="middle" fill="#212529">StandardPrice</text>
+<ellipse cx="660" cy="90" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="660" y="94.32" font-size="12" text-anchor="middle" fill="#212529">Cust#</text>
+<line x1="642.72" y1="99" x2="677.28" y2="99" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="760" cy="90" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="760" y="94.32" font-size="12" text-anchor="middle" fill="#212529">Cname</text>
+<ellipse cx="845" cy="130" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="845" y="134.32" font-size="12" text-anchor="middle" fill="#212529">Street</text>
+<ellipse cx="850" cy="205" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="850" y="209.32" font-size="12" text-anchor="middle" fill="#212529">City</text>
+<ellipse cx="610" cy="260" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="610" y="264.32" font-size="12" text-anchor="middle" fill="#212529">Phone</text>
+<ellipse cx="710" cy="265" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="710" y="269.32" font-size="12" text-anchor="middle" fill="#212529">Zip</text>
+<ellipse cx="800" cy="255" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="800" y="259.32" font-size="12" text-anchor="middle" fill="#212529">State</text>
+</svg>

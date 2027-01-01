@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>데이터 중복이 만드는 모순</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="360" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">데이터 중복이 만드는 모순</text>
+<text x="360" y="51" text-anchor="middle" font-size="12.5" fill="#495057">정은이는 2학년인가, 3학년인가?</text>
+<rect x="40" y="90" width="70" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="75" y="109.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">이름</text>
+<rect x="110" y="90" width="140" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="180" y="109.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">수업</text>
+<rect x="250" y="90" width="60" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="280" y="109.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">학년</text>
+<rect x="40" y="120" width="70" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="75" y="139.86" font-size="13.5" text-anchor="middle" fill="#212529">다한</text>
+<rect x="110" y="120" width="140" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="180" y="139.86" font-size="13.5" text-anchor="middle" fill="#212529">Java script</text>
+<rect x="250" y="120" width="60" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="280" y="139.86" font-size="13.5" text-anchor="middle" fill="#212529">3</text>
+<rect x="40" y="150" width="70" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="75" y="169.86" font-size="13.5" text-anchor="middle" fill="#212529">다한</text>
+<rect x="110" y="150" width="140" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="180" y="169.86" font-size="13.5" text-anchor="middle" fill="#212529">C++</text>
+<rect x="250" y="150" width="60" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="280" y="169.86" font-size="13.5" text-anchor="middle" fill="#212529">3</text>
+<rect x="40" y="180" width="70" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="75" y="199.86" font-size="13.5" text-anchor="middle" fill="#212529">원기</text>
+<rect x="110" y="180" width="140" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="180" y="199.86" font-size="13.5" text-anchor="middle" fill="#212529">시각디자인 이론</text>
+<rect x="250" y="180" width="60" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="280" y="199.86" font-size="13.5" text-anchor="middle" fill="#212529">2</text>
+<rect x="40" y="210" width="70" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="75" y="229.86" font-size="13.5" text-anchor="middle" fill="#212529">원기</text>
+<rect x="110" y="210" width="140" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="180" y="229.86" font-size="13.5" text-anchor="middle" fill="#212529">피그마</text>
+<rect x="250" y="210" width="60" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="280" y="229.86" font-size="13.5" text-anchor="middle" fill="#212529">2</text>
+<rect x="40" y="240" width="70" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="75" y="259.86" font-size="13.5" text-anchor="middle" fill="#212529">정은</text>
+<rect x="110" y="240" width="140" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="180" y="259.86" font-size="13.5" text-anchor="middle" fill="#212529">정역학</text>
+<rect x="250" y="240" width="60" height="30" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="280" y="259.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">2</text>
+<rect x="40" y="270" width="70" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="75" y="289.86" font-size="13.5" text-anchor="middle" fill="#212529">정은</text>
+<rect x="110" y="270" width="140" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="180" y="289.86" font-size="13.5" text-anchor="middle" fill="#212529">열역학</text>
+<rect x="250" y="270" width="60" height="30" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="280" y="289.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">3</text>
+<polyline points="314,272 372,200" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<rect x="375" y="110" width="320" height="66.375" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="385" y="129.125" font-size="12.5" text-anchor="start" fill="#212529">같은 학생의 학년이 수업마다 반복 저장된다</text>
+<text x="385" y="147.25" font-size="12.5" text-anchor="start" fill="#212529">→ 일부만 바뀌면 서로 다른 값이 남는다</text>
+<text x="385" y="165.375" font-size="12.5" text-anchor="start" fill="#212529">→ 어느 값이 맞는지 알 수 없다 (모순)</text>
+<rect x="375" y="210" width="320" height="48.25" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="385" y="229.125" font-size="12.5" text-anchor="start" fill="#212529">학생(이름, 학년), 수강(이름, 수업)으로 나누면</text>
+<text x="385" y="247.25" font-size="12.5" text-anchor="start" fill="#212529">학년은 한 번만 저장되므로 모순이 생길 수 없다</text>
+</svg>

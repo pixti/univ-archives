@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>요구사항에서 개체 · 속성 · 관계 도출</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">요구사항에서 개체 · 속성 · 관계 도출</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">주어 · 목적어 명사 → 개체, 수식하는 명사 → 속성, 서술어 동사 → 관계</text>
+<rect x="20" y="66" width="298" height="245" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="332" y="66" width="298" height="245" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="644" y="66" width="298" height="245" rx="10" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="34" y="88" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">개체 (독립적 명사)</text>
+<rect x="35" y="103" width="80" height="30" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="75" y="122.68" font-size="13" text-anchor="middle" fill="#212529">도서</text>
+<rect x="129" y="103" width="80" height="30" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="169" y="122.68" font-size="13" text-anchor="middle" fill="#212529">환자</text>
+<rect x="223" y="103" width="80" height="30" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="263" y="122.68" font-size="13" text-anchor="middle" fill="#212529">학생</text>
+<rect x="35" y="145" width="80" height="30" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="75" y="164.68" font-size="13" text-anchor="middle" fill="#212529">극장</text>
+<rect x="129" y="145" width="80" height="30" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="169" y="164.68" font-size="13" text-anchor="middle" fill="#212529">침대</text>
+<rect x="223" y="145" width="80" height="30" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="263" y="164.68" font-size="13" text-anchor="middle" fill="#212529">고객</text>
+<rect x="35" y="187" width="80" height="30" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="75" y="206.68" font-size="13" text-anchor="middle" fill="#212529">교수</text>
+<rect x="129" y="187" width="80" height="30" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="169" y="206.68" font-size="13" text-anchor="middle" fill="#212529">병실</text>
+<rect x="223" y="187" width="80" height="30" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="263" y="206.68" font-size="13" text-anchor="middle" fill="#212529">제품</text>
+<rect x="35" y="229" width="80" height="30" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="75" y="248.68" font-size="13" text-anchor="middle" fill="#212529">강의실</text>
+<rect x="129" y="229" width="80" height="30" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="169" y="248.68" font-size="13" text-anchor="middle" fill="#212529">과목</text>
+<rect x="223" y="229" width="80" height="30" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="263" y="248.68" font-size="13" text-anchor="middle" fill="#212529">배우</text>
+<rect x="35" y="271" width="80" height="30" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="75" y="290.68" font-size="13" text-anchor="middle" fill="#212529">의사</text>
+<rect x="129" y="271" width="80" height="30" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="169" y="290.68" font-size="13" text-anchor="middle" fill="#212529">영화</text>
+<text x="346" y="88" font-size="14" text-anchor="start" fill="#212529" font-weight="700">속성 (꾸며 주는 명사)</text>
+<ellipse cx="387" cy="118" rx="41" ry="16" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="387" y="122.68" font-size="13" text-anchor="middle" fill="#212529">점수</text>
+<ellipse cx="481" cy="118" rx="41" ry="16" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="481" y="122.68" font-size="13" text-anchor="middle" fill="#212529">주민번호</text>
+<ellipse cx="575" cy="118" rx="41" ry="16" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="575" y="122.68" font-size="13" text-anchor="middle" fill="#212529">학번</text>
+<ellipse cx="387" cy="160" rx="41" ry="16" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="387" y="164.68" font-size="13" text-anchor="middle" fill="#212529">시간</text>
+<ellipse cx="481" cy="160" rx="41" ry="16" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="481" y="164.68" font-size="13" text-anchor="middle" fill="#212529">연도</text>
+<ellipse cx="575" cy="160" rx="41" ry="16" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="575" y="164.68" font-size="13" text-anchor="middle" fill="#212529">나이</text>
+<ellipse cx="387" cy="202" rx="41" ry="16" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="387" y="206.68" font-size="13" text-anchor="middle" fill="#212529">이름</text>
+<ellipse cx="481" cy="202" rx="41" ry="16" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="481" y="206.68" font-size="13" text-anchor="middle" fill="#212529">주소</text>
+<ellipse cx="575" cy="202" rx="41" ry="16" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="575" y="206.68" font-size="13" text-anchor="middle" fill="#212529">금액</text>
+<ellipse cx="387" cy="244" rx="41" ry="16" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="387" y="248.68" font-size="13" text-anchor="middle" fill="#212529">고유번호</text>
+<ellipse cx="481" cy="244" rx="41" ry="16" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="481" y="248.68" font-size="13" text-anchor="middle" fill="#212529">날짜</text>
+<ellipse cx="575" cy="244" rx="41" ry="16" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="575" y="248.68" font-size="13" text-anchor="middle" fill="#212529">성별</text>
+<text x="658" y="88" font-size="14" text-anchor="start" fill="#f08c00" font-weight="700">관계 (동사)</text>
+<polygon points="653,118 699,99 745,118 699,137" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="699" y="122.68" font-size="13" text-anchor="middle" fill="#212529">진료</text>
+<polygon points="747,118 793,99 839,118 793,137" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="793" y="122.68" font-size="13" text-anchor="middle" fill="#212529">등록</text>
+<polygon points="841,118 887,99 933,118 887,137" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="887" y="122.68" font-size="13" text-anchor="middle" fill="#212529">지도</text>
+<polygon points="653,160 699,141 745,160 699,179" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="699" y="164.68" font-size="13" text-anchor="middle" fill="#212529">취소</text>
+<polygon points="747,160 793,141 839,160 793,179" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="793" y="164.68" font-size="13" text-anchor="middle" fill="#212529">예약</text>
+<polygon points="841,160 887,141 933,160 887,179" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="887" y="164.68" font-size="13" text-anchor="middle" fill="#212529">수강</text>
+<polygon points="653,202 699,183 745,202 699,221" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="699" y="206.68" font-size="13" text-anchor="middle" fill="#212529">강의</text>
+<polygon points="747,202 793,183 839,202 793,221" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="793" y="206.68" font-size="13" text-anchor="middle" fill="#212529">상영</text>
+<polygon points="841,202 887,183 933,202 887,221" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="887" y="206.68" font-size="13" text-anchor="middle" fill="#212529">계약</text>
+<polygon points="653,244 699,225 745,244 699,263" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="699" y="248.68" font-size="13" text-anchor="middle" fill="#212529">구매</text>
+<polygon points="747,244 793,225 839,244 793,263" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="793" y="248.68" font-size="13" text-anchor="middle" fill="#212529">소속</text>
+<polygon points="841,244 887,225 933,244 887,263" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="887" y="248.68" font-size="13" text-anchor="middle" fill="#212529">보호</text>
+</svg>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 500" width="860" height="500" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>개념적 모델링 예: 학사 DB</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="430" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">개념적 모델링 예: 학사 DB</text>
+<text x="430" y="51" text-anchor="middle" font-size="12.5" fill="#495057">교수 · 학생 · 과목 세 개체와 지도 · 강의 · 등록 세 관계</text>
+<polyline points="405.978,187 321.922,246.486" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="281.221,278.731 209.082,343" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="454.022,187 538.078,246.486" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="578.779,278.731 650.918,343" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="245,360 368,360" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="492,360 615,360" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="290.124,106.42 392.6,153" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="386.701,110.956 417.533,153" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="473.488,110.698 442.467,153" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="571.598,105.637 467.4,153" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="73.8157,441.759 165.842,377" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="146.043,438.791 180.516,377" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="213.886,438.249 195.189,377" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="284.438,440.825 209.863,377" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="430,438 430,384" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="581.436,440.13 651.211,377" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="670,438 670,377" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="759.076,440.593 688.789,377" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="706.893,230.943 600.099,253.522" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="705.776,281.159 606.285,268.083" fill="none" stroke="#495057" stroke-width="1.5"/>
+<rect x="375" y="153" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="430" y="174.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">교수</text>
+<rect x="135" y="343" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="190" y="364.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">학생</text>
+<rect x="615" y="343" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="670" y="364.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">과목</text>
+<polygon points="238,262 300,238 362,262 300,286" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="300" y="266.32" font-size="12" text-anchor="middle" fill="#212529">지도</text>
+<polygon points="498,262 560,238 622,262 560,286" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="560" y="266.32" font-size="12" text-anchor="middle" fill="#212529">강의</text>
+<polygon points="368,360 430,336 492,360 430,384" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="430" y="364.32" font-size="12" text-anchor="middle" fill="#212529">등록</text>
+<text x="373.607" y="201.154" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<text x="209.168" y="332.563" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">n</text>
+<text x="486.393" y="201.154" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<text x="650.832" y="332.563" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">n</text>
+<text x="255" y="355.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">n</text>
+<text x="605" y="355.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">n</text>
+<ellipse cx="265" cy="95" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="265" y="99.32" font-size="12" text-anchor="middle" fill="#212529">교수번호</text>
+<line x1="241" y1="104" x2="289" y2="104" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="375" cy="95" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="375" y="99.32" font-size="12" text-anchor="middle" fill="#212529">교수이름</text>
+<ellipse cx="485" cy="95" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="485" y="99.32" font-size="12" text-anchor="middle" fill="#212529">전공</text>
+<ellipse cx="595" cy="95" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="595" y="99.32" font-size="12" text-anchor="middle" fill="#212529">학과</text>
+<ellipse cx="55" cy="455" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="55" y="459.32" font-size="12" text-anchor="middle" fill="#212529">학번</text>
+<line x1="43" y1="464" x2="67" y2="464" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="137" cy="455" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="137" y="459.32" font-size="12" text-anchor="middle" fill="#212529">이름</text>
+<ellipse cx="219" cy="455" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="219" y="459.32" font-size="12" text-anchor="middle" fill="#212529">주소</text>
+<ellipse cx="301" cy="455" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="301" y="459.32" font-size="12" text-anchor="middle" fill="#212529">학년</text>
+<ellipse cx="430" cy="455" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="430" y="459.32" font-size="12" text-anchor="middle" fill="#212529">성적</text>
+<ellipse cx="565" cy="455" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="565" y="459.32" font-size="12" text-anchor="middle" fill="#212529">과목번호</text>
+<line x1="541" y1="464" x2="589" y2="464" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="670" cy="455" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="670" y="459.32" font-size="12" text-anchor="middle" fill="#212529">과목이름</text>
+<ellipse cx="775" cy="455" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="775" y="459.32" font-size="12" text-anchor="middle" fill="#212529">학점</text>
+<ellipse cx="735" cy="225" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="735" y="229.32" font-size="12" text-anchor="middle" fill="#212529">시간</text>
+<ellipse cx="735" cy="285" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="735" y="289.32" font-size="12" text-anchor="middle" fill="#212529">장소</text>
+</svg>

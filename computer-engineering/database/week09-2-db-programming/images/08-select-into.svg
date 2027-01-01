@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>SELECT … INTO: 결과 한 행을 변수에 담는다</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="410" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">SELECT … INTO: 결과 한 행을 변수에 담는다</text>
+<text x="410" y="51" text-anchor="middle" font-size="12.5" fill="#495057">SELECT 목록과 INTO 변수는 개수 · 순서 · 자료형이 1:1로 대응해야 한다</text>
+<text x="60" y="115" font-size="17" text-anchor="start" fill="#1c7ed6" font-weight="700" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">SELECT</text>
+<text x="230" y="115" font-size="16" text-anchor="middle" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">bookname ,</text>
+<text x="380" y="115" font-size="16" text-anchor="middle" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">price</text>
+<text x="60" y="195" font-size="17" text-anchor="start" fill="#1c7ed6" font-weight="700" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">INTO</text>
+<path d="M180 174 V204 A50 14 0 0 0 280 204 V174" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/><ellipse cx="230" cy="174" rx="50" ry="14" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="230" y="200.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">b_name</text>
+<path d="M330 174 V204 A50 14 0 0 0 430 204 V174" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/><ellipse cx="380" cy="174" rx="50" ry="14" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="380" y="200.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">b_price</text>
+<text x="60" y="262" font-size="16" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">FROM NewBook WHERE bookid = 5;</text>
+<polyline points="230,125 230,158" fill="none" stroke="#e8590c" stroke-width="3" marker-end="url(#ae8590c)"/>
+<polyline points="380,125 380,158" fill="none" stroke="#e8590c" stroke-width="3" marker-end="url(#ae8590c)"/>
+<rect x="480" y="80" width="90" height="50" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="525" y="109.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1행</text>
+<rect x="576" y="80" width="232" height="50" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="692" y="109.32" font-size="12" text-anchor="middle" fill="#212529">정상 — 변수에 저장</text>
+<rect x="480" y="145" width="90" height="50" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="525" y="174.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0행</text>
+<rect x="576" y="145" width="232" height="50" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="692" y="174.32" font-size="12" text-anchor="middle" fill="#212529">NO_DATA_FOUND 예외 (ORA-01403)</text>
+<rect x="480" y="210" width="90" height="50" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="525" y="239.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">2행 이상</text>
+<rect x="576" y="210" width="232" height="50" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="692" y="231.52" font-size="12" text-anchor="middle" fill="#212529">TOO_MANY_ROWS 예외 (ORA-01422)</text>
+<text x="692" y="247.12" font-size="12" text-anchor="middle" fill="#212529">→ 커서를 사용한다</text>
+</svg>

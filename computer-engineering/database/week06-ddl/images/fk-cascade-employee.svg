@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>ON DELETE CASCADE: 부서를 삭제하면 사원도 삭제된다</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">ON DELETE CASCADE: 부서를 삭제하면 사원도 삭제된다</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">기본키의 삭제가 외래키를 가진 자식 릴레이션에 파급된다</text>
+<text x="60" y="103" font-size="13" text-anchor="start" fill="#212529" font-weight="700">DEPARTMENT (부모)</text>
+<rect x="60" y="110" width="85" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="102.5" y="132.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">DEPTNO</text>
+<rect x="145" y="110" width="105" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="197.5" y="132.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">DEPTNAME</text>
+<rect x="250" y="110" width="75" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="287.5" y="132.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">FLOOR</text>
+<rect x="60" y="144" width="85" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="102.5" y="166.04" font-size="14" text-anchor="middle" fill="#212529">1</text>
+<rect x="145" y="144" width="105" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="197.5" y="166.04" font-size="14" text-anchor="middle" fill="#212529">영업</text>
+<rect x="250" y="144" width="75" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="287.5" y="166.04" font-size="14" text-anchor="middle" fill="#212529">8</text>
+<rect x="60" y="178" width="85" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="102.5" y="200.04" font-size="14" text-anchor="middle" fill="#212529">2</text>
+<rect x="145" y="178" width="105" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="197.5" y="200.04" font-size="14" text-anchor="middle" fill="#212529">기획</text>
+<rect x="250" y="178" width="75" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="287.5" y="200.04" font-size="14" text-anchor="middle" fill="#212529">10</text>
+<rect x="60" y="212" width="85" height="34" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="102.5" y="234.04" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">3</text>
+<rect x="145" y="212" width="105" height="34" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="197.5" y="234.04" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">개발</text>
+<rect x="250" y="212" width="75" height="34" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="287.5" y="234.04" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">9</text>
+<rect x="60" y="246" width="85" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="102.5" y="268.04" font-size="14" text-anchor="middle" fill="#212529">4</text>
+<rect x="145" y="246" width="105" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="197.5" y="268.04" font-size="14" text-anchor="middle" fill="#212529">총무</text>
+<rect x="250" y="246" width="75" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="287.5" y="268.04" font-size="14" text-anchor="middle" fill="#212529">7</text>
+<text x="570" y="83" font-size="13" text-anchor="start" fill="#212529" font-weight="700">EMPLOYEE (자식)</text>
+<rect x="570" y="90" width="85" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="612.5" y="112.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">EMPNO</text>
+<rect x="655" y="90" width="100" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="705" y="112.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">EMPNAME</text>
+<rect x="755" y="90" width="50" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="780" y="112.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">…</text>
+<rect x="805" y="90" width="70" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="840" y="112.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">DNO</text>
+<rect x="570" y="124" width="85" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="612.5" y="146.04" font-size="14" text-anchor="middle" fill="#212529">2106</text>
+<rect x="655" y="124" width="100" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="705" y="146.04" font-size="14" text-anchor="middle" fill="#212529">김창섭</text>
+<rect x="755" y="124" width="50" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="146.04" font-size="14" text-anchor="middle" fill="#212529">…</text>
+<rect x="805" y="124" width="70" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="146.04" font-size="14" text-anchor="middle" fill="#212529">2</text>
+<rect x="570" y="158" width="85" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="612.5" y="180.04" font-size="14" text-anchor="middle" fill="#212529">3426</text>
+<rect x="655" y="158" width="100" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="705" y="180.04" font-size="14" text-anchor="middle" fill="#212529">박영권</text>
+<rect x="755" y="158" width="50" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="180.04" font-size="14" text-anchor="middle" fill="#212529">…</text>
+<rect x="805" y="158" width="70" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="180.04" font-size="14" text-anchor="middle" fill="#212529">1</text>
+<rect x="570" y="192" width="85" height="34" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="612.5" y="214.04" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">3011</text>
+<rect x="655" y="192" width="100" height="34" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="705" y="214.04" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">이수민</text>
+<rect x="755" y="192" width="50" height="34" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="214.04" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">…</text>
+<rect x="805" y="192" width="70" height="34" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="214.04" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">3</text>
+<rect x="570" y="226" width="85" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="612.5" y="248.04" font-size="14" text-anchor="middle" fill="#212529">1003</text>
+<rect x="655" y="226" width="100" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="705" y="248.04" font-size="14" text-anchor="middle" fill="#212529">조민희</text>
+<rect x="755" y="226" width="50" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="248.04" font-size="14" text-anchor="middle" fill="#212529">…</text>
+<rect x="805" y="226" width="70" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="248.04" font-size="14" text-anchor="middle" fill="#212529">2</text>
+<rect x="570" y="260" width="85" height="34" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="612.5" y="282.04" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">3427</text>
+<rect x="655" y="260" width="100" height="34" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="705" y="282.04" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">최종철</text>
+<rect x="755" y="260" width="50" height="34" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="282.04" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">…</text>
+<rect x="805" y="260" width="70" height="34" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="282.04" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">3</text>
+<rect x="570" y="294" width="85" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="612.5" y="316.04" font-size="14" text-anchor="middle" fill="#212529">1365</text>
+<rect x="655" y="294" width="100" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="705" y="316.04" font-size="14" text-anchor="middle" fill="#212529">김상원</text>
+<rect x="755" y="294" width="50" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="316.04" font-size="14" text-anchor="middle" fill="#212529">…</text>
+<rect x="805" y="294" width="70" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="316.04" font-size="14" text-anchor="middle" fill="#212529">1</text>
+<rect x="570" y="328" width="85" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="612.5" y="350.04" font-size="14" text-anchor="middle" fill="#212529">4377</text>
+<rect x="655" y="328" width="100" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="705" y="350.04" font-size="14" text-anchor="middle" fill="#212529">이성래</text>
+<rect x="755" y="328" width="50" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="350.04" font-size="14" text-anchor="middle" fill="#212529">…</text>
+<rect x="805" y="328" width="70" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="350.04" font-size="14" text-anchor="middle" fill="#212529">2</text>
+<text x="192" y="305" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">① DELETE: 개발 부서(3)</text>
+<polyline points="327,229 450,229 450,209 567,209" fill="none" stroke="#e03131" stroke-width="2.4" marker-end="url(#ae03131)"/>
+<polyline points="450,229 450,277 567,277" fill="none" stroke="#e03131" stroke-width="2.4" marker-end="url(#ae03131)"/>
+<text x="445" y="195" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">② 연쇄 삭제</text>
+<rect x="60" y="335" width="390" height="68.55" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="70" y="354.65" font-size="13" text-anchor="start" fill="#212529">RESTRICT: 참조하는 사원이 있으므로 삭제를 거부한다</text>
+<text x="70" y="373.5" font-size="13" text-anchor="start" fill="#212529">SET NULL: 이수민, 최종철의 DNO가 NULL이 된다</text>
+<text x="70" y="392.35" font-size="13" text-anchor="start" fill="#212529">SET DEFAULT: DNO가 기본값이 된다 (Oracle 미지원)</text>
+<text x="725" y="395" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">이수민, 최종철의 행도 함께 삭제된다</text>
+</svg>

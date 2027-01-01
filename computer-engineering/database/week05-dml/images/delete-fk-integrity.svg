@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 520" width="980" height="520" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f9e44"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e8590c"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e03131"/>
+    </marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#495057"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <text x="490" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#212529">DELETE 문 실행 순서와 외래키(FK) 참조 무결성 위반 시나리오</text>
+  <text x="490" y="56" text-anchor="middle" font-size="13" fill="#495057">자식 테이블(Orders)이 참조 중인 부모 튜플(Customer)을 삭제하면 ORA-02292 무결성 오류가 발생한다</text>
+
+  <!-- Left: Customer Table -->
+  <rect x="25" y="80" width="380" height="245" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+  <rect x="25" y="80" width="380" height="34" rx="10" fill="#1c7ed6"/>
+  <rect x="25" y="102" width="380" height="12" fill="#1c7ed6"/>
+  <text x="215" y="102" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">부모 테이블: Customer (PK: custid)</text>
+
+  <text x="45" y="138" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#495057">custid | name   | address</text>
+  <line x1="40" y1="145" x2="390" y2="145" stroke="#a5d8ff" stroke-width="1.5"/>
+
+  <!-- Rows 1-4 (Referenced - Locked) -->
+  <rect x="40" y="152" width="350" height="112" rx="6" fill="#fff5f5" stroke="#e03131" stroke-dasharray="5,3"/>
+  <text x="48" y="173" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">   1   | 박지성 | 영국 맨체스터</text>
+  <text x="48" y="196" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">   2   | 김연아 | 대한민국 서울</text>
+  <text x="48" y="219" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">   3   | 장미란 | 대한민국 강원도</text>
+  <text x="48" y="242" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">   4   | 추신수 | 미국 클리블랜드</text>
+  <text x="310" y="258" font-size="11" font-weight="700" fill="#e03131">삭제 불가 ❌</text>
+
+  <!-- Row 5 (Unreferenced - Safe) -->
+  <rect x="40" y="272" width="350" height="36" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
+  <text x="48" y="295" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#2b8a3e">   5   | 박세리 | 대한민국 대전    삭제 성공 ✅</text>
+
+  <!-- Arrow from Orders FK to Customer PK -->
+  <line x1="575" y1="205" x2="395" y2="205" stroke="#e03131" stroke-width="2.5" marker-end="url(#arr-red)"/>
+  <rect x="418" y="172" width="142" height="62" rx="6" fill="#fff5f5" stroke="#e03131"/>
+  <text x="489" y="194" text-anchor="middle" font-size="12" font-weight="700" fill="#c92a2a">FK 참조 중!</text>
+  <text x="489" y="212" text-anchor="middle" font-size="11" fill="#212529">custid ∈ {1,2,3,4}</text>
+  <text x="489" y="227" text-anchor="middle" font-size="10.5" fill="#495057">(기본 옵션: RESTRICT)</text>
+
+  <!-- Right: Orders Table -->
+  <rect x="575" y="80" width="380" height="245" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+  <rect x="575" y="80" width="380" height="34" rx="10" fill="#e8590c"/>
+  <rect x="575" y="102" width="380" height="12" fill="#e8590c"/>
+  <text x="765" y="102" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">자식 테이블: Orders (FK: custid)</text>
+
+  <text x="595" y="138" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#495057">orderid | custid | bookid | saleprice</text>
+  <line x1="590" y1="145" x2="940" y2="145" stroke="#ffd8a8" stroke-width="1.5"/>
+  <text x="595" y="169" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">   1    |   <tspan fill="#e03131" font-weight="700">1</tspan>    |   1    |  6,000</text>
+  <text x="595" y="191" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">   2    |   <tspan fill="#e03131" font-weight="700">1</tspan>    |   3    | 21,000</text>
+  <text x="595" y="213" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">   3    |   <tspan fill="#e03131" font-weight="700">2</tspan>    |   5    |  8,000</text>
+  <text x="595" y="235" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">   4    |   <tspan fill="#e03131" font-weight="700">3</tspan>    |   6    |  6,000</text>
+  <text x="595" y="257" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">   5    |   <tspan fill="#e03131" font-weight="700">4</tspan>    |   7    | 20,000  ...</text>
+  <rect x="595" y="274" width="340" height="34" rx="6" fill="#ebfbee" stroke="#2f9e44"/>
+  <text x="765" y="295" text-anchor="middle" font-size="12" font-weight="700" fill="#2b8a3e">custid = 5 (박세리)의 주문 레코드: 0건!</text>
+
+  <!-- Bottom 2 Comparison Boxes -->
+  <rect x="25" y="346" width="450" height="154" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
+  <text x="45" y="372" font-size="14" font-weight="700" fill="#2b8a3e">✅ [질의 3-49] 참조되지 않은 행 삭제: 성공</text>
+  <rect x="43" y="384" width="414" height="44" rx="6" fill="#ffffff" stroke="#b2f2bb"/>
+  <text x="55" y="403" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#2b8a3e" font-weight="700">DELETE FROM Customer WHERE custid = 5;</text>
+  <text x="55" y="421" font-size="11.5" fill="#495057">→ Orders에 custid=5 없음 → 1행 정상 삭제</text>
+  <text x="45" y="452" font-size="12" fill="#212529">• 실행 순서: <tspan font-weight="700">1. FROM(읽기) → 2. WHERE(선택) → 3. DELETE</tspan></text>
+  <text x="45" y="474" font-size="12" fill="#212529">• 연습문제 2(2): '삼성당' 도서(bookid=9)도 주문 0건 → 삭제 성공</text>
+
+  <rect x="505" y="346" width="450" height="154" rx="10" fill="#fff5f5" stroke="#e03131" stroke-width="2"/>
+  <text x="525" y="372" font-size="14" font-weight="700" fill="#c92a2a">❌ [질의 3-50] 자식 존재하는 부모 삭제: 오류</text>
+  <rect x="523" y="384" width="414" height="44" rx="6" fill="#ffffff" stroke="#ffc9c9"/>
+  <text x="535" y="403" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#c92a2a" font-weight="700">DELETE FROM Customer;</text>
+  <text x="535" y="421" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#e03131">ORA-02292: 무결성 제약조건 위배 - 자식 레코드 발견</text>
+  <text x="525" y="452" font-size="12" fill="#212529">• 해결 순서: ① 자식(Orders) 먼저 삭제 → ② 부모(Customer) 삭제</text>
+  <text x="525" y="474" font-size="12" fill="#212529">• 또는 DDL에서 <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#1864ab">ON DELETE CASCADE / SET NULL</tspan> 설계</text>
+
+</svg>

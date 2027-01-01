@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 720" width="1140" height="720">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <clipPath id="clip-in-a"><circle cx="536" cy="140" r="44"/></clipPath>
+    <clipPath id="clip-full-l"><rect x="0" y="0" width="1140" height="720"/></clipPath>
+    <style>
+      .t-title { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 20px; font-weight: 700; fill: #212529; }
+      .t-sub { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 13px; fill: #495057; }
+      .t-sec { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 14.5px; font-weight: 700; fill: #1c7ed6; }
+      .t-b { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 12px; font-weight: 700; fill: #212529; }
+      .t-n { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 11px; fill: #343a40; }
+      .t-code { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 10.5px; font-weight: 700; fill: #1c7ed6; }
+      .t-v { font-family: 'Malgun Gothic','Segoe UI',sans-serif; font-size: 16px; font-weight: 700; fill: #212529; }
+    </style>
+  </defs>
+
+  <text x="28" y="34" class="t-title">SQL 조인 7종 벤다이어그램 치트시트 &amp; 외부 조인(ANSI vs Oracle (+)) ★</text>
+  <text x="28" y="54" class="t-sub">교안 슬라이드 23·25 완벽 재현: INNER · LEFT/RIGHT/FULL OUTER · Excluding(차집합) 조인과 NULL 채움 구조</text>
+  <line x1="28" y1="66" x2="1112" y2="66" stroke="#dee2e6" stroke-width="1.5"/>
+
+  <!-- 1. LEFT JOIN (Top Left) -->
+  <rect x="28" y="82" width="340" height="162" rx="10" fill="#f8f9fa" stroke="#ced4da"/>
+  <circle cx="158" cy="138" r="40" fill="#74c0fc" stroke="#1c7ed6" stroke-width="2"/>
+  <circle cx="212" cy="138" r="40" fill="#ffffff" fill-opacity="0.65" stroke="#495057" stroke-width="2"/>
+  <circle cx="158" cy="138" r="40" fill="#74c0fc" fill-opacity="0.7" stroke="#1c7ed6" stroke-width="2"/>
+  <circle cx="212" cy="138" r="40" fill="none" stroke="#495057" stroke-width="2"/>
+  <text x="142" y="144" text-anchor="middle" class="t-v">A</text>
+  <text x="228" y="144" text-anchor="middle" class="t-v">B</text>
+  <text x="198" y="196" text-anchor="middle" class="t-b" style="fill:#1c7ed6">LEFT [OUTER] JOIN (왼쪽 전체 보존)</text>
+  <text x="198" y="214" text-anchor="middle" class="t-code">FROM A LEFT OUTER JOIN B ON A.key = B.key</text>
+  <text x="198" y="232" text-anchor="middle" class="t-n">Oracle (+): <tspan class="t-code" style="fill:#e8590c">WHERE A.key = B.key(+)</tspan></text>
+
+  <!-- 2. INNER JOIN (Top Center) -->
+  <rect x="392" y="82" width="356" height="162" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+  <circle cx="536" cy="140" r="44" fill="#ffffff" stroke="#495057" stroke-width="2"/>
+  <circle cx="592" cy="140" r="44" fill="#ffffff" stroke="#495057" stroke-width="2"/>
+  <circle cx="592" cy="140" r="44" fill="#339af0" clip-path="url(#clip-in-a)"/>
+  <circle cx="536" cy="140" r="44" fill="none" stroke="#212529" stroke-width="2"/>
+  <circle cx="592" cy="140" r="44" fill="none" stroke="#212529" stroke-width="2"/>
+  <text x="516" y="146" text-anchor="middle" class="t-v">A</text>
+  <text x="612" y="146" text-anchor="middle" class="t-v">B</text>
+  <text x="570" y="200" text-anchor="middle" class="t-b" style="fill:#1c7ed6">INNER JOIN (교집합 · 기본 조인)</text>
+  <text x="570" y="218" text-anchor="middle" class="t-code">FROM A INNER JOIN B ON A.key = B.key</text>
+  <text x="570" y="234" text-anchor="middle" class="t-n">두 테이블에서 조건을 만족하는 행만 반환</text>
+
+  <!-- 3. RIGHT JOIN (Top Right) -->
+  <rect x="772" y="82" width="340" height="162" rx="10" fill="#f8f9fa" stroke="#ced4da"/>
+  <circle cx="912" cy="138" r="40" fill="#ffffff" stroke="#495057" stroke-width="2"/>
+  <circle cx="966" cy="138" r="40" fill="#74c0fc" stroke="#1c7ed6" stroke-width="2"/>
+  <circle cx="912" cy="138" r="40" fill="none" stroke="#495057" stroke-width="2"/>
+  <text x="896" y="144" text-anchor="middle" class="t-v">A</text>
+  <text x="982" y="144" text-anchor="middle" class="t-v">B</text>
+  <text x="942" y="196" text-anchor="middle" class="t-b" style="fill:#1c7ed6">RIGHT [OUTER] JOIN (오른쪽 전체 보존)</text>
+  <text x="942" y="214" text-anchor="middle" class="t-code">FROM A RIGHT OUTER JOIN B ON A.key = B.key</text>
+  <text x="942" y="232" text-anchor="middle" class="t-n">Oracle (+): <tspan class="t-code" style="fill:#e8590c">WHERE A.key(+) = B.key</tspan></text>
+
+  <!-- 4. LEFT EXCLUDING JOIN (Mid Left) -->
+  <rect x="28" y="258" width="340" height="162" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="158" cy="312" r="40" fill="#ffa94d" stroke="#e8590c" stroke-width="2"/>
+  <circle cx="212" cy="312" r="40" fill="#ffffff" stroke="#495057" stroke-width="2"/>
+  <circle cx="158" cy="312" r="40" fill="none" stroke="#e8590c" stroke-width="2"/>
+  <text x="142" y="318" text-anchor="middle" class="t-v">A</text>
+  <text x="228" y="318" text-anchor="middle" class="t-v">B</text>
+  <text x="198" y="370" text-anchor="middle" class="t-b" style="fill:#e8590c">LEFT EXCLUDING (A - B: 미주문 고객 찾기 ★)</text>
+  <text x="198" y="388" text-anchor="middle" class="t-code" style="fill:#212529">FROM A LEFT JOIN B ON A.key = B.key</text>
+  <text x="198" y="405" text-anchor="middle" class="t-code" style="fill:#e03131">WHERE B.key IS NULL</text>
+
+  <!-- 5. FULL OUTER JOIN (Mid Center) -->
+  <rect x="392" y="258" width="356" height="162" rx="10" fill="#f8f9fa" stroke="#ced4da"/>
+  <circle cx="542" cy="312" r="40" fill="#8ce99a" stroke="#2f9e44" stroke-width="2"/>
+  <circle cx="596" cy="312" r="40" fill="#8ce99a" fill-opacity="0.8" stroke="#2f9e44" stroke-width="2"/>
+  <circle cx="542" cy="312" r="40" fill="none" stroke="#2f9e44" stroke-width="2"/>
+  <text x="526" y="318" text-anchor="middle" class="t-v">A</text>
+  <text x="612" y="318" text-anchor="middle" class="t-v">B</text>
+  <text x="570" y="370" text-anchor="middle" class="t-b" style="fill:#2f9e44">FULL [OUTER] JOIN (양쪽 모두 보존)</text>
+  <text x="570" y="388" text-anchor="middle" class="t-code" style="fill:#2f9e44">FROM A FULL OUTER JOIN B ON A.key = B.key</text>
+  <text x="570" y="405" text-anchor="middle" class="t-n">※ Oracle <tspan class="t-code" style="fill:#e03131">(+)</tspan> 양쪽 동시 사용 불가! (ANSI 문법 사용)</text>
+
+  <!-- 6. RIGHT EXCLUDING JOIN (Mid Right) -->
+  <rect x="772" y="258" width="340" height="162" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+  <circle cx="966" cy="312" r="40" fill="#ffa94d" stroke="#e8590c" stroke-width="2"/>
+  <circle cx="912" cy="312" r="40" fill="#ffffff" stroke="#495057" stroke-width="2"/>
+  <circle cx="966" cy="312" r="40" fill="none" stroke="#e8590c" stroke-width="2"/>
+  <text x="896" y="318" text-anchor="middle" class="t-v">A</text>
+  <text x="982" y="318" text-anchor="middle" class="t-v">B</text>
+  <text x="942" y="370" text-anchor="middle" class="t-b" style="fill:#e8590c">RIGHT EXCLUDING (B - A: B에만 존재)</text>
+  <text x="942" y="388" text-anchor="middle" class="t-code" style="fill:#212529">FROM A RIGHT JOIN B ON A.key = B.key</text>
+  <text x="942" y="405" text-anchor="middle" class="t-code" style="fill:#e03131">WHERE A.key IS NULL</text>
+
+  <!-- 7. FULL EXCLUDING + R1/R2 NULL Block Diagram (Bottom Row) -->
+  <rect x="28" y="436" width="340" height="154" rx="10" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.5"/>
+  <defs>
+    <clipPath id="clip-ex-a"><circle cx="158" cy="488" r="36"/></clipPath>
+  </defs>
+  <circle cx="158" cy="488" r="36" fill="#da77f2" stroke="#ae3ec9" stroke-width="2"/>
+  <circle cx="208" cy="488" r="36" fill="#da77f2" stroke="#ae3ec9" stroke-width="2"/>
+  <circle cx="208" cy="488" r="36" fill="#ffffff" clip-path="url(#clip-ex-a)"/>
+  <circle cx="158" cy="488" r="36" fill="none" stroke="#ae3ec9" stroke-width="2"/>
+  <circle cx="208" cy="488" r="36" fill="none" stroke="#ae3ec9" stroke-width="2"/>
+  <text x="143" y="494" text-anchor="middle" class="t-v" style="font-size:14px">A</text>
+  <text x="223" y="494" text-anchor="middle" class="t-v" style="font-size:14px">B</text>
+  <text x="198" y="542" text-anchor="middle" class="t-b" style="fill:#ae3ec9">FULL EXCLUDING (대칭 차집합: 공통 제외)</text>
+  <text x="198" y="560" text-anchor="middle" class="t-code" style="fill:#212529">FROM A FULL OUTER JOIN B ON A.key = B.key</text>
+  <text x="198" y="576" text-anchor="middle" class="t-code" style="fill:#e03131">WHERE A.key IS NULL OR B.key IS NULL</text>
+
+  <!-- Right bottom: R1/R2 Result Block Structure (Slide 23) -->
+  <rect x="392" y="436" width="720" height="154" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="410" y="458" class="t-sec">외부 조인의 결과 테이블 NULL 채움 구조 (교안 슬라이드 23)</text>
+
+  <!-- (a) INNER -->
+  <rect x="416" y="474" width="46" height="64" fill="#ffffff" stroke="#495057"/>
+  <rect x="462" y="474" width="24" height="64" fill="#74c0fc" stroke="#1c7ed6"/>
+  <rect x="486" y="474" width="46" height="64" fill="#ffffff" stroke="#495057"/>
+  <text x="439" y="510" text-anchor="middle" class="t-b">R1</text>
+  <text x="509" y="510" text-anchor="middle" class="t-b">R2</text>
+  <text x="474" y="574" text-anchor="middle" class="t-b">(a) INNER JOIN</text>
+
+  <!-- (b) LEFT -->
+  <rect x="572" y="474" width="46" height="64" fill="#ffffff" stroke="#495057"/>
+  <rect x="618" y="474" width="24" height="64" fill="#74c0fc" stroke="#1c7ed6"/>
+  <rect x="642" y="474" width="46" height="64" fill="#ffffff" stroke="#495057"/>
+  <rect x="572" y="538" width="70" height="20" fill="#e7f5ff" stroke="#1c7ed6" stroke-dasharray="3,2"/>
+  <rect x="642" y="538" width="46" height="20" fill="#fff5f5" stroke="#e03131" stroke-dasharray="3,2"/>
+  <text x="665" y="552" text-anchor="middle" class="t-code" style="fill:#e03131">NULL</text>
+  <text x="595" y="510" text-anchor="middle" class="t-b">R1</text>
+  <text x="665" y="510" text-anchor="middle" class="t-b">R2</text>
+  <text x="630" y="574" text-anchor="middle" class="t-b">(b) LEFT OUTER</text>
+
+  <!-- (c) RIGHT -->
+  <rect x="732" y="474" width="46" height="64" fill="#ffffff" stroke="#495057"/>
+  <rect x="778" y="474" width="24" height="64" fill="#74c0fc" stroke="#1c7ed6"/>
+  <rect x="802" y="474" width="46" height="64" fill="#ffffff" stroke="#495057"/>
+  <rect x="732" y="538" width="46" height="20" fill="#fff5f5" stroke="#e03131" stroke-dasharray="3,2"/>
+  <rect x="778" y="538" width="70" height="20" fill="#e7f5ff" stroke="#1c7ed6" stroke-dasharray="3,2"/>
+  <text x="755" y="552" text-anchor="middle" class="t-code" style="fill:#e03131">NULL</text>
+  <text x="755" y="510" text-anchor="middle" class="t-b">R1</text>
+  <text x="825" y="510" text-anchor="middle" class="t-b">R2</text>
+  <text x="790" y="574" text-anchor="middle" class="t-b">(c) RIGHT OUTER</text>
+
+  <!-- (d) FULL -->
+  <rect x="900" y="474" width="46" height="54" fill="#ffffff" stroke="#495057"/>
+  <rect x="946" y="474" width="24" height="54" fill="#74c0fc" stroke="#1c7ed6"/>
+  <rect x="970" y="474" width="46" height="54" fill="#ffffff" stroke="#495057"/>
+  <rect x="900" y="528" width="70" height="16" fill="#e7f5ff" stroke="#1c7ed6" stroke-dasharray="3,2"/>
+  <rect x="970" y="528" width="46" height="16" fill="#fff5f5" stroke="#e03131" stroke-dasharray="3,2"/>
+  <text x="993" y="540" text-anchor="middle" class="t-code" style="fill:#e03131;font-size:9.5px">NULL</text>
+  <rect x="900" y="544" width="46" height="16" fill="#fff5f5" stroke="#e03131" stroke-dasharray="3,2"/>
+  <rect x="946" y="544" width="70" height="16" fill="#e7f5ff" stroke="#1c7ed6" stroke-dasharray="3,2"/>
+  <text x="923" y="556" text-anchor="middle" class="t-code" style="fill:#e03131;font-size:9.5px">NULL</text>
+  <text x="923" y="504" text-anchor="middle" class="t-b">R1</text>
+  <text x="993" y="504" text-anchor="middle" class="t-b">R2</text>
+  <text x="958" y="574" text-anchor="middle" class="t-b">(d) FULL OUTER</text>
+
+  <!-- Bottom Trap Box: ON vs WHERE in OUTER JOIN & Oracle (+) rule -->
+  <rect x="28" y="604" width="1084" height="98" rx="10" fill="#fff5f5" stroke="#e03131" stroke-width="1.8"/>
+  <text x="46" y="627" class="t-b" style="fill:#e03131;font-size:13.5px">⚠ 외부 조인 2대 실전 함정 (시험 · 코딩테스트 단골!)</text>
+  <text x="46" y="649" class="t-n"><tspan font-weight="700" fill="#212529">1. ON vs WHERE 조건 위치 차이:</tspan> <tspan class="t-code" style="fill:#e03131">LEFT JOIN Orders O ON C.id=O.id WHERE O.saleprice &gt;= 10000</tspan> → 박세리·김연아의 NULL 행이 WHERE에서 탈락(INNER JOIN으로 변질!)</text>
+  <text x="46" y="667" class="t-n">   → 모든 고객을 유지하며 1만원 이상 주문만 붙이려면 조건을 <tspan class="t-code" style="fill:#2f9e44">ON C.id = O.id AND O.saleprice &gt;= 10000</tspan> 으로 넣어야 한다! (6행 vs 8행)</text>
+  <text x="46" y="688" class="t-n"><tspan font-weight="700" fill="#212529">2. Oracle (+) 기억법:</tspan> <tspan font-weight="700" fill="#e8590c">"부족한 쪽(NULL을 채워줄 쪽)에 (+)를 붙인다!"</tspan> → LEFT JOIN은 오른쪽이 부족하므로 <tspan class="t-code">Customer.custid = Orders.custid(+)</tspan></text>
+</svg>

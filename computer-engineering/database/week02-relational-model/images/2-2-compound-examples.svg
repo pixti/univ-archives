@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 690" width="980" height="690" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>관계대수의 복합 사용 (그림 2-30 ~ 2-33)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="490" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">관계대수의 복합 사용 (그림 2-30 ~ 2-33)</text>
+<text x="490" y="51" text-anchor="middle" font-size="12.5" fill="#495057">안쪽 연산부터 차례로 실행한다</text>
+<rect x="15" y="64" width="950" height="270" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="15" y="344" width="465" height="335" rx="10" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<rect x="500" y="344" width="465" height="335" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="29" y="86" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">두 지점의 도서 중 8,000원 이하: π 도서이름, 출판사 (σ 가격≤8000 (도서A) ∪ σ 가격≤8000 (도서B))</text>
+<text x="35" y="108" font-size="13" text-anchor="start" fill="#212529" font-weight="700">도서A</text>
+<rect x="35" y="115" width="65" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="67.5" y="132" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">도서번호</text>
+<rect x="100" y="115" width="100" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="150" y="132" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">도서이름</text>
+<rect x="200" y="115" width="85" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="242.5" y="132" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">출판사</text>
+<rect x="285" y="115" width="60" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="315" y="132" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">가격</text>
+<rect x="35" y="140" width="65" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="67.5" y="157" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="100" y="140" width="100" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="150" y="157" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">축구의 역사</text>
+<rect x="200" y="140" width="85" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="242.5" y="157" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">굿스포츠</text>
+<rect x="285" y="140" width="60" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="315" y="157" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">7000</text>
+<rect x="35" y="165" width="65" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="67.5" y="182" font-size="12.5" text-anchor="middle" fill="#212529">2</text>
+<rect x="100" y="165" width="100" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="150" y="182" font-size="12.5" text-anchor="middle" fill="#212529">축구 아는 여자</text>
+<rect x="200" y="165" width="85" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="242.5" y="182" font-size="12.5" text-anchor="middle" fill="#212529">나무수</text>
+<rect x="285" y="165" width="60" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="315" y="182" font-size="12.5" text-anchor="middle" fill="#212529">13000</text>
+<rect x="35" y="190" width="65" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="67.5" y="207" font-size="12.5" text-anchor="middle" fill="#212529">3</text>
+<rect x="100" y="190" width="100" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="150" y="207" font-size="12.5" text-anchor="middle" fill="#212529">축구의 이해</text>
+<rect x="200" y="190" width="85" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="242.5" y="207" font-size="12.5" text-anchor="middle" fill="#212529">대한미디어</text>
+<rect x="285" y="190" width="60" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="315" y="207" font-size="12.5" text-anchor="middle" fill="#212529">22000</text>
+<text x="635" y="108" font-size="13" text-anchor="start" fill="#212529" font-weight="700">도서B</text>
+<rect x="635" y="115" width="65" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="667.5" y="132" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">도서번호</text>
+<rect x="700" y="115" width="100" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="750" y="132" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">도서이름</text>
+<rect x="800" y="115" width="85" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="842.5" y="132" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">출판사</text>
+<rect x="885" y="115" width="60" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="915" y="132" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">가격</text>
+<rect x="635" y="140" width="65" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="667.5" y="157" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="700" y="140" width="100" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="750" y="157" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">축구의 역사</text>
+<rect x="800" y="140" width="85" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="842.5" y="157" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">굿스포츠</text>
+<rect x="885" y="140" width="60" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="915" y="157" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">7000</text>
+<rect x="635" y="165" width="65" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="667.5" y="182" font-size="12.5" text-anchor="middle" fill="#212529">4</text>
+<rect x="700" y="165" width="100" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="750" y="182" font-size="12.5" text-anchor="middle" fill="#212529">골프 바이블</text>
+<rect x="800" y="165" width="85" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="842.5" y="182" font-size="12.5" text-anchor="middle" fill="#212529">대한미디어</text>
+<rect x="885" y="165" width="60" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="915" y="182" font-size="12.5" text-anchor="middle" fill="#212529">35000</text>
+<rect x="635" y="190" width="65" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="667.5" y="207" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">5</text>
+<rect x="700" y="190" width="100" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="750" y="207" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">피겨 교본</text>
+<rect x="800" y="190" width="85" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="842.5" y="207" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">굿스포츠</text>
+<rect x="885" y="190" width="60" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="915" y="207" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">8000</text>
+<polyline points="350,165 412,165" fill="none" stroke="#2f9e44" stroke-width="2.4" marker-end="url(#a2f9e44)"/>
+<polyline points="632,165 568,165" fill="none" stroke="#2f9e44" stroke-width="2.4" marker-end="url(#a2f9e44)"/>
+<rect x="415" y="145" width="150" height="42" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="490" y="170.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">∪ (중복 1번 제거)</text>
+<polyline points="490,189 490,222" fill="none" stroke="#1c7ed6" stroke-width="3" marker-end="url(#a1c7ed6)"/>
+<rect x="335" y="240" width="65" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="367.5" y="257" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">도서번호</text>
+<rect x="400" y="240" width="100" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="450" y="257" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">도서이름</text>
+<rect x="500" y="240" width="85" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="542.5" y="257" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">출판사</text>
+<rect x="585" y="240" width="60" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="615" y="257" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">가격</text>
+<rect x="335" y="265" width="65" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="367.5" y="282" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="400" y="265" width="100" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="450" y="282" font-size="12.5" text-anchor="middle" fill="#212529">축구의 역사</text>
+<rect x="500" y="265" width="85" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="542.5" y="282" font-size="12.5" text-anchor="middle" fill="#212529">굿스포츠</text>
+<rect x="585" y="265" width="60" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="615" y="282" font-size="12.5" text-anchor="middle" fill="#212529">7000</text>
+<rect x="335" y="290" width="65" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="367.5" y="307" font-size="12.5" text-anchor="middle" fill="#212529">5</text>
+<rect x="400" y="290" width="100" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="450" y="307" font-size="12.5" text-anchor="middle" fill="#212529">피겨 교본</text>
+<rect x="500" y="290" width="85" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="542.5" y="307" font-size="12.5" text-anchor="middle" fill="#212529">굿스포츠</text>
+<rect x="585" y="290" width="60" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="615" y="307" font-size="12.5" text-anchor="middle" fill="#212529">8000</text>
+<polyline points="652,275 700,275" fill="none" stroke="#2f9e44" stroke-width="3" marker-end="url(#a2f9e44)"/>
+<text x="676" y="267" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="700">π</text>
+<rect x="710" y="240" width="100" height="25" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="760" y="257" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">도서이름</text>
+<rect x="810" y="240" width="85" height="25" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="852.5" y="257" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">출판사</text>
+<rect x="710" y="265" width="100" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="760" y="282" font-size="12.5" text-anchor="middle" fill="#212529">축구의 역사</text>
+<rect x="810" y="265" width="85" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="852.5" y="282" font-size="12.5" text-anchor="middle" fill="#212529">굿스포츠</text>
+<rect x="710" y="290" width="100" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="760" y="307" font-size="12.5" text-anchor="middle" fill="#212529">피겨 교본</text>
+<rect x="810" y="290" width="85" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="852.5" y="307" font-size="12.5" text-anchor="middle" fill="#212529">굿스포츠</text>
+<text x="29" y="366" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">카티션 프로덕트 사용 (그림 2-32)</text>
+<text x="514" y="366" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">조인 사용 (그림 2-33)</text>
+<rect x="40" y="385" width="415" height="56" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="247.5" y="409.085" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">고객 × 주문</text>
+<text x="247.5" y="426.635" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">4 × 7 = 28행</text>
+<polyline points="247,441 247,475" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="40" y="477" width="415" height="56" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="247.5" y="501.085" font-size="13.5" text-anchor="middle" fill="#212529">σ 고객.고객번호 = 주문.고객번호 AND 이름 = 박지성</text>
+<text x="247.5" y="518.635" font-size="13.5" text-anchor="middle" fill="#212529">2행</text>
+<polyline points="247,533 247,567" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="40" y="569" width="415" height="56" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="247.5" y="593.085" font-size="13.5" text-anchor="middle" fill="#212529">π 주문번호, 이름, 판매가격</text>
+<text x="247.5" y="610.635" font-size="13.5" text-anchor="middle" fill="#212529">(2, 박지성, 13000), (4, 박지성, 13000)</text>
+<rect x="525" y="385" width="415" height="56" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="732.5" y="409.085" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">고객 ⋈ 고객번호 주문</text>
+<text x="732.5" y="426.635" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">6행 (고객 5의 주문 6번은 제외)</text>
+<polyline points="732,441 732,475" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="525" y="477" width="415" height="56" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="732.5" y="501.085" font-size="13.5" text-anchor="middle" fill="#212529">σ 이름 = 박지성</text>
+<text x="732.5" y="518.635" font-size="13.5" text-anchor="middle" fill="#212529">2행</text>
+<polyline points="732,533 732,567" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="525" y="569" width="415" height="56" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="732.5" y="593.085" font-size="13.5" text-anchor="middle" fill="#212529">π 주문번호, 이름, 판매가격</text>
+<text x="732.5" y="610.635" font-size="13.5" text-anchor="middle" fill="#212529">(2, 박지성, 13000), (4, 박지성, 13000)</text>
+</svg>

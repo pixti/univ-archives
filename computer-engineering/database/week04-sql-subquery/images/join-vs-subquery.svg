@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 440" width="980" height="440" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f9e44"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e8590c"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ae3ec9"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e03131"/>
+    </marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#495057"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <text x="490" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#212529">다중 테이블 검색 선택 가이드: 조인(JOIN) vs 서브쿼리(Subquery)</text>
+  <text x="490" y="56" text-anchor="middle" font-size="13" fill="#495057">"출력할 컬럼의 출처"와 "조건의 성격(집계·존재 여부)"에 따라 가장 깔끔한 SQL 구조를 선택한다</text>
+
+  <!-- Root Question -->
+  <rect x="295" y="76" width="390" height="48" rx="24" fill="#1c7ed6"/>
+  <text x="490" y="105" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">Q1. 최종 SELECT에 여러 테이블의 컬럼을 함께 출력하는가?</text>
+
+  <line x1="390" y1="124" x2="240" y2="164" stroke="#2f9e44" stroke-width="2.5" marker-end="url(#arr-green)"/>
+  <text x="290" y="146" font-size="12.5" font-weight="700" fill="#2f9e44">YES (함께 출력)</text>
+  <line x1="590" y1="124" x2="735" y2="164" stroke="#e8590c" stroke-width="2.5" marker-end="url(#arr-orange)"/>
+  <text x="688" y="146" font-size="12.5" font-weight="700" fill="#e8590c">NO (한 테이블만 출력)</text>
+
+  <!-- Left Branch: JOIN -->
+  <rect x="35" y="168" width="420" height="248" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
+  <text x="245" y="196" text-anchor="middle" font-size="15.5" font-weight="700" fill="#2b8a3e">조인 (JOIN) 우선 사용</text>
+  <text x="55" y="224" font-size="12.5" fill="#212529">• 예: 고객 이름(Customer) + 주문 도서(Book) + 가격(Orders)</text>
+  <text x="55" y="246" font-size="12.5" fill="#212529">• 양쪽 테이블 컬럼을 나란히 연결하여 프로젝션</text>
+  <text x="55" y="268" font-size="12.5" fill="#212529">• 대용량 테이블 사전 축소가 필요하면 → <tspan font-weight="700" fill="#1864ab">인라인 뷰 + JOIN</tspan></text>
+  <text x="55" y="290" font-size="12.5" fill="#212529">• 코드성 단일값(1건)만 붙일 때 → <tspan font-weight="700" fill="#2b8a3e">스칼라 서브쿼리</tspan>도 가능</text>
+  <rect x="55" y="308" width="380" height="90" rx="6" fill="#ffffff" stroke="#b2f2bb"/>
+  <text x="68" y="329" font-size="12" font-weight="700" fill="#e03131">⚠ 조인 사용 시 주의점</text>
+  <text x="68" y="350" font-size="11.8" fill="#212529">• 1:N 조인 시 부모 행 N번 복제 → DISTINCT / GROUP BY</text>
+  <text x="68" y="370" font-size="11.8" fill="#212529">• 주문 없는 고객도 포함하려면 INNER 아닌 LEFT OUTER JOIN 사용</text>
+  <text x="68" y="388" font-size="11.8" fill="#212529">• 조인 조건 누락 시 카티전 곱(M×N) 발생</text>
+
+  <!-- Right Branch: Subquery -->
+  <rect x="520" y="168" width="425" height="248" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+  <text x="732" y="196" text-anchor="middle" font-size="15.5" font-weight="700" fill="#d9480f">서브쿼리 (WHERE / HAVING) 강력 권장</text>
+  <text x="540" y="224" font-size="12.5" fill="#212529">• <tspan font-weight="700" fill="#d9480f">집계값 비교</tspan>: 평균 이상/최고가 도서 → <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace">price = (SELECT MAX...)</tspan></text>
+  <text x="540" y="248" font-size="12.5" fill="#212529">• <tspan font-weight="700" fill="#d9480f">그룹별 비교</tspan>: 출판사별 평균 초과 → <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace">상관 서브쿼리</tspan></text>
+  <text x="540" y="272" font-size="12.5" fill="#212529">• <tspan font-weight="700" fill="#d9480f">존재/비존재</tspan>: 주문 이력 있음/없음 → <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace">EXISTS / NOT EXISTS</tspan></text>
+  <text x="540" y="296" font-size="11.5" fill="#212529">• <tspan font-weight="700" fill="#d9480f">중복 차단</tspan>: 1:N을 IN/EXISTS로 검사해도 메인 1행 유지</text>
+  <rect x="540" y="314" width="385" height="84" rx="6" fill="#ffffff" stroke="#ffd8a8"/>
+  <text x="552" y="335" font-size="12" font-weight="700" fill="#1864ab">💡 같은 질문, 두 가지 풀이 (질의 3-29: 주문한 고객 이름)</text>
+  <text x="552" y="356" font-size="10.3" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">서브쿼리: SELECT name FROM Customer WHERE custid IN (SELECT...)</text>
+  <text x="552" y="374" font-size="10.3" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">조    인: SELECT DISTINCT c.name FROM Customer c JOIN Orders o</text>
+  <text x="552" y="392" font-size="11" fill="#495057">→ 서브쿼리는 DISTINCT 없이도 중복 고객이 자동으로 1번만 출력됨!</text>
+
+</svg>

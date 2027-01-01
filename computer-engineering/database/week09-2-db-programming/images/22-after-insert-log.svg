@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 350" width="940" height="350" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>예제 5-5 AfterInsertBook: 삽입한 도서를 Book_log에 자동 기록</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">예제 5-5 AfterInsertBook: 삽입한 도서를 Book_log에 자동 기록</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">AFTER INSERT 행 트리거 — :new 값이 로그 테이블로 복사된다</text>
+<rect x="20" y="80" width="420" height="51.7" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="30" y="100.65" font-size="13" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">INSERT INTO NewBook</text>
+<text x="30" y="119.5" font-size="13" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">VALUES(14, '스포츠 과학 1', '이상미디어', 25000);</text>
+<text x="20" y="188" font-size="13" text-anchor="start" fill="#212529" font-weight="700">NewBook</text>
+<rect x="20" y="195" width="80" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="60" y="214.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">BOOKID</text>
+<rect x="100" y="195" width="130" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="165" y="214.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">BOOKNAME</text>
+<rect x="230" y="195" width="120" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="290" y="214.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">PUBLISHER</text>
+<rect x="350" y="195" width="90" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="395" y="214.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">PRICE</text>
+<rect x="20" y="225" width="80" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="60" y="244.32" font-size="12" text-anchor="middle" fill="#212529">…</text>
+<rect x="100" y="225" width="130" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="165" y="244.32" font-size="12" text-anchor="middle" fill="#212529">…</text>
+<rect x="230" y="225" width="120" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="290" y="244.32" font-size="12" text-anchor="middle" fill="#212529">…</text>
+<rect x="350" y="225" width="90" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="395" y="244.32" font-size="12" text-anchor="middle" fill="#212529">…</text>
+<rect x="20" y="255" width="80" height="30" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="60" y="274.32" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">14</text>
+<rect x="100" y="255" width="130" height="30" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="165" y="274.32" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">스포츠 과학 1</text>
+<rect x="230" y="255" width="120" height="30" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="290" y="274.32" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">이상미디어</text>
+<rect x="350" y="255" width="90" height="30" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="395" y="274.32" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">25000</text>
+<text x="500" y="188" font-size="13" text-anchor="start" fill="#212529" font-weight="700">Book_log</text>
+<rect x="500" y="195" width="85" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="542.5" y="214.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">BOOKID_L</text>
+<rect x="585" y="195" width="130" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="650" y="214.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">BOOKNAME_L</text>
+<rect x="715" y="195" width="120" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="775" y="214.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">PUBLISHER_L</text>
+<rect x="835" y="195" width="85" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="877.5" y="214.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">PRICE_L</text>
+<rect x="500" y="225" width="85" height="30" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="542.5" y="244.32" font-size="12" text-anchor="middle" fill="#2f9e44" font-weight="700">14</text>
+<rect x="585" y="225" width="130" height="30" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="650" y="244.32" font-size="12" text-anchor="middle" fill="#2f9e44" font-weight="700">스포츠 과학 1</text>
+<rect x="715" y="225" width="120" height="30" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="775" y="244.32" font-size="12" text-anchor="middle" fill="#2f9e44" font-weight="700">이상미디어</text>
+<rect x="835" y="225" width="85" height="30" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="877.5" y="244.32" font-size="12" text-anchor="middle" fill="#2f9e44" font-weight="700">25000</text>
+<polyline points="130,133 130,172" fill="none" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#a1c7ed6)"/>
+<text x="140" y="158" font-size="13" text-anchor="start" fill="#1c7ed6" font-weight="700">① 삽입</text>
+<rect x="500" y="80" width="420" height="54" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="710" y="103.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">AfterInsertBook</text>
+<text x="710" y="120.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">INSERT INTO Book_log VALUES(:new.bookid, …);</text>
+<polyline points="440,268 470,268 470,107 498,107" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)"/>
+<text x="480" y="165" font-size="13" text-anchor="start" fill="#e8590c" font-weight="700">② 자동 호출</text>
+<polyline points="780,134 780,172" fill="none" stroke="#2f9e44" stroke-width="1.8" marker-end="url(#a2f9e44)"/>
+<text x="790" y="158" font-size="13" text-anchor="start" fill="#2f9e44" font-weight="700">③ 기록</text>
+<rect x="500" y="275" width="420" height="50.25" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="510" y="295.125" font-size="12.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">삽입 투플을 Book_log 테이블에 백업...</text>
+<text x="510" y="313.25" font-size="12.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">1 행 이(가) 삽입되었습니다.</text>
+</svg>

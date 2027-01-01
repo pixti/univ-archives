@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" width="1000" height="720" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>제5정규형: SPC의 3-분해</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="500" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">제5정규형: SPC의 3-분해</text>
+<text x="500" y="51" text-anchor="middle" font-size="12.5" fill="#495057">두 개만 조인하면 가짜 투플이 생기고, 세 개를 모두 조인해야 복원된다</text>
+<text x="430" y="83" font-size="13" text-anchor="start" fill="#212529" font-weight="700">SPC</text>
+<rect x="430" y="90" width="46" height="24" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="453" y="106.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">S#</text>
+<rect x="476" y="90" width="46" height="24" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="499" y="106.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">P#</text>
+<rect x="522" y="90" width="46" height="24" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="545" y="106.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">C#</text>
+<rect x="430" y="114" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="453" y="130.5" font-size="12.5" text-anchor="middle" fill="#212529">S1</text>
+<rect x="476" y="114" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="499" y="130.5" font-size="12.5" text-anchor="middle" fill="#212529">P1</text>
+<rect x="522" y="114" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="545" y="130.5" font-size="12.5" text-anchor="middle" fill="#212529">C2</text>
+<rect x="430" y="138" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="453" y="154.5" font-size="12.5" text-anchor="middle" fill="#212529">S1</text>
+<rect x="476" y="138" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="499" y="154.5" font-size="12.5" text-anchor="middle" fill="#212529">P2</text>
+<rect x="522" y="138" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="545" y="154.5" font-size="12.5" text-anchor="middle" fill="#212529">C1</text>
+<rect x="430" y="162" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="453" y="178.5" font-size="12.5" text-anchor="middle" fill="#212529">S2</text>
+<rect x="476" y="162" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="499" y="178.5" font-size="12.5" text-anchor="middle" fill="#212529">P1</text>
+<rect x="522" y="162" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="545" y="178.5" font-size="12.5" text-anchor="middle" fill="#212529">C1</text>
+<rect x="430" y="186" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="453" y="202.5" font-size="12.5" text-anchor="middle" fill="#212529">S1</text>
+<rect x="476" y="186" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="499" y="202.5" font-size="12.5" text-anchor="middle" fill="#212529">P1</text>
+<rect x="522" y="186" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="545" y="202.5" font-size="12.5" text-anchor="middle" fill="#212529">C1</text>
+<text x="345" y="205" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">프로젝션</text>
+<polyline points="500,213 216,256" fill="none" stroke="#1c7ed6" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#a1c7ed6)"/>
+<polyline points="500,213 500,256" fill="none" stroke="#1c7ed6" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#a1c7ed6)"/>
+<polyline points="500,213 800,256" fill="none" stroke="#1c7ed6" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#a1c7ed6)"/>
+<text x="170" y="278" font-size="13" text-anchor="start" fill="#212529" font-weight="700">SP</text>
+<rect x="170" y="285" width="46" height="24" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="193" y="301.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">S#</text>
+<rect x="216" y="285" width="46" height="24" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="239" y="301.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">P#</text>
+<rect x="170" y="309" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="193" y="325.5" font-size="12.5" text-anchor="middle" fill="#212529">S1</text>
+<rect x="216" y="309" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="239" y="325.5" font-size="12.5" text-anchor="middle" fill="#212529">P1</text>
+<rect x="170" y="333" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="193" y="349.5" font-size="12.5" text-anchor="middle" fill="#212529">S1</text>
+<rect x="216" y="333" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="239" y="349.5" font-size="12.5" text-anchor="middle" fill="#212529">P2</text>
+<rect x="170" y="357" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="193" y="373.5" font-size="12.5" text-anchor="middle" fill="#212529">S2</text>
+<rect x="216" y="357" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="239" y="373.5" font-size="12.5" text-anchor="middle" fill="#212529">P1</text>
+<text x="454" y="278" font-size="13" text-anchor="start" fill="#212529" font-weight="700">PC</text>
+<rect x="454" y="285" width="46" height="24" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="477" y="301.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">P#</text>
+<rect x="500" y="285" width="46" height="24" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="523" y="301.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">C#</text>
+<rect x="454" y="309" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="477" y="325.5" font-size="12.5" text-anchor="middle" fill="#212529">P1</text>
+<rect x="500" y="309" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="523" y="325.5" font-size="12.5" text-anchor="middle" fill="#212529">C2</text>
+<rect x="454" y="333" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="477" y="349.5" font-size="12.5" text-anchor="middle" fill="#212529">P2</text>
+<rect x="500" y="333" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="523" y="349.5" font-size="12.5" text-anchor="middle" fill="#212529">C1</text>
+<rect x="454" y="357" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="477" y="373.5" font-size="12.5" text-anchor="middle" fill="#212529">P1</text>
+<rect x="500" y="357" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="523" y="373.5" font-size="12.5" text-anchor="middle" fill="#212529">C1</text>
+<text x="754" y="278" font-size="13" text-anchor="start" fill="#212529" font-weight="700">CS</text>
+<rect x="754" y="285" width="46" height="24" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="777" y="301.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">C#</text>
+<rect x="800" y="285" width="46" height="24" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="823" y="301.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">S#</text>
+<rect x="754" y="309" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="777" y="325.5" font-size="12.5" text-anchor="middle" fill="#212529">C2</text>
+<rect x="800" y="309" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="823" y="325.5" font-size="12.5" text-anchor="middle" fill="#212529">S1</text>
+<rect x="754" y="333" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="777" y="349.5" font-size="12.5" text-anchor="middle" fill="#212529">C1</text>
+<rect x="800" y="333" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="823" y="349.5" font-size="12.5" text-anchor="middle" fill="#212529">S1</text>
+<rect x="754" y="357" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="777" y="373.5" font-size="12.5" text-anchor="middle" fill="#212529">C1</text>
+<rect x="800" y="357" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="823" y="373.5" font-size="12.5" text-anchor="middle" fill="#212529">S2</text>
+<polyline points="216,384 310,436" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)"/>
+<polyline points="500,384 400,436" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)"/>
+<text x="355" y="410" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">첫 번째 조인 (P#)</text>
+<text x="285" y="455" font-size="13" text-anchor="start" fill="#212529" font-weight="700">SP ⋈ PC</text>
+<rect x="285" y="462" width="46" height="24" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="308" y="478.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">S#</text>
+<rect x="331" y="462" width="46" height="24" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="354" y="478.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">P#</text>
+<rect x="377" y="462" width="46" height="24" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="400" y="478.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">C#</text>
+<rect x="285" y="486" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="308" y="502.5" font-size="12.5" text-anchor="middle" fill="#212529">S1</text>
+<rect x="331" y="486" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="354" y="502.5" font-size="12.5" text-anchor="middle" fill="#212529">P1</text>
+<rect x="377" y="486" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="400" y="502.5" font-size="12.5" text-anchor="middle" fill="#212529">C2</text>
+<rect x="285" y="510" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="308" y="526.5" font-size="12.5" text-anchor="middle" fill="#212529">S1</text>
+<rect x="331" y="510" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="354" y="526.5" font-size="12.5" text-anchor="middle" fill="#212529">P1</text>
+<rect x="377" y="510" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="400" y="526.5" font-size="12.5" text-anchor="middle" fill="#212529">C1</text>
+<rect x="285" y="534" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="308" y="550.5" font-size="12.5" text-anchor="middle" fill="#212529">S1</text>
+<rect x="331" y="534" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="354" y="550.5" font-size="12.5" text-anchor="middle" fill="#212529">P2</text>
+<rect x="377" y="534" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="400" y="550.5" font-size="12.5" text-anchor="middle" fill="#212529">C1</text>
+<rect x="285" y="558" width="46" height="24" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="308" y="574.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">S2</text>
+<rect x="331" y="558" width="46" height="24" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="354" y="574.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">P1</text>
+<rect x="377" y="558" width="46" height="24" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="400" y="574.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">C2</text>
+<rect x="285" y="582" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="308" y="598.5" font-size="12.5" text-anchor="middle" fill="#212529">S2</text>
+<rect x="331" y="582" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="354" y="598.5" font-size="12.5" text-anchor="middle" fill="#212529">P1</text>
+<rect x="377" y="582" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="400" y="598.5" font-size="12.5" text-anchor="middle" fill="#212529">C1</text>
+<text x="275" y="575" font-size="13" text-anchor="end" fill="#e03131" font-weight="700">가짜(부당) 투플</text>
+<text x="275" y="594" font-size="12.5" text-anchor="end" fill="#e03131">원래 SPC에 없다</text>
+<polyline points="430,535 640,535" fill="none" stroke="#2f9e44" stroke-width="2.4" marker-end="url(#a2f9e44)"/>
+<polyline points="800,384 830,430 830,500 795,500" fill="none" stroke="#2f9e44" stroke-width="2.4" marker-end="url(#a2f9e44)"/>
+<text x="535" y="522" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="700">두 번째 조인 (C#, S#)</text>
+<text x="650" y="463" font-size="13" text-anchor="start" fill="#212529" font-weight="700">(SP ⋈ PC) ⋈ CS = SPC</text>
+<rect x="650" y="470" width="46" height="24" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="673" y="486.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">S#</text>
+<rect x="696" y="470" width="46" height="24" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="719" y="486.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">P#</text>
+<rect x="742" y="470" width="46" height="24" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="765" y="486.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">C#</text>
+<rect x="650" y="494" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="673" y="510.5" font-size="12.5" text-anchor="middle" fill="#212529">S1</text>
+<rect x="696" y="494" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="719" y="510.5" font-size="12.5" text-anchor="middle" fill="#212529">P1</text>
+<rect x="742" y="494" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="765" y="510.5" font-size="12.5" text-anchor="middle" fill="#212529">C2</text>
+<rect x="650" y="518" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="673" y="534.5" font-size="12.5" text-anchor="middle" fill="#212529">S1</text>
+<rect x="696" y="518" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="719" y="534.5" font-size="12.5" text-anchor="middle" fill="#212529">P1</text>
+<rect x="742" y="518" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="765" y="534.5" font-size="12.5" text-anchor="middle" fill="#212529">C1</text>
+<rect x="650" y="542" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="673" y="558.5" font-size="12.5" text-anchor="middle" fill="#212529">S1</text>
+<rect x="696" y="542" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="719" y="558.5" font-size="12.5" text-anchor="middle" fill="#212529">P2</text>
+<rect x="742" y="542" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="765" y="558.5" font-size="12.5" text-anchor="middle" fill="#212529">C1</text>
+<rect x="650" y="566" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="673" y="582.5" font-size="12.5" text-anchor="middle" fill="#212529">S2</text>
+<rect x="696" y="566" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="719" y="582.5" font-size="12.5" text-anchor="middle" fill="#212529">P1</text>
+<rect x="742" y="566" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="765" y="582.5" font-size="12.5" text-anchor="middle" fill="#212529">C1</text>
+<text x="720" y="615" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="700">(C2, S2)가 CS에 없으므로 가짜 투플이 걸러진다</text>
+<text x="500" y="670" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">(s1,p1) ∈ SP, (p1,c1) ∈ PC, (c1,s1) ∈ CS 이면 항상 (s1,p1,c1) ∈ SPC 라는 순환적 제약조건이 있다는 뜻이다</text>
+<text x="500" y="695" font-size="12.5" text-anchor="middle" fill="#495057">이런 제약이 없는 릴레이션이라면 세 개로 나누어도 복원되지 않는다</text>
+</svg>

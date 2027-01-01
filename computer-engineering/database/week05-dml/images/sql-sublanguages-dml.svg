@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 420" width="940" height="420" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f9e44"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e8590c"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e03131"/>
+    </marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#495057"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <text x="470" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#212529">SQL 기능별 분류와 데이터 조작어(DML)의 역할</text>
+  <text x="470" y="56" text-anchor="middle" font-size="13" fill="#495057">DDL이 테이블의 '뼈대(구조)'를 만든다면, DML은 그 안의 '튜플(행 데이터)'을 CRUD 조작한다</text>
+
+  <!-- Root -->
+  <rect x="340" y="74" width="260" height="44" rx="10" fill="#1c7ed6"/>
+  <text x="470" y="102" text-anchor="middle" font-size="15.5" font-weight="700" fill="#ffffff">SQL 기능별 서브 언어</text>
+
+  <!-- Connectors -->
+  <line x1="470" y1="118" x2="470" y2="142" stroke="#495057" stroke-width="2"/>
+  <line x1="165" y1="142" x2="775" y2="142" stroke="#495057" stroke-width="2"/>
+  <line x1="165" y1="142" x2="165" y2="166" stroke="#495057" stroke-width="2" marker-end="url(#arr-gray)"/>
+  <line x1="470" y1="142" x2="470" y2="166" stroke="#e8590c" stroke-width="2.5" marker-end="url(#arr-orange)"/>
+  <line x1="775" y1="142" x2="775" y2="166" stroke="#495057" stroke-width="2" marker-end="url(#arr-gray)"/>
+
+  <!-- DDL -->
+  <rect x="35" y="168" width="260" height="225" rx="10" fill="#f8f9fa" stroke="#adb5bd" stroke-width="1.5"/>
+  <rect x="35" y="168" width="260" height="38" rx="10" fill="#495057"/>
+  <rect x="35" y="194" width="260" height="12" fill="#495057"/>
+  <text x="165" y="193" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">데이터 정의어 (DDL)</text>
+  <text x="53" y="228" font-size="12" fill="#495057">Data Definition Language</text>
+  <text x="53" y="250" font-size="12.5" fill="#212529">• DB 객체(테이블·뷰·인덱스)의</text>
+  <text x="64" y="268" font-size="12.5" fill="#212529">구조 생성 / 변경 / 삭제</text>
+  <text x="53" y="294" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#495057">CREATE · ALTER · DROP</text>
+  <text x="53" y="314" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#495057">TRUNCATE</text>
+  <rect x="53" y="334" width="224" height="44" rx="6" fill="#e9ecef"/>
+  <text x="165" y="353" text-anchor="middle" font-size="11.5" font-weight="700" fill="#495057">자동 커밋(Auto-Commit)</text>
+  <text x="165" y="370" text-anchor="middle" font-size="11" fill="#495057">6주차 학습 범위</text>
+
+  <!-- DML (Highlighted) -->
+  <rect x="330" y="162" width="280" height="238" rx="12" fill="#fff4e6" stroke="#e8590c" stroke-width="3"/>
+  <rect x="330" y="162" width="280" height="42" rx="12" fill="#e8590c"/>
+  <rect x="330" y="190" width="280" height="14" fill="#e8590c"/>
+  <text x="470" y="189" text-anchor="middle" font-size="15.5" font-weight="700" fill="#ffffff">★ 데이터 조작어 (DML)</text>
+  <text x="348" y="226" font-size="12" font-weight="700" fill="#d9480f">Data Manipulation Language</text>
+  <text x="348" y="248" font-size="12.5" fill="#212529">• 테이블 안의 <tspan font-weight="700" fill="#d9480f">튜플(행) 단위</tspan> 데이터 조작</text>
+  <text x="348" y="274" font-size="12.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#1864ab">SELECT <tspan font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-weight="400" fill="#212529">— 검색 (Read)</tspan></text>
+  <text x="348" y="294" font-size="12.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#2b8a3e">INSERT <tspan font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-weight="400" fill="#212529">— 삽입 (Create)</tspan></text>
+  <text x="348" y="314" font-size="12.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#d9480f">UPDATE <tspan font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-weight="400" fill="#212529">— 수정 (Update)</tspan></text>
+  <text x="348" y="334" font-size="12.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#c92a2a">DELETE <tspan font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-weight="400" fill="#212529">— 삭제 (Delete)</tspan></text>
+  <rect x="348" y="348" width="244" height="38" rx="6" fill="#ffffff" stroke="#ffa94d"/>
+  <text x="470" y="371" text-anchor="middle" font-size="11.8" font-weight="700" fill="#d9480f">트랜잭션(COMMIT/ROLLBACK) 대상</text>
+
+  <!-- DCL -->
+  <rect x="645" y="168" width="260" height="225" rx="10" fill="#f8f9fa" stroke="#adb5bd" stroke-width="1.5"/>
+  <rect x="645" y="168" width="260" height="38" rx="10" fill="#495057"/>
+  <rect x="645" y="194" width="260" height="12" fill="#495057"/>
+  <text x="775" y="193" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">데이터 제어어 (DCL)</text>
+  <text x="663" y="228" font-size="12" fill="#495057">Data Control Language</text>
+  <text x="663" y="250" font-size="12.5" fill="#212529">• DB 보안·권한 및 트랜잭션 제어</text>
+  <text x="663" y="268" font-size="12.5" fill="#212529">• 사용자 등록 / 권한 부여·회수</text>
+  <text x="663" y="294" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#495057">GRANT · REVOKE</text>
+  <text x="663" y="314" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#495057">COMMIT · ROLLBACK (TCL)</text>
+  <rect x="663" y="334" width="224" height="44" rx="6" fill="#e9ecef"/>
+  <text x="775" y="353" text-anchor="middle" font-size="11.5" font-weight="700" fill="#495057">무결성·보안·복구 통제</text>
+  <text x="775" y="370" text-anchor="middle" font-size="11" fill="#495057">트랜잭션 제어(TCL) 포함</text>
+
+</svg>

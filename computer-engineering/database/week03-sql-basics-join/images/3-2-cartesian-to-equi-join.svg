@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 640" width="1140" height="640">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f9e44"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e03131"/>
+    </marker>
+    <style>
+      .t-title { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 20px; font-weight: 700; fill: #212529; }
+      .t-sub { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 13px; fill: #495057; }
+      .t-wh { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 12.5px; font-weight: 700; fill: #ffffff; }
+      .t-b { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 12px; font-weight: 700; fill: #212529; }
+      .t-n { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 11px; fill: #343a40; }
+      .t-code { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 11.5px; font-weight: 700; fill: #1c7ed6; }
+      .t-ok { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 11.5px; font-weight: 700; fill: #2f9e44; }
+      .t-no { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 11.5px; font-weight: 700; fill: #e03131; }
+    </style>
+  </defs>
+
+  <text x="28" y="34" class="t-title">다중 테이블 조인의 4단계 동작 원리: 곱집합 → 조인 → 셀렉션 → 프로젝션</text>
+  <text x="28" y="54" class="t-sub">Customer(5행) × Orders(10행) = 50행 곱집합에서 동등 조인(10행) · 추가 조건(6행) · 열 추출까지의 흐름 (교안 슬라이드 6~14)</text>
+  <line x1="28" y1="66" x2="1112" y2="66" stroke="#dee2e6" stroke-width="1.5"/>
+
+  <!-- Step 1: Cartesian Product -->
+  <rect x="28" y="84" width="256" height="310" rx="9" fill="#f8f9fa" stroke="#e03131" stroke-width="2"/>
+  <rect x="28" y="84" width="256" height="30" rx="7" fill="#e03131"/>
+  <text x="156" y="104" text-anchor="middle" class="t-wh">① Cartesian Product (곱집합)</text>
+  <text x="40" y="132" class="t-code" style="fill:#e03131">FROM Customer, Orders</text>
+  <text x="40" y="150" class="t-n">5행 × 10행 = <tspan font-weight="700" fill="#e03131">50행</tspan> (모든 조합)</text>
+
+  <rect x="38" y="160" width="236" height="176" fill="#ffffff" stroke="#ced4da"/>
+  <rect x="39" y="161" width="234" height="20" fill="#ffe3e3"/>
+  <text x="64" y="175" text-anchor="middle" class="t-b">C.id</text>
+  <text x="112" y="175" text-anchor="middle" class="t-b">name</text>
+  <text x="164" y="175" text-anchor="middle" class="t-b">O.id</text>
+  <text x="220" y="175" text-anchor="middle" class="t-b">일치?</text>
+
+  <rect x="39" y="182" width="234" height="20" fill="#ebfbee"/>
+  <text x="64" y="196" text-anchor="middle" class="t-ok">1</text><text x="112" y="196" text-anchor="middle" class="t-n">박지성</text><text x="164" y="196" text-anchor="middle" class="t-ok">1</text><text x="220" y="196" text-anchor="middle" class="t-ok">✓ 일치</text>
+
+  <rect x="39" y="202" width="234" height="20" fill="#ebfbee"/>
+  <text x="64" y="216" text-anchor="middle" class="t-ok">1</text><text x="112" y="216" text-anchor="middle" class="t-n">박지성</text><text x="164" y="216" text-anchor="middle" class="t-ok">1</text><text x="220" y="216" text-anchor="middle" class="t-ok">✓ 일치</text>
+
+  <rect x="39" y="222" width="234" height="20" fill="#fff5f5"/>
+  <text x="64" y="236" text-anchor="middle" class="t-no">1</text><text x="112" y="236" text-anchor="middle" class="t-n">박지성</text><text x="164" y="236" text-anchor="middle" class="t-no">2</text><text x="220" y="236" text-anchor="middle" class="t-no">✗ 무의미</text>
+
+  <rect x="39" y="242" width="234" height="20" fill="#fff5f5"/>
+  <text x="64" y="256" text-anchor="middle" class="t-no">1</text><text x="112" y="256" text-anchor="middle" class="t-n">박지성</text><text x="164" y="256" text-anchor="middle" class="t-no">3</text><text x="220" y="256" text-anchor="middle" class="t-no">✗ 무의미</text>
+
+  <rect x="39" y="262" width="234" height="20" fill="#fff5f5"/>
+  <text x="64" y="276" text-anchor="middle" class="t-no">1</text><text x="112" y="276" text-anchor="middle" class="t-n">박지성</text><text x="164" y="276" text-anchor="middle" class="t-no">4</text><text x="220" y="276" text-anchor="middle" class="t-no">✗ 무의미</text>
+
+  <text x="156" y="299" text-anchor="middle" class="t-n" style="fill:#868e96">⋮ (총 50행 중 40행은 허위 조합!)</text>
+
+  <rect x="39" y="310" width="234" height="24" fill="#fff5f5"/>
+  <text x="64" y="326" text-anchor="middle" class="t-no">5</text><text x="112" y="326" text-anchor="middle" class="t-n">박세리</text><text x="164" y="326" text-anchor="middle" class="t-no">1~4</text><text x="220" y="326" text-anchor="middle" class="t-no">✗ 전원 탈락</text>
+
+  <text x="40" y="356" class="t-n">※ 조인 조건 누락 시 곱집합 폭증!</text>
+  <text x="40" y="373" class="t-n">   (차수: 4+5=9열, 행: 5×10=50행)</text>
+
+  <line x1="284" y1="238" x2="310" y2="238" stroke="#1c7ed6" stroke-width="2.5" marker-end="url(#arr-b)"/>
+
+  <!-- Step 2: Equi-Join Condition -->
+  <rect x="314" y="84" width="270" height="310" rx="9" fill="#f8f9fa" stroke="#1c7ed6" stroke-width="2"/>
+  <rect x="314" y="84" width="270" height="30" rx="7" fill="#1c7ed6"/>
+  <text x="449" y="104" text-anchor="middle" class="t-wh">② Join Condition (동등 조인)</text>
+  <text x="326" y="132" class="t-code">Customer.custid = Orders.custid</text>
+  <text x="326" y="150" class="t-n">PK=FK 일치 <tspan font-weight="700" fill="#1c7ed6">10행</tspan> 추출 (박세리 제외!)</text>
+
+  <rect x="324" y="160" width="250" height="214" fill="#ffffff" stroke="#ced4da"/>
+  <rect x="325" y="161" width="248" height="20" fill="#e7f5ff"/>
+  <text x="352" y="175" text-anchor="middle" class="t-b">custid</text>
+  <text x="404" y="175" text-anchor="middle" class="t-b">name</text>
+  <text x="462" y="175" text-anchor="middle" class="t-b">orderid</text>
+  <text x="530" y="175" text-anchor="middle" class="t-b">saleprice</text>
+
+  <g font-size="10.5">
+    <text x="352" y="196" text-anchor="middle" class="t-n">1</text><text x="404" y="196" text-anchor="middle" class="t-n">박지성</text><text x="462" y="196" text-anchor="middle" class="t-n">1</text><text x="530" y="196" text-anchor="middle" class="t-no">6,000</text>
+    <rect x="325" y="201" width="248" height="18" fill="#ebfbee"/>
+    <text x="352" y="214" text-anchor="middle" class="t-n">1</text><text x="404" y="214" text-anchor="middle" class="t-n">박지성</text><text x="462" y="214" text-anchor="middle" class="t-n">2</text><text x="530" y="214" text-anchor="middle" class="t-ok">21,000</text>
+    <rect x="325" y="219" width="248" height="18" fill="#ebfbee"/>
+    <text x="352" y="232" text-anchor="middle" class="t-n">1</text><text x="404" y="232" text-anchor="middle" class="t-n">박지성</text><text x="462" y="232" text-anchor="middle" class="t-n">6</text><text x="530" y="232" text-anchor="middle" class="t-ok">12,000</text>
+    <text x="352" y="250" text-anchor="middle" class="t-n">2</text><text x="404" y="250" text-anchor="middle" class="t-n">김연아</text><text x="462" y="250" text-anchor="middle" class="t-n">3</text><text x="530" y="250" text-anchor="middle" class="t-no">8,000</text>
+    <text x="352" y="268" text-anchor="middle" class="t-n">2</text><text x="404" y="268" text-anchor="middle" class="t-n">김연아</text><text x="462" y="268" text-anchor="middle" class="t-n">9</text><text x="530" y="268" text-anchor="middle" class="t-no">7,000</text>
+    <text x="352" y="286" text-anchor="middle" class="t-n">3</text><text x="404" y="286" text-anchor="middle" class="t-n">장미란</text><text x="462" y="286" text-anchor="middle" class="t-n">4</text><text x="530" y="286" text-anchor="middle" class="t-no">6,000</text>
+    <rect x="325" y="291" width="248" height="18" fill="#ebfbee"/>
+    <text x="352" y="304" text-anchor="middle" class="t-n">3</text><text x="404" y="304" text-anchor="middle" class="t-n">장미란</text><text x="462" y="304" text-anchor="middle" class="t-n">8</text><text x="530" y="304" text-anchor="middle" class="t-ok">12,000</text>
+    <rect x="325" y="309" width="248" height="18" fill="#ebfbee"/>
+    <text x="352" y="322" text-anchor="middle" class="t-n">3</text><text x="404" y="322" text-anchor="middle" class="t-n">장미란</text><text x="462" y="322" text-anchor="middle" class="t-n">10</text><text x="530" y="322" text-anchor="middle" class="t-ok">13,000</text>
+    <rect x="325" y="327" width="248" height="18" fill="#ebfbee"/>
+    <text x="352" y="340" text-anchor="middle" class="t-n">4</text><text x="404" y="340" text-anchor="middle" class="t-n">추신수</text><text x="462" y="340" text-anchor="middle" class="t-n">5</text><text x="530" y="340" text-anchor="middle" class="t-ok">20,000</text>
+    <rect x="325" y="345" width="248" height="18" fill="#ebfbee"/>
+    <text x="352" y="358" text-anchor="middle" class="t-n">4</text><text x="404" y="358" text-anchor="middle" class="t-n">추신수</text><text x="462" y="358" text-anchor="middle" class="t-n">7</text><text x="530" y="358" text-anchor="middle" class="t-ok">13,000</text>
+  </g>
+
+  <line x1="584" y1="238" x2="610" y2="238" stroke="#2f9e44" stroke-width="2.5" marker-end="url(#arr-g)"/>
+
+  <!-- Step 3: Selection -->
+  <rect x="614" y="84" width="234" height="310" rx="9" fill="#f8f9fa" stroke="#2f9e44" stroke-width="2"/>
+  <rect x="614" y="84" width="234" height="30" rx="7" fill="#2f9e44"/>
+  <text x="731" y="104" text-anchor="middle" class="t-wh">③ Selection (행 필터링 σ)</text>
+  <text x="626" y="132" class="t-ok">WHERE saleprice &gt;= 10000</text>
+  <text x="626" y="150" class="t-n">10행 → 10,000원 미만 4행 제거 → <tspan font-weight="700" fill="#2f9e44">6행</tspan></text>
+
+  <rect x="624" y="160" width="214" height="176" fill="#ffffff" stroke="#ced4da"/>
+  <rect x="625" y="161" width="212" height="20" fill="#ebfbee"/>
+  <text x="676" y="175" text-anchor="middle" class="t-b">name</text>
+  <text x="742" y="175" text-anchor="middle" class="t-b">orderid</text>
+  <text x="802" y="175" text-anchor="middle" class="t-b">price</text>
+
+  <text x="676" y="198" text-anchor="middle" class="t-n">박지성</text><text x="742" y="198" text-anchor="middle" class="t-n">2</text><text x="802" y="198" text-anchor="middle" class="t-ok">21,000</text>
+  <text x="676" y="220" text-anchor="middle" class="t-n">박지성</text><text x="742" y="220" text-anchor="middle" class="t-n">6</text><text x="802" y="220" text-anchor="middle" class="t-ok">12,000</text>
+  <text x="676" y="242" text-anchor="middle" class="t-n">장미란</text><text x="742" y="242" text-anchor="middle" class="t-n">8</text><text x="802" y="242" text-anchor="middle" class="t-ok">12,000</text>
+  <text x="676" y="264" text-anchor="middle" class="t-n">장미란</text><text x="742" y="264" text-anchor="middle" class="t-n">10</text><text x="802" y="264" text-anchor="middle" class="t-ok">13,000</text>
+  <text x="676" y="286" text-anchor="middle" class="t-n">추신수</text><text x="742" y="286" text-anchor="middle" class="t-n">5</text><text x="802" y="286" text-anchor="middle" class="t-ok">20,000</text>
+  <text x="676" y="308" text-anchor="middle" class="t-n">추신수</text><text x="742" y="308" text-anchor="middle" class="t-n">7</text><text x="802" y="308" text-anchor="middle" class="t-ok">13,000</text>
+  <text x="731" y="328" text-anchor="middle" class="t-no">(김연아 8000·7000 등 4행 제거)</text>
+
+  <text x="626" y="356" class="t-n">※ σ_검색조건(T1 ⋈ T2)</text>
+  <text x="626" y="373" class="t-n">   관계대수 셀렉션과 완전 동치</text>
+
+  <line x1="848" y1="238" x2="874" y2="238" stroke="#e03131" stroke-width="2.5" marker-end="url(#arr-r)"/>
+
+  <!-- Step 4: Projection -->
+  <rect x="878" y="84" width="234" height="310" rx="9" fill="#f8f9fa" stroke="#ae3ec9" stroke-width="2"/>
+  <rect x="878" y="84" width="234" height="30" rx="7" fill="#ae3ec9"/>
+  <text x="995" y="104" text-anchor="middle" class="t-wh">④ Projection (열 추출 Π)</text>
+  <text x="892" y="132" class="t-code" style="fill:#ae3ec9">SELECT name, saleprice</text>
+  <text x="892" y="150" class="t-n">요구 컬럼 2개만 최종 출력 (6행 2열)</text>
+
+  <rect x="902" y="162" width="186" height="162" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.5"/>
+  <rect x="903" y="163" width="184" height="22" fill="#f8f0fc"/>
+  <text x="952" y="178" text-anchor="middle" class="t-b" style="fill:#ae3ec9">NAME</text>
+  <text x="1038" y="178" text-anchor="middle" class="t-b" style="fill:#ae3ec9">SALEPRICE</text>
+  <text x="952" y="202" text-anchor="middle" class="t-n">박지성</text><text x="1038" y="202" text-anchor="middle" class="t-code">21000</text>
+  <text x="952" y="224" text-anchor="middle" class="t-n">박지성</text><text x="1038" y="224" text-anchor="middle" class="t-code">12000</text>
+  <text x="952" y="246" text-anchor="middle" class="t-n">장미란</text><text x="1038" y="246" text-anchor="middle" class="t-code">12000</text>
+  <text x="952" y="268" text-anchor="middle" class="t-n">장미란</text><text x="1038" y="268" text-anchor="middle" class="t-code">13000</text>
+  <text x="952" y="290" text-anchor="middle" class="t-n">추신수</text><text x="1038" y="290" text-anchor="middle" class="t-code">20000</text>
+  <text x="952" y="312" text-anchor="middle" class="t-n">추신수</text><text x="1038" y="312" text-anchor="middle" class="t-code">13000</text>
+
+  <text x="892" y="352" class="t-n">※ 중복 컬럼(<tspan class="t-code">custid</tspan>)은 반드시</text>
+  <text x="892" y="368" class="t-n">   <tspan class="t-code">테이블명.컬럼</tspan> 또는 별칭 지정!</text>
+
+  <!-- Bottom Panel: Old Syntax vs ANSI SQL-92 Syntax Comparison (Slide 14-15) -->
+  <rect x="28" y="414" width="1084" height="206" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="46" y="438" class="t-b" style="fill:#1c7ed6;font-size:14.5px">내부 조인 구문 비교: 구문(Old · Oracle 전통) vs ANSI SQL2 (SQL-92 표준 ★권장)</text>
+
+  <!-- Old box -->
+  <rect x="46" y="452" width="504" height="148" rx="8" fill="#ffffff" stroke="#adb5bd" stroke-width="1.5"/>
+  <rect x="46" y="452" width="504" height="26" rx="6" fill="#495057"/>
+  <text x="60" y="470" class="t-wh">구문 (Old / Implicit Join)</text>
+  <text x="62" y="498" class="t-code" style="fill:#212529">SELECT C.name, O.saleprice</text>
+  <text x="62" y="518" class="t-code" style="fill:#e03131">FROM   Customer C, Orders O</text>
+  <text x="62" y="538" class="t-code" style="fill:#1c7ed6">WHERE  C.custid = O.custid      <tspan fill="#495057">-- 조인 조건</tspan></text>
+  <text x="62" y="558" class="t-code" style="fill:#2f9e44">  AND  O.saleprice &gt;= 10000;    <tspan fill="#495057">-- 검색 조건 혼재</tspan></text>
+  <text x="62" y="586" class="t-n">※ 단점: 조인 조건과 일반 검색 조건이 WHERE에 섞여 가독성 저하 · 누락 위험</text>
+
+  <!-- ANSI box -->
+  <rect x="572" y="452" width="520" height="148" rx="8" fill="#ffffff" stroke="#1c7ed6" stroke-width="2"/>
+  <rect x="572" y="452" width="520" height="26" rx="6" fill="#1c7ed6"/>
+  <text x="586" y="470" class="t-wh">ANSI SQL2 (SQL-92 표준 / Explicit Join) ★ 실무 표준</text>
+  <text x="588" y="498" class="t-code" style="fill:#212529">SELECT C.name, O.saleprice</text>
+  <text x="588" y="518" class="t-code" style="fill:#1c7ed6">FROM   Customer C INNER JOIN Orders O</text>
+  <text x="588" y="538" class="t-code" style="fill:#1c7ed6">       ON C.custid = O.custid   <tspan fill="#495057">-- 조인 조건 분리!</tspan></text>
+  <text x="588" y="558" class="t-code" style="fill:#2f9e44">WHERE  O.saleprice &gt;= 10000;    <tspan fill="#495057">-- 순수 검색 조건</tspan></text>
+  <text x="588" y="586" class="t-n">※ 장점: 조인 조건(ON)과 필터 조건(WHERE)이 명확히 분리 · 모든 DBMS 호환</text>
+</svg>

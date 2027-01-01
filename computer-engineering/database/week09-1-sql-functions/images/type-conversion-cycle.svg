@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440">
+  <defs>
+    <style>
+      .title { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 18px; font-weight: 700; fill: #1e293b; }
+      .sec-title { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 14px; font-weight: 700; fill: #1e293b; }
+      .label-b { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 13px; font-weight: 700; fill: #1e293b; }
+      .label { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 12px; fill: #334155; }
+      .small { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 11px; fill: #475569; }
+      .code { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 12px; fill: #0f172a; }
+      .code-b { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 12px; font-weight: 700; fill: #1c7ed6; }
+      .code-red { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 12px; font-weight: 700; fill: #e03131; }
+      .code-green { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 12px; font-weight: 700; fill: #2f9e44; }
+    </style>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e8590c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f9e44"/>
+    </marker>
+  </defs>
+
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="480" y="34" text-anchor="middle" class="title">형 변환 함수 (그림 4-1) 및 NULL 전파 · 대체 함수 동작</text>
+
+  <!-- LEFT PANEL: Type Conversion Cycle (Figure 4-1) -->
+  <rect x="24" y="54" width="448" height="364" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="248" y="80" text-anchor="middle" class="sec-title">1. 형 변환 함수 순환 구조 (TO_CHAR · TO_DATE · TO_NUMBER)</text>
+
+  <!-- Top curved arrows -->
+  <path d="M 102 184 C 118 118, 212 118, 232 180" fill="none" stroke="#1c7ed6" stroke-width="2.5" marker-end="url(#arr-blue)"/>
+  <rect x="128" y="114" width="84" height="24" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+  <text x="170" y="130" text-anchor="middle" class="code-b">TO_CHAR</text>
+
+  <path d="M 264 184 C 280 118, 374 118, 394 180" fill="none" stroke="#e8590c" stroke-width="2.5" marker-end="url(#arr-orange)"/>
+  <rect x="290" y="114" width="84" height="24" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+  <text x="332" y="130" text-anchor="middle" class="code" style="fill:#e8590c;font-weight:700">TO_DATE</text>
+
+  <!-- Bottom curved arrows -->
+  <path d="M 232 232 C 212 296, 118 296, 102 236" fill="none" stroke="#2f9e44" stroke-width="2.5" marker-end="url(#arr-green)"/>
+  <rect x="122" y="274" width="96" height="24" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1"/>
+  <text x="170" y="290" text-anchor="middle" class="code-green">TO_NUMBER</text>
+
+  <path d="M 394 232 C 374 296, 280 296, 264 236" fill="none" stroke="#1c7ed6" stroke-width="2.5" marker-end="url(#arr-blue)"/>
+  <rect x="290" y="274" width="84" height="24" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+  <text x="332" y="290" text-anchor="middle" class="code-b">TO_CHAR</text>
+
+  <!-- Three type boxes -->
+  <rect x="44" y="186" width="114" height="44" rx="8" fill="#d0ebff" stroke="#1c7ed6" stroke-width="2"/>
+  <text x="101" y="213" text-anchor="middle" class="label-b">숫자형 (NUMBER)</text>
+
+  <rect x="191" y="186" width="114" height="44" rx="8" fill="#d3f9d8" stroke="#2f9e44" stroke-width="2"/>
+  <text x="248" y="213" text-anchor="middle" class="label-b">문자형 (CHAR)</text>
+
+  <rect x="338" y="186" width="114" height="44" rx="8" fill="#ffe8cc" stroke="#e8590c" stroke-width="2"/>
+  <text x="395" y="213" text-anchor="middle" class="label-b">날짜형 (DATE)</text>
+
+  <!-- Key note inside left panel -->
+  <rect x="44" y="318" width="408" height="84" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="58" y="338" class="label-b">핵심 변환 규칙 (숫자 ↔ 날짜 직접 변환 불가 → 문자형 경유)</text>
+  <text x="58" y="358" class="code">TO_DATE('20200707', 'yyyymmdd')</text>
+  <text x="312" y="358" class="small">문자 → 날짜형</text>
+  <text x="58" y="376" class="code">TO_CHAR(orderdate, 'yyyy-mm-dd dy')</text>
+  <text x="312" y="376" class="small">날짜 → 포맷 문자</text>
+  <text x="58" y="394" class="code">TO_NUMBER('12.3') → 12.3</text>
+  <text x="312" y="394" class="small">문자 → 숫자형</text>
+
+  <!-- RIGHT PANEL: NULL Propagation & Handling -->
+  <rect x="488" y="54" width="448" height="364" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="712" y="80" text-anchor="middle" class="sec-title">2. NULL 전파 규칙 &amp; NVL / COALESCE / NULLIF 동작</text>
+
+  <!-- NULL Propagation Danger Box -->
+  <rect x="506" y="96" width="412" height="104" rx="8" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+  <text x="520" y="118" class="label-b" style="fill:#e03131">NULL 연산 · 비교 전파 규칙 (Unknown)</text>
+  <text x="520" y="140" class="code-red">100 + NULL  = NULL</text>
+  <text x="704" y="140" class="small">산술 연산에 NULL 포함 시 결과 NULL</text>
+  <text x="520" y="160" class="code-red">price = NULL  → FALSE</text>
+  <text x="704" y="160" class="small">비교 연산자 불가 → IS NULL 사용</text>
+  <text x="520" y="182" class="code-red">COUNT(col) ≠ COUNT(*)</text>
+  <text x="704" y="182" class="small">집계 함수는 NULL 행을 제외(COUNT(*) 예외)</text>
+
+  <!-- NVL -->
+  <rect x="506" y="212" width="412" height="58" rx="8" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.5"/>
+  <text x="520" y="234" class="code-b">NVL(expr1, expr2)</text>
+  <text x="704" y="234" class="small">expr1이 NULL이면 expr2 반환</text>
+  <text x="520" y="256" class="code">NVL(NULL, 123) → 123   |   NVL(phone, '연락처없음')</text>
+
+  <!-- COALESCE -->
+  <rect x="506" y="280" width="412" height="58" rx="8" fill="#ffffff" stroke="#2f9e44" stroke-width="1.5"/>
+  <text x="520" y="302" class="code-green">COALESCE(e1, e2, ..., en)</text>
+  <text x="704" y="302" class="small">최초로 NULL이 아닌 값 반환 (ANSI 표준)</text>
+  <text x="520" y="324" class="code">COALESCE(NULL, NULL, '서울', '대전') → '서울'</text>
+
+  <!-- NULLIF -->
+  <rect x="506" y="348" width="412" height="58" rx="8" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.5"/>
+  <text x="520" y="370" class="code" style="fill:#ae3ec9;font-weight:700">NULLIF(expr1, expr2)</text>
+  <text x="704" y="370" class="small">두 값이 같으면 NULL, 다르면 expr1 반환</text>
+  <text x="520" y="392" class="code">NULLIF(123, 345) → 123   |   NULLIF(10, 10) → NULL</text>
+</svg>

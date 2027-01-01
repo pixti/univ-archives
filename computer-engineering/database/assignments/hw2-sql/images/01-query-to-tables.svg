@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>질문에서 필요한 테이블과 조인 찾기</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">질문에서 필요한 테이블과 조인 찾기</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">질문의 명사를 열로 바꾸고, 그 열을 가진 테이블을 외래키로 잇는다</text>
+<text x="60" y="104" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">Customer</text>
+<rect x="60" y="110" width="170" height="92" rx="1" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="60,137 230,137" fill="none" stroke="#868e96" stroke-width="1.3"/>
+<text x="69" y="127" font-size="12" text-anchor="start" fill="#212529" font-weight="700">custid</text>
+<text x="69" y="154" font-size="12" text-anchor="start" fill="#212529">name</text>
+<text x="69" y="173" font-size="12" text-anchor="start" fill="#212529">address</text>
+<text x="69" y="192" font-size="12" text-anchor="start" fill="#212529">phone</text>
+<text x="395" y="104" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">Orders</text>
+<rect x="395" y="110" width="170" height="111" rx="1" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="395,137 565,137" fill="none" stroke="#868e96" stroke-width="1.3"/>
+<text x="404" y="127" font-size="12" text-anchor="start" fill="#212529" font-weight="700">orderid</text>
+<text x="404" y="154" font-size="12" text-anchor="start" fill="#1c7ed6">custid (FK)</text>
+<text x="404" y="173" font-size="12" text-anchor="start" fill="#1c7ed6">bookid (FK)</text>
+<text x="404" y="192" font-size="12" text-anchor="start" fill="#212529">saleprice</text>
+<text x="404" y="211" font-size="12" text-anchor="start" fill="#212529">orderdate</text>
+<text x="730" y="104" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">Book</text>
+<rect x="730" y="110" width="170" height="92" rx="1" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="730,137 900,137" fill="none" stroke="#868e96" stroke-width="1.3"/>
+<text x="739" y="127" font-size="12" text-anchor="start" fill="#212529" font-weight="700">bookid</text>
+<text x="739" y="154" font-size="12" text-anchor="start" fill="#212529">bookname</text>
+<text x="739" y="173" font-size="12" text-anchor="start" fill="#212529">publisher</text>
+<text x="739" y="192" font-size="12" text-anchor="start" fill="#212529">price</text>
+<polyline points="230,150 395,150" fill="none" stroke="#495057" stroke-width="1.6"/>
+<path d="M239,143 L239,157" stroke="#212529" stroke-width="1.5"/>
+<path d="M247,143 L247,157" stroke="#212529" stroke-width="1.5"/>
+<path d="M395,158 L382,150 L395,142" fill="none" stroke="#212529" stroke-width="1.5"/>
+<circle cx="376" cy="150" r="5.5" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<polyline points="730,150 565,150" fill="none" stroke="#495057" stroke-width="1.6"/>
+<path d="M721,157 L721,143" stroke="#212529" stroke-width="1.5"/>
+<path d="M713,157 L713,143" stroke="#212529" stroke-width="1.5"/>
+<path d="M565,142 L578,150 L565,158" fill="none" stroke="#212529" stroke-width="1.5"/>
+<circle cx="584" cy="150" r="5.5" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="312" y="138" font-size="12.5" text-anchor="middle" fill="#e8590c" font-weight="700">c.custid = o.custid</text>
+<text x="648" y="138" font-size="12.5" text-anchor="middle" fill="#e8590c" font-weight="700">o.bookid = b.bookid</text>
+<rect x="60" y="245" width="90" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="105" y="263.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">문항</text>
+<rect x="150" y="245" width="300" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="300" y="263.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">필요한 열</text>
+<rect x="450" y="245" width="130" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="515" y="263.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">테이블</text>
+<rect x="580" y="245" width="320" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="740" y="263.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">핵심 구문</text>
+<rect x="60" y="272" width="90" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="105" y="290.18" font-size="13" text-anchor="middle" fill="#212529">1.(5)</text>
+<rect x="150" y="272" width="300" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="300" y="290.18" font-size="13" text-anchor="middle" fill="#212529">name, publisher</text>
+<rect x="450" y="272" width="130" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="515" y="290.18" font-size="13" text-anchor="middle" fill="#212529">C, O, B</text>
+<rect x="580" y="272" width="320" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="740" y="290.18" font-size="13" text-anchor="middle" fill="#212529">COUNT(DISTINCT)</text>
+<rect x="60" y="299" width="90" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="105" y="317.18" font-size="13" text-anchor="middle" fill="#212529">1.(6)</text>
+<rect x="150" y="299" width="300" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="300" y="317.18" font-size="13" text-anchor="middle" fill="#212529">name, bookname, price, saleprice</text>
+<rect x="450" y="299" width="130" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="515" y="317.18" font-size="13" text-anchor="middle" fill="#212529">C, O, B</text>
+<rect x="580" y="299" width="320" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="740" y="317.18" font-size="13" text-anchor="middle" fill="#212529">SELECT 절 계산식</text>
+<rect x="60" y="326" width="90" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="105" y="344.18" font-size="13" text-anchor="middle" fill="#212529">2.(10)</text>
+<rect x="150" y="326" width="300" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="300" y="344.18" font-size="13" text-anchor="middle" fill="#212529">name, saleprice</text>
+<rect x="450" y="326" width="130" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="515" y="344.18" font-size="13" text-anchor="middle" fill="#212529">C, O</text>
+<rect x="580" y="326" width="320" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="740" y="344.18" font-size="13" text-anchor="middle" fill="#212529">GROUP BY</text>
+<rect x="60" y="353" width="90" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="105" y="371.18" font-size="13" text-anchor="middle" fill="#212529">2.(12)</text>
+<rect x="150" y="353" width="300" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="300" y="371.18" font-size="13" text-anchor="middle" fill="#212529">price, saleprice</text>
+<rect x="450" y="353" width="130" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="515" y="371.18" font-size="13" text-anchor="middle" fill="#212529">O, B</text>
+<rect x="580" y="353" width="320" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="740" y="371.18" font-size="13" text-anchor="middle" fill="#212529">MAX 단일행 부속질의</text>
+<rect x="60" y="380" width="90" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="105" y="398.18" font-size="13" text-anchor="middle" fill="#212529">2.(13)</text>
+<rect x="150" y="380" width="300" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="300" y="398.18" font-size="13" text-anchor="middle" fill="#212529">name, saleprice</text>
+<rect x="450" y="380" width="130" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="515" y="398.18" font-size="13" text-anchor="middle" fill="#212529">C, O</text>
+<rect x="580" y="380" width="320" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="740" y="398.18" font-size="13" text-anchor="middle" fill="#212529">HAVING + 부속질의</text>
+</svg>

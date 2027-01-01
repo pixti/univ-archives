@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 520" width="980" height="520" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f9e44"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e8590c"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ae3ec9"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e03131"/>
+    </marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#495057"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <text x="490" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#212529">ALTER TABLE 스키마 변경 4대 연산과 IDENTITY 자동 증가 옵션</text>
+  <text x="490" y="56" text-anchor="middle" font-size="13" fill="#495057">기존 데이터가 존재하는 테이블에서도 스키마를 안전하게 진화시키려면 데이터 호환성 제약을 지켜야 한다</text>
+
+  <!-- 4 Cards for ALTER TABLE -->
+  <rect x="25" y="76" width="222" height="235" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+  <rect x="25" y="76" width="222" height="34" rx="10" fill="#1c7ed6"/>
+  <rect x="25" y="98" width="222" height="12" fill="#1c7ed6"/>
+  <text x="136" y="98" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">① ADD (컬럼 추가)</text>
+  <text x="38" y="132" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#1864ab">ALTER TABLE NewBook</text>
+  <text x="38" y="149" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#1864ab">ADD isbn VARCHAR2(13);</text>
+  <text x="38" y="176" font-size="11.8" fill="#212529">• 기존 행들은 새 컬럼에</text>
+  <text x="48" y="194" font-size="11.8" font-weight="700" fill="#e03131">NULL을 갖는다고 가정</text>
+  <text x="38" y="216" font-size="11.8" fill="#212529">• 데이터 있는 테이블에</text>
+  <text x="48" y="234" font-size="11.8" font-weight="700" fill="#e03131">NOT NULL 단독 추가 불가</text>
+  <text x="38" y="256" font-size="11.5" fill="#2b8a3e">→ DEFAULT 값 함께 지정</text>
+  <text x="38" y="274" font-size="11.5" fill="#2b8a3e">  하거나 NULL 추가 후</text>
+  <text x="38" y="292" font-size="11.5" fill="#2b8a3e">  UPDATE → MODIFY!</text>
+
+  <rect x="261" y="76" width="222" height="235" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+  <rect x="261" y="76" width="222" height="34" rx="10" fill="#e8590c"/>
+  <rect x="261" y="98" width="222" height="12" fill="#e8590c"/>
+  <text x="372" y="98" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">② MODIFY (속성 변경)</text>
+  <text x="274" y="132" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#d9480f">ALTER TABLE NewBook</text>
+  <text x="274" y="149" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#d9480f">MODIFY isbn NUMBER;</text>
+  <text x="274" y="176" font-size="11.8" fill="#212529">• <tspan font-weight="700">자료형 변경</tspan>: 빈 컬럼만</text>
+  <text x="284" y="194" font-size="11.5" fill="#e03131">값 있으면 오류 발생!</text>
+  <text x="274" y="216" font-size="11.8" fill="#212529">• <tspan font-weight="700" fill="#2b8a3e">크기 확대</tspan>: 항상 가능 ✓</text>
+  <text x="274" y="238" font-size="11.8" fill="#212529">• <tspan font-weight="700" fill="#e03131">크기 축소</tspan>: 기존 값보다</text>
+  <text x="284" y="256" font-size="11.5" fill="#e03131">작아지면 오류 발생!</text>
+  <text x="274" y="280" font-size="11.5" fill="#495057">※ 컬럼명 변경은 MODIFY 불가</text>
+  <text x="274" y="297" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#1864ab">→ RENAME COLUMN a TO b</text>
+
+  <rect x="497" y="76" width="222" height="235" rx="10" fill="#fff5f5" stroke="#e03131" stroke-width="2"/>
+  <rect x="497" y="76" width="222" height="34" rx="10" fill="#e03131"/>
+  <rect x="497" y="98" width="222" height="12" fill="#e03131"/>
+  <text x="608" y="98" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">③ DROP COLUMN</text>
+  <text x="510" y="132" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#c92a2a">ALTER TABLE NewBook</text>
+  <text x="510" y="149" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#c92a2a">DROP COLUMN isbn;</text>
+  <text x="510" y="176" font-size="11.8" fill="#212529">• <tspan font-weight="700">CASCADE</tspan>: 의존하는</text>
+  <text x="520" y="194" font-size="11.5" fill="#212529">FK·뷰·제약조건 함께 삭제</text>
+  <text x="510" y="216" font-size="11.8" fill="#212529">• <tspan font-weight="700">RESTRICT</tspan>: 의존 개체</text>
+  <text x="520" y="234" font-size="11.5" fill="#212529">존재 시 삭제 거부</text>
+  <text x="510" y="260" font-size="11.5" font-weight="700" fill="#c92a2a">주의 대상: PK, FK 참조,</text>
+  <text x="510" y="278" font-size="11.5" font-weight="700" fill="#c92a2a">뷰 정의에 사용된 컬럼</text>
+
+  <rect x="733" y="76" width="222" height="235" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
+  <rect x="733" y="76" width="222" height="34" rx="10" fill="#2f9e44"/>
+  <rect x="733" y="98" width="222" height="12" fill="#2f9e44"/>
+  <text x="844" y="98" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">④ CONSTRAINT 변경</text>
+  <text x="746" y="132" font-size="11" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#2b8a3e">ADD CONSTRAINT 명 제약</text>
+  <text x="746" y="152" font-size="11" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#c92a2a">DROP CONSTRAINT 명</text>
+  <text x="746" y="172" font-size="11" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#1864ab">RENAME CONSTRAINT 구 TO 신</text>
+  <line x1="746" y1="186" x2="942" y2="186" stroke="#b2f2bb"/>
+  <text x="746" y="208" font-size="11.5" fill="#212529">• 질의 3-40 (NOT NULL):</text>
+  <text x="746" y="226" font-size="10.8" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">MODIFY bookid NUMBER NOT NULL</text>
+  <text x="746" y="252" font-size="11.5" fill="#212529">• 질의 3-41 (PK 추가):</text>
+  <text x="746" y="270" font-size="10.8" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">ADD PRIMARY KEY(bookid)</text>
+  <text x="746" y="294" font-size="11" fill="#495057">※ NOT NULL은 MODIFY로 변경</text>
+
+  <!-- Bottom: IDENTITY Options -->
+  <rect x="25" y="330" width="930" height="170" rx="10" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="2"/>
+  <text x="45" y="356" font-size="14.5" font-weight="700" fill="#862e9c">Oracle 12c+ IDENTITY 시퀀스 자동 증가 옵션 (테이블당 1개, NUMBER형만, CTAS 시 상속 안 됨)</text>
+
+  <rect x="43" y="370" width="286" height="114" rx="8" fill="#ffffff" stroke="#d0bfff"/>
+  <text x="186" y="393" text-anchor="middle" font-size="13" font-weight="700" fill="#1864ab">GENERATED ALWAYS</text>
+  <text x="55" y="416" font-size="11.8" fill="#212529">• 사용자 직접 입력 <tspan font-weight="700" fill="#e03131">불가</tspan></text>
+  <text x="55" y="436" font-size="11.8" fill="#212529">• 항상 시스템이 자동 채번</text>
+  <text x="55" y="458" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#495057">INSERT INTO DEPT(NAME) ...</text>
+  <text x="55" y="475" font-size="11" fill="#2b8a3e">★ 일반 일련번호 PK에 표준 사용</text>
+
+  <rect x="347" y="370" width="286" height="114" rx="8" fill="#ffffff" stroke="#d0bfff"/>
+  <text x="490" y="393" text-anchor="middle" font-size="13" font-weight="700" fill="#d9480f">GENERATED BY DEFAULT</text>
+  <text x="359" y="416" font-size="11.8" fill="#212529">• 직접 입력 <tspan font-weight="700" fill="#2b8a3e">가능</tspan> / 미입력 시 자동</text>
+  <text x="359" y="436" font-size="11.8" fill="#212529">• 명시적 <tspan font-weight="700" fill="#e03131">NULL 입력 시 오류!</tspan></text>
+  <text x="359" y="458" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#2b8a3e">VALUES(5, '홍길동') → OK</text>
+  <text x="359" y="475" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#e03131">VALUES(NULL, '강감찬') → ERR</text>
+
+  <rect x="651" y="370" width="286" height="114" rx="8" fill="#ffffff" stroke="#d0bfff"/>
+  <text x="794" y="393" text-anchor="middle" font-size="13" font-weight="700" fill="#2b8a3e">BY DEFAULT ON NULL</text>
+  <text x="663" y="416" font-size="11.8" fill="#212529">• 직접 입력 <tspan font-weight="700" fill="#2b8a3e">가능</tspan></text>
+  <text x="663" y="436" font-size="11.8" fill="#212529">• 미입력 OR <tspan font-weight="700" fill="#2b8a3e">NULL 입력 시 자동</tspan></text>
+  <text x="663" y="458" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#2b8a3e">VALUES(NULL, '강감찬') → OK</text>
+  <text x="663" y="475" font-size="11" fill="#495057">옵션: START WITH / INCREMENT BY</text>
+
+</svg>

@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 540" width="1140" height="540">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e8590c"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e03131"/>
+    </marker>
+    <style>
+      .t-title { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 20px; font-weight: 700; fill: #212529; }
+      .t-sub { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 13px; fill: #495057; }
+      .t-sec { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 14.5px; font-weight: 700; fill: #1c7ed6; }
+      .t-b { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 11.5px; font-weight: 700; fill: #212529; }
+      .t-n { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 11px; fill: #343a40; }
+      .t-code { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 11px; font-weight: 700; fill: #1c7ed6; }
+      .t-wh { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 11px; font-weight: 700; fill: #ffffff; }
+    </style>
+  </defs>
+
+  <text x="28" y="34" class="t-title">비동등 조인(Non-Equi Join) &amp; 자체 조인(Self Join) 동작 원리</text>
+  <text x="28" y="54" class="t-sub">교안 슬라이드 20~22 시각화: 범위 비교(&gt;, BETWEEN) 조인과 자기 참조 계층 테이블의 가상 복제(별칭 필수)</text>
+  <line x1="28" y1="66" x2="1112" y2="66" stroke="#dee2e6" stroke-width="1.5"/>
+
+  <!-- Left Panel: Non-Equi Join -->
+  <rect x="28" y="84" width="532" height="432" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="46" y="108" class="t-sec" style="fill:#e8590c">1. 비동등 조인 (Non-Equi Join: = 외 연산자 사용)</text>
+  <text x="46" y="126" class="t-n">질의: 사무소의 <tspan font-weight="700">target</tspan>보다 큰 <tspan font-weight="700">quota</tspan>를 가진 영업사원 이름과 도시 (근무지 무관)</text>
+
+  <!-- Salesreps Table -->
+  <text x="46" y="150" class="t-b" style="fill:#1c7ed6">Salesreps</text>
+  <rect x="46" y="156" width="214" height="106" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.5"/>
+  <rect x="47" y="157" width="212" height="22" fill="#1c7ed6"/>
+  <text x="74" y="172" text-anchor="middle" class="t-wh">emp</text>
+  <text x="128" y="172" text-anchor="middle" class="t-wh">name</text>
+  <text x="210" y="172" text-anchor="middle" class="t-wh" style="fill:#ffd8a8">quota</text>
+
+  <text x="74" y="198" text-anchor="middle" class="t-n">100</text>
+  <text x="128" y="198" text-anchor="middle" class="t-n">홍길동</text>
+  <text x="210" y="198" text-anchor="middle" class="t-n">10,000</text>
+
+  <rect x="47" y="206" width="212" height="26" fill="#fff4e6"/>
+  <text x="74" y="223" text-anchor="middle" class="t-b">170</text>
+  <text x="128" y="223" text-anchor="middle" class="t-b" style="fill:#e8590c">박순이</text>
+  <text x="210" y="223" text-anchor="middle" class="t-b" style="fill:#e8590c">15,000</text>
+
+  <rect x="47" y="234" width="212" height="26" fill="#e7f5ff"/>
+  <text x="74" y="251" text-anchor="middle" class="t-b">320</text>
+  <text x="128" y="251" text-anchor="middle" class="t-b" style="fill:#1c7ed6">김석태</text>
+  <text x="210" y="251" text-anchor="middle" class="t-b" style="fill:#1c7ed6">12,000</text>
+
+  <!-- Offices Table -->
+  <text x="330" y="150" class="t-b" style="fill:#2f9e44">Offices</text>
+  <rect x="330" y="156" width="212" height="106" fill="#ffffff" stroke="#2f9e44" stroke-width="1.5"/>
+  <rect x="331" y="157" width="210" height="22" fill="#2f9e44"/>
+  <text x="358" y="172" text-anchor="middle" class="t-wh">off</text>
+  <text x="410" y="172" text-anchor="middle" class="t-wh">city</text>
+  <text x="492" y="172" text-anchor="middle" class="t-wh" style="fill:#ffd8a8">target</text>
+
+  <text x="358" y="198" text-anchor="middle" class="t-n">11</text>
+  <text x="410" y="198" text-anchor="middle" class="t-n">구미</text>
+  <text x="492" y="198" text-anchor="middle" class="t-b" style="fill:#e8590c">14,000</text>
+
+  <rect x="331" y="206" width="210" height="26" fill="#f8f9fa"/>
+  <text x="358" y="223" text-anchor="middle" class="t-n">22</text>
+  <text x="410" y="223" text-anchor="middle" class="t-n">김천</text>
+  <text x="492" y="223" text-anchor="middle" class="t-b" style="fill:#e8590c">14,500</text>
+
+  <text x="358" y="251" text-anchor="middle" class="t-n">33</text>
+  <text x="410" y="251" text-anchor="middle" class="t-n">대구</text>
+  <text x="492" y="251" text-anchor="middle" class="t-b" style="fill:#1c7ed6">11,000</text>
+
+  <!-- Mapping arrows (quota > target) -->
+  <line x1="262" y1="219" x2="328" y2="195" stroke="#e8590c" stroke-width="1.8" marker-end="url(#arr-o)"/>
+  <line x1="262" y1="219" x2="328" y2="219" stroke="#e8590c" stroke-width="1.8" marker-end="url(#arr-o)"/>
+  <line x1="262" y1="219" x2="328" y2="245" stroke="#e8590c" stroke-width="1.8" marker-end="url(#arr-o)"/>
+  <line x1="262" y1="248" x2="328" y2="251" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#arr-b)"/>
+
+  <!-- SQL & Result Box -->
+  <rect x="46" y="282" width="318" height="106" rx="7" fill="#ffffff" stroke="#ced4da"/>
+  <text x="58" y="304" class="t-code" style="fill:#212529">SELECT s.name, o.city</text>
+  <text x="58" y="322" class="t-code" style="fill:#1c7ed6">FROM   Salesreps s</text>
+  <text x="58" y="340" class="t-code" style="fill:#1c7ed6">       JOIN Offices o</text>
+  <text x="58" y="358" class="t-code" style="fill:#e8590c">       ON s.quota &gt; o.target;</text>
+  <text x="58" y="378" class="t-n">※ 교안의 'targert' 오타 수정(target)</text>
+
+  <!-- Result table -->
+  <rect x="380" y="282" width="162" height="122" rx="6" fill="#ffffff" stroke="#e8590c" stroke-width="1.5"/>
+  <rect x="381" y="283" width="160" height="22" fill="#e8590c"/>
+  <text x="424" y="298" text-anchor="middle" class="t-wh">name</text>
+  <text x="500" y="298" text-anchor="middle" class="t-wh">city</text>
+  <text x="424" y="322" text-anchor="middle" class="t-n">박순이</text><text x="500" y="322" text-anchor="middle" class="t-n">구미</text>
+  <text x="424" y="344" text-anchor="middle" class="t-n">박순이</text><text x="500" y="344" text-anchor="middle" class="t-n">김천</text>
+  <text x="424" y="366" text-anchor="middle" class="t-n">박순이</text><text x="500" y="366" text-anchor="middle" class="t-n">대구</text>
+  <text x="424" y="388" text-anchor="middle" class="t-n">김석태</text><text x="500" y="388" text-anchor="middle" class="t-n">대구</text>
+
+  <rect x="46" y="422" width="496" height="78" rx="7" fill="#fff4e6" stroke="#ffd8a8"/>
+  <text x="58" y="444" class="t-b" style="fill:#e8590c">💡 실무 활용 예시: 급여 등급표(Salgrade) 매칭</text>
+  <text x="58" y="464" class="t-code" style="fill:#212529">FROM emp e JOIN salgrade s ON e.sal BETWEEN s.losal AND s.hisal;</text>
+  <text x="58" y="484" class="t-n">→ 동등(=) 키가 없어도 <tspan class="t-code">&gt;, &lt;, BETWEEN</tspan>으로 구간 · 등급 테이블을 조인할 수 있다.</text>
+
+  <!-- Right Panel: Self Join -->
+  <rect x="578" y="84" width="534" height="432" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="596" y="108" class="t-sec" style="fill:#ae3ec9">2. 자체 조인 (Self Join: 같은 테이블에 별칭 2개 부여)</text>
+  <text x="596" y="126" class="t-n">질의: 영업사원의 이름과 <tspan font-weight="700">자신의 관리자(manager) 이름</tspan>을 구하라 (계층 데이터)</text>
+
+  <!-- Virtual Copy 1: Salesreps Emps -->
+  <text x="596" y="150" class="t-b" style="fill:#e03131">Salesreps Emps (사원 역할)</text>
+  <rect x="596" y="156" width="218" height="128" fill="#ffffff" stroke="#e03131" stroke-width="1.5"/>
+  <rect x="597" y="157" width="216" height="22" fill="#e03131"/>
+  <text x="626" y="172" text-anchor="middle" class="t-wh">emp_no</text>
+  <text x="690" y="172" text-anchor="middle" class="t-wh">name</text>
+  <text x="772" y="172" text-anchor="middle" class="t-wh" style="fill:#ffe066">manager</text>
+
+  <text x="626" y="198" text-anchor="middle" class="t-n">100</text><text x="690" y="198" text-anchor="middle" class="t-n">홍길동</text><text x="772" y="198" text-anchor="middle" class="t-b" style="fill:#e03131">350</text>
+  <rect x="597" y="206" width="216" height="24" fill="#f1f3f5"/>
+  <text x="626" y="222" text-anchor="middle" class="t-n" style="fill:#868e96">170</text><text x="690" y="222" text-anchor="middle" class="t-n" style="fill:#868e96">박순이</text><text x="772" y="222" text-anchor="middle" class="t-b" style="fill:#868e96">200 (없음)</text>
+  <text x="626" y="246" text-anchor="middle" class="t-n">320</text><text x="690" y="246" text-anchor="middle" class="t-n">김석태</text><text x="772" y="246" text-anchor="middle" class="t-b" style="fill:#e03131">350</text>
+  <rect x="597" y="254" width="216" height="26" fill="#fff5f5"/>
+  <text x="626" y="271" text-anchor="middle" class="t-n">350</text><text x="690" y="271" text-anchor="middle" class="t-n">김연아</text><text x="772" y="271" text-anchor="middle" class="t-b" style="fill:#e03131">350</text>
+
+  <!-- Virtual Copy 2: Salesreps Mgrs -->
+  <text x="876" y="150" class="t-b" style="fill:#1c7ed6">Salesreps Mgrs (관리자 역할)</text>
+  <rect x="876" y="156" width="218" height="128" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.5"/>
+  <rect x="877" y="157" width="216" height="22" fill="#1c7ed6"/>
+  <text x="912" y="172" text-anchor="middle" class="t-wh" style="fill:#ffe066">emp_no</text>
+  <text x="980" y="172" text-anchor="middle" class="t-wh">name</text>
+  <text x="1054" y="172" text-anchor="middle" class="t-wh">office</text>
+
+  <text x="912" y="198" text-anchor="middle" class="t-n">100</text><text x="980" y="198" text-anchor="middle" class="t-n">홍길동</text><text x="1054" y="198" text-anchor="middle" class="t-n">11</text>
+  <rect x="877" y="206" width="216" height="24" fill="#f8f9fa"/>
+  <text x="912" y="222" text-anchor="middle" class="t-n">170</text><text x="980" y="222" text-anchor="middle" class="t-n">박순이</text><text x="1054" y="222" text-anchor="middle" class="t-n">22</text>
+  <text x="912" y="246" text-anchor="middle" class="t-n">320</text><text x="980" y="246" text-anchor="middle" class="t-n">김석태</text><text x="1054" y="246" text-anchor="middle" class="t-n">11</text>
+  <rect x="877" y="254" width="216" height="26" fill="#e7f5ff"/>
+  <text x="912" y="271" text-anchor="middle" class="t-b" style="fill:#1c7ed6">350</text><text x="980" y="271" text-anchor="middle" class="t-b" style="fill:#1c7ed6">김연아</text><text x="1054" y="271" text-anchor="middle" class="t-b" style="fill:#1c7ed6">11</text>
+
+  <!-- Self Join Arrows -> Mgrs.emp_no = 350 -->
+  <line x1="816" y1="194" x2="874" y2="262" stroke="#e03131" stroke-width="2" marker-end="url(#arr-r)"/>
+  <line x1="816" y1="244" x2="874" y2="266" stroke="#e03131" stroke-width="2" marker-end="url(#arr-r)"/>
+  <line x1="816" y1="268" x2="874" y2="270" stroke="#e03131" stroke-width="2" marker-end="url(#arr-r)"/>
+
+  <!-- SQL & Result Box -->
+  <rect x="596" y="298" width="320" height="106" rx="7" fill="#ffffff" stroke="#ced4da"/>
+  <text x="608" y="320" class="t-code" style="fill:#212529">SELECT Emps.name, Mgrs.name</text>
+  <text x="608" y="338" class="t-code" style="fill:#ae3ec9">FROM   Salesreps Emps</text>
+  <text x="608" y="356" class="t-code" style="fill:#ae3ec9">       JOIN Salesreps Mgrs</text>
+  <text x="608" y="374" class="t-code" style="fill:#e03131">       ON Emps.manager = Mgrs.emp_no;</text>
+  <text x="608" y="394" class="t-n">★ 테이블 별칭(Emps, Mgrs) 지정 필수!</text>
+
+  <rect x="928" y="298" width="166" height="106" rx="6" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.5"/>
+  <rect x="929" y="299" width="164" height="22" fill="#ae3ec9"/>
+  <text x="972" y="314" text-anchor="middle" class="t-wh">Emps.name</text>
+  <text x="1054" y="314" text-anchor="middle" class="t-wh">Mgrs.name</text>
+  <text x="972" y="340" text-anchor="middle" class="t-n">홍길동</text><text x="1054" y="340" text-anchor="middle" class="t-b" style="fill:#1c7ed6">김연아</text>
+  <text x="972" y="364" text-anchor="middle" class="t-n">김석태</text><text x="1054" y="364" text-anchor="middle" class="t-b" style="fill:#1c7ed6">김연아</text>
+  <text x="972" y="388" text-anchor="middle" class="t-n">김연아</text><text x="1054" y="388" text-anchor="middle" class="t-b" style="fill:#1c7ed6">김연아</text>
+
+  <rect x="596" y="422" width="498" height="78" rx="7" fill="#f8f0fc" stroke="#d0bfff"/>
+  <text x="608" y="444" class="t-b" style="fill:#ae3ec9">⚠ 주의: 박순이(manager=200)는 왜 결과에서 빠졌는가?</text>
+  <text x="608" y="464" class="t-n">• 사원번호 200이 Salesreps에 없으므로 <tspan font-weight="700">INNER JOIN</tspan>에서는 제외된다 (3행).</text>
+  <text x="608" y="484" class="t-n">• 관리자가 없는 사원(예: 대표이사 KING, 박순이)까지 보려면 <tspan class="t-code" style="fill:#2f9e44">LEFT OUTER JOIN</tspan>을 사용! (4행)</text>
+</svg>

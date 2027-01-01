@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 370" width="940" height="370" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>프로시저와 트리거를 함께 켜면 재고가 두 번 줄어든다</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">프로시저와 트리거를 함께 켜면 재고가 두 번 줄어든다</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">재고 5권인 도서를 2권 주문하는 경우</text>
+<rect x="15" y="70" width="910" height="130" rx="10" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<rect x="15" y="215" width="910" height="130" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="29" y="92" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">트리거 ENABLE: 이중 차감</text>
+<rect x="30" y="115" width="190" height="62" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="125" y="142.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">InsertOrder(수량 2)</text>
+<text x="125" y="159.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">stock = 5</text>
+<polyline points="220,146 253,146" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="255" y="115" width="190" height="62" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="350" y="150.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">INSERT INTO Orders</text>
+<polyline points="445,146 478,146" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="480" y="115" width="190" height="62" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="575" y="142.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">트리거가 차감</text>
+<text x="575" y="159.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">stock = 3</text>
+<polyline points="670,146 703,146" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="705" y="115" width="190" height="62" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="800" y="142.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">프로시저가 차감</text>
+<text x="800" y="159.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">stock = 1  (오류)</text>
+<text x="29" y="237" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">해결: 차감은 한 곳에서만 한다</text>
+<rect x="30" y="260" width="190" height="62" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="125" y="287.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">InsertOrder(수량 2)</text>
+<text x="125" y="304.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">stock = 5</text>
+<polyline points="220,291 253,291" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="255" y="260" width="190" height="62" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="350" y="295.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">INSERT INTO Orders</text>
+<polyline points="445,291 478,291" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="480" y="260" width="190" height="62" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="575" y="287.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">트리거가 차감</text>
+<text x="575" y="304.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">stock = 3</text>
+<polyline points="670,291 703,291" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="705" y="260" width="190" height="62" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="800" y="287.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">프로시저는 UPDATE 없음</text>
+<text x="800" y="304.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">stock = 3  (정상)</text>
+</svg>

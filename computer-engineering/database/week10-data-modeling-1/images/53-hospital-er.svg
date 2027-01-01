@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 840" width="1060" height="840" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>병원 ER 다이어그램</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="530" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">병원 ER 다이어그램</text>
+<text x="530" y="51" text-anchor="middle" font-size="12.5" fill="#495057">일반화, 순환 관계, 1:1 관계, 약한 개체가 모두 나타난다</text>
+<polyline points="330,143 330,80 520,80 520,84" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="385,150 455,112" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="610,110 586,110" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="385,164.074 541.639,175.677" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="670,180 775,180" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="315,177 240,234" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="230,282 165,328" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="230,282 295,328" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="357.929,177 531.344,282.557" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="585.555,318.585 756.625,443" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="285,460 428,460" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="572,460 725,460" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="763.739,477 689.371,554.748" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="689.371,595.252 763.739,673" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="796.261,477 870.629,554.748" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="870.629,595.252 796.261,673" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="285,692.6 428,692.6" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="285,687.4 428,687.4" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="572,690 725,690" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="111.501,116.3 275,149" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="109.981,164.4 275,161.1" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="110.59,212.658 275,173.2" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="600,223 600,206" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="791.256,234.242 817.857,197" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="868.744,234.242 842.143,197" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="150,388 150,362" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="310,388 310,362" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="513.388,354.381 541.76,321.28" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="590.661,353.657 573.217,323.13" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="927.567,402.613 823.714,443" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="937.196,439.316 835,452.763" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="940.505,476.895 835,465.789" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="944.317,516.214 829.692,477" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="147.228,530.356 210,477" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="230,528 230,477" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="312.772,530.356 250,477" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="500,513 500,488" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="571.665,593.911 622.727,584.091" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="976.01,601.177 929.753,587.099" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="660.854,766.594 753.556,707" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="747.327,763.515 772.444,707" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="816.822,763.644 788.5,707" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="894.618,766.412 805.5,707" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="130.525,764.606 202,711" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="230,763 230,711" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="322.283,765.504 255.667,711" fill="none" stroke="#495057" stroke-width="1.5"/>
+<rect x="275" y="143" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="330" y="164.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">의사</text>
+<polygon points="454,110 520,84 586,110 520,136" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="520" y="114.32" font-size="12" text-anchor="middle" fill="#212529">지도</text>
+<text x="345" y="98" font-size="12.5" text-anchor="start" fill="#e03131" font-weight="700">1 (지도하는 의사)</text>
+<text x="432" y="138" font-size="12.5" text-anchor="start" fill="#e03131" font-weight="700">n</text>
+<ellipse cx="640" cy="110" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="640" y="114.32" font-size="12" text-anchor="middle" fill="#212529">시간</text>
+<polygon points="530,180 600,154 670,180 600,206" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="600" y="184.32" font-size="12" text-anchor="middle" fill="#212529">소속</text>
+<rect x="775" y="163" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="830" y="184.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">진료과</text>
+<text x="395.655" y="160.105" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">n</text>
+<text x="765" y="175.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<polygon points="174,234 286,234 230,282" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="230" y="253.92" font-size="12" text-anchor="middle" fill="#212529">구분</text>
+<rect x="100" y="328" width="100" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="150" y="349.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">전문의</text>
+<rect x="260" y="328" width="100" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="310" y="349.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">전공의</text>
+<polygon points="484,300 560,272 636,300 560,328" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="560" y="304.32" font-size="12" text-anchor="middle" fill="#212529">진료</text>
+<rect x="725" y="443" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="780" y="464.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">환자</text>
+<text x="392.502" y="190.091" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">m</text>
+<text x="754.921" y="432.841" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">n</text>
+<rect x="175" y="443" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="230" y="464.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">간병인</text>
+<polygon points="428,460 500,432 572,460 500,488" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="500" y="464.32" font-size="12" text-anchor="middle" fill="#212529">간병</text>
+<text x="295" y="455.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<text x="715" y="455.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<rect x="725" y="673" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="780" y="694.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">병실</text>
+<polygon points="600,575 670,547 740,575 670,603" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="670" y="579.32" font-size="12" text-anchor="middle" fill="#212529">입원</text>
+<polygon points="820,575 890,547 960,575 890,603" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="890" y="579.32" font-size="12" text-anchor="middle" fill="#212529">퇴원</text>
+<text x="739.001" y="491.049" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">m</text>
+<text x="764.976" y="662.479" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">n</text>
+<text x="820.999" y="491.049" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">m</text>
+<text x="795.024" y="662.479" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">n</text>
+<rect x="175" y="669" width="110" height="42" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="179" y="673" width="102" height="34" rx="0" fill="none" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="230" y="694.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">침대</text>
+<polygon points="428,690 500,660 572,690 500,720" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<polygon points="437,690 500,665 563,690 500,715" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="500" y="694.32" font-size="12" text-anchor="middle" fill="#212529">보유</text>
+<text x="295" y="685.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">n</text>
+<text x="715" y="685.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<ellipse cx="80" cy="110" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="80" y="114.32" font-size="12" text-anchor="middle" fill="#212529">의사번호</text>
+<line x1="56" y1="119" x2="104" y2="119" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="80" cy="165" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="80" y="169.32" font-size="12" text-anchor="middle" fill="#212529">이름</text>
+<ellipse cx="80" cy="220" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="80" y="224.32" font-size="12" text-anchor="middle" fill="#212529">진료과목</text>
+<ellipse cx="600" cy="240" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="600" y="244.32" font-size="12" text-anchor="middle" fill="#212529">배정날짜</text>
+<ellipse cx="780" cy="250" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="780" y="254.32" font-size="12" text-anchor="middle" fill="#212529">과번호</text>
+<line x1="762" y1="259" x2="798" y2="259" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="880" cy="250" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="880" y="254.32" font-size="12" text-anchor="middle" fill="#212529">과이름</text>
+<ellipse cx="150" cy="405" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="150" y="409.32" font-size="12" text-anchor="middle" fill="#212529">근무기간</text>
+<ellipse cx="310" cy="405" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="310" y="409.32" font-size="12" text-anchor="middle" fill="#212529">수련기간</text>
+<ellipse cx="500" cy="370" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="500" y="374.32" font-size="12" text-anchor="middle" fill="#212529">진료날짜</text>
+<ellipse cx="600" cy="370" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="600" y="374.32" font-size="12" text-anchor="middle" fill="#212529">진료내용</text>
+<ellipse cx="960" cy="390" rx="48.3735" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="960" y="394.32" font-size="12" text-anchor="middle" fill="#212529">주민등록번호</text>
+<line x1="924" y1="399" x2="996" y2="399" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="970" cy="435" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="970" y="439.32" font-size="12" text-anchor="middle" fill="#212529">전화번호</text>
+<ellipse cx="970" cy="480" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="970" y="484.32" font-size="12" text-anchor="middle" fill="#212529">이름</text>
+<ellipse cx="970" cy="525" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="970" y="529.32" font-size="12" text-anchor="middle" fill="#212529">나이</text>
+<ellipse cx="130" cy="545" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="130" y="549.32" font-size="12" text-anchor="middle" fill="#212529">전화번호</text>
+<line x1="106" y1="554" x2="154" y2="554" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="230" cy="545" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="230" y="549.32" font-size="12" text-anchor="middle" fill="#212529">이름</text>
+<ellipse cx="330" cy="545" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="330" y="549.32" font-size="12" text-anchor="middle" fill="#212529">경력연수</text>
+<ellipse cx="500" cy="530" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="500" y="534.32" font-size="12" text-anchor="middle" fill="#212529">간병일수</text>
+<ellipse cx="540" cy="600" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="540" y="604.32" font-size="12" text-anchor="middle" fill="#212529">입원날짜</text>
+<ellipse cx="1005" cy="610" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="1005" y="614.32" font-size="12" text-anchor="middle" fill="#212529">퇴원날짜</text>
+<ellipse cx="640" cy="780" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="640" y="784.32" font-size="12" text-anchor="middle" fill="#212529">병실번호</text>
+<line x1="616" y1="789" x2="664" y2="789" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="740" cy="780" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="740" y="784.32" font-size="12" text-anchor="middle" fill="#212529">건물명</text>
+<ellipse cx="825" cy="780" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="825" y="784.32" font-size="12" text-anchor="middle" fill="#212529">층</text>
+<ellipse cx="915" cy="780" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="915" y="784.32" font-size="12" text-anchor="middle" fill="#212529">수용인원</text>
+<ellipse cx="110" cy="780" rx="48.3735" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="110" y="784.32" font-size="12" text-anchor="middle" fill="#212529">침대일련번호</text>
+<line x1="74" y1="789" x2="146" y2="789" stroke="#212529" stroke-width="1.3" stroke-dasharray="4 3"/>
+<ellipse cx="230" cy="780" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="230" y="784.32" font-size="12" text-anchor="middle" fill="#212529">침대종류</text>
+<ellipse cx="340" cy="780" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="340" y="784.32" font-size="12" text-anchor="middle" fill="#212529">청결상태</text>
+</svg>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 500" width="980" height="500" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>정규화 연습: 판매전표의 제2정규화</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="490" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">정규화 연습: 판매전표의 제2정규화</text>
+<text x="490" y="51" text-anchor="middle" font-size="12.5" fill="#495057">기본키의 일부가 결정하는 부서명, 사원명, 제품명 · 단가를 분해한다</text>
+<polyline points="180,140 250,140 250,185 330,185" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="180,360 250,360 250,215 330,215" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="500,200 610,200" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="900,330 900,200 770,200" fill="none" stroke="#212529" stroke-width="1.6"/>
+<text x="40" y="104" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">부서</text>
+<rect x="40" y="110" width="140" height="52" rx="1" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="40,136 180,136" fill="none" stroke="#868e96" stroke-width="1.3"/>
+<text x="49" y="127" font-size="12" text-anchor="start" fill="#212529" font-weight="700">부서번호</text>
+<text x="49" y="153" font-size="12" text-anchor="start" fill="#212529">부서명</text>
+<text x="40" y="324" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">사원</text>
+<rect x="40" y="330" width="140" height="52" rx="1" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="40,356 180,356" fill="none" stroke="#868e96" stroke-width="1.3"/>
+<text x="49" y="347" font-size="12" text-anchor="start" fill="#212529" font-weight="700">사원번호</text>
+<text x="49" y="373" font-size="12" text-anchor="start" fill="#212529">사원명</text>
+<text x="330" y="144" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">판매전표</text>
+<rect x="330" y="150" width="170" height="142" rx="1" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="330,230 500,230" fill="none" stroke="#868e96" stroke-width="1.3"/>
+<text x="339" y="167" font-size="12" text-anchor="start" fill="#212529" font-weight="700">판매일자</text>
+<text x="339" y="185" font-size="12" text-anchor="start" fill="#1c7ed6" font-weight="700">부서번호(FK)</text>
+<text x="339" y="203" font-size="12" text-anchor="start" fill="#1c7ed6" font-weight="700">사원번호(FK)</text>
+<text x="339" y="221" font-size="12" text-anchor="start" fill="#212529" font-weight="700">일련번호</text>
+<text x="339" y="247" font-size="12" text-anchor="start" fill="#212529">고객번호</text>
+<text x="339" y="265" font-size="12" text-anchor="start" fill="#212529">고객명</text>
+<text x="339" y="283" font-size="12" text-anchor="start" fill="#212529">고객주소</text>
+<text x="610" y="144" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">판매제품</text>
+<rect x="610" y="150" width="160" height="142" rx="1" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="610,248 770,248" fill="none" stroke="#868e96" stroke-width="1.3"/>
+<text x="619" y="167" font-size="12" text-anchor="start" fill="#1c7ed6" font-weight="700">판매일자(FK)</text>
+<text x="619" y="185" font-size="12" text-anchor="start" fill="#1c7ed6" font-weight="700">부서번호(FK)</text>
+<text x="619" y="203" font-size="12" text-anchor="start" fill="#1c7ed6" font-weight="700">사원번호(FK)</text>
+<text x="619" y="221" font-size="12" text-anchor="start" fill="#1c7ed6" font-weight="700">일련번호(FK)</text>
+<text x="619" y="239" font-size="12" text-anchor="start" fill="#1c7ed6" font-weight="700">제품번호(FK)</text>
+<text x="619" y="265" font-size="12" text-anchor="start" fill="#212529">수량</text>
+<text x="619" y="283" font-size="12" text-anchor="start" fill="#212529">금액</text>
+<text x="840" y="324" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">제품</text>
+<rect x="840" y="330" width="120" height="70" rx="1" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="840,356 960,356" fill="none" stroke="#868e96" stroke-width="1.3"/>
+<text x="849" y="347" font-size="12" text-anchor="start" fill="#212529" font-weight="700">제품번호</text>
+<text x="849" y="373" font-size="12" text-anchor="start" fill="#212529">제품명</text>
+<text x="849" y="391" font-size="12" text-anchor="start" fill="#212529">단가</text>
+<path d="M189,133 L189,147" stroke="#212529" stroke-width="1.5"/>
+<path d="M197,133 L197,147" stroke="#212529" stroke-width="1.5"/>
+<path d="M330,193 L317,185 L330,177" fill="none" stroke="#212529" stroke-width="1.5"/>
+<circle cx="311" cy="185" r="5.5" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<path d="M189,353 L189,367" stroke="#212529" stroke-width="1.5"/>
+<path d="M197,353 L197,367" stroke="#212529" stroke-width="1.5"/>
+<path d="M330,223 L317,215 L330,207" fill="none" stroke="#212529" stroke-width="1.5"/>
+<circle cx="311" cy="215" r="5.5" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<path d="M509,193 L509,207" stroke="#212529" stroke-width="1.5"/>
+<path d="M517,193 L517,207" stroke="#212529" stroke-width="1.5"/>
+<path d="M610,208 L597,200 L610,192" fill="none" stroke="#212529" stroke-width="1.5"/>
+<circle cx="591" cy="200" r="5.5" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<path d="M893,321 L907,321" stroke="#212529" stroke-width="1.5"/>
+<path d="M893,313 L907,313" stroke="#212529" stroke-width="1.5"/>
+<path d="M770,192 L783,200 L770,208" fill="none" stroke="#212529" stroke-width="1.5"/>
+<circle cx="789" cy="200" r="5.5" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<rect x="40" y="420" width="420" height="48.25" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="50" y="439.125" font-size="12.5" text-anchor="start" fill="#212529">판매전표: 부서번호 → 부서명, 사원번호 → 사원명</text>
+<text x="50" y="457.25" font-size="12.5" text-anchor="start" fill="#212529">판매제품: 제품번호 → 제품명, 단가</text>
+<rect x="500" y="420" width="460" height="48.25" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="510" y="439.125" font-size="12.5" text-anchor="start" fill="#212529">남은 문제: 고객번호 → 고객명, 고객주소</text>
+<text x="510" y="457.25" font-size="12.5" text-anchor="start" fill="#212529">(일반 속성 사이의 종속) → 3NF에서 해결</text>
+</svg>

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 690" width="1000" height="690" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>병원 관계형 스키마</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="500" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">병원 관계형 스키마</text>
+<text x="500" y="51" text-anchor="middle" font-size="12.5" fill="#495057">의사 – 전문의/전공의는 상위 개체의 기본키를 공유한다</text>
+<rect x="25" y="72" width="80" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="65" y="92.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">진료과</text>
+<rect x="113" y="72" width="61" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="143.5" y="92.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">과번호</text>
+<rect x="174" y="72" width="61" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="204.5" y="92.68" font-size="13" text-anchor="middle" fill="#212529">과이름</text>
+<rect x="25" y="124" width="80" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="65" y="144.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">의사</text>
+<rect x="113" y="124" width="74" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="150" y="144.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">의사번호</text>
+<rect x="187" y="124" width="48" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="211" y="144.68" font-size="13" text-anchor="middle" fill="#212529">이름</text>
+<rect x="235" y="124" width="74" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="272" y="144.68" font-size="13" text-anchor="middle" fill="#212529">진료과목</text>
+<rect x="309" y="124" width="113" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="365.5" y="144.68" font-size="13" text-anchor="middle" fill="#212529">소속진료과번호</text>
+<text x="365.5" y="169" font-size="11" text-anchor="middle" fill="#e8590c">→ 진료과</text>
+<rect x="422" y="124" width="74" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="459" y="144.68" font-size="13" text-anchor="middle" fill="#212529">배정날짜</text>
+<rect x="496" y="124" width="100" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="546" y="144.68" font-size="13" text-anchor="middle" fill="#212529">지도의사번호</text>
+<text x="546" y="169" font-size="11" text-anchor="middle" fill="#e8590c">→ 의사</text>
+<rect x="596" y="124" width="48" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="620" y="144.68" font-size="13" text-anchor="middle" fill="#212529">구분</text>
+<text x="656" y="145" font-size="12.5" text-anchor="start" fill="#495057">← 소속, 지도</text>
+<rect x="25" y="176" width="80" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="65" y="196.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">전문의</text>
+<rect x="113" y="176" width="74" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="150" y="196.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">의사번호</text>
+<text x="150" y="221" font-size="11" text-anchor="middle" fill="#e8590c">→ 의사</text>
+<rect x="187" y="176" width="74" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="224" y="196.68" font-size="13" text-anchor="middle" fill="#212529">근무기간</text>
+<text x="273" y="197" font-size="12.5" text-anchor="start" fill="#495057">is-a</text>
+<rect x="25" y="228" width="80" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="65" y="248.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">전공의</text>
+<rect x="113" y="228" width="74" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="150" y="248.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">의사번호</text>
+<text x="150" y="273" font-size="11" text-anchor="middle" fill="#e8590c">→ 의사</text>
+<rect x="187" y="228" width="74" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="224" y="248.68" font-size="13" text-anchor="middle" fill="#212529">수련기간</text>
+<text x="273" y="249" font-size="12.5" text-anchor="start" fill="#495057">is-a</text>
+<rect x="25" y="280" width="80" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="65" y="300.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">환자</text>
+<rect x="113" y="280" width="100" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="163" y="300.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">주민등록번호</text>
+<rect x="213" y="280" width="74" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="250" y="300.68" font-size="13" text-anchor="middle" fill="#212529">전화번호</text>
+<rect x="287" y="280" width="48" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="311" y="300.68" font-size="13" text-anchor="middle" fill="#212529">이름</text>
+<rect x="335" y="280" width="48" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="359" y="300.68" font-size="13" text-anchor="middle" fill="#212529">나이</text>
+<rect x="383" y="280" width="113" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="439.5" y="300.68" font-size="13" text-anchor="middle" fill="#212529">간병인전화번호</text>
+<text x="439.5" y="325" font-size="11" text-anchor="middle" fill="#e8590c">→ 간병인</text>
+<rect x="496" y="280" width="74" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="533" y="300.68" font-size="13" text-anchor="middle" fill="#212529">간병일수</text>
+<text x="582" y="301" font-size="12.5" text-anchor="start" fill="#495057">← 간병 (1:1)</text>
+<rect x="25" y="332" width="80" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="65" y="352.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">간병인</text>
+<rect x="113" y="332" width="74" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="150" y="352.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">전화번호</text>
+<rect x="187" y="332" width="48" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="211" y="352.68" font-size="13" text-anchor="middle" fill="#212529">이름</text>
+<rect x="235" y="332" width="74" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="272" y="352.68" font-size="13" text-anchor="middle" fill="#212529">경력연수</text>
+<rect x="25" y="384" width="80" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="65" y="404.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">진료</text>
+<rect x="113" y="384" width="74" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="150" y="404.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">의사번호</text>
+<text x="150" y="429" font-size="11" text-anchor="middle" fill="#e8590c">→ 의사</text>
+<rect x="187" y="384" width="126" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="250" y="404.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">환자주민등록번호</text>
+<text x="250" y="429" font-size="11" text-anchor="middle" fill="#e8590c">→ 환자</text>
+<rect x="313" y="384" width="74" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="350" y="404.68" font-size="13" text-anchor="middle" fill="#212529">진료날짜</text>
+<rect x="387" y="384" width="74" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="424" y="404.68" font-size="13" text-anchor="middle" fill="#212529">진료내용</text>
+<text x="473" y="405" font-size="12.5" text-anchor="start" fill="#495057">m:n</text>
+<rect x="25" y="436" width="80" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="65" y="456.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">입원</text>
+<rect x="113" y="436" width="126" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="176" y="456.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">환자주민등록번호</text>
+<text x="176" y="481" font-size="11" text-anchor="middle" fill="#e8590c">→ 환자</text>
+<rect x="239" y="436" width="74" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="276" y="456.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">병실번호</text>
+<text x="276" y="481" font-size="11" text-anchor="middle" fill="#e8590c">→ 병실</text>
+<rect x="313" y="436" width="74" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="350" y="456.68" font-size="13" text-anchor="middle" fill="#212529">입원날짜</text>
+<text x="399" y="457" font-size="12.5" text-anchor="start" fill="#495057">m:n</text>
+<rect x="25" y="488" width="80" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="65" y="508.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">퇴원</text>
+<rect x="113" y="488" width="126" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="176" y="508.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">환자주민등록번호</text>
+<text x="176" y="533" font-size="11" text-anchor="middle" fill="#e8590c">→ 환자</text>
+<rect x="239" y="488" width="74" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="276" y="508.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">병실번호</text>
+<text x="276" y="533" font-size="11" text-anchor="middle" fill="#e8590c">→ 병실</text>
+<rect x="313" y="488" width="74" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="350" y="508.68" font-size="13" text-anchor="middle" fill="#212529">퇴원날짜</text>
+<text x="399" y="509" font-size="12.5" text-anchor="start" fill="#495057">m:n</text>
+<rect x="25" y="540" width="80" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="65" y="560.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">병실</text>
+<rect x="113" y="540" width="74" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="150" y="560.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">병실번호</text>
+<rect x="187" y="540" width="61" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="217.5" y="560.68" font-size="13" text-anchor="middle" fill="#212529">건물명</text>
+<rect x="248" y="540" width="35" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="265.5" y="560.68" font-size="13" text-anchor="middle" fill="#212529">층</text>
+<rect x="283" y="540" width="74" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="320" y="560.68" font-size="13" text-anchor="middle" fill="#212529">수용인원</text>
+<rect x="25" y="592" width="80" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="65" y="612.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">침대</text>
+<rect x="113" y="592" width="100" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="163" y="612.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">보유병실번호</text>
+<text x="163" y="637" font-size="11" text-anchor="middle" fill="#e8590c">→ 병실</text>
+<rect x="213" y="592" width="100" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="263" y="612.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">침대일련번호</text>
+<rect x="313" y="592" width="74" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="350" y="612.68" font-size="13" text-anchor="middle" fill="#212529">침대종류</text>
+<rect x="387" y="592" width="74" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="424" y="612.68" font-size="13" text-anchor="middle" fill="#212529">청결상태</text>
+<text x="473" y="613" font-size="12.5" text-anchor="start" fill="#495057">약한 개체</text>
+<text x="25" y="658" font-size="12.5" text-anchor="start" fill="#495057">밑줄 = 기본키, 주황 = 외래키 또는 관계에서 온 속성</text>
+</svg>

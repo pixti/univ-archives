@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>보이스 코드 정규형: 수강_4의 분해</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">보이스 코드 정규형: 수강_4의 분해</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">강의담당교수 → 과목번호: 후보키가 아닌 결정자가 기본키의 일부를 결정한다</text>
+<rect x="494" y="114" width="132" height="96" rx="3" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="30" y="88" font-size="13" text-anchor="start" fill="#212529" font-weight="700">수강_4 (3NF)</text>
+<rect x="30" y="95" width="70" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="65" y="113.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">학번</text>
+<rect x="100" y="95" width="80" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="140" y="113.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">과목번호</text>
+<rect x="180" y="95" width="60" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="210" y="113.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">학점</text>
+<rect x="240" y="95" width="110" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="295" y="113.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">강의담당교수</text>
+<rect x="30" y="122" width="70" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="65" y="140.18" font-size="13" text-anchor="middle" fill="#212529">s001</text>
+<rect x="100" y="122" width="80" height="27" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="140" y="140.18" font-size="13" text-anchor="middle" fill="#f08c00" font-weight="700">c001</text>
+<rect x="180" y="122" width="60" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="210" y="140.18" font-size="13" text-anchor="middle" fill="#212529">A</text>
+<rect x="240" y="122" width="110" height="27" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="295" y="140.18" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">p001</text>
+<rect x="30" y="149" width="70" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="65" y="167.18" font-size="13" text-anchor="middle" fill="#212529">s002</text>
+<rect x="100" y="149" width="80" height="27" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="140" y="167.18" font-size="13" text-anchor="middle" fill="#f08c00" font-weight="700">c001</text>
+<rect x="180" y="149" width="60" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="210" y="167.18" font-size="13" text-anchor="middle" fill="#212529">B</text>
+<rect x="240" y="149" width="110" height="27" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="295" y="167.18" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">p001</text>
+<rect x="30" y="176" width="70" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="65" y="194.18" font-size="13" text-anchor="middle" fill="#212529">s002</text>
+<rect x="100" y="176" width="80" height="27" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="140" y="194.18" font-size="13" text-anchor="middle" fill="#f08c00" font-weight="700">c002</text>
+<rect x="180" y="176" width="60" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="210" y="194.18" font-size="13" text-anchor="middle" fill="#212529">C</text>
+<rect x="240" y="176" width="110" height="27" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="295" y="194.18" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">p002</text>
+<rect x="30" y="203" width="70" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="65" y="221.18" font-size="13" text-anchor="middle" fill="#212529">s003</text>
+<rect x="100" y="203" width="80" height="27" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="140" y="221.18" font-size="13" text-anchor="middle" fill="#f08c00" font-weight="700">c001</text>
+<rect x="180" y="203" width="60" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="210" y="221.18" font-size="13" text-anchor="middle" fill="#212529">A</text>
+<rect x="240" y="203" width="110" height="27" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="295" y="221.18" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">p004</text>
+<rect x="30" y="230" width="70" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="65" y="248.18" font-size="13" text-anchor="middle" fill="#212529">s004</text>
+<rect x="100" y="230" width="80" height="27" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="140" y="248.18" font-size="13" text-anchor="middle" fill="#f08c00" font-weight="700">c003</text>
+<rect x="180" y="230" width="60" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="210" y="248.18" font-size="13" text-anchor="middle" fill="#212529">B</text>
+<rect x="240" y="230" width="110" height="27" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="295" y="248.18" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">p003</text>
+<rect x="30" y="257" width="70" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="65" y="275.18" font-size="13" text-anchor="middle" fill="#212529">s005</text>
+<rect x="100" y="257" width="80" height="27" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="140" y="275.18" font-size="13" text-anchor="middle" fill="#f08c00" font-weight="700">c003</text>
+<rect x="180" y="257" width="60" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="210" y="275.18" font-size="13" text-anchor="middle" fill="#212529">C</text>
+<rect x="240" y="257" width="110" height="27" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="295" y="275.18" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">p003</text>
+<rect x="30" y="284" width="70" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="65" y="302.18" font-size="13" text-anchor="middle" fill="#212529">s004</text>
+<rect x="100" y="284" width="80" height="27" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="140" y="302.18" font-size="13" text-anchor="middle" fill="#f08c00" font-weight="700">c001</text>
+<rect x="180" y="284" width="60" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="210" y="302.18" font-size="13" text-anchor="middle" fill="#212529">F</text>
+<rect x="240" y="284" width="110" height="27" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="295" y="302.18" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">p001</text>
+<rect x="504" y="124" width="112" height="32" rx="3" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="560" y="144.68" font-size="13" text-anchor="middle" fill="#fff">학번</text>
+<rect x="504" y="168" width="112" height="32" rx="3" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="560" y="188.68" font-size="13" text-anchor="middle" fill="#fff">과목번호</text>
+<rect x="744" y="109" width="112" height="32" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="800" y="129.68" font-size="13" text-anchor="middle" fill="#212529">학점</text>
+<rect x="744" y="174" width="112" height="32" rx="3" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="800" y="194.68" font-size="13" text-anchor="middle" fill="#212529">강의담당교수</text>
+<polyline points="626,162 742,125" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="626,162 742,190" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="800,206 800,240 520,240 520,203" fill="none" stroke="#e03131" stroke-width="2" marker-end="url(#ae03131)"/>
+<text x="670" y="258" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">강의담당교수 → 과목번호</text>
+<polyline points="480,325 480,357" fill="none" stroke="#1c7ed6" stroke-width="4" marker-end="url(#a1c7ed6)"/>
+<text x="494" y="346" font-size="13" text-anchor="start" fill="#1c7ed6" font-weight="700">분해</text>
+<text x="140" y="388" font-size="13" text-anchor="start" fill="#212529" font-weight="700">수강_5</text>
+<rect x="140" y="395" width="70" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="175" y="413.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">학번</text>
+<rect x="210" y="395" width="110" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="265" y="413.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">강의담당교수</text>
+<rect x="320" y="395" width="60" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="350" y="413.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">학점</text>
+<rect x="140" y="422" width="70" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="175" y="440.18" font-size="13" text-anchor="middle" fill="#212529">s001</text>
+<rect x="210" y="422" width="110" height="27" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="265" y="440.18" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">p001</text>
+<rect x="320" y="422" width="60" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="350" y="440.18" font-size="13" text-anchor="middle" fill="#212529">A</text>
+<rect x="140" y="449" width="70" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="175" y="467.18" font-size="13" text-anchor="middle" fill="#212529">s002</text>
+<rect x="210" y="449" width="110" height="27" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="265" y="467.18" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">p001</text>
+<rect x="320" y="449" width="60" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="350" y="467.18" font-size="13" text-anchor="middle" fill="#212529">B</text>
+<rect x="140" y="476" width="70" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="175" y="494.18" font-size="13" text-anchor="middle" fill="#212529">s002</text>
+<rect x="210" y="476" width="110" height="27" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="265" y="494.18" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">p002</text>
+<rect x="320" y="476" width="60" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="350" y="494.18" font-size="13" text-anchor="middle" fill="#212529">C</text>
+<rect x="140" y="503" width="70" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="175" y="521.18" font-size="13" text-anchor="middle" fill="#212529">s003</text>
+<rect x="210" y="503" width="110" height="27" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="265" y="521.18" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">p004</text>
+<rect x="320" y="503" width="60" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="350" y="521.18" font-size="13" text-anchor="middle" fill="#212529">A</text>
+<rect x="140" y="530" width="70" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="175" y="548.18" font-size="13" text-anchor="middle" fill="#212529">s004</text>
+<rect x="210" y="530" width="110" height="27" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="265" y="548.18" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">p003</text>
+<rect x="320" y="530" width="60" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="350" y="548.18" font-size="13" text-anchor="middle" fill="#212529">B</text>
+<rect x="140" y="557" width="70" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="175" y="575.18" font-size="13" text-anchor="middle" fill="#212529">s005</text>
+<rect x="210" y="557" width="110" height="27" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="265" y="575.18" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">p003</text>
+<rect x="320" y="557" width="60" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="350" y="575.18" font-size="13" text-anchor="middle" fill="#212529">C</text>
+<rect x="140" y="584" width="70" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="175" y="602.18" font-size="13" text-anchor="middle" fill="#212529">s004</text>
+<rect x="210" y="584" width="110" height="27" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="265" y="602.18" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">p001</text>
+<rect x="320" y="584" width="60" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="350" y="602.18" font-size="13" text-anchor="middle" fill="#212529">F</text>
+<text x="590" y="388" font-size="13" text-anchor="start" fill="#212529" font-weight="700">과목_4</text>
+<rect x="590" y="395" width="110" height="27" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="645" y="413.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">강의담당교수</text>
+<rect x="700" y="395" width="90" height="27" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="745" y="413.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">과목번호</text>
+<rect x="590" y="422" width="110" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="645" y="440.18" font-size="13" text-anchor="middle" fill="#212529">p001</text>
+<rect x="700" y="422" width="90" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="745" y="440.18" font-size="13" text-anchor="middle" fill="#212529">c001</text>
+<rect x="590" y="449" width="110" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="645" y="467.18" font-size="13" text-anchor="middle" fill="#212529">p002</text>
+<rect x="700" y="449" width="90" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="745" y="467.18" font-size="13" text-anchor="middle" fill="#212529">c002</text>
+<rect x="590" y="476" width="110" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="645" y="494.18" font-size="13" text-anchor="middle" fill="#212529">p003</text>
+<rect x="700" y="476" width="90" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="745" y="494.18" font-size="13" text-anchor="middle" fill="#212529">c003</text>
+<rect x="590" y="503" width="110" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="645" y="521.18" font-size="13" text-anchor="middle" fill="#212529">p004</text>
+<rect x="700" y="503" width="90" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="745" y="521.18" font-size="13" text-anchor="middle" fill="#212529">c001</text>
+<polyline points="382,408 588,408" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)"/>
+<text x="485" y="400" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">FK</text>
+<text x="690" y="565" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="700">교수의 담당 과목은 한 번만 저장된다</text>
+</svg>

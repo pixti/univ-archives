@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="900" height="370" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>삽입 이상 (강제 삽입 문제)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">삽입 이상 (강제 삽입 문제)</text>
+<text x="450" y="51" text-anchor="middle" font-size="12.5" fill="#495057">부산에 사는 새로운 고객 '이수민'을 등록하려면?</text>
+<text x="210" y="88" font-size="13" text-anchor="start" fill="#212529" font-weight="700">고객주문</text>
+<rect x="210" y="95" width="80" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="250" y="113.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">고객번호</text>
+<rect x="290" y="95" width="75" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="327.5" y="113.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">과일ID</text>
+<rect x="365" y="95" width="75" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="402.5" y="113.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">과일명</text>
+<rect x="440" y="95" width="80" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="480" y="113.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">주문수량</text>
+<rect x="520" y="95" width="80" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="560" y="113.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">고객명</text>
+<rect x="600" y="95" width="70" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="635" y="113.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">주소</text>
+<rect x="210" y="123" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="250" y="141.68" font-size="13" text-anchor="middle" fill="#212529">1001</text>
+<rect x="290" y="123" width="75" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="327.5" y="141.68" font-size="13" text-anchor="middle" fill="#212529">F001</text>
+<rect x="365" y="123" width="75" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="402.5" y="141.68" font-size="13" text-anchor="middle" fill="#212529">사과</text>
+<rect x="440" y="123" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="141.68" font-size="13" text-anchor="middle" fill="#212529">10</text>
+<rect x="520" y="123" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="560" y="141.68" font-size="13" text-anchor="middle" fill="#212529">김철수</text>
+<rect x="600" y="123" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="635" y="141.68" font-size="13" text-anchor="middle" fill="#212529">대구</text>
+<rect x="210" y="151" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="250" y="169.68" font-size="13" text-anchor="middle" fill="#212529">1001</text>
+<rect x="290" y="151" width="75" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="327.5" y="169.68" font-size="13" text-anchor="middle" fill="#212529">F002</text>
+<rect x="365" y="151" width="75" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="402.5" y="169.68" font-size="13" text-anchor="middle" fill="#212529">배</text>
+<rect x="440" y="151" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="169.68" font-size="13" text-anchor="middle" fill="#212529">5</text>
+<rect x="520" y="151" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="560" y="169.68" font-size="13" text-anchor="middle" fill="#212529">김철수</text>
+<rect x="600" y="151" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="635" y="169.68" font-size="13" text-anchor="middle" fill="#212529">대구</text>
+<rect x="210" y="179" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="250" y="197.68" font-size="13" text-anchor="middle" fill="#212529">1001</text>
+<rect x="290" y="179" width="75" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="327.5" y="197.68" font-size="13" text-anchor="middle" fill="#212529">F003</text>
+<rect x="365" y="179" width="75" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="402.5" y="197.68" font-size="13" text-anchor="middle" fill="#212529">딸기</text>
+<rect x="440" y="179" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="197.68" font-size="13" text-anchor="middle" fill="#212529">20</text>
+<rect x="520" y="179" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="560" y="197.68" font-size="13" text-anchor="middle" fill="#212529">김철수</text>
+<rect x="600" y="179" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="635" y="197.68" font-size="13" text-anchor="middle" fill="#212529">대구</text>
+<rect x="210" y="207" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="250" y="225.68" font-size="13" text-anchor="middle" fill="#212529">1002</text>
+<rect x="290" y="207" width="75" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="327.5" y="225.68" font-size="13" text-anchor="middle" fill="#212529">F001</text>
+<rect x="365" y="207" width="75" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="402.5" y="225.68" font-size="13" text-anchor="middle" fill="#212529">사과</text>
+<rect x="440" y="207" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="225.68" font-size="13" text-anchor="middle" fill="#212529">8</text>
+<rect x="520" y="207" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="560" y="225.68" font-size="13" text-anchor="middle" fill="#212529">박용하</text>
+<rect x="600" y="207" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="635" y="225.68" font-size="13" text-anchor="middle" fill="#212529">용인</text>
+<rect x="210" y="235" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="250" y="253.68" font-size="13" text-anchor="middle" fill="#212529">1002</text>
+<rect x="290" y="235" width="75" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="327.5" y="253.68" font-size="13" text-anchor="middle" fill="#212529">F004</text>
+<rect x="365" y="235" width="75" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="402.5" y="253.68" font-size="13" text-anchor="middle" fill="#212529">오렌지</text>
+<rect x="440" y="235" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="253.68" font-size="13" text-anchor="middle" fill="#212529">5</text>
+<rect x="520" y="235" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="560" y="253.68" font-size="13" text-anchor="middle" fill="#212529">박용하</text>
+<rect x="600" y="235" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="635" y="253.68" font-size="13" text-anchor="middle" fill="#212529">용인</text>
+<rect x="210" y="263" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="250" y="281.68" font-size="13" text-anchor="middle" fill="#212529">1003</text>
+<rect x="290" y="263" width="75" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="327.5" y="281.68" font-size="13" text-anchor="middle" fill="#212529">F002</text>
+<rect x="365" y="263" width="75" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="402.5" y="281.68" font-size="13" text-anchor="middle" fill="#212529">배</text>
+<rect x="440" y="263" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="281.68" font-size="13" text-anchor="middle" fill="#212529">5</text>
+<rect x="520" y="263" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="560" y="281.68" font-size="13" text-anchor="middle" fill="#212529">김수빈</text>
+<rect x="600" y="263" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="635" y="281.68" font-size="13" text-anchor="middle" fill="#212529">서울</text>
+<rect x="210" y="291" width="80" height="28" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="250" y="309.68" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="700">1004</text>
+<rect x="290" y="291" width="75" height="28" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="327.5" y="309.68" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">NULL</text>
+<rect x="365" y="291" width="75" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="402.5" y="309.68" font-size="13" text-anchor="middle" fill="#212529">NULL</text>
+<rect x="440" y="291" width="80" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="309.68" font-size="13" text-anchor="middle" fill="#212529">NULL</text>
+<rect x="520" y="291" width="80" height="28" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="560" y="309.68" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="700">이수민</text>
+<rect x="600" y="291" width="70" height="28" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="635" y="309.68" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="700">부산</text>
+<text x="20" y="312" font-size="13" text-anchor="start" fill="#e03131" font-weight="700">기본키의 일부인</text>
+<text x="20" y="329.55" font-size="13" text-anchor="start" fill="#e03131" font-weight="700">과일ID는 NULL 불가</text>
+<polyline points="140,318 300,308" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<rect x="690" y="110" width="200" height="66.375" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="700" y="129.125" font-size="12.5" text-anchor="start" fill="#212529">주문하지 않은 고객을</text>
+<text x="700" y="147.25" font-size="12.5" text-anchor="start" fill="#212529">등록하려면 있지도 않은</text>
+<text x="700" y="165.375" font-size="12.5" text-anchor="start" fill="#212529">과일ID를 넣어야 한다</text>
+</svg>

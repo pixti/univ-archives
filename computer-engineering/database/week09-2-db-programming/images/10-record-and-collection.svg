@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 330" width="820" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>복합형: 레코드(행)와 컬렉션(열)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="410" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">복합형: 레코드(행)와 컬렉션(열)</text>
+<text x="410" y="51" text-anchor="middle" font-size="12.5" fill="#495057">레코드 = 여러 자료형을 한 벌로 · 컬렉션 = 한 자료형을 여러 개 · 둘을 합치면 테이블</text>
+<rect x="200" y="120" width="90" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="245" y="141.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">학번</text>
+<rect x="290" y="120" width="90" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="335" y="141.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">이름</text>
+<rect x="380" y="120" width="80" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="420" y="141.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">학년</text>
+<rect x="460" y="120" width="80" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="500" y="141.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">성별</text>
+<rect x="200" y="154" width="90" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="245" y="175.68" font-size="13" text-anchor="middle" fill="#212529">s001</text>
+<rect x="290" y="154" width="90" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="335" y="175.68" font-size="13" text-anchor="middle" fill="#212529">김연아</text>
+<rect x="380" y="154" width="80" height="34" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="420" y="175.68" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">4</text>
+<rect x="460" y="154" width="80" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="500" y="175.68" font-size="13" text-anchor="middle" fill="#212529">여</text>
+<rect x="200" y="188" width="90" height="34" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="245" y="209.68" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">s002</text>
+<rect x="290" y="188" width="90" height="34" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="335" y="209.68" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">홍길동</text>
+<rect x="380" y="188" width="80" height="34" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="420" y="209.68" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<rect x="460" y="188" width="80" height="34" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="500" y="209.68" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">남</text>
+<rect x="200" y="222" width="90" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="245" y="243.68" font-size="13" text-anchor="middle" fill="#212529">s003</text>
+<rect x="290" y="222" width="90" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="335" y="243.68" font-size="13" text-anchor="middle" fill="#212529">이승엽</text>
+<rect x="380" y="222" width="80" height="34" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="420" y="243.68" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">3</text>
+<rect x="460" y="222" width="80" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="500" y="243.68" font-size="13" text-anchor="middle" fill="#212529">남</text>
+<text x="150" y="140" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">학생</text>
+<rect x="380" y="120" width="80" height="136" fill="none" stroke="#1c7ed6" stroke-width="3"/><rect x="200" y="188" width="340" height="34" fill="none" stroke="#e03131" stroke-width="3"/>
+<polyline points="420,92 420,117" fill="none" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#a1c7ed6)"/>
+<text x="420" y="86" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">컬렉션 = 속성(Attribute)</text>
+<polyline points="600,205 545,205" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<text x="608" y="200" font-size="13" text-anchor="start" fill="#e03131" font-weight="700">레코드 = 튜플(Tuple)</text>
+<text x="608" y="220" font-size="12" text-anchor="start" fill="#495057">C의 구조체 · 자바의 클래스</text>
+<text x="410" y="290" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">TABLE OF 레코드 INDEX BY PLS_INTEGER  →  테이블 전체를 변수 하나에 저장</text>
+</svg>

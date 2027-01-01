@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" width="860" height="380" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>트리거의 동작</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="430" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">트리거의 동작</text>
+<text x="430" y="51" text-anchor="middle" font-size="12.5" fill="#495057">사용자는 DML만 실행했을 뿐인데 DBMS가 트리거를 자동으로 호출한다</text>
+<rect x="240" y="72" width="600" height="292" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="25" y="90" width="130" height="44" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="90" y="116.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">사용자</text>
+<rect x="25" y="190" width="130" height="76" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="90" y="215.78" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">INSERT …</text>
+<text x="90" y="232.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">UPDATE …</text>
+<text x="90" y="249.58" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">DELETE …</text>
+<polyline points="90,134 90,188" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="254" y="94" font-size="14" text-anchor="start" fill="#212529" font-weight="700">DBMS</text>
+<path d="M290 108 V338 A260 16 0 0 0 810 338 V108" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/><ellipse cx="550" cy="108" rx="260" ry="16" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="340" y="175" width="130" height="60" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="405" y="210.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">테이블</text>
+<rect x="636" y="161" width="140" height="110" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="628" y="153" width="140" height="110" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="620" y="145" width="140" height="110" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="690" y="173.12" font-size="12" text-anchor="middle" fill="#212529">BEGIN</text>
+<text x="690" y="188.72" font-size="12" text-anchor="middle" fill="#212529"> INSERT …</text>
+<text x="690" y="204.32" font-size="12" text-anchor="middle" fill="#212529"> UPDATE …</text>
+<text x="690" y="219.92" font-size="12" text-anchor="middle" fill="#212529"> DELETE …</text>
+<text x="690" y="235.52" font-size="12" text-anchor="middle" fill="#212529">END;</text>
+<text x="698" y="300" font-size="15" text-anchor="middle" fill="#e8590c" font-weight="700">트리거</text>
+<polyline points="155,225 338,225" fill="none" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#a1c7ed6)"/>
+<text x="197" y="217" font-size="11.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">① SQL 실행</text>
+<polyline points="470,220 618,220" fill="none" stroke="#e03131" stroke-width="2.5" marker-end="url(#ae03131)"/>
+<text x="545" y="240" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">② 자동 호출</text>
+<polyline points="618,185 472,185" fill="none" stroke="#2f9e44" stroke-width="2.5" marker-end="url(#a2f9e44)"/>
+<text x="545" y="176" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="700">③ 자동 실행</text>
+<text x="550" y="335" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">SELECT는 데이터를 바꾸지 않으므로 DML 트리거를 걸 수 없다</text>
+</svg>

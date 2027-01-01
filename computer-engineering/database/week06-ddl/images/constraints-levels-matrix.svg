@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 560" width="980" height="560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f9e44"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e8590c"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ae3ec9"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e03131"/>
+    </marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#495057"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <text x="490" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#212529">6대 제약요소(Constraints &amp; DEFAULT) 비교와 컬럼/테이블 레벨 정의</text>
+  <text x="490" y="56" text-anchor="middle" font-size="13" fill="#495057">제약조건은 데이터 무결성(정확성·일관성·유효성)을 자동 검증하며, 가독성 있는 이름(CONSTRAINT 명) 부여를 권장한다</text>
+
+  <!-- Top Matrix Table -->
+  <rect x="25" y="74" width="930" height="252" rx="10" fill="#ffffff" stroke="#1c7ed6" stroke-width="2"/>
+  <rect x="25" y="74" width="930" height="36" rx="10" fill="#1c7ed6"/>
+  <rect x="25" y="98" width="930" height="12" fill="#1c7ed6"/>
+  <text x="110" y="97" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">구분</text>
+  <text x="245" y="97" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">NULL 허용</text>
+  <text x="360" y="97" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">중복 허용</text>
+  <text x="485" y="97" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">컬럼 레벨</text>
+  <text x="605" y="97" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">테이블 레벨</text>
+  <text x="805" y="97" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">핵심 특징 및 주의사항</text>
+
+  <!-- Rows -->
+  <line x1="25" y1="146" x2="955" y2="146" stroke="#dee2e6"/>
+  <text x="42" y="133" font-size="12.5" font-weight="700" fill="#1864ab">PRIMARY KEY</text>
+  <text x="245" y="133" text-anchor="middle" font-size="12.5" font-weight="700" fill="#e03131">✕ 불가</text>
+  <text x="360" y="133" text-anchor="middle" font-size="12.5" font-weight="700" fill="#e03131">✕ 불가</text>
+  <text x="485" y="133" text-anchor="middle" font-size="12.5" fill="#2b8a3e">○ (단일키)</text>
+  <text x="605" y="133" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2b8a3e">○ (복합키 필수)</text>
+  <text x="670" y="133" font-size="11.8" fill="#212529">NOT NULL+UNIQUE, 테이블당 1개만 가능</text>
+
+  <rect x="26" y="147" width="928" height="35" fill="#f8f9fa"/>
+  <line x1="25" y1="182" x2="955" y2="182" stroke="#dee2e6"/>
+  <text x="42" y="169" font-size="12.5" font-weight="700" fill="#d9480f">FOREIGN KEY</text>
+  <text x="245" y="169" text-anchor="middle" font-size="12.5" fill="#2b8a3e">○ 허용</text>
+  <text x="360" y="169" text-anchor="middle" font-size="12.5" fill="#2b8a3e">○ 허용</text>
+  <text x="485" y="169" text-anchor="middle" font-size="12.5" fill="#2b8a3e">○ (REFERENCES)</text>
+  <text x="605" y="169" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2b8a3e">○ (복합FK 필수)</text>
+  <text x="670" y="169" font-size="11.8" fill="#212529">부모 PK 또는 UNIQUE만 참조 가능</text>
+
+  <line x1="25" y1="218" x2="955" y2="218" stroke="#dee2e6"/>
+  <text x="42" y="205" font-size="12.5" font-weight="700" fill="#862e9c">UNIQUE</text>
+  <text x="245" y="205" text-anchor="middle" font-size="12.5" fill="#2b8a3e">○ 허용</text>
+  <text x="360" y="205" text-anchor="middle" font-size="12.5" font-weight="700" fill="#e03131">✕ 불가</text>
+  <text x="485" y="205" text-anchor="middle" font-size="12.5" fill="#2b8a3e">○ 가능</text>
+  <text x="605" y="205" text-anchor="middle" font-size="12.5" fill="#2b8a3e">○ (조합 유일성)</text>
+  <text x="670" y="205" font-size="11.8" fill="#212529">UNIQUE(ID, NO)는 쌍 단위로 중복 검사</text>
+
+  <rect x="26" y="219" width="928" height="35" fill="#fff5f5"/>
+  <line x1="25" y1="254" x2="955" y2="254" stroke="#dee2e6"/>
+  <text x="42" y="241" font-size="12.5" font-weight="700" fill="#c92a2a">NOT NULL ★</text>
+  <text x="245" y="241" text-anchor="middle" font-size="12.5" font-weight="700" fill="#e03131">✕ 불가</text>
+  <text x="360" y="241" text-anchor="middle" font-size="12.5" fill="#2b8a3e">○ 허용</text>
+  <text x="485" y="241" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2b8a3e">○ 만 가능!</text>
+  <text x="605" y="241" text-anchor="middle" font-size="12.5" font-weight="700" fill="#e03131">✕ 불가!</text>
+  <text x="670" y="241" font-size="11.8" font-weight="700" fill="#c92a2a">반드시 컬럼 레벨에서만 선언 가능</text>
+
+  <line x1="25" y1="290" x2="955" y2="290" stroke="#dee2e6"/>
+  <text x="42" y="277" font-size="12.5" font-weight="700" fill="#2b8a3e">CHECK</text>
+  <text x="245" y="277" text-anchor="middle" font-size="12.5" font-weight="700" fill="#e8590c">○ (UNKNOWN)</text>
+  <text x="360" y="277" text-anchor="middle" font-size="12.5" fill="#2b8a3e">○ 허용</text>
+  <text x="485" y="277" text-anchor="middle" font-size="12.5" fill="#2b8a3e">○ 가능</text>
+  <text x="605" y="277" text-anchor="middle" font-size="12.5" fill="#2b8a3e">○ 가능</text>
+  <text x="670" y="277" font-size="11.8" fill="#212529">FALSE일 때만 오류! SYSDATE·RAND 불가</text>
+
+  <rect x="26" y="291" width="928" height="34" fill="#f8f9fa"/>
+  <text x="42" y="313" font-size="12.5" font-weight="700" fill="#495057">DEFAULT</text>
+  <text x="245" y="313" text-anchor="middle" font-size="12" fill="#495057">미입력 시 대체</text>
+  <text x="360" y="313" text-anchor="middle" font-size="12" fill="#2b8a3e">○ 허용</text>
+  <text x="485" y="313" text-anchor="middle" font-size="12" fill="#2b8a3e">○ 컬럼 정의</text>
+  <text x="605" y="313" text-anchor="middle" font-size="12" fill="#868e96">✕ 해당 없음</text>
+  <text x="670" y="313" font-size="11.8" fill="#495057">엄밀히는 제약조건이 아닌 초기값 속성</text>
+
+  <!-- Bottom Left: Column vs Table Level Syntax -->
+  <rect x="25" y="344" width="460" height="196" rx="10" fill="#f8f9fa" stroke="#2f9e44" stroke-width="2"/>
+  <text x="45" y="370" font-size="14" font-weight="700" fill="#2b8a3e">컬럼 레벨 vs 테이블 레벨 작성 위치</text>
+  <rect x="42" y="382" width="426" height="142" rx="6" fill="#ffffff" stroke="#b2f2bb"/>
+  <text x="54" y="402" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">CREATE TABLE USER_TEST (</text>
+  <text x="54" y="420" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">  USER_NO  NUMBER,</text>
+  <text x="54" y="438" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#c92a2a" font-weight="700">  USER_PWD VARCHAR2(20) CONSTRAINT NN_PWD NOT NULL, <tspan font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5">← 컬럼</tspan></text>
+  <text x="54" y="456" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">  STATUS   CHAR(1),</text>
+  <text x="54" y="474" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#1864ab" font-weight="700">  CONSTRAINT PK_USER PRIMARY KEY (USER_NO),        <tspan font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5">← 테이블</tspan></text>
+  <text x="54" y="492" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#1864ab" font-weight="700">  CONSTRAINT CK_STAT CHECK (STATUS IN ('Y','N'))   <tspan font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif" font-size="10.5">← 테이블</tspan></text>
+  <text x="54" y="510" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">);</text>
+
+  <!-- Bottom Right: Constraint Naming Benefit -->
+  <rect x="505" y="344" width="450" height="196" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+  <text x="525" y="370" font-size="14" font-weight="700" fill="#d9480f">왜 CONSTRAINT 이름을 직접 지정해야 하는가?</text>
+
+  <rect x="522" y="384" width="416" height="62" rx="6" fill="#fff5f5" stroke="#e03131"/>
+  <text x="534" y="405" font-size="12" font-weight="700" fill="#c92a2a">❌ 이름 생략 시 (시스템 자동 부여)</text>
+  <text x="534" y="427" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">ORA-02291: (<tspan fill="#e03131" font-weight="700">SYS_C008332</tspan>) 위배 - 부모 키 없음</text>
+
+  <rect x="522" y="458" width="416" height="66" rx="6" fill="#ebfbee" stroke="#2f9e44"/>
+  <text x="534" y="479" font-size="12" font-weight="700" fill="#2b8a3e">✅ 이름 명시 시 (FK_CUSTID 등 관례: 유형_컬럼명)</text>
+  <text x="534" y="501" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">ORA-02291: (<tspan fill="#2b8a3e" font-weight="700">FK_CUSTID</tspan>) 위배 - 부모 키 없음</text>
+  <text x="534" y="517" font-size="10.8" fill="#495057">→ 어떤 컬럼의 제약이 깨졌는지 즉시 파악 + DROP CONSTRAINT 용이</text>
+
+</svg>

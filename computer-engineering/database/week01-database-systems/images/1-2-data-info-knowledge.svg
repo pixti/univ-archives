@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+  <marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#343a40"/>
+  </marker>
+  <marker id="arr-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#343a40"/>
+  </marker>
+  <marker id="arr-blue" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-blue-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-green" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-green-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#ae3ec9"/>
+  </marker>
+  <marker id="arr-red" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#e03131"/>
+  </marker>
+  
+</defs>
+<text x="460" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#343a40">데이터 → 정보 → 지식 변환 과정 (한빛 쇼핑몰 및 에베레스트 사례)</text>
+<rect x="24" y="48" width="872" height="296" rx="10" fill="#f8f9fa" stroke="#adb5bd" stroke-width="1.3"/>
+<text x="220" y="72" text-anchor="middle" font-size="13" font-weight="bold" fill="#1c7ed6">[데이터] 한빛 쇼핑몰 주문 내역</text>
+<rect x="42" y="82" width="66" height="24" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="75.0" y="98" text-anchor="middle" font-size="11" font-weight="bold" fill="#1c7ed6">주문 번호</text>
+<rect x="108" y="82" width="102" height="24" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="159.0" y="98" text-anchor="middle" font-size="11" font-weight="bold" fill="#1c7ed6">주문 일자</text>
+<rect x="210" y="82" width="92" height="24" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="256.0" y="98" text-anchor="middle" font-size="11" font-weight="bold" fill="#1c7ed6">제품명</text>
+<rect x="302" y="82" width="90" height="24" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="347.0" y="98" text-anchor="middle" font-size="11" font-weight="bold" fill="#1c7ed6">판매 금액</text>
+<rect x="42" y="106" width="66" height="22" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="75.0" y="121" text-anchor="middle" font-size="10.8" fill="#343a40">1</text>
+<rect x="108" y="106" width="102" height="22" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="159.0" y="121" text-anchor="middle" font-size="10.8" fill="#343a40">2013-01-10</text>
+<rect x="210" y="106" width="92" height="22" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="256.0" y="121" text-anchor="middle" font-size="10.8" fill="#343a40">냉장고</text>
+<rect x="302" y="106" width="90" height="22" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="347.0" y="121" text-anchor="middle" font-size="10.8" fill="#343a40">50만원</text>
+<rect x="42" y="128" width="66" height="22" fill="#f8f9fa" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="75.0" y="143" text-anchor="middle" font-size="10.8" fill="#343a40">2</text>
+<rect x="108" y="128" width="102" height="22" fill="#f8f9fa" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="159.0" y="143" text-anchor="middle" font-size="10.8" fill="#343a40">2013-02-12</text>
+<rect x="210" y="128" width="92" height="22" fill="#f8f9fa" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="256.0" y="143" text-anchor="middle" font-size="10.8" fill="#343a40">세탁기</text>
+<rect x="302" y="128" width="90" height="22" fill="#f8f9fa" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="347.0" y="143" text-anchor="middle" font-size="10.8" fill="#343a40">30만원</text>
+<rect x="42" y="150" width="66" height="22" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="75.0" y="165" text-anchor="middle" font-size="10.8" fill="#343a40">3</text>
+<rect x="108" y="150" width="102" height="22" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="159.0" y="165" text-anchor="middle" font-size="10.8" fill="#343a40">2013-03-03</text>
+<rect x="210" y="150" width="92" height="22" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="256.0" y="165" text-anchor="middle" font-size="10.8" fill="#343a40">세탁기</text>
+<rect x="302" y="150" width="90" height="22" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="347.0" y="165" text-anchor="middle" font-size="10.8" fill="#343a40">30만원</text>
+<rect x="42" y="172" width="66" height="22" fill="#f8f9fa" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="75.0" y="187" text-anchor="middle" font-size="10.8" fill="#343a40">4</text>
+<rect x="108" y="172" width="102" height="22" fill="#f8f9fa" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="159.0" y="187" text-anchor="middle" font-size="10.8" fill="#343a40">2013-04-05</text>
+<rect x="210" y="172" width="92" height="22" fill="#f8f9fa" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="256.0" y="187" text-anchor="middle" font-size="10.8" fill="#343a40">에어컨</text>
+<rect x="302" y="172" width="90" height="22" fill="#f8f9fa" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="347.0" y="187" text-anchor="middle" font-size="10.8" fill="#343a40">70만원</text>
+<rect x="42" y="194" width="66" height="22" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="75.0" y="209" text-anchor="middle" font-size="10.8" fill="#343a40">5</text>
+<rect x="108" y="194" width="102" height="22" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="159.0" y="209" text-anchor="middle" font-size="10.8" fill="#343a40">2013-05-15</text>
+<rect x="210" y="194" width="92" height="22" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="256.0" y="209" text-anchor="middle" font-size="10.8" fill="#343a40">에어컨</text>
+<rect x="302" y="194" width="90" height="22" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="347.0" y="209" text-anchor="middle" font-size="10.8" fill="#343a40">80만원</text>
+<rect x="42" y="216" width="66" height="22" fill="#f8f9fa" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="75.0" y="231" text-anchor="middle" font-size="10.8" fill="#343a40">6</text>
+<rect x="108" y="216" width="102" height="22" fill="#f8f9fa" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="159.0" y="231" text-anchor="middle" font-size="10.8" fill="#343a40">2013-06-19</text>
+<rect x="210" y="216" width="92" height="22" fill="#f8f9fa" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="256.0" y="231" text-anchor="middle" font-size="10.8" fill="#343a40">에어컨</text>
+<rect x="302" y="216" width="90" height="22" fill="#f8f9fa" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="347.0" y="231" text-anchor="middle" font-size="10.8" fill="#343a40">70만원</text>
+<rect x="42" y="238" width="66" height="22" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="75.0" y="253" text-anchor="middle" font-size="10.8" fill="#343a40">7</text>
+<rect x="108" y="238" width="102" height="22" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="159.0" y="253" text-anchor="middle" font-size="10.8" fill="#343a40">2013-07-07</text>
+<rect x="210" y="238" width="92" height="22" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="256.0" y="253" text-anchor="middle" font-size="10.8" fill="#343a40">에어컨</text>
+<rect x="302" y="238" width="90" height="22" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="347.0" y="253" text-anchor="middle" font-size="10.8" fill="#343a40">70만원</text>
+<rect x="42" y="260" width="66" height="22" fill="#f8f9fa" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="75.0" y="275" text-anchor="middle" font-size="10.8" fill="#343a40">8</text>
+<rect x="108" y="260" width="102" height="22" fill="#f8f9fa" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="159.0" y="275" text-anchor="middle" font-size="10.8" fill="#343a40">2013-08-12</text>
+<rect x="210" y="260" width="92" height="22" fill="#f8f9fa" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="256.0" y="275" text-anchor="middle" font-size="10.8" fill="#343a40">냉장고</text>
+<rect x="302" y="260" width="90" height="22" fill="#f8f9fa" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="347.0" y="275" text-anchor="middle" font-size="10.8" fill="#343a40">40만원</text>
+<rect x="42" y="282" width="66" height="22" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="75.0" y="297" text-anchor="middle" font-size="10.8" fill="#343a40">9</text>
+<rect x="108" y="282" width="102" height="22" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="159.0" y="297" text-anchor="middle" font-size="10.8" fill="#343a40">2013-10-11</text>
+<rect x="210" y="282" width="92" height="22" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="256.0" y="297" text-anchor="middle" font-size="10.8" fill="#343a40">청소기</text>
+<rect x="302" y="282" width="90" height="22" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="347.0" y="297" text-anchor="middle" font-size="10.8" fill="#343a40">10만원</text>
+<rect x="42" y="304" width="66" height="22" fill="#f8f9fa" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="75.0" y="319" text-anchor="middle" font-size="10.8" fill="#343a40">10</text>
+<rect x="108" y="304" width="102" height="22" fill="#f8f9fa" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="159.0" y="319" text-anchor="middle" font-size="10.8" fill="#343a40">2013-12-27</text>
+<rect x="210" y="304" width="92" height="22" fill="#f8f9fa" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="256.0" y="319" text-anchor="middle" font-size="10.8" fill="#343a40">전자레인지</text>
+<rect x="302" y="304" width="90" height="22" fill="#f8f9fa" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="347.0" y="319" text-anchor="middle" font-size="10.8" fill="#343a40">15만원</text>
+<path d="M408,186 L466,186 L466,172 L498,198 L466,224 L466,210 L408,210 Z" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.8"/>
+<text x="448" y="202" text-anchor="middle" font-size="12" font-weight="bold" fill="#2f9e44">정보 처리</text>
+<text x="690" y="72" text-anchor="middle" font-size="13" font-weight="bold" fill="#2f9e44">[정보 1] 제품별 총 판매액</text>
+<rect x="540" y="82" width="140" height="22" fill="#ebfbee" stroke="#2f9e44" stroke-width="1"/>
+<text x="610.0" y="97" text-anchor="middle" font-size="11" font-weight="bold" fill="#2f9e44">제품</text>
+<rect x="680" y="82" width="160" height="22" fill="#ebfbee" stroke="#2f9e44" stroke-width="1"/>
+<text x="760.0" y="97" text-anchor="middle" font-size="11" font-weight="bold" fill="#2f9e44">총 판매액</text>
+<rect x="540" y="104" width="140" height="20" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<rect x="680" y="104" width="160" height="20" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="610" y="118" text-anchor="middle" font-size="10.8" fill="#343a40">에어컨</text>
+<text x="760" y="118" text-anchor="middle" font-size="10.8" font-weight="bold" fill="#2f9e44">290만원</text>
+<rect x="540" y="124" width="140" height="20" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<rect x="680" y="124" width="160" height="20" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="610" y="138" text-anchor="middle" font-size="10.8" fill="#343a40">냉장고</text>
+<text x="760" y="138" text-anchor="middle" font-size="10.8" font-weight="bold" fill="#2f9e44">90만원</text>
+<rect x="540" y="144" width="140" height="20" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<rect x="680" y="144" width="160" height="20" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="610" y="158" text-anchor="middle" font-size="10.8" fill="#343a40">세탁기</text>
+<text x="760" y="158" text-anchor="middle" font-size="10.8" font-weight="bold" fill="#2f9e44">60만원</text>
+<rect x="540" y="164" width="140" height="20" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<rect x="680" y="164" width="160" height="20" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="610" y="178" text-anchor="middle" font-size="10.8" fill="#343a40">전자레인지</text>
+<text x="760" y="178" text-anchor="middle" font-size="10.8" font-weight="bold" fill="#2f9e44">15만원</text>
+<rect x="540" y="184" width="140" height="20" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<rect x="680" y="184" width="160" height="20" fill="#ffffff" stroke="#adb5bd" stroke-width="0.8"/>
+<text x="610" y="198" text-anchor="middle" font-size="10.8" fill="#343a40">청소기</text>
+<text x="760" y="198" text-anchor="middle" font-size="10.8" font-weight="bold" fill="#2f9e44">10만원</text>
+<text x="690" y="220" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#2f9e44">[정보 2] 분기별 총 판매액</text>
+<line x1="562" y1="232" x2="562" y2="318" stroke="#495057" stroke-width="1.4"/>
+<line x1="562" y1="318" x2="848" y2="318" stroke="#495057" stroke-width="1.4"/>
+<line x1="562" y1="318.0" x2="848" y2="318.0" stroke="#e9ecef" stroke-width="1"/>
+<text x="556" y="321.0" text-anchor="end" font-size="9.5" fill="#495057">0만</text>
+<line x1="562" y1="283.6" x2="848" y2="283.6" stroke="#e9ecef" stroke-width="1"/>
+<text x="556" y="286.6" text-anchor="end" font-size="9.5" fill="#495057">100만</text>
+<line x1="562" y1="249.2" x2="848" y2="249.2" stroke="#e9ecef" stroke-width="1"/>
+<text x="556" y="252.2" text-anchor="end" font-size="9.5" fill="#495057">200만</text>
+<line x1="562" y1="232.0" x2="848" y2="232.0" stroke="#e9ecef" stroke-width="1"/>
+<text x="556" y="235.0" text-anchor="end" font-size="9.5" fill="#495057">250만</text>
+<rect x="586" y="280.2" width="34" height="37.8" rx="3" fill="#2f9e44" fill-opacity="0.75"/>
+<text x="603" y="276.2" text-anchor="middle" font-size="10" font-weight="bold" fill="#2f9e44">110만</text>
+<text x="603" y="332" text-anchor="middle" font-size="10.5" fill="#343a40">1분기</text>
+<rect x="652" y="242.3" width="34" height="75.7" rx="3" fill="#2f9e44" fill-opacity="0.75"/>
+<text x="669" y="238.3" text-anchor="middle" font-size="10" font-weight="bold" fill="#2f9e44">220만</text>
+<text x="669" y="332" text-anchor="middle" font-size="10.5" fill="#343a40">2분기</text>
+<rect x="718" y="280.2" width="34" height="37.8" rx="3" fill="#2f9e44" fill-opacity="0.75"/>
+<text x="735" y="276.2" text-anchor="middle" font-size="10" font-weight="bold" fill="#2f9e44">110만</text>
+<text x="735" y="332" text-anchor="middle" font-size="10.5" fill="#343a40">3분기</text>
+<rect x="784" y="309.4" width="34" height="8.6" rx="3" fill="#2f9e44" fill-opacity="0.75"/>
+<text x="801" y="305.4" text-anchor="middle" font-size="10" font-weight="bold" fill="#2f9e44">25만</text>
+<text x="801" y="332" text-anchor="middle" font-size="10.5" fill="#343a40">4분기</text>
+<rect x="24" y="362" width="872" height="138" rx="10" fill="#ffffff" stroke="#adb5bd" stroke-width="1.4"/>
+<text x="460" y="384" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#343a40">에베레스트 사례로 이해하는 데이터 · 정보 · 지식의 차이</text>
+<rect x="48" y="396" width="244" height="90" rx="8" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="170" y="416" text-anchor="middle" font-size="13" font-weight="bold" fill="#1c7ed6">1. 데이터 (Data)</text>
+<text x="170" y="436" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#343a40">측정값: 8,848m</text>
+<text x="170" y="456" text-anchor="middle" font-size="11" fill="#495057">현실 세계에서 단순 관찰·측정한 사실/값</text>
+<text x="170" y="474" text-anchor="middle" font-size="10.5" fill="#495057">예: 에베레스트 8,848m, 백두산 2,744m</text>
+<rect x="338" y="396" width="244" height="90" rx="8" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="460" y="416" text-anchor="middle" font-size="13" font-weight="bold" fill="#2f9e44">2. 정보 (Information)</text>
+<text x="460" y="436" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#343a40">"에베레스트는 세계에서 가장 높은 산"</text>
+<text x="460" y="456" text-anchor="middle" font-size="11" fill="#495057">데이터들을 비교·분석·해석한 결과</text>
+<text x="460" y="474" text-anchor="middle" font-size="10.5" fill="#495057">의사결정에 직접 사용 가능한 의미 부여</text>
+<rect x="628" y="396" width="244" height="90" rx="8" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.6"/>
+<text x="750" y="416" text-anchor="middle" font-size="13" font-weight="bold" fill="#ae3ec9">3. 지식 (Knowledge)</text>
+<text x="750" y="436" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#343a40">에베레스트 등정 보고서 / 전략</text>
+<text x="750" y="456" text-anchor="middle" font-size="11" fill="#495057">정보를 토대로 사물·현상을 이해하고 활용</text>
+<text x="750" y="474" text-anchor="middle" font-size="10.5" fill="#495057">의사결정·행동으로 이어짐 (사람마다 다름)</text>
+<line x1="296" y1="441" x2="332" y2="441" stroke="#343a40" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="586" y1="441" x2="622" y2="441" stroke="#343a40" stroke-width="2" marker-end="url(#arr)"/>
+</svg>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 440" width="980" height="440" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f9e44"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e8590c"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e03131"/>
+    </marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#495057"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <text x="490" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#212529">DML 트랜잭션 흐름: 세션 버퍼 · COMMIT(영구 반영) · ROLLBACK(복구)</text>
+  <text x="490" y="56" text-anchor="middle" font-size="13" fill="#495057">INSERT·UPDATE·DELETE는 실행 직후 메모리에만 임시 반영되며, COMMIT을 해야 디스크에 영구 저장된다</text>
+
+  <!-- Step 1: Initial DB -->
+  <rect x="30" y="130" width="175" height="145" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+  <text x="117" y="160" text-anchor="middle" font-size="14" font-weight="700" fill="#1864ab">원본 DB (디스크)</text>
+  <text x="117" y="185" text-anchor="middle" font-size="12" fill="#212529">일관된 초기 상태</text>
+  <rect x="48" y="200" width="139" height="56" rx="6" fill="#ffffff" stroke="#a5d8ff"/>
+  <text x="117" y="222" text-anchor="middle" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">Book: 10행</text>
+  <text x="117" y="242" text-anchor="middle" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">Customer: 5행</text>
+
+  <!-- Arrow to Session Buffer -->
+  <line x1="205" y1="202" x2="295" y2="202" stroke="#e8590c" stroke-width="2.5" marker-end="url(#arr-orange)"/>
+  <text x="250" y="176" text-anchor="middle" font-size="11.5" font-weight="700" fill="#d9480f">DML 실행</text>
+  <text x="250" y="193" text-anchor="middle" font-size="10.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#495057">INSERT/UPDATE</text>
+  <text x="250" y="220" text-anchor="middle" font-size="10.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#495057">DELETE</text>
+
+  <!-- Step 2: Transaction Buffer -->
+  <rect x="298" y="108" width="275" height="190" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="2.5"/>
+  <rect x="298" y="108" width="275" height="34" rx="10" fill="#e8590c"/>
+  <rect x="298" y="130" width="275" height="12" fill="#e8590c"/>
+  <text x="435" y="130" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">진행 중 트랜잭션 (메모리 버퍼)</text>
+  <text x="315" y="164" font-size="12.5" font-weight="700" fill="#d9480f">임시 반영 상태 (Uncommitted)</text>
+  <text x="315" y="188" font-size="12" fill="#212529">• <tspan font-weight="700">내 세션</tspan>: SELECT 시 변경 결과 보임</text>
+  <text x="315" y="210" font-size="12" fill="#212529">• <tspan font-weight="700">다른 세션</tspan>: 변경 전 원본만 보임(격리)</text>
+  <text x="315" y="232" font-size="12" fill="#212529">• 변경 대상 행에 <tspan font-weight="700" fill="#e03131">Row Lock</tspan> 유지</text>
+  <text x="315" y="258" font-size="11.5" fill="#495057">※ Undo 영역에 변경 전 데이터 보관</text>
+  <text x="315" y="278" font-size="11.5" fill="#495057">※ SQL Developer: F11(커밋) / F12(롤백)</text>
+
+  <!-- Branch Up: COMMIT -->
+  <path d="M 573 165 L 675 130" stroke="#2f9e44" stroke-width="3" fill="none" marker-end="url(#arr-green)"/>
+  <text x="620" y="128" text-anchor="middle" font-size="13" font-weight="700" fill="#2b8a3e">COMMIT;</text>
+
+  <rect x="680" y="82" width="270" height="115" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
+  <text x="815" y="108" text-anchor="middle" font-size="14.5" font-weight="700" fill="#2b8a3e">✅ 영구 확정 (Committed)</text>
+  <text x="698" y="132" font-size="12" fill="#212529">• 변경 사항이 물리 디스크에 영구 저장</text>
+  <text x="698" y="152" font-size="12" fill="#212529">• 모든 사용자 세션에서 변경 결과 조회</text>
+  <text x="698" y="172" font-size="12" font-weight="700" fill="#e03131">• COMMIT 이후에는 ROLLBACK 불가!</text>
+
+  <!-- Branch Down: ROLLBACK -->
+  <path d="M 573 240 L 675 275" stroke="#e03131" stroke-width="3" fill="none" marker-end="url(#arr-red)"/>
+  <text x="615" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="#c92a2a">ROLLBACK;</text>
+
+  <rect x="680" y="220" width="270" height="115" rx="10" fill="#fff5f5" stroke="#e03131" stroke-width="2"/>
+  <text x="815" y="246" text-anchor="middle" font-size="14.5" font-weight="700" fill="#c92a2a">↩ 원상 복구 (Rolled Back)</text>
+  <text x="698" y="270" font-size="12" fill="#212529">• 마지막 COMMIT 직후 상태로 되돌림</text>
+  <text x="698" y="290" font-size="12" fill="#212529">• WHERE 누락 사고 시 즉시 구출 가능</text>
+  <text x="698" y="310" font-size="12" fill="#495057">• 행 잠금(Lock) 해제 및 트랜잭션 종료</text>
+
+  <!-- Return dashed arrow from ROLLBACK to Initial DB -->
+  <path d="M 815 335 L 815 362 L 117 362 L 117 280" stroke="#e03131" stroke-width="1.8" stroke-dasharray="6,4" fill="none" marker-end="url(#arr-red)"/>
+  <text x="470" y="354" text-anchor="middle" font-size="11.5" font-weight="700" fill="#c92a2a">이전 확정 상태로 완전 복원</text>
+
+  <!-- Footer Note -->
+  <rect x="30" y="378" width="920" height="44" rx="8" fill="#f1f3f5" stroke="#adb5bd"/>
+  <text x="490" y="405" text-anchor="middle" font-size="12.5" fill="#212529">⚠ <tspan font-weight="700" fill="#1864ab">자동 커밋(Auto-Commit) 주의</tspan>: Oracle에서 CREATE/ALTER/DROP 같은 <tspan font-weight="700" fill="#e03131">DDL을 실행하면 직전 미커밋 DML까지 자동 COMMIT</tspan>된다!</text>
+
+</svg>

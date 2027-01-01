@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 520" width="980" height="520" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>DBMS 플랫폼과 데이터베이스 프로그래밍의 유형</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="490" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">DBMS 플랫폼과 데이터베이스 프로그래밍의 유형</text>
+<text x="490" y="51" text-anchor="middle" font-size="12.5" fill="#495057">프로그램 환경 → DBMS → 운영체제 → 하드웨어의 네 계층이 어떻게 연결되는가</text>
+<rect x="15" y="70" width="950" height="105" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="15" y="185" width="950" height="140" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="15" y="335" width="950" height="75" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="15" y="420" width="950" height="75" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="180,136 165,205" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="180,136 300,205" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="180,136 420,205" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="180,136 540,205" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="180,136 660,205" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="180,136 770,205" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="345,136 300,205" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="345,136 420,205" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="345,136 540,205" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="345,136 660,205" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="345,136 770,205" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="510,136 420,205" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="510,136 540,205" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="675,136 300,205" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="675,136 420,205" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="675,136 540,205" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="675,136 770,205" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="860,136 880,205" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="300,237 300,258" fill="none" stroke="#495057" stroke-width="1.2"/>
+<polyline points="420,237 420,258" fill="none" stroke="#495057" stroke-width="1.2"/>
+<polyline points="540,237 540,258" fill="none" stroke="#495057" stroke-width="1.2"/>
+<polyline points="660,237 660,258" fill="none" stroke="#495057" stroke-width="1.2"/>
+<polyline points="770,237 770,258" fill="none" stroke="#495057" stroke-width="1.2"/>
+<polyline points="880,237 880,258" fill="none" stroke="#495057" stroke-width="1.2"/>
+<polyline points="165,237 250,352" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="300,301 250,352" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="420,301 250,352" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="420,301 450,352" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="540,301 250,352" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="540,301 450,352" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="540,301 650,352" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="660,301 250,352" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="660,301 450,352" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="660,301 650,352" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="770,301 650,352" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="250,392 330,438" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="450,392 330,438" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="650,392 560,438" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="650,392 650,438" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="650,392 740,438" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<polyline points="880,301 880,438" fill="none" stroke="#adb5bd" stroke-width="1.2"/>
+<text x="28" y="94" font-size="13" text-anchor="start" fill="#212529" font-weight="700">프로그램</text>
+<text x="28" y="111.55" font-size="13" text-anchor="start" fill="#212529" font-weight="700">환경</text>
+<text x="28" y="209" font-size="13" text-anchor="start" fill="#212529" font-weight="700">DBMS</text>
+<text x="28" y="226.55" font-size="13" text-anchor="start" fill="#212529" font-weight="700">계층</text>
+<text x="28" y="359" font-size="13" text-anchor="start" fill="#212529" font-weight="700">운영체제</text>
+<text x="28" y="376.55" font-size="13" text-anchor="start" fill="#212529" font-weight="700">계층</text>
+<text x="28" y="444" font-size="13" text-anchor="start" fill="#212529" font-weight="700">하드웨어</text>
+<text x="28" y="461.55" font-size="13" text-anchor="start" fill="#212529" font-weight="700">계층</text>
+<rect x="105" y="82" width="150" height="54" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="180" y="105.52" font-size="12" text-anchor="middle" fill="#212529">일반 프로그래밍 언어</text>
+<text x="180" y="121.12" font-size="12" text-anchor="middle" fill="#212529">자바 · C · C++</text>
+<rect x="270" y="82" width="150" height="54" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="345" y="105.52" font-size="12" text-anchor="middle" fill="#212529">웹 프로그래밍 언어</text>
+<text x="345" y="121.12" font-size="12" text-anchor="middle" fill="#212529">JSP · ASP · PHP</text>
+<rect x="435" y="82" width="150" height="54" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="510" y="105.52" font-size="12" text-anchor="middle" fill="#212529">SQL 전용 언어</text>
+<text x="510" y="121.12" font-size="12" text-anchor="middle" fill="#212529">T-SQL · PL/SQL</text>
+<rect x="600" y="82" width="150" height="54" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="675" y="105.52" font-size="12" text-anchor="middle" fill="#212529">4GL</text>
+<text x="675" y="121.12" font-size="12" text-anchor="middle" fill="#212529">Delphi · VB</text>
+<rect x="775" y="82" width="170" height="54" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="860" y="105.52" font-size="12" text-anchor="middle" fill="#212529">모바일</text>
+<text x="860" y="121.12" font-size="12" text-anchor="middle" fill="#212529">Object C · Android SDK</text>
+<rect x="115" y="205" width="100" height="32" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="165" y="225.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">파일시스템</text>
+<rect x="250" y="205" width="100" height="32" rx="6" fill="#2f9e44" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="300" y="225.32" font-size="12" text-anchor="middle" fill="#fff" font-weight="700">Access</text>
+<path d="M268 263.96 V292.04 A32 8.96 0 0 0 332 292.04 V263.96" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/><ellipse cx="300" cy="263.96" rx="32" ry="8.96" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="300" y="286.44" font-size="11" text-anchor="middle" fill="#212529" font-weight="700">DB</text>
+<rect x="370" y="205" width="100" height="32" rx="6" fill="#2f9e44" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="420" y="225.32" font-size="12" text-anchor="middle" fill="#fff" font-weight="700">SQL Server</text>
+<path d="M388 263.96 V292.04 A32 8.96 0 0 0 452 292.04 V263.96" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/><ellipse cx="420" cy="263.96" rx="32" ry="8.96" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="420" y="286.44" font-size="11" text-anchor="middle" fill="#212529" font-weight="700">DB</text>
+<rect x="490" y="205" width="100" height="32" rx="6" fill="#2f9e44" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="540" y="225.32" font-size="12" text-anchor="middle" fill="#fff" font-weight="700">Oracle</text>
+<path d="M508 263.96 V292.04 A32 8.96 0 0 0 572 292.04 V263.96" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/><ellipse cx="540" cy="263.96" rx="32" ry="8.96" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="540" y="286.44" font-size="11" text-anchor="middle" fill="#212529" font-weight="700">DB</text>
+<rect x="610" y="205" width="100" height="32" rx="6" fill="#2f9e44" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="660" y="225.32" font-size="12" text-anchor="middle" fill="#fff" font-weight="700">MySQL</text>
+<path d="M628 263.96 V292.04 A32 8.96 0 0 0 692 292.04 V263.96" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/><ellipse cx="660" cy="263.96" rx="32" ry="8.96" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="660" y="286.44" font-size="11" text-anchor="middle" fill="#212529" font-weight="700">DB</text>
+<rect x="720" y="205" width="100" height="32" rx="6" fill="#2f9e44" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="770" y="225.32" font-size="12" text-anchor="middle" fill="#fff" font-weight="700">DB2</text>
+<path d="M738 263.96 V292.04 A32 8.96 0 0 0 802 292.04 V263.96" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/><ellipse cx="770" cy="263.96" rx="32" ry="8.96" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="770" y="286.44" font-size="11" text-anchor="middle" fill="#212529" font-weight="700">DB</text>
+<rect x="830" y="205" width="100" height="32" rx="6" fill="#2f9e44" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="880" y="225.32" font-size="12" text-anchor="middle" fill="#fff" font-weight="700">SQLite</text>
+<path d="M848 263.96 V292.04 A32 8.96 0 0 0 912 292.04 V263.96" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/><ellipse cx="880" cy="263.96" rx="32" ry="8.96" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="880" y="286.44" font-size="11" text-anchor="middle" fill="#212529" font-weight="700">DB</text>
+<rect x="200" y="352" width="100" height="40" rx="6" fill="#2f9e44" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="250" y="376.68" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">윈도우</text>
+<rect x="400" y="352" width="100" height="40" rx="6" fill="#2f9e44" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="450" y="376.68" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">리눅스</text>
+<rect x="600" y="352" width="100" height="40" rx="6" fill="#2f9e44" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="650" y="376.68" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">유닉스</text>
+<rect x="292" y="438" width="76" height="36" rx="6" fill="#495057" stroke="#495057" stroke-width="1.5"/>
+<text x="330" y="460.68" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">인텔</text>
+<rect x="522" y="438" width="76" height="36" rx="6" fill="#495057" stroke="#495057" stroke-width="1.5"/>
+<text x="560" y="460.68" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">HP</text>
+<rect x="612" y="438" width="76" height="36" rx="6" fill="#495057" stroke="#495057" stroke-width="1.5"/>
+<text x="650" y="460.68" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">오라클</text>
+<rect x="702" y="438" width="76" height="36" rx="6" fill="#495057" stroke="#495057" stroke-width="1.5"/>
+<text x="740" y="460.68" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">IBM</text>
+<rect x="830" y="438" width="100" height="36" rx="6" fill="#495057" stroke="#495057" stroke-width="1.5"/>
+<text x="880" y="460.68" font-size="13" text-anchor="middle" fill="#fff">스마트폰</text>
+</svg>

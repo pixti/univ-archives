@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 490" width="960" height="490" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>GROUP BY 절의 수행 (그림 3-12)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">GROUP BY 절의 수행 (그림 3-12)</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">custid가 같은 행을 한 그룹으로 묶고 그룹마다 한 행을 출력한다</text>
+<text x="40" y="83" font-size="13" text-anchor="start" fill="#212529" font-weight="700">Orders를 custid로 정렬한 모습</text>
+<rect x="40" y="90" width="85" height="33" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="82.5" y="111.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">ORDERID</text>
+<rect x="125" y="90" width="85" height="33" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="167.5" y="111.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">CUSTID</text>
+<rect x="210" y="90" width="85" height="33" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="252.5" y="111.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">BOOKID</text>
+<rect x="295" y="90" width="100" height="33" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="345" y="111.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">SALEPRICE</text>
+<rect x="40" y="123" width="85" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="82.5" y="144.36" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">2</text>
+<rect x="125" y="123" width="85" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="167.5" y="144.36" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">1</text>
+<rect x="210" y="123" width="85" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="252.5" y="144.36" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">3</text>
+<rect x="295" y="123" width="100" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="345" y="144.36" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">21000</text>
+<rect x="40" y="156" width="85" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="82.5" y="177.36" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">6</text>
+<rect x="125" y="156" width="85" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="167.5" y="177.36" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">1</text>
+<rect x="210" y="156" width="85" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="252.5" y="177.36" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">2</text>
+<rect x="295" y="156" width="100" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="345" y="177.36" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">12000</text>
+<rect x="40" y="189" width="85" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="82.5" y="210.36" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">1</text>
+<rect x="125" y="189" width="85" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="167.5" y="210.36" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">1</text>
+<rect x="210" y="189" width="85" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="252.5" y="210.36" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">1</text>
+<rect x="295" y="189" width="100" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="345" y="210.36" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">6000</text>
+<rect x="40" y="222" width="85" height="33" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="82.5" y="243.36" font-size="13.5" text-anchor="middle" fill="#2f9e44" font-weight="700">9</text>
+<rect x="125" y="222" width="85" height="33" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="167.5" y="243.36" font-size="13.5" text-anchor="middle" fill="#2f9e44" font-weight="700">2</text>
+<rect x="210" y="222" width="85" height="33" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="252.5" y="243.36" font-size="13.5" text-anchor="middle" fill="#2f9e44" font-weight="700">10</text>
+<rect x="295" y="222" width="100" height="33" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="345" y="243.36" font-size="13.5" text-anchor="middle" fill="#2f9e44" font-weight="700">7000</text>
+<rect x="40" y="255" width="85" height="33" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="82.5" y="276.36" font-size="13.5" text-anchor="middle" fill="#2f9e44" font-weight="700">3</text>
+<rect x="125" y="255" width="85" height="33" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="167.5" y="276.36" font-size="13.5" text-anchor="middle" fill="#2f9e44" font-weight="700">2</text>
+<rect x="210" y="255" width="85" height="33" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="252.5" y="276.36" font-size="13.5" text-anchor="middle" fill="#2f9e44" font-weight="700">5</text>
+<rect x="295" y="255" width="100" height="33" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="345" y="276.36" font-size="13.5" text-anchor="middle" fill="#2f9e44" font-weight="700">8000</text>
+<rect x="40" y="288" width="85" height="33" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="82.5" y="309.36" font-size="13.5" text-anchor="middle" fill="#e8590c" font-weight="700">4</text>
+<rect x="125" y="288" width="85" height="33" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="167.5" y="309.36" font-size="13.5" text-anchor="middle" fill="#e8590c" font-weight="700">3</text>
+<rect x="210" y="288" width="85" height="33" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="252.5" y="309.36" font-size="13.5" text-anchor="middle" fill="#e8590c" font-weight="700">6</text>
+<rect x="295" y="288" width="100" height="33" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="345" y="309.36" font-size="13.5" text-anchor="middle" fill="#e8590c" font-weight="700">6000</text>
+<rect x="40" y="321" width="85" height="33" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="82.5" y="342.36" font-size="13.5" text-anchor="middle" fill="#e8590c" font-weight="700">10</text>
+<rect x="125" y="321" width="85" height="33" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="167.5" y="342.36" font-size="13.5" text-anchor="middle" fill="#e8590c" font-weight="700">3</text>
+<rect x="210" y="321" width="85" height="33" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="252.5" y="342.36" font-size="13.5" text-anchor="middle" fill="#e8590c" font-weight="700">8</text>
+<rect x="295" y="321" width="100" height="33" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="345" y="342.36" font-size="13.5" text-anchor="middle" fill="#e8590c" font-weight="700">13000</text>
+<rect x="40" y="354" width="85" height="33" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="82.5" y="375.36" font-size="13.5" text-anchor="middle" fill="#e8590c" font-weight="700">8</text>
+<rect x="125" y="354" width="85" height="33" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="167.5" y="375.36" font-size="13.5" text-anchor="middle" fill="#e8590c" font-weight="700">3</text>
+<rect x="210" y="354" width="85" height="33" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="252.5" y="375.36" font-size="13.5" text-anchor="middle" fill="#e8590c" font-weight="700">10</text>
+<rect x="295" y="354" width="100" height="33" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="345" y="375.36" font-size="13.5" text-anchor="middle" fill="#e8590c" font-weight="700">12000</text>
+<rect x="40" y="387" width="85" height="33" fill="#f3f0ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="82.5" y="408.36" font-size="13.5" text-anchor="middle" fill="#7048e8" font-weight="700">7</text>
+<rect x="125" y="387" width="85" height="33" fill="#f3f0ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="167.5" y="408.36" font-size="13.5" text-anchor="middle" fill="#7048e8" font-weight="700">4</text>
+<rect x="210" y="387" width="85" height="33" fill="#f3f0ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="252.5" y="408.36" font-size="13.5" text-anchor="middle" fill="#7048e8" font-weight="700">8</text>
+<rect x="295" y="387" width="100" height="33" fill="#f3f0ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="345" y="408.36" font-size="13.5" text-anchor="middle" fill="#7048e8" font-weight="700">13000</text>
+<rect x="40" y="420" width="85" height="33" fill="#f3f0ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="82.5" y="441.36" font-size="13.5" text-anchor="middle" fill="#7048e8" font-weight="700">5</text>
+<rect x="125" y="420" width="85" height="33" fill="#f3f0ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="167.5" y="441.36" font-size="13.5" text-anchor="middle" fill="#7048e8" font-weight="700">4</text>
+<rect x="210" y="420" width="85" height="33" fill="#f3f0ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="252.5" y="441.36" font-size="13.5" text-anchor="middle" fill="#7048e8" font-weight="700">7</text>
+<rect x="295" y="420" width="100" height="33" fill="#f3f0ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="345" y="441.36" font-size="13.5" text-anchor="middle" fill="#7048e8" font-weight="700">20000</text>
+<text x="600" y="168" font-size="13" text-anchor="start" fill="#212529" font-weight="700">결과</text>
+<rect x="600" y="175" width="90" height="38" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="645" y="199.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">CUSTID</text>
+<rect x="690" y="175" width="90" height="38" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="735" y="199.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">도서수량</text>
+<rect x="780" y="175" width="100" height="38" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="830" y="199.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">총액</text>
+<rect x="600" y="213" width="90" height="38" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="645" y="237.04" font-size="14" text-anchor="middle" fill="#1c7ed6" font-weight="700">1</text>
+<rect x="690" y="213" width="90" height="38" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="237.04" font-size="14" text-anchor="middle" fill="#1c7ed6" font-weight="700">3</text>
+<rect x="780" y="213" width="100" height="38" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="830" y="237.04" font-size="14" text-anchor="middle" fill="#1c7ed6" font-weight="700">39000</text>
+<rect x="600" y="251" width="90" height="38" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="645" y="275.04" font-size="14" text-anchor="middle" fill="#2f9e44" font-weight="700">2</text>
+<rect x="690" y="251" width="90" height="38" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="275.04" font-size="14" text-anchor="middle" fill="#2f9e44" font-weight="700">2</text>
+<rect x="780" y="251" width="100" height="38" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="830" y="275.04" font-size="14" text-anchor="middle" fill="#2f9e44" font-weight="700">15000</text>
+<rect x="600" y="289" width="90" height="38" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="645" y="313.04" font-size="14" text-anchor="middle" fill="#e8590c" font-weight="700">3</text>
+<rect x="690" y="289" width="90" height="38" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="313.04" font-size="14" text-anchor="middle" fill="#e8590c" font-weight="700">3</text>
+<rect x="780" y="289" width="100" height="38" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="830" y="313.04" font-size="14" text-anchor="middle" fill="#e8590c" font-weight="700">31000</text>
+<rect x="600" y="327" width="90" height="38" fill="#f3f0ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="645" y="351.04" font-size="14" text-anchor="middle" fill="#7048e8" font-weight="700">4</text>
+<rect x="690" y="327" width="90" height="38" fill="#f3f0ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="351.04" font-size="14" text-anchor="middle" fill="#7048e8" font-weight="700">2</text>
+<rect x="780" y="327" width="100" height="38" fill="#f3f0ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="830" y="351.04" font-size="14" text-anchor="middle" fill="#7048e8" font-weight="700">33000</text>
+<polyline points="397,126 407,126 407,219 397,219" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="408,172.5 597,232" fill="none" stroke="#495057" stroke-width="2" marker-end="url(#a495057)"/>
+<polyline points="397,225 407,225 407,285 397,285" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="408,255 597,270" fill="none" stroke="#495057" stroke-width="2" marker-end="url(#a495057)"/>
+<polyline points="397,291 407,291 407,384 397,384" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="408,337.5 597,308" fill="none" stroke="#495057" stroke-width="2" marker-end="url(#a495057)"/>
+<polyline points="397,390 407,390 407,450 397,450" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="408,420 597,346" fill="none" stroke="#495057" stroke-width="2" marker-end="url(#a495057)"/>
+<rect x="600" y="385" width="320" height="89.4" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="610" y="405.65" font-size="13" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">SELECT custid, COUNT(*) AS 도서수량,</text>
+<text x="610" y="424.5" font-size="13" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">       SUM(saleprice) AS 총액</text>
+<text x="610" y="443.35" font-size="13" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">FROM   Orders</text>
+<text x="610" y="462.2" font-size="13" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">GROUP  BY custid;</text>
+</svg>

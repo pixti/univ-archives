@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 560" width="980" height="560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f9e44"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e8590c"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ae3ec9"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e03131"/>
+    </marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#495057"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <text x="490" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#212529">SQL 집합 연산 4종(UNION · UNION ALL · INTERSECT · MINUS/EXCEPT) 비교</text>
+  <text x="490" y="56" text-anchor="middle" font-size="13" fill="#495057">집합 A = { 1, 2, 3 }, 집합 B = { 3, 4, 5 } 기준 — 합병 호환성(컬럼 수·자료형 일치) 필수</text>
+
+  <!-- 4 Cards in 2x2 Grid -->
+  <!-- Card 1: UNION -->
+  <rect x="25" y="78" width="455" height="190" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+  <text x="45" y="106" font-size="15.5" font-weight="700" fill="#1864ab">① UNION (합집합 · 중복 제거)</text>
+  <circle cx="105" cy="175" r="46" fill="#74c0fc" fill-opacity="0.7" stroke="#1c7ed6" stroke-width="2"/>
+  <circle cx="160" cy="175" r="46" fill="#74c0fc" fill-opacity="0.7" stroke="#1c7ed6" stroke-width="2"/>
+  <text x="84" y="179" text-anchor="middle" font-size="13" font-weight="700" fill="#1864ab">1, 2</text>
+  <text x="132" y="179" text-anchor="middle" font-size="13" font-weight="700" fill="#212529">3</text>
+  <text x="180" y="179" text-anchor="middle" font-size="13" font-weight="700" fill="#1864ab">4, 5</text>
+  <text x="230" y="140" font-size="12.5" font-weight="700" fill="#212529">결과: { 1, 2, 3, 4, 5 }</text>
+  <text x="230" y="162" font-size="12" fill="#212529">• 중복 행(3)을 1개만 남기고 제거</text>
+  <text x="230" y="182" font-size="12" fill="#212529">• 내부 정렬(Sort) 발생 → 다소 느림</text>
+  <text x="230" y="202" font-size="12" fill="#1864ab">• 논리 연산 대응: <tspan font-weight="700">OR</tspan> (조건1 OR 조건2)</text>
+  <text x="230" y="242" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#495057">A ∪ B (중복 제거)</text>
+
+  <!-- Card 2: UNION ALL -->
+  <rect x="500" y="78" width="455" height="190" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
+  <text x="520" y="106" font-size="15.5" font-weight="700" fill="#2b8a3e">② UNION ALL (합집합 · 중복 유지)</text>
+  <circle cx="580" cy="175" r="46" fill="#8ce99a" fill-opacity="0.7" stroke="#2f9e44" stroke-width="2"/>
+  <circle cx="635" cy="175" r="46" fill="#8ce99a" fill-opacity="0.7" stroke="#2f9e44" stroke-width="2"/>
+  <text x="559" y="179" text-anchor="middle" font-size="13" font-weight="700" fill="#2b8a3e">1, 2</text>
+  <text x="607" y="179" text-anchor="middle" font-size="13" font-weight="700" fill="#e03131">3, 3</text>
+  <text x="655" y="179" text-anchor="middle" font-size="13" font-weight="700" fill="#2b8a3e">4, 5</text>
+  <text x="705" y="140" font-size="12.5" font-weight="700" fill="#212529">결과: { 1, 2, 3, 3, 4, 5 }</text>
+  <text x="705" y="162" font-size="12" fill="#212529">• 중복 제거 없이 그대로 이어붙임</text>
+  <text x="705" y="182" font-size="12" fill="#212529">• 정렬 비용 없음 → <tspan font-weight="700" fill="#2b8a3e">성능 가장 빠름</tspan></text>
+  <text x="705" y="202" font-size="12" fill="#2b8a3e">• 중복 없는 것이 확실하면 UNION ALL 권장</text>
+  <text x="705" y="242" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#495057">A + B (단순 병합)</text>
+
+  <!-- Card 3: INTERSECT -->
+  <rect x="25" y="284" width="455" height="190" rx="10" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="2"/>
+  <text x="45" y="312" font-size="15.5" font-weight="700" fill="#862e9c">③ INTERSECT (교집합)</text>
+  <circle cx="105" cy="381" r="46" fill="#ffffff" stroke="#ae3ec9" stroke-width="2"/>
+  <circle cx="160" cy="381" r="46" fill="#ffffff" stroke="#ae3ec9" stroke-width="2"/>
+  <!-- Lens intersection approximation -->
+  <path d="M 132.5 343.5 A 46 46 0 0 1 132.5 418.5 A 46 46 0 0 1 132.5 343.5 Z" fill="#da77f2" fill-opacity="0.85" stroke="#ae3ec9" stroke-width="2"/>
+  <text x="84" y="385" text-anchor="middle" font-size="12.5" fill="#868e96">1, 2</text>
+  <text x="132" y="385" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">3</text>
+  <text x="180" y="385" text-anchor="middle" font-size="12.5" fill="#868e96">4, 5</text>
+  <text x="230" y="346" font-size="12.5" font-weight="700" fill="#212529">결과: { 3 }</text>
+  <text x="230" y="368" font-size="12" fill="#212529">• 양쪽 쿼리에 공통 존재하는 행만 추출</text>
+  <text x="230" y="388" font-size="12" fill="#212529">• 논리 연산 대응: <tspan font-weight="700" fill="#862e9c">AND</tspan> (조건1 AND 조건2)</text>
+  <text x="230" y="408" font-size="12" fill="#212529">• INNER JOIN / IN / EXISTS 로 대체 가능</text>
+  <text x="230" y="448" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#495057">A ∩ B</text>
+
+  <!-- Card 4: MINUS / EXCEPT -->
+  <rect x="500" y="284" width="455" height="190" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+  <text x="520" y="312" font-size="15.5" font-weight="700" fill="#d9480f">④ MINUS (Oracle) / EXCEPT (표준·MySQL8·SQLite)</text>
+  <circle cx="580" cy="381" r="46" fill="#ffa94d" fill-opacity="0.85" stroke="#e8590c" stroke-width="2"/>
+  <circle cx="635" cy="381" r="46" fill="#ffffff" stroke="#e8590c" stroke-width="2"/>
+  <text x="559" y="385" text-anchor="middle" font-size="13.5" font-weight="700" fill="#212529">1, 2</text>
+  <text x="607" y="385" text-anchor="middle" font-size="12.5" fill="#868e96">3</text>
+  <text x="655" y="385" text-anchor="middle" font-size="12.5" fill="#868e96">4, 5</text>
+  <text x="705" y="346" font-size="12.5" font-weight="700" fill="#212529">결과: { 1, 2 } (순서 중요: A-B ≠ B-A)</text>
+  <text x="705" y="368" font-size="12" fill="#212529">• 앞 쿼리(A)에서 뒤 쿼리(B) 결과를 제외</text>
+  <text x="705" y="388" font-size="11.5" fill="#212529">• [3-32] 전체 고객 − 주문 고객 = '박세리'</text>
+  <text x="705" y="408" font-size="12" fill="#212529">• NOT EXISTS / LEFT JOIN IS NULL 대체</text>
+  <text x="705" y="448" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#495057">A − B (Oracle: MINUS / ANSI: EXCEPT)</text>
+
+  <!-- Compatibility Rule Footer -->
+  <rect x="25" y="490" width="930" height="54" rx="8" fill="#f1f3f5" stroke="#adb5bd"/>
+  <text x="45" y="513" font-size="13" font-weight="700" fill="#212529">★ 집합 연산 3대 필수 조건 (합병 호환성, Union Compatibility)</text>
+  <text x="45" y="534" font-size="12" fill="#495057">① 두 SELECT 절의 <tspan font-weight="700" fill="#212529">컬럼 개수 일치</tspan>   ② 대응 위치 컬럼의 <tspan font-weight="700" fill="#212529">데이터 타입 호환</tspan>   ③ 출력 컬럼명은 <tspan font-weight="700" fill="#212529">첫 번째 SELECT</tspan> 기준, ORDER BY는 맨 마지막에 1회만 작성</text>
+
+</svg>

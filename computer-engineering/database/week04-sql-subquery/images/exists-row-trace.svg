@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>EXISTS 상관 부속질의의 실행 (그림 3-21)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">EXISTS 상관 부속질의의 실행 (그림 3-21)</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">질의 3-33: 주문이 있는 고객의 이름과 주소</text>
+<text x="40" y="93" font-size="13" text-anchor="start" fill="#212529" font-weight="700">Customer cs (바깥쪽)</text>
+<rect x="40" y="100" width="75" height="36" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="77.5" y="122.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">CUSTID</text>
+<rect x="115" y="100" width="80" height="36" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="155" y="122.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">NAME</text>
+<rect x="195" y="100" width="140" height="36" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="265" y="122.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">ADDRESS</text>
+<rect x="40" y="136" width="75" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="77.5" y="158.86" font-size="13.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="115" y="136" width="80" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="155" y="158.86" font-size="13.5" text-anchor="middle" fill="#212529">박지성</text>
+<rect x="195" y="136" width="140" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="265" y="158.86" font-size="13.5" text-anchor="middle" fill="#212529">영국 맨체스타</text>
+<rect x="40" y="172" width="75" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="77.5" y="194.86" font-size="13.5" text-anchor="middle" fill="#212529">2</text>
+<rect x="115" y="172" width="80" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="155" y="194.86" font-size="13.5" text-anchor="middle" fill="#212529">김연아</text>
+<rect x="195" y="172" width="140" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="265" y="194.86" font-size="13.5" text-anchor="middle" fill="#212529">대한민국 서울</text>
+<rect x="40" y="208" width="75" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="77.5" y="230.86" font-size="13.5" text-anchor="middle" fill="#212529">3</text>
+<rect x="115" y="208" width="80" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="155" y="230.86" font-size="13.5" text-anchor="middle" fill="#212529">장미란</text>
+<rect x="195" y="208" width="140" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="265" y="230.86" font-size="13.5" text-anchor="middle" fill="#212529">대한민국 강원도</text>
+<rect x="40" y="244" width="75" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="77.5" y="266.86" font-size="13.5" text-anchor="middle" fill="#212529">4</text>
+<rect x="115" y="244" width="80" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="155" y="266.86" font-size="13.5" text-anchor="middle" fill="#212529">추신수</text>
+<rect x="195" y="244" width="140" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="265" y="266.86" font-size="13.5" text-anchor="middle" fill="#212529">미국 클리블랜드</text>
+<rect x="40" y="280" width="75" height="36" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="77.5" y="302.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">5</text>
+<rect x="115" y="280" width="80" height="36" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="155" y="302.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">박세리</text>
+<rect x="195" y="280" width="140" height="36" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="265" y="302.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">대한민국 대전</text>
+<text x="510" y="93" font-size="13" text-anchor="start" fill="#212529" font-weight="700">Orders od (안쪽)</text>
+<rect x="510" y="100" width="90" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="555" y="118.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">ORDERID</text>
+<rect x="600" y="100" width="90" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="645" y="118.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">CUSTID</text>
+<rect x="510" y="128" width="90" height="28" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="555" y="146.68" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="600" y="128" width="90" height="28" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="645" y="146.68" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="510" y="156" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="555" y="174.68" font-size="13" text-anchor="middle" fill="#212529">2</text>
+<rect x="600" y="156" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="645" y="174.68" font-size="13" text-anchor="middle" fill="#212529">1</text>
+<rect x="510" y="184" width="90" height="28" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="555" y="202.68" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="700">3</text>
+<rect x="600" y="184" width="90" height="28" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="645" y="202.68" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="700">2</text>
+<rect x="510" y="212" width="90" height="28" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="555" y="230.68" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="700">4</text>
+<rect x="600" y="212" width="90" height="28" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="645" y="230.68" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="700">3</text>
+<rect x="510" y="240" width="90" height="28" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="555" y="258.68" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="700">5</text>
+<rect x="600" y="240" width="90" height="28" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="645" y="258.68" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="700">4</text>
+<rect x="510" y="268" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="555" y="286.68" font-size="13" text-anchor="middle" fill="#212529">6</text>
+<rect x="600" y="268" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="645" y="286.68" font-size="13" text-anchor="middle" fill="#212529">1</text>
+<rect x="510" y="296" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="555" y="314.68" font-size="13" text-anchor="middle" fill="#212529">7</text>
+<rect x="600" y="296" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="645" y="314.68" font-size="13" text-anchor="middle" fill="#212529">4</text>
+<rect x="510" y="324" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="555" y="342.68" font-size="13" text-anchor="middle" fill="#212529">8</text>
+<rect x="600" y="324" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="645" y="342.68" font-size="13" text-anchor="middle" fill="#212529">3</text>
+<rect x="510" y="352" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="555" y="370.68" font-size="13" text-anchor="middle" fill="#212529">9</text>
+<rect x="600" y="352" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="645" y="370.68" font-size="13" text-anchor="middle" fill="#212529">2</text>
+<rect x="510" y="380" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="555" y="398.68" font-size="13" text-anchor="middle" fill="#212529">10</text>
+<rect x="600" y="380" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="645" y="398.68" font-size="13" text-anchor="middle" fill="#212529">3</text>
+<polyline points="335,154 508,142" fill="none" stroke="#2f9e44" stroke-width="1.8" marker-end="url(#a2f9e44)"/>
+<polyline points="335,190 508,198" fill="none" stroke="#2f9e44" stroke-width="1.8" marker-end="url(#a2f9e44)"/>
+<polyline points="335,226 508,226" fill="none" stroke="#2f9e44" stroke-width="1.8" marker-end="url(#a2f9e44)"/>
+<polyline points="335,262 508,254" fill="none" stroke="#2f9e44" stroke-width="1.8" marker-end="url(#a2f9e44)"/>
+<polyline points="335,298 420,360" fill="none" stroke="#e03131" stroke-width="2"/>
+<text x="425" y="385" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">일치하는 행이 없다</text>
+<text x="425" y="403.225" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">→ FALSE</text>
+<text x="702" y="147" font-size="13" text-anchor="start" fill="#2f9e44" font-weight="700">custid = 1 발견 → TRUE, 검색 중단</text>
+<text x="702" y="203" font-size="13" text-anchor="start" fill="#2f9e44" font-weight="700">custid = 2 발견 → TRUE, 검색 중단</text>
+<text x="702" y="231" font-size="13" text-anchor="start" fill="#2f9e44" font-weight="700">custid = 3 발견 → TRUE, 검색 중단</text>
+<text x="702" y="259" font-size="13" text-anchor="start" fill="#2f9e44" font-weight="700">custid = 4 발견 → TRUE, 검색 중단</text>
+<rect x="40" y="350" width="300" height="70.725" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="50" y="370.175" font-size="13.5" text-anchor="start" fill="#212529">바깥쪽 행마다 안쪽 질의를 실행한다.</text>
+<text x="50" y="389.75" font-size="13.5" text-anchor="start" fill="#212529">한 행이라도 있으면 TRUE이고,</text>
+<text x="50" y="409.325" font-size="13.5" text-anchor="start" fill="#212529">그 고객을 결과에 포함한다.</text>
+<text x="480" y="475" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">결과: 박지성, 김연아, 장미란, 추신수 (박세리는 제외). NOT EXISTS로 바꾸면 박세리만 나온다</text>
+</svg>

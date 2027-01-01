@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 640" width="860" height="640" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>여러 가지 표기법: 사람과 출생지</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="430" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">여러 가지 표기법: 사람과 출생지</text>
+<text x="430" y="51" text-anchor="middle" font-size="12.5" fill="#495057">사람은 출생지가 정확히 하나, 한 장소에서는 여러 사람이 태어날 수 있다</text>
+<rect x="20" y="64" width="820" height="86" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="20" y="158" width="820" height="86" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="20" y="252" width="820" height="86" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="20" y="346" width="820" height="86" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="410,396 620,396" fill="none" stroke="#212529" stroke-width="1.6"/>
+<rect x="20" y="440" width="820" height="86" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="20" y="534" width="820" height="86" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="34" y="86" font-size="13" text-anchor="start" fill="#212529" font-weight="700">Chen</text>
+<rect x="310" y="92" width="100" height="44" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="360" y="118.68" font-size="13" text-anchor="middle" fill="#212529">Person</text>
+<rect x="620" y="92" width="100" height="44" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="670" y="118.68" font-size="13" text-anchor="middle" fill="#212529">Location</text>
+<polyline points="410,114 620,114" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polygon points="453,114 515,88 577,114 515,140" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="515" y="118.32" font-size="12" text-anchor="middle" fill="#212529">Birthplace</text>
+<text x="430" y="106" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">N</text>
+<text x="602" y="106" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<text x="34" y="180" font-size="13" text-anchor="start" fill="#212529" font-weight="700">IDEF1X</text>
+<text x="360" y="176" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">Person</text>
+<rect x="310" y="182" width="100" height="52" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="310,203 410,203" fill="none" stroke="#868e96" stroke-width="1.2"/>
+<text x="670" y="176" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">Location</text>
+<rect x="620" y="182" width="100" height="52" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="620,203 720,203" fill="none" stroke="#868e96" stroke-width="1.2"/>
+<polyline points="410,208 620,208" fill="none" stroke="#212529" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="415" cy="208" r="5" fill="#212529"/><path d="M604 208 l8 -7 l8 7 l-8 7z" fill="#fff" stroke="#212529"/>
+<text x="34" y="274" font-size="13" text-anchor="start" fill="#212529" font-weight="700">Bachman</text>
+<rect x="310" y="280" width="100" height="44" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="360" y="306.68" font-size="13" text-anchor="middle" fill="#212529">Person</text>
+<rect x="620" y="280" width="100" height="44" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="670" y="306.68" font-size="13" text-anchor="middle" fill="#212529">Location</text>
+<polyline points="410,302 620,302" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="415" cy="302" r="5" fill="#212529"/><path d="M420 302 l12 -7 v14z" fill="#212529"/><circle cx="614" cy="302" r="5" fill="#fff" stroke="#212529"/>
+<text x="520" y="294" font-size="12" text-anchor="middle" fill="#2f9e44">Born in</text>
+<text x="505" y="320" font-size="12" text-anchor="middle" fill="#2f9e44">Birthplace of</text>
+<text x="34" y="368" font-size="13" text-anchor="start" fill="#212529" font-weight="700">Martin / IE / Crow's Foot</text>
+<rect x="310" y="374" width="100" height="44" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="360" y="400.68" font-size="13" text-anchor="middle" fill="#212529">Person</text>
+<rect x="620" y="374" width="100" height="44" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="670" y="400.68" font-size="13" text-anchor="middle" fill="#212529">Location</text>
+<path d="M410,388 L423,396 L410,404" fill="none" stroke="#212529" stroke-width="1.5"/>
+<circle cx="429" cy="396" r="5.5" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<path d="M611,403 L611,389" stroke="#212529" stroke-width="1.5"/>
+<path d="M603,403 L603,389" stroke="#212529" stroke-width="1.5"/>
+<text x="520" y="388" font-size="12" text-anchor="middle" fill="#2f9e44">Born in</text>
+<text x="505" y="414" font-size="12" text-anchor="middle" fill="#2f9e44">Birthplace of</text>
+<text x="34" y="462" font-size="13" text-anchor="start" fill="#212529" font-weight="700">Min-Max / ISO</text>
+<rect x="310" y="468" width="100" height="44" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="360" y="494.68" font-size="13" text-anchor="middle" fill="#212529">Person</text>
+<rect x="620" y="468" width="100" height="44" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="670" y="494.68" font-size="13" text-anchor="middle" fill="#212529">Location</text>
+<polyline points="410,490 620,490" fill="none" stroke="#212529" stroke-width="1.6"/>
+<text x="440" y="482" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">(1,1)</text>
+<text x="590" y="510" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">(0,N)</text>
+<text x="520" y="482" font-size="12" text-anchor="middle" fill="#2f9e44">Born in</text>
+<text x="505" y="508" font-size="12" text-anchor="middle" fill="#2f9e44">Birthplace of</text>
+<text x="34" y="556" font-size="13" text-anchor="start" fill="#212529" font-weight="700">UML</text>
+<rect x="310" y="562" width="100" height="44" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="360" y="580.23" font-size="13" text-anchor="middle" fill="#212529">«Entity»</text>
+<text x="360" y="597.13" font-size="13" text-anchor="middle" fill="#212529">Person</text>
+<rect x="620" y="562" width="100" height="44" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="670" y="580.23" font-size="13" text-anchor="middle" fill="#212529">«Entity»</text>
+<text x="670" y="597.13" font-size="13" text-anchor="middle" fill="#212529">Location</text>
+<polyline points="410,584 620,584" fill="none" stroke="#212529" stroke-width="1.6"/>
+<text x="435" y="576" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">0..N</text>
+<text x="608" y="602" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<text x="530" y="576" font-size="12" text-anchor="middle" fill="#2f9e44">Born in</text>
+<text x="505" y="602" font-size="12" text-anchor="middle" fill="#2f9e44">Birthplace of</text>
+</svg>

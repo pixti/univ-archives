@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 480" width="820" height="480" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>정규형의 포함 관계</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="410" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">정규형의 포함 관계</text>
+<text x="410" y="51" text-anchor="middle" font-size="12.5" fill="#495057">안쪽일수록 조건이 엄격하다. 5NF이면 BCNF이고, BCNF이면 3NF이다</text>
+<ellipse cx="410" cy="262" rx="390" ry="200" fill="#f1f3f5" stroke="#868e96" stroke-width="1.4"/>
+<text x="410" y="86" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">모든 릴레이션 (비정규형 포함)</text>
+<ellipse cx="410" cy="288" rx="338" ry="174" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.4"/>
+<text x="410" y="138" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1NF : 다중값 제거</text>
+<ellipse cx="410" cy="314" rx="286" ry="148" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.4"/>
+<text x="410" y="190" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">2NF : 부분 함수 종속 제거</text>
+<ellipse cx="410" cy="340" rx="234" ry="122" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.4"/>
+<text x="410" y="242" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">3NF : 이행 함수 종속 제거</text>
+<ellipse cx="410" cy="366" rx="182" ry="96" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="410" y="294" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">BCNF : 모든 결정자가 후보키</text>
+<ellipse cx="410" cy="392" rx="130" ry="70" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.4"/>
+<text x="410" y="346" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">4NF</text>
+<ellipse cx="410" cy="418" rx="78" ry="44" fill="#fff5f5" stroke="#e03131" stroke-width="1.4"/>
+<text x="410" y="398" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">5NF (PJ/NF)</text>
+<text x="410" y="385" font-size="1" text-anchor="middle" fill="#212529"></text>
+</svg>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 500" width="980" height="500" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f9e44"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e8590c"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ae3ec9"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e03131"/>
+    </marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#495057"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <text x="490" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#212529">오라클 시작/종료 4단계(OPEN MODE)와 PDB 생성·삭제 라이프사이클</text>
+  <text x="490" y="56" text-anchor="middle" font-size="13" fill="#495057">신규 생성된 PDB는 MOUNTED 상태에 머물므로 OPEN READ WRITE 및 SAVE STATE 설정이 필수이다</text>
+
+  <!-- Top Section: 4 Open Mode Stages -->
+  <rect x="25" y="76" width="930" height="175" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="45" y="102" font-size="14" font-weight="700" fill="#212529">1. 오라클 시작(→) / 종료(←) 4단계</text>
+
+  <!-- Stage 1 -->
+  <rect x="42" y="118" width="192" height="116" rx="8" fill="#e9ecef" stroke="#495057" stroke-width="2"/>
+  <text x="138" y="142" text-anchor="middle" font-size="14" font-weight="700" fill="#212529">① Shutdown (종료)</text>
+  <text x="138" y="164" text-anchor="middle" font-size="12" font-weight="700" fill="#e03131">사용 불가</text>
+  <text x="54" y="188" font-size="11.2" fill="#495057">• 인스턴스 미존재</text>
+  <text x="54" y="206" font-size="11.2" fill="#495057">• 파일 접근 안 함</text>
+  <text x="54" y="224" font-size="11" fill="#495057">• 시작 시 SYSDBA 필요</text>
+  <line x1="234" y1="176" x2="268" y2="176" stroke="#1c7ed6" stroke-width="2.5" marker-end="url(#arr-blue)"/>
+
+  <!-- Stage 2 -->
+  <rect x="270" y="118" width="192" height="116" rx="8" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+  <text x="366" y="142" text-anchor="middle" font-size="14" font-weight="700" fill="#1864ab">② Nomount</text>
+  <text x="366" y="164" text-anchor="middle" font-size="12" font-weight="700" fill="#1c7ed6">인스턴스만 시작</text>
+  <text x="282" y="188" font-size="11.2" fill="#212529">• 메모리 + 프로세스 기동</text>
+  <text x="282" y="206" font-size="11.2" fill="#212529">• 아직 컨트롤파일 미읽음</text>
+  <text x="282" y="224" font-size="11" fill="#495057">• 실행 환경만 준비</text>
+  <line x1="462" y1="176" x2="496" y2="176" stroke="#e8590c" stroke-width="2.5" marker-end="url(#arr-orange)"/>
+
+  <!-- Stage 3 -->
+  <rect x="498" y="118" width="192" height="116" rx="8" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+  <text x="594" y="142" text-anchor="middle" font-size="14" font-weight="700" fill="#d9480f">③ Mount (마운트)</text>
+  <text x="594" y="164" text-anchor="middle" font-size="11.5" font-weight="700" fill="#e8590c">인스턴스 + 컨트롤파일</text>
+  <text x="510" y="188" font-size="11.2" fill="#212529">• CDB·PDB 구조 인지</text>
+  <text x="510" y="206" font-size="11.2" fill="#212529">• DB 구조 관리/삭제 단계</text>
+  <text x="510" y="224" font-size="11" fill="#d9480f">• 신규 PDB의 초기 상태!</text>
+  <line x1="690" y1="176" x2="724" y2="176" stroke="#2f9e44" stroke-width="2.5" marker-end="url(#arr-green)"/>
+
+  <!-- Stage 4 -->
+  <rect x="726" y="118" width="212" height="116" rx="8" fill="#ebfbee" stroke="#2f9e44" stroke-width="2.5"/>
+  <text x="832" y="142" text-anchor="middle" font-size="14" font-weight="700" fill="#2b8a3e">④ Open (시작)</text>
+  <text x="832" y="164" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2f9e44">+ 데이터파일 &amp; 리두로그</text>
+  <text x="738" y="188" font-size="11.2" fill="#212529">• 실제 서비스 가동 상태</text>
+  <text x="738" y="206" font-size="11.2" fill="#212529">• 일반 사용자 접속·SQL 가능</text>
+  <text x="738" y="224" font-size="11" fill="#2b8a3e">• READ WRITE(기본)/ONLY</text>
+
+  <!-- Bottom Left: PDB Creation 4 Steps -->
+  <rect x="25" y="268" width="455" height="210" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+  <text x="45" y="294" font-size="14.5" font-weight="700" fill="#1864ab">2. 신규 PDB 생성·활성화 4단계 (SYS/SYSTEM 접속)</text>
+  <text x="45" y="320" font-size="12" font-weight="700" fill="#212529">① PDB 생성: <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="400" fill="#1864ab">CREATE PLUGGABLE DATABASE testpdb ...</tspan></text>
+  <text x="58" y="338" font-size="11.2" fill="#495057">PDB$SEED 복사 → 생성 직후 OPEN_MODE = MOUNTED</text>
+  <text x="45" y="362" font-size="12" font-weight="700" fill="#212529">② 활성화: <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="400" fill="#2b8a3e">ALTER PLUGGABLE DATABASE testpdb OPEN;</tspan></text>
+  <text x="58" y="380" font-size="11.2" fill="#495057">+ <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace">SAVE STATE;</tspan> (재시작 시 자동 OPEN 유지!)</text>
+  <text x="45" y="404" font-size="12" font-weight="700" fill="#212529">③ 권한 부여: <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="400" fill="#d9480f">ALTER SESSION SET CONTAINER = testpdb;</tspan></text>
+  <text x="58" y="422" font-size="11.2" fill="#495057">해당 PDB 내부에서 <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace">GRANT RESOURCE, DBA TO testmgr;</tspan></text>
+  <text x="45" y="446" font-size="12" font-weight="700" fill="#212529">④ 공간 생성: <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="400" fill="#862e9c">CREATE TABLESPACE testtbls DATAFILE ...</tspan></text>
+  <text x="58" y="464" font-size="11.2" fill="#495057">SIZE 64M AUTOEXTEND ON (현재 접속 PDB에 자동 연결)</text>
+
+  <!-- Bottom Right: PDB Drop & Plug -->
+  <rect x="500" y="268" width="455" height="210" rx="10" fill="#fff5f5" stroke="#e03131" stroke-width="2"/>
+  <text x="520" y="294" font-size="14.5" font-weight="700" fill="#c92a2a">3. PDB 삭제(DROP) 및 이관(UNPLUG → PLUG)</text>
+  <text x="520" y="320" font-size="12" font-weight="700" fill="#212529">① CDB 루트 이동: <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="400" fill="#1864ab">ALTER SESSION SET CONTAINER=CDB$ROOT;</tspan></text>
+  <text x="520" y="344" font-size="12" font-weight="700" fill="#212529">② PDB 종료(MOUNTED화): <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="400" fill="#d9480f">... testpdb CLOSE [IMMEDIATE];</tspan></text>
+  <text x="520" y="368" font-size="12" font-weight="700" fill="#212529">③ 백업 시 UNPLUG: <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="400" fill="#862e9c">... UNPLUG INTO '.../testpdb.pdb';</tspan></text>
+  <text x="520" y="392" font-size="12" font-weight="700" fill="#212529">④ PDB 제거 (2가지 옵션):</text>
+  <text x="534" y="412" font-size="11.5" fill="#212529">• <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#2b8a3e">KEEP DATAFILES</tspan>: 파일 보존(선 UNPLUG 필수 → 재 PLUG 가능)</text>
+  <text x="534" y="432" font-size="11.5" fill="#212529">• <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#c92a2a">INCLUDING DATAFILES</tspan>: 물리 파일까지 완전 삭제</text>
+  <text x="520" y="460" font-size="11.5" fill="#495057">💡 다른 CDB로 재장착: <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace">USING '...pdb' COPY</tspan>(타 서버) / <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace">NOCOPY</tspan>(동일 서버)</text>
+
+</svg>

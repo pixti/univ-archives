@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 400" width="940" height="400" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>마당대학: 관리(manage)와 수행(work-in) (그림 6-77)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">마당대학: 관리(manage)와 수행(work-in) (그림 6-77)</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">⑨ 과제는 한 교수가 관리 · ⑩ 과제는 한 사람 이상의 교수가 수행</text>
+<polyline points="328,211 432.597,158.701" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="507.403,158.701 612,211" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="350,230 385,230" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="555,230 590,230" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="133.606,160.491 247.25,211" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="139.964,234.168 230,231.667" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="210.956,115.826 276.846,211" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="152.495,298.752 252,249" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="307.174,126.953 293.167,211" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="624.208,126.832 645.25,211" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="710.495,126.294 661.083,211" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="809.722,162.749 695.125,211" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="812.325,230 710,230" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="796.921,299.139 690.375,249" fill="none" stroke="#495057" stroke-width="1.5"/>
+<rect x="230" y="211" width="120" height="38" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="290" y="234.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Professor</text>
+<rect x="590" y="211" width="120" height="38" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="650" y="234.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Project</text>
+<polygon points="380,140 470,108 560,140 470,172" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="470" y="136.52" font-size="12" text-anchor="middle" fill="#212529">work-in</text>
+<text x="470" y="152.12" font-size="12" text-anchor="middle" fill="#212529">N:M</text>
+<polygon points="385,230 470,198 555,230 470,262" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="470" y="226.52" font-size="12" text-anchor="middle" fill="#212529">manage</text>
+<text x="470" y="242.12" font-size="12" text-anchor="middle" fill="#212529">1:N</text>
+<text x="321.938" y="197.016" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">(0,n)</text>
+<text x="610.062" y="197.016" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">(1,n)</text>
+<text x="374" y="253.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">(0,n)</text>
+<text x="570" y="253.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">(1,1)</text>
+<ellipse cx="110" cy="150" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="110" y="154.32" font-size="12" text-anchor="middle" fill="#212529">ssn</text>
+<line x1="99.92" y1="159" x2="120.08" y2="159" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="110" cy="235" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="110" y="239.32" font-size="12" text-anchor="middle" fill="#212529">name</text>
+<ellipse cx="200" cy="100" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="200" y="104.32" font-size="12" text-anchor="middle" fill="#212529">age</text>
+<ellipse cx="130" cy="310" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="130" y="314.32" font-size="12" text-anchor="middle" fill="#212529">rank</text>
+<ellipse cx="310" cy="110" rx="38.1084" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="310" y="114.32" font-size="12" text-anchor="middle" fill="#212529">specialty</text>
+<ellipse cx="620" cy="110" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="620" y="114.32" font-size="12" text-anchor="middle" fill="#212529">pid</text>
+<line x1="611.3" y1="119" x2="628.7" y2="119" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="720" cy="110" rx="33.3373" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="720" y="114.32" font-size="12" text-anchor="middle" fill="#212529">sponsor</text>
+<ellipse cx="840" cy="150" rx="45.7711" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="840" y="154.32" font-size="12" text-anchor="middle" fill="#212529">start_date</text>
+<ellipse cx="850" cy="230" rx="37.6747" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="850" y="234.32" font-size="12" text-anchor="middle" fill="#212529">end_date</text>
+<ellipse cx="820" cy="310" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="820" y="314.32" font-size="12" text-anchor="middle" fill="#212529">budget</text>
+<text x="470" y="350" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">같은 두 개체 사이에 의미가 다른 관계가 둘이면 마름모도 둘이다</text>
+</svg>

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 460" width="1120" height="460">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <style>
+      .t-title { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 20px; font-weight: 700; fill: #212529; }
+      .t-sub { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 13px; fill: #495057; }
+      .t-wh { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 13px; font-weight: 700; fill: #ffffff; }
+      .t-b { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 12.5px; font-weight: 700; fill: #212529; }
+      .t-n { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 11.5px; fill: #343a40; }
+      .t-code { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 11.5px; fill: #1c7ed6; font-weight: 700; }
+      .t-warn { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 11.5px; fill: #e03131; font-weight: 700; }
+    </style>
+  </defs>
+
+  <text x="28" y="34" class="t-title">오라클 21c XE + SQL Developer 실습 환경 구축 4단계 파이프라인</text>
+  <text x="28" y="54" class="t-sub">DBMS 서버 설치부터 c##madang 계정 생성, demo_madang.sql 실행 및 GUI 접속 검증까지</text>
+  <line x1="28" y1="66" x2="1092" y2="66" stroke="#dee2e6" stroke-width="1.5"/>
+
+  <!-- Step 1 -->
+  <rect x="28" y="88" width="242" height="214" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+  <rect x="28" y="88" width="242" height="32" rx="8" fill="#1c7ed6"/>
+  <text x="149" y="109" text-anchor="middle" class="t-wh">STEP 1. Oracle 21c XE 설치</text>
+  <text x="42" y="142" class="t-b">• 무료 Express Edition 설치</text>
+  <text x="42" y="162" class="t-n">• 관리자 계정: <tspan class="t-code">SYS / SYSTEM</tspan></text>
+  <text x="42" y="180" class="t-n">• 실습 비밀번호 예: <tspan class="t-code">Manager1</tspan></text>
+  <text x="42" y="198" class="t-n">• 기본 포트: <tspan class="t-code">1521</tspan></text>
+  <text x="42" y="216" class="t-n">• CDB SID: <tspan class="t-code">xe</tspan></text>
+  <text x="42" y="234" class="t-n">• PDB 서비스명: <tspan class="t-code">xepdb1</tspan></text>
+  <rect x="40" y="248" width="218" height="42" rx="6" fill="#fff5f5" stroke="#ffa8a8"/>
+  <text x="50" y="266" class="t-warn">⚠ 설치 주의사항</text>
+  <text x="50" y="282" class="t-n">Windows PC/사용자명 한글 시 오류</text>
+
+  <line x1="270" y1="195" x2="298" y2="195" stroke="#1c7ed6" stroke-width="2.5" marker-end="url(#arr-b)"/>
+
+  <!-- Step 2 -->
+  <rect x="302" y="88" width="242" height="214" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
+  <rect x="302" y="88" width="242" height="32" rx="8" fill="#2f9e44"/>
+  <text x="423" y="109" text-anchor="middle" class="t-wh">STEP 2. 계정 · 권한 생성</text>
+  <text x="316" y="142" class="t-b">• SQL*Plus 관리자 접속</text>
+  <text x="316" y="160" class="t-code">sqlplus system/Manager1</text>
+  <text x="316" y="182" class="t-b">• CDB 공통 사용자 생성</text>
+  <text x="316" y="199" class="t-code">CREATE USER c##madang</text>
+  <text x="316" y="214" class="t-code">  IDENTIFIED BY madang;</text>
+  <text x="316" y="236" class="t-b">• 롤 및 테이블스페이스 권한</text>
+  <text x="316" y="253" class="t-code">GRANT connect, resource,</text>
+  <text x="316" y="268" class="t-code">  dba TO c##madang;</text>
+  <text x="316" y="286" class="t-n">(또는 UNLIMITED TABLESPACE)</text>
+
+  <line x1="544" y1="195" x2="572" y2="195" stroke="#1c7ed6" stroke-width="2.5" marker-end="url(#arr-b)"/>
+
+  <!-- Step 3 -->
+  <rect x="576" y="88" width="242" height="214" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+  <rect x="576" y="88" width="242" height="32" rx="8" fill="#e8590c"/>
+  <text x="697" y="109" text-anchor="middle" class="t-wh">STEP 3. 마당 스키마 적재</text>
+  <text x="590" y="142" class="t-b">• madang 계정 전환</text>
+  <text x="590" y="160" class="t-code">CONN c##madang/madang;</text>
+  <text x="590" y="182" class="t-b">• SQL 스크립트 실행</text>
+  <text x="590" y="199" class="t-code">@C:\...\demo_madang.sql</text>
+  <text x="590" y="220" class="t-n">• Book(10), Customer(5),</text>
+  <text x="590" y="236" class="t-n">  Orders(10), Imported_Book(2)</text>
+  <text x="590" y="252" class="t-n">  생성 및 <tspan class="t-code">COMMIT;</tspan></text>
+  <rect x="588" y="262" width="218" height="28" rx="5" fill="#ffffff" stroke="#ffd8a8"/>
+  <text x="598" y="280" class="t-n">※ 파일 인코딩 CP949(EUC-KR) 주의</text>
+
+  <line x1="818" y1="195" x2="846" y2="195" stroke="#1c7ed6" stroke-width="2.5" marker-end="url(#arr-b)"/>
+
+  <!-- Step 4 -->
+  <rect x="850" y="88" width="242" height="214" rx="10" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="2"/>
+  <rect x="850" y="88" width="242" height="32" rx="8" fill="#ae3ec9"/>
+  <text x="971" y="109" text-anchor="middle" class="t-wh">STEP 4. SQL Developer 접속</text>
+  <text x="864" y="142" class="t-b">• 새 접속(Connection) 등록</text>
+  <text x="864" y="162" class="t-n">• 사용자: <tspan class="t-code">c##madang</tspan> / <tspan class="t-code">madang</tspan></text>
+  <text x="864" y="180" class="t-n">• 호스트: <tspan class="t-code">localhost</tspan></text>
+  <text x="864" y="198" class="t-n">• 포트: <tspan class="t-code">1521</tspan> / SID: <tspan class="t-code">xe</tspan></text>
+  <text x="864" y="218" class="t-b">• 테스트(성공) → 접속 → 검증</text>
+  <text x="864" y="238" class="t-code">SELECT * FROM Book;</text>
+  <text x="864" y="256" class="t-n">• 실행 단축키: <tspan font-weight="700">Ctrl + Enter</tspan></text>
+  <text x="864" y="274" class="t-n">• 스크립트 실행: <tspan font-weight="700">F5</tspan></text>
+
+  <!-- Bottom Comparison: CLI vs GUI vs JDBC -->
+  <rect x="28" y="324" width="1064" height="114" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="46" y="348" class="t-b" style="fill:#1c7ed6">오라클 DB 접속 클라이언트 3종 비교 (단축 · 실무 연계)</text>
+
+  <rect x="46" y="360" width="330" height="64" rx="7" fill="#ffffff" stroke="#dee2e6"/>
+  <text x="60" y="380" class="t-b">1. SQL*Plus (CLI · 기본 내장)</text>
+  <text x="60" y="398" class="t-n">• 빠른 서버 관리 · 스크립트(<tspan class="t-code">@파일.sql</tspan>) 일괄 실행</text>
+  <text x="60" y="414" class="t-n">• <tspan class="t-code">DESC Book;</tspan> / <tspan class="t-code">SET LINESIZE 120</tspan> / <tspan class="t-code">EXIT</tspan></text>
+
+  <rect x="392" y="360" width="330" height="64" rx="7" fill="#ffffff" stroke="#dee2e6"/>
+  <text x="406" y="380" class="t-b">2. SQL Developer (GUI · 무료 IDE)</text>
+  <text x="406" y="398" class="t-n">• 테이블 트리 탐색 · 결과 그리드 · 실행 계획(F10) 지원</text>
+  <text x="406" y="414" class="t-n">• JDK 포함 버전 권장 (압축 해제만으로 실행)</text>
+
+  <rect x="738" y="360" width="336" height="64" rx="7" fill="#ffffff" stroke="#dee2e6"/>
+  <text x="752" y="380" class="t-b">3. 애플리케이션 연동 (JDBC · 실무)</text>
+  <text x="752" y="398" class="t-code">jdbc:oracle:thin:@localhost:1521:xe</text>
+  <text x="752" y="414" class="t-n">• Java/Spring에서 드라이버(<tspan class="t-code">ojdbc</tspan>)로 SQL 전송</text>
+</svg>

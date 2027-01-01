@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+  <marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#343a40"/>
+  </marker>
+  <marker id="arr-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#343a40"/>
+  </marker>
+  <marker id="arr-blue" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-blue-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-green" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-green-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#ae3ec9"/>
+  </marker>
+  <marker id="arr-red" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#e03131"/>
+  </marker>
+  
+</defs>
+
+<text x="440" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#343a40">관계 대수(Relational Algebra) 주요 연산 도식</text>
+
+<!-- 1. 셀렉션 -->
+<g transform="translate(55,55)">
+  <text x="55" y="16" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#343a40">셀렉션 (σ)</text>
+  <rect x="10" y="26" width="90" height="84" fill="#ffffff" stroke="#343a40" stroke-width="2"/>
+  <rect x="12" y="42" width="86" height="14" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+  <rect x="12" y="72" width="86" height="14" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+  <text x="55" y="128" text-anchor="middle" font-size="11" fill="#495057">조건 만족 행(튜플) 선택</text>
+</g>
+
+<!-- 2. 프로젝션 -->
+<g transform="translate(275,55)">
+  <text x="55" y="16" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#343a40">프로젝션 (π)</text>
+  <rect x="10" y="26" width="90" height="84" fill="#ffffff" stroke="#343a40" stroke-width="2"/>
+  <rect x="26" y="28" width="18" height="80" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+  <rect x="64" y="28" width="18" height="80" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+  <text x="55" y="128" text-anchor="middle" font-size="11" fill="#495057">특정 열(속성) 추출</text>
+</g>
+
+<!-- 3. 합집합 -->
+<g transform="translate(530,55)">
+  <text x="65" y="16" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#343a40">합집합 (R ∪ S)</text>
+  <rect x="30" y="26" width="70" height="30" fill="#e7f5ff" stroke="#343a40" stroke-width="1.8"/>
+  <rect x="30" y="56" width="70" height="28" fill="#a5d8ff" stroke="#343a40" stroke-width="1.8"/>
+  <rect x="30" y="84" width="70" height="26" fill="#e7f5ff" stroke="#343a40" stroke-width="1.8"/>
+  <text x="16" y="59" text-anchor="middle" font-size="12" font-weight="bold" fill="#1c7ed6">R</text>
+  <path d="M26,26 L22,26 L22,84 L26,84" fill="none" stroke="#1c7ed6" stroke-width="1.4"/>
+  <text x="114" y="86" text-anchor="middle" font-size="12" font-weight="bold" fill="#2f9e44">S</text>
+  <path d="M104,56 L108,56 L108,110 L104,110" fill="none" stroke="#2f9e44" stroke-width="1.4"/>
+  <text x="65" y="128" text-anchor="middle" font-size="11" fill="#495057">R 또는 S의 모든 튜플</text>
+</g>
+
+<!-- 4. 교집합 -->
+<g transform="translate(55,215)">
+  <text x="65" y="16" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#343a40">교집합 (R ∩ S)</text>
+  <rect x="30" y="26" width="70" height="30" fill="#ffffff" stroke="#343a40" stroke-width="1.8"/>
+  <rect x="30" y="56" width="70" height="28" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+  <rect x="30" y="84" width="70" height="26" fill="#ffffff" stroke="#343a40" stroke-width="1.8"/>
+  <text x="16" y="59" text-anchor="middle" font-size="12" font-weight="bold" fill="#1c7ed6">R</text>
+  <path d="M26,26 L22,26 L22,84 L26,84" fill="none" stroke="#1c7ed6" stroke-width="1.4"/>
+  <text x="114" y="86" text-anchor="middle" font-size="12" font-weight="bold" fill="#2f9e44">S</text>
+  <path d="M104,56 L108,56 L108,110 L104,110" fill="none" stroke="#2f9e44" stroke-width="1.4"/>
+  <text x="65" y="128" text-anchor="middle" font-size="11" fill="#495057">R과 S 공통 튜플</text>
+</g>
+
+<!-- 5. 차집합 -->
+<g transform="translate(265,215)">
+  <text x="65" y="16" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#343a40">차집합 (R − S)</text>
+  <rect x="30" y="26" width="70" height="30" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+  <rect x="30" y="56" width="70" height="28" fill="#ffffff" stroke="#343a40" stroke-width="1.8"/>
+  <rect x="30" y="84" width="70" height="26" fill="#ffffff" stroke="#343a40" stroke-width="1.8"/>
+  <text x="16" y="59" text-anchor="middle" font-size="12" font-weight="bold" fill="#1c7ed6">R</text>
+  <path d="M26,26 L22,26 L22,84 L26,84" fill="none" stroke="#1c7ed6" stroke-width="1.4"/>
+  <text x="114" y="86" text-anchor="middle" font-size="12" font-weight="bold" fill="#2f9e44">S</text>
+  <path d="M104,56 L108,56 L108,110 L104,110" fill="none" stroke="#2f9e44" stroke-width="1.4"/>
+  <text x="65" y="128" text-anchor="middle" font-size="11" fill="#495057">R에만 있는 튜플</text>
+</g>
+
+<!-- 6. 카티션 곱 -->
+<g transform="translate(470,215)">
+  <text x="90" y="16" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#343a40">카티션 곱 (R × S)</text>
+  <rect x="10" y="26" width="60" height="28" fill="#e7f5ff" stroke="#343a40" stroke-width="1.6"/>
+  <text x="86" y="45" text-anchor="middle" font-size="16" font-weight="bold" fill="#343a40">×</text>
+  <rect x="102" y="26" width="68" height="16" fill="#ebfbee" stroke="#343a40" stroke-width="1.6"/>
+  <line x1="86" y1="54" x2="86" y2="82" stroke="#1c7ed6" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+  <rect x="24" y="88" width="54" height="58" fill="#e7f5ff" stroke="#343a40" stroke-width="1.8"/>
+  <rect x="78" y="88" width="70" height="58" fill="#ebfbee" stroke="#343a40" stroke-width="1.8"/>
+  <text x="90" y="164" text-anchor="middle" font-size="11" fill="#495057">모든 튜플 쌍의 결합</text>
+</g>
+
+<!-- 7. 디비전 -->
+<g transform="translate(690,215)">
+  <text x="70" y="16" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#343a40">디비전 (R ÷ S)</text>
+  <rect x="22" y="26" width="44" height="54" fill="#ffffff" stroke="#343a40" stroke-width="1.8"/>
+  <rect x="52" y="28" width="12" height="50" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+  <text x="84" y="58" text-anchor="middle" font-size="17" font-weight="bold" fill="#343a40">÷</text>
+  <rect x="102" y="42" width="16" height="24" fill="#fff4e6" stroke="#343a40" stroke-width="1.6"/>
+  <line x1="84" y1="74" x2="84" y2="110" stroke="#1c7ed6" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+  <rect x="64" y="116" width="40" height="16" fill="#e7f5ff" stroke="#343a40" stroke-width="1.8"/>
+  <text x="70" y="152" text-anchor="middle" font-size="11" fill="#495057">S의 모든 값과 대응하는 R 속성</text>
+</g>
+
+<text x="440" y="418" text-anchor="middle" font-size="12" fill="#495057">관계 데이터 모델의 절차적 질의 언어 — 3주차 관계 대수에서 상세히 학습</text>
+
+</svg>

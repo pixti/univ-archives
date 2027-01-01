@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr-dark" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#343a40"/></marker>
+    <marker id="arr-blue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#1c7ed6"/></marker>
+    <marker id="arr-green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2f9e44"/></marker>
+    <marker id="arr-orange" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#e8590c"/></marker>
+    <marker id="arr-red" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#e03131"/></marker>
+    <marker id="arr-purple" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#ae3ec9"/></marker>
+  </defs>
+  <text x="500" y="30" font-size="18" fill="#343a40" text-anchor="middle" font-weight="bold">무결성 제약조건 위반 사례와 참조 무결성 4대 삭제·수정 옵션</text>
+  <text x="500" y="50" font-size="12" fill="#6c757d" text-anchor="middle">개체 무결성(PK) · 참조 무결성(FK) · 도메인 무결성 · UNIQUE 비교 및 부모 삭제 시 처리 전략</text>
+  <rect x="20" y="68" width="515" height="342" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="277" y="92" font-size="13.5" fill="#343a40" text-anchor="middle" font-weight="bold">개체 무결성 &amp; 참조 무결성 위반 판별 (교안 예제)</text>
+  <text x="32" y="122" font-size="12.5" fill="#1c7ed6" text-anchor="start" font-weight="bold">학원생 (자식 릴레이션)</text>
+  <rect x="30" y="128" width="64" height="25" fill="#e7f5ff" stroke="#ced4da" stroke-width="1"/>
+  <text x="62.0" y="144.5" font-size="10.0" fill="#343a40" text-anchor="middle" font-weight="bold">학원생이름</text>
+  <rect x="94" y="128" width="106" height="25" fill="#e7f5ff" stroke="#ced4da" stroke-width="1"/>
+  <text x="147.0" y="144.5" font-size="10.0" fill="#343a40" text-anchor="middle" font-weight="bold" text-decoration="underline">폰번호(PK)</text>
+  <rect x="200" y="128" width="36" height="25" fill="#e7f5ff" stroke="#ced4da" stroke-width="1"/>
+  <text x="218.0" y="144.5" font-size="10.0" fill="#343a40" text-anchor="middle" font-weight="bold">나이</text>
+  <rect x="236" y="128" width="76" height="25" fill="#e7f5ff" stroke="#ced4da" stroke-width="1"/>
+  <text x="274.0" y="144.5" font-size="10.0" fill="#343a40" text-anchor="middle" font-weight="bold">학교이름(FK)</text>
+  <rect x="312" y="128" width="34" height="25" fill="#e7f5ff" stroke="#ced4da" stroke-width="1"/>
+  <text x="329.0" y="144.5" font-size="10.0" fill="#343a40" text-anchor="middle" font-weight="bold">학년</text>
+  <rect x="346" y="128" width="34" height="25" fill="#e7f5ff" stroke="#ced4da" stroke-width="1"/>
+  <text x="363.0" y="144.5" font-size="10.0" fill="#343a40" text-anchor="middle" font-weight="bold">반</text>
+  <rect x="380" y="128" width="48" height="25" fill="#e7f5ff" stroke="#ced4da" stroke-width="1"/>
+  <text x="404.0" y="144.5" font-size="10.0" fill="#343a40" text-anchor="middle" font-weight="bold">반번호</text>
+  <rect x="30" y="153" width="64" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="62.0" y="169.0" font-size="10.0" fill="#343a40" text-anchor="middle">홍길동</text>
+  <rect x="94" y="153" width="106" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="147.0" y="169.0" font-size="10.0" fill="#343a40" text-anchor="middle">010-1237-6542</text>
+  <rect x="200" y="153" width="36" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="218.0" y="169.0" font-size="10.0" fill="#343a40" text-anchor="middle">19</text>
+  <rect x="236" y="153" width="76" height="24" fill="#fff4e6" stroke="#ced4da" stroke-width="1"/>
+  <text x="274.0" y="169.0" font-size="10.0" fill="#e03131" text-anchor="middle" font-weight="bold">숭원고</text>
+  <rect x="312" y="153" width="34" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="329.0" y="169.0" font-size="10.0" fill="#343a40" text-anchor="middle">3</text>
+  <rect x="346" y="153" width="34" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="363.0" y="169.0" font-size="10.0" fill="#343a40" text-anchor="middle">1</text>
+  <rect x="380" y="153" width="48" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="404.0" y="169.0" font-size="10.0" fill="#343a40" text-anchor="middle">10</text>
+  <rect x="30" y="177" width="64" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="62.0" y="193.0" font-size="10.0" fill="#343a40" text-anchor="middle">김하나</text>
+  <rect x="94" y="177" width="106" height="24" fill="#fff5f5" stroke="#ced4da" stroke-width="1"/>
+  <text x="147.0" y="193.0" font-size="10.0" fill="#e03131" text-anchor="middle" font-weight="bold">NULL</text>
+  <rect x="200" y="177" width="36" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="218.0" y="193.0" font-size="10.0" fill="#343a40" text-anchor="middle">18</text>
+  <rect x="236" y="177" width="76" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="274.0" y="193.0" font-size="10.0" fill="#343a40" text-anchor="middle">한빛고</text>
+  <rect x="312" y="177" width="34" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="329.0" y="193.0" font-size="10.0" fill="#343a40" text-anchor="middle">2</text>
+  <rect x="346" y="177" width="34" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="363.0" y="193.0" font-size="10.0" fill="#343a40" text-anchor="middle">2</text>
+  <rect x="380" y="177" width="48" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="404.0" y="193.0" font-size="10.0" fill="#343a40" text-anchor="middle">7</text>
+  <rect x="30" y="201" width="64" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="62.0" y="217.0" font-size="10.0" fill="#343a40" text-anchor="middle">홍길동</text>
+  <rect x="94" y="201" width="106" height="24" fill="#fff5f5" stroke="#ced4da" stroke-width="1"/>
+  <text x="147.0" y="217.0" font-size="10.0" fill="#e03131" text-anchor="middle" font-weight="bold">010-4587-9834</text>
+  <rect x="200" y="201" width="36" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="218.0" y="217.0" font-size="10.0" fill="#343a40" text-anchor="middle">19</text>
+  <rect x="236" y="201" width="76" height="24" fill="#fff4e6" stroke="#ced4da" stroke-width="1"/>
+  <text x="274.0" y="217.0" font-size="10.0" fill="#e03131" text-anchor="middle" font-weight="bold">숭원고</text>
+  <rect x="312" y="201" width="34" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="329.0" y="217.0" font-size="10.0" fill="#343a40" text-anchor="middle">3</text>
+  <rect x="346" y="201" width="34" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="363.0" y="217.0" font-size="10.0" fill="#343a40" text-anchor="middle">1</text>
+  <rect x="380" y="201" width="48" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="404.0" y="217.0" font-size="10.0" fill="#343a40" text-anchor="middle">31</text>
+  <rect x="30" y="225" width="64" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="62.0" y="241.0" font-size="10.0" fill="#343a40" text-anchor="middle">박순희</text>
+  <rect x="94" y="225" width="106" height="24" fill="#fff5f5" stroke="#ced4da" stroke-width="1"/>
+  <text x="147.0" y="241.0" font-size="10.0" fill="#e03131" text-anchor="middle" font-weight="bold">010-4587-9834</text>
+  <rect x="200" y="225" width="36" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="218.0" y="241.0" font-size="10.0" fill="#343a40" text-anchor="middle">17</text>
+  <rect x="236" y="225" width="76" height="24" fill="#ebfbee" stroke="#ced4da" stroke-width="1"/>
+  <text x="274.0" y="241.0" font-size="10.0" fill="#2f9e44" text-anchor="middle" font-weight="bold">NULL</text>
+  <rect x="312" y="225" width="34" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="329.0" y="241.0" font-size="10.0" fill="#343a40" text-anchor="middle">1</text>
+  <rect x="346" y="225" width="34" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="363.0" y="241.0" font-size="10.0" fill="#343a40" text-anchor="middle">3</text>
+  <rect x="380" y="225" width="48" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="404.0" y="241.0" font-size="10.0" fill="#343a40" text-anchor="middle">16</text>
+  <text x="436" y="168" font-size="10.5" fill="#e03131" text-anchor="start" font-weight="bold">❌ 참조값 없음</text>
+  <text x="436" y="192" font-size="10.5" fill="#e03131" text-anchor="start" font-weight="bold">❌ PK NULL</text>
+  <text x="436" y="216" font-size="10.5" fill="#e03131" text-anchor="start" font-weight="bold">❌ PK 중복+FK</text>
+  <text x="436" y="240" font-size="10.5" fill="#2f9e44" text-anchor="start" font-weight="bold">✅ FK NULL허용</text>
+  <text x="160" y="288" font-size="12.5" fill="#2f9e44" text-anchor="start" font-weight="bold">학교 (부모 릴레이션)</text>
+  <rect x="115" y="294" width="66" height="23" fill="#ebfbee" stroke="#ced4da" stroke-width="1"/>
+  <text x="148.0" y="309.5" font-size="10.2" fill="#343a40" text-anchor="middle" font-weight="bold" text-decoration="underline">학교명(PK)</text>
+  <rect x="181" y="294" width="40" height="23" fill="#ebfbee" stroke="#ced4da" stroke-width="1"/>
+  <text x="201.0" y="309.5" font-size="10.2" fill="#343a40" text-anchor="middle" font-weight="bold">분류</text>
+  <rect x="221" y="294" width="52" height="23" fill="#ebfbee" stroke="#ced4da" stroke-width="1"/>
+  <text x="247.0" y="309.5" font-size="10.2" fill="#343a40" text-anchor="middle" font-weight="bold">학생수</text>
+  <rect x="273" y="294" width="180" height="23" fill="#ebfbee" stroke="#ced4da" stroke-width="1"/>
+  <text x="363.0" y="309.5" font-size="10.2" fill="#343a40" text-anchor="middle" font-weight="bold">주소</text>
+  <rect x="115" y="317" width="66" height="22" fill="#ebfbee" stroke="#ced4da" stroke-width="1"/>
+  <text x="148.0" y="332.0" font-size="10.2" fill="#343a40" text-anchor="middle">진성고</text>
+  <rect x="181" y="317" width="40" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="201.0" y="332.0" font-size="10.2" fill="#343a40" text-anchor="middle">3</text>
+  <rect x="221" y="317" width="52" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="247.0" y="332.0" font-size="10.2" fill="#343a40" text-anchor="middle">435</text>
+  <rect x="273" y="317" width="180" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="363.0" y="332.0" font-size="10.2" fill="#343a40" text-anchor="middle">경기 성남 분당구 황새울로 123</text>
+  <rect x="115" y="339" width="66" height="22" fill="#ebfbee" stroke="#ced4da" stroke-width="1"/>
+  <text x="148.0" y="354.0" font-size="10.2" fill="#343a40" text-anchor="middle">한빛고</text>
+  <rect x="181" y="339" width="40" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="201.0" y="354.0" font-size="10.2" fill="#343a40" text-anchor="middle">2</text>
+  <rect x="221" y="339" width="52" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="247.0" y="354.0" font-size="10.2" fill="#343a40" text-anchor="middle">377</text>
+  <rect x="273" y="339" width="180" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="363.0" y="354.0" font-size="10.2" fill="#343a40" text-anchor="middle">경기 성남 분당구 판교역로 67</text>
+  <rect x="115" y="361" width="66" height="22" fill="#ebfbee" stroke="#ced4da" stroke-width="1"/>
+  <text x="148.0" y="376.0" font-size="10.2" fill="#343a40" text-anchor="middle">이솔고</text>
+  <rect x="181" y="361" width="40" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="201.0" y="376.0" font-size="10.2" fill="#343a40" text-anchor="middle">1</text>
+  <rect x="221" y="361" width="52" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="247.0" y="376.0" font-size="10.2" fill="#343a40" text-anchor="middle">507</text>
+  <rect x="273" y="361" width="180" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="363.0" y="376.0" font-size="10.2" fill="#343a40" text-anchor="middle">경기 성남 분당구 미금로 567</text>
+  <path d="M 285 249 L 285 271 L 148 271 L 148 291" fill="none" stroke="#2f9e44" stroke-width="1.8" marker-end="url(#arr-green)"/>
+  <text x="222" y="267" font-size="10.5" fill="#e03131" text-anchor="middle" font-weight="bold">FK → PK 참조 (‘숭원고’는 부모에 없음!)</text>
+  <rect x="550" y="68" width="430" height="342" rx="10" fill="#ffffff" stroke="#74c0fc" stroke-width="1.5"/>
+  <text x="765" y="92" font-size="13.5" fill="#1c7ed6" text-anchor="middle" font-weight="bold">무결성 제약조건 + UNIQUE 핵심 비교</text>
+  <rect x="566" y="108" width="96" height="26" fill="#e9ecef" stroke="#ced4da" stroke-width="1"/>
+  <text x="614.0" y="125.0" font-size="10.8" fill="#343a40" text-anchor="middle" font-weight="bold">제약조건</text>
+  <rect x="662" y="108" width="86" height="26" fill="#e9ecef" stroke="#ced4da" stroke-width="1"/>
+  <text x="705.0" y="125.0" font-size="10.8" fill="#343a40" text-anchor="middle" font-weight="bold">대상/키</text>
+  <rect x="748" y="108" width="62" height="26" fill="#e9ecef" stroke="#ced4da" stroke-width="1"/>
+  <text x="779.0" y="125.0" font-size="10.8" fill="#343a40" text-anchor="middle" font-weight="bold">중복</text>
+  <rect x="810" y="108" width="62" height="26" fill="#e9ecef" stroke="#ced4da" stroke-width="1"/>
+  <text x="841.0" y="125.0" font-size="10.8" fill="#343a40" text-anchor="middle" font-weight="bold">NULL</text>
+  <rect x="872" y="108" width="92" height="26" fill="#e9ecef" stroke="#ced4da" stroke-width="1"/>
+  <text x="918.0" y="125.0" font-size="10.8" fill="#343a40" text-anchor="middle" font-weight="bold">개수(릴레이션)</text>
+  <rect x="566" y="134" width="96" height="30" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="614.0" y="153.0" font-size="10.8" fill="#343a40" text-anchor="middle">도메인 무결성</text>
+  <rect x="662" y="134" width="86" height="30" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="705.0" y="153.0" font-size="10.8" fill="#343a40" text-anchor="middle">각 속성</text>
+  <rect x="748" y="134" width="62" height="30" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="779.0" y="153.0" font-size="10.8" fill="#343a40" text-anchor="middle">허용</text>
+  <rect x="810" y="134" width="62" height="30" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="841.0" y="153.0" font-size="10.8" fill="#343a40" text-anchor="middle">허용</text>
+  <rect x="872" y="134" width="92" height="30" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="918.0" y="153.0" font-size="10.8" fill="#343a40" text-anchor="middle">속성 수와 동일</text>
+  <rect x="566" y="164" width="96" height="30" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="614.0" y="183.0" font-size="10.8" fill="#343a40" text-anchor="middle">개체 무결성</text>
+  <rect x="662" y="164" width="86" height="30" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="705.0" y="183.0" font-size="10.8" fill="#343a40" text-anchor="middle">기본키(PK)</text>
+  <rect x="748" y="164" width="62" height="30" fill="#fff5f5" stroke="#ced4da" stroke-width="1"/>
+  <text x="779.0" y="183.0" font-size="10.8" fill="#e03131" text-anchor="middle" font-weight="bold">불가 ❌</text>
+  <rect x="810" y="164" width="62" height="30" fill="#fff5f5" stroke="#ced4da" stroke-width="1"/>
+  <text x="841.0" y="183.0" font-size="10.8" fill="#e03131" text-anchor="middle" font-weight="bold">불가 ❌</text>
+  <rect x="872" y="164" width="92" height="30" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="918.0" y="183.0" font-size="10.8" fill="#343a40" text-anchor="middle">반드시 1개</text>
+  <rect x="566" y="194" width="96" height="30" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="614.0" y="213.0" font-size="10.8" fill="#343a40" text-anchor="middle">참조 무결성</text>
+  <rect x="662" y="194" width="86" height="30" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="705.0" y="213.0" font-size="10.8" fill="#343a40" text-anchor="middle">외래키(FK)</text>
+  <rect x="748" y="194" width="62" height="30" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="779.0" y="213.0" font-size="10.8" fill="#343a40" text-anchor="middle">허용 ✅</text>
+  <rect x="810" y="194" width="62" height="30" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="841.0" y="213.0" font-size="10.8" fill="#343a40" text-anchor="middle">허용 ✅</text>
+  <rect x="872" y="194" width="92" height="30" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="918.0" y="213.0" font-size="10.8" fill="#343a40" text-anchor="middle">0 ~ 여러 개</text>
+  <rect x="566" y="224" width="96" height="30" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="614.0" y="243.0" font-size="10.8" fill="#343a40" text-anchor="middle">UNIQUE (참고)</text>
+  <rect x="662" y="224" width="86" height="30" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="705.0" y="243.0" font-size="10.8" fill="#343a40" text-anchor="middle">고유 속성</text>
+  <rect x="748" y="224" width="62" height="30" fill="#fff5f5" stroke="#ced4da" stroke-width="1"/>
+  <text x="779.0" y="243.0" font-size="10.8" fill="#e03131" text-anchor="middle" font-weight="bold">불가 ❌</text>
+  <rect x="810" y="224" width="62" height="30" fill="#ebfbee" stroke="#ced4da" stroke-width="1"/>
+  <text x="841.0" y="243.0" font-size="10.8" fill="#2f9e44" text-anchor="middle" font-weight="bold">허용 ✅</text>
+  <rect x="872" y="224" width="92" height="30" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="918.0" y="243.0" font-size="10.8" fill="#343a40" text-anchor="middle">0 ~ 여러 개</text>
+  <rect x="566" y="270" width="398" height="126" rx="8" fill="#fff9db" stroke="#fcc419" stroke-width="1.5"/>
+  <text x="765" y="290" font-size="12" fill="#343a40" text-anchor="middle" font-weight="bold">연산 수행 시 선후관계 &amp; 내부 동작 (시험 핵심 ★)</text>
+  <text x="578" y="312" font-size="11" fill="#343a40" text-anchor="start">• 삽입(INSERT): 부모(학과) 먼저 삽입 → 자식(학생) 삽입 가능</text>
+  <text x="578" y="331" font-size="10.5" fill="#e03131" text-anchor="start">  (부모에 없는 학과코드 3001로 학생 삽입 시 즉시 거부 ❌)</text>
+  <text x="578" y="351" font-size="11" fill="#343a40" text-anchor="start">• 삭제(DELETE): 자식은 즉시 삭제 OK / 부모는 참조 확인 필수</text>
+  <text x="578" y="371" font-size="11" fill="#1c7ed6" text-anchor="start" font-weight="bold">• 수정(UPDATE): 내부적으로 [삭제 → 삽입] 연속 수행과 동일!</text>
+  <text x="578" y="388" font-size="10.5" fill="#6c757d" text-anchor="start">  (삭제 옵션 검사 후 통과하면 삽입 제약조건 검사)</text>
+  <rect x="20" y="426" width="960" height="174" rx="10" fill="#f8f9fa" stroke="#343a40" stroke-width="1.5"/>
+  <text x="500" y="450" font-size="14" fill="#343a40" text-anchor="middle" font-weight="bold">부모 릴레이션 튜플 삭제·수정 시 참조 무결성 4가지 처리 옵션 (ON DELETE / ON UPDATE)</text>
+  <text x="500" y="469" font-size="11" fill="#6c757d" text-anchor="middle">예: 학과(부모)에서 학과코드 '1001(컴퓨터학과)'를 삭제할 때, 이를 참조 중인 학생(자식: 501 박지성, 502 추신수)의 처리 방법</text>
+  <rect x="38" y="484" width="218" height="102" rx="8" fill="#fff5f5" stroke="#e03131" stroke-width="1.8"/>
+  <text x="147.0" y="506" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace">① RESTRICT (NO ACTION)</text>
+  <text x="147.0" y="528" font-size="11.5" fill="#343a40" text-anchor="middle" font-weight="bold">즉시 작업 중지 (거부)</text>
+  <text x="147.0" y="550" font-size="10.5" fill="#343a40" text-anchor="middle">자식이 참조 중이면 부모 삭제 금지</text>
+  <text x="147.0" y="571" font-size="10" fill="#6c757d" text-anchor="middle">기본(안전) 전략</text>
+  <rect x="272" y="484" width="218" height="102" rx="8" fill="#fff4e6" stroke="#e8590c" stroke-width="1.8"/>
+  <text x="381.0" y="506" font-size="12" fill="#e8590c" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace">② CASCADE</text>
+  <text x="381.0" y="528" font-size="11.5" fill="#343a40" text-anchor="middle" font-weight="bold">자식 관련 튜플 연쇄 삭제</text>
+  <text x="381.0" y="550" font-size="10.5" fill="#343a40" text-anchor="middle">학과 1001 삭제 → 소속 학생도 삭제</text>
+  <text x="381.0" y="571" font-size="10" fill="#6c757d" text-anchor="middle">강한 종속 관계 (주문-주문상세)</text>
+  <rect x="506" y="484" width="218" height="102" rx="8" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.8"/>
+  <text x="615.0" y="506" font-size="12" fill="#1c7ed6" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace">③ SET NULL</text>
+  <text x="615.0" y="528" font-size="11.5" fill="#343a40" text-anchor="middle" font-weight="bold">자식 외래키를 NULL로 변경</text>
+  <text x="615.0" y="550" font-size="10.5" fill="#343a40" text-anchor="middle">학과 1001 삭제 → 학과코드 = NULL</text>
+  <text x="615.0" y="571" font-size="10" fill="#6c757d" text-anchor="middle">FK가 NOT NULL/PK면 불가</text>
+  <rect x="740" y="484" width="222" height="102" rx="8" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.8"/>
+  <text x="851.0" y="506" font-size="12" fill="#2f9e44" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace">④ SET DEFAULT</text>
+  <text x="851.0" y="528" font-size="11.5" fill="#343a40" text-anchor="middle" font-weight="bold">미리 지정한 기본값으로 변경</text>
+  <text x="851.0" y="550" font-size="10.5" fill="#343a40" text-anchor="middle">학과 1001 삭제 → 예: '0000(미배정)'</text>
+  <text x="851.0" y="571" font-size="10" fill="#6c757d" text-anchor="middle">기본값이 부모 PK에 존재해야 함</text>
+</svg>

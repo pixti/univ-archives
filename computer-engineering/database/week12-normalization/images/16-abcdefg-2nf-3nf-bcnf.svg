@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" width="1000" height="800" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>정규화의 기본적 이해: R(A, B, C, D, E, F, G)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="500" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">정규화의 기본적 이해: R(A, B, C, D, E, F, G)</text>
+<text x="500" y="51" text-anchor="middle" font-size="12.5" fill="#495057">주황 = 기본키. 결정자는 남기고(외래키) 종속자만 옮긴다</text>
+<rect x="15" y="66" width="970" height="168" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="15" y="248" width="970" height="173" rx="10" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<rect x="15" y="430" width="970" height="173" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="15" y="612" width="970" height="173" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="29" y="88" font-size="14" text-anchor="start" fill="#212529" font-weight="700">시작: 함수 종속 B→C, E→F, D→A가 섞여 있다</text>
+<text x="29" y="270" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">2NF: 일반 속성 C가 기본키의 일부 B에 종속 (부분 함수 종속)</text>
+<text x="29" y="452" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">3NF: 일반 속성 F가 일반 속성 E에 종속 (이행 함수 종속)</text>
+<text x="29" y="634" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">BCNF: 기본키의 일부 A가 일반 속성 D에 종속</text>
+<rect x="40" y="100" width="44" height="34" rx="0" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<text x="62" y="122.4" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">A</text>
+<rect x="84" y="100" width="44" height="34" rx="0" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<text x="106" y="122.4" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">B</text>
+<rect x="128" y="100" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="150" y="122.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">C</text>
+<rect x="172" y="100" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="194" y="122.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">D</text>
+<rect x="216" y="100" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="238" y="122.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">E</text>
+<rect x="260" y="100" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="282" y="122.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">F</text>
+<rect x="304" y="100" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="326" y="122.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">G</text>
+<polyline points="106,134 106,154 150,154 150,136" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<text x="128" y="170" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">B → C</text>
+<polyline points="238,134 238,154 282,154 282,136" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<text x="260" y="170" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">E → F</text>
+<polyline points="194,134 194,192 62,192 62,136" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)"/>
+<text x="128" y="208" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">D → A</text>
+<rect x="480" y="98" width="480" height="66.375" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="490" y="117.125" font-size="12.5" text-anchor="start" fill="#212529">기본키 {A, B}, 일반 속성 C, D, E, F, G</text>
+<text x="490" y="135.25" font-size="12.5" text-anchor="start" fill="#212529">모든 일반 속성은 {A, B}에 종속된다</text>
+<text x="490" y="153.375" font-size="12.5" text-anchor="start" fill="#212529">일반 속성 문제 → 2NF, 3NF   /   기본키 속성 문제 → BCNF</text>
+<rect x="40" y="285" width="44" height="34" rx="0" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<text x="62" y="307.4" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">A</text>
+<rect x="84" y="285" width="44" height="34" rx="0" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<text x="106" y="307.4" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">B</text>
+<rect x="128" y="285" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="150" y="307.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">C</text>
+<rect x="172" y="285" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="194" y="307.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">D</text>
+<rect x="216" y="285" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="238" y="307.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">E</text>
+<rect x="260" y="285" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="282" y="307.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">F</text>
+<rect x="304" y="285" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="326" y="307.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">G</text>
+<polyline points="106,319 106,339 150,339 150,321" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<text x="128" y="355" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">B → C</text>
+<polyline points="370,302 430,302" fill="none" stroke="#1c7ed6" stroke-width="4" marker-end="url(#a1c7ed6)"/>
+<rect x="460" y="285" width="44" height="34" rx="0" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<text x="482" y="307.4" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">A</text>
+<rect x="504" y="285" width="44" height="34" rx="0" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<text x="526" y="307.4" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">B</text>
+<rect x="548" y="285" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="570" y="307.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">D</text>
+<rect x="592" y="285" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="614" y="307.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">E</text>
+<rect x="636" y="285" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="658" y="307.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">F</text>
+<rect x="680" y="285" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="702" y="307.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">G</text>
+<rect x="780" y="285" width="44" height="34" rx="0" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<text x="802" y="307.4" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">B</text>
+<rect x="824" y="285" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="846" y="307.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">C</text>
+<text x="460" y="362" font-size="13" text-anchor="start" fill="#495057">결정자 B는 외래키로 남기고 C를 제거</text>
+<rect x="40" y="467" width="44" height="34" rx="0" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<text x="62" y="489.4" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">A</text>
+<rect x="84" y="467" width="44" height="34" rx="0" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<text x="106" y="489.4" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">B</text>
+<rect x="128" y="467" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="150" y="489.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">D</text>
+<rect x="172" y="467" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="194" y="489.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">E</text>
+<rect x="216" y="467" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="238" y="489.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">F</text>
+<rect x="260" y="467" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="282" y="489.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">G</text>
+<polyline points="194,501 194,521 238,521 238,503" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<text x="216" y="537" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">E → F</text>
+<polyline points="370,484 430,484" fill="none" stroke="#1c7ed6" stroke-width="4" marker-end="url(#a1c7ed6)"/>
+<rect x="460" y="467" width="44" height="34" rx="0" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<text x="482" y="489.4" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">A</text>
+<rect x="504" y="467" width="44" height="34" rx="0" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<text x="526" y="489.4" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">B</text>
+<rect x="548" y="467" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="570" y="489.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">D</text>
+<rect x="592" y="467" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="614" y="489.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">E</text>
+<rect x="636" y="467" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="658" y="489.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">G</text>
+<rect x="740" y="467" width="44" height="34" rx="0" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<text x="762" y="489.4" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">E</text>
+<rect x="784" y="467" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="806" y="489.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">F</text>
+<rect x="860" y="467" width="44" height="34" rx="0" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<text x="882" y="489.4" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">B</text>
+<rect x="904" y="467" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="926" y="489.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">C</text>
+<text x="460" y="544" font-size="13" text-anchor="start" fill="#495057">결정자 E는 외래키로 남기고 F를 제거</text>
+<rect x="40" y="649" width="44" height="34" rx="0" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<text x="62" y="671.4" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">A</text>
+<rect x="84" y="649" width="44" height="34" rx="0" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<text x="106" y="671.4" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">B</text>
+<rect x="128" y="649" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="150" y="671.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">D</text>
+<rect x="172" y="649" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="194" y="671.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">E</text>
+<rect x="216" y="649" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="238" y="671.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">G</text>
+<polyline points="150,683 150,703 62,703 62,685" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<text x="106" y="719" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">D → A</text>
+<polyline points="370,666 430,666" fill="none" stroke="#1c7ed6" stroke-width="4" marker-end="url(#a1c7ed6)"/>
+<rect x="460" y="649" width="44" height="34" rx="0" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<text x="482" y="671.4" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">B</text>
+<rect x="504" y="649" width="44" height="34" rx="0" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<text x="526" y="671.4" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">D</text>
+<rect x="548" y="649" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="570" y="671.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">E</text>
+<rect x="592" y="649" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="614" y="671.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">G</text>
+<rect x="660" y="649" width="44" height="34" rx="0" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<text x="682" y="671.4" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">D</text>
+<rect x="704" y="649" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="726" y="671.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">A</text>
+<rect x="770" y="649" width="44" height="34" rx="0" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<text x="792" y="671.4" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">E</text>
+<rect x="814" y="649" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="836" y="671.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">F</text>
+<rect x="880" y="649" width="44" height="34" rx="0" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<text x="902" y="671.4" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">B</text>
+<rect x="924" y="649" width="44" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="946" y="671.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">C</text>
+<text x="460" y="712" font-size="13" text-anchor="start" fill="#495057">결정자 D는 외래키로 남기고 A를 제거</text>
+<text x="460" y="729.55" font-size="13" text-anchor="start" fill="#495057">A가 빠졌으므로 새 기본키는 {B, D}: D→A이므로 {B, D} → {A, B} → E, G</text>
+</svg>

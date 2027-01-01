@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>마당서점으로 보는 데이터 모델링 3단계</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">마당서점으로 보는 데이터 모델링 3단계</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">개념적 모델링 → 논리적 모델링 → 물리적 모델링</text>
+<rect x="15" y="64" width="930" height="210" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<polyline points="200,145 95,205" fill="none" stroke="#495057" stroke-width="1.3"/>
+<polyline points="200,145 200,205" fill="none" stroke="#495057" stroke-width="1.3"/>
+<polyline points="200,145 305,205" fill="none" stroke="#495057" stroke-width="1.3"/>
+<polyline points="480,153 480,205" fill="none" stroke="#495057" stroke-width="1.3"/>
+<polyline points="760,145 655,205" fill="none" stroke="#495057" stroke-width="1.3"/>
+<polyline points="760,145 760,205" fill="none" stroke="#495057" stroke-width="1.3"/>
+<polyline points="760,145 865,205" fill="none" stroke="#495057" stroke-width="1.3"/>
+<rect x="15" y="304" width="930" height="110" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="15" y="444" width="930" height="165" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="29" y="86" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">① 개념적 모델링: ER 다이어그램</text>
+<rect x="140" y="105" width="120" height="40" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="200" y="130.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">도서</text>
+<rect x="700" y="105" width="120" height="40" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="760" y="130.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">고객</text>
+<polygon points="405,125 480,97 555,125 480,153" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="480" y="130.04" font-size="14" text-anchor="middle" fill="#212529">주문</text>
+<polyline points="260,125 405,125" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="555,125 700,125" fill="none" stroke="#495057" stroke-width="1.6"/>
+<ellipse cx="95" cy="225" rx="48" ry="22" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="95" y="229.68" font-size="13" text-anchor="middle" fill="#212529">도서이름</text>
+<ellipse cx="200" cy="225" rx="48" ry="22" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="200" y="229.68" font-size="13" text-anchor="middle" fill="#212529">출판사</text>
+<ellipse cx="305" cy="225" rx="48" ry="22" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="305" y="229.68" font-size="13" text-anchor="middle" fill="#212529">도서단가</text>
+<ellipse cx="480" cy="225" rx="48" ry="22" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="480" y="229.68" font-size="13" text-anchor="middle" fill="#212529">주문일자</text>
+<ellipse cx="655" cy="225" rx="48" ry="22" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="655" y="229.68" font-size="13" text-anchor="middle" fill="#212529">고객이름</text>
+<ellipse cx="760" cy="225" rx="48" ry="22" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="760" y="229.68" font-size="13" text-anchor="middle" fill="#212529">주소</text>
+<ellipse cx="865" cy="225" rx="48" ry="22" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="865" y="229.68" font-size="13" text-anchor="middle" fill="#212529">전화번호</text>
+<polyline points="480,276 480,300" fill="none" stroke="#1c7ed6" stroke-width="4" marker-end="url(#a1c7ed6)"/>
+<text x="29" y="326" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">② 논리적 모델링: 릴레이션 스키마</text>
+<text x="35" y="350" font-size="14" text-anchor="start" fill="#212529">도서(도서번호(PK), 도서이름, 출판사, 도서단가)</text>
+<text x="35" y="373" font-size="14" text-anchor="start" fill="#212529">고객(고객번호(PK), 고객이름, 주소, 전화번호)</text>
+<text x="35" y="396" font-size="14" text-anchor="start" fill="#212529">주문(주문번호(PK), 고객번호(FK), 도서번호(FK), 주문일자, 주문금액)</text>
+<polyline points="480,416 480,440" fill="none" stroke="#1c7ed6" stroke-width="4" marker-end="url(#a1c7ed6)"/>
+<text x="29" y="466" font-size="14" text-anchor="start" fill="#e8590c" font-weight="700">③ 물리적 모델링: DBMS에 테이블 생성</text>
+<rect x="30" y="475" width="285" height="101" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="40" y="494.6" font-size="12" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">CREATE TABLE Book (</text>
+<text x="40" y="512" font-size="12" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">  bookid    INT PRIMARY KEY,</text>
+<text x="40" y="529.4" font-size="12" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">  bookname  VARCHAR(40),</text>
+<text x="40" y="546.8" font-size="12" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">  publisher VARCHAR(40),</text>
+<text x="40" y="564.2" font-size="12" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">  price     INT );</text>
+<rect x="325" y="475" width="285" height="101" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="335" y="494.6" font-size="12" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">CREATE TABLE Customer (</text>
+<text x="335" y="512" font-size="12" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">  custid  INT PRIMARY KEY,</text>
+<text x="335" y="529.4" font-size="12" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">  name    VARCHAR(40),</text>
+<text x="335" y="546.8" font-size="12" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">  address VARCHAR(40),</text>
+<text x="335" y="564.2" font-size="12" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">  phone   VARCHAR(30) );</text>
+<rect x="620" y="475" width="312" height="97.375" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="630" y="494.075" font-size="11.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">CREATE TABLE Orders (</text>
+<text x="630" y="510.75" font-size="11.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">  orderid INT PRIMARY KEY,</text>
+<text x="630" y="527.425" font-size="11.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">  custid  INT REFERENCES Customer(custid),</text>
+<text x="630" y="544.1" font-size="11.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">  bookid  INT REFERENCES Book(bookid),</text>
+<text x="630" y="560.775" font-size="11.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">  orderdate DATE, saleprice INT );</text>
+</svg>

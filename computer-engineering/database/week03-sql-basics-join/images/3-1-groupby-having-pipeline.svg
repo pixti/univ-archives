@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 640" width="1140" height="640">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <marker id="arr-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e8590c"/>
+    </marker>
+    <marker id="arr-p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ae3ec9"/>
+    </marker>
+    <style>
+      .t-title { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 20px; font-weight: 700; fill: #212529; }
+      .t-sub { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 13px; fill: #495057; }
+      .t-wh { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 12.5px; font-weight: 700; fill: #ffffff; }
+      .t-b { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 12px; font-weight: 700; fill: #212529; }
+      .t-n { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 11px; fill: #343a40; }
+      .t-code { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 11.5px; font-weight: 700; fill: #1c7ed6; }
+      .t-ok { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 11.5px; font-weight: 700; fill: #2f9e44; }
+      .t-no { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 11.5px; font-weight: 700; fill: #e03131; }
+    </style>
+  </defs>
+
+  <text x="28" y="34" class="t-title">GROUP BY 그룹핑 · HAVING 필터링 단계별 파이프라인 (질의 3-20 추적) ★</text>
+  <text x="28" y="54" class="t-sub">질의: 가격이 8,000원 이상인 도서를 구매한 고객에 대하여 고객별 주문 도서의 총 수량을 구하시오. (단, 두 권 이상 구매한 고객만)</text>
+  <line x1="28" y1="66" x2="1112" y2="66" stroke="#dee2e6" stroke-width="1.5"/>
+
+  <!-- Query Banner -->
+  <rect x="28" y="78" width="1084" height="44" rx="8" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+  <text x="46" y="105" class="t-code" style="fill:#212529;font-size:13px">
+    <tspan fill="#e03131">SELECT</tspan> custid, COUNT(*) AS 도서수량  <tspan fill="#1c7ed6">FROM</tspan> Orders  <tspan fill="#2f9e44">WHERE</tspan> saleprice &gt;= 8000  <tspan fill="#e8590c">GROUP BY</tspan> custid  <tspan fill="#ae3ec9">HAVING</tspan> COUNT(*) &gt;= 2;
+  </text>
+
+  <!-- Stage 1: FROM Orders + WHERE saleprice >= 8000 -->
+  <rect x="28" y="138" width="276" height="278" rx="9" fill="#f8f9fa" stroke="#2f9e44" stroke-width="2"/>
+  <rect x="28" y="138" width="276" height="30" rx="7" fill="#2f9e44"/>
+  <text x="166" y="158" text-anchor="middle" class="t-wh">①② FROM + WHERE (행 필터링)</text>
+  <text x="40" y="185" class="t-n"><tspan font-weight="700" fill="#2f9e44">saleprice &gt;= 8000</tspan> (10행 → 7행 통과)</text>
+
+  <rect x="38" y="194" width="256" height="212" fill="#ffffff" stroke="#ced4da"/>
+  <rect x="39" y="195" width="254" height="20" fill="#e9ecef"/>
+  <text x="72" y="209" text-anchor="middle" class="t-b">orderid</text>
+  <text x="134" y="209" text-anchor="middle" class="t-b">custid</text>
+  <text x="218" y="209" text-anchor="middle" class="t-b">saleprice</text>
+
+  <!-- 10 rows with strikeout on <8000 -->
+  <text x="72" y="229" text-anchor="middle" class="t-no" text-decoration="line-through">1</text>
+  <text x="134" y="229" text-anchor="middle" class="t-no" text-decoration="line-through">1</text>
+  <text x="218" y="229" text-anchor="middle" class="t-no" text-decoration="line-through">6,000 (탈락)</text>
+
+  <rect x="39" y="234" width="254" height="19" fill="#ebfbee"/>
+  <text x="72" y="247" text-anchor="middle" class="t-n">2</text><text x="134" y="247" text-anchor="middle" class="t-b" style="fill:#1c7ed6">1</text><text x="218" y="247" text-anchor="middle" class="t-ok">21,000 ✓</text>
+
+  <rect x="39" y="253" width="254" height="19" fill="#ebfbee"/>
+  <text x="72" y="266" text-anchor="middle" class="t-n">3</text><text x="134" y="266" text-anchor="middle" class="t-b" style="fill:#ae3ec9">2</text><text x="218" y="266" text-anchor="middle" class="t-ok">8,000 ✓</text>
+
+  <text x="72" y="285" text-anchor="middle" class="t-no" text-decoration="line-through">4</text>
+  <text x="134" y="285" text-anchor="middle" class="t-no" text-decoration="line-through">3</text>
+  <text x="218" y="285" text-anchor="middle" class="t-no" text-decoration="line-through">6,000 (탈락)</text>
+
+  <rect x="39" y="290" width="254" height="19" fill="#ebfbee"/>
+  <text x="72" y="303" text-anchor="middle" class="t-n">5</text><text x="134" y="303" text-anchor="middle" class="t-b" style="fill:#e8590c">4</text><text x="218" y="303" text-anchor="middle" class="t-ok">20,000 ✓</text>
+
+  <rect x="39" y="309" width="254" height="19" fill="#ebfbee"/>
+  <text x="72" y="322" text-anchor="middle" class="t-n">6</text><text x="134" y="322" text-anchor="middle" class="t-b" style="fill:#1c7ed6">1</text><text x="218" y="322" text-anchor="middle" class="t-ok">12,000 ✓</text>
+
+  <rect x="39" y="328" width="254" height="19" fill="#ebfbee"/>
+  <text x="72" y="341" text-anchor="middle" class="t-n">7</text><text x="134" y="341" text-anchor="middle" class="t-b" style="fill:#e8590c">4</text><text x="218" y="341" text-anchor="middle" class="t-ok">13,000 ✓</text>
+
+  <rect x="39" y="347" width="254" height="19" fill="#ebfbee"/>
+  <text x="72" y="360" text-anchor="middle" class="t-n">8</text><text x="134" y="360" text-anchor="middle" class="t-b" style="fill:#2f9e44">3</text><text x="218" y="360" text-anchor="middle" class="t-ok">12,000 ✓</text>
+
+  <text x="72" y="379" text-anchor="middle" class="t-no" text-decoration="line-through">9</text>
+  <text x="134" y="379" text-anchor="middle" class="t-no" text-decoration="line-through">2</text>
+  <text x="218" y="379" text-anchor="middle" class="t-no" text-decoration="line-through">7,000 (탈락)</text>
+
+  <rect x="39" y="384" width="254" height="19" fill="#ebfbee"/>
+  <text x="72" y="397" text-anchor="middle" class="t-n">10</text><text x="134" y="397" text-anchor="middle" class="t-b" style="fill:#2f9e44">3</text><text x="218" y="397" text-anchor="middle" class="t-ok">13,000 ✓</text>
+
+  <line x1="304" y1="276" x2="332" y2="276" stroke="#e8590c" stroke-width="2.5" marker-end="url(#arr-o)"/>
+
+  <!-- Stage 2: GROUP BY custid -->
+  <rect x="336" y="138" width="268" height="278" rx="9" fill="#f8f9fa" stroke="#e8590c" stroke-width="2"/>
+  <rect x="336" y="138" width="268" height="30" rx="7" fill="#e8590c"/>
+  <text x="470" y="158" text-anchor="middle" class="t-wh">③ GROUP BY custid (버킷 분리)</text>
+  <text x="348" y="185" class="t-n">동일한 custid끼리 4개 그룹 생성</text>
+
+  <rect x="348" y="196" width="244" height="46" rx="6" fill="#e7f5ff" stroke="#1c7ed6"/>
+  <text x="360" y="214" class="t-b" style="fill:#1c7ed6">그룹 custid = 1 (2건)</text>
+  <text x="360" y="232" class="t-n">orderid 2 (21,000), orderid 6 (12,000)</text>
+
+  <rect x="348" y="250" width="244" height="46" rx="6" fill="#fff5f5" stroke="#e03131" stroke-dasharray="4,2"/>
+  <text x="360" y="268" class="t-b" style="fill:#e03131">그룹 custid = 2 (1건)</text>
+  <text x="360" y="286" class="t-n">orderid 3 (8,000) → 1건뿐!</text>
+
+  <rect x="348" y="304" width="244" height="46" rx="6" fill="#ebfbee" stroke="#2f9e44"/>
+  <text x="360" y="322" class="t-b" style="fill:#2f9e44">그룹 custid = 3 (2건)</text>
+  <text x="360" y="340" class="t-n">orderid 8 (12,000), orderid 10 (13,000)</text>
+
+  <rect x="348" y="358" width="244" height="46" rx="6" fill="#fff4e6" stroke="#e8590c"/>
+  <text x="360" y="376" class="t-b" style="fill:#e8590c">그룹 custid = 4 (2건)</text>
+  <text x="360" y="394" class="t-n">orderid 5 (20,000), orderid 7 (13,000)</text>
+
+  <line x1="604" y1="276" x2="632" y2="276" stroke="#ae3ec9" stroke-width="2.5" marker-end="url(#arr-p)"/>
+
+  <!-- Stage 3: HAVING COUNT(*) >= 2 -->
+  <rect x="636" y="138" width="234" height="278" rx="9" fill="#f8f9fa" stroke="#ae3ec9" stroke-width="2"/>
+  <rect x="636" y="138" width="234" height="30" rx="7" fill="#ae3ec9"/>
+  <text x="753" y="158" text-anchor="middle" class="t-wh">④ HAVING (그룹 필터링)</text>
+  <text x="648" y="185" class="t-n"><tspan font-weight="700" fill="#ae3ec9">COUNT(*) &gt;= 2</tspan> 검사</text>
+
+  <rect x="648" y="200" width="210" height="42" rx="6" fill="#ebfbee" stroke="#2f9e44"/>
+  <text x="660" y="218" class="t-ok">custid=1 : COUNT=2 ✅ 통과</text>
+  <text x="660" y="234" class="t-n">그룹 유지</text>
+
+  <rect x="648" y="252" width="210" height="42" rx="6" fill="#fff5f5" stroke="#e03131"/>
+  <text x="660" y="270" class="t-no">custid=2 : COUNT=1 ❌ 탈락</text>
+  <text x="660" y="286" class="t-n">2 미만 → 그룹 제거!</text>
+
+  <rect x="648" y="304" width="210" height="42" rx="6" fill="#ebfbee" stroke="#2f9e44"/>
+  <text x="660" y="322" class="t-ok">custid=3 : COUNT=2 ✅ 통과</text>
+  <text x="660" y="338" class="t-n">그룹 유지</text>
+
+  <rect x="648" y="356" width="210" height="42" rx="6" fill="#ebfbee" stroke="#2f9e44"/>
+  <text x="660" y="374" class="t-ok">custid=4 : COUNT=2 ✅ 통과</text>
+  <text x="660" y="390" class="t-n">그룹 유지</text>
+
+  <line x1="870" y1="276" x2="898" y2="276" stroke="#1c7ed6" stroke-width="2.5" marker-end="url(#arr-b)"/>
+
+  <!-- Stage 4: SELECT Output -->
+  <rect x="902" y="138" width="210" height="278" rx="9" fill="#f8f9fa" stroke="#e03131" stroke-width="2"/>
+  <rect x="902" y="138" width="210" height="30" rx="7" fill="#e03131"/>
+  <text x="1007" y="158" text-anchor="middle" class="t-wh">⑤ SELECT 최종 결과</text>
+  <text x="916" y="185" class="t-n">그룹당 1행씩 축약 반환 (3행)</text>
+
+  <rect x="916" y="200" width="182" height="114" rx="5" fill="#ffffff" stroke="#adb5bd"/>
+  <rect x="917" y="201" width="180" height="24" fill="#ffe3e3"/>
+  <text x="962" y="217" text-anchor="middle" class="t-b" style="fill:#e03131">CUSTID</text>
+  <text x="1050" y="217" text-anchor="middle" class="t-b" style="fill:#e03131">도서수량</text>
+  <text x="962" y="244" text-anchor="middle" class="t-code">1</text><text x="1050" y="244" text-anchor="middle" class="t-code">2</text>
+  <line x1="917" y1="254" x2="1097" y2="254" stroke="#e9ecef"/>
+  <text x="962" y="274" text-anchor="middle" class="t-code">3</text><text x="1050" y="274" text-anchor="middle" class="t-code">2</text>
+  <line x1="917" y1="284" x2="1097" y2="284" stroke="#e9ecef"/>
+  <text x="962" y="304" text-anchor="middle" class="t-code">4</text><text x="1050" y="304" text-anchor="middle" class="t-code">2</text>
+
+  <rect x="914" y="328" width="186" height="74" rx="6" fill="#fff3bf" stroke="#fab005"/>
+  <text x="924" y="347" class="t-b" style="fill:#e8590c">💡 WHERE vs HAVING</text>
+  <text x="924" y="365" class="t-n">• WHERE: 그룹 전 <tspan font-weight="700">행</tspan> 필터</text>
+  <text x="924" y="381" class="t-n">• HAVING: 그룹 후 <tspan font-weight="700">그룹</tspan> 필터</text>
+  <text x="924" y="396" class="t-no">• WHERE에 집계함수 ❌!</text>
+
+  <!-- Bottom Strip: GROUP BY Atomicity Rule + COUNT(*) vs COUNT(col) -->
+  <rect x="28" y="434" width="548" height="186" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="46" y="458" class="t-b" style="fill:#e03131;font-size:14px">⚠ GROUP BY 핵심 규칙: SELECT 절 컬럼 제약 (릴레이션 원자성)</text>
+  <text x="46" y="478" class="t-n">GROUP BY 사용 시, SELECT 절에는 <tspan font-weight="700" fill="#212529">① GROUP BY 기준 속성</tspan> 또는 <tspan font-weight="700" fill="#212529">② 집계함수</tspan>만 올 수 있다!</text>
+  <rect x="46" y="490" width="512" height="52" rx="6" fill="#fff5f5" stroke="#ffa8a8"/>
+  <text x="58" y="510" class="t-no">❌ SELECT custid, bookid, SUM(saleprice) FROM Orders GROUP BY custid;</text>
+  <text x="58" y="530" class="t-n">→ custid=1 그룹 안에 bookid가 {1, 2, 3} 3개! 한 셀에 여러 값 불가(원자성 위반 → ORA-00979 오류!)</text>
+  <rect x="46" y="550" width="512" height="54" rx="6" fill="#ebfbee" stroke="#8ce99a"/>
+  <text x="58" y="570" class="t-ok">✅ SELECT custid, COUNT(*), SUM(saleprice) FROM Orders GROUP BY custid;</text>
+  <text x="58" y="590" class="t-n">→ 각 그룹이 정확히 1개 스칼라 값으로 축약됨 (COUNT, SUM, AVG, MAX, MIN)</text>
+
+  <rect x="592" y="434" width="520" height="186" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="610" y="458" class="t-b" style="fill:#1c7ed6;font-size:14px">★ 집계함수 NULL 처리 &amp; COUNT(*) vs COUNT(컬럼) 차이</text>
+  <text x="610" y="478" class="t-n">모든 집계함수(SUM · AVG · MIN · MAX · COUNT(col))는 <tspan font-weight="700" fill="#e03131">NULL을 계산에서 제외</tspan>한다.</text>
+
+  <rect x="610" y="490" width="484" height="56" rx="6" fill="#ffffff" stroke="#74c0fc"/>
+  <text x="622" y="510" class="t-code">Customer 테이블 (5명 중 박세리 phone = NULL)</text>
+  <text x="622" y="530" class="t-n">• <tspan class="t-ok">COUNT(*)</tspan> = <tspan font-weight="700">5</tspan> (NULL 포함 전체 행 수)    • <tspan class="t-no">COUNT(phone)</tspan> = <tspan font-weight="700">4</tspan> (NULL 제외!)</text>
+
+  <rect x="610" y="554" width="484" height="50" rx="6" fill="#fff4e6" stroke="#ffd8a8"/>
+  <text x="622" y="573" class="t-b" style="fill:#e8590c">AVG(comm) 함정 (EMP 14명 중 4명만 comm 존재: 1400, 300, 0, 500)</text>
+  <text x="622" y="592" class="t-n">• <tspan class="t-code">AVG(comm)</tspan> = 2200/4 = <tspan font-weight="700">550</tspan>  vs  <tspan class="t-ok">AVG(NVL(comm, 0))</tspan> = 2200/14 ≈ <tspan font-weight="700">157.14</tspan></text>
+</svg>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400">
+  <defs>
+    <style>
+      .title { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 18px; font-weight: 700; fill: #1e293b; }
+      .subtitle { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 12.5px; fill: #475569; }
+      .white-b { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 13px; font-weight: 700; fill: #ffffff; }
+      .label-b { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 12.5px; font-weight: 700; fill: #1e293b; }
+      .small { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 11px; fill: #475569; }
+      .code { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 11.5px; fill: #0f172a; }
+      .code-b { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 11.5px; font-weight: 700; fill: #1c7ed6; }
+    </style>
+  </defs>
+
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="480" y="32" text-anchor="middle" class="title">부속질의(Subquery) 위치별 3대 유형: 스칼라 · 인라인 뷰 · 중첩 질의</text>
+  <text x="480" y="52" text-anchor="middle" class="subtitle">SQL 문의 어느 절(SELECT / FROM / WHERE)에 위치하느냐에 따라 반환 형태와 활용 목적이 달라짐</text>
+
+  <!-- Card 1: Scalar Subquery (SELECT) -->
+  <rect x="24" y="72" width="292" height="304" rx="10" fill="#f8fafc" stroke="#1c7ed6" stroke-width="1.6"/>
+  <rect x="24" y="72" width="292" height="32" rx="10" fill="#1c7ed6"/>
+  <rect x="24" y="94" width="292" height="10" fill="#1c7ed6"/>
+  <text x="170" y="93" text-anchor="middle" class="white-b">1. 스칼라 부속질의 (SELECT 절)</text>
+
+  <rect x="38" y="118" width="264" height="44" rx="6" fill="#e7f5ff" stroke="#74c0fc"/>
+  <text x="170" y="136" text-anchor="middle" class="label-b" style="fill:#1c7ed6">반환 형태: 단일 행 · 단일 열 (1×1 값)</text>
+  <text x="170" y="153" text-anchor="middle" class="small">마치 하나의 컬럼(또는 스칼라 함수)처럼 동작</text>
+
+  <rect x="38" y="174" width="264" height="106" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="48" y="193" class="code-b">SELECT</text>
+  <text x="58" y="210" class="code">(SELECT name FROM Customer cs</text>
+  <text x="58" y="226" class="code"> WHERE cs.custid = od.custid) name,</text>
+  <text x="58" y="242" class="code">SUM(saleprice) total</text>
+  <text x="48" y="258" class="code-b">FROM</text><text x="86" y="258" class="code">Orders od</text>
+  <text x="48" y="274" class="code-b">GROUP BY</text><text x="114" y="274" class="code">od.custid;</text>
+
+  <text x="40" y="302" class="label-b">주의사항</text>
+  <text x="40" y="320" class="small">• 결과가 2행 이상이면 오류 발생</text>
+  <text x="40" y="338" class="small">• 결과가 0행이면 NULL로 처리</text>
+  <text x="40" y="356" class="small">• 상관 부속질의로 조인 대체 가능</text>
+
+  <!-- Card 2: Inline View (FROM) -->
+  <rect x="334" y="72" width="292" height="304" rx="10" fill="#f8fafc" stroke="#2f9e44" stroke-width="1.6"/>
+  <rect x="334" y="72" width="292" height="32" rx="10" fill="#2f9e44"/>
+  <rect x="334" y="94" width="292" height="10" fill="#2f9e44"/>
+  <text x="480" y="93" text-anchor="middle" class="white-b">2. 인라인 뷰 (FROM 절)</text>
+
+  <rect x="348" y="118" width="264" height="44" rx="6" fill="#ebfbee" stroke="#8ce99a"/>
+  <text x="480" y="136" text-anchor="middle" class="label-b" style="fill:#2f9e44">반환 형태: 다중 행 · 다중 열 (가상 테이블)</text>
+  <text x="480" y="153" text-anchor="middle" class="small">실행 시점에만 임시 생성되는 1회성 뷰(View)</text>
+
+  <rect x="348" y="174" width="264" height="106" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="358" y="193" class="code" style="fill:#2f9e44;font-weight:700">SELECT</text><text x="410" y="193" class="code">*</text>
+  <text x="358" y="210" class="code" style="fill:#2f9e44;font-weight:700">FROM</text><text x="394" y="210" class="code">(</text>
+  <text x="372" y="226" class="code">SELECT * FROM Book</text>
+  <text x="372" y="242" class="code">ORDER BY price ASC</text>
+  <text x="358" y="258" class="code">) b</text>
+  <text x="358" y="274" class="code" style="fill:#2f9e44;font-weight:700">WHERE</text><text x="402" y="274" class="code">ROWNUM &lt;= 5;</text>
+
+  <text x="350" y="302" class="label-b">핵심 활용</text>
+  <text x="350" y="320" class="small">• ROWNUM Top-N 질의 시 선(先)정렬 필수!</text>
+  <text x="350" y="338" class="small">• 대용량 조인 전 대상 행을 먼저 축소</text>
+  <text x="350" y="356" class="small">• CREATE VIEW와 달리 DBMS에 영구 저장 X</text>
+
+  <!-- Card 3: Nested Subquery (WHERE) -->
+  <rect x="644" y="72" width="292" height="304" rx="10" fill="#f8fafc" stroke="#e8590c" stroke-width="1.6"/>
+  <rect x="644" y="72" width="292" height="32" rx="10" fill="#e8590c"/>
+  <rect x="644" y="94" width="292" height="10" fill="#e8590c"/>
+  <text x="790" y="93" text-anchor="middle" class="white-b">3. 중첩 질의 (WHERE 절)</text>
+
+  <rect x="658" y="118" width="264" height="44" rx="6" fill="#fff4e6" stroke="#ffc078"/>
+  <text x="790" y="136" text-anchor="middle" class="label-b" style="fill:#e8590c">반환 형태: 단일 값 또는 다중 행 집합</text>
+  <text x="790" y="153" text-anchor="middle" class="small">비교(=,&gt;), 집합(IN), 한정(ALL/ANY), EXISTS</text>
+
+  <rect x="658" y="174" width="264" height="106" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="668" y="193" class="code" style="fill:#e8590c;font-weight:700">SELECT</text><text x="720" y="193" class="code">orderid, saleprice</text>
+  <text x="668" y="210" class="code" style="fill:#e8590c;font-weight:700">FROM</text><text x="704" y="210" class="code">Orders</text>
+  <text x="668" y="226" class="code" style="fill:#e8590c;font-weight:700">WHERE</text><text x="712" y="226" class="code">saleprice &lt;= (</text>
+  <text x="680" y="242" class="code">SELECT AVG(saleprice)</text>
+  <text x="680" y="258" class="code">FROM Orders</text>
+  <text x="668" y="274" class="code">);</text>
+
+  <text x="660" y="302" class="label-b">연산자 매칭</text>
+  <text x="660" y="320" class="small">• 단일 행 반환: =, &lt;&gt;, &lt;, &lt;=, &gt;, &gt;=</text>
+  <text x="660" y="338" class="small">• 다중 행 반환: IN, NOT IN, ALL, SOME(ANY)</text>
+  <text x="660" y="356" class="small">• 존재 여부 판별: EXISTS, NOT EXISTS</text>
+</svg>

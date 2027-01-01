@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680" width="1000" height="680" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>종합 예: COMPANY 데이터베이스</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="500" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">종합 예: COMPANY 데이터베이스</text>
+<text x="500" y="51" text-anchor="middle" font-size="12.5" fill="#495057">약한 개체 · 복합 · 다중값 · 유도 속성 · 순환 관계가 모두 나타난다</text>
+<polyline points="290.673,256.44 457.754,211.686" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="289.327,251.417 456.408,206.663" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="562.246,211.686 724.327,255.101" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="563.592,206.663 725.673,250.078" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="290,274.286 439.307,284.95" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="580.878,287.544 725.185,277.236" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="580.508,282.357 724.815,272.049" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="790,289 790,327" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="787.4,383 787.4,421" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="792.6,383 792.6,421" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="274.302,291.398 497.699,385.08" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="276.313,286.602 499.71,380.285" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="601.658,412.498 729.589,432.967" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="602.48,407.364 730.411,427.833" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="247.273,289 403.435,460.778" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="427.4,528 427.4,564" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="432.6,528 432.6,564" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="195,289 120,438" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="235,289 222,437" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="178.178,166.356 220.5,251" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="99.8101,104.766 150.19,137.234" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="166.464,108.98 168.536,133.02" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="231.525,105.394 188.475,136.606" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="85.4647,218.988 176.167,251" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="79.7648,172.789 200.636,251" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="264.412,166.764 236.333,251" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="342.19,135.372 245.833,251" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="89.8971,263.407 170,267.176" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="701.504,119.558 778.824,251" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="695.314,179.618 770.095,251" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="790,157 790,251" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="882.747,201.448 815.706,251" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="510,259 510,260" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="584.225,359.46 565.153,376.943" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="707.341,506.128 766.25,459" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="793.938,503.011 791.188,459" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="880.393,505.741 816.125,459" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="284.629,642.293 376.716,606" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="366.812,637.92 404.925,606" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="444.958,635.11 436.269,606" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="545.605,638.418 475.448,606" fill="none" stroke="#495057" stroke-width="1.5"/>
+<rect x="170" y="251" width="120" height="38" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="230" y="274.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">EMPLOYEE</text>
+<rect x="725" y="251" width="130" height="38" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="790" y="274.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">DEPARTMENT</text>
+<rect x="730" y="421" width="120" height="38" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="790" y="444.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">PROJECT</text>
+<rect x="365" y="564" width="130" height="42" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="369" y="568" width="122" height="34" rx="0" fill="none" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="430" y="589.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">DEPENDENT</text>
+<polygon points="415,195 510,163 605,195 510,227" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="510" y="199.32" font-size="12" text-anchor="middle" fill="#212529">WORKS_FOR</text>
+<polygon points="425,290 510,260 595,290 510,320" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="510" y="294.32" font-size="12" text-anchor="middle" fill="#212529">MANAGES</text>
+<polygon points="705,355 790,327 875,355 790,383" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="790" y="359.32" font-size="12" text-anchor="middle" fill="#212529">CONTROLS</text>
+<polygon points="450,400 540,368 630,400 540,432" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="540" y="404.32" font-size="12" text-anchor="middle" fill="#212529">WORKS_ON</text>
+<polygon points="315,490 430,452 545,490 430,528" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<polygon points="324,490 430,457 536,490 430,523" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="430" y="494.32" font-size="12" text-anchor="middle" fill="#212529">DEPENDENTS_OF</text>
+<polygon points="70,455 170,421 270,455 170,489" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="170" y="459.32" font-size="12" text-anchor="middle" fill="#212529">SUPERVISION</text>
+<text x="297.105" y="246.304" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">N</text>
+<text x="717.88" y="245.021" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<text x="300.632" y="270.297" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<text x="714.368" y="270.654" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<text x="802.15" y="303.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<text x="802.375" y="415.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">N</text>
+<text x="297.737" y="291.731" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">M</text>
+<text x="721.632" y="423.907" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">N</text>
+<text x="271.801" y="303.637" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<text x="442.375" y="558.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">N</text>
+<text x="110" y="375" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">Supervisor</text>
+<text x="238" y="392" font-size="12.5" text-anchor="start" fill="#1c7ed6" font-weight="700">Supervisee</text>
+<text x="125" y="418" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<text x="238" y="418" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">N</text>
+<ellipse cx="170" cy="150" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="170" y="154.32" font-size="12" text-anchor="middle" fill="#212529">Name</text>
+<ellipse cx="80" cy="92" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="80" y="96.32" font-size="12" text-anchor="middle" fill="#212529">Fname</text>
+<ellipse cx="165" cy="92" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="165" y="96.32" font-size="12" text-anchor="middle" fill="#212529">Minit</text>
+<ellipse cx="250" cy="92" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="250" y="96.32" font-size="12" text-anchor="middle" fill="#212529">Lname</text>
+<ellipse cx="60" cy="210" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="60" y="214.32" font-size="12" text-anchor="middle" fill="#212529">Ssn</text>
+<line x1="49.68" y1="219" x2="70.32" y2="219" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="60" cy="160" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="60" y="164.32" font-size="12" text-anchor="middle" fill="#212529">Bdate</text>
+<ellipse cx="270" cy="150" rx="33.6265" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="270" y="154.32" font-size="12" text-anchor="middle" fill="#212529">Address</text>
+<ellipse cx="355" cy="120" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="355" y="124.32" font-size="12" text-anchor="middle" fill="#212529">Salary</text>
+<ellipse cx="60" cy="262" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="60" y="266.32" font-size="12" text-anchor="middle" fill="#212529">Sex</text>
+<ellipse cx="690" cy="100" rx="55" ry="20" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<ellipse cx="690" cy="100" rx="51" ry="16" fill="none" stroke="#868e96" stroke-width="1.4"/>
+<text x="690" y="104.32" font-size="12" text-anchor="middle" fill="#212529">Locations</text>
+<ellipse cx="680" cy="165" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="680" y="169.32" font-size="12" text-anchor="middle" fill="#212529">Name</text>
+<line x1="666.32" y1="174" x2="693.68" y2="174" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="790" cy="140" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="790" y="144.32" font-size="12" text-anchor="middle" fill="#212529">Number</text>
+<line x1="769.6" y1="149" x2="810.4" y2="149" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="905" cy="185" rx="88" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="905" y="189.32" font-size="12" text-anchor="middle" fill="#212529">Number_of_employees</text>
+<ellipse cx="510" cy="245" rx="42" ry="14" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="510" y="249.32" font-size="12" text-anchor="middle" fill="#212529">Start_date</text>
+<ellipse cx="600" cy="345" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="600" y="349.32" font-size="12" text-anchor="middle" fill="#212529">Hours</text>
+<ellipse cx="690" cy="520" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="690" y="524.32" font-size="12" text-anchor="middle" fill="#212529">Name</text>
+<line x1="676.32" y1="529" x2="703.68" y2="529" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="795" cy="520" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="795" y="524.32" font-size="12" text-anchor="middle" fill="#212529">Number</text>
+<line x1="774.6" y1="529" x2="815.4" y2="529" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="900" cy="520" rx="36.012" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="900" y="524.32" font-size="12" text-anchor="middle" fill="#212529">Location</text>
+<ellipse cx="260" cy="652" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="260" y="656.32" font-size="12" text-anchor="middle" fill="#212529">Name</text>
+<line x1="246.32" y1="661" x2="273.68" y2="661" stroke="#212529" stroke-width="1.3" stroke-dasharray="4 3"/>
+<ellipse cx="350" cy="652" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="350" y="656.32" font-size="12" text-anchor="middle" fill="#212529">Sex</text>
+<ellipse cx="450" cy="652" rx="44.3976" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="450" y="656.32" font-size="12" text-anchor="middle" fill="#212529">Birth_date</text>
+<ellipse cx="575" cy="652" rx="48.8795" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="575" y="656.32" font-size="12" text-anchor="middle" fill="#212529">Relationship</text>
+</svg>

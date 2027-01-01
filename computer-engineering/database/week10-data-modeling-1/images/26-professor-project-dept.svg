@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>관계 카디널리티 예: 교수 – 과제 – 학과</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">관계 카디널리티 예: 교수 – 과제 – 학과</text>
+<text x="450" y="51" text-anchor="middle" font-size="12.5" fill="#495057">마름모 안은 최대 카디널리티, 선 위는 (min, max)</text>
+<polyline points="305.125,191 409.876,146.894" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="490.124,146.894 594.875,191" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="320,210 365,210" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="535,210 580,210" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="238,229 176.247,282.332" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="176.247,327.668 238,381" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="283,229 348.901,283.44" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="348.901,326.56 283,381" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="103.606,140.491 217.25,191" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="110,210 200,210" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="234.818,121.864 254.571,191" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="68.3013,370.359 122.308,327.154" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="614.795,121.781 634.571,191" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="708.064,116.412 653.818,191" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="788.805,164.532 700,191.667" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="790.319,222.527 700,215" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="213.107,454.708 243.714,419" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="306.893,454.708 276.286,419" fill="none" stroke="#495057" stroke-width="1.5"/>
+<rect x="200" y="191" width="120" height="38" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="260" y="214.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Professor</text>
+<rect x="580" y="191" width="120" height="38" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="640" y="214.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Project</text>
+<rect x="200" y="381" width="120" height="38" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="260" y="404.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Dept</text>
+<polygon points="365,130 450,98 535,130 450,162" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="450" y="126.52" font-size="12" text-anchor="middle" fill="#212529">work-in</text>
+<text x="450" y="142.12" font-size="12" text-anchor="middle" fill="#212529">N:M</text>
+<polygon points="365,210 450,178 535,210 450,242" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="450" y="206.52" font-size="12" text-anchor="middle" fill="#212529">manage</text>
+<text x="450" y="222.12" font-size="12" text-anchor="middle" fill="#212529">1:N</text>
+<polygon points="60,305 150,273 240,305 150,337" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="150" y="301.52" font-size="12" text-anchor="middle" fill="#212529">work-dept</text>
+<text x="150" y="317.12" font-size="12" text-anchor="middle" fill="#212529">N:M</text>
+<polygon points="295,305 375,273 455,305 375,337" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="375" y="301.52" font-size="12" text-anchor="middle" fill="#212529">run</text>
+<text x="375" y="317.12" font-size="12" text-anchor="middle" fill="#212529">1:1</text>
+<text x="308.604" y="177.994" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">(0,n)</text>
+<text x="591.396" y="177.994" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">(1,n)</text>
+<text x="364" y="231.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">(0,n)</text>
+<text x="560" y="231.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">(1,1)</text>
+<text x="198.504" y="242.845" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">(1,n)</text>
+<text x="242.683" y="364.779" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">(0,n)</text>
+<text x="324.075" y="243.444" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">(0,1)</text>
+<text x="278.931" y="364.873" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">(1,1)</text>
+<ellipse cx="80" cy="130" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="80" y="134.32" font-size="12" text-anchor="middle" fill="#212529">ssn</text>
+<line x1="69.92" y1="139" x2="90.08" y2="139" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="80" cy="210" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="80" y="214.32" font-size="12" text-anchor="middle" fill="#212529">name</text>
+<ellipse cx="230" cy="105" rx="38.1084" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="230" y="109.32" font-size="12" text-anchor="middle" fill="#212529">specialty</text>
+<ellipse cx="50" cy="385" rx="36.012" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="50" y="389.32" font-size="12" text-anchor="middle" fill="#212529">pct_time</text>
+<ellipse cx="610" cy="105" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="610" y="109.32" font-size="12" text-anchor="middle" fill="#212529">pid</text>
+<line x1="601.3" y1="114" x2="618.7" y2="114" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="720" cy="100" rx="45.7711" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="720" y="104.32" font-size="12" text-anchor="middle" fill="#212529">start_date</text>
+<ellipse cx="820" cy="155" rx="37.6747" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="820" y="159.32" font-size="12" text-anchor="middle" fill="#212529">end_date</text>
+<ellipse cx="820" cy="225" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="820" y="229.32" font-size="12" text-anchor="middle" fill="#212529">budget</text>
+<ellipse cx="200" cy="470" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="200" y="474.32" font-size="12" text-anchor="middle" fill="#212529">dno</text>
+<line x1="189.92" y1="479" x2="210.08" y2="479" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="320" cy="470" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="320" y="474.32" font-size="12" text-anchor="middle" fill="#212529">dname</text>
+<rect x="500" y="290" width="380" height="84.5" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="510" y="309.125" font-size="12.5" text-anchor="start" fill="#212529">manage: 과제 하나는 반드시 교수 한 명이 관리 (1,1)</text>
+<text x="510" y="327.25" font-size="12.5" text-anchor="start" fill="#212529">work-in: 과제 하나에 교수가 한 명 이상 참여 (1,n)</text>
+<text x="510" y="345.375" font-size="12.5" text-anchor="start" fill="#212529">run: 학과마다 학과장이 반드시 한 명 (1,1)</text>
+<text x="510" y="363.5" font-size="12.5" text-anchor="start" fill="#212529">교수가 모두 학과장은 아니므로 교수 쪽은 (0,1)</text>
+</svg>

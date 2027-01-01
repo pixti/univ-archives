@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>최대 카디널리티 읽는 법</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">최대 카디널리티 읽는 법</text>
+<text x="450" y="51" text-anchor="middle" font-size="12.5" fill="#495057">한쪽 개체 하나에서 출발해 반대편 숫자를 읽는다</text>
+<rect x="20" y="62" width="860" height="154" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<polyline points="285,114 360,114" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="540,114 615,114" fill="none" stroke="#495057" stroke-width="1.5"/>
+<rect x="20" y="226" width="860" height="154" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<polyline points="285,278 360,278" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="540,278 615,278" fill="none" stroke="#495057" stroke-width="1.5"/>
+<rect x="20" y="390" width="860" height="154" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<polyline points="285,442 360,442" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="540,442 615,442" fill="none" stroke="#495057" stroke-width="1.5"/>
+<text x="34" y="84" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">일대일</text>
+<rect x="175" y="97" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="230" y="118.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">회원</text>
+<polygon points="360,114 450,84 540,114 450,144" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="450" y="118.32" font-size="12" text-anchor="middle" fill="#212529">작성</text>
+<rect x="615" y="97" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="670" y="118.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">게시글</text>
+<text x="345" y="105" font-size="16" text-anchor="middle" fill="#1c7ed6" font-weight="700">1</text>
+<text x="555" y="105" font-size="16" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<path d="M255 133 C320 186 490 186 548 122" fill="none" stroke="#e03131" stroke-width="1.6" marker-end="url(#ae03131)"/>
+<path d="M645 133 C580 186 410 186 352 122" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)"/>
+<text x="180" y="172" font-size="13" text-anchor="middle" fill="#e03131">한 명의 회원은</text>
+<text x="180" y="189.55" font-size="13" text-anchor="middle" fill="#e03131">한 개의 게시글만 작성할 수 있다</text>
+<text x="715" y="172" font-size="13" text-anchor="middle" fill="#1c7ed6">하나의 게시글은</text>
+<text x="715" y="189.55" font-size="13" text-anchor="middle" fill="#1c7ed6">한 명의 회원이 작성한다</text>
+<text x="34" y="248" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">일대다</text>
+<rect x="175" y="261" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="230" y="282.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">회원</text>
+<polygon points="360,278 450,248 540,278 450,308" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="450" y="282.32" font-size="12" text-anchor="middle" fill="#212529">작성</text>
+<rect x="615" y="261" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="670" y="282.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">게시글</text>
+<text x="345" y="269" font-size="16" text-anchor="middle" fill="#1c7ed6" font-weight="700">1</text>
+<text x="555" y="269" font-size="16" text-anchor="middle" fill="#e03131" font-weight="700">N</text>
+<path d="M255 297 C320 350 490 350 548 286" fill="none" stroke="#e03131" stroke-width="1.6" marker-end="url(#ae03131)"/>
+<path d="M645 297 C580 350 410 350 352 286" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)"/>
+<text x="180" y="336" font-size="13" text-anchor="middle" fill="#e03131">한 명의 회원은</text>
+<text x="180" y="353.55" font-size="13" text-anchor="middle" fill="#e03131">여러 개(N)의 게시글을 작성할 수 있다</text>
+<text x="715" y="336" font-size="13" text-anchor="middle" fill="#1c7ed6">하나의 게시글은</text>
+<text x="715" y="353.55" font-size="13" text-anchor="middle" fill="#1c7ed6">한 명의 회원이 작성한다</text>
+<text x="34" y="412" font-size="14" text-anchor="start" fill="#e8590c" font-weight="700">다대다</text>
+<rect x="175" y="425" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="230" y="446.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">회원</text>
+<polygon points="360,442 450,412 540,442 450,472" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="450" y="446.32" font-size="12" text-anchor="middle" fill="#212529">작성</text>
+<rect x="615" y="425" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="670" y="446.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">게시글</text>
+<text x="345" y="433" font-size="16" text-anchor="middle" fill="#1c7ed6" font-weight="700">M</text>
+<text x="555" y="433" font-size="16" text-anchor="middle" fill="#e03131" font-weight="700">N</text>
+<path d="M255 461 C320 514 490 514 548 450" fill="none" stroke="#e03131" stroke-width="1.6" marker-end="url(#ae03131)"/>
+<path d="M645 461 C580 514 410 514 352 450" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)"/>
+<text x="180" y="500" font-size="13" text-anchor="middle" fill="#e03131">한 명의 회원은</text>
+<text x="180" y="517.55" font-size="13" text-anchor="middle" fill="#e03131">여러 개(N)의 게시글을 작성할 수 있다</text>
+<text x="715" y="500" font-size="13" text-anchor="middle" fill="#1c7ed6">하나의 게시글은</text>
+<text x="715" y="517.55" font-size="13" text-anchor="middle" fill="#1c7ed6">여러 회원(M)이 작성할 수 있다</text>
+</svg>

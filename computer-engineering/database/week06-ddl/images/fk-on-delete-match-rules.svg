@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 580" width="980" height="580" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f9e44"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e8590c"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ae3ec9"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e03131"/>
+    </marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#495057"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <text x="490" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#212529">외래키(FK) 참조 무결성 옵션: ON DELETE 4종 &amp; 복합키 MATCH 규칙</text>
+  <text x="490" y="56" text-anchor="middle" font-size="13" fill="#495057">부모 Movies(ID=2, 'Winter') 삭제 시 자식 Actors(Mary, MovieID=2)의 변화 비교 [슬라이드 62~63]</text>
+
+  <!-- Initial State Banner -->
+  <rect x="25" y="74" width="930" height="68" rx="8" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+  <text x="45" y="98" font-size="13" font-weight="700" fill="#1864ab">초기 데이터 상태 → 실행 명령: <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#e03131">DELETE FROM Movies WHERE ID = 2;</tspan></text>
+  <text x="45" y="124" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">Movies: [(1,'Spring'), <tspan fill="#e03131" font-weight="700">(2,'Winter')</tspan>]    |    Actors: [(1,'Smith',NULL), (2,'Ted',1), <tspan fill="#e03131" font-weight="700">(3,'Mary',2)</tspan>]</text>
+
+  <!-- 4 ON DELETE Cards -->
+  <rect x="25" y="156" width="222" height="175" rx="10" fill="#fff5f5" stroke="#e03131" stroke-width="2"/>
+  <rect x="25" y="156" width="222" height="32" rx="10" fill="#e03131"/>
+  <rect x="25" y="176" width="222" height="12" fill="#e03131"/>
+  <text x="136" y="177" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">① RESTRICT (기본값)</text>
+  <text x="38" y="210" font-size="12" font-weight="700" fill="#c92a2a">❌ 삭제 불가 (오류 발생)</text>
+  <text x="38" y="232" font-size="11.5" fill="#212529">Mary가 ID=2를 참조 중</text>
+  <text x="38" y="250" font-size="11.5" fill="#212529">→ Movies, Actors 모두</text>
+  <text x="38" y="268" font-size="11.5" fill="#212529">  변경 없이 원본 유지</text>
+  <text x="38" y="302" font-size="11" fill="#495057">옵션 생략 시 자동 적용</text>
+
+  <rect x="261" y="156" width="222" height="175" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+  <rect x="261" y="156" width="222" height="32" rx="10" fill="#e8590c"/>
+  <rect x="261" y="176" width="222" height="12" fill="#e8590c"/>
+  <text x="372" y="177" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">② ON DELETE CASCADE</text>
+  <text x="274" y="210" font-size="12" font-weight="700" fill="#d9480f">연쇄 삭제 (부모+자식 삭제)</text>
+  <text x="274" y="234" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">Movies: (1,'Spring')</text>
+  <text x="274" y="256" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">Actors: (1,'Smith',NULL)</text>
+  <text x="274" y="274" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">        (2,'Ted',  1)</text>
+  <text x="274" y="294" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#e03131" text-decoration="line-through">        (3,'Mary', 2)</text>
+  <text x="274" y="316" font-size="11" fill="#495057">Mary 행 전체가 함께 제거</text>
+
+  <rect x="497" y="156" width="222" height="175" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+  <rect x="497" y="156" width="222" height="32" rx="10" fill="#1c7ed6"/>
+  <rect x="497" y="176" width="222" height="12" fill="#1c7ed6"/>
+  <text x="608" y="177" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">③ ON DELETE SET NULL</text>
+  <text x="510" y="210" font-size="12" font-weight="700" fill="#1864ab">자식 FK만 NULL 변경</text>
+  <text x="510" y="234" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">Movies: (1,'Spring')</text>
+  <text x="510" y="256" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">Actors: (1,'Smith',NULL)</text>
+  <text x="510" y="274" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">        (2,'Ted',  1)</text>
+  <text x="510" y="294" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#1864ab" font-weight="700">        (3,'Mary', NULL)</text>
+  <text x="510" y="316" font-size="11" fill="#495057">Mary 행 보존, FK가 NULL</text>
+
+  <rect x="733" y="156" width="222" height="175" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
+  <rect x="733" y="156" width="222" height="32" rx="10" fill="#2f9e44"/>
+  <rect x="733" y="176" width="222" height="12" fill="#2f9e44"/>
+  <text x="844" y="177" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">④ ON DELETE SET DEFAULT</text>
+  <text x="746" y="210" font-size="12" font-weight="700" fill="#2b8a3e">자식 FK를 DEFAULT(1)로</text>
+  <text x="746" y="234" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">Movies: (1,'Spring')</text>
+  <text x="746" y="256" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">Actors: (1,'Smith',NULL)</text>
+  <text x="746" y="274" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">        (2,'Ted',  1)</text>
+  <text x="746" y="294" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#2b8a3e" font-weight="700">        (3,'Mary', 1)</text>
+  <text x="746" y="316" font-size="11" fill="#495057">※ Oracle은 미지원(표준/SQLite)</text>
+
+  <!-- Note about ON UPDATE -->
+  <text x="25" y="354" font-size="12" font-weight="700" fill="#d9480f">💡 ON INSERT는 왜 없을까? 부모 행 추가는 자식에 무결성 영향을 주지 않음  |  Oracle은 ON UPDATE 미지원 (PK 불변 원칙)</text>
+
+  <!-- Bottom Section: Composite FK MATCH Rules -->
+  <rect x="25" y="370" width="930" height="190" rx="10" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="2"/>
+  <text x="45" y="396" font-size="14.5" font-weight="700" fill="#862e9c">복합 외래키 (A, B) INSERT/UPDATE 시 NULL 처리 규칙 — MATCH 옵션 [슬라이드 58~60]</text>
+
+  <rect x="43" y="410" width="894" height="134" rx="6" fill="#ffffff" stroke="#d0bfff"/>
+  <rect x="43" y="410" width="894" height="30" rx="6" fill="#ae3ec9"/>
+  <rect x="43" y="428" width="894" height="12" fill="#ae3ec9"/>
+  <text x="155" y="430" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">자식 입력값 (A, B)</text>
+  <text x="380" y="430" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">MATCH SIMPLE (표준 기본 · Oracle)</text>
+  <text x="615" y="430" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">MATCH FULL (부분 NULL 금지)</text>
+  <text x="830" y="430" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">MATCH PARTIAL</text>
+
+  <line x1="43" y1="466" x2="937" y2="466" stroke="#e9ecef"/>
+  <text x="155" y="458" text-anchor="middle" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#212529">(1, 2)</text>
+  <text x="380" y="458" text-anchor="middle" font-size="12" fill="#1864ab">검사 (부모에 (1,2) 존재해야 함)</text>
+  <text x="615" y="458" text-anchor="middle" font-size="12" fill="#1864ab">검사 (부모에 (1,2) 존재해야 함)</text>
+  <text x="830" y="458" text-anchor="middle" font-size="12" fill="#1864ab">(1,2) 검사</text>
+
+  <line x1="43" y1="492" x2="937" y2="492" stroke="#e9ecef"/>
+  <text x="155" y="484" text-anchor="middle" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#212529">(NULL, NULL)</text>
+  <text x="380" y="484" text-anchor="middle" font-size="12" fill="#2b8a3e">✅ 허용 (검사 안 함)</text>
+  <text x="615" y="484" text-anchor="middle" font-size="12" fill="#2b8a3e">✅ 허용 (검사 안 함)</text>
+  <text x="830" y="484" text-anchor="middle" font-size="12" fill="#2b8a3e">✅ 허용</text>
+
+  <line x1="43" y1="518" x2="937" y2="518" stroke="#e9ecef"/>
+  <text x="155" y="510" text-anchor="middle" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#212529">(1, NULL)</text>
+  <text x="380" y="510" text-anchor="middle" font-size="12" fill="#2b8a3e">✅ 허용 (NULL 포함 → 검사 안 함)</text>
+  <text x="615" y="510" text-anchor="middle" font-size="12" font-weight="700" fill="#e03131">❌ 오류 (부분 NULL 불가)</text>
+  <text x="830" y="510" text-anchor="middle" font-size="12" fill="#d9480f">A=1만 부모 검사</text>
+
+  <text x="155" y="536" text-anchor="middle" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#212529">(NULL, 2)</text>
+  <text x="380" y="536" text-anchor="middle" font-size="12" fill="#2b8a3e">✅ 허용 (NULL 포함 → 검사 안 함)</text>
+  <text x="615" y="536" text-anchor="middle" font-size="12" font-weight="700" fill="#e03131">❌ 오류 (부분 NULL 불가)</text>
+  <text x="830" y="536" text-anchor="middle" font-size="12" fill="#d9480f">B=2만 부모 검사</text>
+
+</svg>

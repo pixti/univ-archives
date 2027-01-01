@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 560" width="980" height="560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>부속질의가 실행되는 순서</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="490" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">부속질의가 실행되는 순서</text>
+<text x="490" y="51" text-anchor="middle" font-size="12.5" fill="#495057">안쪽 질의의 결과를 먼저 구하고, 그 결과로 바깥쪽 질의의 조건을 판정한다</text>
+<rect x="15" y="64" width="950" height="205" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="15" y="280" width="950" height="265" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="29" y="86" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">1.(7) 박지성이 구매하지 않은 도서: NOT IN</text>
+<text x="40" y="108" font-size="13" text-anchor="start" fill="#212529" font-weight="700">① 부속질의 결과</text>
+<rect x="40" y="115" width="90" height="28" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="85" y="133.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">bookid</text>
+<rect x="40" y="143" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="85" y="161.86" font-size="13.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="40" y="171" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="85" y="189.86" font-size="13.5" text-anchor="middle" fill="#212529">3</text>
+<rect x="40" y="199" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="85" y="217.86" font-size="13.5" text-anchor="middle" fill="#212529">2</text>
+<polyline points="145,170 210,170" fill="none" stroke="#1c7ed6" stroke-width="3" marker-end="url(#a1c7ed6)"/>
+<rect x="225" y="120" width="62" height="44" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="256" y="147.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="256" y="185" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">제외</text>
+<rect x="295" y="120" width="62" height="44" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="326" y="147.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">2</text>
+<text x="326" y="185" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">제외</text>
+<rect x="365" y="120" width="62" height="44" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="396" y="147.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">3</text>
+<text x="396" y="185" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">제외</text>
+<rect x="435" y="120" width="62" height="44" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="466" y="147.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">4</text>
+<text x="466" y="185" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">출력</text>
+<rect x="505" y="120" width="62" height="44" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="536" y="147.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">5</text>
+<text x="536" y="185" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">출력</text>
+<rect x="575" y="120" width="62" height="44" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="606" y="147.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">6</text>
+<text x="606" y="185" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">출력</text>
+<rect x="645" y="120" width="62" height="44" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="676" y="147.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">7</text>
+<text x="676" y="185" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">출력</text>
+<rect x="715" y="120" width="62" height="44" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="746" y="147.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">8</text>
+<text x="746" y="185" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">출력</text>
+<rect x="785" y="120" width="62" height="44" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="816" y="147.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">9</text>
+<text x="816" y="185" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">출력</text>
+<rect x="855" y="120" width="62" height="44" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="886" y="147.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">10</text>
+<text x="886" y="185" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">출력</text>
+<text x="225" y="107" font-size="13" text-anchor="start" fill="#212529" font-weight="700">② Book의 bookid를 한 행씩 비교</text>
+<text x="225" y="225" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">결과: 골프 바이블, 피겨 교본, 역도 단계별기술, 야구의 추억, 야구를 부탁해, 올림픽 이야기, Olympic Champions (7행)</text>
+<text x="225" y="250" font-size="12.5" text-anchor="start" fill="#e03131">부속질의 결과에 NULL이 하나라도 있으면 모든 비교가 UNKNOWN이 되어 0행이 나온다</text>
+<text x="29" y="302" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">2.(12) 정가와 판매가격의 차이가 가장 많은 주문: 단일행 부속질의</text>
+<text x="40" y="328" font-size="13" text-anchor="start" fill="#212529" font-weight="700">① Book과 Orders를 조인하여 차이를 계산</text>
+<rect x="40" y="335" width="150" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="115" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">orderid</text>
+<rect x="190" y="335" width="62" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="221" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="252" y="335" width="62" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="283" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">2</text>
+<rect x="314" y="335" width="62" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="345" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">3</text>
+<rect x="376" y="335" width="62" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="407" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">4</text>
+<rect x="438" y="335" width="62" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="469" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">5</text>
+<rect x="500" y="335" width="62" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="531" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">6</text>
+<rect x="562" y="335" width="62" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="593" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">7</text>
+<rect x="624" y="335" width="62" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="655" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">8</text>
+<rect x="686" y="335" width="62" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="717" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">9</text>
+<rect x="748" y="335" width="62" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="779" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">10</text>
+<rect x="40" y="365" width="150" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="115" y="384.68" font-size="13" text-anchor="middle" fill="#212529">price - saleprice</text>
+<rect x="190" y="365" width="62" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="221" y="384.68" font-size="13" text-anchor="middle" fill="#212529">1000</text>
+<rect x="252" y="365" width="62" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="283" y="384.68" font-size="13" text-anchor="middle" fill="#212529">1000</text>
+<rect x="314" y="365" width="62" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="345" y="384.68" font-size="13" text-anchor="middle" fill="#212529">0</text>
+<rect x="376" y="365" width="62" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="407" y="384.68" font-size="13" text-anchor="middle" fill="#212529">0</text>
+<rect x="438" y="365" width="62" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="469" y="384.68" font-size="13" text-anchor="middle" fill="#212529">0</text>
+<rect x="500" y="365" width="62" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="531" y="384.68" font-size="13" text-anchor="middle" fill="#212529">1000</text>
+<rect x="562" y="365" width="62" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="593" y="384.68" font-size="13" text-anchor="middle" fill="#212529">0</text>
+<rect x="624" y="365" width="62" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="655" y="384.68" font-size="13" text-anchor="middle" fill="#212529">1000</text>
+<rect x="686" y="365" width="62" height="30" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="717" y="384.68" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">6000</text>
+<rect x="748" y="365" width="62" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="779" y="384.68" font-size="13" text-anchor="middle" fill="#212529">0</text>
+<polyline points="628,400 628,432" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<rect x="520" y="435" width="216" height="34" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="628" y="457.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">② MAX = 6000</text>
+<polyline points="518,452 440,452" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<rect x="40" y="435" width="398" height="34" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="239" y="456.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">③ 차이 = 6000인 주문: 9번, Olympic Champions</text>
+<text x="40" y="505" font-size="13" text-anchor="start" fill="#212529">MAX만 구하면 금액은 알지만 어느 주문인지는 알 수 없다. 그래서 조인을 바깥쪽과 안쪽에서 두 번 쓴다.</text>
+<text x="40" y="528" font-size="13" text-anchor="start" fill="#495057">최댓값이 같은 주문이 여럿이면 모두 출력된다.</text>
+</svg>

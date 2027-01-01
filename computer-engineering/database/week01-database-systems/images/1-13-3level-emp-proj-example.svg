@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+  <marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#343a40"/>
+  </marker>
+  <marker id="arr-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#343a40"/>
+  </marker>
+  <marker id="arr-blue" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-blue-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-green" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-green-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#ae3ec9"/>
+  </marker>
+  <marker id="arr-red" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#e03131"/>
+  </marker>
+  
+</defs>
+
+<text x="450" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#343a40">관계 데이터 모델에서 3단계 아키텍처의 예 (EMP · PROJ · WORKS)</text>
+
+<!-- 외부 뷰 스키마 정의 상단 -->
+<rect x="134" y="48" width="220" height="28" rx="5" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.4"/>
+<text x="244" y="67" text-anchor="middle" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-size="12" font-weight="bold" fill="#2f9e44">EMP_NAME(ENO, ENAME)</text>
+
+<rect x="506" y="48" width="330" height="28" rx="5" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.4"/>
+<text x="671" y="67" text-anchor="middle" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-size="12" font-weight="bold" fill="#2f9e44">ASSIGNMENT(ENO, PNO, ENAME, PNAME)</text>
+
+<!-- 좌측 계층 라벨 -->
+<text x="64" y="114" text-anchor="middle" font-size="13" font-weight="bold" fill="#343a40">사용자</text>
+<text x="64" y="190" text-anchor="middle" font-size="13" font-weight="bold" fill="#2f9e44">외부 단계</text>
+<text x="64" y="294" text-anchor="middle" font-size="13" font-weight="bold" fill="#1c7ed6">개념 단계</text>
+<text x="64" y="384" text-anchor="middle" font-size="13" font-weight="bold" fill="#ae3ec9">내부 단계</text>
+
+<!-- DBMS 컨테이너 -->
+<rect x="122" y="148" width="444" height="270" rx="14" fill="#e7f5ff" fill-opacity="0.45" stroke="#1c7ed6" stroke-width="1.8"/>
+<text x="344" y="408" text-anchor="middle" font-size="13" font-weight="bold" fill="#1c7ed6">DBMS</text>
+
+<!-- 속성 매핑 화살표 (배경 레이어에 먼저 그려 박스 텍스트 가림 방지) -->
+<line x1="484" y1="242" x2="220" y2="80" stroke="#2f9e44" stroke-width="1.3" stroke-dasharray="4,3" marker-end="url(#arr-green)"/>
+<line x1="596" y1="242" x2="292" y2="80" stroke="#2f9e44" stroke-width="1.3" stroke-dasharray="4,3" marker-end="url(#arr-green)"/>
+<line x1="490" y1="242" x2="620" y2="80" stroke="#1c7ed6" stroke-width="1.3" marker-end="url(#arr-blue)"/>
+<line x1="504" y1="268" x2="668" y2="80" stroke="#1c7ed6" stroke-width="1.3" marker-end="url(#arr-blue)"/>
+<line x1="604" y1="242" x2="720" y2="80" stroke="#1c7ed6" stroke-width="1.3" marker-end="url(#arr-blue)"/>
+<line x1="620" y1="268" x2="782" y2="80" stroke="#1c7ed6" stroke-width="1.3" marker-end="url(#arr-blue)"/>
+
+<!-- 사용자 모니터 -->
+<rect x="138" y="92" width="44" height="30" rx="4" fill="#343a40" stroke="#212529" stroke-width="1.5"/>
+<rect x="142" y="96" width="36" height="22" rx="2" fill="#e7f5ff"/>
+<rect x="156" y="122" width="8" height="6" fill="#495057"/>
+<rect x="148" y="128" width="24" height="3" rx="1.5" fill="#495057"/>
+<rect x="204" y="92" width="44" height="30" rx="4" fill="#343a40" stroke="#212529" stroke-width="1.5"/>
+<rect x="208" y="96" width="36" height="22" rx="2" fill="#e7f5ff"/>
+<rect x="222" y="122" width="8" height="6" fill="#495057"/>
+<rect x="214" y="128" width="24" height="3" rx="1.5" fill="#495057"/>
+<rect x="310" y="92" width="44" height="30" rx="4" fill="#343a40" stroke="#212529" stroke-width="1.5"/>
+<rect x="314" y="96" width="36" height="22" rx="2" fill="#e7f5ff"/>
+<rect x="328" y="122" width="8" height="6" fill="#495057"/>
+<rect x="320" y="128" width="24" height="3" rx="1.5" fill="#495057"/>
+<rect x="428" y="92" width="44" height="30" rx="4" fill="#343a40" stroke="#212529" stroke-width="1.5"/>
+<rect x="432" y="96" width="36" height="22" rx="2" fill="#e7f5ff"/>
+<rect x="446" y="122" width="8" height="6" fill="#495057"/>
+<rect x="438" y="128" width="24" height="3" rx="1.5" fill="#495057"/>
+<rect x="494" y="92" width="44" height="30" rx="4" fill="#343a40" stroke="#212529" stroke-width="1.5"/>
+<rect x="498" y="96" width="36" height="22" rx="2" fill="#e7f5ff"/>
+<rect x="512" y="122" width="8" height="6" fill="#495057"/>
+<rect x="504" y="128" width="24" height="3" rx="1.5" fill="#495057"/>
+
+<!-- 외부 뷰 박스 -->
+<rect x="142" y="170" width="104" height="36" rx="6" fill="#2f9e44" stroke="#2f9e44" stroke-width="1.4"/>
+<text x="194" y="193" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#ffffff">외부 뷰 A</text>
+
+<rect x="282" y="170" width="104" height="36" rx="6" fill="#2f9e44" stroke="#2f9e44" stroke-width="1.4"/>
+<text x="334" y="193" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#ffffff">외부 뷰 B</text>
+
+<rect x="424" y="170" width="104" height="36" rx="6" fill="#2f9e44" stroke="#2f9e44" stroke-width="1.4"/>
+<text x="476" y="193" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#ffffff">외부 뷰 N</text>
+
+<!-- 사용자 -> 뷰 연결 -->
+<line x1="160" y1="132" x2="180" y2="170" stroke="#495057" stroke-width="1.4"/>
+<line x1="226" y1="132" x2="208" y2="170" stroke="#495057" stroke-width="1.4"/>
+<line x1="332" y1="132" x2="334" y2="170" stroke="#495057" stroke-width="1.4"/>
+<line x1="450" y1="132" x2="466" y2="170" stroke="#495057" stroke-width="1.4"/>
+<line x1="516" y1="132" x2="488" y2="170" stroke="#495057" stroke-width="1.4"/>
+
+<!-- 개념 스키마 박스 -->
+<rect x="282" y="264" width="104" height="46" rx="6" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="334" y="284" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#ffffff">개념</text>
+<text x="334" y="301" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#ffffff">스키마</text>
+
+<!-- 뷰 <-> 개념 연결 -->
+<line x1="194" y1="206" x2="310" y2="264" stroke="#495057" stroke-width="1.5"/>
+<line x1="334" y1="206" x2="334" y2="264" stroke="#495057" stroke-width="1.5"/>
+<line x1="476" y1="206" x2="358" y2="264" stroke="#495057" stroke-width="1.5"/>
+
+<!-- 내부 스키마 박스 -->
+<rect x="282" y="350" width="104" height="36" rx="6" fill="#ae3ec9" stroke="#ae3ec9" stroke-width="1.4"/>
+<text x="334" y="373" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#ffffff">내부 스키마</text>
+<line x1="334" y1="310" x2="334" y2="350" stroke="#495057" stroke-width="1.6"/>
+
+<!-- 우측 개념 스키마 정의 코드 박스 -->
+<rect x="404" y="242" width="468" height="90" rx="6" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="418" y="264" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-size="11.5" fill="#343a40"><tspan font-weight="bold" fill="#1c7ed6">EMP</tspan>   (<tspan text-decoration="underline" font-weight="bold">ENO</tspan>: integer, ENAME: string, TITLE: string)</text>
+<text x="418" y="286" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-size="11.5" fill="#343a40"><tspan font-weight="bold" fill="#1c7ed6">PROJ</tspan>  (<tspan text-decoration="underline" font-weight="bold">PNO</tspan>: integer, PNAME: string, BUDGET: integer)</text>
+<text x="418" y="308" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-size="11.5" fill="#343a40"><tspan font-weight="bold" fill="#1c7ed6">WORKS</tspan> (<tspan text-decoration="underline" font-weight="bold">ENO</tspan>: integer, <tspan text-decoration="underline" font-weight="bold">PNO</tspan>: integer, RESP: string,</text>
+<text x="418" y="324" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-size="11.5" fill="#343a40">       DUR: integer)</text>
+
+<!-- 우측 내부 스키마 설명 박스 -->
+<rect x="444" y="346" width="428" height="66" rx="6" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.6"/>
+<text x="458" y="368" font-size="12" fill="#343a40">• 세 테이블(EMP, PROJ, WORKS)을 <tspan font-weight="bold" fill="#ae3ec9">비순서 화일</tspan>로 저장한다.</text>
+<text x="458" y="390" font-size="12" fill="#343a40">• <tspan font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="bold" fill="#ae3ec9">EMP(ENO), PROJ(PNO), WORKS(ENO, PNO)</tspan>에</text>
+<text x="468" y="406" font-size="12" fill="#343a40">인덱스를 생성한다.</text>
+<line x1="386" y1="368" x2="444" y2="368" stroke="#ae3ec9" stroke-width="1.5"/>
+
+</svg>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" width="700" height="400" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>관계의 예 (그림 6-16)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="350" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">관계의 예 (그림 6-16)</text>
+<text x="350" y="51" text-anchor="middle" font-size="12.5" fill="#495057">마름모는 관계 타입을 나타낸다 (표 6-4)</text>
+<rect x="30" y="62" width="640" height="70" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="30" y="142" width="640" height="245" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="185,97 275,97" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="425,97 515,97" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="185,180 275,180" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="425,180 515,180" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="185,246 275,246" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="425,246 515,246" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="185,312 275,312" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="425,312 515,312" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="350,348 350,339" fill="none" stroke="#495057" stroke-width="1.5"/>
+<rect x="75" y="80" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="130" y="101.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">개체 타입</text>
+<polygon points="275,97 350,70 425,97 350,124" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="350" y="101.32" font-size="12" text-anchor="middle" fill="#212529">관계</text>
+<rect x="515" y="80" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="570" y="101.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">개체 타입</text>
+<rect x="75" y="163" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="130" y="184.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">도서</text>
+<polygon points="275,180 350,153 425,180 350,207" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="350" y="184.32" font-size="12" text-anchor="middle" fill="#212529">구매</text>
+<rect x="515" y="163" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="570" y="184.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">고객</text>
+<rect x="75" y="229" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="130" y="250.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">학생</text>
+<polygon points="275,246 350,219 425,246 350,273" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="350" y="250.32" font-size="12" text-anchor="middle" fill="#212529">소속</text>
+<rect x="515" y="229" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="570" y="250.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">학과</text>
+<rect x="75" y="295" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="130" y="316.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">학생</text>
+<polygon points="275,312 350,285 425,312 350,339" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="350" y="316.32" font-size="12" text-anchor="middle" fill="#212529">수강</text>
+<rect x="515" y="295" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="570" y="316.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">강좌</text>
+<ellipse cx="350" cy="365" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="350" y="369.32" font-size="12" text-anchor="middle" fill="#212529">수강학기</text>
+</svg>

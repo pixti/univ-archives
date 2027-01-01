@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 350" width="820" height="350" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>일반기업: 사원 – 부양가족 POLICY (그림 5.39)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="410" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">일반기업: 사원 – 부양가족 POLICY (그림 5.39)</text>
+<text x="410" y="51" text-anchor="middle" font-size="12.5" fill="#495057">각 사원은 0명 이상의 부양가족을 가진다</text>
+<polyline points="155,220 190,220" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="200.74,278.89 228.667,237" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="279.398,279.097 251.333,237" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="286.095,170.064 255.692,203" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="202.188,170.844 226.923,203" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="119.884,158.506 156.537,156.673" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="135.599,122.359 168.333,142" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="200.792,111.832 194.216,138.134" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="290,220 372,220" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="528,222.6 592.5,222.6" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="528,217.4 592.5,217.4" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="608.241,136.482 640,200" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="700.343,136.095 662,200" fill="none" stroke="#495057" stroke-width="1.5"/>
+<rect x="190" y="203" width="100" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="240" y="224.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">EMPLOYEE</text>
+<ellipse cx="125" cy="220" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="125" y="224.32" font-size="12" text-anchor="middle" fill="#212529">Title</text>
+<ellipse cx="190" cy="295" rx="33.6265" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="190" y="299.32" font-size="12" text-anchor="middle" fill="#212529">Empname</text>
+<ellipse cx="290" cy="295" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="290" y="299.32" font-size="12" text-anchor="middle" fill="#212529">Empno</text>
+<line x1="272.96" y1="304" x2="307.04" y2="304" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="300" cy="155" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="300" y="159.32" font-size="12" text-anchor="middle" fill="#212529">Salary</text>
+<ellipse cx="190" cy="155" rx="33.6265" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="190" y="159.32" font-size="12" text-anchor="middle" fill="#212529">Address</text>
+<ellipse cx="90" cy="160" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="90" y="164.32" font-size="12" text-anchor="middle" fill="#212529">City</text>
+<ellipse cx="115" cy="110" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="115" y="114.32" font-size="12" text-anchor="middle" fill="#212529">Ku</text>
+<ellipse cx="205" cy="95" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="205" y="99.32" font-size="12" text-anchor="middle" fill="#212529">Dong</text>
+<polygon points="372,220 450,188 528,220 450,252" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<polygon points="381,220 450,193 519,220 450,247" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="450" y="224.32" font-size="12" text-anchor="middle" fill="#212529">POLICY</text>
+<rect x="592.5" y="200" width="115" height="40" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="596.5" y="204" width="107" height="32" rx="0" fill="none" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="650" y="224.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">DEPENDENT</text>
+<text x="300" y="215.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<text x="582.5" y="215.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">N</text>
+<ellipse cx="600" cy="120" rx="33.6265" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="600" y="124.32" font-size="12" text-anchor="middle" fill="#212529">Depname</text>
+<line x1="576.24" y1="129" x2="623.76" y2="129" stroke="#212529" stroke-width="1.3" stroke-dasharray="4 3"/>
+<ellipse cx="710" cy="120" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="710" y="124.32" font-size="12" text-anchor="middle" fill="#212529">Sex</text>
+<text x="530" y="310" font-size="13" text-anchor="middle" fill="#495057">이중 마름모 + 이중 사각형 + 점선 밑줄이 한 묶음이다</text>
+</svg>

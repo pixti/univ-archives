@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" width="880" height="430" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>일반기업: 사원 – 프로젝트의 두 관계 (그림 5.38)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="440" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">일반기업: 사원 – 프로젝트의 두 관계 (그림 5.38)</text>
+<text x="440" y="51" text-anchor="middle" font-size="12.5" fill="#495057">WORKS_FOR는 M:N, MANAGES는 1:1. 이중선은 전체 참여</text>
+<polyline points="155,230 190,230" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="200.74,288.89 228.667,247" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="279.398,289.097 251.333,247" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="286.095,180.064 255.692,213" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="202.188,180.844 226.923,213" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="119.884,168.506 156.537,166.673" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="135.599,132.359 168.333,152" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="200.792,121.832 194.216,148.134" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="290.707,218.372 421.19,181.496" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="289.293,213.368 419.776,176.492" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="518.81,181.496 649.293,218.372" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="520.224,176.492 650.707,213.368" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="290,245.217 425.237,286.377" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="515.52,288.864 650.757,247.705" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="514.006,283.889 649.243,242.73" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="422.723,105.904 450.169,140.211" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="524.748,106.341 492.299,141.109" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="470,353 470,330" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="659.702,149.403 691.5,213" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="766.504,155.183 715.111,213" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="659.009,303.785 690.556,247" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="757.524,303.959 713.222,247" fill="none" stroke="#495057" stroke-width="1.5"/>
+<rect x="190" y="213" width="100" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="240" y="234.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">EMPLOYEE</text>
+<ellipse cx="125" cy="230" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="125" y="234.32" font-size="12" text-anchor="middle" fill="#212529">Title</text>
+<ellipse cx="190" cy="305" rx="33.6265" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="190" y="309.32" font-size="12" text-anchor="middle" fill="#212529">Empname</text>
+<ellipse cx="290" cy="305" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="290" y="309.32" font-size="12" text-anchor="middle" fill="#212529">Empno</text>
+<line x1="272.96" y1="314" x2="307.04" y2="314" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="300" cy="165" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="300" y="169.32" font-size="12" text-anchor="middle" fill="#212529">Salary</text>
+<ellipse cx="190" cy="165" rx="33.6265" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="190" y="169.32" font-size="12" text-anchor="middle" fill="#212529">Address</text>
+<ellipse cx="90" cy="170" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="90" y="174.32" font-size="12" text-anchor="middle" fill="#212529">City</text>
+<ellipse cx="115" cy="120" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="115" y="124.32" font-size="12" text-anchor="middle" fill="#212529">Ku</text>
+<ellipse cx="205" cy="105" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="205" y="109.32" font-size="12" text-anchor="middle" fill="#212529">Dong</text>
+<rect x="650" y="213" width="100" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="700" y="234.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">PROJECT</text>
+<polygon points="382,165 470,133 558,165 470,197" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="470" y="169.32" font-size="12" text-anchor="middle" fill="#212529">WORKS_FOR</text>
+<polygon points="388,300 470,270 552,300 470,330" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="470" y="304.32" font-size="12" text-anchor="middle" fill="#212529">MANAGES</text>
+<text x="296.926" y="208.106" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">M</text>
+<text x="643.074" y="208.106" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">N</text>
+<text x="302.454" y="243.142" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<text x="637.546" y="243.142" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<ellipse cx="410" cy="90" rx="36.012" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="410" y="94.32" font-size="12" text-anchor="middle" fill="#212529">Duration</text>
+<ellipse cx="540" cy="90" rx="55.3133" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="540" y="94.32" font-size="12" text-anchor="middle" fill="#212529">Responsibility</text>
+<ellipse cx="470" cy="370" rx="42.012" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="470" y="374.32" font-size="12" text-anchor="middle" fill="#212529">StartDate</text>
+<ellipse cx="650" cy="130" rx="40.012" ry="20" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<ellipse cx="650" cy="130" rx="36.012" ry="16" fill="none" stroke="#868e96" stroke-width="1.4"/>
+<text x="650" y="134.32" font-size="12" text-anchor="middle" fill="#212529">Location</text>
+<ellipse cx="780" cy="140" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="780" y="144.32" font-size="12" text-anchor="middle" fill="#212529">Budget</text>
+<ellipse cx="650" cy="320" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="650" y="324.32" font-size="12" text-anchor="middle" fill="#212529">Projno</text>
+<line x1="629.6" y1="329" x2="670.4" y2="329" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="770" cy="320" rx="37.6747" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="770" y="324.32" font-size="12" text-anchor="middle" fill="#212529">Projname</text>
+<text x="440" y="415" font-size="13.5" text-anchor="middle" fill="#495057">관리자가 아닌 사원도 있으므로 MANAGES에서 사원은 부분 참여이다</text>
+</svg>

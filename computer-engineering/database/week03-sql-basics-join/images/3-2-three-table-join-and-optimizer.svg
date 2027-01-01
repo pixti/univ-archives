@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 620" width="1140" height="620">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f9e44"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e03131"/>
+    </marker>
+    <style>
+      .t-title { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 20px; font-weight: 700; fill: #212529; }
+      .t-sub { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 13px; fill: #495057; }
+      .t-sec { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 14.5px; font-weight: 700; fill: #1c7ed6; }
+      .t-wh { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 12px; font-weight: 700; fill: #ffffff; }
+      .t-b { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 12px; font-weight: 700; fill: #212529; }
+      .t-n { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 11px; fill: #343a40; }
+      .t-code { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 11px; font-weight: 700; fill: #1c7ed6; }
+      .t-ok { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 11px; font-weight: 700; fill: #2f9e44; }
+      .t-no { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 11px; font-weight: 700; fill: #e03131; }
+    </style>
+  </defs>
+
+  <text x="28" y="34" class="t-title">3개 이상 테이블 조인 (N-1 조인 조건) &amp; DBMS 옵티마이저 실행 순서 재정렬 ★</text>
+  <text x="28" y="54" class="t-sub">N개 테이블 조인에는 최소 (N-1)개의 조인 조건이 필요하며, 옵티마이저는 중간 테이블 크기를 최소화하도록 조인 순서를 최적화한다</text>
+  <line x1="28" y1="66" x2="1112" y2="66" stroke="#dee2e6" stroke-width="1.5"/>
+
+  <!-- Top Left: Madang 3-Table Join (Hub: Orders) -->
+  <rect x="28" y="84" width="540" height="278" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="46" y="108" class="t-sec">1. 허브(교차 테이블) 3테이블 조인: Customer — Orders — Book</text>
+  <text x="46" y="126" class="t-n">Customer와 Book은 직접 FK가 없으므로 <tspan font-weight="700" fill="#2f9e44">Orders를 징검다리</tspan>로 연결 (질의 3-25 · 3-26)</text>
+
+  <!-- 3 Table Boxes -->
+  <rect x="44" y="140" width="142" height="72" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="2"/>
+  <rect x="44" y="140" width="142" height="24" rx="5" fill="#ae3ec9"/>
+  <text x="115" y="156" text-anchor="middle" class="t-wh">Customer (5행)</text>
+  <text x="54" y="180" class="t-code" style="fill:#ae3ec9">PK: custid</text>
+  <text x="54" y="198" class="t-n">name, address, phone</text>
+
+  <rect x="224" y="140" width="152" height="72" rx="7" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
+  <rect x="224" y="140" width="152" height="24" rx="5" fill="#2f9e44"/>
+  <text x="300" y="156" text-anchor="middle" class="t-wh">Orders (10행 · 허브)</text>
+  <text x="234" y="180" class="t-code" style="fill:#2f9e44">FK: custid, bookid</text>
+  <text x="234" y="198" class="t-n">orderid, saleprice, date</text>
+
+  <rect x="414" y="140" width="138" height="72" rx="7" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+  <rect x="414" y="140" width="138" height="24" rx="5" fill="#1c7ed6"/>
+  <text x="483" y="156" text-anchor="middle" class="t-wh">Book (10행)</text>
+  <text x="424" y="180" class="t-code" style="fill:#1c7ed6">PK: bookid</text>
+  <text x="424" y="198" class="t-n">bookname, price</text>
+
+  <line x1="224" y1="176" x2="188" y2="176" stroke="#2f9e44" stroke-width="2.2" marker-end="url(#arr-g)"/>
+  <line x1="376" y1="176" x2="412" y2="176" stroke="#1c7ed6" stroke-width="2.2" marker-end="url(#arr-b)"/>
+  <text x="205" y="168" text-anchor="middle" class="t-b" style="fill:#2f9e44;font-size:10px">①</text>
+  <text x="394" y="168" text-anchor="middle" class="t-b" style="fill:#1c7ed6;font-size:10px">②</text>
+
+  <!-- ANSI SQL2 Code -->
+  <rect x="44" y="226" width="508" height="122" rx="7" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.5"/>
+  <text x="58" y="246" class="t-b" style="fill:#1c7ed6">질의 3-26 (ANSI SQL2): 가격이 20,000원인 도서를 주문한 고객 이름 &amp; 도서명</text>
+  <text x="58" y="266" class="t-code" style="fill:#212529">SELECT C.name, B.bookname</text>
+  <text x="58" y="283" class="t-code" style="fill:#1c7ed6">FROM   Orders O</text>
+  <text x="58" y="300" class="t-code" style="fill:#2f9e44">       JOIN Customer C ON O.custid = C.custid   <tspan fill="#495057">-- 조인 조건 ①</tspan></text>
+  <text x="58" y="317" class="t-code" style="fill:#1c7ed6">       JOIN Book     B ON O.bookid = B.bookid   <tspan fill="#495057">-- 조인 조건 ②</tspan></text>
+  <text x="58" y="334" class="t-code" style="fill:#e8590c">WHERE  B.price = 20000;                         <tspan fill="#495057">-- 행 필터 → ('추신수', '야구의 추억')</tspan></text>
+
+  <!-- Top Right: Chain 3-Table Join (Slide 32~33) -->
+  <rect x="584" y="84" width="528" height="278" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="602" y="108" class="t-sec" style="fill:#2f9e44">2. 체인(계층) 3테이블 조인: Orders → Customers → Salesreps</text>
+  <text x="602" y="126" class="t-n">교안 슬라이드 32~33: 각 주문의 고객사명, 금액, 수주 영업사원 이름 조회</text>
+
+  <rect x="600" y="140" width="144" height="72" rx="7" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+  <rect x="600" y="140" width="144" height="24" rx="5" fill="#e8590c"/>
+  <text x="672" y="156" text-anchor="middle" class="t-wh">Orders</text>
+  <text x="610" y="180" class="t-code" style="fill:#e8590c">FK: cust</text>
+  <text x="610" y="198" class="t-n">order_num, sale</text>
+
+  <rect x="780" y="140" width="144" height="72" rx="7" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
+  <rect x="780" y="140" width="144" height="24" rx="5" fill="#2f9e44"/>
+  <text x="852" y="156" text-anchor="middle" class="t-wh">Customers</text>
+  <text x="790" y="180" class="t-code" style="fill:#2f9e44">PK: cust_no</text>
+  <text x="790" y="198" class="t-code" style="fill:#1c7ed6">FK: cust_rep</text>
+
+  <rect x="960" y="140" width="136" height="72" rx="7" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+  <rect x="960" y="140" width="136" height="24" rx="5" fill="#1c7ed6"/>
+  <text x="1028" y="156" text-anchor="middle" class="t-wh">Salesreps</text>
+  <text x="970" y="180" class="t-code" style="fill:#1c7ed6">PK: emp_no</text>
+  <text x="970" y="198" class="t-n">name, quota</text>
+
+  <line x1="744" y1="176" x2="778" y2="176" stroke="#e8590c" stroke-width="2.2" marker-end="url(#arr-g)"/>
+  <line x1="924" y1="176" x2="958" y2="176" stroke="#1c7ed6" stroke-width="2.2" marker-end="url(#arr-b)"/>
+  <text x="761" y="168" text-anchor="middle" class="t-b" style="fill:#2f9e44;font-size:10px">①</text>
+  <text x="941" y="168" text-anchor="middle" class="t-b" style="fill:#1c7ed6;font-size:10px">②</text>
+
+  <rect x="600" y="226" width="496" height="122" rx="7" fill="#ffffff" stroke="#2f9e44" stroke-width="1.5"/>
+  <text x="614" y="246" class="t-code" style="fill:#212529">SELECT order_num, company, sale, name</text>
+  <text x="614" y="264" class="t-code" style="fill:#2f9e44">FROM   Orders JOIN Customers ON Orders.cust = Customers.cust_no</text>
+  <text x="614" y="282" class="t-code" style="fill:#1c7ed6">       JOIN Salesreps ON Customers.cust_rep = Salesreps.emp_no;</text>
+  <line x1="614" y1="294" x2="1082" y2="294" stroke="#e9ecef"/>
+  <text x="614" y="313" class="t-b" style="fill:#2f9e44">실행 결과 (3행):</text>
+  <text x="614" y="333" class="t-n">(11, 삼성, 3000, 홍길동)  |  (22, 현대, 2000, 박순이)  |  (33, 현대, 3000, 박순이)</text>
+
+  <!-- Bottom Panel: Optimizer Join Reordering (Lecture PDF p.62~63!) -->
+  <rect x="28" y="378" width="1084" height="222" rx="10" fill="#f8f9fa" stroke="#e03131" stroke-width="2"/>
+  <text x="46" y="404" class="t-sec" style="fill:#e03131">3. ★ 강의 핵심: SQL 작성 순서 ≠ 실제 조인 실행 순서 (DBMS 쿼리 옵티마이저)</text>
+  <text x="46" y="424" class="t-n">중간 결과 테이블이 작을수록 메모리 · I/O 비용이 급감한다. 옵티마이저는 동등한 결과를 보장하면서 <tspan font-weight="700" fill="#e03131">가장 작은 집합부터 먼저 필터링·조인</tspan>한다.</text>
+
+  <!-- Naive Approach -->
+  <rect x="46" y="440" width="494" height="142" rx="8" fill="#fff5f5" stroke="#ffa8a8" stroke-width="1.5"/>
+  <text x="62" y="462" class="t-no">❌ 비최적화 (단순 논리적 순서: 곱집합 먼저)</text>
+  <rect x="62" y="476" width="142" height="44" rx="6" fill="#ffffff" stroke="#e03131"/>
+  <text x="133" y="495" text-anchor="middle" class="t-b">Customer × Orders</text>
+  <text x="133" y="511" text-anchor="middle" class="t-no">5 × 10 = 50행</text>
+  <line x1="204" y1="498" x2="232" y2="498" stroke="#e03131" stroke-width="2" marker-end="url(#arr-r)"/>
+  <rect x="236" y="476" width="130" height="44" rx="6" fill="#ffffff" stroke="#e03131"/>
+  <text x="301" y="495" text-anchor="middle" class="t-b">× Book (10행)</text>
+  <text x="301" y="511" text-anchor="middle" class="t-no">중간 500행 생성!</text>
+  <line x1="366" y1="498" x2="394" y2="498" stroke="#e03131" stroke-width="2" marker-end="url(#arr-r)"/>
+  <rect x="398" y="476" width="126" height="44" rx="6" fill="#ffe3e3" stroke="#e03131"/>
+  <text x="461" y="495" text-anchor="middle" class="t-b">WHERE 필터</text>
+  <text x="461" y="511" text-anchor="middle" class="t-no">최종 1행 추출</text>
+  <text x="62" y="544" class="t-n">• 대용량 테이블(100만 × 100만)이라면 중간 테이블 폭증으로 서버 마비!</text>
+  <text x="62" y="564" class="t-n">• SQL 선언 순서를 그대로 실행하지 않고 실행 계획(Execution Plan)으로 변환</text>
+
+  <!-- Optimized Approach -->
+  <rect x="562" y="440" width="530" height="142" rx="8" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
+  <text x="578" y="462" class="t-ok">✅ DBMS 옵티마이저 최적화 (선택 조건 푸시다운 + 최소 집합 우선 조인)</text>
+  <rect x="578" y="476" width="146" height="44" rx="6" fill="#ffffff" stroke="#2f9e44" stroke-width="1.8"/>
+  <text x="651" y="495" text-anchor="middle" class="t-b" style="fill:#2f9e44">① Book 선필터링</text>
+  <text x="651" y="511" text-anchor="middle" class="t-ok">price=20000 → 1행!</text>
+  <line x1="724" y1="498" x2="752" y2="498" stroke="#2f9e44" stroke-width="2" marker-end="url(#arr-g)"/>
+  <rect x="756" y="476" width="144" height="44" rx="6" fill="#ffffff" stroke="#2f9e44" stroke-width="1.8"/>
+  <text x="828" y="495" text-anchor="middle" class="t-b" style="fill:#2f9e44">② Orders 조인</text>
+  <text x="828" y="511" text-anchor="middle" class="t-ok">bookid=7 → 1행!</text>
+  <line x1="900" y1="498" x2="928" y2="498" stroke="#2f9e44" stroke-width="2" marker-end="url(#arr-g)"/>
+  <rect x="932" y="476" width="144" height="44" rx="6" fill="#d3f9d8" stroke="#2f9e44" stroke-width="2"/>
+  <text x="1004" y="495" text-anchor="middle" class="t-b" style="fill:#2f9e44">③ Customer 조인</text>
+  <text x="1004" y="511" text-anchor="middle" class="t-ok">custid=4 → 1행!</text>
+  <text x="578" y="544" class="t-n">• <tspan font-weight="700" fill="#2f9e44">500행 → 중간 최대 1행!</tspan> 조인의 결합법칙·교환법칙 덕분에 결과는 100% 동일</text>
+  <text x="578" y="564" class="t-n">• SQL Developer에서 <tspan class="t-code">F10 (설명 계획)</tspan>으로 옵티마이저의 실제 조인 순서 확인 가능</text>
+</svg>

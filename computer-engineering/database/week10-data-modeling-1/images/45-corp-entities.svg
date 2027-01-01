@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 680" width="940" height="680" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>일반기업: 개체와 속성 (그림 5.31 ~ 5.36)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">일반기업: 개체와 속성 (그림 5.31 ~ 5.36)</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">복합 속성 Address, 다중값 속성 Location, 약한 개체 DEPENDENT</text>
+<rect x="15" y="62" width="450" height="195" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<polyline points="298.852,135.217 267.2,155" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="274.509,103.804 293.629,111.452" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="374.476,102.933 347.647,112.323" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="395.91,132.844 352.359,126.623" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="195.172,128.666 222.414,155" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="131.707,152.662 190,163.071" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="135.601,208.138 190.889,189" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="325.676,207.049 281.556,189" fill="none" stroke="#495057" stroke-width="1.5"/>
+<rect x="475" y="62" width="450" height="195" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<polyline points="700,129 700,155" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="604.658,153.665 650,162.385" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="605.018,207.618 654.667,189" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="799.988,172 750,172" fill="none" stroke="#495057" stroke-width="1.5"/>
+<rect x="15" y="267" width="450" height="195" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<polyline points="130,377 182.5,377" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="240,334 240,360" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="350,377 297.5,377" fill="none" stroke="#495057" stroke-width="1.5"/>
+<rect x="475" y="267" width="450" height="195" rx="10" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<polyline points="590,377 650,377" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="700,334 700,360" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="810,377 750,377" fill="none" stroke="#495057" stroke-width="1.5"/>
+<rect x="15" y="472" width="450" height="195" rx="10" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<polyline points="185.171,547.171 220,582" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="295.21,546.79 260,582" fill="none" stroke="#495057" stroke-width="1.5"/>
+<rect x="475" y="472" width="450" height="195" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="600,582 655,582" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="700,539 700,565" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="800,582 745,582" fill="none" stroke="#495057" stroke-width="1.5"/>
+<text x="29" y="84" font-size="13" text-anchor="start" fill="#1c7ed6" font-weight="700">사원: 주소는 복합 속성</text>
+<rect x="190" y="155" width="100" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="240" y="176.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">EMPLOYEE</text>
+<ellipse cx="320" cy="122" rx="33.6265" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="320" y="126.32" font-size="12" text-anchor="middle" fill="#212529">Address</text>
+<ellipse cx="250" cy="94" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="250" y="98.32" font-size="12" text-anchor="middle" fill="#212529">City</text>
+<ellipse cx="400" cy="94" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="400" y="98.32" font-size="12" text-anchor="middle" fill="#212529">Ku</text>
+<ellipse cx="425" cy="137" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="425" y="141.32" font-size="12" text-anchor="middle" fill="#212529">Dong</text>
+<ellipse cx="180" cy="114" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="180" y="118.32" font-size="12" text-anchor="middle" fill="#212529">Title</text>
+<ellipse cx="100" cy="147" rx="33.6265" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="100" y="151.32" font-size="12" text-anchor="middle" fill="#212529">Empname</text>
+<ellipse cx="110" cy="217" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="110" y="221.32" font-size="12" text-anchor="middle" fill="#212529">Empno</text>
+<line x1="92.96" y1="226" x2="127.04" y2="226" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="350" cy="217" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="350" y="221.32" font-size="12" text-anchor="middle" fill="#212529">Salary</text>
+<text x="489" y="84" font-size="13" text-anchor="start" fill="#2f9e44" font-weight="700">프로젝트: 여러 위치에서 진행될 수 있다</text>
+<rect x="650" y="155" width="100" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="700" y="176.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">PROJECT</text>
+<ellipse cx="700" cy="112" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="700" y="116.32" font-size="12" text-anchor="middle" fill="#212529">Budget</text>
+<ellipse cx="570" cy="147" rx="37.6747" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="570" y="151.32" font-size="12" text-anchor="middle" fill="#212529">Projname</text>
+<ellipse cx="580" cy="217" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="580" y="221.32" font-size="12" text-anchor="middle" fill="#212529">Projno</text>
+<line x1="559.6" y1="226" x2="600.4" y2="226" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="840" cy="172" rx="40.012" ry="20" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<ellipse cx="840" cy="172" rx="36.012" ry="16" fill="none" stroke="#868e96" stroke-width="1.4"/>
+<text x="840" y="176.32" font-size="12" text-anchor="middle" fill="#212529">Location</text>
+<text x="29" y="289" font-size="13" text-anchor="start" fill="#e8590c" font-weight="700">부서</text>
+<rect x="182.5" y="360" width="115" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="240" y="381.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">DEPARTMENT</text>
+<ellipse cx="100" cy="377" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="100" y="381.32" font-size="12" text-anchor="middle" fill="#212529">Deptno</text>
+<line x1="79.6" y1="386" x2="120.4" y2="386" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="240" cy="317" rx="37.6747" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="240" y="321.32" font-size="12" text-anchor="middle" fill="#212529">Deptname</text>
+<ellipse cx="380" cy="377" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="380" y="381.32" font-size="12" text-anchor="middle" fill="#212529">Floor</text>
+<text x="489" y="289" font-size="13" text-anchor="start" fill="#f08c00" font-weight="700">공급자</text>
+<rect x="650" y="360" width="100" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="700" y="381.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">SUPPLIER</text>
+<ellipse cx="560" cy="377" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="560" y="381.32" font-size="12" text-anchor="middle" fill="#212529">Suppno</text>
+<line x1="539.6" y1="386" x2="580.4" y2="386" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="700" cy="317" rx="37.6747" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="700" y="321.32" font-size="12" text-anchor="middle" fill="#212529">Suppname</text>
+<ellipse cx="840" cy="377" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="840" y="381.32" font-size="12" text-anchor="middle" fill="#212529">Credit</text>
+<text x="29" y="494" font-size="13" text-anchor="start" fill="#7048e8" font-weight="700">부양가족: 이름만으로 식별할 수 없다 (약한 개체)</text>
+<rect x="182.5" y="582" width="115" height="40" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="186.5" y="586" width="107" height="32" rx="0" fill="none" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="240" y="606.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">DEPENDENT</text>
+<ellipse cx="170" cy="532" rx="33.6265" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="170" y="536.32" font-size="12" text-anchor="middle" fill="#212529">Depname</text>
+<line x1="146.24" y1="541" x2="193.76" y2="541" stroke="#212529" stroke-width="1.3" stroke-dasharray="4 3"/>
+<ellipse cx="310" cy="532" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="310" y="536.32" font-size="12" text-anchor="middle" fill="#212529">Sex</text>
+<text x="489" y="494" font-size="13" text-anchor="start" fill="#212529" font-weight="700">부품</text>
+<rect x="655" y="565" width="90" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="700" y="586.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">PART</text>
+<ellipse cx="570" cy="582" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="570" y="586.32" font-size="12" text-anchor="middle" fill="#212529">Partno</text>
+<line x1="549.6" y1="591" x2="590.4" y2="591" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="700" cy="522" rx="37.6747" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="700" y="526.32" font-size="12" text-anchor="middle" fill="#212529">Partname</text>
+<ellipse cx="830" cy="582" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="830" y="586.32" font-size="12" text-anchor="middle" fill="#212529">Price</text>
+</svg>

@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="390" viewBox="0 0 880 390" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+  <marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#343a40"/>
+  </marker>
+  <marker id="arr-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#343a40"/>
+  </marker>
+  <marker id="arr-blue" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-blue-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-green" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-green-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#ae3ec9"/>
+  </marker>
+  <marker id="arr-red" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#e03131"/>
+  </marker>
+  
+</defs>
+
+<text x="440" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#343a40">데이터베이스의 개념: 분리 관리에서 통합·공용 관리로</text>
+
+<!-- 좌측: 별개 관리 -->
+<rect x="28" y="48" width="356" height="270" rx="10" fill="#fff5f5" fill-opacity="0.35" stroke="#e03131" stroke-width="1.4"/>
+<text x="206" y="72" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#e03131">부서별 개별 관리 (분리·중복)</text>
+
+<rect x="66" y="92" width="44" height="30" rx="4" fill="#343a40" stroke="#212529" stroke-width="1.5"/>
+<rect x="70" y="96" width="36" height="22" rx="2" fill="#e7f5ff"/>
+<rect x="84" y="122" width="8" height="6" fill="#495057"/>
+<rect x="76" y="128" width="24" height="3" rx="1.5" fill="#495057"/>
+<line x1="116" y1="110" x2="188" y2="110" stroke="#495057" stroke-width="1.6"/>
+<path d="M194,91 L194,129 A76.0,11 0 0,0 346,129 L346,91 Z" fill="#f8f9fa" stroke="#495057" stroke-width="1.6"/>
+<ellipse cx="270.0" cy="91" rx="76.0" ry="11" fill="#e9ecef" stroke="#495057" stroke-width="1.6"/>
+<text x="270.0" y="116.7" text-anchor="middle" font-size="12" font-weight="bold" fill="#343a40">학사</text>
+<text x="270.0" y="132.7" text-anchor="middle" font-size="12" font-weight="bold" fill="#343a40">데이터베이스</text>
+
+<rect x="66" y="170" width="44" height="30" rx="4" fill="#343a40" stroke="#212529" stroke-width="1.5"/>
+<rect x="70" y="174" width="36" height="22" rx="2" fill="#e7f5ff"/>
+<rect x="84" y="200" width="8" height="6" fill="#495057"/>
+<rect x="76" y="206" width="24" height="3" rx="1.5" fill="#495057"/>
+<line x1="116" y1="188" x2="188" y2="188" stroke="#495057" stroke-width="1.6"/>
+<path d="M194,169 L194,207 A76.0,11 0 0,0 346,207 L346,169 Z" fill="#f8f9fa" stroke="#495057" stroke-width="1.6"/>
+<ellipse cx="270.0" cy="169" rx="76.0" ry="11" fill="#e9ecef" stroke="#495057" stroke-width="1.6"/>
+<text x="270.0" y="194.7" text-anchor="middle" font-size="12" font-weight="bold" fill="#343a40">등록</text>
+<text x="270.0" y="210.7" text-anchor="middle" font-size="12" font-weight="bold" fill="#343a40">데이터베이스</text>
+
+<rect x="66" y="248" width="44" height="30" rx="4" fill="#343a40" stroke="#212529" stroke-width="1.5"/>
+<rect x="70" y="252" width="36" height="22" rx="2" fill="#e7f5ff"/>
+<rect x="84" y="278" width="8" height="6" fill="#495057"/>
+<rect x="76" y="284" width="24" height="3" rx="1.5" fill="#495057"/>
+<line x1="116" y1="266" x2="188" y2="266" stroke="#495057" stroke-width="1.6"/>
+<path d="M194,247 L194,285 A76.0,11 0 0,0 346,285 L346,247 Z" fill="#f8f9fa" stroke="#495057" stroke-width="1.6"/>
+<ellipse cx="270.0" cy="247" rx="76.0" ry="11" fill="#e9ecef" stroke="#495057" stroke-width="1.6"/>
+<text x="270.0" y="272.7" text-anchor="middle" font-size="12" font-weight="bold" fill="#343a40">수강</text>
+<text x="270.0" y="288.7" text-anchor="middle" font-size="12" font-weight="bold" fill="#343a40">데이터베이스</text>
+
+<!-- 중앙 전환 화살표 -->
+<path d="M400,174 L434,174 L434,162 L462,184 L434,206 L434,194 L400,194 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.8"/>
+
+<!-- 우측: 통합 DB -->
+<rect x="478" y="48" width="374" height="270" rx="10" fill="#ebfbee" fill-opacity="0.35" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="665" y="72" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#2f9e44">통합 데이터베이스 (공유·일관성)</text>
+
+<text x="544" y="92" text-anchor="middle" font-size="12" font-weight="bold" fill="#343a40">학생</text>
+<rect x="522" y="100" width="44" height="30" rx="4" fill="#343a40" stroke="#212529" stroke-width="1.5"/>
+<rect x="526" y="104" width="36" height="22" rx="2" fill="#e7f5ff"/>
+<rect x="540" y="130" width="8" height="6" fill="#495057"/>
+<rect x="532" y="136" width="24" height="3" rx="1.5" fill="#495057"/>
+<text x="544" y="168" text-anchor="middle" font-size="12" font-weight="bold" fill="#343a40">교수</text>
+<rect x="522" y="176" width="44" height="30" rx="4" fill="#343a40" stroke="#212529" stroke-width="1.5"/>
+<rect x="526" y="180" width="36" height="22" rx="2" fill="#e7f5ff"/>
+<rect x="540" y="206" width="8" height="6" fill="#495057"/>
+<rect x="532" y="212" width="24" height="3" rx="1.5" fill="#495057"/>
+<text x="544" y="244" text-anchor="middle" font-size="12" font-weight="bold" fill="#343a40">교직원</text>
+<rect x="522" y="252" width="44" height="30" rx="4" fill="#343a40" stroke="#212529" stroke-width="1.5"/>
+<rect x="526" y="256" width="36" height="22" rx="2" fill="#e7f5ff"/>
+<rect x="540" y="282" width="8" height="6" fill="#495057"/>
+<rect x="532" y="288" width="24" height="3" rx="1.5" fill="#495057"/>
+
+<!-- 연결선 -->
+<line x1="576" y1="118" x2="646" y2="178" stroke="#2f9e44" stroke-width="1.8" marker-start="url(#arr-green-start)" marker-end="url(#arr-green)"/>
+<line x1="576" y1="194" x2="646" y2="194" stroke="#2f9e44" stroke-width="1.8" marker-start="url(#arr-green-start)" marker-end="url(#arr-green)"/>
+<line x1="576" y1="270" x2="646" y2="210" stroke="#2f9e44" stroke-width="1.8" marker-start="url(#arr-green-start)" marker-end="url(#arr-green)"/>
+
+<path d="M656,161 L656,225 A83.0,11 0 0,0 822,225 L822,161 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.6"/>
+<ellipse cx="739.0" cy="161" rx="83.0" ry="11" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="739.0" y="194.5" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#1c7ed6">대학</text>
+<text x="739.0" y="212.0" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#1c7ed6">데이터베이스</text>
+
+<!-- 하단 태그 -->
+<text x="544" y="308" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#343a40">운영</text>
+<text x="612" y="308" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#2f9e44">공용</text>
+<text x="739" y="308" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1c7ed6">통합·저장</text>
+
+<!-- 핵심 정의 배너 -->
+<rect x="160" y="334" width="560" height="40" rx="8" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="440" y="359" text-anchor="middle" font-size="14" font-weight="bold" fill="#343a40"><tspan fill="#e03131">운영</tspan> 데이터를 <tspan fill="#e03131">통합</tspan>하여 <tspan fill="#e03131">저장</tspan>하며 <tspan fill="#e03131">공용</tspan>으로 사용</text>
+
+</svg>

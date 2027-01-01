@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 680" width="960" height="680" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>정규화 연습: 부동산의 함수 종속성 (그림 7-28, 7-29)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">정규화 연습: 부동산의 함수 종속성 (그림 7-28, 7-29)</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">필지번호 → 주소, 공시지가 / 주민등록번호 → 소유자이름 / 소유자이름 → 전화번호</text>
+<rect x="252" y="66" width="455" height="290" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="15" y="370" width="455" height="290" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="39" y="404" width="132" height="162" rx="3" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="490" y="370" width="455" height="290" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="266" y="88" font-size="14" text-anchor="start" fill="#212529" font-weight="700">기본 함수 종속성</text>
+<rect x="286" y="110" width="112" height="32" rx="3" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="342" y="130.68" font-size="13" text-anchor="middle" fill="#fff">필지번호</text>
+<rect x="506" y="110" width="112" height="32" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="562" y="130.68" font-size="13" text-anchor="middle" fill="#212529">주소</text>
+<rect x="506" y="158" width="112" height="32" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="562" y="178.68" font-size="13" text-anchor="middle" fill="#212529">공시지가</text>
+<rect x="286" y="220" width="112" height="32" rx="3" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="342" y="240.68" font-size="13" text-anchor="middle" fill="#fff">주민등록번호</text>
+<rect x="506" y="220" width="112" height="32" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="562" y="240.68" font-size="13" text-anchor="middle" fill="#212529">소유자이름</text>
+<rect x="506" y="290" width="112" height="32" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="562" y="310.68" font-size="13" text-anchor="middle" fill="#212529">전화번호</text>
+<polyline points="398,126 452,126 452,126 504,126" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="398,126 452,126 452,174 504,174" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="398,236 504,236" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="562,252 562,288" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<text x="29" y="392" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">사례 1: 공동 소유. 기본키 {필지번호, 주민등록번호}</text>
+<rect x="49" y="414" width="112" height="32" rx="3" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="105" y="434.68" font-size="13" text-anchor="middle" fill="#fff">필지번호</text>
+<rect x="269" y="414" width="112" height="32" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="325" y="434.68" font-size="13" text-anchor="middle" fill="#212529">주소</text>
+<rect x="269" y="462" width="112" height="32" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="325" y="482.68" font-size="13" text-anchor="middle" fill="#212529">공시지가</text>
+<rect x="49" y="524" width="112" height="32" rx="3" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="105" y="544.68" font-size="13" text-anchor="middle" fill="#fff">주민등록번호</text>
+<rect x="269" y="524" width="112" height="32" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="325" y="544.68" font-size="13" text-anchor="middle" fill="#212529">소유자이름</text>
+<rect x="269" y="594" width="112" height="32" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="325" y="614.68" font-size="13" text-anchor="middle" fill="#212529">전화번호</text>
+<polyline points="161,430 215,430 215,430 267,430" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="161,430 215,430 215,478 267,478" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="161,540 267,540" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="325,556 325,592" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<text x="504" y="392" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">사례 2: 단독 소유. 필지번호 → 주민등록번호</text>
+<rect x="524" y="414" width="112" height="32" rx="3" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="580" y="434.68" font-size="13" text-anchor="middle" fill="#fff">필지번호</text>
+<rect x="744" y="414" width="112" height="32" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="800" y="434.68" font-size="13" text-anchor="middle" fill="#212529">주소</text>
+<rect x="744" y="462" width="112" height="32" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="800" y="482.68" font-size="13" text-anchor="middle" fill="#212529">공시지가</text>
+<rect x="524" y="524" width="112" height="32" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="580" y="544.68" font-size="13" text-anchor="middle" fill="#212529">주민등록번호</text>
+<rect x="744" y="524" width="112" height="32" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="800" y="544.68" font-size="13" text-anchor="middle" fill="#212529">소유자이름</text>
+<rect x="744" y="594" width="112" height="32" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="800" y="614.68" font-size="13" text-anchor="middle" fill="#212529">전화번호</text>
+<polyline points="636,430 690,430 690,430 742,430" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="636,430 690,430 690,478 742,478" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="636,540 742,540" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="800,556 800,592" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<polyline points="580,446 580,522" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)"/>
+</svg>

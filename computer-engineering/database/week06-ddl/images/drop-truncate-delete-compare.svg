@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 440" width="980" height="440" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f9e44"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e8590c"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ae3ec9"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e03131"/>
+    </marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#495057"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <text x="490" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#212529">삭제 명령 3총사 비교: DELETE (DML) vs TRUNCATE (DDL) vs DROP TABLE (DDL)</text>
+  <text x="490" y="56" text-anchor="middle" font-size="13" fill="#495057">무엇이 남고 무엇이 사라지며, 실수했을 때 ROLLBACK으로 되돌릴 수 있는가가 결정적 차이이다</text>
+
+  <!-- Card 1: DELETE -->
+  <rect x="25" y="76" width="298" height="340" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+  <rect x="25" y="76" width="298" height="38" rx="10" fill="#1c7ed6"/>
+  <rect x="25" y="102" width="298" height="12" fill="#1c7ed6"/>
+  <text x="174" y="101" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">DELETE (DML)</text>
+
+  <!-- Visual table icon: Frame intact, selected rows gone -->
+  <rect x="74" y="130" width="200" height="72" rx="6" fill="#ffffff" stroke="#1c7ed6" stroke-width="2"/>
+  <rect x="74" y="130" width="200" height="22" rx="4" fill="#d0ebff"/>
+  <text x="174" y="146" text-anchor="middle" font-size="11" font-weight="700" fill="#1864ab">테이블 구조 유지 ✓</text>
+  <text x="174" y="170" text-anchor="middle" font-size="11" fill="#212529">조건 미해당 행 유지</text>
+  <text x="174" y="190" text-anchor="middle" font-size="11" fill="#e03131" text-decoration="line-through">WHERE 조건 행만 삭제</text>
+
+  <text x="42" y="228" font-size="12" fill="#212529">• <tspan font-weight="700">분류</tspan>: DML (데이터 조작어)</text>
+  <text x="42" y="250" font-size="12" fill="#212529">• <tspan font-weight="700">삭제 범위</tspan>: 조건(WHERE) 행만</text>
+  <text x="42" y="272" font-size="12" fill="#212529">• <tspan font-weight="700">테이블 구조</tspan>: <tspan font-weight="700" fill="#2b8a3e">유지됨</tspan></text>
+  <text x="42" y="294" font-size="12" fill="#212529">• <tspan font-weight="700">ROLLBACK</tspan>: <tspan font-weight="700" fill="#2b8a3e">가능 ✓</tspan> (로그 기록)</text>
+  <text x="42" y="316" font-size="12" fill="#212529">• <tspan font-weight="700">저장 공간</tspan>: 유지 (HWM 그대로)</text>
+  <text x="42" y="338" font-size="12" fill="#212529">• <tspan font-weight="700">속도</tspan>: 상대적으로 느림(행별 Undo)</text>
+  <rect x="42" y="356" width="264" height="42" rx="6" fill="#ffffff" stroke="#a5d8ff"/>
+  <text x="174" y="381" text-anchor="middle" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#1864ab">DELETE FROM Book WHERE ...;</text>
+
+  <!-- Card 2: TRUNCATE -->
+  <rect x="341" y="76" width="298" height="340" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+  <rect x="341" y="76" width="298" height="38" rx="10" fill="#e8590c"/>
+  <rect x="341" y="102" width="298" height="12" fill="#e8590c"/>
+  <text x="490" y="101" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">TRUNCATE (DDL)</text>
+
+  <!-- Visual table icon: Frame intact, all empty -->
+  <rect x="390" y="130" width="200" height="72" rx="6" fill="#ffffff" stroke="#e8590c" stroke-width="2"/>
+  <rect x="390" y="130" width="200" height="22" rx="4" fill="#ffe8cc"/>
+  <text x="490" y="146" text-anchor="middle" font-size="11" font-weight="700" fill="#d9480f">테이블 구조 유지 ✓</text>
+  <text x="490" y="180" text-anchor="middle" font-size="11.5" font-weight="700" fill="#868e96">(모든 데이터 일괄 초기화)</text>
+
+  <text x="358" y="228" font-size="12" fill="#212529">• <tspan font-weight="700">분류</tspan>: DDL (자동 커밋)</text>
+  <text x="358" y="250" font-size="12" fill="#212529">• <tspan font-weight="700">삭제 범위</tspan>: 전체 행 (WHERE 불가)</text>
+  <text x="358" y="272" font-size="12" fill="#212529">• <tspan font-weight="700">테이블 구조</tspan>: <tspan font-weight="700" fill="#2b8a3e">유지됨</tspan></text>
+  <text x="358" y="294" font-size="12" fill="#212529">• <tspan font-weight="700">ROLLBACK</tspan>: <tspan font-weight="700" fill="#e03131">불가 ✕</tspan> (Auto-Commit)</text>
+  <text x="358" y="316" font-size="12" fill="#212529">• <tspan font-weight="700">저장 공간</tspan>: <tspan font-weight="700" fill="#d9480f">초기화 반환</tspan> (HWM 리셋)</text>
+  <text x="358" y="338" font-size="12" fill="#212529">• <tspan font-weight="700">속도</tspan>: 매우 빠름 (로그 최소)</text>
+  <rect x="358" y="356" width="264" height="42" rx="6" fill="#ffffff" stroke="#ffd8a8"/>
+  <text x="490" y="381" text-anchor="middle" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#d9480f">TRUNCATE TABLE Book;</text>
+
+  <!-- Card 3: DROP TABLE -->
+  <rect x="657" y="76" width="298" height="340" rx="10" fill="#fff5f5" stroke="#e03131" stroke-width="2"/>
+  <rect x="657" y="76" width="298" height="38" rx="10" fill="#e03131"/>
+  <rect x="657" y="102" width="298" height="12" fill="#e03131"/>
+  <text x="806" y="101" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">DROP TABLE (DDL)</text>
+
+  <!-- Visual table icon: Frame dashed/gone -->
+  <rect x="706" y="130" width="200" height="72" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="806" y="162" text-anchor="middle" font-size="12.5" font-weight="700" fill="#c92a2a">구조 + 데이터 + 인덱스</text>
+  <text x="806" y="185" text-anchor="middle" font-size="12.5" font-weight="700" fill="#c92a2a">완전 소멸 ✕</text>
+
+  <text x="674" y="228" font-size="12" fill="#212529">• <tspan font-weight="700">분류</tspan>: DDL (자동 커밋)</text>
+  <text x="674" y="250" font-size="12" fill="#212529">• <tspan font-weight="700">삭제 범위</tspan>: 테이블 객체 전체</text>
+  <text x="674" y="272" font-size="12" fill="#212529">• <tspan font-weight="700">테이블 구조</tspan>: <tspan font-weight="700" fill="#e03131">완전 삭제</tspan></text>
+  <text x="674" y="294" font-size="12" fill="#212529">• <tspan font-weight="700">ROLLBACK</tspan>: <tspan font-weight="700" fill="#e03131">불가 ✕</tspan></text>
+  <text x="674" y="316" font-size="12" fill="#212529">• <tspan font-weight="700">저장 공간</tspan>: OS/TS에 완전 반환</text>
+  <text x="674" y="338" font-size="12" fill="#212529">• <tspan font-weight="700">옵션</tspan>: CASCADE / RESTRICT</text>
+  <rect x="674" y="356" width="264" height="42" rx="6" fill="#ffffff" stroke="#ffc9c9"/>
+  <text x="806" y="381" text-anchor="middle" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" font-weight="700" fill="#c92a2a">DROP TABLE Book [CASCADE];</text>
+
+</svg>

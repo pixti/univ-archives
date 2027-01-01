@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 560" width="940" height="560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>ER 표기와 IE 표기의 대응 (그림 6-31, 6-32)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">ER 표기와 IE 표기의 대응 (그림 6-31, 6-32)</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">IE 표기에서 점선은 비식별자 관계, 실선은 식별자 관계</text>
+<rect x="20" y="66" width="900" height="200" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<polyline points="310,130 395,130" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="545,132.6 630,132.6" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="545,127.4 630,127.4" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="215.463,198.829 249,147" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="308.687,198.974 272,147" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="635.463,198.829 669,147" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="724.672,199.039 691,147" fill="none" stroke="#495057" stroke-width="1.5"/>
+<rect x="20" y="278" width="440" height="265" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<polyline points="160,370 300,370" fill="none" stroke="#212529" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="480" y="278" width="440" height="265" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<polyline points="620,370 760,370" fill="none" stroke="#212529" stroke-width="1.6"/>
+<text x="34" y="88" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">(a) ER 표기: 부서 – 소속 – 직원</text>
+<rect x="210" y="113" width="100" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="260" y="134.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">부서</text>
+<polygon points="395,130 470,102 545,130 470,158" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="470" y="134.32" font-size="12" text-anchor="middle" fill="#212529">소속</text>
+<rect x="630" y="113" width="100" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="680" y="134.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">직원</text>
+<text x="320" y="125.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<text x="620" y="125.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">N</text>
+<text x="350" y="152" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="700">포함한다</text>
+<text x="588" y="152" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="700">소속된다</text>
+<ellipse cx="205" cy="215" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="205" y="219.32" font-size="12" text-anchor="middle" fill="#212529">부서번호</text>
+<line x1="181" y1="224" x2="229" y2="224" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="320" cy="215" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="320" y="219.32" font-size="12" text-anchor="middle" fill="#212529">부서이름</text>
+<ellipse cx="625" cy="215" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="625" y="219.32" font-size="12" text-anchor="middle" fill="#212529">직원번호</text>
+<line x1="601" y1="224" x2="649" y2="224" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="735" cy="215" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="735" y="219.32" font-size="12" text-anchor="middle" fill="#212529">직급</text>
+<text x="34" y="300" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">(b) 비식별자 관계 (점선)</text>
+<text x="45" y="329" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">부서</text>
+<rect x="45" y="335" width="115" height="67" rx="1" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="45,360 160,360" fill="none" stroke="#868e96" stroke-width="1.3"/>
+<text x="54" y="352" font-size="12" text-anchor="start" fill="#212529" font-weight="700">부서번호</text>
+<text x="54" y="377" font-size="12" text-anchor="start" fill="#212529">부서이름</text>
+<text x="54" y="394" font-size="12" text-anchor="start" fill="#212529"></text>
+<text x="300" y="329" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">직원</text>
+<rect x="300" y="335" width="125" height="67" rx="1" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="300,360 425,360" fill="none" stroke="#868e96" stroke-width="1.3"/>
+<text x="309" y="352" font-size="12" text-anchor="start" fill="#212529" font-weight="700">직원번호</text>
+<text x="309" y="377" font-size="12" text-anchor="start" fill="#212529">직급</text>
+<text x="309" y="394" font-size="12" text-anchor="start" fill="#1c7ed6">부서번호(FK)</text>
+<path d="M169,363 L169,377" stroke="#212529" stroke-width="1.5"/>
+<path d="M177,363 L177,377" stroke="#212529" stroke-width="1.5"/>
+<path d="M300,378 L287,370 L300,362" fill="none" stroke="#212529" stroke-width="1.5"/>
+<circle cx="281" cy="370" r="5.5" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="230" y="360" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">포함한다</text>
+<text x="230" y="390" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">소속된다</text>
+<text x="240" y="455" font-size="13" text-anchor="middle" fill="#212529">부서번호가 직원의 일반 속성으로 들어간다</text>
+<text x="240" y="477.1" font-size="13" text-anchor="middle" fill="#212529">직원은 부서번호 없이도 직원번호로 식별된다</text>
+<text x="494" y="300" font-size="14" text-anchor="start" fill="#e8590c" font-weight="700">(c) 식별자 관계 (실선)</text>
+<text x="505" y="329" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">직원</text>
+<rect x="505" y="335" width="115" height="67" rx="1" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="505,360 620,360" fill="none" stroke="#868e96" stroke-width="1.3"/>
+<text x="514" y="352" font-size="12" text-anchor="start" fill="#212529" font-weight="700">직원번호</text>
+<text x="514" y="377" font-size="12" text-anchor="start" fill="#212529">이름</text>
+<text x="514" y="394" font-size="12" text-anchor="start" fill="#212529">직책</text>
+<text x="760" y="329" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">가족</text>
+<rect x="760" y="335" width="125" height="67" rx="10" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="760,377 885,377" fill="none" stroke="#868e96" stroke-width="1.3"/>
+<text x="769" y="352" font-size="12" text-anchor="start" fill="#1c7ed6" font-weight="700">직원번호(FK)</text>
+<text x="769" y="369" font-size="12" text-anchor="start" fill="#212529" font-weight="700">이름</text>
+<text x="769" y="394" font-size="12" text-anchor="start" fill="#212529">관계</text>
+<path d="M629,363 L629,377" stroke="#212529" stroke-width="1.5"/>
+<path d="M637,363 L637,377" stroke="#212529" stroke-width="1.5"/>
+<path d="M760,378 L747,370 L760,362" fill="none" stroke="#212529" stroke-width="1.5"/>
+<circle cx="741" cy="370" r="5.5" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="690" y="360" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">부양한다</text>
+<text x="690" y="390" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">부양받는다</text>
+<text x="700" y="455" font-size="13" text-anchor="middle" fill="#212529">직원번호가 가족의 기본키에 포함된다</text>
+<text x="700" y="477.1" font-size="13" text-anchor="middle" fill="#212529">{직원번호, 이름}으로 가족 한 명을 식별한다</text>
+</svg>

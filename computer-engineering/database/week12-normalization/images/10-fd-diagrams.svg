@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>함수 종속 다이어그램</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">함수 종속 다이어그램</text>
+<text x="450" y="51" text-anchor="middle" font-size="12.5" fill="#495057">속성은 사각형, 함수 종속은 화살표, 복합 결정자는 큰 사각형으로 묶는다</text>
+<rect x="15" y="66" width="430" height="215" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="455" y="66" width="430" height="215" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="15" y="291" width="430" height="165" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="455" y="291" width="430" height="165" rx="10" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<rect x="500" y="334" width="120" height="94" rx="3" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="29" y="88" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">예: 학생</text>
+<rect x="50" y="164" width="100" height="32" rx="3" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="100" y="184.68" font-size="13" text-anchor="middle" fill="#fff">학번</text>
+<rect x="250" y="102" width="100" height="32" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="300" y="122.68" font-size="13" text-anchor="middle" fill="#212529">이름</text>
+<rect x="250" y="144" width="100" height="32" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="300" y="164.68" font-size="13" text-anchor="middle" fill="#212529">주소</text>
+<rect x="250" y="186" width="100" height="32" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="300" y="206.68" font-size="13" text-anchor="middle" fill="#212529">학년</text>
+<rect x="250" y="228" width="100" height="32" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="300" y="248.68" font-size="13" text-anchor="middle" fill="#212529">성별</text>
+<polyline points="150,180 200,180 200,118 248,118" fill="none" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#a1c7ed6)"/>
+<polyline points="150,180 200,180 200,160 248,160" fill="none" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#a1c7ed6)"/>
+<polyline points="150,180 200,180 200,202 248,202" fill="none" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#a1c7ed6)"/>
+<polyline points="150,180 200,180 200,244 248,244" fill="none" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#a1c7ed6)"/>
+<text x="469" y="88" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">예: 고객주문의 일부</text>
+<rect x="500" y="159" width="100" height="32" rx="3" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="550" y="179.68" font-size="13" text-anchor="middle" fill="#fff">고객번호</text>
+<rect x="710" y="119" width="100" height="32" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="760" y="139.68" font-size="13" text-anchor="middle" fill="#212529">고객명</text>
+<rect x="710" y="199" width="100" height="32" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="760" y="219.68" font-size="13" text-anchor="middle" fill="#212529">주소</text>
+<polyline points="600,175 708,135" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="600,175 708,215" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="29" y="313" font-size="14" text-anchor="start" fill="#e8590c" font-weight="700">예: 지도(학번, 지도교수, 학과)</text>
+<rect x="50" y="364" width="100" height="32" rx="3" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="100" y="384.68" font-size="13" text-anchor="middle" fill="#fff">학번</text>
+<rect x="250" y="329" width="100" height="32" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="300" y="349.68" font-size="13" text-anchor="middle" fill="#212529">지도교수</text>
+<rect x="250" y="399" width="100" height="32" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="300" y="419.68" font-size="13" text-anchor="middle" fill="#212529">학과</text>
+<polyline points="150,380 248,345" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="150,380 248,415" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="469" y="313" font-size="14" text-anchor="start" fill="#7048e8" font-weight="700">예: 수강(학번, 과목코드, 성적)</text>
+<rect x="510" y="344" width="100" height="32" rx="3" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="560" y="364.68" font-size="13" text-anchor="middle" fill="#fff">학번</text>
+<rect x="510" y="386" width="100" height="32" rx="3" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="560" y="406.68" font-size="13" text-anchor="middle" fill="#fff">과목코드</text>
+<rect x="720" y="365" width="100" height="32" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="770" y="385.68" font-size="13" text-anchor="middle" fill="#212529">성적</text>
+<polyline points="622,381 718,381" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+</svg>

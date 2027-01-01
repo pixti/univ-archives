@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>논리적 모델링 예: 학사 DB를 릴레이션으로</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">논리적 모델링 예: 학사 DB를 릴레이션으로</text>
+<text x="450" y="51" text-anchor="middle" font-size="12.5" fill="#495057">어느 관계가 속성이 되고, 어느 관계가 릴레이션이 되는가</text>
+<rect x="25" y="80" width="80" height="36" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="65" y="103.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">교수</text>
+<rect x="120" y="80" width="92" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="166" y="102.68" font-size="13" text-anchor="middle" fill="#212529" text-decoration="underline">교수번호</text>
+<rect x="212" y="80" width="92" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="258" y="102.68" font-size="13" text-anchor="middle" fill="#212529">교수이름</text>
+<rect x="304" y="80" width="92" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="350" y="102.68" font-size="13" text-anchor="middle" fill="#212529">전공</text>
+<rect x="396" y="80" width="92" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="442" y="102.68" font-size="13" text-anchor="middle" fill="#212529">학과</text>
+<rect x="25" y="140" width="80" height="36" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="65" y="163.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">학생</text>
+<rect x="120" y="140" width="92" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="166" y="162.68" font-size="13" text-anchor="middle" fill="#212529" text-decoration="underline">학번</text>
+<rect x="212" y="140" width="92" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="258" y="162.68" font-size="13" text-anchor="middle" fill="#212529">이름</text>
+<rect x="304" y="140" width="92" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="350" y="162.68" font-size="13" text-anchor="middle" fill="#212529">주소</text>
+<rect x="396" y="140" width="92" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="442" y="162.68" font-size="13" text-anchor="middle" fill="#212529">학년</text>
+<rect x="488" y="140" width="92" height="36" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="534" y="162.68" font-size="13" text-anchor="middle" fill="#212529">지도교수</text>
+<rect x="25" y="200" width="80" height="36" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="65" y="223.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">과목</text>
+<rect x="120" y="200" width="92" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="166" y="222.68" font-size="13" text-anchor="middle" fill="#212529" text-decoration="underline">과목번호</text>
+<rect x="212" y="200" width="92" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="258" y="222.68" font-size="13" text-anchor="middle" fill="#212529">과목이름</text>
+<rect x="304" y="200" width="92" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="350" y="222.68" font-size="13" text-anchor="middle" fill="#212529">학점</text>
+<rect x="25" y="260" width="80" height="36" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="65" y="283.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">강의</text>
+<rect x="120" y="260" width="92" height="36" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="166" y="282.68" font-size="13" text-anchor="middle" fill="#212529">교수번호</text>
+<rect x="212" y="260" width="92" height="36" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="258" y="282.68" font-size="13" text-anchor="middle" fill="#212529" text-decoration="underline">과목번호</text>
+<rect x="304" y="260" width="92" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="350" y="282.68" font-size="13" text-anchor="middle" fill="#212529">시간</text>
+<rect x="396" y="260" width="92" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="442" y="282.68" font-size="13" text-anchor="middle" fill="#212529">장소</text>
+<rect x="25" y="320" width="80" height="36" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="65" y="343.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">등록</text>
+<rect x="120" y="320" width="92" height="36" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="166" y="342.68" font-size="13" text-anchor="middle" fill="#212529" text-decoration="underline">학번</text>
+<rect x="212" y="320" width="92" height="36" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="258" y="342.68" font-size="13" text-anchor="middle" fill="#212529" text-decoration="underline">과목번호</text>
+<rect x="304" y="320" width="92" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="350" y="342.68" font-size="13" text-anchor="middle" fill="#212529">성적</text>
+<rect x="620" y="125" width="265" height="48.25" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="630" y="144.125" font-size="12.5" text-anchor="start" fill="#212529">1:n 관계(지도)는 n쪽의</text>
+<text x="630" y="162.25" font-size="12.5" text-anchor="start" fill="#212529">외래키 속성으로 표현</text>
+<rect x="620" y="240" width="265" height="66.375" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="630" y="259.125" font-size="12.5" text-anchor="start" fill="#212529">1:n 관계(강의)라도 관계에 종속된</text>
+<text x="630" y="277.25" font-size="12.5" text-anchor="start" fill="#212529">속성이 있으면 별도 릴레이션으로</text>
+<text x="630" y="295.375" font-size="12.5" text-anchor="start" fill="#212529">표현할 수 있다</text>
+<rect x="620" y="332" width="265" height="48.25" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="630" y="351.125" font-size="12.5" text-anchor="start" fill="#212529">n:n 관계(등록)는 릴레이션으로 표현</text>
+<text x="630" y="369.25" font-size="12.5" text-anchor="start" fill="#212529">= 참여 개체의 키 + 관계의 속성</text>
+<polyline points="618,150 584,158" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<polyline points="618,278 492,278" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<polyline points="618,350 400,340" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<text x="25" y="388" font-size="12.5" text-anchor="start" fill="#495057">밑줄 = 기본키, 주황 = 외래키</text>
+</svg>

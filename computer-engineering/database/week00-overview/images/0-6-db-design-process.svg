@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="500" viewBox="0 0 860 500" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+  <marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#343a40"/>
+  </marker>
+  <marker id="arr-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#343a40"/>
+  </marker>
+  <marker id="arr-blue" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-blue-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-green" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-green-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#ae3ec9"/>
+  </marker>
+  <marker id="arr-red" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#e03131"/>
+  </marker>
+  
+</defs>
+<text x="430" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#343a40">데이터베이스 설계 5단계 절차 (11~13주차)</text>
+<ellipse cx="185" cy="68" rx="115" ry="22" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.6"/>
+<text x="185" y="73" text-anchor="middle" font-size="13" font-weight="bold" fill="#ae3ec9">정보 요구 사항</text>
+<ellipse cx="435" cy="68" rx="115" ry="22" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.6"/>
+<text x="435" y="73" text-anchor="middle" font-size="13" font-weight="bold" fill="#ae3ec9">처리 요구 조건</text>
+<line x1="220" y1="88" x2="295" y2="108" stroke="#495057" stroke-width="1.6" marker-end="url(#arr)"/>
+<line x1="400" y1="88" x2="325" y2="108" stroke="#495057" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="70" y="112" width="480" height="58" rx="8" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.8"/>
+<rect x="70" y="112" width="480" height="26" rx="8" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="310" y="130" text-anchor="middle" font-size="13" font-weight="bold" fill="#1c7ed6">1. 요구 조건 분석 단계</text>
+<text x="310" y="158" text-anchor="middle" font-size="12.5" fill="#343a40">DB에 대한 요구 명세, 식별된 트랜잭션</text>
+<line x1="310" y1="170" x2="310" y2="186" stroke="#343a40" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="70" y="188" width="480" height="58" rx="8" fill="#ffffff" stroke="#2f9e44" stroke-width="1.8"/>
+<rect x="70" y="188" width="480" height="26" rx="8" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.4"/>
+<text x="310" y="206" text-anchor="middle" font-size="13" font-weight="bold" fill="#2f9e44">2. 개념적 설계 단계</text>
+<text x="310" y="234" text-anchor="middle" font-size="12.5" fill="#343a40">DBMS <tspan fill="#e03131" font-weight="bold">독립적인</tspan> 개념 스키마, 트랜잭션 정의서</text>
+<line x1="310" y1="246" x2="310" y2="262" stroke="#343a40" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="70" y="264" width="480" height="58" rx="8" fill="#ffffff" stroke="#e8590c" stroke-width="1.8"/>
+<rect x="70" y="264" width="480" height="26" rx="8" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="310" y="282" text-anchor="middle" font-size="13" font-weight="bold" fill="#e8590c">3. 논리적 설계 단계</text>
+<text x="310" y="310" text-anchor="middle" font-size="12.5" fill="#343a40">DBMS <tspan fill="#e03131" font-weight="bold">종속적인</tspan> 논리적 스키마, 트랜잭션의 인터페이스</text>
+<line x1="310" y1="322" x2="310" y2="338" stroke="#343a40" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="70" y="340" width="480" height="58" rx="8" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.8"/>
+<rect x="70" y="340" width="480" height="26" rx="8" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+<text x="310" y="358" text-anchor="middle" font-size="13" font-weight="bold" fill="#ae3ec9">4. 물리적 설계 단계</text>
+<text x="310" y="386" text-anchor="middle" font-size="12.5" fill="#343a40">내부 스키마(물리적 구조), 트랜잭션 상세 설계서</text>
+<line x1="310" y1="398" x2="310" y2="414" stroke="#343a40" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="70" y="416" width="480" height="58" rx="8" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.8"/>
+<rect x="70" y="416" width="480" height="26" rx="8" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="310" y="434" text-anchor="middle" font-size="13" font-weight="bold" fill="#1c7ed6">5. 데이터베이스 구현 단계</text>
+<text x="310" y="462" text-anchor="middle" font-size="12.5" fill="#343a40">운영 가능한 데이터베이스, 작동되는 트랜잭션</text>
+<ellipse cx="715" cy="293" rx="110" ry="24" fill="#fff4e6" stroke="#e8590c" stroke-width="1.6"/>
+<text x="715" y="298" text-anchor="middle" font-size="13" font-weight="bold" fill="#e8590c">목표 DBMS 특성</text>
+<line x1="605" y1="293" x2="554" y2="293" stroke="#e8590c" stroke-width="1.8" marker-end="url(#arr-orange)"/>
+<ellipse cx="715" cy="369" rx="110" ry="24" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.6"/>
+<text x="715" y="374" text-anchor="middle" font-size="13" font-weight="bold" fill="#ae3ec9">H/W 및 OS 특성</text>
+<line x1="605" y1="369" x2="554" y2="369" stroke="#ae3ec9" stroke-width="1.8" marker-end="url(#arr-purple)"/>
+</svg>

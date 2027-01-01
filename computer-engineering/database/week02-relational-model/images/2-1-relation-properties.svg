@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="530" viewBox="0 0 980 530" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr-dark" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#343a40"/></marker>
+    <marker id="arr-blue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#1c7ed6"/></marker>
+    <marker id="arr-green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2f9e44"/></marker>
+    <marker id="arr-orange" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#e8590c"/></marker>
+    <marker id="arr-red" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#e03131"/></marker>
+    <marker id="arr-purple" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#ae3ec9"/></marker>
+  </defs>
+  <text x="490" y="30" font-size="18" fill="#343a40" text-anchor="middle" font-weight="bold">릴레이션의 5가지 특성 (속성 3가지 · 튜플 2가지)</text>
+  <text x="490" y="50" font-size="12" fill="#6c757d" text-anchor="middle">릴레이션은 수학적 '집합(Set)'이므로 중복 불가·순서 무관·원자값 원칙을 따른다</text>
+  <rect x="25" y="72" width="455" height="210" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="252" y="95" font-size="13.5" fill="#1c7ed6" text-anchor="middle" font-weight="bold">1. 속성의 원자성 (Atomicity) &amp; 속성 이름 유일성</text>
+  <text x="252" y="114" font-size="11" fill="#6c757d" text-anchor="middle">한 칸에는 더 이상 쪼갤 수 없는 하나의 원자 값만 허용 (다중값·복합속성 ❌)</text>
+  <text x="50" y="132" font-size="12.5" fill="#e03131" text-anchor="start" font-weight="bold">❌ 원자성 위반</text>
+  <rect x="48" y="138" width="72" height="23" fill="#fff5f5" stroke="#ffa8a8" stroke-width="1"/>
+  <text x="84.0" y="153.5" font-size="11" fill="#343a40" text-anchor="middle" font-weight="bold">사원번호</text>
+  <rect x="120" y="138" width="92" height="23" fill="#fff5f5" stroke="#ffa8a8" stroke-width="1"/>
+  <text x="166.0" y="153.5" font-size="11" fill="#343a40" text-anchor="middle" font-weight="bold">취미</text>
+  <rect x="48" y="161" width="72" height="22" fill="#ffffff" stroke="#ffa8a8" stroke-width="1"/>
+  <text x="84.0" y="176.0" font-size="11" fill="#343a40" text-anchor="middle">101</text>
+  <rect x="120" y="161" width="92" height="22" fill="#ffffff" stroke="#ffa8a8" stroke-width="1"/>
+  <text x="166.0" y="176.0" font-size="11" fill="#343a40" text-anchor="middle">낚시</text>
+  <rect x="48" y="183" width="72" height="22" fill="#ffffff" stroke="#ffa8a8" stroke-width="1"/>
+  <text x="84.0" y="198.0" font-size="11" fill="#343a40" text-anchor="middle">102</text>
+  <rect x="120" y="183" width="92" height="22" fill="#ffffff" stroke="#ffa8a8" stroke-width="1"/>
+  <text x="166.0" y="198.0" font-size="11" fill="#343a40" text-anchor="middle">등산</text>
+  <rect x="48" y="205" width="72" height="22" fill="#ffffff" stroke="#ffa8a8" stroke-width="1"/>
+  <text x="84.0" y="220.0" font-size="11" fill="#343a40" text-anchor="middle">104</text>
+  <rect x="120" y="205" width="92" height="22" fill="#fff5f5" stroke="#ffa8a8" stroke-width="1"/>
+  <text x="166.0" y="220.0" font-size="11" fill="#e03131" text-anchor="middle" font-weight="bold">독서, 요리</text>
+  <text x="282" y="132" font-size="12.5" fill="#2f9e44" text-anchor="start" font-weight="bold">✅ 원자성 준수 (행 분리)</text>
+  <rect x="280" y="138" width="72" height="23" fill="#ebfbee" stroke="#8ce99a" stroke-width="1"/>
+  <text x="316.0" y="153.5" font-size="11" fill="#343a40" text-anchor="middle" font-weight="bold">사원번호</text>
+  <rect x="352" y="138" width="92" height="23" fill="#ebfbee" stroke="#8ce99a" stroke-width="1"/>
+  <text x="398.0" y="153.5" font-size="11" fill="#343a40" text-anchor="middle" font-weight="bold">취미</text>
+  <rect x="280" y="161" width="72" height="22" fill="#ffffff" stroke="#8ce99a" stroke-width="1"/>
+  <text x="316.0" y="176.0" font-size="11" fill="#343a40" text-anchor="middle">101</text>
+  <rect x="352" y="161" width="92" height="22" fill="#ffffff" stroke="#8ce99a" stroke-width="1"/>
+  <text x="398.0" y="176.0" font-size="11" fill="#343a40" text-anchor="middle">낚시</text>
+  <rect x="280" y="183" width="72" height="22" fill="#ffffff" stroke="#8ce99a" stroke-width="1"/>
+  <text x="316.0" y="198.0" font-size="11" fill="#343a40" text-anchor="middle">102</text>
+  <rect x="352" y="183" width="92" height="22" fill="#ffffff" stroke="#8ce99a" stroke-width="1"/>
+  <text x="398.0" y="198.0" font-size="11" fill="#343a40" text-anchor="middle">등산</text>
+  <rect x="280" y="205" width="72" height="22" fill="#ebfbee" stroke="#8ce99a" stroke-width="1"/>
+  <text x="316.0" y="220.0" font-size="11" fill="#343a40" text-anchor="middle">104</text>
+  <rect x="352" y="205" width="92" height="22" fill="#ebfbee" stroke="#8ce99a" stroke-width="1"/>
+  <text x="398.0" y="220.0" font-size="11" fill="#343a40" text-anchor="middle">독서</text>
+  <rect x="280" y="227" width="72" height="22" fill="#ebfbee" stroke="#8ce99a" stroke-width="1"/>
+  <text x="316.0" y="242.0" font-size="11" fill="#343a40" text-anchor="middle">104</text>
+  <rect x="352" y="227" width="92" height="22" fill="#ebfbee" stroke="#8ce99a" stroke-width="1"/>
+  <text x="398.0" y="242.0" font-size="11" fill="#343a40" text-anchor="middle">요리</text>
+  <line x1="224" y1="185" x2="268" y2="185" stroke="#2f9e44" stroke-width="2.2" marker-end="url(#arr-green)"/>
+  <text x="252" y="268" font-size="10.5" fill="#343a40" text-anchor="middle">※ 속성 이름 유일성: 한 릴레이션 내 동일 속성명 불가 (다른 릴레이션 간에는 허용)</text>
+  <rect x="500" y="72" width="455" height="210" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="727" y="95" font-size="13.5" fill="#1c7ed6" text-anchor="middle" font-weight="bold">2. 속성의 무순서성 (No Ordering of Attribute)</text>
+  <text x="727" y="114" font-size="11" fill="#6c757d" text-anchor="middle">열(속성)의 순서는 의미가 없으며, 순서가 아닌 '속성 이름'으로 참조</text>
+  <text x="530" y="139" font-size="12.5" fill="#343a40" text-anchor="start" font-weight="bold">사원</text>
+  <rect x="528" y="145" width="76" height="24" fill="#e7f5ff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="566.0" y="161.0" font-size="11" fill="#343a40" text-anchor="middle" font-weight="bold">사원번호</text>
+  <rect x="604" y="145" width="86" height="24" fill="#e7f5ff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="647.0" y="161.0" font-size="11" fill="#343a40" text-anchor="middle" font-weight="bold">이름</text>
+  <rect x="528" y="169" width="76" height="24" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="566.0" y="185.0" font-size="11" fill="#343a40" text-anchor="middle">101</text>
+  <rect x="604" y="169" width="86" height="24" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="647.0" y="185.0" font-size="11" fill="#343a40" text-anchor="middle">홍길동</text>
+  <rect x="528" y="193" width="76" height="24" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="566.0" y="209.0" font-size="11" fill="#343a40" text-anchor="middle">102</text>
+  <rect x="604" y="193" width="86" height="24" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="647.0" y="209.0" font-size="11" fill="#343a40" text-anchor="middle">김철수</text>
+  <rect x="528" y="217" width="76" height="24" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="566.0" y="233.0" font-size="11" fill="#343a40" text-anchor="middle">103</text>
+  <rect x="604" y="217" width="86" height="24" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="647.0" y="233.0" font-size="11" fill="#343a40" text-anchor="middle">박소영</text>
+  <text x="764" y="139" font-size="12.5" fill="#343a40" text-anchor="start" font-weight="bold">사원</text>
+  <rect x="762" y="145" width="86" height="24" fill="#e7f5ff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="805.0" y="161.0" font-size="11" fill="#343a40" text-anchor="middle" font-weight="bold">이름</text>
+  <rect x="848" y="145" width="76" height="24" fill="#e7f5ff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="886.0" y="161.0" font-size="11" fill="#343a40" text-anchor="middle" font-weight="bold">사원번호</text>
+  <rect x="762" y="169" width="86" height="24" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="805.0" y="185.0" font-size="11" fill="#343a40" text-anchor="middle">홍길동</text>
+  <rect x="848" y="169" width="76" height="24" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="886.0" y="185.0" font-size="11" fill="#343a40" text-anchor="middle">101</text>
+  <rect x="762" y="193" width="86" height="24" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="805.0" y="209.0" font-size="11" fill="#343a40" text-anchor="middle">김철수</text>
+  <rect x="848" y="193" width="76" height="24" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="886.0" y="209.0" font-size="11" fill="#343a40" text-anchor="middle">102</text>
+  <rect x="762" y="217" width="86" height="24" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="805.0" y="233.0" font-size="11" fill="#343a40" text-anchor="middle">박소영</text>
+  <rect x="848" y="217" width="76" height="24" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="886.0" y="233.0" font-size="11" fill="#343a40" text-anchor="middle">103</text>
+  <text x="725" y="198" font-size="26" fill="#2f9e44" text-anchor="middle" font-weight="bold">=</text>
+  <text x="727" y="266" font-size="11" fill="#2f9e44" text-anchor="middle" font-weight="bold">열 순서만 다를 뿐 두 릴레이션은 완전히 동일 (집합 {A, B} = {B, A})</text>
+  <rect x="25" y="298" width="455" height="210" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="252" y="321" font-size="13.5" fill="#e03131" text-anchor="middle" font-weight="bold">3. 튜플의 유일성 (Uniqueness of Tuple) ★</text>
+  <text x="252" y="340" font-size="11" fill="#6c757d" text-anchor="middle">릴레이션은 튜플의 집합이므로 완전히 동일한 튜플 중복 불가 → 키(Key)의 근거</text>
+  <text x="57" y="360" font-size="12.5" fill="#e03131" text-anchor="start" font-weight="bold">❌ 중복 튜플 발생</text>
+  <rect x="55" y="366" width="80" height="24" fill="#fff5f5" stroke="#ffa8a8" stroke-width="1"/>
+  <text x="95.0" y="382.0" font-size="11" fill="#343a40" text-anchor="middle" font-weight="bold">사원번호</text>
+  <rect x="135" y="366" width="90" height="24" fill="#fff5f5" stroke="#ffa8a8" stroke-width="1"/>
+  <text x="180.0" y="382.0" font-size="11" fill="#343a40" text-anchor="middle" font-weight="bold">이름</text>
+  <rect x="55" y="390" width="80" height="23" fill="#ffffff" stroke="#ffa8a8" stroke-width="1"/>
+  <text x="95.0" y="405.5" font-size="11" fill="#343a40" text-anchor="middle">101</text>
+  <rect x="135" y="390" width="90" height="23" fill="#ffffff" stroke="#ffa8a8" stroke-width="1"/>
+  <text x="180.0" y="405.5" font-size="11" fill="#343a40" text-anchor="middle">홍길동</text>
+  <rect x="55" y="413" width="80" height="23" fill="#ffffff" stroke="#ffa8a8" stroke-width="1"/>
+  <text x="95.0" y="428.5" font-size="11" fill="#343a40" text-anchor="middle">102</text>
+  <rect x="135" y="413" width="90" height="23" fill="#ffffff" stroke="#ffa8a8" stroke-width="1"/>
+  <text x="180.0" y="428.5" font-size="11" fill="#343a40" text-anchor="middle">김철수</text>
+  <rect x="55" y="436" width="80" height="23" fill="#fff5f5" stroke="#ffa8a8" stroke-width="1"/>
+  <text x="95.0" y="451.5" font-size="11" fill="#343a40" text-anchor="middle">103</text>
+  <rect x="135" y="436" width="90" height="23" fill="#fff5f5" stroke="#ffa8a8" stroke-width="1"/>
+  <text x="180.0" y="451.5" font-size="11" fill="#343a40" text-anchor="middle">박소영</text>
+  <rect x="55" y="459" width="80" height="23" fill="#fff5f5" stroke="#ffa8a8" stroke-width="1"/>
+  <text x="95.0" y="474.5" font-size="11" fill="#343a40" text-anchor="middle">103</text>
+  <rect x="135" y="459" width="90" height="23" fill="#fff5f5" stroke="#ffa8a8" stroke-width="1"/>
+  <text x="180.0" y="474.5" font-size="11" fill="#343a40" text-anchor="middle">박소영</text>
+  <rect x="250" y="372" width="212" height="108" rx="8" fill="#ffffff" stroke="#ffa8a8" stroke-width="1.5"/>
+  <text x="356" y="396" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">사원 수는 3명인가 4명인가?</text>
+  <text x="356" y="420" font-size="11" fill="#343a40" text-anchor="middle">• &lt;103, 박소영&gt;이 완전 중복 → 위반</text>
+  <text x="356" y="440" font-size="11" fill="#2f9e44" text-anchor="middle">• 일부 속성만 같고 1개라도 다르면 OK</text>
+  <text x="356" y="460" font-size="10.5" fill="#6c757d" text-anchor="middle">  예) {1,2,3}과 {1,2,4}는 서로 다른 튜플</text>
+  <rect x="500" y="298" width="455" height="210" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="727" y="321" font-size="13.5" fill="#1c7ed6" text-anchor="middle" font-weight="bold">4. 튜플의 무순서성 (No Ordering of Tuple)</text>
+  <text x="727" y="340" font-size="11" fill="#6c757d" text-anchor="middle">행(튜플)의 저장 순서는 의미 없음 (정렬 출력이 필요하면 SQL ORDER BY 사용)</text>
+  <text x="530" y="360" font-size="12.5" fill="#343a40" text-anchor="start" font-weight="bold">사원 (순서 A)</text>
+  <rect x="528" y="366" width="76" height="23" fill="#e7f5ff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="566.0" y="381.5" font-size="11" fill="#343a40" text-anchor="middle" font-weight="bold">사원번호</text>
+  <rect x="604" y="366" width="86" height="23" fill="#e7f5ff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="647.0" y="381.5" font-size="11" fill="#343a40" text-anchor="middle" font-weight="bold">이름</text>
+  <rect x="528" y="389" width="76" height="22" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="566.0" y="404.0" font-size="11" fill="#343a40" text-anchor="middle">101</text>
+  <rect x="604" y="389" width="86" height="22" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="647.0" y="404.0" font-size="11" fill="#343a40" text-anchor="middle">홍길동</text>
+  <rect x="528" y="411" width="76" height="22" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="566.0" y="426.0" font-size="11" fill="#343a40" text-anchor="middle">102</text>
+  <rect x="604" y="411" width="86" height="22" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="647.0" y="426.0" font-size="11" fill="#343a40" text-anchor="middle">김철수</text>
+  <rect x="528" y="433" width="76" height="22" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="566.0" y="448.0" font-size="11" fill="#343a40" text-anchor="middle">103</text>
+  <rect x="604" y="433" width="86" height="22" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="647.0" y="448.0" font-size="11" fill="#343a40" text-anchor="middle">박소영</text>
+  <rect x="528" y="455" width="76" height="22" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="566.0" y="470.0" font-size="11" fill="#343a40" text-anchor="middle">104</text>
+  <rect x="604" y="455" width="86" height="22" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="647.0" y="470.0" font-size="11" fill="#343a40" text-anchor="middle">이가람</text>
+  <text x="764" y="360" font-size="12.5" fill="#343a40" text-anchor="start" font-weight="bold">사원 (순서 B)</text>
+  <rect x="762" y="366" width="76" height="23" fill="#e7f5ff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="800.0" y="381.5" font-size="11" fill="#343a40" text-anchor="middle" font-weight="bold">사원번호</text>
+  <rect x="838" y="366" width="86" height="23" fill="#e7f5ff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="881.0" y="381.5" font-size="11" fill="#343a40" text-anchor="middle" font-weight="bold">이름</text>
+  <rect x="762" y="389" width="76" height="22" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="800.0" y="404.0" font-size="11" fill="#343a40" text-anchor="middle">103</text>
+  <rect x="838" y="389" width="86" height="22" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="881.0" y="404.0" font-size="11" fill="#343a40" text-anchor="middle">박소영</text>
+  <rect x="762" y="411" width="76" height="22" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="800.0" y="426.0" font-size="11" fill="#343a40" text-anchor="middle">104</text>
+  <rect x="838" y="411" width="86" height="22" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="881.0" y="426.0" font-size="11" fill="#343a40" text-anchor="middle">이가람</text>
+  <rect x="762" y="433" width="76" height="22" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="800.0" y="448.0" font-size="11" fill="#343a40" text-anchor="middle">101</text>
+  <rect x="838" y="433" width="86" height="22" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="881.0" y="448.0" font-size="11" fill="#343a40" text-anchor="middle">홍길동</text>
+  <rect x="762" y="455" width="76" height="22" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="800.0" y="470.0" font-size="11" fill="#343a40" text-anchor="middle">102</text>
+  <rect x="838" y="455" width="86" height="22" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="881.0" y="470.0" font-size="11" fill="#343a40" text-anchor="middle">김철수</text>
+  <text x="725" y="424" font-size="26" fill="#2f9e44" text-anchor="middle" font-weight="bold">=</text>
+  <text x="727" y="495" font-size="11" fill="#2f9e44" text-anchor="middle" font-weight="bold">행 순서만 다를 뿐 얻을 수 있는 정보는 100% 동일</text>
+</svg>

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 620" width="980" height="620" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f9e44"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e8590c"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ae3ec9"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e03131"/>
+    </marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#495057"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <text x="490" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#212529">서브쿼리(Subquery) 위치별 분류와 SQL 실행 순서에 따른 컬럼 참조 규칙</text>
+  <text x="490" y="56" text-anchor="middle" font-size="13" fill="#495057">SQL 실행 순서(FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY)가 컬럼 가시성(Scope)을 결정한다</text>
+
+  <!-- Top Row: 3 Position Cards -->
+  <!-- Card 1: Inline View -->
+  <rect x="25" y="78" width="295" height="235" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+  <rect x="25" y="78" width="295" height="36" rx="10" fill="#1c7ed6"/>
+  <rect x="25" y="102" width="295" height="12" fill="#1c7ed6"/>
+  <text x="172" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">① 인라인 뷰 (Inline View)</text>
+  <text x="42" y="138" font-size="13" font-weight="700" fill="#1864ab">위치: FROM 절 (실행 순서 1순위)</text>
+  <text x="42" y="160" font-size="12.5" fill="#212529">• 반환 형태: 가상 테이블 (다중행·다중열)</text>
+  <text x="42" y="180" font-size="12.5" fill="#212529">• 별칭(Alias) 부여 후 메인 조인/집계</text>
+  <rect x="40" y="194" width="265" height="44" rx="6" fill="#ffffff" stroke="#a5d8ff"/>
+  <text x="50" y="213" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#1864ab">FROM (SELECT custid, name</text>
+  <text x="50" y="230" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#1864ab">      FROM Customer WHERE ...) cs</text>
+  <text x="42" y="262" font-size="12" font-weight="700" fill="#2f9e44">✓ 메인에서 서브 컬럼 참조: 가능 (cs.name)</text>
+  <text x="42" y="282" font-size="12" font-weight="700" fill="#e03131">✕ 서브에서 메인 컬럼 참조: 불가 (일반)</text>
+  <text x="42" y="302" font-size="11.5" fill="#495057">  (실행 시점에 외부 테이블이 아직 미로드)</text>
+
+  <!-- Card 2: Nested Subquery -->
+  <rect x="342" y="78" width="295" height="235" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+  <rect x="342" y="78" width="295" height="36" rx="10" fill="#e8590c"/>
+  <rect x="342" y="102" width="295" height="12" fill="#e8590c"/>
+  <text x="490" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">② 중첩 질의 (Nested Subquery)</text>
+  <text x="359" y="138" font-size="13" font-weight="700" fill="#d9480f">위치: WHERE / HAVING 절 (2~4순위)</text>
+  <text x="359" y="160" font-size="12.5" fill="#212529">• 반환 형태: 단일값 또는 값 집합(IN/ALL/ANY)</text>
+  <text x="359" y="180" font-size="12.5" fill="#212529">• 술어(Predicate) 조건 필터링 담당</text>
+  <rect x="357" y="194" width="265" height="44" rx="6" fill="#ffffff" stroke="#ffd8a8"/>
+  <text x="367" y="213" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#d9480f">WHERE price &gt; (SELECT AVG(price)</text>
+  <text x="367" y="230" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#d9480f">               FROM Book WHERE ...)</text>
+  <text x="359" y="262" font-size="12" font-weight="700" fill="#e03131">✕ 메인에서 서브 컬럼 참조: 불가</text>
+  <text x="359" y="282" font-size="12" font-weight="700" fill="#2f9e44">✓ 서브에서 메인 컬럼 참조: 가능 (상관)</text>
+  <text x="359" y="302" font-size="11.5" fill="#495057">  (비교 후 폐기 / FROM 이미 메모리에 존재)</text>
+
+  <!-- Card 3: Scalar Subquery -->
+  <rect x="660" y="78" width="295" height="235" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
+  <rect x="660" y="78" width="295" height="36" rx="10" fill="#2f9e44"/>
+  <rect x="660" y="102" width="295" height="12" fill="#2f9e44"/>
+  <text x="807" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">③ 스칼라 서브쿼리 (Scalar)</text>
+  <text x="677" y="138" font-size="13" font-weight="700" fill="#2b8a3e">위치: SELECT 절 (5순위)</text>
+  <text x="677" y="160" font-size="12.5" fill="#212529">• 반환 형태: 반드시 1행 × 1열 단일값</text>
+  <text x="677" y="180" font-size="12.5" fill="#212529">• 2행 이상 반환 시 원자성 위반 오류!</text>
+  <rect x="675" y="194" width="265" height="44" rx="6" fill="#ffffff" stroke="#b2f2bb"/>
+  <text x="685" y="213" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#2b8a3e">SELECT (SELECT name FROM Customer</text>
+  <text x="685" y="230" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#2b8a3e">        WHERE custid=od.custid)</text>
+  <text x="677" y="262" font-size="12" font-weight="700" fill="#e03131">✕ 메인에서 서브 내부 컬럼 참조: 불가</text>
+  <text x="677" y="282" font-size="12" font-weight="700" fill="#2f9e44">✓ 서브에서 메인 컬럼 참조: 가능 (상관)</text>
+  <text x="677" y="302" font-size="11.5" fill="#495057">  (1개 결과값만 치환 / 결과 없으면 NULL)</text>
+
+  <!-- Bottom Section: Execution Pipeline & Return Cardinality -->
+  <rect x="25" y="335" width="930" height="120" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="45" y="362" font-size="14" font-weight="700" fill="#212529">SQL 논리적 실행 순서와 메모리 생명주기 (왜 참조 가능 여부가 갈리는가?)</text>
+
+  <!-- 6 pipeline boxes -->
+  <rect x="45" y="380" width="128" height="54" rx="8" fill="#1c7ed6"/>
+  <text x="109" y="403" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">1. FROM</text>
+  <text x="109" y="422" text-anchor="middle" font-size="11" fill="#e7f5ff">인라인 뷰 생성</text>
+  <line x1="173" y1="407" x2="197" y2="407" stroke="#495057" stroke-width="2" marker-end="url(#arr-gray)"/>
+
+  <rect x="199" y="380" width="128" height="54" rx="8" fill="#e8590c"/>
+  <text x="263" y="403" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">2. WHERE</text>
+  <text x="263" y="422" text-anchor="middle" font-size="11" fill="#fff4e6">중첩 질의 필터</text>
+  <line x1="327" y1="407" x2="351" y2="407" stroke="#495057" stroke-width="2" marker-end="url(#arr-gray)"/>
+
+  <rect x="353" y="380" width="128" height="54" rx="8" fill="#ae3ec9"/>
+  <text x="417" y="403" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">3. GROUP BY</text>
+  <text x="417" y="422" text-anchor="middle" font-size="11" fill="#f8f0fc">그룹 단위 축약</text>
+  <line x1="481" y1="407" x2="505" y2="407" stroke="#495057" stroke-width="2" marker-end="url(#arr-gray)"/>
+
+  <rect x="507" y="380" width="128" height="54" rx="8" fill="#e8590c"/>
+  <text x="571" y="403" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">4. HAVING</text>
+  <text x="571" y="422" text-anchor="middle" font-size="11" fill="#fff4e6">그룹 조건 필터</text>
+  <line x1="635" y1="407" x2="659" y2="407" stroke="#495057" stroke-width="2" marker-end="url(#arr-gray)"/>
+
+  <rect x="661" y="380" width="128" height="54" rx="8" fill="#2f9e44"/>
+  <text x="725" y="403" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">5. SELECT</text>
+  <text x="725" y="422" text-anchor="middle" font-size="11" fill="#ebfbee">스칼라 값 계산</text>
+  <line x1="789" y1="407" x2="813" y2="407" stroke="#495057" stroke-width="2" marker-end="url(#arr-gray)"/>
+
+  <rect x="815" y="380" width="120" height="54" rx="8" fill="#495057"/>
+  <text x="875" y="403" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">6. ORDER BY</text>
+  <text x="875" y="422" text-anchor="middle" font-size="11" fill="#f1f3f5">최종 정렬</text>
+
+  <!-- Return Shape Box -->
+  <rect x="25" y="472" width="930" height="128" rx="10" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.5"/>
+  <text x="45" y="498" font-size="14" font-weight="700" fill="#862e9c">반환 형태(행 × 열)에 따른 연산자 매칭 규칙</text>
+
+  <rect x="45" y="512" width="210" height="72" rx="7" fill="#ffffff" stroke="#d0bfff"/>
+  <text x="150" y="534" text-anchor="middle" font-size="13" font-weight="700" fill="#1c7ed6">단일행 · 단일열 (1×1)</text>
+  <text x="150" y="554" text-anchor="middle" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">=, &lt;&gt;, &lt;, &lt;=, &gt;, &gt;=</text>
+  <text x="150" y="573" text-anchor="middle" font-size="11.5" fill="#495057">스칼라 값 1개 반환</text>
+
+  <rect x="272" y="512" width="215" height="72" rx="7" fill="#ffffff" stroke="#d0bfff"/>
+  <text x="379" y="534" text-anchor="middle" font-size="13" font-weight="700" fill="#e8590c">다중행 · 단일열 (N×1)</text>
+  <text x="379" y="554" text-anchor="middle" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">IN, ALL, ANY/SOME, EXISTS</text>
+  <text x="379" y="573" text-anchor="middle" font-size="11.5" fill="#495057">값 목록(집합) 반환 (= 사용 불가)</text>
+
+  <rect x="504" y="512" width="210" height="72" rx="7" fill="#ffffff" stroke="#d0bfff"/>
+  <text x="609" y="534" text-anchor="middle" font-size="13" font-weight="700" fill="#2f9e44">단일행 · 다중열 (1×M)</text>
+  <text x="609" y="554" text-anchor="middle" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">WHERE (a, b) = (SELECT ...)</text>
+  <text x="609" y="573" text-anchor="middle" font-size="11.5" fill="#495057">다중 컬럼 쌍 비교</text>
+
+  <rect x="731" y="512" width="204" height="72" rx="7" fill="#ffffff" stroke="#d0bfff"/>
+  <text x="833" y="534" text-anchor="middle" font-size="13" font-weight="700" fill="#ae3ec9">다중행 · 다중열 (N×M)</text>
+  <text x="833" y="554" text-anchor="middle" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">FROM (SELECT ...) alias</text>
+  <text x="833" y="573" text-anchor="middle" font-size="11.5" fill="#495057">인라인 뷰 / (a,b) IN (...)</text>
+
+</svg>

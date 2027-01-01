@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470">
+  <defs>
+    <style>
+      .title { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 18px; font-weight: 700; fill: #1e293b; }
+      .sec { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 13.5px; font-weight: 700; fill: #1e293b; }
+      .label-b { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 12px; font-weight: 700; fill: #1e293b; }
+      .small { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 11px; fill: #475569; }
+      .code { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 11.5px; fill: #0f172a; }
+      .white-b { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 12px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f9e44"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e03131"/>
+    </marker>
+  </defs>
+
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="480" y="30" text-anchor="middle" class="title">B-tree / B+ tree 인덱스 탐색 구조, 실행 계획 비교 &amp; REBUILD 재구성</text>
+
+  <!-- TOP PANEL: B+ tree Index Scan vs Full Table Scan -->
+  <rect x="24" y="46" width="912" height="236" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="42" y="68" class="sec" style="fill:#1c7ed6">1. B-tree(B+ tree) 인덱스 구조 &amp; 실행 계획 비교 (WHERE name LIKE '박세리')</text>
+
+  <!-- Left: Full Table Scan -->
+  <rect x="42" y="82" width="280" height="184" rx="8" fill="#fff5f5" stroke="#e03131" stroke-width="1.4"/>
+  <rect x="42" y="82" width="280" height="26" rx="8" fill="#e03131"/>
+  <rect x="42" y="98" width="280" height="10" fill="#e03131"/>
+  <text x="182" y="100" text-anchor="middle" class="white-b">인덱스 없음: TABLE ACCESS FULL</text>
+
+  <!-- Disk blocks -->
+  <rect x="58" y="122" width="44" height="32" rx="4" fill="#ffe3e3" stroke="#e03131"/><text x="80" y="142" text-anchor="middle" class="code">Blk 1</text>
+  <rect x="110" y="122" width="44" height="32" rx="4" fill="#ffe3e3" stroke="#e03131"/><text x="132" y="142" text-anchor="middle" class="code">Blk 2</text>
+  <rect x="162" y="122" width="44" height="32" rx="4" fill="#ffe3e3" stroke="#e03131"/><text x="184" y="142" text-anchor="middle" class="code">Blk 3</text>
+  <rect x="214" y="122" width="44" height="32" rx="4" fill="#ffe3e3" stroke="#e03131"/><text x="236" y="142" text-anchor="middle" class="code">Blk 4</text>
+  <rect x="266" y="122" width="44" height="32" rx="4" fill="#ffc9c9" stroke="#e03131" stroke-width="2"/><text x="288" y="142" text-anchor="middle" class="code" style="font-weight:700">Blk 5</text>
+  <path d="M 58 168 L 306 168" stroke="#e03131" stroke-width="2.5" marker-end="url(#arr-r)"/>
+  <text x="182" y="186" text-anchor="middle" class="small" style="fill:#e03131;font-weight:700">전체 블록 순차 읽기 (높은 디스크 I/O)</text>
+  <text x="58" y="212" class="code">OPERATION: TABLE ACCESS (FULL)</text>
+  <text x="58" y="230" class="code">OBJECT   : CUSTOMER</text>
+  <text x="58" y="248" class="small">데이터 증가 시 검색 시간 선형 증가 O(N)</text>
+
+  <!-- Right: B-tree Index Range Scan -->
+  <rect x="342" y="82" width="576" height="184" rx="8" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.4"/>
+  <rect x="342" y="82" width="576" height="26" rx="8" fill="#2f9e44"/>
+  <rect x="342" y="98" width="576" height="10" fill="#2f9e44"/>
+  <text x="630" y="100" text-anchor="middle" class="white-b">인덱스 존재: INDEX RANGE SCAN (균형 트리 → 일정 탐색 깊이 O(log N))</text>
+
+  <!-- Root Node -->
+  <rect x="536" y="118" width="128" height="26" rx="5" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.6"/>
+  <line x1="600" y1="118" x2="600" y2="144" stroke="#1c7ed6"/>
+  <text x="568" y="135" text-anchor="middle" class="code">박세리</text>
+  <text x="632" y="135" text-anchor="middle" class="code">장미란</text>
+  <text x="506" y="135" text-anchor="end" class="small" style="font-weight:700">Root</text>
+
+  <!-- Arrows Root -> Leaf -->
+  <line x1="560" y1="144" x2="430" y2="174" stroke="#475569" stroke-width="1.4" marker-end="url(#arr-b)"/>
+  <line x1="600" y1="144" x2="600" y2="174" stroke="#2f9e44" stroke-width="2.4" marker-end="url(#arr-g)"/>
+  <line x1="640" y1="144" x2="770" y2="174" stroke="#475569" stroke-width="1.4" marker-end="url(#arr-b)"/>
+
+  <!-- Leaf Nodes (Linked List) -->
+  <rect x="364" y="178" width="132" height="28" rx="5" fill="#ffffff" stroke="#2f9e44" stroke-width="1.3"/>
+  <text x="430" y="196" text-anchor="middle" class="code">김연아 | 김철수</text>
+
+  <rect x="524" y="178" width="152" height="28" rx="5" fill="#d3f9d8" stroke="#2f9e44" stroke-width="2"/>
+  <text x="600" y="196" text-anchor="middle" class="code" style="fill:#2f9e44;font-weight:700">박세리(ROWID) | 박지성</text>
+
+  <rect x="704" y="178" width="132" height="28" rx="5" fill="#ffffff" stroke="#2f9e44" stroke-width="1.3"/>
+  <text x="770" y="196" text-anchor="middle" class="code">장미란 | 추신수</text>
+
+  <!-- Leaf sequential links -->
+  <line x1="496" y1="192" x2="520" y2="192" stroke="#2f9e44" stroke-width="1.5" marker-end="url(#arr-g)"/>
+  <line x1="676" y1="192" x2="700" y2="192" stroke="#2f9e44" stroke-width="1.5" marker-end="url(#arr-g)"/>
+
+  <!-- Jump to Target Block -->
+  <line x1="600" y1="206" x2="600" y2="226" stroke="#2f9e44" stroke-width="2.2" marker-end="url(#arr-g)"/>
+  <rect x="524" y="230" width="152" height="26" rx="5" fill="#2f9e44"/>
+  <text x="600" y="247" text-anchor="middle" class="white-b">해당 Blk 5만 직접 로드</text>
+
+  <text x="700" y="238" class="code">OPERATION: INDEX (RANGE SCAN)</text>
+  <text x="700" y="254" class="small">루트→리프 깊이 동일 → 일정 속도 보장</text>
+
+  <!-- BOTTOM PANEL: Skewed Tree & ALTER INDEX REBUILD (Slide 49) -->
+  <rect x="24" y="298" width="912" height="154" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="42" y="320" class="sec" style="fill:#ae3ec9">2. 인덱스 밸런스 붕괴 및 재구성: ALTER INDEX ix_Book REBUILD; (교안 49p)</text>
+
+  <!-- Left: Skewed Tree -->
+  <rect x="42" y="332" width="356" height="106" rx="8" fill="#fff5f5" stroke="#ffa8a8"/>
+  <text x="56" y="352" class="label-b" style="fill:#e03131">편향된 인덱스 트리 (빈번한 INSERT/DELETE 누적)</text>
+  <!-- Skewed nodes -->
+  <circle cx="96" cy="370" r="10" fill="#ffc9c9" stroke="#e03131"/>
+  <line x1="104" y1="376" x2="128" y2="388" stroke="#e03131" stroke-width="1.5"/>
+  <circle cx="136" cy="392" r="10" fill="#ffc9c9" stroke="#e03131"/>
+  <line x1="144" y1="398" x2="168" y2="410" stroke="#e03131" stroke-width="1.5"/>
+  <circle cx="176" cy="414" r="10" fill="#ffc9c9" stroke="#e03131"/>
+  <line x1="184" y1="420" x2="208" y2="428" stroke="#e03131" stroke-width="1.5"/>
+  <circle cx="216" cy="428" r="8" fill="#e03131"/>
+  <text x="236" y="384" class="small">특정 구간 값 집중 입력</text>
+  <text x="236" y="402" class="small">→ 한쪽으로 기울어짐</text>
+  <text x="236" y="420" class="small" style="fill:#e03131;font-weight:700">→ 검색 속도 저하!</text>
+
+  <!-- Middle Arrow: REBUILD -->
+  <line x1="406" y1="385" x2="546" y2="385" stroke="#ae3ec9" stroke-width="3" marker-end="url(#arr-b)"/>
+  <rect x="412" y="356" width="128" height="22" rx="5" fill="#f3d9fa" stroke="#ae3ec9"/>
+  <text x="476" y="371" text-anchor="middle" class="code" style="fill:#ae3ec9;font-weight:700">ALTER INDEX REBUILD</text>
+  <text x="476" y="404" text-anchor="middle" class="small">트리 균형 재정렬</text>
+
+  <!-- Right: Balanced Tree -->
+  <rect x="556" y="332" width="362" height="106" rx="8" fill="#ebfbee" stroke="#8ce99a"/>
+  <text x="570" y="352" class="label-b" style="fill:#2f9e44">균형 잡힌 B-tree 복원 (Balanced Tree)</text>
+  <!-- Balanced nodes -->
+  <circle cx="654" cy="368" r="10" fill="#d3f9d8" stroke="#2f9e44" stroke-width="1.5"/>
+  <line x1="646" y1="376" x2="616" y2="394" stroke="#2f9e44" stroke-width="1.5"/>
+  <line x1="662" y1="376" x2="692" y2="394" stroke="#2f9e44" stroke-width="1.5"/>
+  <circle cx="614" cy="396" r="10" fill="#d3f9d8" stroke="#2f9e44" stroke-width="1.5"/>
+  <circle cx="694" cy="396" r="10" fill="#d3f9d8" stroke="#2f9e44" stroke-width="1.5"/>
+  <line x1="608" y1="405" x2="594" y2="420" stroke="#2f9e44" stroke-width="1.3"/>
+  <line x1="620" y1="405" x2="634" y2="420" stroke="#2f9e44" stroke-width="1.3"/>
+  <line x1="688" y1="405" x2="674" y2="420" stroke="#2f9e44" stroke-width="1.3"/>
+  <line x1="700" y1="405" x2="714" y2="420" stroke="#2f9e44" stroke-width="1.3"/>
+  <circle cx="592" cy="424" r="7" fill="#2f9e44"/>
+  <circle cx="636" cy="424" r="7" fill="#2f9e44"/>
+  <circle cx="672" cy="424" r="7" fill="#2f9e44"/>
+  <circle cx="716" cy="424" r="7" fill="#2f9e44"/>
+
+  <text x="742" y="384" class="small">루트~리프 높이 최소화</text>
+  <text x="742" y="402" class="small">모든 키 일정 시간 보장</text>
+  <text x="742" y="420" class="small" style="fill:#2f9e44;font-weight:700">검색 성능 회복 완료</text>
+</svg>

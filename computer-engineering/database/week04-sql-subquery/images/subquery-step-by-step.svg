@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 560" width="980" height="560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f9e44"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e8590c"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ae3ec9"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e03131"/>
+    </marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#495057"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <text x="490" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#212529">비상관 서브쿼리의 내부 → 외부 단계별 치환(Substitution) 실행 원리</text>
+  <text x="490" y="56" text-anchor="middle" font-size="13" fill="#495057">가장 안쪽 서브쿼리부터 1회 실행하여 상수/집합으로 치환한 뒤 바깥쪽 쿼리에 전달한다</text>
+
+  <!-- Left: Query 3-28 (Single Row) -->
+  <rect x="25" y="78" width="420" height="455" rx="10" fill="#f8f9fa" stroke="#1c7ed6" stroke-width="2"/>
+  <rect x="25" y="78" width="420" height="36" rx="10" fill="#1c7ed6"/>
+  <rect x="25" y="102" width="420" height="12" fill="#1c7ed6"/>
+  <text x="235" y="102" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">[질의 3-28] 단일행 서브쿼리: 가장 비싼 도서 이름</text>
+
+  <rect x="45" y="130" width="380" height="90" rx="8" fill="#ffffff" stroke="#a5d8ff"/>
+  <text x="58" y="153" font-size="12.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">SELECT bookname</text>
+  <text x="58" y="172" font-size="12.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">FROM   Book</text>
+  <text x="58" y="191" font-size="12.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">WHERE  price = <tspan font-weight="700" fill="#e8590c">(SELECT MAX(price)</tspan></text>
+  <text x="58" y="210" font-size="12.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#e8590c" font-weight="700">                FROM Book);</text>
+
+  <!-- Step 1 -->
+  <rect x="45" y="242" width="380" height="72" rx="8" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+  <text x="60" y="264" font-size="13" font-weight="700" fill="#d9480f">STEP 1. 안쪽 서브쿼리 먼저 실행 (1회)</text>
+  <text x="60" y="285" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">SELECT MAX(price) FROM Book</text>
+  <text x="60" y="304" font-size="12.5" font-weight="700" fill="#e8590c">→ 단일 스칼라 값 35000 반환</text>
+
+  <line x1="235" y1="314" x2="235" y2="344" stroke="#e8590c" stroke-width="2.5" marker-end="url(#arr-orange)"/>
+  <text x="248" y="335" font-size="12" font-weight="700" fill="#e8590c">값 치환</text>
+
+  <!-- Step 2 -->
+  <rect x="45" y="346" width="380" height="72" rx="8" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+  <text x="60" y="368" font-size="13" font-weight="700" fill="#1864ab">STEP 2. 바깥쪽 메인 쿼리에 결과 대입</text>
+  <text x="60" y="389" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">SELECT bookname FROM Book</text>
+  <text x="60" y="408" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#1864ab" font-weight="700">WHERE  price = 35000;</text>
+
+  <line x1="235" y1="418" x2="235" y2="448" stroke="#2f9e44" stroke-width="2.5" marker-end="url(#arr-green)"/>
+
+  <!-- Result -->
+  <rect x="105" y="450" width="260" height="62" rx="8" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
+  <text x="235" y="474" text-anchor="middle" font-size="13" font-weight="700" fill="#2b8a3e">최종 출력 결과 (1행)</text>
+  <text x="235" y="497" text-anchor="middle" font-size="14" font-weight="700" fill="#212529">bookname: '골프 바이블'</text>
+
+  <!-- Right: Query 3-30 (3-level Nested IN) -->
+  <rect x="470" y="78" width="485" height="455" rx="10" fill="#f8f9fa" stroke="#ae3ec9" stroke-width="2"/>
+  <rect x="470" y="78" width="485" height="36" rx="10" fill="#ae3ec9"/>
+  <rect x="470" y="102" width="485" height="12" fill="#ae3ec9"/>
+  <text x="712" y="102" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">[질의 3-30] 3단계 중첩 서브쿼리: '대한미디어' 도서 구매 고객</text>
+
+  <!-- Step 1: Book -->
+  <rect x="492" y="130" width="440" height="96" rx="8" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+  <text x="506" y="152" font-size="13" font-weight="700" fill="#d9480f">① 최내부 쿼리 (Book 테이블 조회)</text>
+  <text x="506" y="173" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">SELECT bookid FROM Book</text>
+  <text x="506" y="191" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">WHERE  publisher = '대한미디어'</text>
+  <text x="506" y="213" font-size="12.5" font-weight="700" fill="#e8590c">→ bookid 집합 (3, 4) 반환 (축구의 이해, 골프 바이블)</text>
+
+  <line x1="712" y1="226" x2="712" y2="254" stroke="#e8590c" stroke-width="2.5" marker-end="url(#arr-orange)"/>
+  <text x="724" y="246" font-size="11.5" font-weight="700" fill="#e8590c">IN (3, 4) 치환</text>
+
+  <!-- Step 2: Orders -->
+  <rect x="492" y="256" width="440" height="96" rx="8" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.5"/>
+  <text x="506" y="278" font-size="13" font-weight="700" fill="#862e9c">② 중간 서브쿼리 (Orders 테이블 조회)</text>
+  <text x="506" y="299" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">SELECT custid FROM Orders</text>
+  <text x="506" y="317" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">WHERE  bookid IN (3, 4)</text>
+  <text x="506" y="339" font-size="12.5" font-weight="700" fill="#ae3ec9">→ custid 집합 1 반환 (주문번호 2번: bookid=3)</text>
+
+  <line x1="712" y1="352" x2="712" y2="380" stroke="#ae3ec9" stroke-width="2.5" marker-end="url(#arr-purple)"/>
+  <text x="724" y="372" font-size="11.5" font-weight="700" fill="#ae3ec9">IN (1) 치환</text>
+
+  <!-- Step 3: Customer -->
+  <rect x="492" y="382" width="440" height="72" rx="8" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+  <text x="506" y="404" font-size="13" font-weight="700" fill="#1864ab">③ 최외부 메인 쿼리 (Customer 테이블 조회)</text>
+  <text x="506" y="425" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">SELECT name FROM Customer WHERE custid IN (1);</text>
+  <text x="506" y="445" font-size="12.5" font-weight="700" fill="#2f9e44">→ 최종 출력: '박지성' (1행)</text>
+
+  <rect x="492" y="468" width="440" height="48" rx="6" fill="#ebfbee" stroke="#2f9e44"/>
+  <text x="506" y="488" font-size="12" font-weight="700" fill="#2b8a3e">💡 사고 공식: 한국어 조건을 뒤에서 앞으로(안→밖) 쪼개라!</text>
+  <text x="506" y="506" font-size="11.5" fill="#212529">대한미디어 도서(Book) → 주문한 번호(Orders) → 고객 이름(Customer)</text>
+
+</svg>

@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 650" width="1140" height="650">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e8590c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f9e44"/>
+    </marker>
+    <style>
+      .t-title { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 20px; font-weight: 700; fill: #212529; }
+      .t-sub { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 13px; fill: #495057; }
+      .t-sec { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 14.5px; font-weight: 700; fill: #1c7ed6; }
+      .t-wh { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 13px; font-weight: 700; fill: #ffffff; }
+      .t-b { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 12.5px; font-weight: 700; fill: #212529; }
+      .t-n { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 11.5px; fill: #343a40; }
+      .t-code { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 12px; font-weight: 700; fill: #212529; }
+      .t-sm { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 11px; fill: #495057; }
+    </style>
+  </defs>
+
+  <text x="28" y="34" class="t-title">SELECT 문 작성 순서 vs 논리적 실행 순서 &amp; 관계대수 매핑 ★</text>
+  <text x="28" y="54" class="t-sub">SQL은 작성 순서와 DBMS 내부 실행 순서가 다르다! 별칭(Alias) 사용 가능 범위와 오류 원인의 근본 열쇠</text>
+  <line x1="28" y1="66" x2="1112" y2="66" stroke="#dee2e6" stroke-width="1.5"/>
+
+  <!-- Left Panel: Writing Order vs Logical Execution Order -->
+  <rect x="28" y="84" width="590" height="354" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="46" y="108" class="t-sec">1. SQL 작성 순서 (Syntax) ↔ 논리적 실행 순서 (Execution)</text>
+
+  <!-- Column headers -->
+  <text x="128" y="132" text-anchor="middle" class="t-b" style="fill:#495057">작성 순서 (코드를 쓰는 순)</text>
+  <text x="424" y="132" text-anchor="middle" class="t-b" style="fill:#e03131">실행 순서 (DBMS 처리 순)</text>
+
+  <!-- Writing order boxes -->
+  <rect x="46" y="142" width="164" height="34" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="2"/>
+  <text x="128" y="164" text-anchor="middle" class="t-code" style="fill:#e03131">1. SELECT</text>
+
+  <rect x="46" y="186" width="164" height="34" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+  <text x="128" y="208" text-anchor="middle" class="t-code" style="fill:#1c7ed6">2. FROM (+JOIN)</text>
+
+  <rect x="46" y="230" width="164" height="34" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
+  <text x="128" y="252" text-anchor="middle" class="t-code" style="fill:#2f9e44">3. WHERE</text>
+
+  <rect x="46" y="274" width="164" height="34" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+  <text x="128" y="296" text-anchor="middle" class="t-code" style="fill:#e8590c">4. GROUP BY</text>
+
+  <rect x="46" y="318" width="164" height="34" rx="6" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="2"/>
+  <text x="128" y="340" text-anchor="middle" class="t-code" style="fill:#ae3ec9">5. HAVING</text>
+
+  <rect x="46" y="362" width="164" height="34" rx="6" fill="#f1f3f5" stroke="#495057" stroke-width="2"/>
+  <text x="128" y="384" text-anchor="middle" class="t-code" style="fill:#212529">6. ORDER BY</text>
+
+  <!-- Execution order boxes -->
+  <rect x="272" y="142" width="328" height="34" rx="6" fill="#1c7ed6"/>
+  <text x="284" y="164" class="t-wh">① FROM (+JOIN)</text>
+  <text x="400" y="163" class="t-sm" style="fill:#e7f5ff">대상 테이블 조회 · 조인 가상테이블 생성</text>
+
+  <rect x="272" y="186" width="328" height="34" rx="6" fill="#2f9e44"/>
+  <text x="284" y="208" class="t-wh">② WHERE</text>
+  <text x="380" y="207" class="t-sm" style="fill:#ebfbee">행(튜플) 단위 필터링 (σ 셀렉션)</text>
+
+  <rect x="272" y="230" width="328" height="34" rx="6" fill="#e8590c"/>
+  <text x="284" y="252" class="t-wh">③ GROUP BY</text>
+  <text x="388" y="251" class="t-sm" style="fill:#fff4e6">지정 속성 기준 행 그룹핑</text>
+
+  <rect x="272" y="274" width="328" height="34" rx="6" fill="#ae3ec9"/>
+  <text x="284" y="296" class="t-wh">④ HAVING</text>
+  <text x="380" y="295" class="t-sm" style="fill:#f8f0fc">그룹 단위 조건 필터링 (집계함수 OK)</text>
+
+  <rect x="272" y="318" width="328" height="34" rx="6" fill="#e03131"/>
+  <text x="284" y="340" class="t-wh">⑤ SELECT</text>
+  <text x="378" y="339" class="t-sm" style="fill:#fff5f5">출력 열 선택 (Π 프로젝션) · 별칭 정의</text>
+
+  <rect x="272" y="362" width="328" height="34" rx="6" fill="#343a40"/>
+  <text x="284" y="384" class="t-wh">⑥ ORDER BY</text>
+  <text x="388" y="383" class="t-sm" style="fill:#f1f3f5">최종 결과 정렬 (SELECT 별칭 사용 가능!)</text>
+
+  <!-- Mapping curves -->
+  <path d="M 210 203 C 242 203, 240 159, 270 159" fill="none" stroke="#1c7ed6" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <path d="M 210 247 C 242 247, 240 203, 270 203" fill="none" stroke="#2f9e44" stroke-width="2" marker-end="url(#arr-green)"/>
+  <path d="M 210 291 C 242 291, 240 247, 270 247" fill="none" stroke="#e8590c" stroke-width="2" marker-end="url(#arr-orange)"/>
+  <path d="M 210 335 C 242 335, 240 291, 270 291" fill="none" stroke="#ae3ec9" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <path d="M 210 159 C 254 159, 228 335, 270 335" fill="none" stroke="#e03131" stroke-width="2.4" stroke-dasharray="5,3" marker-end="url(#arr-orange)"/>
+  <path d="M 210 379 L 270 379" fill="none" stroke="#495057" stroke-width="2" marker-end="url(#arr-blue)"/>
+
+  <!-- Key takeaway callout inside left panel -->
+  <rect x="46" y="404" width="554" height="26" rx="5" fill="#fff3bf" stroke="#fab005"/>
+  <text x="58" y="421" class="t-b" style="fill:#e8590c;font-size:11.5px">★ SELECT는 ⑤번째로 실행된다. 별칭(AS)은 ORDER BY에서만 쓸 수 있다</text>
+
+  <!-- Right Panel: Step-by-step Trace (그림 3-10 Customer & emp) -->
+  <rect x="636" y="84" width="476" height="354" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="654" y="108" class="t-sec" style="fill:#2f9e44">2. 내부 실행 추적 &amp; 관계대수 대응 (그림 3-10)</text>
+
+  <!-- SQL & RA Box -->
+  <rect x="654" y="120" width="210" height="72" rx="7" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.5"/>
+  <text x="666" y="139" class="t-code" style="fill:#e03131">SELECT phone</text>
+  <text x="666" y="157" class="t-code" style="fill:#1c7ed6">FROM   Customer</text>
+  <text x="666" y="175" class="t-code" style="fill:#2f9e44">WHERE  name = '김연아';</text>
+
+  <rect x="876" y="120" width="218" height="72" rx="7" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+  <text x="985" y="142" text-anchor="middle" class="t-b" style="fill:#1c7ed6">관계대수 동치 표현</text>
+  <text x="985" y="165" text-anchor="middle" class="t-code" style="fill:#212529;font-size:10.5px">Π_phone(σ_name='김연아'(Customer))</text>
+  <text x="985" y="182" text-anchor="middle" class="t-sm">① 테이블 → ② 셀렉션 → ③ 프로젝션</text>
+
+  <!-- Step 1: FROM Customer -->
+  <text x="654" y="212" class="t-b" style="fill:#1c7ed6">① FROM Customer (전체 5행 로드)</text>
+  <rect x="654" y="219" width="440" height="96" rx="5" fill="#ffffff" stroke="#adb5bd"/>
+  <rect x="655" y="220" width="438" height="20" fill="#e9ecef"/>
+  <text x="688" y="234" text-anchor="middle" class="t-b" style="font-size:11px">custid</text>
+  <text x="760" y="234" text-anchor="middle" class="t-b" style="font-size:11px">name</text>
+  <text x="880" y="234" text-anchor="middle" class="t-b" style="font-size:11px">address</text>
+  <text x="1025" y="234" text-anchor="middle" class="t-b" style="font-size:11px">phone</text>
+  <text x="688" y="253" text-anchor="middle" class="t-sm">1</text><text x="760" y="253" text-anchor="middle" class="t-sm">박지성</text><text x="880" y="253" text-anchor="middle" class="t-sm">영국 맨체스터</text><text x="1025" y="253" text-anchor="middle" class="t-sm">000-5000-0001</text>
+  <rect x="655" y="258" width="438" height="19" fill="#d3f9d8"/>
+  <text x="688" y="271" text-anchor="middle" class="t-b" style="fill:#2f9e44;font-size:11px">2</text><text x="760" y="271" text-anchor="middle" class="t-b" style="fill:#2f9e44;font-size:11px">김연아</text><text x="880" y="271" text-anchor="middle" class="t-b" style="fill:#2f9e44;font-size:11px">대한민국 서울</text><text x="1025" y="271" text-anchor="middle" class="t-b" style="fill:#2f9e44;font-size:11px">000-6000-0001</text>
+  <text x="688" y="289" text-anchor="middle" class="t-sm">3~5</text><text x="712" y="289" text-anchor="start" class="t-sm">장미란 · 추신수 · 박세리 (조건 불일치 → 탈락)</text>
+  <text x="688" y="307" text-anchor="middle" class="t-sm" style="fill:#868e96">...</text><text x="880" y="307" text-anchor="middle" class="t-sm" style="fill:#868e96">WHERE 조건에 맞는 행만 수평 추출</text>
+
+  <line x1="874" y1="315" x2="874" y2="334" stroke="#2f9e44" stroke-width="2" marker-end="url(#arr-green)"/>
+
+  <!-- Step 2: WHERE -->
+  <text x="654" y="348" class="t-b" style="fill:#2f9e44">② WHERE name = '김연아' (1행 추출)</text>
+  <rect x="654" y="355" width="276" height="44" rx="5" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+  <text x="668" y="373" class="t-code" style="font-size:11px">2 | 김연아 | 대한민국 서울 |</text>
+  <rect x="850" y="359" width="74" height="36" rx="4" fill="#fff5f5" stroke="#e03131" stroke-width="1.8"/>
+  <text x="887" y="374" text-anchor="middle" class="t-sm" style="fill:#e03131;font-weight:700">phone</text>
+  <text x="887" y="388" text-anchor="middle" class="t-sm" style="fill:#e03131">000-6000..</text>
+
+  <line x1="930" y1="377" x2="962" y2="377" stroke="#e03131" stroke-width="2" marker-end="url(#arr-orange)"/>
+
+  <!-- Step 3: SELECT -->
+  <text x="966" y="348" class="t-b" style="fill:#e03131">③ SELECT phone</text>
+  <rect x="966" y="355" width="128" height="44" rx="5" fill="#fff5f5" stroke="#e03131" stroke-width="2"/>
+  <rect x="967" y="356" width="126" height="19" fill="#ffe3e3"/>
+  <text x="1030" y="370" text-anchor="middle" class="t-b" style="fill:#e03131;font-size:11px">PHONE</text>
+  <text x="1030" y="391" text-anchor="middle" class="t-code" style="font-size:11px">000-6000-0001</text>
+
+  <text x="654" y="422" class="t-sm">※ 결과도 1행 1열의 <tspan font-weight="700" fill="#212529">테이블(릴레이션)</tspan> 형태로 반환된다 (SQL 폐쇄성).</text>
+
+  <!-- Bottom Panel: Natural Language -> SQL Translation Workflow (Slide 24) -->
+  <rect x="28" y="456" width="1084" height="172" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="46" y="482" class="t-sec" style="fill:#e8590c">3. 실전 SQL 작성 3단계 절차 (자연어 질의 → SQL 변환, 교안 슬라이드 21~24)</text>
+
+  <!-- Sentence box -->
+  <rect x="130" y="496" width="880" height="42" rx="8" fill="#ffffff" stroke="#adb5bd" stroke-width="1.5"/>
+  <text x="570" y="522" text-anchor="middle" class="t-b" style="font-size:15px">
+    " <tspan fill="#2f9e44" text-decoration="underline">담당업무가 'SALESMAN'인</tspan>   <tspan fill="#1c7ed6" text-decoration="underline">사원</tspan>의   <tspan fill="#e03131" text-decoration="underline">이름과 연봉</tspan>을 보이시오 "
+  </text>
+
+  <!-- 3 boxes below -->
+  <rect x="64" y="556" width="290" height="58" rx="8" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.8"/>
+  <text x="78" y="576" class="t-b" style="fill:#1c7ed6">STEP 1. 어떤 테이블? → FROM</text>
+  <text x="78" y="596" class="t-code">FROM emp</text>
+  <text x="172" y="596" class="t-sm">(사원 테이블 먼저 확정)</text>
+
+  <rect x="384" y="556" width="310" height="58" rx="8" fill="#fff5f5" stroke="#e03131" stroke-width="1.8"/>
+  <text x="398" y="576" class="t-b" style="fill:#e03131">STEP 2. 어떤 컬럼? → SELECT</text>
+  <text x="398" y="596" class="t-code">SELECT ename, sal</text>
+  <text x="556" y="596" class="t-sm">(요구 속성 선택)</text>
+
+  <rect x="724" y="556" width="352" height="58" rx="8" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.8"/>
+  <text x="738" y="576" class="t-b" style="fill:#2f9e44">STEP 3. 검색 조건은? → WHERE</text>
+  <text x="738" y="596" class="t-code">WHERE job = 'SALESMAN';</text>
+  <text x="930" y="596" class="t-sm">(대소문자 구분!)</text>
+
+  <!-- Arrows from sentence parts -->
+  <line x1="560" y1="538" x2="210" y2="554" stroke="#1c7ed6" stroke-width="1.8" stroke-dasharray="4,2" marker-end="url(#arr-blue)"/>
+  <line x1="680" y1="538" x2="539" y2="554" stroke="#e03131" stroke-width="1.8" stroke-dasharray="4,2" marker-end="url(#arr-orange)"/>
+  <line x1="410" y1="538" x2="880" y2="554" stroke="#2f9e44" stroke-width="1.8" stroke-dasharray="4,2" marker-end="url(#arr-green)"/>
+</svg>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>무결성 제약조건의 수행 예 (그림 2-12 ~ 2-14)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">무결성 제약조건의 수행 예 (그림 2-12 ~ 2-14)</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">삽입할 때 DBMS가 기본키와 외래키를 검사한다</text>
+<rect x="15" y="64" width="930" height="245" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="15" y="320" width="930" height="265" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="29" y="86" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">개체 무결성: 기본키는 중복과 NULL을 허용하지 않는다</text>
+<text x="370" y="108" font-size="13" text-anchor="start" fill="#212529" font-weight="700">학생</text>
+<rect x="370" y="115" width="70" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="405" y="133.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">학번</text>
+<rect x="440" y="115" width="80" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="480" y="133.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">이름</text>
+<rect x="520" y="115" width="80" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="560" y="133.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">학과코드</text>
+<rect x="370" y="143" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="161.86" font-size="13.5" text-anchor="middle" fill="#212529">501</text>
+<rect x="440" y="143" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="161.86" font-size="13.5" text-anchor="middle" fill="#212529">박지성</text>
+<rect x="520" y="143" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="560" y="161.86" font-size="13.5" text-anchor="middle" fill="#212529">1001</text>
+<rect x="370" y="171" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="189.86" font-size="13.5" text-anchor="middle" fill="#212529">401</text>
+<rect x="440" y="171" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="189.86" font-size="13.5" text-anchor="middle" fill="#212529">김연아</text>
+<rect x="520" y="171" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="560" y="189.86" font-size="13.5" text-anchor="middle" fill="#212529">2001</text>
+<rect x="370" y="199" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="217.86" font-size="13.5" text-anchor="middle" fill="#212529">402</text>
+<rect x="440" y="199" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="217.86" font-size="13.5" text-anchor="middle" fill="#212529">장미란</text>
+<rect x="520" y="199" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="560" y="217.86" font-size="13.5" text-anchor="middle" fill="#212529">2001</text>
+<rect x="370" y="227" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="245.86" font-size="13.5" text-anchor="middle" fill="#212529">502</text>
+<rect x="440" y="227" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="245.86" font-size="13.5" text-anchor="middle" fill="#212529">추신수</text>
+<rect x="520" y="227" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="560" y="245.86" font-size="13.5" text-anchor="middle" fill="#212529">1001</text>
+<rect x="50" y="130" width="200" height="40" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="150" y="155.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">(501, 남슬찬, 1001)</text>
+<polyline points="252,150 366,157" fill="none" stroke="#e03131" stroke-width="3" marker-end="url(#ae03131)"/>
+<text x="150" y="195" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">삽입 거부: 501이 이미 있다</text>
+<text x="150" y="213.225" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">(기본키 중복)</text>
+<rect x="710" y="130" width="210" height="40" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="815" y="155.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">(NULL, 남슬찬, 1001)</text>
+<polyline points="708,150 604,157" fill="none" stroke="#e03131" stroke-width="3" marker-end="url(#ae03131)"/>
+<text x="815" y="195" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">삽입 거부: 기본키가 NULL이다</text>
+<text x="480" y="290" font-size="13" text-anchor="middle" fill="#495057">삭제는 확인 없이 즉시 수행한다</text>
+<text x="29" y="342" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">참조 무결성: 외래키 값은 부모에 있거나 NULL이어야 한다</text>
+<text x="310" y="368" font-size="13" text-anchor="start" fill="#212529" font-weight="700">학생 (자식)</text>
+<rect x="310" y="375" width="70" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="345" y="393.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">학번</text>
+<rect x="380" y="375" width="80" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="420" y="393.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">이름</text>
+<rect x="460" y="375" width="80" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="500" y="393.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">학과코드</text>
+<rect x="310" y="403" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="345" y="421.86" font-size="13.5" text-anchor="middle" fill="#212529">501</text>
+<rect x="380" y="403" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="420" y="421.86" font-size="13.5" text-anchor="middle" fill="#212529">박지성</text>
+<rect x="460" y="403" width="80" height="28" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="500" y="421.86" font-size="13.5" text-anchor="middle" fill="#e8590c" font-weight="700">1001</text>
+<rect x="310" y="431" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="345" y="449.86" font-size="13.5" text-anchor="middle" fill="#212529">401</text>
+<rect x="380" y="431" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="420" y="449.86" font-size="13.5" text-anchor="middle" fill="#212529">김연아</text>
+<rect x="460" y="431" width="80" height="28" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="500" y="449.86" font-size="13.5" text-anchor="middle" fill="#e8590c" font-weight="700">2001</text>
+<rect x="310" y="459" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="345" y="477.86" font-size="13.5" text-anchor="middle" fill="#212529">402</text>
+<rect x="380" y="459" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="420" y="477.86" font-size="13.5" text-anchor="middle" fill="#212529">장미란</text>
+<rect x="460" y="459" width="80" height="28" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="500" y="477.86" font-size="13.5" text-anchor="middle" fill="#e8590c" font-weight="700">2001</text>
+<rect x="310" y="487" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="345" y="505.86" font-size="13.5" text-anchor="middle" fill="#212529">502</text>
+<rect x="380" y="487" width="80" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="420" y="505.86" font-size="13.5" text-anchor="middle" fill="#212529">추신수</text>
+<rect x="460" y="487" width="80" height="28" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="500" y="505.86" font-size="13.5" text-anchor="middle" fill="#e8590c" font-weight="700">1001</text>
+<text x="690" y="368" font-size="13" text-anchor="start" fill="#212529" font-weight="700">학과 (부모)</text>
+<rect x="690" y="375" width="90" height="28" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="735" y="393.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">학과코드</text>
+<rect x="780" y="375" width="110" height="28" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="835" y="393.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">학과명</text>
+<rect x="690" y="403" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="421.86" font-size="13.5" text-anchor="middle" fill="#212529">1001</text>
+<rect x="780" y="403" width="110" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="835" y="421.86" font-size="13.5" text-anchor="middle" fill="#212529">컴퓨터학과</text>
+<rect x="690" y="431" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="449.86" font-size="13.5" text-anchor="middle" fill="#212529">2001</text>
+<rect x="780" y="431" width="110" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="835" y="449.86" font-size="13.5" text-anchor="middle" fill="#212529">체육학과</text>
+<polyline points="542,389 688,389" fill="none" stroke="#e8590c" stroke-width="2.4" marker-end="url(#ae8590c)"/>
+<text x="615" y="379" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">참조</text>
+<rect x="40" y="400" width="210" height="40" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="145" y="425.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">(601, 남슬찬, 3001)</text>
+<polyline points="252,420 306,420" fill="none" stroke="#e03131" stroke-width="3" marker-end="url(#ae03131)"/>
+<text x="145" y="465" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">삽입 거부:</text>
+<text x="145" y="483.225" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">학과 3001이 부모에 없다</text>
+<rect x="570" y="480" width="360" height="66.375" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="580" y="499.125" font-size="12.5" text-anchor="start" fill="#212529">부모에 새 학과 삽입: 항상 가능하다</text>
+<text x="580" y="517.25" font-size="12.5" text-anchor="start" fill="#212529">자식에서 학생 삭제: 항상 가능하다</text>
+<text x="580" y="535.375" font-size="12.5" text-anchor="start" fill="#212529">부모에서 1001 삭제: 참조하는 학생이 있어 제한된다</text>
+</svg>

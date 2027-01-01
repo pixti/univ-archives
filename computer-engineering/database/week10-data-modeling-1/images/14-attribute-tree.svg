@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 450" width="680" height="450" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>속성의 종류</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="340" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">속성의 종류</text>
+<text x="340" y="51" text-anchor="middle" font-size="12.5" fill="#495057">네 가지 기준은 서로 독립적이다</text>
+<rect x="480" y="75" width="150" height="32" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="555" y="95.68" font-size="13" text-anchor="middle" fill="#212529">단일 값 속성</text>
+<rect x="480" y="117" width="150" height="32" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="555" y="137.68" font-size="13" text-anchor="middle" fill="#212529">다중 값 속성</text>
+<rect x="250" y="95" width="170" height="34" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="335" y="116.68" font-size="13" text-anchor="middle" fill="#212529">값의 복수 여부</text>
+<polyline points="420,112 450,112" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="450,112 450,91 480,91" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="450,112 450,133 480,133" fill="none" stroke="#495057" stroke-width="1.6"/>
+<rect x="480" y="171" width="150" height="32" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="555" y="191.68" font-size="13" text-anchor="middle" fill="#212529">단순 속성</text>
+<rect x="480" y="213" width="150" height="32" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="555" y="233.68" font-size="13" text-anchor="middle" fill="#212529">복합 속성</text>
+<rect x="250" y="191" width="170" height="34" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="335" y="212.68" font-size="13" text-anchor="middle" fill="#212529">의미 분해 여부</text>
+<polyline points="420,208 450,208" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="450,208 450,187 480,187" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="450,208 450,229 480,229" fill="none" stroke="#495057" stroke-width="1.6"/>
+<rect x="480" y="267" width="150" height="32" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="555" y="287.68" font-size="13" text-anchor="middle" fill="#212529">저장 속성</text>
+<rect x="480" y="309" width="150" height="32" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="555" y="329.68" font-size="13" text-anchor="middle" fill="#212529">유도 속성</text>
+<rect x="250" y="287" width="170" height="34" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="335" y="308.68" font-size="13" text-anchor="middle" fill="#212529">값 저장 여부</text>
+<polyline points="420,304 450,304" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="450,304 450,283 480,283" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="450,304 450,325 480,325" fill="none" stroke="#495057" stroke-width="1.6"/>
+<rect x="480" y="363" width="150" height="32" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="555" y="383.68" font-size="13" text-anchor="middle" fill="#212529">키 속성</text>
+<rect x="480" y="405" width="150" height="32" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="555" y="425.68" font-size="13" text-anchor="middle" fill="#212529">일반 속성</text>
+<rect x="250" y="383" width="170" height="34" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="335" y="404.68" font-size="13" text-anchor="middle" fill="#212529">식별 가능 여부</text>
+<polyline points="420,400 450,400" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="450,400 450,379 480,379" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="450,400 450,421 480,421" fill="none" stroke="#495057" stroke-width="1.6"/>
+<rect x="40" y="93" width="150" height="38" rx="6" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="115" y="117.04" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">속성의 종류</text>
+<polyline points="190,112 220,112" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="220,112 220,112 250,112" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="220,112 220,208 250,208" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="220,112 220,304 250,304" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="220,112 220,400 250,400" fill="none" stroke="#495057" stroke-width="1.6"/>
+</svg>

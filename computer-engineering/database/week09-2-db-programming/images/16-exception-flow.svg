@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 440" width="980" height="440" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>예외가 발생했을 때의 실행 흐름</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="490" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">예외가 발생했을 때의 실행 흐름</text>
+<text x="490" y="51" text-anchor="middle" font-size="12.5" fill="#495057">예외 지점 이후의 문장은 건너뛰고 EXCEPTION부로 이동하며, 다시 돌아오지 않는다</text>
+<rect x="25" y="75" width="410" height="345" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="500" y="75" width="460" height="135" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="39" y="97" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">프로시저 Test</text>
+<rect x="50" y="112" width="360" height="36" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="230" y="135.04" font-size="14" text-anchor="middle" fill="#212529">명령어 1;</text>
+<rect x="50" y="160" width="360" height="36" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="230" y="182.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">price := price / 0;   ← ZERO_DIVIDE 발생</text>
+<rect x="50" y="208" width="360" height="36" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="230" y="230.68" font-size="13" text-anchor="middle" fill="#212529">명령어 3;   (실행되지 않음)</text>
+<text x="50" y="274" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">EXCEPTION</text>
+<rect x="70" y="285" width="340" height="36" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="240" y="307.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">WHEN ZERO_DIVIDE THEN …  ✔ 실행</text>
+<rect x="70" y="328" width="340" height="32" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="240" y="348.5" font-size="12.5" text-anchor="middle" fill="#212529">WHEN NO_DATA_FOUND THEN …</text>
+<rect x="70" y="367" width="340" height="32" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="240" y="387.5" font-size="12.5" text-anchor="middle" fill="#212529">WHEN OTHERS THEN …  (위에 없을 때만)</text>
+<polyline points="230,148 230,158" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="412,178 455,178 455,303 412,303" fill="none" stroke="#e03131" stroke-width="2.5" marker-end="url(#ae03131)"/>
+<text x="514" y="97" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">호출한 곳(Caller)</text>
+<rect x="520" y="112" width="420" height="34" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="730" y="133.68" font-size="13" text-anchor="middle" fill="#212529">EXECUTE Test;</text>
+<rect x="520" y="158" width="420" height="34" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="730" y="179.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">EXECUTE Add_Students;   ← 정상적으로 계속 실행</text>
+<polyline points="410,310 480,310 480,175 518,175" fill="none" stroke="#2f9e44" stroke-width="2.5" marker-end="url(#a2f9e44)"/>
+<text x="500" y="258" font-size="13" text-anchor="start" fill="#212529" font-weight="700">예외의 종류</text>
+<rect x="500" y="265" width="130" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="565" y="284.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">종류</text>
+<rect x="630" y="265" width="110" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="685" y="284.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">발생 방법</text>
+<rect x="740" y="265" width="220" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="850" y="284.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">처리 방법</text>
+<rect x="500" y="295" width="130" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="565" y="314.32" font-size="12" text-anchor="middle" fill="#212529">사전 정의된 예외</text>
+<rect x="630" y="295" width="110" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="685" y="314.32" font-size="12" text-anchor="middle" fill="#212529">자동</text>
+<rect x="740" y="295" width="220" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="850" y="314.32" font-size="12" text-anchor="middle" fill="#212529">WHEN 이름 THEN</text>
+<rect x="500" y="325" width="130" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="565" y="344.32" font-size="12" text-anchor="middle" fill="#212529">이름이 없는 예외</text>
+<rect x="630" y="325" width="110" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="685" y="344.32" font-size="12" text-anchor="middle" fill="#212529">자동</text>
+<rect x="740" y="325" width="220" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="850" y="344.282" font-size="11.9" text-anchor="middle" fill="#212529">PRAGMA EXCEPTION_INIT로 이름 부여</text>
+<rect x="500" y="355" width="130" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="565" y="374.32" font-size="12" text-anchor="middle" fill="#212529">사용자 정의 예외</text>
+<rect x="630" y="355" width="110" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="685" y="374.32" font-size="12" text-anchor="middle" fill="#212529">RAISE 예외이름;</text>
+<rect x="740" y="355" width="220" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="850" y="374.32" font-size="12" text-anchor="middle" fill="#212529">WHEN 이름 THEN</text>
+<text x="730" y="410" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">예외처리가 없으면 호출한 쪽까지 오류가 전파되어 중단된다</text>
+</svg>

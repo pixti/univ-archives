@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 600" width="980" height="600" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>새 고객 삽입: 저장 프로시저가 없을 때와 있을 때</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="490" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">새 고객 삽입: 저장 프로시저가 없을 때와 있을 때</text>
+<text x="490" y="51" text-anchor="middle" font-size="12.5" fill="#495057">(1) 고객 삽입 → (2) 담당 사원 quota 갱신 → (3) 사무소 target 갱신 → (4) COMMIT</text>
+<rect x="15" y="70" width="470" height="225" rx="10" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<rect x="495" y="70" width="470" height="225" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="29" y="92" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">없을 때 — 대화식 SQL 문 4번 전송</text>
+<rect x="28" y="105" width="444" height="80.7" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="38" y="124.075" font-size="11.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">INSERT INTO customers VALUES (100, …, 103, …);</text>
+<text x="38" y="140.75" font-size="11.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">UPDATE salesreps SET quota=quota+5000 WHERE empno=15;</text>
+<text x="38" y="157.425" font-size="11.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">UPDATE offices SET target=target+5000 WHERE city='Chicago';</text>
+<text x="38" y="174.1" font-size="11.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">COMMIT;</text>
+<text x="30" y="215" font-size="12.5" text-anchor="start" fill="#212529">• 한 번에 하나의 SQL 문만 실행할 수 있다</text>
+<text x="30" y="231.875" font-size="12.5" text-anchor="start" fill="#212529">• 이전 SQL 결과를 다음 SQL에 전달할 변수가 없다</text>
+<text x="30" y="248.75" font-size="12.5" text-anchor="start" fill="#212529">• SQL 자체로는 프로그램을 작성할 수 없다</text>
+<text x="509" y="92" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">있을 때 — 호출 1번</text>
+<rect x="508" y="105" width="444" height="130.725" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="518" y="124.075" font-size="11.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">CREATE PROCEDURE add_cust(…) AS</text>
+<text x="518" y="140.75" font-size="11.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">BEGIN</text>
+<text x="518" y="157.425" font-size="11.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">  INSERT INTO customers …</text>
+<text x="518" y="174.1" font-size="11.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">  UPDATE salesreps …</text>
+<text x="518" y="190.775" font-size="11.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">  UPDATE offices …</text>
+<text x="518" y="207.45" font-size="11.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">  COMMIT;</text>
+<text x="518" y="224.125" font-size="11.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">END;</text>
+<rect x="508" y="250" width="444" height="32.85" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="518" y="270.65" font-size="13" text-anchor="start" fill="#2f9e44" font-weight="700" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">EXECUTE add_cust(…);</text>
+<text x="20" y="328" font-size="13" text-anchor="start" fill="#212529" font-weight="700">Customers ← (1) INSERT</text>
+<rect x="20" y="335" width="75" height="24" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="57.5" y="351.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">cust_num</text>
+<rect x="95" y="335" width="75" height="24" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="132.5" y="351.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">company</text>
+<rect x="170" y="335" width="70" height="24" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="205" y="351.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">cust_rep</text>
+<rect x="240" y="335" width="95" height="24" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="287.5" y="351.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">credit_limit</text>
+<rect x="20" y="359" width="75" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="57.5" y="375.32" font-size="12" text-anchor="middle" fill="#212529">1100</text>
+<rect x="95" y="359" width="75" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="132.5" y="375.32" font-size="12" text-anchor="middle" fill="#212529">삼성</text>
+<rect x="170" y="359" width="70" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="205" y="375.32" font-size="12" text-anchor="middle" fill="#212529">100</text>
+<rect x="240" y="359" width="95" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="287.5" y="375.32" font-size="12" text-anchor="middle" fill="#212529">3,000,000</text>
+<rect x="20" y="383" width="75" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="57.5" y="399.32" font-size="12" text-anchor="middle" fill="#212529">1250</text>
+<rect x="95" y="383" width="75" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="132.5" y="399.32" font-size="12" text-anchor="middle" fill="#212529">현대</text>
+<rect x="170" y="383" width="70" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="205" y="399.32" font-size="12" text-anchor="middle" fill="#212529">170</text>
+<rect x="240" y="383" width="95" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="287.5" y="399.32" font-size="12" text-anchor="middle" fill="#212529">2,500,000</text>
+<rect x="20" y="407" width="75" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="57.5" y="423.32" font-size="12" text-anchor="middle" fill="#212529">1120</text>
+<rect x="95" y="407" width="75" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="132.5" y="423.32" font-size="12" text-anchor="middle" fill="#212529">LG</text>
+<rect x="170" y="407" width="70" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="205" y="423.32" font-size="12" text-anchor="middle" fill="#212529">320</text>
+<rect x="240" y="407" width="95" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="287.5" y="423.32" font-size="12" text-anchor="middle" fill="#212529">2,000,000</text>
+<rect x="20" y="431" width="75" height="24" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="57.5" y="447.32" font-size="12" text-anchor="middle" fill="#2f9e44" font-weight="700">…</text>
+<rect x="95" y="431" width="75" height="24" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="132.5" y="447.32" font-size="12" text-anchor="middle" fill="#2f9e44" font-weight="700">…</text>
+<rect x="170" y="431" width="70" height="24" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="205" y="447.32" font-size="12" text-anchor="middle" fill="#2f9e44" font-weight="700">…</text>
+<rect x="240" y="431" width="95" height="24" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="287.5" y="447.32" font-size="12" text-anchor="middle" fill="#2f9e44" font-weight="700">…</text>
+<text x="350" y="328" font-size="13" text-anchor="start" fill="#212529" font-weight="700">Salesreps ← (2) quota 갱신</text>
+<rect x="350" y="335" width="54" height="24" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="377" y="351.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">emp_no</text>
+<rect x="404" y="335" width="54" height="24" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="431" y="351.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">name</text>
+<rect x="458" y="335" width="66" height="24" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="491" y="350.993" font-size="11.1" text-anchor="middle" fill="#212529" font-weight="700">rep_office</text>
+<rect x="524" y="335" width="58" height="24" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="553" y="351.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">manager</text>
+<rect x="582" y="335" width="58" height="24" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="611" y="351.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">quota</text>
+<rect x="640" y="335" width="50" height="24" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="665" y="351.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">sales</text>
+<rect x="350" y="359" width="54" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="377" y="375.32" font-size="12" text-anchor="middle" fill="#212529">100</text>
+<rect x="404" y="359" width="54" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="431" y="375.32" font-size="12" text-anchor="middle" fill="#212529">홍길동</text>
+<rect x="458" y="359" width="66" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="491" y="375.32" font-size="12" text-anchor="middle" fill="#212529">11</text>
+<rect x="524" y="359" width="58" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="553" y="375.32" font-size="12" text-anchor="middle" fill="#212529">90</text>
+<rect x="582" y="359" width="58" height="24" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="611" y="375.32" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">10,000</text>
+<rect x="640" y="359" width="50" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="665" y="375.32" font-size="12" text-anchor="middle" fill="#212529">5,000</text>
+<rect x="350" y="383" width="54" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="377" y="399.32" font-size="12" text-anchor="middle" fill="#212529">170</text>
+<rect x="404" y="383" width="54" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="431" y="399.32" font-size="12" text-anchor="middle" fill="#212529">박순이</text>
+<rect x="458" y="383" width="66" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="491" y="399.32" font-size="12" text-anchor="middle" fill="#212529">22</text>
+<rect x="524" y="383" width="58" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="553" y="399.32" font-size="12" text-anchor="middle" fill="#212529">200</text>
+<rect x="582" y="383" width="58" height="24" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="611" y="399.32" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">15,000</text>
+<rect x="640" y="383" width="50" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="665" y="399.32" font-size="12" text-anchor="middle" fill="#212529">4,000</text>
+<rect x="350" y="407" width="54" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="377" y="423.32" font-size="12" text-anchor="middle" fill="#212529">320</text>
+<rect x="404" y="407" width="54" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="431" y="423.32" font-size="12" text-anchor="middle" fill="#212529">김석태</text>
+<rect x="458" y="407" width="66" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="491" y="423.32" font-size="12" text-anchor="middle" fill="#212529">11</text>
+<rect x="524" y="407" width="58" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="553" y="423.32" font-size="12" text-anchor="middle" fill="#212529">100</text>
+<rect x="582" y="407" width="58" height="24" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="611" y="423.32" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">12,000</text>
+<rect x="640" y="407" width="50" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="665" y="423.32" font-size="12" text-anchor="middle" fill="#212529">3,000</text>
+<rect x="350" y="431" width="54" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="377" y="447.32" font-size="12" text-anchor="middle" fill="#212529">…</text>
+<rect x="404" y="431" width="54" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="431" y="447.32" font-size="12" text-anchor="middle" fill="#212529">…</text>
+<rect x="458" y="431" width="66" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="491" y="447.32" font-size="12" text-anchor="middle" fill="#212529">…</text>
+<rect x="524" y="431" width="58" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="553" y="447.32" font-size="12" text-anchor="middle" fill="#212529">…</text>
+<rect x="582" y="431" width="58" height="24" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="611" y="447.32" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">…</text>
+<rect x="640" y="431" width="50" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="665" y="447.32" font-size="12" text-anchor="middle" fill="#212529">…</text>
+<text x="710" y="328" font-size="13" text-anchor="start" fill="#212529" font-weight="700">Offices ← (3) target 갱신</text>
+<rect x="710" y="335" width="46" height="24" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="733" y="351.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">office</text>
+<rect x="756" y="335" width="46" height="24" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="779" y="351.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">city</text>
+<rect x="802" y="335" width="42" height="24" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="823" y="351.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">mgr</text>
+<rect x="844" y="335" width="58" height="24" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="873" y="351.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">target</text>
+<rect x="902" y="335" width="58" height="24" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="931" y="351.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">sales</text>
+<rect x="710" y="359" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="733" y="375.32" font-size="12" text-anchor="middle" fill="#212529">11</text>
+<rect x="756" y="359" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="779" y="375.32" font-size="12" text-anchor="middle" fill="#212529">구미</text>
+<rect x="802" y="359" width="42" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="823" y="375.32" font-size="12" text-anchor="middle" fill="#212529">100</text>
+<rect x="844" y="359" width="58" height="24" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="873" y="375.32" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">4,000</text>
+<rect x="902" y="359" width="58" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="931" y="375.32" font-size="12" text-anchor="middle" fill="#212529">8,000</text>
+<rect x="710" y="383" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="733" y="399.32" font-size="12" text-anchor="middle" fill="#212529">22</text>
+<rect x="756" y="383" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="779" y="399.32" font-size="12" text-anchor="middle" fill="#212529">김천</text>
+<rect x="802" y="383" width="42" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="823" y="399.32" font-size="12" text-anchor="middle" fill="#212529">200</text>
+<rect x="844" y="383" width="58" height="24" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="873" y="399.32" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">4,500</text>
+<rect x="902" y="383" width="58" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="931" y="399.32" font-size="12" text-anchor="middle" fill="#212529">14,000</text>
+<rect x="710" y="407" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="733" y="423.32" font-size="12" text-anchor="middle" fill="#212529">33</text>
+<rect x="756" y="407" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="779" y="423.32" font-size="12" text-anchor="middle" fill="#212529">대구</text>
+<rect x="802" y="407" width="42" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="823" y="423.32" font-size="12" text-anchor="middle" fill="#212529">300</text>
+<rect x="844" y="407" width="58" height="24" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="873" y="423.32" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">5,000</text>
+<rect x="902" y="407" width="58" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="931" y="423.32" font-size="12" text-anchor="middle" fill="#212529">23,000</text>
+<rect x="710" y="431" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="733" y="447.32" font-size="12" text-anchor="middle" fill="#212529">…</text>
+<rect x="756" y="431" width="46" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="779" y="447.32" font-size="12" text-anchor="middle" fill="#212529">…</text>
+<rect x="802" y="431" width="42" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="823" y="447.32" font-size="12" text-anchor="middle" fill="#212529">…</text>
+<rect x="844" y="431" width="58" height="24" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="873" y="447.32" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">…</text>
+<rect x="902" y="431" width="58" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="931" y="447.32" font-size="12" text-anchor="middle" fill="#212529">…</text>
+<polyline points="205,457 205,490 377,490 377,457" fill="none" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#a1c7ed6)"/>
+<text x="291" y="508" font-size="12" text-anchor="middle" fill="#1c7ed6">cust_rep → 담당 사원(emp_no)</text>
+<polyline points="491,457 491,520 733,520 733,457" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<text x="612" y="538" font-size="12" text-anchor="middle" fill="#7048e8">rep_office → 사무소(office)</text>
+<text x="490" y="585" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">세 테이블의 변경이 하나의 업무(트랜잭션)이므로 한 프로시저로 묶는다</text>
+</svg>

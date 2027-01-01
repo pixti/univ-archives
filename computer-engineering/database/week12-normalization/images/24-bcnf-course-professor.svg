@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 360" width="940" height="360" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>보이스 코드 정규형: 수강과목(학번, 과목, 교수)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">보이스 코드 정규형: 수강과목(학번, 과목, 교수)</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">후보키가 (학번, 과목), (학번, 교수) 두 개이고 서로 겹친다</text>
+<rect x="15" y="66" width="400" height="275" rx="10" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<rect x="55" y="134" width="120" height="96" rx="3" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="480" y="66" width="445" height="275" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="500" y="194" width="120" height="96" rx="3" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="29" y="88" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">분해 전: 3NF이지만 BCNF가 아니다</text>
+<rect x="65" y="144" width="100" height="32" rx="3" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="115" y="164.68" font-size="13" text-anchor="middle" fill="#fff">학번</text>
+<rect x="65" y="188" width="100" height="32" rx="3" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="115" y="208.68" font-size="13" text-anchor="middle" fill="#fff">과목</text>
+<rect x="270" y="166" width="100" height="32" rx="3" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="320" y="186.68" font-size="13" text-anchor="middle" fill="#212529">교수</text>
+<polyline points="177,182 268,182" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="320,198 320,245 115,245 115,223" fill="none" stroke="#e03131" stroke-width="2" marker-end="url(#ae03131)"/>
+<text x="215" y="263" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">교수 → 과목</text>
+<text x="215" y="315" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">교수는 결정자이지만 후보키가 아니다</text>
+<polyline points="420,200 470,200" fill="none" stroke="#1c7ed6" stroke-width="4" marker-end="url(#a1c7ed6)"/>
+<text x="494" y="88" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">분해 후</text>
+<rect x="510" y="119" width="100" height="32" rx="3" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="560" y="139.68" font-size="13" text-anchor="middle" fill="#fff">교수</text>
+<rect x="720" y="119" width="100" height="32" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="770" y="139.68" font-size="13" text-anchor="middle" fill="#212529">과목</text>
+<rect x="510" y="204" width="100" height="32" rx="3" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="560" y="224.68" font-size="13" text-anchor="middle" fill="#fff">학번</text>
+<rect x="510" y="248" width="100" height="32" rx="3" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="560" y="268.68" font-size="13" text-anchor="middle" fill="#fff">교수</text>
+<polyline points="610,135 718,135" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="640" y="105" font-size="13" text-anchor="start" fill="#2f9e44" font-weight="700">과목교수(교수, 과목)</text>
+<text x="640" y="230" font-size="13" text-anchor="start" fill="#2f9e44" font-weight="700">수강과목수강교수</text>
+<text x="640" y="247.55" font-size="13" text-anchor="start" fill="#2f9e44" font-weight="700">(학번, 교수(FK))</text>
+<text x="700" y="322" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">과목은 교수를 통해 조인으로 구한다</text>
+</svg>

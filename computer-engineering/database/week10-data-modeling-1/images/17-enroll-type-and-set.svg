@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>관계 타입과 관계 집합의 예: 학생 – 수강 – 과목</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="460" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">관계 타입과 관계 집합의 예: 학생 – 수강 – 과목</text>
+<text x="460" y="51" text-anchor="middle" font-size="12.5" fill="#495057">위는 타입(설계), 아래는 집합(실제 데이터)</text>
+<polyline points="300,95 385,95" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="535,95 620,95" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="211.988,144.416 236.923,112" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="288.012,144.416 263.077,112" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="460,143 460,123" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="632.201,144.138 656.923,112" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="712.029,144.671 684.385,112" fill="none" stroke="#495057" stroke-width="1.5"/>
+<rect x="200" y="78" width="100" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="250" y="99.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">학생</text>
+<polygon points="385,95 460,67 535,95 460,123" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="460" y="99.32" font-size="12" text-anchor="middle" fill="#212529">수강</text>
+<rect x="620" y="78" width="100" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="670" y="99.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">과목</text>
+<ellipse cx="200" cy="160" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="200" y="164.32" font-size="12" text-anchor="middle" fill="#212529">학번</text>
+<line x1="188" y1="169" x2="212" y2="169" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="300" cy="160" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="300" y="164.32" font-size="12" text-anchor="middle" fill="#212529">학생명</text>
+<ellipse cx="460" cy="160" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="460" y="164.32" font-size="12" text-anchor="middle" fill="#212529">학점</text>
+<ellipse cx="620" cy="160" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="620" y="164.32" font-size="12" text-anchor="middle" fill="#212529">과목번호</text>
+<line x1="596" y1="169" x2="644" y2="169" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="725" cy="160" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="725" y="164.32" font-size="12" text-anchor="middle" fill="#212529">과목명</text>
+<ellipse cx="210" cy="355" rx="48" ry="140" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="210" y="205" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">'학생' 개체 집합</text>
+<ellipse cx="460" cy="355" rx="48" ry="140" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="460" y="205" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">'수강' 관계 집합</text>
+<ellipse cx="710" cy="355" rx="48" ry="140" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="710" y="205" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">'과목' 개체 집합</text>
+<polyline points="210,240 460,240" fill="none" stroke="#1c7ed6" stroke-width="1.2"/>
+<polyline points="460,240 710,262" fill="none" stroke="#e8590c" stroke-width="1.2"/>
+<polyline points="210,240 460,267" fill="none" stroke="#1c7ed6" stroke-width="1.2"/>
+<polyline points="460,267 710,318" fill="none" stroke="#e8590c" stroke-width="1.2"/>
+<polyline points="210,294 460,294" fill="none" stroke="#1c7ed6" stroke-width="1.2"/>
+<polyline points="460,294 710,262" fill="none" stroke="#e8590c" stroke-width="1.2"/>
+<polyline points="210,294 460,321" fill="none" stroke="#1c7ed6" stroke-width="1.2"/>
+<polyline points="460,321 710,318" fill="none" stroke="#e8590c" stroke-width="1.2"/>
+<polyline points="210,294 460,348" fill="none" stroke="#1c7ed6" stroke-width="1.2"/>
+<polyline points="460,348 710,378" fill="none" stroke="#e8590c" stroke-width="1.2"/>
+<polyline points="210,321 460,375" fill="none" stroke="#1c7ed6" stroke-width="1.2"/>
+<polyline points="460,375 710,440" fill="none" stroke="#e8590c" stroke-width="1.2"/>
+<polyline points="210,321 460,402" fill="none" stroke="#1c7ed6" stroke-width="1.2"/>
+<polyline points="460,402 710,318" fill="none" stroke="#e8590c" stroke-width="1.2"/>
+<polyline points="210,348 460,429" fill="none" stroke="#1c7ed6" stroke-width="1.2"/>
+<polyline points="460,429 710,262" fill="none" stroke="#e8590c" stroke-width="1.2"/>
+<polyline points="210,348 460,456" fill="none" stroke="#1c7ed6" stroke-width="1.2"/>
+<polyline points="460,456 710,440" fill="none" stroke="#e8590c" stroke-width="1.2"/>
+<circle cx="210" cy="240" r="4" fill="#212529"/>
+<circle cx="210" cy="267" r="4" fill="#212529"/>
+<circle cx="210" cy="294" r="4" fill="#212529"/>
+<circle cx="210" cy="321" r="4" fill="#212529"/>
+<circle cx="210" cy="348" r="4" fill="#212529"/>
+<circle cx="210" cy="375" r="4" fill="#212529"/>
+<circle cx="210" cy="402" r="4" fill="#212529"/>
+<circle cx="210" cy="429" r="4" fill="#212529"/>
+<circle cx="210" cy="456" r="4" fill="#212529"/>
+<circle cx="460" cy="240" r="4" fill="#212529"/>
+<circle cx="460" cy="267" r="4" fill="#212529"/>
+<circle cx="460" cy="294" r="4" fill="#212529"/>
+<circle cx="460" cy="321" r="4" fill="#212529"/>
+<circle cx="460" cy="348" r="4" fill="#212529"/>
+<circle cx="460" cy="375" r="4" fill="#212529"/>
+<circle cx="460" cy="402" r="4" fill="#212529"/>
+<circle cx="460" cy="429" r="4" fill="#212529"/>
+<circle cx="460" cy="456" r="4" fill="#212529"/>
+<circle cx="710" cy="262" r="4" fill="#212529"/>
+<circle cx="710" cy="318" r="4" fill="#212529"/>
+<circle cx="710" cy="378" r="4" fill="#212529"/>
+<circle cx="710" cy="440" r="4" fill="#212529"/>
+<text x="460" y="513" font-size="13" text-anchor="middle" fill="#495057">수강 관계 하나는 학생 하나와 과목 하나를 잇는다. 학생 · 과목은 여러 수강에 나타날 수 있다</text>
+</svg>

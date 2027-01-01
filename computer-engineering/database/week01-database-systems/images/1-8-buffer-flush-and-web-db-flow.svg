@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="360" viewBox="0 0 880 360" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+  <marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#343a40"/>
+  </marker>
+  <marker id="arr-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#343a40"/>
+  </marker>
+  <marker id="arr-blue" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-blue-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-green" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-green-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#ae3ec9"/>
+  </marker>
+  <marker id="arr-red" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#e03131"/>
+  </marker>
+  
+</defs>
+
+<text x="440" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#343a40">[수업 보충 도식] 버퍼·Flush 동작 원리와 웹 서버–DB 서버 연동 흐름</text>
+
+<!-- 상단: 버퍼와 Flush -->
+<rect x="28" y="48" width="824" height="138" rx="10" fill="#f8f0fc" fill-opacity="0.3" stroke="#ae3ec9" stroke-width="1.5"/>
+<text x="46" y="72" font-size="13" font-weight="bold" fill="#ae3ec9">(a) 버퍼(Buffer)와 Flush: 고속 RAM과 저속 HDD 사이의 속도 차이 완충</text>
+
+<rect x="64" y="92" width="176" height="68" rx="8" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="152" y="118" text-anchor="middle" font-size="13" font-weight="bold" fill="#1c7ed6">프로그램 (CPU · RAM)</text>
+<text x="152" y="138" text-anchor="middle" font-size="11.5" fill="#495057">처리 속도 매우 빠름 (~0.5초)</text>
+
+<line x1="244" y1="126" x2="328" y2="126" stroke="#343a40" stroke-width="2" marker-start="url(#arr-start)" marker-end="url(#arr)"/>
+<text x="286" y="116" text-anchor="middle" font-size="11" fill="#495057">임시 적재</text>
+
+<rect x="334" y="92" width="196" height="68" rx="8" fill="#ffffff" stroke="#ae3ec9" stroke-width="2"/>
+<text x="432" y="116" text-anchor="middle" font-size="13" font-weight="bold" fill="#ae3ec9">버퍼 (Buffer · RAM)</text>
+<text x="432" y="134" text-anchor="middle" font-size="11" fill="#343a40">데이터를 일정량 모아두어</text>
+<text x="432" y="149" text-anchor="middle" font-size="11" fill="#343a40">정체 없이 I/O 수행</text>
+
+<line x1="534" y1="126" x2="640" y2="126" stroke="#e03131" stroke-width="2.2" marker-end="url(#arr-red)"/>
+<text x="587" y="114" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#e03131">flush (즉시 비우기)</text>
+<text x="587" y="143" text-anchor="middle" font-size="10.5" fill="#495057">가득 차기 전 강제 기록</text>
+
+<path d="M648,101 L648,151 A87.0,11 0 0,0 822,151 L822,101 Z" fill="#f8f9fa" stroke="#343a40" stroke-width="1.6"/>
+<ellipse cx="735.0" cy="101" rx="87.0" ry="11" fill="#e9ecef" stroke="#343a40" stroke-width="1.6"/>
+<text x="735.0" y="127.8" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#343a40">하드디스크 (HDD)</text>
+<text x="735.0" y="143.3" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#343a40">느린 파일 I/O (~5~10초)</text>
+
+<!-- 하단: 웹 서버 <-> DB 서버 -->
+<rect x="28" y="202" width="824" height="140" rx="10" fill="#ebfbee" fill-opacity="0.3" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="46" y="226" font-size="13" font-weight="bold" fill="#2f9e44">(b) 실전 서비스 연동 예 (네이버 검색): 사용자 PC ↔ 웹 서버 ↔ DB 서버</text>
+
+<rect x="92" y="250" width="44" height="30" rx="4" fill="#343a40" stroke="#212529" stroke-width="1.5"/>
+<rect x="96" y="254" width="36" height="22" rx="2" fill="#e7f5ff"/>
+<rect x="110" y="280" width="8" height="6" fill="#495057"/>
+<rect x="102" y="286" width="24" height="3" rx="1.5" fill="#495057"/>
+<text x="114" y="304" text-anchor="middle" font-size="12" font-weight="bold" fill="#343a40">사용자 PC</text>
+<text x="114" y="324" text-anchor="middle" font-size="10.5" fill="#495057">"금오공대" 검색</text>
+
+<line x1="152" y1="274" x2="318" y2="274" stroke="#1c7ed6" stroke-width="2.2" marker-start="url(#arr-blue-start)" marker-end="url(#arr-blue)"/>
+<text x="235" y="262" text-anchor="middle" font-size="12" font-weight="bold" fill="#1c7ed6">HTTP 프로토콜 / 소켓</text>
+<text x="235" y="292" text-anchor="middle" font-size="10.5" fill="#495057">웹 요청 · 결과 페이지 반환</text>
+
+<rect x="326" y="246" width="186" height="62" rx="8" fill="#fff4e6" stroke="#e8590c" stroke-width="1.8"/>
+<text x="419" y="272" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#e8590c">웹 서버 (예: 네이버)</text>
+<text x="419" y="292" text-anchor="middle" font-size="11" fill="#495057">응용 로직 처리 · DB 질의 요청</text>
+
+<line x1="518" y1="274" x2="660" y2="274" stroke="#2f9e44" stroke-width="2.2" marker-start="url(#arr-green-start)" marker-end="url(#arr-green)"/>
+<text x="589" y="262" text-anchor="middle" font-size="12" font-weight="bold" fill="#2f9e44">JDBC (CLI) + SQL</text>
+<text x="589" y="292" text-anchor="middle" font-size="10.5" fill="#495057">DB 질의 · 검색 결과 수신</text>
+
+<path d="M668,251 L668,305 A77.0,11 0 0,0 822,305 L822,251 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.6"/>
+<ellipse cx="745.0" cy="251" rx="77.0" ry="11" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="745.0" y="279.8" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#1c7ed6">DB 서버</text>
+<text x="745.0" y="295.3" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#1c7ed6">(백그라운드 수집·저장)</text>
+<text x="745" y="331" text-anchor="middle" font-size="11" font-weight="bold" fill="#1c7ed6">★ 본 과목 핵심 학습 범위</text>
+
+</svg>

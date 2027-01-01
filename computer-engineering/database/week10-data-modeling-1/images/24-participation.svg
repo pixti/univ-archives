@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 450" width="940" height="450" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>최소 카디널리티: 전체 참여와 부분 참여 (표 6-9)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">최소 카디널리티: 전체 참여와 부분 참여 (표 6-9)</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">이중선 = 전체 참여(최소 1), 단일선 = 부분 참여(최소 0)</text>
+<rect x="20" y="66" width="290" height="180" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="325" y="66" width="595" height="180" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<polyline points="515,125 543,125" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="667,127.6 692,127.6" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="667,122.4 692,122.4" fill="none" stroke="#495057" stroke-width="1.5"/>
+<rect x="20" y="258" width="445" height="178" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<polyline points="150,317.6 178,317.6" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="150,312.4 178,312.4" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="302,315 327,315" fill="none" stroke="#495057" stroke-width="1.5"/>
+<rect x="480" y="258" width="440" height="178" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<polyline points="610,315 638,315" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="762,317.6 787,317.6" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="762,312.4 787,312.4" fill="none" stroke="#495057" stroke-width="1.5"/>
+<text x="34" y="88" font-size="14" text-anchor="start" fill="#212529" font-weight="700">기호</text>
+<polygon points="40,125 95,101 150,125 95,149" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="95" y="129.32" font-size="12" text-anchor="middle" fill="#212529">관계</text>
+<polyline points="150,127.6 225,127.6" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="150,122.4 225,122.4" fill="none" stroke="#495057" stroke-width="1.6"/>
+<rect x="225" y="108" width="65" height="34" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="257.5" y="129.68" font-size="13" text-anchor="middle" fill="#212529">개체</text>
+<text x="165" y="165" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">전체 참여</text>
+<polygon points="40,200 95,176 150,200 95,224" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="95" y="204.32" font-size="12" text-anchor="middle" fill="#212529">관계</text>
+<polyline points="150,200 225,200" fill="none" stroke="#495057" stroke-width="1.6"/>
+<rect x="225" y="183" width="65" height="34" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="257.5" y="204.68" font-size="13" text-anchor="middle" fill="#212529">개체</text>
+<text x="165" y="238" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">부분 참여</text>
+<text x="339" y="88" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">학과 – 학생</text>
+<rect x="425" y="108" width="90" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="470" y="129.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">학과</text>
+<polygon points="543,125 605,99 667,125 605,151" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="605" y="129.32" font-size="12" text-anchor="middle" fill="#212529">소속</text>
+<rect x="692" y="108" width="96" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="740" y="129.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">학생</text>
+<text x="525" y="120.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<text x="682" y="120.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">n</text>
+<text x="622" y="190" font-size="13" text-anchor="middle" fill="#212529">각 학생은 반드시 1개의 학과에 소속한다 → 학생은 전체 참여</text>
+<text x="622" y="212.1" font-size="13" text-anchor="middle" fill="#212529">학생이 없는 학과도 가능하다 → 학과는 부분 참여</text>
+<text x="34" y="280" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">고객 – 책</text>
+<rect x="60" y="298" width="90" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="105" y="319.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">고객</text>
+<polygon points="178,315 240,289 302,315 240,341" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="240" y="319.32" font-size="12" text-anchor="middle" fill="#212529">구매</text>
+<rect x="327" y="298" width="96" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="375" y="319.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">책</text>
+<text x="160" y="310.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">n</text>
+<text x="317" y="310.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">m</text>
+<text x="242" y="380" font-size="13" text-anchor="middle" fill="#212529">각 고객은 반드시 1권 이상 구매한다 → 전체 참여</text>
+<text x="242" y="402.1" font-size="13" text-anchor="middle" fill="#212529">구매되지 않는 책도 있을 수 있다 → 부분 참여</text>
+<text x="494" y="280" font-size="14" text-anchor="start" fill="#e8590c" font-weight="700">약한 개체는 항상 전체 참여</text>
+<rect x="520" y="298" width="90" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="565" y="319.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">직원</text>
+<polygon points="638,315 700,289 762,315 700,341" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<polygon points="647,315 700,294 753,315 700,336" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="700" y="319.32" font-size="12" text-anchor="middle" fill="#212529">부양</text>
+<rect x="787" y="295" width="96" height="40" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="791" y="299" width="88" height="32" rx="0" fill="none" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="835" y="319.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">부양가족</text>
+<text x="620" y="310.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<text x="777" y="310.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">n</text>
+<text x="700" y="380" font-size="13" text-anchor="middle" fill="#212529">부양가족은 직원 없이 존재할 수 없다</text>
+<text x="700" y="402.1" font-size="13" text-anchor="middle" fill="#212529">같은 예: 학생 – 보호자</text>
+</svg>

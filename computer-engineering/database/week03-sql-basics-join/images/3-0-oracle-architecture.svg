@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 640" width="1120" height="640">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f9e44"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e8590c"/>
+    </marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#495057"/>
+    </marker>
+    <style>
+      .t-title { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 20px; font-weight: 700; fill: #212529; }
+      .t-sub { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 13px; fill: #495057; }
+      .t-sec { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 15px; font-weight: 700; fill: #1c7ed6; }
+      .t-sec-g { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 15px; font-weight: 700; fill: #2f9e44; }
+      .t-sec-o { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 15px; font-weight: 700; fill: #e8590c; }
+      .t-b { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 13px; font-weight: 700; fill: #212529; }
+      .t-n { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 12px; fill: #343a40; }
+      .t-sm { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 11px; fill: #495057; }
+      .t-code { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 12px; fill: #212529; }
+      .t-wh { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 13px; font-weight: 700; fill: #ffffff; }
+    </style>
+  </defs>
+
+  <!-- Header -->
+  <text x="30" y="36" class="t-title">오라클 DB 핵심 아키텍처: 멀티테넌트(CDB/PDB) 및 저장 구조</text>
+  <text x="30" y="56" class="t-sub">Oracle 12c 이후 멀티테넌트 컨테이너 구조와 논리적(Tablespace) · 물리적(Datafile) 저장 계층</text>
+  <line x1="30" y1="68" x2="1090" y2="68" stroke="#dee2e6" stroke-width="1.5"/>
+
+  <!-- Left Panel: Multitenant CDB/PDB -->
+  <rect x="30" y="84" width="540" height="356" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="48" y="110" class="t-sec">1. 멀티테넌트 구조 (CDB &amp; PDB)</text>
+  <text x="48" y="128" class="t-sm">하나의 CDB에 여러 독립된 PDB를 USB처럼 꽂아(Plug) CPU · 메모리 · 패치/백업을 효율 관리</text>
+
+  <!-- CDB Outer Box -->
+  <rect x="48" y="142" width="504" height="230" rx="10" fill="#fff5f5" stroke="#e03131" stroke-width="2"/>
+  <rect x="48" y="142" width="504" height="30" rx="8" fill="#e03131"/>
+  <text x="300" y="162" text-anchor="middle" class="t-wh">Multitenant Container Database (CDB) — 예: XE 인스턴스</text>
+
+  <!-- CDB$ROOT -->
+  <rect x="66" y="182" width="468" height="62" rx="8" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+  <text x="80" y="201" class="t-b" style="fill:#1c7ed6">CDB$ROOT (루트 컨테이너)</text>
+  <text x="278" y="201" class="t-sm">공통 메타데이터 · 사용자(c##) · SGA</text>
+  <rect x="82" y="210" width="136" height="24" rx="5" fill="#ffffff" stroke="#74c0fc"/>
+  <text x="150" y="226" text-anchor="middle" class="t-code">Buffer Cache</text>
+  <rect x="232" y="210" width="136" height="24" rx="5" fill="#ffffff" stroke="#74c0fc"/>
+  <text x="300" y="226" text-anchor="middle" class="t-code">Redo Log Buffer</text>
+  <rect x="382" y="210" width="136" height="24" rx="5" fill="#ffffff" stroke="#74c0fc"/>
+  <text x="450" y="226" text-anchor="middle" class="t-code">Shared Pool</text>
+
+  <!-- PDB$SEED + PDB1~3 -->
+  <rect x="66" y="266" width="110" height="90" rx="8" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="121" y="294" text-anchor="middle" class="t-b">PDB$SEED</text>
+  <text x="121" y="314" text-anchor="middle" class="t-sm">새 PDB 생성용</text>
+  <text x="121" y="330" text-anchor="middle" class="t-sm">읽기 전용 템플릿</text>
+  <text x="121" y="346" text-anchor="middle" class="t-sm">(수정 불가)</text>
+
+  <rect x="192" y="266" width="106" height="90" rx="8" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
+  <text x="245" y="292" text-anchor="middle" class="t-b" style="fill:#2f9e44">PDB 1</text>
+  <text x="245" y="310" text-anchor="middle" class="t-code">XEPDB1</text>
+  <text x="245" y="328" text-anchor="middle" class="t-sm">마당서점 실습</text>
+  <text x="245" y="344" text-anchor="middle" class="t-sm">(로컬 사용자 가능)</text>
+
+  <rect x="310" y="266" width="106" height="90" rx="8" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+  <text x="363" y="292" text-anchor="middle" class="t-b" style="fill:#e8590c">PDB 2</text>
+  <text x="363" y="310" text-anchor="middle" class="t-code">CRM_DB</text>
+  <text x="363" y="328" text-anchor="middle" class="t-sm">독립 스키마</text>
+  <text x="363" y="344" text-anchor="middle" class="t-sm">독립 테이블스페이스</text>
+
+  <rect x="428" y="266" width="106" height="90" rx="8" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.5"/>
+  <text x="481" y="292" text-anchor="middle" class="t-b" style="fill:#ae3ec9">PDB 3</text>
+  <text x="481" y="310" text-anchor="middle" class="t-code">DW_DB</text>
+  <text x="481" y="328" text-anchor="middle" class="t-sm">Unplug → 다른</text>
+  <text x="481" y="344" text-anchor="middle" class="t-sm">CDB에 Plug In</text>
+
+  <!-- Plug arrows -->
+  <line x1="121" y1="266" x2="121" y2="246" stroke="#868e96" stroke-width="1.8" marker-end="url(#arr-gray)"/>
+  <line x1="245" y1="266" x2="245" y2="246" stroke="#2f9e44" stroke-width="2" marker-end="url(#arr-green)"/>
+  <line x1="363" y1="266" x2="363" y2="246" stroke="#e8590c" stroke-width="1.8" marker-end="url(#arr-orange)"/>
+  <line x1="481" y1="266" x2="481" y2="246" stroke="#ae3ec9" stroke-width="1.8" marker-end="url(#arr-gray)"/>
+
+  <!-- PDB Creation 3 methods -->
+  <rect x="48" y="384" width="504" height="44" rx="6" fill="#ffffff" stroke="#dee2e6"/>
+  <text x="62" y="402" class="t-b">PDB 생성 3가지 방법:</text>
+  <text x="200" y="402" class="t-n">① 시드(PDB$SEED) 복제</text>
+  <text x="355" y="402" class="t-n">② 기존 PDB 클론(Clone)</text>
+  <text x="62" y="420" class="t-n">③ 다른 CDB에서 Unplug한 PDB를 현재 CDB에 Plug In (높은 이식성)</text>
+
+  <!-- Right Panel: Logical vs Physical Storage Structure -->
+  <rect x="590" y="84" width="500" height="356" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="608" y="110" class="t-sec-g">2. 오라클 논리적 · 물리적 저장 구조</text>
+  <text x="608" y="128" class="t-sm">Tablespace가 먼저 생성된 후 테이블 데이터가 세그먼트 · 블록 단위로 저장됨</text>
+
+  <!-- Vertical divider -->
+  <line x1="870" y1="144" x2="870" y2="424" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="738" y="156" text-anchor="middle" class="t-b" style="fill:#1c7ed6">논리적 저장구조 (Logical)</text>
+  <text x="980" y="156" text-anchor="middle" class="t-b" style="fill:#e8590c">물리적 저장구조 (Physical)</text>
+
+  <!-- Logical stack -->
+  <rect x="650" y="168" width="176" height="36" rx="7" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+  <text x="738" y="191" text-anchor="middle" class="t-b">데이터베이스 (Database)</text>
+
+  <!-- 1:N Crow's foot DB -> Tablespace -->
+  <line x1="738" y1="204" x2="738" y2="226" stroke="#495057" stroke-width="1.8"/>
+  <line x1="738" y1="216" x2="729" y2="226" stroke="#495057" stroke-width="1.5"/>
+  <line x1="738" y1="216" x2="747" y2="226" stroke="#495057" stroke-width="1.5"/>
+  <text x="756" y="220" class="t-code">1:N</text>
+
+  <rect x="650" y="226" width="176" height="40" rx="7" fill="#ebfbee" stroke="#2f9e44" stroke-width="2.5"/>
+  <text x="738" y="244" text-anchor="middle" class="t-b" style="fill:#2f9e44">테이블스페이스</text>
+  <text x="738" y="259" text-anchor="middle" class="t-code">(Tablespace)</text>
+
+  <!-- 1:N Tablespace -> Datafile -->
+  <line x1="826" y1="246" x2="896" y2="246" stroke="#e8590c" stroke-width="2"/>
+  <line x1="884" y1="246" x2="896" y2="238" stroke="#e8590c" stroke-width="1.6"/>
+  <line x1="884" y1="246" x2="896" y2="254" stroke="#e8590c" stroke-width="1.6"/>
+  <text x="844" y="238" class="t-code" style="fill:#e8590c">1:N</text>
+
+  <rect x="896" y="222" width="170" height="48" rx="7" fill="#fff4e6" stroke="#e8590c" stroke-width="2.5"/>
+  <text x="981" y="243" text-anchor="middle" class="t-b" style="fill:#e8590c">데이터파일</text>
+  <text x="981" y="260" text-anchor="middle" class="t-code">(.DBF 디스크 파일)</text>
+
+  <!-- 1:N Tablespace -> Segment -->
+  <line x1="738" y1="266" x2="738" y2="288" stroke="#495057" stroke-width="1.5"/>
+  <line x1="738" y1="278" x2="729" y2="288" stroke="#495057" stroke-width="1.5"/>
+  <line x1="738" y1="278" x2="747" y2="288" stroke="#495057" stroke-width="1.5"/>
+  <text x="756" y="282" class="t-code">1:N</text>
+
+  <rect x="650" y="288" width="176" height="32" rx="7" fill="#ffffff" stroke="#868e96" stroke-width="1.5" stroke-dasharray="4,2"/>
+  <text x="738" y="309" text-anchor="middle" class="t-n">세그먼트 (테이블/인덱스)</text>
+
+  <line x1="738" y1="320" x2="738" y2="340" stroke="#495057" stroke-width="1.5"/>
+  <line x1="738" y1="330" x2="729" y2="340" stroke="#495057" stroke-width="1.5"/>
+  <line x1="738" y1="330" x2="747" y2="340" stroke="#495057" stroke-width="1.5"/>
+  <text x="756" y="335" class="t-code">1:N</text>
+
+  <rect x="650" y="340" width="176" height="32" rx="7" fill="#ffffff" stroke="#868e96" stroke-width="1.5" stroke-dasharray="4,2"/>
+  <text x="738" y="361" text-anchor="middle" class="t-n">익스텐트 (연속 블록 묶음)</text>
+
+  <line x1="738" y1="372" x2="738" y2="392" stroke="#495057" stroke-width="1.5"/>
+  <line x1="738" y1="382" x2="729" y2="392" stroke="#495057" stroke-width="1.5"/>
+  <line x1="738" y1="382" x2="747" y2="392" stroke="#495057" stroke-width="1.5"/>
+  <text x="756" y="387" class="t-code">1:N</text>
+
+  <rect x="650" y="392" width="176" height="32" rx="7" fill="#ffffff" stroke="#868e96" stroke-width="1.5" stroke-dasharray="4,2"/>
+  <text x="738" y="413" text-anchor="middle" class="t-n">데이터 블록 (최소 I/O)</text>
+
+  <!-- Physical note box -->
+  <rect x="890" y="294" width="182" height="128" rx="8" fill="#ffffff" stroke="#ffd8a8" stroke-width="1.5"/>
+  <text x="902" y="315" class="t-b" style="fill:#e8590c">실습 Tablespace 예시</text>
+  <text x="902" y="336" class="t-code">CREATE TABLESPACE</text>
+  <text x="902" y="352" class="t-code">  md_tbs</text>
+  <text x="902" y="368" class="t-code">DATAFILE '...dbf'</text>
+  <text x="902" y="384" class="t-code">  SIZE 10M;</text>
+  <text x="902" y="408" class="t-sm">※ OS 파일(.dbf) 1개 이상이</text>
+  <text x="902" y="420" class="t-sm">   논리 공간(Tablespace) 구성</text>
+
+  <!-- Bottom Strip: User & Role & Schema Summary -->
+  <rect x="30" y="458" width="1060" height="156" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="48" y="484" class="t-sec-o">3. 오라클 사용자(User) · 스키마(Schema) · 권한(Role) 핵심 개념 (실습 필수)</text>
+
+  <!-- Card 1 -->
+  <rect x="48" y="498" width="330" height="100" rx="8" fill="#ffffff" stroke="#74c0fc" stroke-width="1.5"/>
+  <text x="64" y="520" class="t-b" style="fill:#1c7ed6">공통 사용자 vs 로컬 사용자 (12c+)</text>
+  <text x="64" y="540" class="t-n">• <tspan font-weight="700">CDB$ROOT</tspan> 생성: 접두어 <tspan class="t-code" style="font-weight:700">c##</tspan> 필수 (예: <tspan class="t-code">c##madang</tspan>)</text>
+  <text x="64" y="558" class="t-n">• <tspan font-weight="700">PDB(XEPDB1)</tspan> 생성: 일반 이름 가능 (예: <tspan class="t-code">madang</tspan>)</text>
+  <text x="64" y="578" class="t-sm">※ 오라클에서는 <tspan font-weight="700">사용자 1명 = 스키마 1개</tspan>로 매핑됨</text>
+  <text x="64" y="592" class="t-sm">   (사용자 소유 테이블 · 뷰 · 인덱스의 논리적 묶음)</text>
+
+  <!-- Card 2 -->
+  <rect x="394" y="498" width="332" height="100" rx="8" fill="#ffffff" stroke="#8ce99a" stroke-width="1.5"/>
+  <text x="410" y="520" class="t-b" style="fill:#2f9e44">주요 기본 계정 &amp; 핵심 롤(Role)</text>
+  <text x="410" y="540" class="t-n">• <tspan class="t-code" style="font-weight:700">SYS / SYSTEM</tspan>: 최고 관리자(DBA) 계정</text>
+  <text x="410" y="558" class="t-n">• <tspan class="t-code" style="font-weight:700">CONNECT</tspan>: DB 접속(CREATE SESSION) 권한</text>
+  <text x="410" y="576" class="t-n">• <tspan class="t-code" style="font-weight:700">RESOURCE</tspan>: 테이블 · 시퀀스 등 객체 생성 권한</text>
+  <text x="410" y="592" class="t-sm">• <tspan class="t-code">UNLIMITED TABLESPACE</tspan>: 12c+ 저장공간 할당 필수</text>
+
+  <!-- Card 3 -->
+  <rect x="742" y="498" width="330" height="100" rx="8" fill="#ffffff" stroke="#ffa8a8" stroke-width="1.5"/>
+  <text x="758" y="520" class="t-b" style="fill:#e03131">오라클 주요 에디션 &amp; 포트 규칙</text>
+  <text x="758" y="540" class="t-n">• <tspan font-weight="700">XE (Express Edition)</tspan>: 교육/개발용 무료 (21c XE)</text>
+  <text x="758" y="558" class="t-n">• <tspan font-weight="700">SE / EE</tspan>: 상용 표준/엔터프라이즈 (대규모 서버)</text>
+  <text x="758" y="576" class="t-n">• 기본 접속 포트: <tspan class="t-code" style="font-weight:700">1521</tspan> (TNS Listener)</text>
+  <text x="758" y="592" class="t-sm">• SID: <tspan class="t-code">xe</tspan> (CDB) / Service Name: <tspan class="t-code">xepdb1</tspan> (PDB)</text>
+</svg>

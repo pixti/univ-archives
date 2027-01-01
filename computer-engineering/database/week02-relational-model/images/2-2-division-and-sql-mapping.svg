@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="610" viewBox="0 0 1000 610" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr-dark" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#343a40"/></marker>
+    <marker id="arr-blue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#1c7ed6"/></marker>
+    <marker id="arr-green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2f9e44"/></marker>
+    <marker id="arr-orange" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#e8590c"/></marker>
+    <marker id="arr-red" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#e03131"/></marker>
+    <marker id="arr-purple" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#ae3ec9"/></marker>
+  </defs>
+  <text x="500" y="30" font-size="18" fill="#343a40" text-anchor="middle" font-weight="bold">디비전(÷) 연산 원리와 관계대수 ↔ SQL 1:1 대응표</text>
+  <text x="500" y="50" font-size="12" fill="#6c757d" text-anchor="middle">R ÷ S : S의 모든 튜플과 연관된 R의 튜플 추출 (“모든 ~를 만족하는” 질의)</text>
+  <rect x="20" y="68" width="435" height="522" rx="10" fill="#f8f9fa" stroke="#ffc078" stroke-width="1.8"/>
+  <text x="237" y="94" font-size="14.5" fill="#e8590c" text-anchor="middle" font-weight="bold">디비전 (Division): R ÷ S</text>
+  <text x="237" y="114" font-size="11" fill="#343a40" text-anchor="middle" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace">수식: R ÷ S = { t | t ∈ R(X) ∧ ∀s ∈ S, t·s ∈ R }</text>
+  <text x="237" y="134" font-size="11" fill="#1c7ed6" text-anchor="middle" font-weight="bold">질의: “중요 과목(C312, C413)을 모두 이수한 학생의 학번은?”</text>
+  <text x="40" y="156" font-size="12.5" fill="#1c7ed6" text-anchor="start" font-weight="bold">R = 수강과목</text>
+  <rect x="38" y="162" width="58" height="22" fill="#e7f5ff" stroke="#ced4da" stroke-width="1"/>
+  <text x="67.0" y="177.0" font-size="10.5" fill="#343a40" text-anchor="middle" font-weight="bold">학번</text>
+  <rect x="96" y="162" width="72" height="22" fill="#e7f5ff" stroke="#ced4da" stroke-width="1"/>
+  <text x="132.0" y="177.0" font-size="10.5" fill="#343a40" text-anchor="middle" font-weight="bold">과목번호</text>
+  <rect x="38" y="184" width="58" height="21" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="67.0" y="198.5" font-size="10.5" fill="#343a40" text-anchor="middle">100</text>
+  <rect x="96" y="184" width="72" height="21" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="132.0" y="198.5" font-size="10.5" fill="#343a40" text-anchor="middle">C413</text>
+  <rect x="38" y="205" width="58" height="21" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="67.0" y="219.5" font-size="10.5" fill="#343a40" text-anchor="middle">100</text>
+  <rect x="96" y="205" width="72" height="21" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="132.0" y="219.5" font-size="10.5" fill="#343a40" text-anchor="middle">E412</text>
+  <rect x="38" y="226" width="58" height="21" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="67.0" y="240.5" font-size="10.5" fill="#343a40" text-anchor="middle">200</text>
+  <rect x="96" y="226" width="72" height="21" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="132.0" y="240.5" font-size="10.5" fill="#343a40" text-anchor="middle">C123</text>
+  <rect x="38" y="247" width="58" height="21" fill="#ebfbee" stroke="#ced4da" stroke-width="1"/>
+  <text x="67.0" y="261.5" font-size="10.5" fill="#343a40" text-anchor="middle">300</text>
+  <rect x="96" y="247" width="72" height="21" fill="#ebfbee" stroke="#ced4da" stroke-width="1"/>
+  <text x="132.0" y="261.5" font-size="10.5" fill="#343a40" text-anchor="middle">C312</text>
+  <rect x="38" y="268" width="58" height="21" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="67.0" y="282.5" font-size="10.5" fill="#343a40" text-anchor="middle">300</text>
+  <rect x="96" y="268" width="72" height="21" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="132.0" y="282.5" font-size="10.5" fill="#343a40" text-anchor="middle">C324</text>
+  <rect x="38" y="289" width="58" height="21" fill="#ebfbee" stroke="#ced4da" stroke-width="1"/>
+  <text x="67.0" y="303.5" font-size="10.5" fill="#343a40" text-anchor="middle">300</text>
+  <rect x="96" y="289" width="72" height="21" fill="#ebfbee" stroke="#ced4da" stroke-width="1"/>
+  <text x="132.0" y="303.5" font-size="10.5" fill="#343a40" text-anchor="middle">C413</text>
+  <rect x="38" y="310" width="58" height="21" fill="#ebfbee" stroke="#ced4da" stroke-width="1"/>
+  <text x="67.0" y="324.5" font-size="10.5" fill="#343a40" text-anchor="middle">400</text>
+  <rect x="96" y="310" width="72" height="21" fill="#ebfbee" stroke="#ced4da" stroke-width="1"/>
+  <text x="132.0" y="324.5" font-size="10.5" fill="#343a40" text-anchor="middle">C312</text>
+  <rect x="38" y="331" width="58" height="21" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="67.0" y="345.5" font-size="10.5" fill="#343a40" text-anchor="middle">400</text>
+  <rect x="96" y="331" width="72" height="21" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="132.0" y="345.5" font-size="10.5" fill="#343a40" text-anchor="middle">C324</text>
+  <rect x="38" y="352" width="58" height="21" fill="#ebfbee" stroke="#ced4da" stroke-width="1"/>
+  <text x="67.0" y="366.5" font-size="10.5" fill="#343a40" text-anchor="middle">400</text>
+  <rect x="96" y="352" width="72" height="21" fill="#ebfbee" stroke="#ced4da" stroke-width="1"/>
+  <text x="132.0" y="366.5" font-size="10.5" fill="#343a40" text-anchor="middle">C413</text>
+  <rect x="38" y="373" width="58" height="21" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="67.0" y="387.5" font-size="10.5" fill="#343a40" text-anchor="middle">400</text>
+  <rect x="96" y="373" width="72" height="21" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="132.0" y="387.5" font-size="10.5" fill="#343a40" text-anchor="middle">E412</text>
+  <rect x="38" y="394" width="58" height="21" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="67.0" y="408.5" font-size="10.5" fill="#343a40" text-anchor="middle">500</text>
+  <rect x="96" y="394" width="72" height="21" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="132.0" y="408.5" font-size="10.5" fill="#343a40" text-anchor="middle">C312</text>
+  <text x="190" y="260" font-size="28" fill="#e8590c" text-anchor="middle" font-weight="bold">÷</text>
+  <text x="216" y="156" font-size="12.5" fill="#e8590c" text-anchor="start" font-weight="bold">S = 중요과목</text>
+  <rect x="214" y="162" width="78" height="24" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+  <text x="253.0" y="178.0" font-size="10.5" fill="#343a40" text-anchor="middle" font-weight="bold">과목번호</text>
+  <rect x="214" y="186" width="78" height="24" fill="#ffffff" stroke="#e8590c" stroke-width="1"/>
+  <text x="253.0" y="202.0" font-size="10.5" fill="#343a40" text-anchor="middle">C312</text>
+  <rect x="214" y="210" width="78" height="24" fill="#ffffff" stroke="#e8590c" stroke-width="1"/>
+  <text x="253.0" y="226.0" font-size="10.5" fill="#343a40" text-anchor="middle">C413</text>
+  <text x="314" y="200" font-size="26" fill="#343a40" text-anchor="middle" font-weight="bold">=</text>
+  <text x="338" y="156" font-size="12.5" fill="#2f9e44" text-anchor="start" font-weight="bold">결과 (R ÷ S)</text>
+  <rect x="336" y="162" width="92" height="24" fill="#ebfbee" stroke="#2f9e44" stroke-width="1"/>
+  <text x="382.0" y="178.0" font-size="11" fill="#343a40" text-anchor="middle" font-weight="bold">학번</text>
+  <rect x="336" y="186" width="92" height="24" fill="#ffffff" stroke="#2f9e44" stroke-width="1"/>
+  <text x="382.0" y="202.0" font-size="11" fill="#343a40" text-anchor="middle">300</text>
+  <rect x="336" y="210" width="92" height="24" fill="#ffffff" stroke="#2f9e44" stroke-width="1"/>
+  <text x="382.0" y="226.0" font-size="11" fill="#343a40" text-anchor="middle">400</text>
+  <rect x="212" y="262" width="224" height="152" rx="8" fill="#ffffff" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="324" y="282" font-size="11.5" fill="#343a40" text-anchor="middle" font-weight="bold">학생별 검증 결과</text>
+  <text x="224" y="304" font-size="10.5" fill="#6c757d" text-anchor="start">• 100: C413만 (C312 없음) ❌</text>
+  <text x="224" y="323" font-size="10.5" fill="#6c757d" text-anchor="start">• 200: 둘 다 없음 ❌</text>
+  <text x="224" y="342" font-size="10.5" fill="#2f9e44" text-anchor="start" font-weight="bold">• 300: C312 ✅ + C413 ✅ → 채택!</text>
+  <text x="224" y="361" font-size="10.5" fill="#2f9e44" text-anchor="start" font-weight="bold">• 400: C312 ✅ + C413 ✅ → 채택!</text>
+  <text x="224" y="380" font-size="10.5" fill="#6c757d" text-anchor="start">• 500: C312만 (C413 없음) ❌</text>
+  <text x="224" y="402" font-size="10" fill="#e8590c" text-anchor="start">※ R이 S의 모든 속성을 포함해야 함</text>
+  <rect x="38" y="430" width="398" height="144" rx="8" fill="#fff9db" stroke="#fcc419" stroke-width="1.5"/>
+  <text x="237" y="452" font-size="12" fill="#343a40" text-anchor="middle" font-weight="bold">나눗셈 직관 &amp; 기본 연산 유도식</text>
+  <text x="237" y="474" font-size="11" fill="#e8590c" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace">21 ÷ 3 = (7 × 3) ÷ 3 = 7   ↔   (S1, B1) ÷ B1 = S1</text>
+  <text x="237" y="498" font-size="10.5" fill="#343a40" text-anchor="middle" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace">R(X, Y) ÷ S(Y)  =  π_X(R) − π_X( (π_X(R) × S) − R )</text>
+  <text x="237" y="520" font-size="10.5" fill="#343a40" text-anchor="middle">SQL에는 ÷ 연산자가 없어 이중 NOT EXISTS 또는</text>
+  <text x="237" y="538" font-size="9.8" fill="#1c7ed6" text-anchor="middle" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace">GROUP BY + HAVING COUNT(DISTINCT 과목) = (SELECT COUNT(*) ...)</text>
+  <text x="237" y="558" font-size="10.5" fill="#343a40" text-anchor="middle" font-weight="bold">형태로 변환하여 작성한다!</text>
+  <rect x="475" y="68" width="505" height="522" rx="10" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.8"/>
+  <text x="727" y="94" font-size="13.5" fill="#1c7ed6" text-anchor="middle" font-weight="bold">관계대수 ↔ SQL 1:1 대응 치트시트 (3~4주차 SQL 직결!)</text>
+  <text x="727" y="114" font-size="11" fill="#6c757d" text-anchor="middle">관계대수 식을 읽으면 SQL 구문이 바로 떠오르도록 구조 매핑</text>
+  <rect x="492" y="128" width="104" height="28" fill="#e7f5ff" stroke="#ced4da" stroke-width="1"/>
+  <text x="544.0" y="146.0" font-size="10.5" fill="#343a40" text-anchor="middle" font-weight="bold">관계대수 연산</text>
+  <rect x="596" y="128" width="82" height="28" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+  <text x="637.0" y="146.0" font-size="10.5" fill="#343a40" text-anchor="middle" font-weight="bold">기호</text>
+  <rect x="678" y="128" width="150" height="28" fill="#e7f5ff" stroke="#ced4da" stroke-width="1"/>
+  <text x="753.0" y="146.0" font-size="10.5" fill="#343a40" text-anchor="middle" font-weight="bold">SQL 대응 구문</text>
+  <rect x="828" y="128" width="134" height="28" fill="#e7f5ff" stroke="#ced4da" stroke-width="1"/>
+  <text x="895.0" y="146.0" font-size="10.5" fill="#343a40" text-anchor="middle" font-weight="bold">핵심 포인트</text>
+  <rect x="492" y="156" width="104" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="544.0" y="174.0" font-size="10.5" fill="#343a40" text-anchor="middle">셀렉션</text>
+  <rect x="596" y="156" width="82" height="28" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+  <text x="637.0" y="174.0" font-size="10.5" fill="#343a40" text-anchor="middle">σ조건(R)</text>
+  <rect x="678" y="156" width="150" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="753.0" y="174.0" font-size="10.5" fill="#343a40" text-anchor="middle">WHERE 조건</text>
+  <rect x="828" y="156" width="134" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="895.0" y="174.0" font-size="10.5" fill="#343a40" text-anchor="middle">행(튜플) 필터링</text>
+  <rect x="492" y="184" width="104" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="544.0" y="202.0" font-size="10.5" fill="#343a40" text-anchor="middle">프로젝션</text>
+  <rect x="596" y="184" width="82" height="28" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+  <text x="637.0" y="202.0" font-size="10.5" fill="#343a40" text-anchor="middle">π속성(R)</text>
+  <rect x="678" y="184" width="150" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="753.0" y="202.0" font-size="10.5" fill="#343a40" text-anchor="middle">SELECT DISTINCT 열</text>
+  <rect x="828" y="184" width="134" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="895.0" y="202.0" font-size="10.5" fill="#343a40" text-anchor="middle">열 추출 + 중복제거</text>
+  <rect x="492" y="212" width="104" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="544.0" y="230.0" font-size="10.5" fill="#343a40" text-anchor="middle">개명 (Rename)</text>
+  <rect x="596" y="212" width="82" height="28" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+  <text x="637.0" y="230.0" font-size="10.5" fill="#343a40" text-anchor="middle">ρS(R)</text>
+  <rect x="678" y="212" width="150" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="753.0" y="230.0" font-size="10.5" fill="#343a40" text-anchor="middle">AS 별칭</text>
+  <rect x="828" y="212" width="134" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="895.0" y="230.0" font-size="10.5" fill="#343a40" text-anchor="middle">테이블·속성 별칭</text>
+  <rect x="492" y="240" width="104" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="544.0" y="258.0" font-size="10.5" fill="#343a40" text-anchor="middle">합집합</text>
+  <rect x="596" y="240" width="82" height="28" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+  <text x="637.0" y="258.0" font-size="10.5" fill="#343a40" text-anchor="middle">R ∪ S</text>
+  <rect x="678" y="240" width="150" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="753.0" y="258.0" font-size="10.5" fill="#343a40" text-anchor="middle">UNION</text>
+  <rect x="828" y="240" width="134" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="895.0" y="258.0" font-size="10.5" fill="#343a40" text-anchor="middle">중복 제거 합병</text>
+  <rect x="492" y="268" width="104" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="544.0" y="286.0" font-size="10.5" fill="#343a40" text-anchor="middle">교집합</text>
+  <rect x="596" y="268" width="82" height="28" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+  <text x="637.0" y="286.0" font-size="10.5" fill="#343a40" text-anchor="middle">R ∩ S</text>
+  <rect x="678" y="268" width="150" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="753.0" y="286.0" font-size="10.5" fill="#343a40" text-anchor="middle">INTERSECT</text>
+  <rect x="828" y="268" width="134" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="895.0" y="286.0" font-size="10.5" fill="#343a40" text-anchor="middle">공통 튜플 추출</text>
+  <rect x="492" y="296" width="104" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="544.0" y="314.0" font-size="10.5" fill="#343a40" text-anchor="middle">차집합</text>
+  <rect x="596" y="296" width="82" height="28" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+  <text x="637.0" y="314.0" font-size="10.5" fill="#343a40" text-anchor="middle">R − S</text>
+  <rect x="678" y="296" width="150" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="753.0" y="314.0" font-size="10.5" fill="#343a40" text-anchor="middle">EXCEPT / MINUS</text>
+  <rect x="828" y="296" width="134" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="895.0" y="314.0" font-size="10.5" fill="#343a40" text-anchor="middle">R에만 있는 튜플</text>
+  <rect x="492" y="324" width="104" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="544.0" y="342.0" font-size="10.5" fill="#343a40" text-anchor="middle">카티션 곱</text>
+  <rect x="596" y="324" width="82" height="28" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+  <text x="637.0" y="342.0" font-size="10.5" fill="#343a40" text-anchor="middle">R × S</text>
+  <rect x="678" y="324" width="150" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="753.0" y="342.0" font-size="10.5" fill="#343a40" text-anchor="middle">CROSS JOIN / FROM R,S</text>
+  <rect x="828" y="324" width="134" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="895.0" y="342.0" font-size="10.5" fill="#343a40" text-anchor="middle">모든 조합 (|R|×|S|)</text>
+  <rect x="492" y="352" width="104" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="544.0" y="370.0" font-size="10.5" fill="#343a40" text-anchor="middle">세타 / 동등 조인</text>
+  <rect x="596" y="352" width="82" height="28" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+  <text x="637.0" y="370.0" font-size="10.5" fill="#343a40" text-anchor="middle">R ⋈θ S</text>
+  <rect x="678" y="352" width="150" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="753.0" y="370.0" font-size="10.5" fill="#343a40" text-anchor="middle">INNER JOIN ... ON</text>
+  <rect x="828" y="352" width="134" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="895.0" y="370.0" font-size="10.5" fill="#343a40" text-anchor="middle">조건 일치 행 결합</text>
+  <rect x="492" y="380" width="104" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="544.0" y="398.0" font-size="10.5" fill="#343a40" text-anchor="middle">자연 조인</text>
+  <rect x="596" y="380" width="82" height="28" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+  <text x="637.0" y="398.0" font-size="10.5" fill="#343a40" text-anchor="middle">R ⋈N S</text>
+  <rect x="678" y="380" width="150" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="753.0" y="398.0" font-size="10.5" fill="#343a40" text-anchor="middle">NATURAL JOIN</text>
+  <rect x="828" y="380" width="134" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="895.0" y="398.0" font-size="10.5" fill="#343a40" text-anchor="middle">공통 속성 1회만</text>
+  <rect x="492" y="408" width="104" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="544.0" y="426.0" font-size="10.5" fill="#343a40" text-anchor="middle">왼쪽 외부 조인</text>
+  <rect x="596" y="408" width="82" height="28" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+  <text x="637.0" y="426.0" font-size="10.5" fill="#343a40" text-anchor="middle">R ⟕ S</text>
+  <rect x="678" y="408" width="150" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="753.0" y="426.0" font-size="10.5" fill="#343a40" text-anchor="middle">LEFT OUTER JOIN</text>
+  <rect x="828" y="408" width="134" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="895.0" y="426.0" font-size="10.5" fill="#343a40" text-anchor="middle">왼쪽 모든 행 보존</text>
+  <rect x="492" y="436" width="104" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="544.0" y="454.0" font-size="10.5" fill="#343a40" text-anchor="middle">오른쪽 외부 조인</text>
+  <rect x="596" y="436" width="82" height="28" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+  <text x="637.0" y="454.0" font-size="10.5" fill="#343a40" text-anchor="middle">R ⟖ S</text>
+  <rect x="678" y="436" width="150" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="753.0" y="454.0" font-size="10.5" fill="#343a40" text-anchor="middle">RIGHT OUTER JOIN</text>
+  <rect x="828" y="436" width="134" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="895.0" y="454.0" font-size="10.5" fill="#343a40" text-anchor="middle">오른쪽 모든 행 보존</text>
+  <rect x="492" y="464" width="104" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="544.0" y="482.0" font-size="10.5" fill="#343a40" text-anchor="middle">완전 외부 조인</text>
+  <rect x="596" y="464" width="82" height="28" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+  <text x="637.0" y="482.0" font-size="10.5" fill="#343a40" text-anchor="middle">R ⟗ S</text>
+  <rect x="678" y="464" width="150" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="753.0" y="482.0" font-size="10.5" fill="#343a40" text-anchor="middle">FULL OUTER JOIN</text>
+  <rect x="828" y="464" width="134" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="895.0" y="482.0" font-size="10.5" fill="#343a40" text-anchor="middle">양쪽 모든 행 보존</text>
+  <rect x="492" y="492" width="104" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="544.0" y="510.0" font-size="10.5" fill="#343a40" text-anchor="middle">세미 조인</text>
+  <rect x="596" y="492" width="82" height="28" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+  <text x="637.0" y="510.0" font-size="10.5" fill="#343a40" text-anchor="middle">R ⋉ S</text>
+  <rect x="678" y="492" width="150" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="753.0" y="510.0" font-size="10.5" fill="#343a40" text-anchor="middle">EXISTS / IN 서브쿼리</text>
+  <rect x="828" y="492" width="134" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="895.0" y="510.0" font-size="10.5" fill="#343a40" text-anchor="middle">닫힌 쪽 속성만 반환</text>
+  <rect x="492" y="520" width="104" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="544.0" y="538.0" font-size="10.5" fill="#343a40" text-anchor="middle">디비전</text>
+  <rect x="596" y="520" width="82" height="28" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+  <text x="637.0" y="538.0" font-size="10.5" fill="#343a40" text-anchor="middle">R ÷ S</text>
+  <rect x="678" y="520" width="150" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="753.0" y="538.0" font-size="10.5" fill="#343a40" text-anchor="middle">이중 NOT EXISTS / HAVING</text>
+  <rect x="828" y="520" width="134" height="28" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="895.0" y="538.0" font-size="10.5" fill="#343a40" text-anchor="middle">“모두 만족하는” 질의</text>
+  <text x="727" y="574" font-size="11" fill="#2f9e44" text-anchor="middle" font-weight="bold">★ SQL 작성 팁: FROM(테이블·JOIN) → WHERE(σ) → SELECT(π) 순서로 사고하면 정확하다!</text>
+</svg>

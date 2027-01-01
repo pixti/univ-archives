@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>개체와 관계의 종류</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">개체와 관계의 종류</text>
+<rect x="30" y="62" width="150" height="36" rx="6" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="105" y="85.04" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">개체의 종류</text>
+<rect x="230" y="62" width="170" height="36" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="315" y="84.68" font-size="13" text-anchor="middle" fill="#212529">고유 속성 소유 여부</text>
+<polyline points="180,80 230,80" fill="none" stroke="#495057" stroke-width="1.6"/>
+<rect x="470" y="52" width="150" height="30" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="545" y="71.68" font-size="13" text-anchor="middle" fill="#212529">강한 개체</text>
+<polyline points="400,80 435,80 435,67 470,67" fill="none" stroke="#495057" stroke-width="1.6"/>
+<rect x="470" y="90" width="150" height="30" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="545" y="109.68" font-size="13" text-anchor="middle" fill="#212529">약한 개체</text>
+<polyline points="400,80 435,80 435,105 470,105" fill="none" stroke="#495057" stroke-width="1.6"/>
+<rect x="30" y="150" width="150" height="36" rx="6" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="105" y="173.04" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">관계의 종류</text>
+<rect x="700" y="132" width="160" height="28" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="780" y="150.68" font-size="13" text-anchor="middle" fill="#212529">일대일 (1:1)</text>
+<rect x="700" y="168" width="160" height="28" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="780" y="186.68" font-size="13" text-anchor="middle" fill="#212529">일대다 (1:n)</text>
+<rect x="700" y="204" width="160" height="28" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="780" y="222.68" font-size="13" text-anchor="middle" fill="#212529">다대다 (m:n)</text>
+<rect x="470" y="166" width="150" height="32" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="545" y="186.68" font-size="13" text-anchor="middle" fill="#212529">최대 사상 수</text>
+<polyline points="620,182 660,182 660,146 700,146" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="620,182 660,182 660,182 700,182" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="620,182 660,182 660,218 700,218" fill="none" stroke="#495057" stroke-width="1.6"/>
+<rect x="700" y="246" width="160" height="28" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="780" y="264.68" font-size="13" text-anchor="middle" fill="#212529">전체 참여 (1)</text>
+<rect x="700" y="282" width="160" height="28" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="780" y="300.68" font-size="13" text-anchor="middle" fill="#212529">부분 참여 (0)</text>
+<rect x="470" y="262" width="150" height="32" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="545" y="282.68" font-size="13" text-anchor="middle" fill="#212529">최소 사상 수</text>
+<polyline points="620,278 660,278 660,260 700,260" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="620,278 660,278 660,296 700,296" fill="none" stroke="#495057" stroke-width="1.6"/>
+<rect x="230" y="165" width="170" height="34" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="315" y="186.68" font-size="13" text-anchor="middle" fill="#212529">관계 카디널리티</text>
+<polyline points="400,182 435,182 435,182 470,182" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="400,182 435,182 435,278 470,278" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="180,168 205,168 205,182 230,182" fill="none" stroke="#495057" stroke-width="1.6"/>
+<rect x="700" y="332" width="160" height="28" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="780" y="350.68" font-size="13" text-anchor="middle" fill="#212529">1진 관계</text>
+<rect x="700" y="368" width="160" height="28" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="780" y="386.68" font-size="13" text-anchor="middle" fill="#212529">2진 관계</text>
+<rect x="700" y="404" width="160" height="28" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="780" y="422.68" font-size="13" text-anchor="middle" fill="#212529">n진 관계</text>
+<polyline points="400,382 435,382 435,346 700,346" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="400,382 435,382 435,382 700,382" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="400,382 435,382 435,418 700,418" fill="none" stroke="#495057" stroke-width="1.6"/>
+<rect x="230" y="365" width="170" height="34" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="315" y="386.68" font-size="13" text-anchor="middle" fill="#212529">관계 차수</text>
+<polyline points="180,168 205,168 205,382 230,382" fill="none" stroke="#495057" stroke-width="1.6"/>
+<rect x="700" y="454" width="160" height="28" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="780" y="472.68" font-size="13" text-anchor="middle" fill="#212529">비식별 관계</text>
+<rect x="700" y="490" width="160" height="28" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="780" y="508.68" font-size="13" text-anchor="middle" fill="#212529">식별 관계</text>
+<rect x="470" y="470" width="150" height="32" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="545" y="490.68" font-size="13" text-anchor="middle" fill="#212529">종속 여부</text>
+<polyline points="620,486 660,486 660,468 700,468" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="620,486 660,486 660,504 700,504" fill="none" stroke="#495057" stroke-width="1.6"/>
+<rect x="700" y="532" width="160" height="28" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="780" y="550.68" font-size="13" text-anchor="middle" fill="#212529">일반화 (is-a)</text>
+<rect x="470" y="530" width="150" height="32" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="545" y="550.68" font-size="13" text-anchor="middle" fill="#212529">상하 관계 여부</text>
+<polyline points="620,546 660,546 660,546 700,546" fill="none" stroke="#495057" stroke-width="1.6"/>
+<rect x="230" y="469" width="170" height="34" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="315" y="490.68" font-size="13" text-anchor="middle" fill="#212529">관계 종속성</text>
+<polyline points="400,486 435,486 435,486 470,486" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="400,486 435,486 435,546 470,546" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="180,168 205,168 205,486 230,486" fill="none" stroke="#495057" stroke-width="1.6"/>
+</svg>

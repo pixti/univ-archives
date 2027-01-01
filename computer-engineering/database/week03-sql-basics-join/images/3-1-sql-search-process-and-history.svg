@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 490" width="960" height="490" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>SQL로 자료를 찾는 과정과 SQL 표준의 발전</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">SQL로 자료를 찾는 과정과 SQL 표준의 발전</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">알고 싶은 내용을 SQL로 쓰면 DBMS가 찾아 준다 (그림 3-8)</text>
+<rect x="15" y="64" width="930" height="170" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="15" y="246" width="930" height="230" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="29" y="86" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">자료를 찾는 과정</text>
+<rect x="35" y="110" width="200" height="80" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="135" y="137.31" font-size="13.5" text-anchor="middle" fill="#212529">'축구의 역사'라는</text>
+<text x="135" y="154.86" font-size="13.5" text-anchor="middle" fill="#212529">도서의 출판사와 가격을</text>
+<text x="135" y="172.41" font-size="13.5" text-anchor="middle" fill="#212529">알고 싶다</text>
+<polyline points="235,150 275,150" fill="none" stroke="#495057" stroke-width="3" marker-end="url(#a495057)"/>
+<rect x="280" y="105" width="370" height="72.725" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="290" y="126.175" font-size="13.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">SELECT publisher, price</text>
+<text x="290" y="145.75" font-size="13.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">FROM   Book</text>
+<text x="290" y="165.325" font-size="13.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">WHERE  bookname LIKE '축구의 역사';</text>
+<polyline points="652,140 700,140" fill="none" stroke="#495057" stroke-width="3" marker-end="url(#a495057)"/>
+<rect x="703" y="112" width="90" height="56" rx="6" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="748" y="145.4" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">DBMS</text>
+<polyline points="793,140 835,140" fill="none" stroke="#495057" stroke-width="2" marker-end="url(#a495057)"/>
+<path d="M880 113.88 V168.12 A21 5.88 0 0 0 922 168.12 V113.88" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/><ellipse cx="901" cy="113.88" rx="21" ry="5.88" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="901" y="148.62" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">DB</text>
+<text x="465" y="205" font-size="13.5" text-anchor="middle" fill="#2f9e44" font-weight="700">결과: 굿스포츠, 7000</text>
+<text x="29" y="268" font-size="14" text-anchor="start" fill="#e8590c" font-weight="700">SQL 표준의 발전</text>
+<rect x="35" y="282" width="165" height="26" rx="6" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<text x="117.5" y="299.68" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">1986, 1989</text>
+<rect x="35" y="312" width="165" height="58" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="117.5" y="337.085" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">SQL-86</text>
+<text x="117.5" y="354.635" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">SQL-89</text>
+<text x="117" y="392" font-size="12.5" text-anchor="middle" fill="#495057">SELECT, FROM</text>
+<text x="117" y="410.125" font-size="12.5" text-anchor="middle" fill="#495057">WHERE, GROUP BY</text>
+<text x="117" y="428.25" font-size="12.5" text-anchor="middle" fill="#495057">INSERT, UPDATE</text>
+<text x="117" y="446.375" font-size="12.5" text-anchor="middle" fill="#495057">CREATE TABLE</text>
+<polyline points="200,295 216,295" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="217" y="282" width="165" height="26" rx="6" fill="#2f9e44" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="299.5" y="299.68" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">1992</text>
+<rect x="217" y="312" width="165" height="58" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="299.5" y="337.085" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">SQL-92</text>
+<text x="299.5" y="354.635" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">(SQL2)</text>
+<text x="299" y="392" font-size="12.5" text-anchor="middle" fill="#495057">JOIN 구문</text>
+<text x="299" y="410.125" font-size="12.5" text-anchor="middle" fill="#495057">UNION, CASE</text>
+<text x="299" y="428.25" font-size="12.5" text-anchor="middle" fill="#495057">CAST</text>
+<text x="299" y="446.375" font-size="12.5" text-anchor="middle" fill="#495057">ALTER, DROP</text>
+<polyline points="382,295 398,295" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="399" y="282" width="165" height="26" rx="6" fill="#e03131" stroke="#e03131" stroke-width="1.5"/>
+<text x="481.5" y="299.68" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">1999</text>
+<rect x="399" y="312" width="165" height="58" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="481.5" y="337.085" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">SQL:1999</text>
+<text x="481.5" y="354.635" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">(SQL3)</text>
+<text x="481" y="392" font-size="12.5" text-anchor="middle" fill="#495057">재귀 CTE</text>
+<text x="481" y="410.125" font-size="12.5" text-anchor="middle" fill="#495057">ROLLUP, CUBE</text>
+<text x="481" y="428.25" font-size="12.5" text-anchor="middle" fill="#495057">트리거</text>
+<text x="481" y="446.375" font-size="12.5" text-anchor="middle" fill="#495057">객체지향 개념</text>
+<polyline points="564,295 580,295" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="581" y="282" width="165" height="26" rx="6" fill="#7048e8" stroke="#7048e8" stroke-width="1.5"/>
+<text x="663.5" y="299.68" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">2003</text>
+<rect x="581" y="312" width="165" height="58" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="663.5" y="345.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">SQL:2003</text>
+<text x="663" y="392" font-size="12.5" text-anchor="middle" fill="#495057">윈도 함수</text>
+<text x="663" y="410.125" font-size="12.5" text-anchor="middle" fill="#495057">XML 지원</text>
+<polyline points="746,295 762,295" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="763" y="282" width="165" height="26" rx="6" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="845.5" y="299.68" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">2006 ~ 2011</text>
+<rect x="763" y="312" width="165" height="58" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="845.5" y="328.31" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">SQL:2006</text>
+<text x="845.5" y="345.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">SQL:2008</text>
+<text x="845.5" y="363.41" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">SQL:2011</text>
+<text x="845" y="392" font-size="12.5" text-anchor="middle" fill="#495057">XML 처리</text>
+<text x="845" y="410.125" font-size="12.5" text-anchor="middle" fill="#495057">커서와 트리거 확장</text>
+<text x="845" y="428.25" font-size="12.5" text-anchor="middle" fill="#495057">임시(시간) 데이터</text>
+</svg>

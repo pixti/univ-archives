@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>1:N 관계의 예: 진료과 – 소속 – 의사 (그림 10-10)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">1:N 관계의 예: 진료과 – 소속 – 의사 (그림 10-10)</text>
+<text x="450" y="51" text-anchor="middle" font-size="12.5" fill="#495057">관계의 속성(배정날짜)도 N쪽 릴레이션으로 간다</text>
+<polyline points="280,110 358,110" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="502,112.6 580,112.6" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="502,107.4 580,107.4" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="181.734,174.354 217.25,127" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="278.266,174.354 242.75,127" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="430,173 430,138" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="556.659,175.192 610.875,127" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="633.938,173.011 631.062,127" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="711.993,175.594 651.25,127" fill="none" stroke="#495057" stroke-width="1.5"/>
+<rect x="180" y="93" width="100" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="230" y="114.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">진료과</text>
+<polygon points="358,110 430,82 502,110 430,138" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="430" y="114.32" font-size="12" text-anchor="middle" fill="#212529">소속</text>
+<rect x="580" y="93" width="100" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="630" y="114.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">의사</text>
+<text x="290" y="105.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<text x="570" y="105.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">n</text>
+<ellipse cx="170" cy="190" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="170" y="194.32" font-size="12" text-anchor="middle" fill="#212529">과번호</text>
+<line x1="152" y1="199" x2="188" y2="199" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="290" cy="190" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="290" y="194.32" font-size="12" text-anchor="middle" fill="#212529">과이름</text>
+<ellipse cx="430" cy="190" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="430" y="194.32" font-size="12" text-anchor="middle" fill="#212529">배정날짜</text>
+<ellipse cx="540" cy="190" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="540" y="194.32" font-size="12" text-anchor="middle" fill="#212529">의사번호</text>
+<line x1="516" y1="199" x2="564" y2="199" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="635" cy="190" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="635" y="194.32" font-size="12" text-anchor="middle" fill="#212529">이름</text>
+<ellipse cx="730" cy="190" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="730" y="194.32" font-size="12" text-anchor="middle" fill="#212529">진료과목</text>
+<rect x="140" y="235" width="70" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="175" y="255.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">진료과</text>
+<rect x="218" y="235" width="61" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="248.5" y="255.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">과번호</text>
+<rect x="279" y="235" width="61" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="309.5" y="255.68" font-size="13" text-anchor="middle" fill="#212529">과이름</text>
+<rect x="140" y="280" width="70" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="175" y="300.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">의사</text>
+<rect x="218" y="280" width="74" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="255" y="300.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">의사번호</text>
+<rect x="292" y="280" width="48" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="316" y="300.68" font-size="13" text-anchor="middle" fill="#212529">이름</text>
+<rect x="340" y="280" width="74" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="377" y="300.68" font-size="13" text-anchor="middle" fill="#212529">진료과목</text>
+<rect x="414" y="280" width="113" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="470.5" y="300.68" font-size="13" text-anchor="middle" fill="#212529">소속진료과번호</text>
+<text x="470.5" y="325" font-size="11" text-anchor="middle" fill="#e8590c">→ 진료과</text>
+<rect x="527" y="280" width="74" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="564" y="300.68" font-size="13" text-anchor="middle" fill="#212529">배정날짜</text>
+</svg>

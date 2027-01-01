@@ -1,0 +1,259 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr-dark" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#343a40"/></marker>
+    <marker id="arr-blue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#1c7ed6"/></marker>
+    <marker id="arr-green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2f9e44"/></marker>
+    <marker id="arr-orange" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#e8590c"/></marker>
+    <marker id="arr-red" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#e03131"/></marker>
+    <marker id="arr-purple" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#ae3ec9"/></marker>
+  </defs>
+  <text x="500" y="30" font-size="18" fill="#343a40" text-anchor="middle" font-weight="bold">키(Key)의 포함 계층 구조와 마당서점 외래키(FK) 참조 관계</text>
+  <text x="500" y="50" font-size="12" fill="#6c757d" text-anchor="middle">슈퍼키(유일성) ⊃ 후보키(유일성+최소성) = 기본키 ∪ 대체키 | 외래키(다른/자기 기본키 참조)</text>
+  <rect x="20" y="68" width="410" height="265" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="225" y="92" font-size="14" fill="#343a40" text-anchor="middle" font-weight="bold">키의 포함 계층 (속성 집합 기준)</text>
+  <rect x="40" y="106" width="370" height="212" rx="12" fill="#ffffff" stroke="#343a40" stroke-width="1.5"/>
+  <text x="342" y="124" font-size="11" fill="#6c757d" text-anchor="middle" font-weight="bold">모든 속성 부분집합</text>
+  <ellipse cx="220" cy="218" rx="162" ry="88" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+  <text x="220" y="156" font-size="11" fill="#1c7ed6" text-anchor="middle" font-weight="bold">슈퍼키 (Super Key) — 유일성 만족</text>
+  <text x="220" y="166" font-size="10" fill="#6c757d" text-anchor="middle">예: {고객번호}, {고객번호, 이름}, {주민번호, 주소}...</text>
+  <ellipse cx="220" cy="236" rx="132" ry="58" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
+  <text x="220" y="206" font-size="10" fill="#2f9e44" text-anchor="middle" font-weight="bold">후보키 (Candidate Key) — 유일성 + 최소성</text>
+  <ellipse cx="155" cy="248" rx="56" ry="32" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+  <text x="155" y="244" font-size="11.5" fill="#e8590c" text-anchor="middle" font-weight="bold">기본키 (PK)</text>
+  <text x="155" y="260" font-size="10.5" fill="#343a40" text-anchor="middle">{고객번호}</text>
+  <ellipse cx="285" cy="248" rx="56" ry="32" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="2"/>
+  <text x="285" y="244" font-size="11.5" fill="#ae3ec9" text-anchor="middle" font-weight="bold">대체키 (AK)</text>
+  <text x="285" y="260" font-size="10.5" fill="#343a40" text-anchor="middle">{주민번호}</text>
+  <rect x="20" y="348" width="410" height="250" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="225" y="372" font-size="13.5" fill="#ae3ec9" text-anchor="middle" font-weight="bold">자기 참조 외래키 (Self-Referencing FK)</text>
+  <text x="225" y="390" font-size="11" fill="#6c757d" text-anchor="middle">외래키는 자기 자신의 기본키도 참조 가능 · NULL &amp; 중복 허용</text>
+  <rect x="45" y="434" width="66" height="25" fill="#ebfbee" stroke="#ced4da" stroke-width="1"/>
+  <text x="78.0" y="450.5" font-size="11" fill="#343a40" text-anchor="middle" font-weight="bold" text-decoration="underline">선수번호</text>
+  <rect x="111" y="434" width="66" height="25" fill="#e9ecef" stroke="#ced4da" stroke-width="1"/>
+  <text x="144.0" y="450.5" font-size="11" fill="#343a40" text-anchor="middle" font-weight="bold">이름</text>
+  <rect x="177" y="434" width="130" height="25" fill="#e9ecef" stroke="#ced4da" stroke-width="1"/>
+  <text x="242.0" y="450.5" font-size="11" fill="#343a40" text-anchor="middle" font-weight="bold">주소</text>
+  <rect x="307" y="434" width="74" height="25" fill="#f8f0fc" stroke="#ced4da" stroke-width="1"/>
+  <text x="344.0" y="450.5" font-size="11" fill="#343a40" text-anchor="middle" font-weight="bold">멘토번호</text>
+  <rect x="45" y="459" width="66" height="24" fill="#ebfbee" stroke="#ced4da" stroke-width="1"/>
+  <text x="78.0" y="475.0" font-size="11" fill="#343a40" text-anchor="middle">1</text>
+  <rect x="111" y="459" width="66" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="144.0" y="475.0" font-size="11" fill="#343a40" text-anchor="middle">박지성</text>
+  <rect x="177" y="459" width="130" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="242.0" y="475.0" font-size="11" fill="#343a40" text-anchor="middle">영국 맨체스터</text>
+  <rect x="307" y="459" width="74" height="24" fill="#f8f0fc" stroke="#ced4da" stroke-width="1"/>
+  <text x="344.0" y="475.0" font-size="11" fill="#e03131" text-anchor="middle" font-weight="bold">NULL</text>
+  <rect x="45" y="483" width="66" height="24" fill="#ebfbee" stroke="#ced4da" stroke-width="1"/>
+  <text x="78.0" y="499.0" font-size="11" fill="#343a40" text-anchor="middle">2</text>
+  <rect x="111" y="483" width="66" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="144.0" y="499.0" font-size="11" fill="#343a40" text-anchor="middle">김연아</text>
+  <rect x="177" y="483" width="130" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="242.0" y="499.0" font-size="11" fill="#343a40" text-anchor="middle">대한민국 서울</text>
+  <rect x="307" y="483" width="74" height="24" fill="#f8f0fc" stroke="#ced4da" stroke-width="1"/>
+  <text x="344.0" y="499.0" font-size="11" fill="#343a40" text-anchor="middle">3</text>
+  <rect x="45" y="507" width="66" height="24" fill="#ebfbee" stroke="#ced4da" stroke-width="1"/>
+  <text x="78.0" y="523.0" font-size="11" fill="#343a40" text-anchor="middle">3</text>
+  <rect x="111" y="507" width="66" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="144.0" y="523.0" font-size="11" fill="#343a40" text-anchor="middle">장미란</text>
+  <rect x="177" y="507" width="130" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="242.0" y="523.0" font-size="11" fill="#343a40" text-anchor="middle">대한민국 강원도</text>
+  <rect x="307" y="507" width="74" height="24" fill="#f8f0fc" stroke="#ced4da" stroke-width="1"/>
+  <text x="344.0" y="523.0" font-size="11" fill="#343a40" text-anchor="middle">4</text>
+  <rect x="45" y="531" width="66" height="24" fill="#ebfbee" stroke="#ced4da" stroke-width="1"/>
+  <text x="78.0" y="547.0" font-size="11" fill="#343a40" text-anchor="middle">4</text>
+  <rect x="111" y="531" width="66" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="144.0" y="547.0" font-size="11" fill="#343a40" text-anchor="middle">추신수</text>
+  <rect x="177" y="531" width="130" height="24" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="242.0" y="547.0" font-size="11" fill="#343a40" text-anchor="middle">미국 클리블랜드</text>
+  <rect x="307" y="531" width="74" height="24" fill="#f8f0fc" stroke="#ced4da" stroke-width="1"/>
+  <text x="344.0" y="547.0" font-size="11" fill="#e03131" text-anchor="middle" font-weight="bold">NULL</text>
+  <path d="M 344 434 L 344 406 L 78 406 L 78 431" fill="none" stroke="#ae3ec9" stroke-width="2" marker-end="url(#arr-purple)"/>
+  <text x="211" y="402" font-size="11" fill="#ae3ec9" text-anchor="middle" font-weight="bold">참조 (FK → 자신의 PK)</text>
+  <text x="78" y="574" font-size="10.5" fill="#2f9e44" text-anchor="middle" font-weight="bold">PK (NOT NULL·유일)</text>
+  <text x="344" y="574" font-size="10.5" fill="#ae3ec9" text-anchor="middle" font-weight="bold">FK (NULL·중복 허용)</text>
+  <rect x="450" y="68" width="530" height="530" rx="10" fill="#ffffff" stroke="#74c0fc" stroke-width="1.5"/>
+  <text x="715" y="92" font-size="13.5" fill="#1c7ed6" text-anchor="middle" font-weight="bold">마당서점 릴레이션 간 외래키(FK) 참조와 대리키(Surrogate Key)</text>
+  <text x="468" y="120" font-size="12.5" fill="#1c7ed6" text-anchor="start" font-weight="bold">고객 (부모)</text>
+  <rect x="466" y="126" width="54" height="23" fill="#fff4e6" stroke="#ced4da" stroke-width="1"/>
+  <text x="493.0" y="141.5" font-size="10.2" fill="#343a40" text-anchor="middle" font-weight="bold" text-decoration="underline">고객번호</text>
+  <rect x="520" y="126" width="54" height="23" fill="#e7f5ff" stroke="#ced4da" stroke-width="1"/>
+  <text x="547.0" y="141.5" font-size="10.2" fill="#343a40" text-anchor="middle" font-weight="bold">이름</text>
+  <rect x="574" y="126" width="96" height="23" fill="#e7f5ff" stroke="#ced4da" stroke-width="1"/>
+  <text x="622.0" y="141.5" font-size="10.2" fill="#343a40" text-anchor="middle" font-weight="bold">주소</text>
+  <rect x="670" y="126" width="62" height="23" fill="#e7f5ff" stroke="#ced4da" stroke-width="1"/>
+  <text x="701.0" y="141.5" font-size="10.2" fill="#343a40" text-anchor="middle" font-weight="bold">핸드폰</text>
+  <rect x="466" y="149" width="54" height="22" fill="#fff4e6" stroke="#ced4da" stroke-width="1"/>
+  <text x="493.0" y="164.0" font-size="10.2" fill="#343a40" text-anchor="middle">1</text>
+  <rect x="520" y="149" width="54" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="547.0" y="164.0" font-size="10.2" fill="#343a40" text-anchor="middle">박지성</text>
+  <rect x="574" y="149" width="96" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="622.0" y="164.0" font-size="10.2" fill="#343a40" text-anchor="middle">영국 맨체스터</text>
+  <rect x="670" y="149" width="62" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="701.0" y="164.0" font-size="10.2" fill="#343a40" text-anchor="middle">000-5000</text>
+  <rect x="466" y="171" width="54" height="22" fill="#fff4e6" stroke="#ced4da" stroke-width="1"/>
+  <text x="493.0" y="186.0" font-size="10.2" fill="#343a40" text-anchor="middle">2</text>
+  <rect x="520" y="171" width="54" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="547.0" y="186.0" font-size="10.2" fill="#343a40" text-anchor="middle">김연아</text>
+  <rect x="574" y="171" width="96" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="622.0" y="186.0" font-size="10.2" fill="#343a40" text-anchor="middle">대한민국 서울</text>
+  <rect x="670" y="171" width="62" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="701.0" y="186.0" font-size="10.2" fill="#343a40" text-anchor="middle">000-6000</text>
+  <rect x="466" y="193" width="54" height="22" fill="#fff4e6" stroke="#ced4da" stroke-width="1"/>
+  <text x="493.0" y="208.0" font-size="10.2" fill="#343a40" text-anchor="middle">3</text>
+  <rect x="520" y="193" width="54" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="547.0" y="208.0" font-size="10.2" fill="#343a40" text-anchor="middle">장미란</text>
+  <rect x="574" y="193" width="96" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="622.0" y="208.0" font-size="10.2" fill="#343a40" text-anchor="middle">대한민국 강원도</text>
+  <rect x="670" y="193" width="62" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="701.0" y="208.0" font-size="10.2" fill="#343a40" text-anchor="middle">000-7000</text>
+  <rect x="466" y="215" width="54" height="22" fill="#fff4e6" stroke="#ced4da" stroke-width="1"/>
+  <text x="493.0" y="230.0" font-size="10.2" fill="#343a40" text-anchor="middle">4</text>
+  <rect x="520" y="215" width="54" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="547.0" y="230.0" font-size="10.2" fill="#343a40" text-anchor="middle">추신수</text>
+  <rect x="574" y="215" width="96" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="622.0" y="230.0" font-size="10.2" fill="#343a40" text-anchor="middle">미국 클리블랜드</text>
+  <rect x="670" y="215" width="62" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="701.0" y="230.0" font-size="10.2" fill="#343a40" text-anchor="middle">000-8000</text>
+  <text x="750" y="120" font-size="12.5" fill="#1c7ed6" text-anchor="start" font-weight="bold">도서 (부모)</text>
+  <rect x="748" y="126" width="52" height="23" fill="#fff4e6" stroke="#ced4da" stroke-width="1"/>
+  <text x="774.0" y="141.5" font-size="10.2" fill="#343a40" text-anchor="middle" font-weight="bold" text-decoration="underline">도서번호</text>
+  <rect x="800" y="126" width="86" height="23" fill="#e7f5ff" stroke="#ced4da" stroke-width="1"/>
+  <text x="843.0" y="141.5" font-size="10.2" fill="#343a40" text-anchor="middle" font-weight="bold">도서이름</text>
+  <rect x="886" y="126" width="56" height="23" fill="#e7f5ff" stroke="#ced4da" stroke-width="1"/>
+  <text x="914.0" y="141.5" font-size="10.2" fill="#343a40" text-anchor="middle" font-weight="bold">출판사</text>
+  <rect x="942" y="126" width="44" height="23" fill="#e7f5ff" stroke="#ced4da" stroke-width="1"/>
+  <text x="964.0" y="141.5" font-size="10.2" fill="#343a40" text-anchor="middle" font-weight="bold">가격</text>
+  <rect x="748" y="149" width="52" height="22" fill="#fff4e6" stroke="#ced4da" stroke-width="1"/>
+  <text x="774.0" y="164.0" font-size="10.2" fill="#343a40" text-anchor="middle">1</text>
+  <rect x="800" y="149" width="86" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="843.0" y="164.0" font-size="10.2" fill="#343a40" text-anchor="middle">축구의 역사</text>
+  <rect x="886" y="149" width="56" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="914.0" y="164.0" font-size="10.2" fill="#343a40" text-anchor="middle">굿스포츠</text>
+  <rect x="942" y="149" width="44" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="964.0" y="164.0" font-size="10.2" fill="#343a40" text-anchor="middle">7000</text>
+  <rect x="748" y="171" width="52" height="22" fill="#fff4e6" stroke="#ced4da" stroke-width="1"/>
+  <text x="774.0" y="186.0" font-size="10.2" fill="#343a40" text-anchor="middle">2</text>
+  <rect x="800" y="171" width="86" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="843.0" y="186.0" font-size="10.2" fill="#343a40" text-anchor="middle">축구 아는 여자</text>
+  <rect x="886" y="171" width="56" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="914.0" y="186.0" font-size="10.2" fill="#343a40" text-anchor="middle">나무수</text>
+  <rect x="942" y="171" width="44" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="964.0" y="186.0" font-size="10.2" fill="#343a40" text-anchor="middle">13000</text>
+  <rect x="748" y="193" width="52" height="22" fill="#fff4e6" stroke="#ced4da" stroke-width="1"/>
+  <text x="774.0" y="208.0" font-size="10.2" fill="#343a40" text-anchor="middle">3</text>
+  <rect x="800" y="193" width="86" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="843.0" y="208.0" font-size="10.2" fill="#343a40" text-anchor="middle">축구의 이해</text>
+  <rect x="886" y="193" width="56" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="914.0" y="208.0" font-size="10.2" fill="#343a40" text-anchor="middle">대한미디어</text>
+  <rect x="942" y="193" width="44" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="964.0" y="208.0" font-size="10.2" fill="#343a40" text-anchor="middle">22000</text>
+  <rect x="748" y="215" width="52" height="22" fill="#fff4e6" stroke="#ced4da" stroke-width="1"/>
+  <text x="774.0" y="230.0" font-size="10.2" fill="#343a40" text-anchor="middle">4</text>
+  <rect x="800" y="215" width="86" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="843.0" y="230.0" font-size="10.2" fill="#343a40" text-anchor="middle">골프 바이블</text>
+  <rect x="886" y="215" width="56" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="914.0" y="230.0" font-size="10.2" fill="#343a40" text-anchor="middle">대한미디어</text>
+  <rect x="942" y="215" width="44" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="964.0" y="230.0" font-size="10.2" fill="#343a40" text-anchor="middle">35000</text>
+  <rect x="748" y="237" width="52" height="22" fill="#fff4e6" stroke="#ced4da" stroke-width="1"/>
+  <text x="774.0" y="252.0" font-size="10.2" fill="#343a40" text-anchor="middle">5</text>
+  <rect x="800" y="237" width="86" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="843.0" y="252.0" font-size="10.2" fill="#343a40" text-anchor="middle">피겨 교본</text>
+  <rect x="886" y="237" width="56" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="914.0" y="252.0" font-size="10.2" fill="#343a40" text-anchor="middle">굿스포츠</text>
+  <rect x="942" y="237" width="44" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="964.0" y="252.0" font-size="10.2" fill="#343a40" text-anchor="middle">8000</text>
+  <text x="493" y="254" font-size="11" fill="#e8590c" text-anchor="middle" font-weight="bold">PK</text>
+  <text x="774" y="276" font-size="11" fill="#e8590c" text-anchor="middle" font-weight="bold">PK</text>
+  <text x="527" y="338" font-size="12.5" fill="#2f9e44" text-anchor="start" font-weight="bold">주문 (자식)</text>
+  <rect x="525" y="344" width="66" height="24" fill="#fff9db" stroke="#ced4da" stroke-width="1"/>
+  <text x="558.0" y="360.0" font-size="10.5" fill="#343a40" text-anchor="middle" font-weight="bold" text-decoration="underline">주문번호</text>
+  <rect x="591" y="344" width="66" height="24" fill="#f8f0fc" stroke="#ced4da" stroke-width="1"/>
+  <text x="624.0" y="360.0" font-size="10.5" fill="#343a40" text-anchor="middle" font-weight="bold">고객번호</text>
+  <rect x="657" y="344" width="66" height="24" fill="#f8f0fc" stroke="#ced4da" stroke-width="1"/>
+  <text x="690.0" y="360.0" font-size="10.5" fill="#343a40" text-anchor="middle" font-weight="bold">도서번호</text>
+  <rect x="723" y="344" width="70" height="24" fill="#ebfbee" stroke="#ced4da" stroke-width="1"/>
+  <text x="758.0" y="360.0" font-size="10.5" fill="#343a40" text-anchor="middle" font-weight="bold">판매가격</text>
+  <rect x="793" y="344" width="92" height="24" fill="#ebfbee" stroke="#ced4da" stroke-width="1"/>
+  <text x="839.0" y="360.0" font-size="10.5" fill="#343a40" text-anchor="middle" font-weight="bold">주문일자</text>
+  <rect x="525" y="368" width="66" height="22" fill="#fff9db" stroke="#ced4da" stroke-width="1"/>
+  <text x="558.0" y="383.0" font-size="10.5" fill="#343a40" text-anchor="middle">1</text>
+  <rect x="591" y="368" width="66" height="22" fill="#f8f0fc" stroke="#ced4da" stroke-width="1"/>
+  <text x="624.0" y="383.0" font-size="10.5" fill="#343a40" text-anchor="middle">1</text>
+  <rect x="657" y="368" width="66" height="22" fill="#f8f0fc" stroke="#ced4da" stroke-width="1"/>
+  <text x="690.0" y="383.0" font-size="10.5" fill="#343a40" text-anchor="middle">1</text>
+  <rect x="723" y="368" width="70" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="758.0" y="383.0" font-size="10.5" fill="#343a40" text-anchor="middle">7000</text>
+  <rect x="793" y="368" width="92" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="839.0" y="383.0" font-size="10.5" fill="#343a40" text-anchor="middle">2020-07-01</text>
+  <rect x="525" y="390" width="66" height="22" fill="#fff9db" stroke="#ced4da" stroke-width="1"/>
+  <text x="558.0" y="405.0" font-size="10.5" fill="#343a40" text-anchor="middle">2</text>
+  <rect x="591" y="390" width="66" height="22" fill="#f8f0fc" stroke="#ced4da" stroke-width="1"/>
+  <text x="624.0" y="405.0" font-size="10.5" fill="#343a40" text-anchor="middle">1</text>
+  <rect x="657" y="390" width="66" height="22" fill="#f8f0fc" stroke="#ced4da" stroke-width="1"/>
+  <text x="690.0" y="405.0" font-size="10.5" fill="#343a40" text-anchor="middle">2</text>
+  <rect x="723" y="390" width="70" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="758.0" y="405.0" font-size="10.5" fill="#343a40" text-anchor="middle">13000</text>
+  <rect x="793" y="390" width="92" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="839.0" y="405.0" font-size="10.5" fill="#343a40" text-anchor="middle">2020-07-03</text>
+  <rect x="525" y="412" width="66" height="22" fill="#fff9db" stroke="#ced4da" stroke-width="1"/>
+  <text x="558.0" y="427.0" font-size="10.5" fill="#343a40" text-anchor="middle">3</text>
+  <rect x="591" y="412" width="66" height="22" fill="#f8f0fc" stroke="#ced4da" stroke-width="1"/>
+  <text x="624.0" y="427.0" font-size="10.5" fill="#343a40" text-anchor="middle">2</text>
+  <rect x="657" y="412" width="66" height="22" fill="#f8f0fc" stroke="#ced4da" stroke-width="1"/>
+  <text x="690.0" y="427.0" font-size="10.5" fill="#343a40" text-anchor="middle">5</text>
+  <rect x="723" y="412" width="70" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="758.0" y="427.0" font-size="10.5" fill="#343a40" text-anchor="middle">8000</text>
+  <rect x="793" y="412" width="92" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="839.0" y="427.0" font-size="10.5" fill="#343a40" text-anchor="middle">2020-07-03</text>
+  <rect x="525" y="434" width="66" height="22" fill="#fff9db" stroke="#ced4da" stroke-width="1"/>
+  <text x="558.0" y="449.0" font-size="10.5" fill="#343a40" text-anchor="middle">4</text>
+  <rect x="591" y="434" width="66" height="22" fill="#f8f0fc" stroke="#ced4da" stroke-width="1"/>
+  <text x="624.0" y="449.0" font-size="10.5" fill="#343a40" text-anchor="middle">3</text>
+  <rect x="657" y="434" width="66" height="22" fill="#f8f0fc" stroke="#ced4da" stroke-width="1"/>
+  <text x="690.0" y="449.0" font-size="10.5" fill="#343a40" text-anchor="middle">2</text>
+  <rect x="723" y="434" width="70" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="758.0" y="449.0" font-size="10.5" fill="#343a40" text-anchor="middle">13000</text>
+  <rect x="793" y="434" width="92" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="839.0" y="449.0" font-size="10.5" fill="#343a40" text-anchor="middle">2020-07-04</text>
+  <rect x="525" y="456" width="66" height="22" fill="#fff9db" stroke="#ced4da" stroke-width="1"/>
+  <text x="558.0" y="471.0" font-size="10.5" fill="#343a40" text-anchor="middle">5</text>
+  <rect x="591" y="456" width="66" height="22" fill="#f8f0fc" stroke="#ced4da" stroke-width="1"/>
+  <text x="624.0" y="471.0" font-size="10.5" fill="#343a40" text-anchor="middle">4</text>
+  <rect x="657" y="456" width="66" height="22" fill="#f8f0fc" stroke="#ced4da" stroke-width="1"/>
+  <text x="690.0" y="471.0" font-size="10.5" fill="#343a40" text-anchor="middle">4</text>
+  <rect x="723" y="456" width="70" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="758.0" y="471.0" font-size="10.5" fill="#343a40" text-anchor="middle">35000</text>
+  <rect x="793" y="456" width="92" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="839.0" y="471.0" font-size="10.5" fill="#343a40" text-anchor="middle">2020-07-05</text>
+  <rect x="525" y="478" width="66" height="22" fill="#fff9db" stroke="#ced4da" stroke-width="1"/>
+  <text x="558.0" y="493.0" font-size="10.5" fill="#343a40" text-anchor="middle">6</text>
+  <rect x="591" y="478" width="66" height="22" fill="#f8f0fc" stroke="#ced4da" stroke-width="1"/>
+  <text x="624.0" y="493.0" font-size="10.5" fill="#343a40" text-anchor="middle">1</text>
+  <rect x="657" y="478" width="66" height="22" fill="#f8f0fc" stroke="#ced4da" stroke-width="1"/>
+  <text x="690.0" y="493.0" font-size="10.5" fill="#343a40" text-anchor="middle">3</text>
+  <rect x="723" y="478" width="70" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="758.0" y="493.0" font-size="10.5" fill="#343a40" text-anchor="middle">22000</text>
+  <rect x="793" y="478" width="92" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="839.0" y="493.0" font-size="10.5" fill="#343a40" text-anchor="middle">2020-07-07</text>
+  <rect x="525" y="500" width="66" height="22" fill="#fff9db" stroke="#ced4da" stroke-width="1"/>
+  <text x="558.0" y="515.0" font-size="10.5" fill="#343a40" text-anchor="middle">7</text>
+  <rect x="591" y="500" width="66" height="22" fill="#f8f0fc" stroke="#ced4da" stroke-width="1"/>
+  <text x="624.0" y="515.0" font-size="10.5" fill="#343a40" text-anchor="middle">4</text>
+  <rect x="657" y="500" width="66" height="22" fill="#f8f0fc" stroke="#ced4da" stroke-width="1"/>
+  <text x="690.0" y="515.0" font-size="10.5" fill="#343a40" text-anchor="middle">3</text>
+  <rect x="723" y="500" width="70" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="758.0" y="515.0" font-size="10.5" fill="#343a40" text-anchor="middle">22000</text>
+  <rect x="793" y="500" width="92" height="22" fill="#ffffff" stroke="#ced4da" stroke-width="1"/>
+  <text x="839.0" y="515.0" font-size="10.5" fill="#343a40" text-anchor="middle">2020-07-07</text>
+  <path d="M 624 344 L 624 295 L 493 295 L 493 262" fill="none" stroke="#ae3ec9" stroke-width="2" marker-end="url(#arr-purple)"/>
+  <text x="558" y="289" font-size="11" fill="#ae3ec9" text-anchor="middle" font-weight="bold">FK 참조</text>
+  <path d="M 690 344 L 690 295 L 774 295 L 774 282" fill="none" stroke="#ae3ec9" stroke-width="2" marker-end="url(#arr-purple)"/>
+  <text x="734" y="289" font-size="11" fill="#ae3ec9" text-anchor="middle" font-weight="bold">FK 참조</text>
+  <text x="558" y="540" font-size="11" fill="#e8590c" text-anchor="middle" font-weight="bold">대리키(PK)</text>
+  <text x="558" y="556" font-size="10" fill="#6c757d" text-anchor="middle">복합키(고객+도서) 대체</text>
+  <text x="657" y="540" font-size="11" fill="#ae3ec9" text-anchor="middle" font-weight="bold">외래키 (FK) 2개</text>
+  <text x="657" y="556" font-size="10" fill="#6c757d" text-anchor="middle">도메인 일치 필수</text>
+  <text x="715" y="584" font-size="11" fill="#343a40" text-anchor="middle" font-weight="bold">★ 기본키 선정 4기준: ① 정적(변동 X) ② NOT NULL ③ 적은 속성 개수 ④ 작은 물리적 크기</text>
+</svg>

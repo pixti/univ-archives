@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 520" width="980" height="520" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f9e44"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e8590c"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e03131"/>
+    </marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#495057"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <text x="490" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#212529">INSERT 문 3가지 삽입 패턴 (전체 · 선택 컬럼 · 대량 삽입)</text>
+  <text x="490" y="56" text-anchor="middle" font-size="13" fill="#495057">컬럼 순서·개수·데이터 타입 일치 및 PK(NOT NULL + UNIQUE) 무결성 준수가 핵심</text>
+
+  <!-- Mode 1 -->
+  <rect x="25" y="76" width="300" height="420" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+  <rect x="25" y="76" width="300" height="36" rx="10" fill="#1c7ed6"/>
+  <rect x="25" y="100" width="300" height="12" fill="#1c7ed6"/>
+  <text x="175" y="100" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">① 기본 전체 삽입 [질의 3-44]</text>
+
+  <rect x="40" y="128" width="270" height="106" rx="8" fill="#ffffff" stroke="#a5d8ff"/>
+  <text x="50" y="150" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#1864ab" font-weight="700">INSERT INTO Book</text>
+  <text x="50" y="168" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">  (bookid, bookname,</text>
+  <text x="50" y="186" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">   publisher, price)</text>
+  <text x="50" y="204" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#2b8a3e" font-weight="700">VALUES (11, '스포츠 의학',</text>
+  <text x="50" y="222" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#2b8a3e" font-weight="700">        '한솔의학서적', 90000);</text>
+
+  <text x="42" y="260" font-size="12.5" font-weight="700" fill="#1864ab">특징 및 주의점</text>
+  <text x="42" y="282" font-size="12" fill="#212529">• 컬럼 목록 생략 가능(모든 컬럼을</text>
+  <text x="52" y="300" font-size="12" fill="#212529">테이블 정의 순서대로 입력할 때)</text>
+  <text x="42" y="324" font-size="12" fill="#212529">• 실무에서는 스키마 변경 대비해</text>
+  <text x="52" y="342" font-size="12" font-weight="700" fill="#1864ab">컬럼 목록 명시 권장</text>
+  <text x="42" y="366" font-size="12" fill="#212529">• PK(bookid) 중복·NULL 시 오류</text>
+
+  <rect x="40" y="394" width="270" height="84" rx="6" fill="#ffffff" stroke="#1c7ed6"/>
+  <text x="175" y="416" text-anchor="middle" font-size="12" font-weight="700" fill="#212529">삽입된 튜플 (Book)</text>
+  <text x="50" y="438" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#495057">id | bookname  | pub       | price</text>
+  <line x1="48" y1="445" x2="302" y2="445" stroke="#ced4da"/>
+  <text x="50" y="465" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#1864ab" font-weight="700">11 | 스포츠 의학 | 한솔의학서적 | 90000</text>
+
+  <!-- Mode 2 -->
+  <rect x="340" y="76" width="300" height="420" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+  <rect x="340" y="76" width="300" height="36" rx="10" fill="#e8590c"/>
+  <rect x="340" y="100" width="300" height="12" fill="#e8590c"/>
+  <text x="490" y="100" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">② 일부 컬럼 삽입 (NULL) [질의 3-45]</text>
+
+  <rect x="355" y="128" width="270" height="106" rx="8" fill="#ffffff" stroke="#ffd8a8"/>
+  <text x="365" y="150" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#d9480f" font-weight="700">INSERT INTO Book</text>
+  <text x="365" y="168" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">  (bookid, bookname,</text>
+  <text x="365" y="186" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">   publisher)  <tspan fill="#868e96">-- price 생략</tspan></text>
+  <text x="365" y="204" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#2b8a3e" font-weight="700">VALUES (14, '스포츠 의학',</text>
+  <text x="365" y="222" font-size="11.5" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#2b8a3e" font-weight="700">        '한솔의학서적');</text>
+
+  <text x="357" y="260" font-size="12.5" font-weight="700" fill="#d9480f">생략된 컬럼(price)의 처리</text>
+  <text x="357" y="282" font-size="12" fill="#212529">• DEFAULT 정의가 있으면 → 기본값</text>
+  <text x="357" y="302" font-size="12" fill="#212529">• DEFAULT 없으면 → <tspan font-weight="700" fill="#e03131">NULL</tspan> 자동 저장</text>
+  <text x="357" y="324" font-size="12" fill="#212529">• <tspan font-weight="700" fill="#e03131">NOT NULL / PK</tspan> 컬럼을 생략하면</text>
+  <text x="367" y="342" font-size="12" fill="#e03131">제약조건 위배 오류 발생!</text>
+  <text x="357" y="366" font-size="12" fill="#212529">• 컬럼 순서를 바꿔도 VALUES와</text>
+  <text x="367" y="384" font-size="12" fill="#212529">1:1 대응하면 정상 입력됨</text>
+
+  <rect x="355" y="394" width="270" height="84" rx="6" fill="#ffffff" stroke="#e8590c"/>
+  <text x="490" y="416" text-anchor="middle" font-size="12" font-weight="700" fill="#212529">삽입된 튜플 (Book)</text>
+  <text x="365" y="438" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#495057">id | bookname  | pub       | price</text>
+  <line x1="363" y1="445" x2="617" y2="445" stroke="#ced4da"/>
+  <text x="365" y="465" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#d9480f" font-weight="700">14 | 스포츠 의학 | 한솔의학서적 | <tspan fill="#e03131">NULL</tspan></text>
+
+  <!-- Mode 3 -->
+  <rect x="655" y="76" width="300" height="420" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
+  <rect x="655" y="76" width="300" height="36" rx="10" fill="#2f9e44"/>
+  <rect x="655" y="100" width="300" height="12" fill="#2f9e44"/>
+  <text x="805" y="100" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">③ 대량 삽입 (Bulk) [질의 3-46]</text>
+
+  <rect x="670" y="128" width="270" height="106" rx="8" fill="#ffffff" stroke="#b2f2bb"/>
+  <text x="680" y="150" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#2b8a3e" font-weight="700">INSERT INTO Book</text>
+  <text x="680" y="167" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529"> (bookid,bookname,price,pub)</text>
+  <text x="680" y="185" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#1864ab" font-weight="700">SELECT bookid, bookname,</text>
+  <text x="680" y="203" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#1864ab" font-weight="700">       price, publisher</text>
+  <text x="680" y="221" font-size="11.2" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#1864ab" font-weight="700">FROM   Imported_Book;</text>
+
+  <rect x="685" y="250" width="240" height="50" rx="6" fill="#e7f5ff" stroke="#1c7ed6"/>
+  <text x="805" y="270" text-anchor="middle" font-size="12" font-weight="700" fill="#1864ab">Imported_Book (원본 2행)</text>
+  <text x="805" y="289" text-anchor="middle" font-size="11" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">21: Zen Golf | 22: Soccer Skills</text>
+
+  <line x1="805" y1="300" x2="805" y2="334" stroke="#2f9e44" stroke-width="2.5" marker-end="url(#arr-green)"/>
+  <text x="816" y="322" font-size="11.5" font-weight="700" fill="#2b8a3e">VALUES 생략!</text>
+
+  <text x="672" y="356" font-size="12" fill="#212529">• SELECT 결과 여러 행을 일괄 삽입</text>
+  <text x="672" y="376" font-size="12" fill="#212529">• SELECT 컬럼 순서와 INSERT 컬럼</text>
+  <text x="682" y="392" font-size="12" fill="#212529">순서·타입이 1:1 일치해야 함</text>
+
+  <rect x="670" y="406" width="270" height="72" rx="6" fill="#ffffff" stroke="#2f9e44"/>
+  <text x="805" y="426" text-anchor="middle" font-size="12" font-weight="700" fill="#2b8a3e">Book 테이블에 2행 일괄 추가 완료</text>
+  <text x="680" y="446" font-size="11" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">21 | Zen Golf      | Pearson | 12000</text>
+  <text x="680" y="464" font-size="11" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">22 | Soccer Skills | Human K | 15000</text>
+
+</svg>

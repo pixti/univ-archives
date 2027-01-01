@@ -1,0 +1,242 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 680" width="1140" height="680">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="fk-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f9e44"/>
+    </marker>
+    <marker id="fk-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <style>
+      .t-title { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 20px; font-weight: 700; fill: #212529; }
+      .t-sub { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 13px; fill: #495057; }
+      .t-th { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 12px; font-weight: 700; fill: #ffffff; }
+      .t-td { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 11.5px; fill: #212529; }
+      .t-td-c { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 11.5px; fill: #212529; }
+      .t-b { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 13.5px; font-weight: 700; fill: #212529; }
+      .t-sm { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif; font-size: 11.5px; fill: #495057; }
+      .t-code { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 12px; fill: #1c7ed6; font-weight: 700; }
+      .t-badge { font-family: 'Consolas','D2Coding','Menlo','Malgun Gothic',monospace; font-size: 10px; font-weight: 700; fill: #ffffff; }
+    </style>
+  </defs>
+
+  <!-- Header -->
+  <text x="28" y="34" class="t-title">마당서점(Madang) 데이터베이스 스키마 · PK/FK 관계도 및 샘플 데이터 요약</text>
+  <text x="28" y="54" class="t-sub">Book(10건) · Customer(5건) · Orders(10건) 간의 참조 무결성 구조와 3장 실습 핵심 데이터 포인트</text>
+  <line x1="28" y1="66" x2="1112" y2="66" stroke="#dee2e6" stroke-width="1.5"/>
+
+  <!-- Top Left: Book Table -->
+  <rect x="28" y="84" width="490" height="292" rx="8" fill="#ffffff" stroke="#1c7ed6" stroke-width="2"/>
+  <rect x="28" y="84" width="490" height="32" rx="6" fill="#1c7ed6"/>
+  <text x="42" y="105" class="t-th">Book (bookid PK, bookname, publisher, price) — 10건</text>
+  <!-- Book header row -->
+  <rect x="29" y="116" width="488" height="24" fill="#e7f5ff"/>
+  <text x="58" y="132" text-anchor="middle" class="t-b" text-decoration="underline" style="fill:#1c7ed6;font-size:11.5px">bookid (PK)</text>
+  <text x="195" y="132" text-anchor="middle" class="t-b" style="font-size:11.5px">bookname</text>
+  <text x="360" y="132" text-anchor="middle" class="t-b" style="font-size:11.5px">publisher</text>
+  <text x="470" y="132" text-anchor="middle" class="t-b" style="font-size:11.5px">price</text>
+  <!-- Book rows -->
+  <g font-size="11.5">
+    <line x1="29" y1="140" x2="517" y2="140" stroke="#dee2e6"/>
+    <text x="58" y="158" text-anchor="middle" class="t-td-c" style="font-weight:700">1</text>
+    <text x="115" y="158" class="t-td">축구의 역사</text>
+    <text x="320" y="158" class="t-td">굿스포츠</text>
+    <text x="498" y="158" text-anchor="end" class="t-td-c">7,000</text>
+
+    <rect x="29" y="164" width="488" height="22" fill="#f8f9fa"/>
+    <text x="58" y="180" text-anchor="middle" class="t-td-c" style="font-weight:700">2</text>
+    <text x="115" y="180" class="t-td">축구 아는 여자</text>
+    <text x="320" y="180" class="t-td">나무수</text>
+    <text x="498" y="180" text-anchor="end" class="t-td-c">13,000</text>
+
+    <text x="58" y="202" text-anchor="middle" class="t-td-c" style="font-weight:700">3</text>
+    <text x="115" y="202" class="t-td">축구의 이해</text>
+    <text x="320" y="202" class="t-td">대한미디어</text>
+    <text x="498" y="202" text-anchor="end" class="t-td-c">22,000</text>
+
+    <rect x="29" y="208" width="488" height="22" fill="#fff5f5"/>
+    <text x="58" y="224" text-anchor="middle" class="t-td-c" style="fill:#e03131;font-weight:700">4</text>
+    <text x="115" y="224" class="t-td" style="fill:#e03131">골프 바이블 (미판매)</text>
+    <text x="320" y="224" class="t-td">대한미디어</text>
+    <text x="498" y="224" text-anchor="end" class="t-td-c">35,000</text>
+
+    <text x="58" y="246" text-anchor="middle" class="t-td-c" style="font-weight:700">5</text>
+    <text x="115" y="246" class="t-td">피겨 교본</text>
+    <text x="320" y="246" class="t-td">굿스포츠</text>
+    <text x="498" y="246" text-anchor="end" class="t-td-c">8,000</text>
+
+    <rect x="29" y="252" width="488" height="22" fill="#f8f9fa"/>
+    <text x="58" y="268" text-anchor="middle" class="t-td-c" style="font-weight:700">6</text>
+    <text x="115" y="268" class="t-td">역도 단계별 기술</text>
+    <text x="320" y="268" class="t-td">굿스포츠</text>
+    <text x="498" y="268" text-anchor="end" class="t-td-c">6,000</text>
+
+    <text x="58" y="290" text-anchor="middle" class="t-td-c" style="font-weight:700">7</text>
+    <text x="115" y="290" class="t-td">야구의 추억</text>
+    <text x="320" y="290" class="t-td">이상미디어</text>
+    <text x="498" y="290" text-anchor="end" class="t-td-c">20,000</text>
+
+    <rect x="29" y="296" width="488" height="22" fill="#f8f9fa"/>
+    <text x="58" y="312" text-anchor="middle" class="t-td-c" style="font-weight:700">8</text>
+    <text x="115" y="312" class="t-td">야구를 부탁해</text>
+    <text x="320" y="312" class="t-td">이상미디어</text>
+    <text x="498" y="312" text-anchor="end" class="t-td-c">13,000</text>
+
+    <rect x="29" y="318" width="488" height="22" fill="#fff5f5"/>
+    <text x="58" y="334" text-anchor="middle" class="t-td-c" style="fill:#e03131;font-weight:700">9</text>
+    <text x="115" y="334" class="t-td" style="fill:#e03131">올림픽 이야기 (미판매)</text>
+    <text x="320" y="334" class="t-td">삼성당</text>
+    <text x="498" y="334" text-anchor="end" class="t-td-c">7,500</text>
+
+    <text x="58" y="356" text-anchor="middle" class="t-td-c" style="font-weight:700">10</text>
+    <text x="115" y="356" class="t-td">Olympic Champions</text>
+    <text x="320" y="356" class="t-td">Pearson</text>
+    <text x="498" y="356" text-anchor="end" class="t-td-c">13,000</text>
+  </g>
+
+  <!-- Top Right: Orders Table -->
+  <rect x="598" y="84" width="514" height="292" rx="8" fill="#ffffff" stroke="#2f9e44" stroke-width="2"/>
+  <rect x="598" y="84" width="514" height="32" rx="6" fill="#2f9e44"/>
+  <text x="612" y="105" class="t-th">Orders (orderid PK, custid FK, bookid FK, saleprice, orderdate) — 10건</text>
+  <rect x="599" y="116" width="512" height="24" fill="#ebfbee"/>
+  <text x="640" y="132" text-anchor="middle" class="t-b" text-decoration="underline" style="fill:#2f9e44;font-size:11.5px">orderid</text>
+  <text x="720" y="132" text-anchor="middle" class="t-b" style="fill:#ae3ec9;font-size:11.5px">custid (FK)</text>
+  <text x="812" y="132" text-anchor="middle" class="t-b" style="fill:#1c7ed6;font-size:11.5px">bookid (FK)</text>
+  <text x="916" y="132" text-anchor="middle" class="t-b" style="font-size:11.5px">saleprice</text>
+  <text x="1034" y="132" text-anchor="middle" class="t-b" style="font-size:11.5px">orderdate</text>
+
+  <g font-size="11.5">
+    <line x1="599" y1="140" x2="1111" y2="140" stroke="#dee2e6"/>
+    <text x="640" y="158" text-anchor="middle" class="t-td-c">1</text>
+    <text x="720" y="158" text-anchor="middle" class="t-td-c" style="fill:#ae3ec9;font-weight:700">1</text>
+    <text x="812" y="158" text-anchor="middle" class="t-td-c" style="fill:#1c7ed6;font-weight:700">1</text>
+    <text x="942" y="158" text-anchor="end" class="t-td-c">6,000</text>
+    <text x="1034" y="158" text-anchor="middle" class="t-td-c">2021-07-01</text>
+
+    <rect x="599" y="164" width="512" height="22" fill="#f8f9fa"/>
+    <text x="640" y="180" text-anchor="middle" class="t-td-c">2</text>
+    <text x="720" y="180" text-anchor="middle" class="t-td-c" style="fill:#ae3ec9;font-weight:700">1</text>
+    <text x="812" y="180" text-anchor="middle" class="t-td-c" style="fill:#1c7ed6;font-weight:700">3</text>
+    <text x="942" y="180" text-anchor="end" class="t-td-c">21,000</text>
+    <text x="1034" y="180" text-anchor="middle" class="t-td-c">2021-07-03</text>
+
+    <text x="640" y="202" text-anchor="middle" class="t-td-c">3</text>
+    <text x="720" y="202" text-anchor="middle" class="t-td-c" style="fill:#ae3ec9;font-weight:700">2</text>
+    <text x="812" y="202" text-anchor="middle" class="t-td-c" style="fill:#1c7ed6;font-weight:700">5</text>
+    <text x="942" y="202" text-anchor="end" class="t-td-c">8,000</text>
+    <text x="1034" y="202" text-anchor="middle" class="t-td-c">2021-07-03</text>
+
+    <rect x="599" y="208" width="512" height="22" fill="#f8f9fa"/>
+    <text x="640" y="224" text-anchor="middle" class="t-td-c">4</text>
+    <text x="720" y="224" text-anchor="middle" class="t-td-c" style="fill:#ae3ec9;font-weight:700">3</text>
+    <text x="812" y="224" text-anchor="middle" class="t-td-c" style="fill:#1c7ed6;font-weight:700">6</text>
+    <text x="942" y="224" text-anchor="end" class="t-td-c">6,000</text>
+    <text x="1034" y="224" text-anchor="middle" class="t-td-c">2021-07-04</text>
+
+    <text x="640" y="246" text-anchor="middle" class="t-td-c">5</text>
+    <text x="720" y="246" text-anchor="middle" class="t-td-c" style="fill:#ae3ec9;font-weight:700">4</text>
+    <text x="812" y="246" text-anchor="middle" class="t-td-c" style="fill:#1c7ed6;font-weight:700">7</text>
+    <text x="942" y="246" text-anchor="end" class="t-td-c">20,000</text>
+    <text x="1034" y="246" text-anchor="middle" class="t-td-c">2021-07-05</text>
+
+    <rect x="599" y="252" width="512" height="22" fill="#f8f9fa"/>
+    <text x="640" y="268" text-anchor="middle" class="t-td-c">6</text>
+    <text x="720" y="268" text-anchor="middle" class="t-td-c" style="fill:#ae3ec9;font-weight:700">1</text>
+    <text x="812" y="268" text-anchor="middle" class="t-td-c" style="fill:#1c7ed6;font-weight:700">2</text>
+    <text x="942" y="268" text-anchor="end" class="t-td-c">12,000</text>
+    <text x="1034" y="268" text-anchor="middle" class="t-td-c">2021-07-07</text>
+
+    <text x="640" y="290" text-anchor="middle" class="t-td-c">7</text>
+    <text x="720" y="290" text-anchor="middle" class="t-td-c" style="fill:#ae3ec9;font-weight:700">4</text>
+    <text x="812" y="290" text-anchor="middle" class="t-td-c" style="fill:#1c7ed6;font-weight:700">8</text>
+    <text x="942" y="290" text-anchor="end" class="t-td-c">13,000</text>
+    <text x="1034" y="290" text-anchor="middle" class="t-td-c">2021-07-07</text>
+
+    <rect x="599" y="296" width="512" height="22" fill="#f8f9fa"/>
+    <text x="640" y="312" text-anchor="middle" class="t-td-c">8</text>
+    <text x="720" y="312" text-anchor="middle" class="t-td-c" style="fill:#ae3ec9;font-weight:700">3</text>
+    <text x="812" y="312" text-anchor="middle" class="t-td-c" style="fill:#1c7ed6;font-weight:700">10</text>
+    <text x="942" y="312" text-anchor="end" class="t-td-c">12,000</text>
+    <text x="1034" y="312" text-anchor="middle" class="t-td-c">2021-07-08</text>
+
+    <text x="640" y="334" text-anchor="middle" class="t-td-c">9</text>
+    <text x="720" y="334" text-anchor="middle" class="t-td-c" style="fill:#ae3ec9;font-weight:700">2</text>
+    <text x="812" y="334" text-anchor="middle" class="t-td-c" style="fill:#1c7ed6;font-weight:700">10</text>
+    <text x="942" y="334" text-anchor="end" class="t-td-c">7,000</text>
+    <text x="1034" y="334" text-anchor="middle" class="t-td-c">2021-07-09</text>
+
+    <rect x="599" y="340" width="512" height="22" fill="#f8f9fa"/>
+    <text x="640" y="356" text-anchor="middle" class="t-td-c">10</text>
+    <text x="720" y="356" text-anchor="middle" class="t-td-c" style="fill:#ae3ec9;font-weight:700">3</text>
+    <text x="812" y="356" text-anchor="middle" class="t-td-c" style="fill:#1c7ed6;font-weight:700">8</text>
+    <text x="942" y="356" text-anchor="end" class="t-td-c">13,000</text>
+    <text x="1034" y="356" text-anchor="middle" class="t-td-c">2021-07-10</text>
+  </g>
+
+  <!-- FK Arrow: Orders.bookid -> Book.bookid -->
+  <path d="M 598 154 L 558 154 L 558 130 L 520 130" fill="none" stroke="#1c7ed6" stroke-width="2.4" marker-end="url(#fk-blue)"/>
+  <rect x="526" y="160" width="66" height="32" rx="4" fill="#e7f5ff" stroke="#1c7ed6"/>
+  <text x="559" y="174" text-anchor="middle" class="t-sm" style="fill:#1c7ed6;font-weight:700">FK 참조</text>
+  <text x="559" y="187" text-anchor="middle" class="t-sm" style="fill:#1c7ed6">N : 1</text>
+
+  <!-- Bottom Left: Customer Table -->
+  <rect x="28" y="408" width="490" height="178" rx="8" fill="#ffffff" stroke="#ae3ec9" stroke-width="2"/>
+  <rect x="28" y="408" width="490" height="32" rx="6" fill="#ae3ec9"/>
+  <text x="42" y="429" class="t-th">Customer (custid PK, name, address, phone) — 5건</text>
+  <rect x="29" y="440" width="488" height="24" fill="#f8f0fc"/>
+  <text x="64" y="456" text-anchor="middle" class="t-b" text-decoration="underline" style="fill:#ae3ec9;font-size:11.5px">custid (PK)</text>
+  <text x="150" y="456" text-anchor="middle" class="t-b" style="font-size:11.5px">name</text>
+  <text x="275" y="456" text-anchor="middle" class="t-b" style="font-size:11.5px">address</text>
+  <text x="430" y="456" text-anchor="middle" class="t-b" style="font-size:11.5px">phone</text>
+
+  <g font-size="11.5">
+    <line x1="29" y1="464" x2="517" y2="464" stroke="#dee2e6"/>
+    <text x="64" y="482" text-anchor="middle" class="t-td-c" style="font-weight:700">1</text>
+    <text x="150" y="482" text-anchor="middle" class="t-td">박지성</text>
+    <text x="210" y="482" class="t-td">영국 맨체스터</text>
+    <text x="430" y="482" text-anchor="middle" class="t-td-c">000-5000-0001</text>
+
+    <rect x="29" y="488" width="488" height="22" fill="#f8f9fa"/>
+    <text x="64" y="504" text-anchor="middle" class="t-td-c" style="font-weight:700">2</text>
+    <text x="150" y="504" text-anchor="middle" class="t-td">김연아</text>
+    <text x="210" y="504" class="t-td">대한민국 서울</text>
+    <text x="430" y="504" text-anchor="middle" class="t-td-c">000-6000-0001</text>
+
+    <text x="64" y="526" text-anchor="middle" class="t-td-c" style="font-weight:700">3</text>
+    <text x="150" y="526" text-anchor="middle" class="t-td">장미란</text>
+    <text x="210" y="526" class="t-td">대한민국 강원도</text>
+    <text x="430" y="526" text-anchor="middle" class="t-td-c">000-7000-0001</text>
+
+    <rect x="29" y="532" width="488" height="22" fill="#f8f9fa"/>
+    <text x="64" y="548" text-anchor="middle" class="t-td-c" style="font-weight:700">4</text>
+    <text x="150" y="548" text-anchor="middle" class="t-td">추신수</text>
+    <text x="210" y="548" class="t-td">미국 클리블랜드</text>
+    <text x="430" y="548" text-anchor="middle" class="t-td-c">000-8000-0001</text>
+
+    <rect x="29" y="554" width="488" height="24" fill="#fff5f5"/>
+    <text x="64" y="571" text-anchor="middle" class="t-td-c" style="fill:#e03131;font-weight:700">5</text>
+    <text x="150" y="571" text-anchor="middle" class="t-td" style="fill:#e03131;font-weight:700">박세리</text>
+    <text x="210" y="571" class="t-td">대한민국 대전</text>
+    <text x="430" y="571" text-anchor="middle" class="t-td-c" style="fill:#e03131;font-weight:700">NULL (미주문 고객)</text>
+  </g>
+
+  <!-- FK Arrow: Orders.custid -> Customer.custid -->
+  <path d="M 720 376 L 720 452 L 520 452" fill="none" stroke="#2f9e44" stroke-width="2.4" marker-end="url(#fk-green)"/>
+  <rect x="540" y="422" width="144" height="24" rx="4" fill="#ebfbee" stroke="#2f9e44"/>
+  <text x="612" y="438" text-anchor="middle" class="t-sm" style="fill:#2f9e44;font-weight:700">custid 참조 (N:1)</text>
+
+  <!-- Bottom Right: Imported_Book + Key Highlights + Users -->
+  <rect x="598" y="464" width="514" height="122" rx="8" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+  <text x="614" y="486" class="t-b" style="fill:#e8590c">실습 핵심 포인트 &amp; 보조 테이블(Imported_Book)</text>
+  <text x="614" y="506" class="t-sm">• <tspan font-weight="700" fill="#212529">Book ↔ Customer 직접 연결 불가</tspan>: 반드시 연결(교차) 테이블 <tspan class="t-code">Orders</tspan>를 거쳐 3테이블 조인</text>
+  <text x="614" y="524" class="t-sm">• <tspan font-weight="700" fill="#e03131">박세리(custid=5)</tspan>: <tspan class="t-code">phone=NULL</tspan>, 주문 0건 → <tspan font-weight="700">IS NULL · COUNT(col) · LEFT JOIN</tspan> 확인용</text>
+  <text x="614" y="542" class="t-sm">• <tspan font-weight="700" fill="#e03131">미판매 도서 2권</tspan>: 4번 골프 바이블, 9번 올림픽 이야기 / <tspan font-weight="700">할인 판매</tspan>: <tspan class="t-code">saleprice &lt; price</tspan> (5건)</text>
+  <text x="614" y="560" class="t-sm">• <tspan font-weight="700" fill="#212529">Imported_Book (2건)</tspan>: 21 Zen Golf (12000), 22 Soccer Skills (15000)</text>
+  <text x="614" y="578" class="t-sm">• <tspan font-weight="700" fill="#212529">총 매출액</tspan>: SUM(saleprice) = 118,000 / 평균 11,800 (주문 10건)</text>
+
+  <!-- Bottom Strip: User Roles & Queries (그림 3-4) -->
+  <rect x="28" y="602" width="1084" height="62" rx="8" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="44" y="624" class="t-b" style="fill:#1c7ed6">사용자별 요구 정보 (그림 3-4)</text>
+  <text x="242" y="624" class="t-sm"><tspan font-weight="700" fill="#212529">고객:</tspan> 축구 도서 검색 · 대한미디어 출간 도서 · 1~2만원대 도서 (<tspan class="t-code">WHERE, LIKE, BETWEEN</tspan>)</text>
+  <text x="44" y="648" class="t-sm"><tspan font-weight="700" fill="#212529">운영자:</tspan> 총 판매액 · 고객별 주문량 · 미주문 고객 (<tspan class="t-code">SUM, GROUP BY, LEFT JOIN</tspan>)   |   <tspan font-weight="700" fill="#212529">경영자:</tspan> 월별 매출·도서별 판매 동향 → <tspan font-weight="700" fill="#2f9e44">프로그래머가 SQL로 구현</tspan></text>
+</svg>

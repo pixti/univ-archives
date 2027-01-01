@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 480" width="860" height="480" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>일반화 관계 (is-a 관계, 그림 6-25)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="430" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">일반화 관계 (is-a 관계, 그림 6-25)</text>
+<text x="430" y="51" text-anchor="middle" font-size="12.5" fill="#495057">공통 속성은 위에, 고유 속성은 아래에</text>
+<polyline points="293.035,107.477 358.615,143" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="390,112 390,143" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="488.314,106.747 421.385,143" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="390,268 150,333" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="108.506,413.836 138.95,367" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="191.631,414.048 161.05,367" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="390,268 390,333" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="348.506,413.836 378.95,367" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="431.494,413.836 401.05,367" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="390,268 630,333" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="588.506,413.836 618.95,367" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="671.494,413.836 641.05,367" fill="none" stroke="#495057" stroke-width="1.5"/>
+<rect x="335" y="143" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="390" y="164.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">학생</text>
+<ellipse cx="270" cy="95" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="270" y="99.32" font-size="12" text-anchor="middle" fill="#212529">학생번호</text>
+<line x1="246" y1="104" x2="294" y2="104" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="390" cy="95" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="390" y="99.32" font-size="12" text-anchor="middle" fill="#212529">이름</text>
+<ellipse cx="510" cy="95" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="510" y="99.32" font-size="12" text-anchor="middle" fill="#212529">성별</text>
+<polyline points="390,177 390,215" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polygon points="332,212 448,212 390,268" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="390" y="234.52" font-size="12" text-anchor="middle" fill="#212529">is-a</text>
+<rect x="95" y="333" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="150" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">휴학생</text>
+<ellipse cx="98" cy="430" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="98" y="434.32" font-size="12" text-anchor="middle" fill="#212529">휴학일자</text>
+<ellipse cx="202" cy="430" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="202" y="434.32" font-size="12" text-anchor="middle" fill="#212529">사유</text>
+<rect x="335" y="333" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="390" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">재학생</text>
+<ellipse cx="338" cy="430" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="338" y="434.32" font-size="12" text-anchor="middle" fill="#212529">등록학기</text>
+<ellipse cx="442" cy="430" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="442" y="434.32" font-size="12" text-anchor="middle" fill="#212529">지도교수</text>
+<rect x="575" y="333" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="630" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">졸업생</text>
+<ellipse cx="578" cy="430" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="578" y="434.32" font-size="12" text-anchor="middle" fill="#212529">학위번호</text>
+<ellipse cx="682" cy="430" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="682" y="434.32" font-size="12" text-anchor="middle" fill="#212529">졸업일자</text>
+<text x="775" y="155" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">슈퍼 클래스</text>
+<text x="775" y="173.225" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">(상위 개체)</text>
+<polyline points="775,190 775,310" fill="none" stroke="#e8590c" stroke-width="5" marker-end="url(#ae8590c)"/>
+<text x="762" y="255" font-size="14" text-anchor="end" fill="#e8590c" font-weight="700">상속</text>
+<text x="775" y="340" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">서브 클래스</text>
+<text x="775" y="358.225" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">(하위 개체)</text>
+</svg>

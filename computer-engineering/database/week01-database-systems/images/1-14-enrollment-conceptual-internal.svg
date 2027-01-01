@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="560" viewBox="0 0 940 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+  <marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#343a40"/>
+  </marker>
+  <marker id="arr-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#343a40"/>
+  </marker>
+  <marker id="arr-blue" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-blue-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-green" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-green-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#ae3ec9"/>
+  </marker>
+  <marker id="arr-red" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#e03131"/>
+  </marker>
+  
+</defs>
+<text x="470" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#343a40">그림 1-17 &amp; 1-19: 수강신청 데이터베이스의 개념 스키마 vs. 내부 스키마</text>
+<rect x="18" y="46" width="444" height="496" rx="10" fill="#e7f5ff" fill-opacity="0.25" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="240" y="70" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c7ed6">[그림 1-17] 개념 스키마 (논리적 전체 구조)</text>
+<text x="34" y="96" font-size="11.5" font-weight="bold" fill="#1c7ed6">학생</text>
+<rect x="34" y="102" width="96" height="78.0" rx="4" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="34" y="102" width="96" height="23.5" rx="4" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<line x1="34" y1="125.5" x2="130" y2="125.5" stroke="#1c7ed6" stroke-width="1.3"/>
+<text x="42" y="116.5" font-size="10.5" font-weight="bold" fill="#343a40">학번</text>
+<text x="42" y="140.0" font-size="10.5" fill="#343a40">이름</text>
+<text x="42" y="155.5" font-size="10.5" fill="#343a40">주소</text>
+<text x="42" y="171.0" font-size="10.5" fill="#343a40">학년</text>
+<text x="174" y="96" font-size="11.5" font-weight="bold" fill="#1c7ed6">등록</text>
+<rect x="174" y="102" width="120" height="78.0" rx="4" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="174" y="102" width="120" height="39.0" rx="4" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<line x1="174" y1="141.0" x2="294" y2="141.0" stroke="#1c7ed6" stroke-width="1.3"/>
+<text x="182" y="116.5" font-size="10.5" font-weight="bold" fill="#343a40">학번(FK)</text>
+<text x="182" y="132.0" font-size="10.5" font-weight="bold" fill="#343a40">과목번호</text>
+<text x="182" y="155.5" font-size="10.5" fill="#343a40">성적</text>
+<text x="182" y="171.0" font-size="10.5" fill="#343a40">강좌번호(FK)</text>
+<text x="338" y="96" font-size="11.5" font-weight="bold" fill="#1c7ed6">강의실</text>
+<rect x="338" y="102" width="108" height="62.5" rx="4" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="338" y="102" width="108" height="23.5" rx="4" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<line x1="338" y1="125.5" x2="446" y2="125.5" stroke="#1c7ed6" stroke-width="1.3"/>
+<text x="346" y="116.5" font-size="10.5" font-weight="bold" fill="#343a40">강의실호수</text>
+<text x="346" y="140.0" font-size="10.5" fill="#343a40">건물이름</text>
+<text x="346" y="155.5" font-size="10.5" fill="#343a40">규모</text>
+<text x="34" y="288" font-size="11.5" font-weight="bold" fill="#1c7ed6">교수</text>
+<rect x="34" y="294" width="96" height="78.0" rx="4" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="34" y="294" width="96" height="23.5" rx="4" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<line x1="34" y1="317.5" x2="130" y2="317.5" stroke="#1c7ed6" stroke-width="1.3"/>
+<text x="42" y="308.5" font-size="10.5" font-weight="bold" fill="#343a40">교수번호</text>
+<text x="42" y="332.0" font-size="10.5" fill="#343a40">교수이름</text>
+<text x="42" y="347.5" font-size="10.5" fill="#343a40">전공</text>
+<text x="42" y="363.0" font-size="10.5" fill="#343a40">학과</text>
+<text x="174" y="288" font-size="11.5" font-weight="bold" fill="#1c7ed6">강좌</text>
+<rect x="174" y="294" width="120" height="140.0" rx="4" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="174" y="294" width="120" height="23.5" rx="4" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<line x1="174" y1="317.5" x2="294" y2="317.5" stroke="#1c7ed6" stroke-width="1.3"/>
+<text x="182" y="308.5" font-size="10.5" font-weight="bold" fill="#343a40">강좌번호</text>
+<text x="182" y="332.0" font-size="10.5" fill="#343a40">과목이름</text>
+<text x="182" y="347.5" font-size="10.5" fill="#343a40">학점</text>
+<text x="182" y="363.0" font-size="10.5" fill="#343a40">시간</text>
+<text x="182" y="378.5" font-size="10.5" fill="#343a40">장소</text>
+<text x="182" y="394.0" font-size="10.5" fill="#343a40">교수번호(FK)</text>
+<text x="182" y="409.5" font-size="10.5" fill="#343a40">강의실호수(FK)</text>
+<text x="182" y="425.0" font-size="10.5" fill="#343a40">과목번호(FK)</text>
+<text x="338" y="288" font-size="11.5" font-weight="bold" fill="#1c7ed6">과목</text>
+<rect x="338" y="294" width="108" height="62.5" rx="4" fill="#ffffff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="338" y="294" width="108" height="23.5" rx="4" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<line x1="338" y1="317.5" x2="446" y2="317.5" stroke="#1c7ed6" stroke-width="1.3"/>
+<text x="346" y="308.5" font-size="10.5" font-weight="bold" fill="#343a40">과목번호</text>
+<text x="346" y="332.0" font-size="10.5" fill="#343a40">과목이름</text>
+<text x="346" y="347.5" font-size="10.5" fill="#343a40">학점</text>
+<line x1="130" y1="134" x2="174" y2="134" stroke="#495057" stroke-width="1.4" stroke-dasharray="4,3"/>
+<line x1="226" y1="180" x2="226" y2="294" stroke="#495057" stroke-width="1.4" stroke-dasharray="4,3"/>
+<path d="M392,165 L392,236 L256,236 L256,294" fill="none" stroke="#495057" stroke-width="1.4" stroke-dasharray="4,3"/>
+<line x1="130" y1="334" x2="174" y2="334" stroke="#495057" stroke-width="1.4" stroke-dasharray="4,3"/>
+<line x1="294" y1="334" x2="338" y2="334" stroke="#495057" stroke-width="1.4" stroke-dasharray="4,3"/>
+<text x="240" y="524" text-anchor="middle" font-size="11.5" fill="#495057">조직 전체의 6개 개체와 외래키(FK) 관계 정의 (저장 타입 미명시)</text>
+<rect x="478" y="46" width="444" height="496" rx="10" fill="#f8f0fc" fill-opacity="0.25" stroke="#ae3ec9" stroke-width="1.6"/>
+<text x="700" y="70" text-anchor="middle" font-size="14" font-weight="bold" fill="#ae3ec9">[그림 1-19] 내부 스키마 (물리적 저장 타입 명시)</text>
+<text x="492" y="96" font-size="10.8" font-weight="bold" fill="#ae3ec9">학생</text>
+<rect x="492" y="102" width="118" height="75.2" rx="4" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.5"/>
+<rect x="492" y="102" width="118" height="22.8" rx="4" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.2"/>
+<line x1="492" y1="124.8" x2="610" y2="124.8" stroke="#ae3ec9" stroke-width="1.3"/>
+<text x="500" y="115.8" font-size="9.8" font-weight="bold" fill="#343a40">학번 : char(18)</text>
+<text x="500" y="138.6" font-size="9.8" fill="#343a40">이름 : char(18)</text>
+<text x="500" y="153.4" font-size="9.8" fill="#343a40">주소 : char(18)</text>
+<text x="500" y="168.2" font-size="9.8" fill="#343a40">학년 : char(18)</text>
+<text x="628" y="96" font-size="10.8" font-weight="bold" fill="#ae3ec9">등록</text>
+<rect x="628" y="102" width="146" height="75.2" rx="4" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.5"/>
+<rect x="628" y="102" width="146" height="37.6" rx="4" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.2"/>
+<line x1="628" y1="139.6" x2="774" y2="139.6" stroke="#ae3ec9" stroke-width="1.3"/>
+<text x="636" y="115.8" font-size="9.8" font-weight="bold" fill="#343a40">학번(FK) : char(18)</text>
+<text x="636" y="130.6" font-size="9.8" font-weight="bold" fill="#343a40">과목번호 : char(18)</text>
+<text x="636" y="153.4" font-size="9.8" fill="#343a40">성적 : char(18)</text>
+<text x="636" y="168.20000000000002" font-size="9.8" fill="#343a40">강좌번호(FK) : char(18)</text>
+<text x="792" y="96" font-size="10.8" font-weight="bold" fill="#ae3ec9">강의실</text>
+<rect x="792" y="102" width="118" height="60.400000000000006" rx="4" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.5"/>
+<rect x="792" y="102" width="118" height="22.8" rx="4" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.2"/>
+<line x1="792" y1="124.8" x2="910" y2="124.8" stroke="#ae3ec9" stroke-width="1.3"/>
+<text x="800" y="115.8" font-size="9.8" font-weight="bold" fill="#343a40">강의실호수:char(18)</text>
+<text x="800" y="138.6" font-size="9.8" fill="#343a40">건물이름 : char(18)</text>
+<text x="800" y="153.4" font-size="9.8" fill="#343a40">규모 : char(18)</text>
+<text x="492" y="288" font-size="10.8" font-weight="bold" fill="#ae3ec9">교수</text>
+<rect x="492" y="294" width="118" height="75.2" rx="4" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.5"/>
+<rect x="492" y="294" width="118" height="22.8" rx="4" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.2"/>
+<line x1="492" y1="316.8" x2="610" y2="316.8" stroke="#ae3ec9" stroke-width="1.3"/>
+<text x="500" y="307.8" font-size="9.8" font-weight="bold" fill="#343a40">교수번호:char(18)</text>
+<text x="500" y="330.6" font-size="9.8" fill="#343a40">교수이름:char(18)</text>
+<text x="500" y="345.40000000000003" font-size="9.8" fill="#343a40">전공 : char(18)</text>
+<text x="500" y="360.20000000000005" font-size="9.8" fill="#343a40">학과 : char(18)</text>
+<text x="628" y="288" font-size="10.6" font-weight="bold" fill="#ae3ec9">강좌</text>
+<rect x="628" y="294" width="146" height="132.8" rx="4" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.5"/>
+<rect x="628" y="294" width="146" height="22.6" rx="4" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.2"/>
+<line x1="628" y1="316.6" x2="774" y2="316.6" stroke="#ae3ec9" stroke-width="1.3"/>
+<text x="636" y="307.6" font-size="9.6" font-weight="bold" fill="#343a40">강좌번호 : char(18)</text>
+<text x="636" y="330.20000000000005" font-size="9.6" fill="#343a40">과목이름 : char(18)</text>
+<text x="636" y="344.80000000000007" font-size="9.6" fill="#343a40">학점 : char(18)</text>
+<text x="636" y="359.40000000000003" font-size="9.6" fill="#343a40">시간 : char(18)</text>
+<text x="636" y="374.00000000000006" font-size="9.6" fill="#343a40">장소 : char(18)</text>
+<text x="636" y="388.6" font-size="9.6" fill="#343a40">교수번호(FK):char(18)</text>
+<text x="636" y="403.20000000000005" font-size="9.6" fill="#343a40">강의실호수(FK):char(18)</text>
+<text x="636" y="417.80000000000007" font-size="9.6" fill="#343a40">과목번호(FK):char(18)</text>
+<text x="792" y="288" font-size="10.8" font-weight="bold" fill="#ae3ec9">과목</text>
+<rect x="792" y="294" width="118" height="60.400000000000006" rx="4" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.5"/>
+<rect x="792" y="294" width="118" height="22.8" rx="4" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.2"/>
+<line x1="792" y1="316.8" x2="910" y2="316.8" stroke="#ae3ec9" stroke-width="1.3"/>
+<text x="800" y="307.8" font-size="9.8" font-weight="bold" fill="#343a40">과목번호:char(18)</text>
+<text x="800" y="330.6" font-size="9.8" fill="#343a40">과목이름:char(18)</text>
+<text x="800" y="345.40000000000003" font-size="9.8" fill="#343a40">학점 : char(18)</text>
+<line x1="610" y1="134" x2="628" y2="134" stroke="#495057" stroke-width="1.3" stroke-dasharray="4,3"/>
+<line x1="688" y1="177" x2="688" y2="294" stroke="#495057" stroke-width="1.3" stroke-dasharray="4,3"/>
+<path d="M850,162 L850,236 L718,236 L718,294" fill="none" stroke="#495057" stroke-width="1.3" stroke-dasharray="4,3"/>
+<line x1="610" y1="334" x2="628" y2="334" stroke="#495057" stroke-width="1.3" stroke-dasharray="4,3"/>
+<line x1="774" y1="334" x2="792" y2="334" stroke="#495057" stroke-width="1.3" stroke-dasharray="4,3"/>
+<text x="700" y="524" text-anchor="middle" font-size="11.5" fill="#495057">각 속성의 물리적 데이터 타입(char(18)), 레코드 배치·인덱스 표현</text>
+</svg>

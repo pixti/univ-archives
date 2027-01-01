@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>데이터 모델링 과정</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">데이터 모델링 과정</text>
+<text x="450" y="51" text-anchor="middle" font-size="12.5" fill="#495057">설계는 개념적 → 논리적 → 물리적 순서로 구체화된다</text>
+<rect x="60" y="140" width="320" height="270" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="60" y="72" width="320" height="40" rx="6" fill="#2f9e44" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="220" y="97.04" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">① 요구사항 수집 및 분석</text>
+<text x="74" y="162" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">설계</text>
+<rect x="110" y="175" width="220" height="44" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="220" y="202.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">② 개념적 모델링</text>
+<rect x="110" y="260" width="220" height="44" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="220" y="287.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">③ 논리적 모델링</text>
+<rect x="110" y="345" width="220" height="44" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="220" y="372.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">④ 물리적 모델링</text>
+<rect x="60" y="440" width="320" height="40" rx="6" fill="#2f9e44" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="220" y="465.04" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">데이터베이스 구현</text>
+<polyline points="220,112 220,173" fill="none" stroke="#495057" stroke-width="2.4" marker-end="url(#a495057)"/>
+<polyline points="220,219 220,258" fill="none" stroke="#495057" stroke-width="2.4" marker-end="url(#a495057)"/>
+<polyline points="220,304 220,343" fill="none" stroke="#495057" stroke-width="2.4" marker-end="url(#a495057)"/>
+<polyline points="220,389 220,438" fill="none" stroke="#495057" stroke-width="2.4" marker-end="url(#a495057)"/>
+<text x="232" y="243" font-size="13" text-anchor="start" fill="#2f9e44" font-weight="700">DBMS 선정</text>
+<rect x="480" y="66" width="390" height="92" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="494" y="87" font-size="13.5" text-anchor="start" fill="#212529" font-weight="700">현실 세계의 대상과 사용자의 요구를 정리·분석</text>
+<text x="500" y="108" font-size="12.5" text-anchor="start" fill="#495057">• 사용자 식별</text>
+<text x="500" y="127" font-size="12.5" text-anchor="start" fill="#495057">• 데이터베이스 용도 식별</text>
+<text x="500" y="146" font-size="12.5" text-anchor="start" fill="#495057">• 요구사항 수집 및 명세</text>
+<polyline points="380,92 480,92" fill="none" stroke="#868e96" stroke-width="1.2" stroke-dasharray="6 4"/>
+<rect x="480" y="168" width="390" height="70" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="494" y="189" font-size="13.5" text-anchor="start" fill="#212529" font-weight="700">중요 개념을 구분</text>
+<text x="500" y="210" font-size="12.5" text-anchor="start" fill="#495057">• 핵심 개체(Entity) 도출</text>
+<text x="500" y="229" font-size="12.5" text-anchor="start" fill="#495057">• ERD 작성</text>
+<polyline points="330,197 480,197" fill="none" stroke="#868e96" stroke-width="1.2" stroke-dasharray="6 4"/>
+<rect x="480" y="250" width="390" height="92" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="494" y="271" font-size="13.5" text-anchor="start" fill="#212529" font-weight="700">각 개념을 구체화</text>
+<text x="500" y="292" font-size="12.5" text-anchor="start" fill="#495057">• ERD–관계 모델 사상</text>
+<text x="500" y="311" font-size="12.5" text-anchor="start" fill="#495057">• 상세 속성 정의</text>
+<text x="500" y="330" font-size="12.5" text-anchor="start" fill="#495057">• 정규화</text>
+<polyline points="330,282 480,282" fill="none" stroke="#868e96" stroke-width="1.2" stroke-dasharray="6 4"/>
+<rect x="480" y="354" width="390" height="70" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="494" y="375" font-size="13.5" text-anchor="start" fill="#212529" font-weight="700">생성 계획에 따라 개체·인덱스 등을 생성</text>
+<text x="500" y="396" font-size="12.5" text-anchor="start" fill="#495057">• DB 개체 정의</text>
+<text x="500" y="415" font-size="12.5" text-anchor="start" fill="#495057">• 테이블 및 인덱스 설계</text>
+<polyline points="330,367 480,367" fill="none" stroke="#868e96" stroke-width="1.2" stroke-dasharray="6 4"/>
+</svg>

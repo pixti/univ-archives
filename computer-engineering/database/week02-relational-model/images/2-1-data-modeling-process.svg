@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="560" viewBox="0 0 980 560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr-dark" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#343a40"/></marker>
+    <marker id="arr-blue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#1c7ed6"/></marker>
+    <marker id="arr-green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2f9e44"/></marker>
+    <marker id="arr-orange" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#e8590c"/></marker>
+    <marker id="arr-red" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#e03131"/></marker>
+    <marker id="arr-purple" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#ae3ec9"/></marker>
+  </defs>
+  <text x="490" y="30" font-size="18" fill="#343a40" text-anchor="middle" font-weight="bold">데이터 모델링 3단계 과정과 논리적 데이터 모델 비교</text>
+  <text x="490" y="50" font-size="12" fill="#6c757d" text-anchor="middle">현실 세계 → 개념적/논리적/물리적 모델링 및 관계형 데이터 모델의 3요소</text>
+  <rect x="30" y="82" width="185" height="92" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="2"/>
+  <text x="122.5" y="108" font-size="14" fill="#343a40" text-anchor="middle" font-weight="bold">현실 세계</text>
+  <text x="122.5" y="132" font-size="12" fill="#343a40" text-anchor="middle" font-weight="bold">요구사항 수집·분석</text>
+  <text x="122.5" y="154" font-size="11" fill="#6c757d" text-anchor="middle">업무 데이터 및 규칙 파악</text>
+  <rect x="260" y="82" width="200" height="92" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+  <text x="360.0" y="108" font-size="14" fill="#1c7ed6" text-anchor="middle" font-weight="bold">1. 개념적 모델링</text>
+  <text x="360.0" y="132" font-size="12" fill="#343a40" text-anchor="middle" font-weight="bold">ER 다이어그램 (ERD)</text>
+  <text x="360.0" y="154" font-size="11" fill="#6c757d" text-anchor="middle">개체(Entity)·속성·관계 추출</text>
+  <rect x="505" y="82" width="205" height="92" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="2"/>
+  <text x="607.5" y="108" font-size="14" fill="#2f9e44" text-anchor="middle" font-weight="bold">2. 논리적 모델링</text>
+  <text x="607.5" y="132" font-size="12" fill="#343a40" text-anchor="middle" font-weight="bold">DBMS 사상(Mapping)</text>
+  <text x="607.5" y="154" font-size="11" fill="#6c757d" text-anchor="middle">관계 모델(2차원 표) 변환 ★</text>
+  <rect x="755" y="82" width="195" height="92" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
+  <text x="852.5" y="108" font-size="14" fill="#e8590c" text-anchor="middle" font-weight="bold">3. 물리적 모델링</text>
+  <text x="852.5" y="132" font-size="12" fill="#343a40" text-anchor="middle" font-weight="bold">물리적 저장 구조 구현</text>
+  <text x="852.5" y="154" font-size="11" fill="#6c757d" text-anchor="middle">인덱스·저장장치·성능 최적화</text>
+  <line x1="215" y1="128" x2="257" y2="128" stroke="#343a40" stroke-width="2" marker-end="url(#arr-dark)"/>
+  <line x1="460" y1="128" x2="502" y2="128" stroke="#343a40" stroke-width="2" marker-end="url(#arr-dark)"/>
+  <line x1="710" y1="128" x2="752" y2="128" stroke="#343a40" stroke-width="2" marker-end="url(#arr-dark)"/>
+  <text x="490" y="208" font-size="14.5" fill="#343a40" text-anchor="middle" font-weight="bold">논리적 데이터 모델 3종 비교 (관계를 표현하는 방식의 차이)</text>
+  <rect x="30" y="222" width="290" height="200" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="175" y="246" font-size="13" fill="#343a40" text-anchor="middle" font-weight="bold">① 계층 데이터 모델 (트리 구조)</text>
+  <text x="175" y="265" font-size="11" fill="#6c757d" text-anchor="middle">관계 표현: 포인터 (1:N 부모-자식)</text>
+  <rect x="135" y="278" width="80" height="26" rx="5" fill="#ffffff" stroke="#343a40" stroke-width="1.5"/>
+  <text x="175" y="296" font-size="12" fill="#343a40" text-anchor="middle" font-weight="bold">부서</text>
+  <rect x="55" y="330" width="74" height="26" rx="5" fill="#ffffff" stroke="#343a40" stroke-width="1.5"/>
+  <text x="92" y="348" font-size="11.5" fill="#343a40" text-anchor="middle">사원</text>
+  <rect x="138" y="330" width="74" height="26" rx="5" fill="#ffffff" stroke="#343a40" stroke-width="1.5"/>
+  <text x="175" y="348" font-size="11.5" fill="#343a40" text-anchor="middle">프로젝트</text>
+  <rect x="221" y="330" width="74" height="26" rx="5" fill="#ffffff" stroke="#343a40" stroke-width="1.5"/>
+  <text x="258" y="348" font-size="11.5" fill="#343a40" text-anchor="middle">동아리</text>
+  <line x1="155" y1="304" x2="92" y2="328" stroke="#343a40" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+  <line x1="175" y1="304" x2="175" y2="328" stroke="#343a40" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+  <line x1="195" y1="304" x2="258" y2="328" stroke="#343a40" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+  <text x="175" y="382" font-size="11" fill="#2f9e44" text-anchor="middle">장점: 구조 단순, 검색·수정 용이</text>
+  <text x="175" y="402" font-size="11" fill="#e03131" text-anchor="middle">단점: 검색 경로 한정, 삽입·삭제 복잡</text>
+  <rect x="345" y="222" width="290" height="200" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5"/>
+  <text x="490" y="246" font-size="13" fill="#343a40" text-anchor="middle" font-weight="bold">② 네트워크 데이터 모델 (그래프 구조)</text>
+  <text x="490" y="265" font-size="11" fill="#6c757d" text-anchor="middle">관계 표현: 포인터 (N:M 다중 상위 연결)</text>
+  <rect x="370" y="278" width="70" height="26" rx="5" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.5"/>
+  <text x="405" y="296" font-size="11.5" fill="#ae3ec9" text-anchor="middle" font-weight="bold">고객</text>
+  <rect x="455" y="278" width="70" height="26" rx="5" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.5"/>
+  <text x="490" y="296" font-size="11.5" fill="#ae3ec9" text-anchor="middle" font-weight="bold">주문</text>
+  <rect x="540" y="278" width="70" height="26" rx="5" fill="#ffffff" stroke="#ae3ec9" stroke-width="1.5"/>
+  <text x="575" y="296" font-size="11.5" fill="#ae3ec9" text-anchor="middle" font-weight="bold">제품</text>
+  <rect x="445" y="332" width="90" height="26" rx="5" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.5"/>
+  <text x="490" y="350" font-size="11.5" fill="#ae3ec9" text-anchor="middle" font-weight="bold">주문내역</text>
+  <line x1="440" y1="291" x2="453" y2="291" stroke="#ae3ec9" stroke-width="1.4" marker-end="url(#arr-purple)"/>
+  <line x1="490" y1="304" x2="490" y2="330" stroke="#ae3ec9" stroke-width="1.4" marker-end="url(#arr-purple)"/>
+  <line x1="575" y1="304" x2="520" y2="330" stroke="#ae3ec9" stroke-width="1.4" marker-end="url(#arr-purple)"/>
+  <text x="490" y="382" font-size="11" fill="#2f9e44" text-anchor="middle">장점: 다양한 접근 경로, 계층형 단점 보완</text>
+  <text x="490" y="402" font-size="11" fill="#e03131" text-anchor="middle">단점: 포인터 구조 복잡, 유지보수 어려움</text>
+  <rect x="660" y="222" width="290" height="200" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+  <text x="805" y="246" font-size="13" fill="#1c7ed6" text-anchor="middle" font-weight="bold">③ 관계 데이터 모델 (2차원 테이블) ★</text>
+  <text x="805" y="265" font-size="11" fill="#343a40" text-anchor="middle">E.F. Codd 제안 · 관계 표현: 공통 속성 값</text>
+  <rect x="676" y="286" width="44" height="20" fill="#fff9db" stroke="#74c0fc" stroke-width="1"/>
+  <text x="698.0" y="300.0" font-size="10" fill="#343a40" text-anchor="middle" font-weight="bold">부서번호</text>
+  <rect x="720" y="286" width="44" height="20" fill="#d0ebff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="742.0" y="300.0" font-size="10" fill="#343a40" text-anchor="middle" font-weight="bold">부서명</text>
+  <rect x="676" y="306" width="44" height="20" fill="#fff9db" stroke="#74c0fc" stroke-width="1"/>
+  <text x="698.0" y="320.0" font-size="10" fill="#343a40" text-anchor="middle">10</text>
+  <rect x="720" y="306" width="44" height="20" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="742.0" y="320.0" font-size="10" fill="#343a40" text-anchor="middle">개발</text>
+  <rect x="780" y="286" width="46" height="20" fill="#d0ebff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="803.0" y="300.0" font-size="10" fill="#343a40" text-anchor="middle" font-weight="bold">사원번호</text>
+  <rect x="826" y="286" width="46" height="20" fill="#d0ebff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="849.0" y="300.0" font-size="10" fill="#343a40" text-anchor="middle" font-weight="bold">사원명</text>
+  <rect x="872" y="286" width="62" height="20" fill="#fff9db" stroke="#74c0fc" stroke-width="1"/>
+  <text x="903.0" y="300.0" font-size="10" fill="#343a40" text-anchor="middle" font-weight="bold">소속부서</text>
+  <rect x="780" y="306" width="46" height="20" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="803.0" y="320.0" font-size="10" fill="#343a40" text-anchor="middle">E1</text>
+  <rect x="826" y="306" width="46" height="20" fill="#ffffff" stroke="#74c0fc" stroke-width="1"/>
+  <text x="849.0" y="320.0" font-size="10" fill="#343a40" text-anchor="middle">김연아</text>
+  <rect x="872" y="306" width="62" height="20" fill="#fff9db" stroke="#74c0fc" stroke-width="1"/>
+  <text x="903.0" y="320.0" font-size="10" fill="#343a40" text-anchor="middle">10</text>
+  <path d="M 903 328 L 903 346 L 698 346 L 698 329" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#arr-orange)"/>
+  <text x="805" y="360" font-size="10.5" fill="#e8590c" text-anchor="middle" font-weight="bold">공통 속성 값(10)으로 논리적 연결 (포인터 X)</text>
+  <text x="805" y="383" font-size="11" fill="#2f9e44" text-anchor="middle">장점: 유연한 검색, 현대 DBMS 표준(MySQL·Oracle)</text>
+  <text x="805" y="403" font-size="11" fill="#6c757d" text-anchor="middle">단점: 계층·네트워크 대비 검색 속도 상대적 저하</text>
+  <rect x="30" y="442" width="920" height="96" rx="10" fill="#f8f9fa" stroke="#343a40" stroke-width="1.5"/>
+  <text x="490" y="465" font-size="14" fill="#343a40" text-anchor="middle" font-weight="bold">관계형 데이터 모델의 3요소 (Data Model 3 Elements)</text>
+  <rect x="55" y="478" width="275" height="48" rx="7" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+  <text x="192.5" y="497" font-size="12" fill="#1c7ed6" text-anchor="middle" font-weight="bold">1) 데이터 구조 (Structure)</text>
+  <text x="192.5" y="516" font-size="11.5" fill="#343a40" text-anchor="middle">릴레이션 (2차원 테이블 + 특성)</text>
+  <rect x="352" y="478" width="275" height="48" rx="7" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+  <text x="489.5" y="497" font-size="12" fill="#2f9e44" text-anchor="middle" font-weight="bold">2) 연산 (Operation)</text>
+  <text x="489.5" y="516" font-size="11.5" fill="#343a40" text-anchor="middle">관계대수 (절차적) · 관계해석 (비절차적)</text>
+  <rect x="650" y="478" width="275" height="48" rx="7" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+  <text x="787.5" y="497" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">3) 제약조건 (Constraint)</text>
+  <text x="787.5" y="516" font-size="11.5" fill="#343a40" text-anchor="middle">무결성 제약조건 (도메인·개체·참조)</text>
+</svg>

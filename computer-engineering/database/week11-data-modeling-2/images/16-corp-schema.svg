@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 660" width="1000" height="660" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>일반기업 관계형 스키마</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="500" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">일반기업 관계형 스키마</text>
+<text x="500" y="51" text-anchor="middle" font-size="12.5" fill="#495057">개체 6개 + M:N 1개 + 3진 1개 + 다중값 속성 1개 = 릴레이션 9개</text>
+<text x="25" y="82" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">개체 + 1:1, 1:N 관계</text>
+<rect x="25" y="96" width="115" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="82.5" y="116.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">DEPARTMENT</text>
+<rect x="148" y="96" width="66.2" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="181.1" y="116.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">Deptno</text>
+<rect x="214.2" y="96" width="80.76" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="254.58" y="116.68" font-size="13" text-anchor="middle" fill="#212529">Deptname</text>
+<rect x="294.96" y="96" width="55.93" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="322.925" y="116.68" font-size="13" text-anchor="middle" fill="#212529">Floor</text>
+<rect x="25" y="150" width="115" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="82.5" y="170.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">EMPLOYEE</text>
+<rect x="148" y="150" width="58.92" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="177.46" y="170.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">Empno</text>
+<rect x="206.92" y="150" width="73.48" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="243.66" y="170.68" font-size="13" text-anchor="middle" fill="#212529">Empname</text>
+<rect x="280.4" y="150" width="52.94" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="306.87" y="170.68" font-size="13" text-anchor="middle" fill="#212529">Title</text>
+<rect x="333.34" y="150" width="48.65" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="357.665" y="170.68" font-size="13" text-anchor="middle" fill="#212529">City</text>
+<rect x="381.99" y="150" width="37.08" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="400.53" y="170.68" font-size="13" text-anchor="middle" fill="#212529">Ku</text>
+<rect x="419.07" y="150" width="51.64" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="444.89" y="170.68" font-size="13" text-anchor="middle" fill="#212529">Dong</text>
+<rect x="470.71" y="150" width="63.21" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="502.315" y="170.68" font-size="13" text-anchor="middle" fill="#212529">Salary</text>
+<rect x="533.92" y="150" width="44.36" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="556.1" y="170.68" font-size="13" text-anchor="middle" fill="#212529">Dno</text>
+<text x="556.1" y="195" font-size="11" text-anchor="middle" fill="#e8590c">→ DEPARTMENT</text>
+<text x="590.28" y="171" font-size="12.5" text-anchor="start" fill="#495057">← BELONGS (N:1)</text>
+<rect x="25" y="204" width="115" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="82.5" y="224.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">PROJECT</text>
+<rect x="148" y="204" width="66.2" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="181.1" y="224.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">Projno</text>
+<rect x="214.2" y="204" width="80.76" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="254.58" y="224.68" font-size="13" text-anchor="middle" fill="#212529">Projname</text>
+<rect x="294.96" y="204" width="66.2" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="328.06" y="224.68" font-size="13" text-anchor="middle" fill="#212529">Budget</text>
+<rect x="361.16" y="204" width="73.48" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="397.9" y="224.68" font-size="13" text-anchor="middle" fill="#212529">Manager</text>
+<text x="397.9" y="249" font-size="11" text-anchor="middle" fill="#e8590c">→ EMPLOYEE</text>
+<rect x="434.64" y="204" width="88.56" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="478.92" y="224.68" font-size="13" text-anchor="middle" fill="#212529">StartDate</text>
+<text x="535.2" y="225" font-size="12.5" text-anchor="start" fill="#495057">← MANAGES (1:1, 전체 참여 쪽)</text>
+<rect x="25" y="258" width="115" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="82.5" y="278.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">SUPPLIER</text>
+<rect x="148" y="258" width="66.2" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="181.1" y="278.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">Suppno</text>
+<rect x="214.2" y="258" width="80.76" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="254.58" y="278.68" font-size="13" text-anchor="middle" fill="#212529">Suppname</text>
+<rect x="294.96" y="258" width="63.21" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="326.565" y="278.68" font-size="13" text-anchor="middle" fill="#212529">Credit</text>
+<rect x="25" y="312" width="115" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="82.5" y="332.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">PART</text>
+<rect x="148" y="312" width="66.2" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="181.1" y="332.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">Partno</text>
+<rect x="214.2" y="312" width="80.76" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="254.58" y="332.68" font-size="13" text-anchor="middle" fill="#212529">Partname</text>
+<rect x="294.96" y="312" width="55.93" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="322.925" y="332.68" font-size="13" text-anchor="middle" fill="#212529">Price</text>
+<rect x="350.89" y="312" width="92.2" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="396.99" y="332.68" font-size="13" text-anchor="middle" fill="#212529">상위Partno</text>
+<text x="396.99" y="357" font-size="11" text-anchor="middle" fill="#e8590c">→ PART</text>
+<text x="455.09" y="333" font-size="12.5" text-anchor="start" fill="#495057">← CONTAINS (1:N 순환)</text>
+<rect x="25" y="366" width="115" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="82.5" y="386.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">DEPENDENT</text>
+<rect x="148" y="366" width="58.92" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="177.46" y="386.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">Empno</text>
+<text x="177.46" y="411" font-size="11" text-anchor="middle" fill="#e8590c">→ EMPLOYEE</text>
+<rect x="206.92" y="366" width="73.48" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="243.66" y="386.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">Depname</text>
+<rect x="280.4" y="366" width="44.36" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="302.58" y="386.68" font-size="13" text-anchor="middle" fill="#212529">Sex</text>
+<text x="336.76" y="387" font-size="12.5" text-anchor="start" fill="#495057">← POLICY (약한 개체)</text>
+<text x="25" y="430" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">M:N, 3진 관계 → 교차 릴레이션</text>
+<rect x="25" y="444" width="115" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="82.5" y="464.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">WORKS_FOR</text>
+<rect x="148" y="444" width="58.92" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="177.46" y="464.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">Empno</text>
+<text x="177.46" y="489" font-size="11" text-anchor="middle" fill="#e8590c">→ EMPLOYEE</text>
+<rect x="206.92" y="444" width="66.2" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="240.02" y="464.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">Projno</text>
+<text x="240.02" y="489" font-size="11" text-anchor="middle" fill="#e8590c">→ PROJECT</text>
+<rect x="273.12" y="444" width="77.77" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="312.005" y="464.68" font-size="13" text-anchor="middle" fill="#212529">Duration</text>
+<rect x="350.89" y="444" width="112.48" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="407.13" y="464.68" font-size="13" text-anchor="middle" fill="#212529">Responsibility</text>
+<rect x="25" y="498" width="115" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="82.5" y="518.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">SUPPLY</text>
+<rect x="148" y="498" width="66.2" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="181.1" y="518.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">Suppno</text>
+<text x="181.1" y="543" font-size="11" text-anchor="middle" fill="#e8590c">→ SUPPLIER</text>
+<rect x="214.2" y="498" width="66.2" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="247.3" y="518.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">Projno</text>
+<text x="247.3" y="543" font-size="11" text-anchor="middle" fill="#e8590c">→ PROJECT</text>
+<rect x="280.4" y="498" width="66.2" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="313.5" y="518.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">Partno</text>
+<text x="313.5" y="543" font-size="11" text-anchor="middle" fill="#e8590c">→ PART</text>
+<rect x="346.6" y="498" width="77.77" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="385.485" y="518.68" font-size="13" text-anchor="middle" fill="#212529">Quantity</text>
+<text x="436.37" y="519" font-size="12.5" text-anchor="start" fill="#495057">← SUPPLIES</text>
+<text x="25" y="562" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">다중값 속성 → 별도 릴레이션</text>
+<rect x="25" y="576" width="115" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="82.5" y="596.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">PROJ_LOC</text>
+<rect x="148" y="576" width="66.2" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="181.1" y="596.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">Projno</text>
+<text x="181.1" y="621" font-size="11" text-anchor="middle" fill="#e8590c">→ PROJECT</text>
+<rect x="214.2" y="576" width="77.77" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="253.085" y="596.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">Location</text>
+<text x="25" y="644" font-size="12.5" text-anchor="start" fill="#495057">밑줄 = 기본키, 주황 = 외래키 또는 관계에서 온 속성</text>
+</svg>

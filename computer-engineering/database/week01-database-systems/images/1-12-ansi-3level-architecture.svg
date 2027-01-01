@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+  <marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#343a40"/>
+  </marker>
+  <marker id="arr-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#343a40"/>
+  </marker>
+  <marker id="arr-blue" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-blue-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#1c7ed6"/>
+  </marker>
+  <marker id="arr-green" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-green-start" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+    <path d="M10,0 L0,4 L10,8 z" fill="#2f9e44"/>
+  </marker>
+  <marker id="arr-orange" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#e8590c"/>
+  </marker>
+  <marker id="arr-purple" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#ae3ec9"/>
+  </marker>
+  <marker id="arr-red" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0,0 L10,4 L0,8 z" fill="#e03131"/>
+  </marker>
+  
+</defs>
+
+<text x="460" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#343a40">그림 1-16: ANSI/SPARC 3단계 데이터베이스 구조와 데이터 독립성</text>
+
+<!-- 좌측: 추상화 화살표 -->
+<text x="58" y="88" text-anchor="middle" font-size="13" font-weight="bold" fill="#1c7ed6">높음</text>
+<text x="58" y="198" text-anchor="middle" font-size="13" font-weight="bold" fill="#1c7ed6">보통</text>
+<text x="58" y="294" text-anchor="middle" font-size="13" font-weight="bold" fill="#1c7ed6">낮음</text>
+<path d="M98,312 L122,312 L122,102 L134,102 L110,66 L86,102 L98,102 Z" fill="#1c7ed6" fill-opacity="0.88"/>
+<text x="110" y="176" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">추</text>
+<text x="110" y="200" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">상</text>
+<text x="110" y="224" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">화</text>
+
+<!-- 1) 외부 스키마 -->
+<text x="278" y="88" text-anchor="end" font-size="12.5" font-weight="bold" fill="#2f9e44">사용자가 보는 데이터</text>
+<rect x="294" y="64" width="118" height="38" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.8"/>
+<text x="353" y="88" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#2f9e44">외부 스키마 1</text>
+
+<rect x="424" y="64" width="118" height="38" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.8"/>
+<text x="483" y="88" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#2f9e44">외부 스키마 2</text>
+
+<rect x="554" y="64" width="118" height="38" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.8"/>
+<text x="613" y="88" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#2f9e44">외부 스키마 3</text>
+
+<!-- 외부 <-> 개념 화살표 -->
+<line x1="353" y1="106" x2="472" y2="170" stroke="#495057" stroke-width="1.6" marker-start="url(#arr-start)" marker-end="url(#arr)"/>
+<line x1="483" y1="106" x2="483" y2="170" stroke="#495057" stroke-width="1.6" marker-start="url(#arr-start)" marker-end="url(#arr)"/>
+<line x1="613" y1="106" x2="494" y2="170" stroke="#495057" stroke-width="1.6" marker-start="url(#arr-start)" marker-end="url(#arr)"/>
+
+<!-- 논리적 데이터 독립성 경계선 -->
+<line x1="296" y1="138" x2="670" y2="138" stroke="#e03131" stroke-width="4"/>
+<rect x="142" y="122" width="146" height="30" rx="5" fill="#fff5f5" stroke="#e03131" stroke-width="1.4"/>
+<text x="215" y="142" text-anchor="middle" font-size="12" font-weight="bold" fill="#e03131">논리적 데이터 독립성</text>
+
+<!-- 외부/개념 매핑 -->
+<line x1="726" y1="138" x2="678" y2="138" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+<rect x="730" y="118" width="166" height="40" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="813" y="135" text-anchor="middle" font-size="12" font-weight="bold" fill="#1c7ed6">외부/개념 매핑</text>
+<text x="813" y="151" text-anchor="middle" font-size="10.5" fill="#495057">(응용 인터페이스)</text>
+
+<!-- 2) 개념 스키마 -->
+<text x="278" y="198" text-anchor="end" font-size="12.5" font-weight="bold" fill="#1c7ed6">전체 데이터 (1개)</text>
+<rect x="336" y="174" width="294" height="40" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+<text x="483" y="199" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#1c7ed6">개념 스키마 (Conceptual Schema)</text>
+
+<!-- 개념 <-> 내부 화살표 -->
+<line x1="483" y1="218" x2="483" y2="270" stroke="#495057" stroke-width="1.8" marker-start="url(#arr-start)" marker-end="url(#arr)"/>
+
+<!-- 물리적 데이터 독립성 경계선 -->
+<line x1="296" y1="244" x2="670" y2="244" stroke="#e8590c" stroke-width="4"/>
+<rect x="142" y="228" width="146" height="30" rx="5" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="215" y="248" text-anchor="middle" font-size="12" font-weight="bold" fill="#e8590c">물리적 데이터 독립성</text>
+
+<!-- 개념/내부 매핑 -->
+<line x1="726" y1="244" x2="678" y2="244" stroke="#ae3ec9" stroke-width="1.8" marker-end="url(#arr-purple)"/>
+<rect x="730" y="224" width="166" height="40" rx="6" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.5"/>
+<text x="813" y="241" text-anchor="middle" font-size="12" font-weight="bold" fill="#ae3ec9">개념/내부 매핑</text>
+<text x="813" y="257" text-anchor="middle" font-size="10.5" fill="#495057">(저장 인터페이스)</text>
+
+<!-- 3) 내부 스키마 -->
+<text x="278" y="297" text-anchor="end" font-size="12.5" font-weight="bold" fill="#ae3ec9">DBMS가 보는 데이터 (1개)</text>
+<rect x="336" y="274" width="294" height="40" rx="6" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="2"/>
+<text x="483" y="299" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#ae3ec9">내부 스키마 (Internal Schema)</text>
+
+<!-- 내부 <-> DB -->
+<line x1="483" y1="318" x2="483" y2="352" stroke="#495057" stroke-width="1.8" marker-start="url(#arr-start)" marker-end="url(#arr)"/>
+
+<!-- 물리적 DB -->
+<path d="M336,367 L336,421 A147.0,11 0 0,0 630,421 L630,367 Z" fill="#f8f9fa" stroke="#343a40" stroke-width="1.6"/>
+<ellipse cx="483.0" cy="367" rx="147.0" ry="11" fill="#e9ecef" stroke="#343a40" stroke-width="1.6"/>
+<text x="483.0" y="395.6" text-anchor="middle" font-size="13" font-weight="bold" fill="#343a40">데이터베이스</text>
+<text x="483.0" y="412.6" text-anchor="middle" font-size="13" font-weight="bold" fill="#343a40">(물리적인 데이터 구조)</text>
+
+<text x="460" y="454" text-anchor="middle" font-size="12" fill="#495057">상위 단계로 갈수록 추상화 수준이 높아지며, 단계 간 매핑(사상)을 조정하여 하위 변경으로부터 상위 단계를 독립시킴</text>
+
+</svg>

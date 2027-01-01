@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 590" width="980" height="590" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1c7ed6"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f9e44"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e8590c"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ae3ec9"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e03131"/>
+    </marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#495057"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <text x="490" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#212529">비상관 서브쿼리(Uncorrelated) vs 상관 서브쿼리(Correlated) 실행 트레이스</text>
+  <text x="490" y="56" text-anchor="middle" font-size="13" fill="#495057">서브쿼리가 외부 테이블의 컬럼을 참조하는지에 따라 "1회 실행" vs "튜플마다 반복 실행"으로 동작이 완전히 달라진다</text>
+
+  <!-- Left: Uncorrelated -->
+  <rect x="25" y="78" width="435" height="490" rx="10" fill="#f8f9fa" stroke="#1c7ed6" stroke-width="2"/>
+  <rect x="25" y="78" width="435" height="36" rx="10" fill="#1c7ed6"/>
+  <rect x="25" y="102" width="435" height="12" fill="#1c7ed6"/>
+  <text x="242" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">비상관 서브쿼리 — 안쪽 1회 실행 [질의 4-12]</text>
+
+  <rect x="43" y="128" width="399" height="86" rx="8" fill="#ffffff" stroke="#a5d8ff"/>
+  <text x="55" y="149" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">SELECT orderid, saleprice</text>
+  <text x="55" y="167" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">FROM   Orders</text>
+  <text x="55" y="185" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">WHERE  saleprice &lt;= <tspan fill="#1c7ed6" font-weight="700">(SELECT AVG(saleprice)</tspan></text>
+  <text x="55" y="203" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#1c7ed6" font-weight="700">                     FROM Orders);</text>
+
+  <rect x="43" y="232" width="399" height="66" rx="8" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+  <text x="58" y="254" font-size="13" font-weight="700" fill="#1864ab">① 서브쿼리 독립 실행 (단 1회!)</text>
+  <text x="58" y="274" font-size="12" fill="#212529">외부 컬럼 참조 없음 → 전체 주문 평균 계산</text>
+  <text x="58" y="291" font-size="12.5" font-weight="700" fill="#1c7ed6">AVG(saleprice) = 11,800 (고정 상수)</text>
+
+  <line x1="242" y1="298" x2="242" y2="328" stroke="#1c7ed6" stroke-width="2.5" marker-end="url(#arr-blue)"/>
+
+  <rect x="43" y="330" width="399" height="156" rx="8" fill="#ffffff" stroke="#ced4da"/>
+  <text x="58" y="352" font-size="13" font-weight="700" fill="#212529">② 메인 테이블 전체 행을 고정값 11,800과 비교</text>
+  <text x="58" y="376" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#2f9e44">order 1:  6,000 &lt;= 11,800  → TRUE  (선택)</text>
+  <text x="58" y="396" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#868e96">order 2: 21,000 &lt;= 11,800  → FALSE (제외)</text>
+  <text x="58" y="416" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#2f9e44">order 3:  8,000 &lt;= 11,800  → TRUE  (선택)</text>
+  <text x="58" y="436" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#2f9e44">order 4:  6,000 &lt;= 11,800  → TRUE  (선택)</text>
+  <text x="58" y="456" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#2f9e44">order 9:  7,000 &lt;= 11,800  → TRUE  (선택)</text>
+  <text x="58" y="476" font-size="11.5" fill="#495057">... (나머지 5건은 모두 12,000 이상으로 제외)</text>
+
+  <rect x="43" y="500" width="399" height="52" rx="8" fill="#ebfbee" stroke="#2f9e44"/>
+  <text x="242" y="522" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2b8a3e">실행 횟수: 서브쿼리 1회 + 메인 스캔 1회</text>
+  <text x="242" y="542" text-anchor="middle" font-size="12" fill="#212529">결과: orderid ∈ { 1, 3, 4, 9 } (4건)</text>
+
+  <!-- Right: Correlated -->
+  <rect x="485" y="78" width="470" height="490" rx="10" fill="#f8f9fa" stroke="#e8590c" stroke-width="2"/>
+  <rect x="485" y="78" width="470" height="36" rx="10" fill="#e8590c"/>
+  <rect x="485" y="102" width="470" height="12" fill="#e8590c"/>
+  <text x="720" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">상관 서브쿼리 — 외부 튜플마다 반복 [질의 3-31]</text>
+
+  <rect x="503" y="128" width="434" height="100" rx="8" fill="#ffffff" stroke="#ffd8a8"/>
+  <text x="515" y="148" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">SELECT b1.bookname</text>
+  <text x="515" y="166" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">FROM   Book <tspan font-weight="700" fill="#1c7ed6">b1</tspan></text>
+  <text x="515" y="184" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">WHERE  b1.price &gt; (SELECT AVG(b2.price)</text>
+  <text x="515" y="202" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#212529">                   FROM   Book b2</text>
+  <text x="515" y="220" font-size="12" font-family="'Consolas','D2Coding','Menlo','Malgun Gothic',monospace" fill="#e8590c" font-weight="700">                   WHERE  b2.publisher = <tspan fill="#1c7ed6">b1.publisher</tspan>);</text>
+
+  <!-- Loop Trace Rows -->
+  <text x="503" y="250" font-size="13" font-weight="700" fill="#d9480f">외부 Book(b1)의 각 행을 하나씩 읽어 안쪽 서브쿼리로 전달 (N회 반복)</text>
+
+  <!-- Row 1 -->
+  <rect x="503" y="262" width="192" height="50" rx="6" fill="#e7f5ff" stroke="#1c7ed6"/>
+  <text x="513" y="282" font-size="11.5" font-weight="700" fill="#1864ab">b1 행1: 축구의 역사</text>
+  <text x="513" y="301" font-size="11.5" fill="#212529">굿스포츠 / 7,000원</text>
+  <line x1="695" y1="287" x2="725" y2="287" stroke="#e8590c" stroke-width="2" marker-end="url(#arr-orange)"/>
+  <rect x="727" y="262" width="210" height="50" rx="6" fill="#fff4e6" stroke="#e8590c"/>
+  <text x="737" y="282" font-size="11.5" fill="#212529">AVG('굿스포츠') = 7,000</text>
+  <text x="737" y="301" font-size="11.5" font-weight="700" fill="#868e96">7,000 &gt; 7,000 → FALSE</text>
+
+  <!-- Row 4 -->
+  <rect x="503" y="322" width="192" height="50" rx="6" fill="#e7f5ff" stroke="#1c7ed6"/>
+  <text x="513" y="342" font-size="11.5" font-weight="700" fill="#1864ab">b1 행4: 골프 바이블</text>
+  <text x="513" y="361" font-size="11.5" fill="#212529">대한미디어 / 35,000원</text>
+  <line x1="695" y1="347" x2="725" y2="347" stroke="#e8590c" stroke-width="2" marker-end="url(#arr-orange)"/>
+  <rect x="727" y="322" width="210" height="50" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+  <text x="737" y="342" font-size="11.5" fill="#212529">AVG('대한미디어') = 28,500</text>
+  <text x="737" y="361" font-size="11.5" font-weight="700" fill="#2f9e44">35,000 &gt; 28,500 → TRUE ✓</text>
+
+  <!-- Row 5 -->
+  <rect x="503" y="382" width="192" height="50" rx="6" fill="#e7f5ff" stroke="#1c7ed6"/>
+  <text x="513" y="402" font-size="11.5" font-weight="700" fill="#1864ab">b1 행5: 피겨 교본</text>
+  <text x="513" y="421" font-size="11.5" fill="#212529">굿스포츠 / 8,000원</text>
+  <line x1="695" y1="407" x2="725" y2="407" stroke="#e8590c" stroke-width="2" marker-end="url(#arr-orange)"/>
+  <rect x="727" y="382" width="210" height="50" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+  <text x="737" y="402" font-size="11.5" fill="#212529">AVG('굿스포츠') = 7,000</text>
+  <text x="737" y="421" font-size="11.5" font-weight="700" fill="#2f9e44">8,000 &gt; 7,000 → TRUE ✓</text>
+
+  <!-- Row 7 -->
+  <rect x="503" y="442" width="192" height="50" rx="6" fill="#e7f5ff" stroke="#1c7ed6"/>
+  <text x="513" y="462" font-size="11.5" font-weight="700" fill="#1864ab">b1 행7: 야구의 추억</text>
+  <text x="513" y="481" font-size="11.5" fill="#212529">이상미디어 / 20,000원</text>
+  <line x1="695" y1="467" x2="725" y2="467" stroke="#e8590c" stroke-width="2" marker-end="url(#arr-orange)"/>
+  <rect x="727" y="442" width="210" height="50" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+  <text x="737" y="462" font-size="11.5" fill="#212529">AVG('이상미디어') = 16,500</text>
+  <text x="737" y="481" font-size="11.5" font-weight="700" fill="#2f9e44">20,000 &gt; 16,500 → TRUE ✓</text>
+
+  <rect x="503" y="502" width="434" height="50" rx="8" fill="#fff4e6" stroke="#e8590c"/>
+  <text x="720" y="523" text-anchor="middle" font-size="12.5" font-weight="700" fill="#d9480f">실행 횟수: 외부 10행 × 서브쿼리 반복 평가 (상관)</text>
+  <text x="720" y="542" text-anchor="middle" font-size="12" fill="#212529">결과: 골프 바이블, 피겨 교본, 야구의 추억 (3건)</text>
+
+</svg>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>개체, 개체 타입, 개체 집합 (그림 6-10)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">개체, 개체 타입, 개체 집합 (그림 6-10)</text>
+<text x="380" y="51" text-anchor="middle" font-size="12.5" fill="#495057">하나하나가 개체, 모으면 집합, 공통 형태가 타입</text>
+<rect x="200" y="165" width="300" height="170" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="200" y="70" width="300" height="42" rx="6" fill="#2f9e44" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="350" y="96.76" font-size="16" text-anchor="middle" fill="#fff" font-weight="700">도서</text>
+<polyline points="350,163 350,116" fill="none" stroke="#495057" stroke-width="3" marker-end="url(#a495057)"/>
+<rect x="240" y="182" width="220" height="36" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="350" y="205.04" font-size="14" text-anchor="middle" fill="#212529">축구 아는 여자</text>
+<polyline points="460,200 540,248" fill="none" stroke="#2f9e44" stroke-width="1.2"/>
+<rect x="240" y="230" width="220" height="36" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="350" y="253.04" font-size="14" text-anchor="middle" fill="#212529">축구의 이해</text>
+<polyline points="460,248 540,248" fill="none" stroke="#2f9e44" stroke-width="1.2"/>
+<rect x="240" y="278" width="220" height="36" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="350" y="301.04" font-size="14" text-anchor="middle" fill="#212529">축구의 역사</text>
+<polyline points="460,296 540,248" fill="none" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="550" y="253" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">개체 (entity)</text>
+<polyline points="500,91 540,91" fill="none" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="550" y="96" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">개체 타입 (entity type)</text>
+<polyline points="500,322 540,322" fill="none" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="550" y="327" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">개체 집합 (entity set)</text>
+<text x="190" y="95" font-size="13" text-anchor="end" fill="#495057">이름 + 속성</text>
+</svg>

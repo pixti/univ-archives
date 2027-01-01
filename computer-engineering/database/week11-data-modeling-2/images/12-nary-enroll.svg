@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" width="900" height="450" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>N진 관계의 예: 학생 – 수강 – 강좌 – 강의실 (그림 6-39)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">N진 관계의 예: 학생 – 수강 – 강좌 – 강의실 (그림 6-39)</text>
+<text x="450" y="51" text-anchor="middle" font-size="12.5" fill="#495057">강의실 쪽이 1이므로 호실은 기본키에 들어가지 않는다</text>
+<polyline points="280,110 358,110" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="502,110 580,110" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="430,138 430,188" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="190.602,169.097 218.667,127" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="269.398,169.097 241.333,127" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="590.749,168.876 618.667,127" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="677.613,169.517 643.6,127" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="390.602,264.097 418.667,222" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="469.398,264.097 441.333,222" fill="none" stroke="#495057" stroke-width="1.5"/>
+<rect x="180" y="93" width="100" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="230" y="114.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">학생</text>
+<polygon points="358,110 430,82 502,110 430,138" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="430" y="114.32" font-size="12" text-anchor="middle" fill="#212529">수강</text>
+<rect x="580" y="93" width="100" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="630" y="114.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">강좌</text>
+<text x="290" y="105.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">N</text>
+<text x="570" y="105.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">M</text>
+<rect x="380" y="188" width="100" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="430" y="209.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">강의실</text>
+<text x="442.15" y="182.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<ellipse cx="180" cy="185" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="180" y="189.32" font-size="12" text-anchor="middle" fill="#212529">학번</text>
+<line x1="168" y1="194" x2="192" y2="194" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="280" cy="185" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="280" y="189.32" font-size="12" text-anchor="middle" fill="#212529">학과</text>
+<ellipse cx="580" cy="185" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="580" y="189.32" font-size="12" text-anchor="middle" fill="#212529">강좌코드</text>
+<line x1="556" y1="194" x2="604" y2="194" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="690" cy="185" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="690" y="189.32" font-size="12" text-anchor="middle" fill="#212529">과목명</text>
+<ellipse cx="380" cy="280" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="380" y="284.32" font-size="12" text-anchor="middle" fill="#212529">호실</text>
+<line x1="368" y1="289" x2="392" y2="289" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="480" cy="280" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="480" y="284.32" font-size="12" text-anchor="middle" fill="#212529">위치</text>
+<rect x="60" y="320" width="60" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="90" y="340.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">학생</text>
+<rect x="128" y="320" width="48" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="152" y="340.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">학번</text>
+<rect x="176" y="320" width="48" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="200" y="340.68" font-size="13" text-anchor="middle" fill="#212529">학과</text>
+<rect x="330" y="320" width="60" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="360" y="340.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">강좌</text>
+<rect x="398" y="320" width="74" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="435" y="340.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">강좌코드</text>
+<rect x="472" y="320" width="61" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="502.5" y="340.68" font-size="13" text-anchor="middle" fill="#212529">과목명</text>
+<rect x="620" y="320" width="70" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="655" y="340.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">강의실</text>
+<rect x="698" y="320" width="48" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="722" y="340.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">호실</text>
+<rect x="746" y="320" width="48" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.2"/>
+<text x="770" y="340.68" font-size="13" text-anchor="middle" fill="#212529">위치</text>
+<rect x="60" y="385" width="60" height="32" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="90" y="405.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">수강</text>
+<rect x="128" y="385" width="48" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="152" y="405.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">학번</text>
+<text x="152" y="430" font-size="11" text-anchor="middle" fill="#e8590c">→ 학생</text>
+<rect x="176" y="385" width="74" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="213" y="405.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">강좌코드</text>
+<text x="213" y="430" font-size="11" text-anchor="middle" fill="#e8590c">→ 강좌</text>
+<rect x="250" y="385" width="48" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="274" y="405.68" font-size="13" text-anchor="middle" fill="#212529">호실</text>
+<text x="274" y="430" font-size="11" text-anchor="middle" fill="#e8590c">→ 강의실</text>
+<rect x="430" y="378" width="430" height="48.25" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="440" y="397.125" font-size="12.5" text-anchor="start" fill="#212529">(학번, 강좌코드)가 정해지면 호실은 하나로 정해진다.</text>
+<text x="440" y="415.25" font-size="12.5" text-anchor="start" fill="#212529">교재는 셋 모두를 기본키로 두었으나 강의에서 수정했다</text>
+</svg>

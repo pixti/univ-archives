@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 370" width="960" height="370" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>개체 · 개체 집합 · 개체 타입의 예: 승용차</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">개체 · 개체 집합 · 개체 타입의 예: 승용차</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">같은 것을 그림, ER 다이어그램, 테이블로 본 모습</text>
+<polyline points="385.198,199.802 433,152" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="454.292,238.004 450.708,152" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="523.873,200.665 469.125,152" fill="none" stroke="#495057" stroke-width="1.5"/>
+<ellipse cx="75" cy="150" rx="52" ry="38" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="75" y="155.04" font-size="14" text-anchor="middle" fill="#212529">버스</text>
+<ellipse cx="75" cy="270" rx="52" ry="38" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="75" y="275.04" font-size="14" text-anchor="middle" fill="#212529">트럭</text>
+<ellipse cx="220" cy="205" rx="80" ry="128" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="220" y="352" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">개체 집합</text>
+<rect x="172" y="118" width="96" height="32" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="220" y="138.68" font-size="13" text-anchor="middle" fill="#212529">28마4321</text>
+<rect x="172" y="166" width="96" height="32" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="220" y="186.68" font-size="13" text-anchor="middle" fill="#212529">69너1111</text>
+<rect x="172" y="214" width="96" height="32" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="220" y="234.68" font-size="13" text-anchor="middle" fill="#212529">11누1234</text>
+<rect x="172" y="262" width="96" height="32" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="220" y="282.68" font-size="13" text-anchor="middle" fill="#212529">33가3322</text>
+<text x="220" y="104" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">승용차</text>
+<text x="305" y="90" font-size="13" text-anchor="start" fill="#e03131" font-weight="700">← 각각이 개체</text>
+<text x="450" y="100" font-size="13.5" text-anchor="middle" fill="#e8590c" font-weight="700">개체 타입</text>
+<rect x="395" y="118" width="110" height="34" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="450" y="139.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">승용차</text>
+<ellipse cx="370" cy="215" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="370" y="219.32" font-size="12" text-anchor="middle" fill="#212529">차량번호</text>
+<line x1="346" y1="224" x2="394" y2="224" stroke="#212529" stroke-width="1.3"/>
+<ellipse cx="455" cy="255" rx="33.9157" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="455" y="259.32" font-size="12" text-anchor="middle" fill="#212529">탑승인원</text>
+<ellipse cx="540" cy="215" rx="30" ry="17" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<text x="540" y="219.32" font-size="12" text-anchor="middle" fill="#212529">모델</text>
+<text x="600" y="103" font-size="13" text-anchor="start" fill="#212529" font-weight="700">승용차</text>
+<rect x="600" y="110" width="85" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="642.5" y="131.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">차량번호</text>
+<rect x="685" y="110" width="55" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="712.5" y="131.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">연식</text>
+<rect x="740" y="110" width="75" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="777.5" y="131.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">모델</text>
+<rect x="600" y="144" width="85" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="642.5" y="165.68" font-size="13" text-anchor="middle" fill="#212529">28마4321</text>
+<rect x="685" y="144" width="55" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="712.5" y="165.68" font-size="13" text-anchor="middle" fill="#212529">2015</text>
+<rect x="740" y="144" width="75" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="777.5" y="165.68" font-size="13" text-anchor="middle" fill="#212529">그랜저</text>
+<rect x="600" y="178" width="85" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="642.5" y="199.68" font-size="13" text-anchor="middle" fill="#212529">69너1111</text>
+<rect x="685" y="178" width="55" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="712.5" y="199.68" font-size="13" text-anchor="middle" fill="#212529">2018</text>
+<rect x="740" y="178" width="75" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="777.5" y="199.68" font-size="13" text-anchor="middle" fill="#212529">K9</text>
+<rect x="600" y="212" width="85" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="642.5" y="233.68" font-size="13" text-anchor="middle" fill="#212529">11누1234</text>
+<rect x="685" y="212" width="55" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="712.5" y="233.68" font-size="13" text-anchor="middle" fill="#212529">2000</text>
+<rect x="740" y="212" width="75" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="777.5" y="233.68" font-size="13" text-anchor="middle" fill="#212529">카니발</text>
+<rect x="600" y="246" width="85" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="642.5" y="267.68" font-size="13" text-anchor="middle" fill="#212529">33가3322</text>
+<rect x="685" y="246" width="55" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="712.5" y="267.68" font-size="13" text-anchor="middle" fill="#212529">2017</text>
+<rect x="740" y="246" width="75" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="777.5" y="267.68" font-size="13" text-anchor="middle" fill="#212529">제니시스</text>
+<polyline points="822,112 834,112 834,141 822,141" fill="none" stroke="#e8590c" stroke-width="2"/>
+<text x="842" y="131.5" font-size="13.5" text-anchor="start" fill="#e8590c" font-weight="700">개체 타입</text>
+<polyline points="822,148 834,148 834,277 822,277" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<text x="842" y="217.5" font-size="13.5" text-anchor="start" fill="#1c7ed6" font-weight="700">개체 집합</text>
+<text x="708" y="305" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">행 하나 = 개체 하나</text>
+</svg>

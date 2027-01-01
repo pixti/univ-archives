@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680" width="1000" height="680" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>제4정규형: 이름, 학과, 동아리</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="500" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">제4정규형: 이름, 학과, 동아리</text>
+<text x="500" y="51" text-anchor="middle" font-size="12.5" fill="#495057">비정규형 → 1NF(BCNF) → 4NF</text>
+<text x="20" y="88" font-size="13" text-anchor="start" fill="#212529" font-weight="700">① 비정규형 (다중값)</text>
+<rect x="20" y="95" width="60" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="50" y="115.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">이름</text>
+<rect x="80" y="95" width="190" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="175" y="115.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">학과</text>
+<rect x="270" y="95" width="150" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="345" y="115.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">동아리</text>
+<rect x="20" y="127" width="60" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="50" y="147.5" font-size="12.5" text-anchor="middle" fill="#212529">다한</text>
+<rect x="80" y="127" width="190" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="175" y="147.5" font-size="12.5" text-anchor="middle" fill="#212529">컴퓨터공학과</text>
+<rect x="270" y="127" width="150" height="32" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="345" y="147.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">밴드부, 토론동아리</text>
+<rect x="20" y="159" width="60" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="50" y="179.5" font-size="12.5" text-anchor="middle" fill="#212529">원기</text>
+<rect x="80" y="159" width="190" height="32" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="175" y="179.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">디자인과, 컴퓨터공학과</text>
+<rect x="270" y="159" width="150" height="32" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="345" y="179.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">밴드부, 축구부</text>
+<rect x="20" y="191" width="60" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="50" y="211.5" font-size="12.5" text-anchor="middle" fill="#212529">정은</text>
+<rect x="80" y="191" width="190" height="32" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="175" y="211.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">기계공학과, 컴퓨터공학과</text>
+<rect x="270" y="191" width="150" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="345" y="211.5" font-size="12.5" text-anchor="middle" fill="#212529">밴드부</text>
+<polyline points="425,160 505,160" fill="none" stroke="#e03131" stroke-width="4" marker-end="url(#ae03131)"/>
+<text x="465" y="145" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">1NF</text>
+<text x="520" y="88" font-size="13" text-anchor="start" fill="#212529" font-weight="700">② 1NF이자 BCNF. 기본키는 세 속성 전체</text>
+<rect x="520" y="95" width="70" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="555" y="113.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">이름</text>
+<rect x="590" y="95" width="130" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="655" y="113.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">학과</text>
+<rect x="720" y="95" width="110" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="775" y="113.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">동아리</text>
+<rect x="520" y="123" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="555" y="141.68" font-size="13" text-anchor="middle" fill="#212529">다한</text>
+<rect x="590" y="123" width="130" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="655" y="141.68" font-size="13" text-anchor="middle" fill="#212529">컴퓨터공학과</text>
+<rect x="720" y="123" width="110" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="775" y="141.68" font-size="13" text-anchor="middle" fill="#212529">밴드부</text>
+<rect x="520" y="151" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="555" y="169.68" font-size="13" text-anchor="middle" fill="#212529">다한</text>
+<rect x="590" y="151" width="130" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="655" y="169.68" font-size="13" text-anchor="middle" fill="#212529">컴퓨터공학과</text>
+<rect x="720" y="151" width="110" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="775" y="169.68" font-size="13" text-anchor="middle" fill="#212529">토론동아리</text>
+<rect x="520" y="179" width="70" height="28" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="555" y="197.68" font-size="13" text-anchor="middle" fill="#f08c00" font-weight="700">원기</text>
+<rect x="590" y="179" width="130" height="28" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="655" y="197.68" font-size="13" text-anchor="middle" fill="#f08c00" font-weight="700">디자인과</text>
+<rect x="720" y="179" width="110" height="28" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="775" y="197.68" font-size="13" text-anchor="middle" fill="#f08c00" font-weight="700">밴드부</text>
+<rect x="520" y="207" width="70" height="28" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="555" y="225.68" font-size="13" text-anchor="middle" fill="#f08c00" font-weight="700">원기</text>
+<rect x="590" y="207" width="130" height="28" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="655" y="225.68" font-size="13" text-anchor="middle" fill="#f08c00" font-weight="700">디자인과</text>
+<rect x="720" y="207" width="110" height="28" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="775" y="225.68" font-size="13" text-anchor="middle" fill="#f08c00" font-weight="700">축구부</text>
+<rect x="520" y="235" width="70" height="28" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="555" y="253.68" font-size="13" text-anchor="middle" fill="#f08c00" font-weight="700">원기</text>
+<rect x="590" y="235" width="130" height="28" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="655" y="253.68" font-size="13" text-anchor="middle" fill="#f08c00" font-weight="700">컴퓨터공학과</text>
+<rect x="720" y="235" width="110" height="28" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="775" y="253.68" font-size="13" text-anchor="middle" fill="#f08c00" font-weight="700">밴드부</text>
+<rect x="520" y="263" width="70" height="28" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="555" y="281.68" font-size="13" text-anchor="middle" fill="#f08c00" font-weight="700">원기</text>
+<rect x="590" y="263" width="130" height="28" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="655" y="281.68" font-size="13" text-anchor="middle" fill="#f08c00" font-weight="700">컴퓨터공학과</text>
+<rect x="720" y="263" width="110" height="28" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="775" y="281.68" font-size="13" text-anchor="middle" fill="#f08c00" font-weight="700">축구부</text>
+<rect x="520" y="291" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="555" y="309.68" font-size="13" text-anchor="middle" fill="#212529">정은</text>
+<rect x="590" y="291" width="130" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="655" y="309.68" font-size="13" text-anchor="middle" fill="#212529">기계공학과</text>
+<rect x="720" y="291" width="110" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="775" y="309.68" font-size="13" text-anchor="middle" fill="#212529">밴드부</text>
+<rect x="520" y="319" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="555" y="337.68" font-size="13" text-anchor="middle" fill="#212529">정은</text>
+<rect x="590" y="319" width="130" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="655" y="337.68" font-size="13" text-anchor="middle" fill="#212529">컴퓨터공학과</text>
+<rect x="720" y="319" width="110" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="775" y="337.68" font-size="13" text-anchor="middle" fill="#212529">밴드부</text>
+<text x="845" y="215" font-size="13" text-anchor="start" fill="#e8590c" font-weight="700">원기: 2 × 2 = 4행</text>
+<rect x="20" y="270" width="440" height="48.25" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="30" y="289.125" font-size="12.5" text-anchor="start" fill="#212529">원기가 동아리를 하나 더 가입하면 2행이 추가되어야 한다</text>
+<text x="30" y="307.25" font-size="12.5" text-anchor="start" fill="#212529">{이름} ↠ {학과}, {이름} ↠ {동아리}</text>
+<polyline points="670,355 670,387" fill="none" stroke="#2f9e44" stroke-width="4" marker-end="url(#a2f9e44)"/>
+<text x="684" y="376" font-size="13" text-anchor="start" fill="#2f9e44" font-weight="700">독립된 관계끼리 분해</text>
+<text x="360" y="428" font-size="13" text-anchor="start" fill="#212529" font-weight="700">③ 4NF</text>
+<rect x="360" y="435" width="70" height="28" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="395" y="453.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">이름</text>
+<rect x="430" y="435" width="130" height="28" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="495" y="453.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">학과</text>
+<rect x="360" y="463" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="395" y="481.68" font-size="13" text-anchor="middle" fill="#212529">다한</text>
+<rect x="430" y="463" width="130" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="495" y="481.68" font-size="13" text-anchor="middle" fill="#212529">컴퓨터공학과</text>
+<rect x="360" y="491" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="395" y="509.68" font-size="13" text-anchor="middle" fill="#212529">원기</text>
+<rect x="430" y="491" width="130" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="495" y="509.68" font-size="13" text-anchor="middle" fill="#212529">디자인과</text>
+<rect x="360" y="519" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="395" y="537.68" font-size="13" text-anchor="middle" fill="#212529">원기</text>
+<rect x="430" y="519" width="130" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="495" y="537.68" font-size="13" text-anchor="middle" fill="#212529">컴퓨터공학과</text>
+<rect x="360" y="547" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="395" y="565.68" font-size="13" text-anchor="middle" fill="#212529">정은</text>
+<rect x="430" y="547" width="130" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="495" y="565.68" font-size="13" text-anchor="middle" fill="#212529">기계공학과</text>
+<rect x="360" y="575" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="395" y="593.68" font-size="13" text-anchor="middle" fill="#212529">정은</text>
+<rect x="430" y="575" width="130" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="495" y="593.68" font-size="13" text-anchor="middle" fill="#212529">컴퓨터공학과</text>
+<text x="680" y="428" font-size="13" text-anchor="start" fill="#212529" font-weight="700">③ 4NF</text>
+<rect x="680" y="435" width="70" height="28" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="715" y="453.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">이름</text>
+<rect x="750" y="435" width="110" height="28" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="805" y="453.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700" text-decoration="underline">동아리</text>
+<rect x="680" y="463" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="715" y="481.68" font-size="13" text-anchor="middle" fill="#212529">다한</text>
+<rect x="750" y="463" width="110" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="805" y="481.68" font-size="13" text-anchor="middle" fill="#212529">밴드부</text>
+<rect x="680" y="491" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="715" y="509.68" font-size="13" text-anchor="middle" fill="#212529">다한</text>
+<rect x="750" y="491" width="110" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="805" y="509.68" font-size="13" text-anchor="middle" fill="#212529">토론동아리</text>
+<rect x="680" y="519" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="715" y="537.68" font-size="13" text-anchor="middle" fill="#212529">원기</text>
+<rect x="750" y="519" width="110" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="805" y="537.68" font-size="13" text-anchor="middle" fill="#212529">밴드부</text>
+<rect x="680" y="547" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="715" y="565.68" font-size="13" text-anchor="middle" fill="#212529">원기</text>
+<rect x="750" y="547" width="110" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="805" y="565.68" font-size="13" text-anchor="middle" fill="#212529">축구부</text>
+<rect x="680" y="575" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="715" y="593.68" font-size="13" text-anchor="middle" fill="#212529">정은</text>
+<rect x="750" y="575" width="110" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="805" y="593.68" font-size="13" text-anchor="middle" fill="#212529">밴드부</text>
+</svg>
