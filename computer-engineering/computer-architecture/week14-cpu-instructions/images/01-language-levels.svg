@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 400" width="940" height="400" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>기계어 · 어셈블리어 · 고급언어</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">기계어 · 어셈블리어 · 고급언어</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">같은 프로그램을 사람이 읽는 수준부터 CPU가 실행하는 수준까지 나타낸다</text>
+<rect x="20" y="76" width="250" height="212" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="320" y="76" width="270" height="212" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="640" y="76" width="280" height="212" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="145" y="100" font-size="15" text-anchor="middle" fill="#2f9e44" font-weight="700">고급언어</text>
+<text x="145" y="121" font-size="12" text-anchor="middle" fill="#495057">고수준 언어, 인간 친화적</text>
+<text x="455" y="100" font-size="15" text-anchor="middle" fill="#e8590c" font-weight="700">어셈블리어 (Assembly)</text>
+<text x="455" y="121" font-size="12" text-anchor="middle" fill="#495057">저수준 언어, 기계 친화적</text>
+<text x="780" y="100" font-size="15" text-anchor="middle" fill="#1c7ed6" font-weight="700">기계어 (Machine Code)</text>
+<text x="780" y="121" font-size="12" text-anchor="middle" fill="#495057">CPU 동작을 제어하는 이진 코드</text>
+<rect x="45" y="150" width="200" height="44" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="145" y="177.4" font-size="15" text-anchor="middle" fill="#212529">value = a + b</text>
+<text x="334" y="158" font-size="13" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">mov eax, DWORD PTR [ebp-8]</text>
+<text x="780" y="158" font-size="12.5" text-anchor="middle" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">1000 1011 0100 0101 1111 1000</text>
+<text x="780" y="232" font-size="13" text-anchor="middle" fill="#1c7ed6" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">8B 45 F8</text>
+<text x="334" y="182" font-size="13" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">add esp, 12</text>
+<text x="780" y="182" font-size="12.5" text-anchor="middle" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">1000 0011 1100 0100 0000 1100</text>
+<text x="780" y="251" font-size="13" text-anchor="middle" fill="#1c7ed6" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">83 C4 0C</text>
+<text x="334" y="206" font-size="13" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">add eax, DWORD PTR [ebp-4]</text>
+<text x="780" y="206" font-size="12.5" text-anchor="middle" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">0000 0011 0100 0101 1111 1100</text>
+<text x="780" y="270" font-size="13" text-anchor="middle" fill="#1c7ed6" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">03 45 FC</text>
+<text x="334" y="250" font-size="12" text-anchor="start" fill="#495057">명령어 한 줄이 기계어 명령어 하나에</text>
+<text x="334" y="268" font-size="12" text-anchor="start" fill="#495057">대응한다 (1:1)</text>
+<polyline points="590,180 640,180" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<text x="615" y="168" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">어셈블러</text>
+<polyline points="145,288 145,330 780,330" fill="none" stroke="#e03131" stroke-width="1.8"/>
+<polyline points="780,330 780,288" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<text x="460" y="322" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">컴파일러: 프로그램 전체를 번역한다</text>
+<text x="460" y="350" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">인터프리터: 한 문장씩 해석하며 실행한다</text>
+<text x="460" y="382" font-size="12" text-anchor="middle" fill="#495057">4비트씩 묶으면 16진수 한 자리이다: 1000 1011 = 8B</text>
+</svg>

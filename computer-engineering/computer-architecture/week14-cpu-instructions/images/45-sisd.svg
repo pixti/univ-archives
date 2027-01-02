@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 450" width="940" height="450" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>단일 명령, 단일 자료 (SISD)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">단일 명령, 단일 자료 (SISD)</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">Single Instruction, Single Data: 직렬 처리로 병렬 처리에 해당하지 않는다</text>
+<text x="15" y="86" font-size="13" text-anchor="start" fill="#1c7ed6" font-weight="700">순차 실행</text>
+<rect x="15" y="98" width="170" height="33" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="100" y="119" font-size="12.5" text-anchor="middle" fill="#212529">load A</text>
+<rect x="15" y="131" width="170" height="33" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="100" y="152" font-size="12.5" text-anchor="middle" fill="#212529">load B</text>
+<rect x="15" y="164" width="170" height="33" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="100" y="185" font-size="12.5" text-anchor="middle" fill="#212529">C = A + B</text>
+<rect x="15" y="197" width="170" height="33" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="100" y="218" font-size="12.5" text-anchor="middle" fill="#212529">store C</text>
+<rect x="15" y="230" width="170" height="33" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="100" y="251" font-size="12.5" text-anchor="middle" fill="#212529">A = B * 2</text>
+<rect x="15" y="263" width="170" height="33" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="100" y="284" font-size="12.5" text-anchor="middle" fill="#212529">store A</text>
+<text x="100" y="316" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">처리부 1개</text>
+<polyline points="201,100 201,294" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="209" y="200" font-size="12" text-anchor="start" fill="#212529">시간</text>
+<rect x="620" y="76" width="300" height="34" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="770" y="97.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">명령어 풀 (Instruction pool)</text>
+<rect x="540" y="128" width="48" height="218" rx="6" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="564" y="217.125" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">데이터</text>
+<text x="564" y="233.375" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">풀</text>
+<text x="564" y="249.625" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">(Data</text>
+<text x="564" y="265.875" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">pool)</text>
+<rect x="730" y="214" width="56" height="32" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="758" y="234.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">PU</text>
+<polyline points="588,230 730,230" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<polyline points="850,110 850,230 786,230" fill="none" stroke="#2f9e44" stroke-width="1.8" marker-end="url(#a2f9e44)"/>
+<text x="730" y="358" font-size="12" text-anchor="middle" fill="#495057">PU: 처리부 (Processing Unit)</text>
+<rect x="15" y="372" width="910" height="49.7" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="25" y="391.65" font-size="13" text-anchor="start" fill="#212529">명령어를 한 번에 하나씩 순서대로 실행한다.</text>
+<text x="25" y="410.5" font-size="13" text-anchor="start" fill="#212529">데이터마다 명령어를 매번 읽어야 하므로 비효율적이다.</text>
+</svg>

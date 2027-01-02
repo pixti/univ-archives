@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 410" width="940" height="410" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>기억장치 계층 구조</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">기억장치 계층 구조</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">캐시는 레지스터와 주기억장치 사이에 있으며 SRAM으로 만든다</text>
+<rect x="335" y="84" width="230" height="46" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="450" y="112.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">레지스터(Register)</text>
+<rect x="290" y="142" width="320" height="46" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="450" y="170.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">캐시(Cache) : SRAM</text>
+<rect x="245" y="200" width="410" height="46" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="450" y="228.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">주기억장치(Main Memory) : DRAM</text>
+<rect x="200" y="258" width="500" height="46" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="450" y="286.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">보조기억장치(Secondary Memory) : SSD &gt; HDD &gt; ODD &gt; FDD</text>
+<rect x="155" y="316" width="590" height="46" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="450" y="344.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">외부 저장장치(자기테이프) : DAT, DLT 등</text>
+<polyline points="110,84 110,362" fill="none" stroke="#1c7ed6" stroke-width="3" marker-end="url(#a1c7ed6)"/>
+<text x="96" y="214" font-size="13" text-anchor="end" fill="#1c7ed6" font-weight="700">저장 용량</text>
+<text x="96" y="231.55" font-size="13" text-anchor="end" fill="#1c7ed6" font-weight="700">Capacity</text>
+<text x="110" y="384" font-size="12" text-anchor="middle" fill="#1c7ed6">아래로 갈수록 큼</text>
+<polyline points="800,362 800,84" fill="none" stroke="#e03131" stroke-width="3" marker-end="url(#ae03131)"/>
+<text x="816" y="200" font-size="13" text-anchor="start" fill="#e03131" font-weight="700">속도</text>
+<text x="816" y="217.55" font-size="13" text-anchor="start" fill="#e03131" font-weight="700">Speed</text>
+<text x="816" y="235.1" font-size="13" text-anchor="start" fill="#e03131" font-weight="700">가격</text>
+<text x="816" y="252.65" font-size="13" text-anchor="start" fill="#e03131" font-weight="700">Price</text>
+<text x="800" y="384" font-size="12" text-anchor="middle" fill="#e03131">위로 갈수록 빠르고 비쌈</text>
+<polyline points="662,142 674,142 674,246 662,246" fill="none" stroke="#e8590c" stroke-width="1.6"/>
+<text x="682" y="190" font-size="12" text-anchor="start" fill="#e8590c" font-weight="700">주기억장치</text>
+<text x="682" y="206.2" font-size="12" text-anchor="start" fill="#e8590c" font-weight="700">(CPU가 직접</text>
+<text x="682" y="222.4" font-size="12" text-anchor="start" fill="#e8590c" font-weight="700">접근)</text>
+</svg>

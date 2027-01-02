@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 610" width="940" height="610" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>6트랜지스터(6T) SRAM 셀</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">6트랜지스터(6T) SRAM 셀</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">인버터 2개의 교차 연결이 값을 유지하고 M5, M6이 비트선과의 연결을 여닫는다</text>
+<polyline points="180,100 760,100" fill="none" stroke="#1c7ed6" stroke-width="2.2"/>
+<text x="170" y="105" font-size="14" text-anchor="end" fill="#1c7ed6" font-weight="700">WL</text>
+<polyline points="220,84 220,410" fill="none" stroke="#2f9e44" stroke-width="2.2"/>
+<text x="220" y="430" font-size="14" text-anchor="middle" fill="#2f9e44" font-weight="700">BL</text>
+<polyline points="209.92,417.12 230.08,417.12" fill="none" stroke="#2f9e44" stroke-width="1.3"/>
+<polyline points="720,84 720,410" fill="none" stroke="#2f9e44" stroke-width="2.2"/>
+<text x="720" y="430" font-size="14" text-anchor="middle" fill="#2f9e44" font-weight="700">BL</text>
+<polyline points="370,150 570,150" fill="none" stroke="#212529" stroke-width="2"/>
+<text x="470" y="142" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Vdd</text>
+<polyline points="370,370 570,370" fill="none" stroke="#212529" stroke-width="2"/>
+<polyline points="470,370 470,382" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="458,382 482,382" fill="none" stroke="#212529" stroke-width="1.8"/>
+<polyline points="462,387 478,387" fill="none" stroke="#212529" stroke-width="1.8"/>
+<polyline points="466,392 474,392" fill="none" stroke="#212529" stroke-width="1.8"/>
+<polyline points="422,187 422,213" fill="none" stroke="#212529" stroke-width="2.2"/>
+<polyline points="428,190 428,210" fill="none" stroke="#212529" stroke-width="2.2"/>
+<polyline points="422,191 410,191 410,178" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="422,209 410,209 410,222" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="432" cy="200" r="3.5" fill="#fff" stroke="#212529" stroke-width="1.4"/>
+<polyline points="436,200 440,200" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="422,312 422,338" fill="none" stroke="#212529" stroke-width="2.2"/>
+<polyline points="428,315 428,335" fill="none" stroke="#212529" stroke-width="2.2"/>
+<polyline points="422,316 410,316 410,303" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="422,334 410,334 410,347" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="428,325 440,325" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="410,150 410,178" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="410,222 410,303" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="410,347 410,370" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="440,200 440,325" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="410" cy="150" r="3.2" fill="#212529"/>
+<circle cx="410" cy="370" r="3.2" fill="#212529"/>
+<polyline points="518,187 518,213" fill="none" stroke="#212529" stroke-width="2.2"/>
+<polyline points="512,190 512,210" fill="none" stroke="#212529" stroke-width="2.2"/>
+<polyline points="518,191 530,191 530,178" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="518,209 530,209 530,222" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="508" cy="200" r="3.5" fill="#fff" stroke="#212529" stroke-width="1.4"/>
+<polyline points="504,200 500,200" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="518,312 518,338" fill="none" stroke="#212529" stroke-width="2.2"/>
+<polyline points="512,315 512,335" fill="none" stroke="#212529" stroke-width="2.2"/>
+<polyline points="518,316 530,316 530,303" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="518,334 530,334 530,347" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="512,325 500,325" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="530,150 530,178" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="530,222 530,303" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="530,347 530,370" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="500,200 500,325" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="530" cy="150" r="3.2" fill="#212529"/>
+<circle cx="530" cy="370" r="3.2" fill="#212529"/>
+<polyline points="410,250 500,250" fill="none" stroke="#e03131" stroke-width="1.8"/>
+<circle cx="500" cy="250" r="3.2" fill="#e03131"/>
+<circle cx="410" cy="250" r="3.2" fill="#e03131"/>
+<polyline points="530,278 440,278" fill="none" stroke="#7048e8" stroke-width="1.8"/>
+<circle cx="440" cy="278" r="3.2" fill="#7048e8"/>
+<circle cx="530" cy="278" r="3.2" fill="#7048e8"/>
+<polyline points="308,240 332,240" fill="none" stroke="#212529" stroke-width="2.2"/>
+<polyline points="311,234 329,234" fill="none" stroke="#212529" stroke-width="2.2"/>
+<polyline points="320,234 320,222" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="311,240 311,250 296,250" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="329,240 329,250 344,250" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="320,222 320,100" fill="none" stroke="#1c7ed6" stroke-width="1.6"/>
+<circle cx="320" cy="100" r="3.2" fill="#1c7ed6"/>
+<polyline points="220,250 296,250" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="220" cy="250" r="3.2" fill="#2f9e44"/>
+<polyline points="344,250 410,250" fill="none" stroke="#e03131" stroke-width="1.8"/>
+<polyline points="608,268 632,268" fill="none" stroke="#212529" stroke-width="2.2"/>
+<polyline points="611,262 629,262" fill="none" stroke="#212529" stroke-width="2.2"/>
+<polyline points="620,262 620,250" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="611,268 611,278 596,278" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="629,268 629,278 644,278" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="620,250 620,100" fill="none" stroke="#1c7ed6" stroke-width="1.6"/>
+<circle cx="620" cy="100" r="3.2" fill="#1c7ed6"/>
+<polyline points="644,278 720,278" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="720" cy="278" r="3.2" fill="#2f9e44"/>
+<polyline points="596,278 530,278" fill="none" stroke="#7048e8" stroke-width="1.8"/>
+<text x="382" y="205" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">M2</text>
+<text x="382" y="330" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">M1</text>
+<text x="558" y="205" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">M4</text>
+<text x="558" y="330" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">M3</text>
+<text x="320" y="272" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">M5</text>
+<text x="620" y="300" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">M6</text>
+<text x="375" y="243" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">Q</text>
+<polyline points="369.96,230.12 380.04,230.12" fill="none" stroke="#e03131" stroke-width="1.3"/>
+<text x="565" y="271" font-size="14" text-anchor="middle" fill="#7048e8" font-weight="700">Q</text>
+<text x="770" y="180" font-size="12" text-anchor="start" fill="#495057">M2, M4: PMOS</text>
+<text x="770" y="196.2" font-size="12" text-anchor="start" fill="#495057">M1, M3: NMOS</text>
+<text x="770" y="212.4" font-size="12" text-anchor="start" fill="#495057">M5, M6: 접근용</text>
+<text x="770" y="228.6" font-size="12" text-anchor="start" fill="#495057">NMOS</text>
+<rect x="120" y="462" width="70" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="155" y="480.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">동작</text>
+<rect x="190" y="462" width="50" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="215" y="480.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">WL</text>
+<rect x="240" y="462" width="190" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="335" y="480.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">비트선</text>
+<rect x="430" y="462" width="390" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="625" y="480.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">셀 내부</text>
+<rect x="120" y="490" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="155" y="508.32" font-size="12" text-anchor="middle" fill="#212529">유지</text>
+<rect x="190" y="490" width="50" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="215" y="508.32" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="240" y="490" width="190" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="335" y="508.32" font-size="12" text-anchor="middle" fill="#212529">연결 끊김</text>
+<rect x="430" y="490" width="390" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="625" y="508.32" font-size="12" text-anchor="middle" fill="#212529">두 인버터가 서로의 값을 계속 보강한다</text>
+<rect x="120" y="518" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="155" y="536.32" font-size="12" text-anchor="middle" fill="#212529">읽기</text>
+<rect x="190" y="518" width="50" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="215" y="536.32" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="240" y="518" width="190" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="335" y="536.32" font-size="12" text-anchor="middle" fill="#212529">두 비트선을 미리 충전</text>
+<rect x="430" y="518" width="390" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="625" y="536.32" font-size="12" text-anchor="middle" fill="#212529">0인 쪽 비트선 전압이 내려가고 감지 증폭기가 차이를 읽는다</text>
+<rect x="120" y="546" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="155" y="564.32" font-size="12" text-anchor="middle" fill="#212529">쓰기</text>
+<rect x="190" y="546" width="50" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="215" y="564.32" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="240" y="546" width="190" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="335" y="564.32" font-size="12" text-anchor="middle" fill="#212529">BL = 값, 반대쪽 = 보수</text>
+<rect x="430" y="546" width="390" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="625" y="564.32" font-size="12" text-anchor="middle" fill="#212529">비트선이 Q를 강제로 새 값으로 바꾼다</text>
+</svg>

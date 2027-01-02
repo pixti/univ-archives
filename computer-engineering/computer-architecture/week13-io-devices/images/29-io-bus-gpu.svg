@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 440" width="940" height="440" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>입출력장치와 그래픽 시스템의 버스 구조</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">입출력장치와 그래픽 시스템의 버스 구조</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">GPU가 만든 화면은 프레임 버퍼에 저장되고, 비디오 제어기가 이를 읽어 모니터로 보낸다</text>
+<rect x="40" y="200" width="130" height="58" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="105" y="234.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">CPU</text>
+<rect x="200" y="200" width="150" height="58" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="275" y="224.94" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">시스템 메모리</text>
+<text x="275" y="243.14" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">(DRAM)</text>
+<rect x="390" y="200" width="170" height="58" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="475" y="224.94" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">디스플레이 프로세서</text>
+<text x="475" y="243.14" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">(GPU)</text>
+<rect x="620" y="200" width="180" height="58" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="710" y="224.94" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">디스플레이</text>
+<text x="710" y="243.14" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">프로세서 메모리</text>
+<rect x="390" y="90" width="170" height="58" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="475" y="114.94" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">프레임 버퍼</text>
+<text x="475" y="133.14" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">(VRAM)</text>
+<rect x="620" y="90" width="150" height="58" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="695" y="115.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">비디오 제어기</text>
+<text x="695" y="132.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">(Video controller)</text>
+<rect x="820" y="90" width="100" height="58" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="870" y="124.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">모니터</text>
+<polyline points="475,148 475,199" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)" marker-start="url(#a495057)"/>
+<polyline points="560,119 618,119" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="770,119 818,119" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="560,229 619,229" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)" marker-start="url(#a495057)"/>
+<rect x="40" y="300" width="760" height="34" rx="3" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="420" y="322.04" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">시스템 버스 (System bus)</text>
+<rect x="40" y="380" width="760" height="40" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="420" y="405.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">입출력장치: 키보드, 마우스, 프린터</text>
+<polyline points="105,258 105,299" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)" marker-start="url(#a495057)"/>
+<polyline points="275,258 275,299" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)" marker-start="url(#a495057)"/>
+<polyline points="475,258 475,299" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)" marker-start="url(#a495057)"/>
+<polyline points="420,334 420,379" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)" marker-start="url(#a495057)"/>
+<text x="40" y="92" font-size="13" text-anchor="start" fill="#212529">① CPU가 그리기 명령을 GPU에 보낸다</text>
+<text x="40" y="112" font-size="13" text-anchor="start" fill="#212529">② GPU가 화소 값을 계산하여</text>
+<text x="40" y="132" font-size="13" text-anchor="start" fill="#212529">   프레임 버퍼에 쓴다</text>
+<text x="40" y="160" font-size="13" text-anchor="start" fill="#212529">③ 비디오 제어기가 주기적으로 읽어 표시한다</text>
+</svg>

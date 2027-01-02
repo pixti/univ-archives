@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 600" width="940" height="600" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>8086 플래그 변경 · 프로세서 제어 · 문자열 명령어</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">8086 플래그 변경 · 프로세서 제어 · 문자열 명령어</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">문자열 명령어는 SI를 원본 주소, DI를 목적지 주소로 사용한다</text>
+<text x="15" y="79" font-size="13" text-anchor="start" fill="#212529" font-weight="700">플래그 변경</text>
+<rect x="15" y="86" width="70" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="50" y="104.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">명령어</text>
+<rect x="85" y="86" width="260" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="215" y="104.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">동작</text>
+<rect x="345" y="86" width="110" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="400" y="104.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">결과</text>
+<rect x="15" y="114" width="70" height="28" fill="#f3f0ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="50" y="132.5" font-size="12.5" text-anchor="middle" fill="#7048e8" font-weight="700">CLC</text>
+<rect x="85" y="114" width="260" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="215" y="132.5" font-size="12.5" text-anchor="middle" fill="#212529">캐리 플래그를 지운다 (Clear)</text>
+<rect x="345" y="114" width="110" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="400" y="132.5" font-size="12.5" text-anchor="middle" fill="#212529">CF = 0</text>
+<rect x="15" y="142" width="70" height="28" fill="#f3f0ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="50" y="160.5" font-size="12.5" text-anchor="middle" fill="#7048e8" font-weight="700">STC</text>
+<rect x="85" y="142" width="260" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="215" y="160.5" font-size="12.5" text-anchor="middle" fill="#212529">캐리 플래그를 설정한다 (Set)</text>
+<rect x="345" y="142" width="110" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="400" y="160.5" font-size="12.5" text-anchor="middle" fill="#212529">CF = 1</text>
+<rect x="15" y="170" width="70" height="28" fill="#f3f0ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="50" y="188.5" font-size="12.5" text-anchor="middle" fill="#7048e8" font-weight="700">CLI</text>
+<rect x="85" y="170" width="260" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="215" y="188.5" font-size="12.5" text-anchor="middle" fill="#212529">인터럽트 플래그를 지운다</text>
+<rect x="345" y="170" width="110" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="400" y="188.5" font-size="12.5" text-anchor="middle" fill="#212529">IF = 0</text>
+<rect x="15" y="198" width="70" height="28" fill="#f3f0ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="50" y="216.5" font-size="12.5" text-anchor="middle" fill="#7048e8" font-weight="700">STI</text>
+<rect x="85" y="198" width="260" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="215" y="216.5" font-size="12.5" text-anchor="middle" fill="#212529">인터럽트 플래그를 설정한다</text>
+<rect x="345" y="198" width="110" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="400" y="216.5" font-size="12.5" text-anchor="middle" fill="#212529">IF = 1</text>
+<text x="475" y="79" font-size="13" text-anchor="start" fill="#212529" font-weight="700">프로세서 제어</text>
+<rect x="475" y="86" width="70" height="35" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="510" y="108" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">명령어</text>
+<rect x="545" y="86" width="380" height="35" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="735" y="108" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">동작</text>
+<rect x="475" y="121" width="70" height="35" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="510" y="143" font-size="12.5" text-anchor="middle" fill="#e8590c" font-weight="700">HLT</text>
+<rect x="545" y="121" width="380" height="35" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="143" font-size="12.5" text-anchor="middle" fill="#212529">실행을 멈춘다 (인터럽트나 리셋까지)</text>
+<rect x="475" y="156" width="70" height="35" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="510" y="178" font-size="12.5" text-anchor="middle" fill="#e8590c" font-weight="700">WAIT</text>
+<rect x="545" y="156" width="380" height="35" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="178" font-size="12.5" text-anchor="middle" fill="#212529">외부 신호를 기다리며 유휴 상태에 머문다</text>
+<rect x="475" y="191" width="70" height="35" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="510" y="213" font-size="12.5" text-anchor="middle" fill="#e8590c" font-weight="700">LOCK</text>
+<rect x="545" y="191" width="380" height="35" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="213" font-size="12.5" text-anchor="middle" fill="#212529">다음 명령어가 끝날 때까지 LOCK 핀을 Low로 유지한다</text>
+<text x="15" y="253" font-size="13" text-anchor="start" fill="#212529" font-weight="700">문자열 연산</text>
+<rect x="15" y="260" width="70" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="50" y="278.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">명령어</text>
+<rect x="85" y="260" width="600" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="385" y="278.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">동작</text>
+<rect x="685" y="260" width="240" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="805" y="278.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">데이터 흐름</text>
+<rect x="15" y="288" width="70" height="28" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="50" y="306.5" font-size="12.5" text-anchor="middle" fill="#f08c00" font-weight="700">MOVS</text>
+<rect x="85" y="288" width="600" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="385" y="306.5" font-size="12.5" text-anchor="middle" fill="#212529">SI가 가리키는 8/16비트 데이터를 DI가 가리키는 곳으로 복사한다</text>
+<rect x="685" y="288" width="240" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="805" y="306.5" font-size="12.5" text-anchor="middle" fill="#212529">M[SI] → M[DI]</text>
+<rect x="15" y="316" width="70" height="28" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="50" y="334.5" font-size="12.5" text-anchor="middle" fill="#f08c00" font-weight="700">CMPS</text>
+<rect x="85" y="316" width="600" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="385" y="334.5" font-size="12.5" text-anchor="middle" fill="#212529">SI가 가리키는 내용과 DI가 가리키는 내용을 비교한다</text>
+<rect x="685" y="316" width="240" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="805" y="334.5" font-size="12.5" text-anchor="middle" fill="#212529">M[SI] - M[DI] → 플래그</text>
+<rect x="15" y="344" width="70" height="28" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="50" y="362.5" font-size="12.5" text-anchor="middle" fill="#f08c00" font-weight="700">LODS</text>
+<rect x="85" y="344" width="600" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="385" y="362.5" font-size="12.5" text-anchor="middle" fill="#212529">SI가 가리키는 데이터를 AL 또는 AX로 적재한다</text>
+<rect x="685" y="344" width="240" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="805" y="362.5" font-size="12.5" text-anchor="middle" fill="#212529">M[SI] → AL/AX</text>
+<rect x="15" y="372" width="70" height="28" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="50" y="390.5" font-size="12.5" text-anchor="middle" fill="#f08c00" font-weight="700">STOS</text>
+<rect x="85" y="372" width="600" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="385" y="390.5" font-size="12.5" text-anchor="middle" fill="#212529">AL 또는 AX의 데이터를 DI가 가리키는 곳에 저장한다</text>
+<rect x="685" y="372" width="240" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="805" y="390.5" font-size="12.5" text-anchor="middle" fill="#212529">AL/AX → M[DI]</text>
+<rect x="90" y="450" width="200" height="50" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="190" y="480.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">원본 M[SI]</text>
+<rect x="650" y="450" width="200" height="50" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="750" y="480.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">목적지 M[DI]</text>
+<rect x="390" y="530" width="160" height="44" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="470" y="557.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">AL / AX</text>
+<polyline points="290,464 650,464" fill="none" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#a1c7ed6)"/>
+<text x="470" y="457" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">MOVS</text>
+<polyline points="290,488 650,488" fill="none" stroke="#7048e8" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#a7048e8)" marker-start="url(#a7048e8)"/>
+<text x="470" y="506" font-size="12.5" text-anchor="middle" fill="#7048e8" font-weight="700">CMPS (비교 후 플래그 변경)</text>
+<polyline points="190,500 190,552 390,552" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)"/>
+<text x="290" y="545" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">LODS</text>
+<polyline points="550,552 750,552 750,500" fill="none" stroke="#2f9e44" stroke-width="1.8" marker-end="url(#a2f9e44)"/>
+<text x="650" y="545" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="700">STOS</text>
+<text x="470" y="591" font-size="12" text-anchor="middle" fill="#495057">실행할 때마다 SI, DI가 데이터 크기만큼 증가(DF = 0)하거나 감소(DF = 1)한다</text>
+</svg>

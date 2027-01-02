@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 370" width="920" height="370" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>병렬 가산기</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="460" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">병렬 가산기</text>
+<text x="460" y="51" text-anchor="middle" font-size="12.5" fill="#495057">전가산기를 비트 수만큼 잇고, 아랫자리의 자리올림 출력을 윗자리의 자리올림 입력으로 보낸다</text>
+<rect x="730" y="150" width="100" height="74" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="780" y="183.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">전가산기</text>
+<text x="780" y="200.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Full Adder</text>
+<polyline points="780,224 780,268" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="780" y="286" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">S₀</text>
+<polyline points="730,187 620,187" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="675" y="179" font-size="12.5" text-anchor="middle" fill="#495057">C₁</text>
+<rect x="520" y="150" width="100" height="74" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="570" y="183.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">전가산기</text>
+<text x="570" y="200.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Full Adder</text>
+<polyline points="570,224 570,268" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="570" y="286" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">S₁</text>
+<polyline points="520,187 410,187" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="465" y="179" font-size="12.5" text-anchor="middle" fill="#495057">C₂</text>
+<rect x="310" y="150" width="100" height="74" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="360" y="183.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">전가산기</text>
+<text x="360" y="200.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Full Adder</text>
+<polyline points="360,224 360,268" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="360" y="286" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">S₂</text>
+<polyline points="310,187 275,187" fill="none" stroke="#212529" stroke-width="1.8"/>
+<text x="255" y="191" font-size="16" text-anchor="middle" fill="#212529">…</text>
+<polyline points="235,187 200,187" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<rect x="100" y="150" width="100" height="74" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="150" y="183.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">전가산기</text>
+<text x="150" y="200.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Full Adder</text>
+<polyline points="150,224 150,268" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="150" y="286" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">Sₙ</text>
+<polyline points="100,187 50,187" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="62" y="176" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Cout</text>
+<text x="758" y="100" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">B₀</text>
+<polyline points="758,108 758,150" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="802" y="100" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">A₀</text>
+<polyline points="802,108 802,150" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="548" y="100" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">B₁</text>
+<polyline points="548,108 548,150" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="592" y="100" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">A₁</text>
+<polyline points="592,108 592,150" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="338" y="100" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">B₂</text>
+<polyline points="338,108 338,150" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="382" y="100" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">A₂</text>
+<polyline points="382,108 382,150" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="128" y="100" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">Bₙ</text>
+<polyline points="128,108 128,150" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="172" y="100" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">Aₙ</text>
+<polyline points="172,108 172,150" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<polyline points="880,187 830,187" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="868" y="176" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Cin = 0</text>
+<text x="460" y="330" font-size="12.5" text-anchor="middle" fill="#495057">자리올림이 C₁, C₂, … 순서로 전파되므로 비트 수가 늘면 계산 시간도 늘어난다(리플 캐리)</text>
+</svg>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>RAID 0~6 비교</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">RAID 0~6 비교</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">n은 디스크 수, 속도는 디스크 한 개를 1로 본 배수다</text>
+<rect x="20" y="76" width="74" height="33" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="57" y="97" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">레벨</text>
+<rect x="94" y="76" width="256" height="33" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="222" y="97" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">방식</text>
+<rect x="350" y="76" width="80" height="33" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="390" y="97" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">최소 디스크</text>
+<rect x="430" y="76" width="150" height="33" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="505" y="97" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">공간 효율</text>
+<rect x="580" y="76" width="80" height="33" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="620" y="97" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">고장 허용</text>
+<rect x="660" y="76" width="110" height="33" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="715" y="97" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">읽기</text>
+<rect x="770" y="76" width="170" height="33" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="855" y="97" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">쓰기</text>
+<rect x="20" y="109" width="74" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="57" y="130" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">RAID 0</text>
+<rect x="94" y="109" width="256" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="222" y="130" font-size="12.5" text-anchor="middle" fill="#212529">블록 스트라이핑, 패리티 · 미러링 없음</text>
+<rect x="350" y="109" width="80" height="33" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="390" y="130" font-size="12.5" text-anchor="middle" fill="#f08c00" font-weight="700">2</text>
+<rect x="430" y="109" width="150" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="505" y="130" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="580" y="109" width="80" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="620" y="130" font-size="12.5" text-anchor="middle" fill="#212529">없음</text>
+<rect x="660" y="109" width="110" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="715" y="130" font-size="12.5" text-anchor="middle" fill="#212529">n</text>
+<rect x="770" y="109" width="170" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="855" y="130" font-size="12.5" text-anchor="middle" fill="#212529">n</text>
+<rect x="20" y="142" width="74" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="57" y="163" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">RAID 1</text>
+<rect x="94" y="142" width="256" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="222" y="163" font-size="12.5" text-anchor="middle" fill="#212529">미러링, 패리티 · 스트라이핑 없음</text>
+<rect x="350" y="142" width="80" height="33" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="390" y="163" font-size="12.5" text-anchor="middle" fill="#f08c00" font-weight="700">2</text>
+<rect x="430" y="142" width="150" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="505" y="163" font-size="12.5" text-anchor="middle" fill="#212529">1/n</text>
+<rect x="580" y="142" width="80" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="620" y="163" font-size="12.5" text-anchor="middle" fill="#212529">n-1개</text>
+<rect x="660" y="142" width="110" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="715" y="163" font-size="12.5" text-anchor="middle" fill="#212529">n</text>
+<rect x="770" y="142" width="170" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="855" y="163" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="20" y="175" width="74" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="57" y="196" font-size="12.5" text-anchor="middle" fill="#212529">RAID 2</text>
+<rect x="94" y="175" width="256" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="222" y="196" font-size="12.5" text-anchor="middle" fill="#212529">비트 스트라이핑 + 해밍 코드</text>
+<rect x="350" y="175" width="80" height="33" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="390" y="196" font-size="12.5" text-anchor="middle" fill="#f08c00" font-weight="700">3</text>
+<rect x="430" y="175" width="150" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="505" y="196" font-size="12.5" text-anchor="middle" fill="#212529">1 - (1/n)·log2(n+1)</text>
+<rect x="580" y="175" width="80" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="620" y="196" font-size="12.5" text-anchor="middle" fill="#212529">1개</text>
+<rect x="660" y="175" width="110" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="715" y="196" font-size="12.5" text-anchor="middle" fill="#212529">경우에 따라 다름</text>
+<rect x="770" y="175" width="170" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="855" y="196" font-size="12.5" text-anchor="middle" fill="#212529">경우에 따라 다름</text>
+<rect x="20" y="208" width="74" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="57" y="229" font-size="12.5" text-anchor="middle" fill="#212529">RAID 3</text>
+<rect x="94" y="208" width="256" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="222" y="229" font-size="12.5" text-anchor="middle" fill="#212529">바이트 스트라이핑 + 전용 패리티</text>
+<rect x="350" y="208" width="80" height="33" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="390" y="229" font-size="12.5" text-anchor="middle" fill="#f08c00" font-weight="700">3</text>
+<rect x="430" y="208" width="150" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="505" y="229" font-size="12.5" text-anchor="middle" fill="#212529">1 - 1/n</text>
+<rect x="580" y="208" width="80" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="620" y="229" font-size="12.5" text-anchor="middle" fill="#212529">1개</text>
+<rect x="660" y="208" width="110" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="715" y="229" font-size="12.5" text-anchor="middle" fill="#212529">n-1</text>
+<rect x="770" y="208" width="170" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="855" y="229" font-size="12.5" text-anchor="middle" fill="#212529">n-1</text>
+<rect x="20" y="241" width="74" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="57" y="262" font-size="12.5" text-anchor="middle" fill="#212529">RAID 4</text>
+<rect x="94" y="241" width="256" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="222" y="262" font-size="12.5" text-anchor="middle" fill="#212529">블록 스트라이핑 + 전용 패리티</text>
+<rect x="350" y="241" width="80" height="33" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="390" y="262" font-size="12.5" text-anchor="middle" fill="#f08c00" font-weight="700">3</text>
+<rect x="430" y="241" width="150" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="505" y="262" font-size="12.5" text-anchor="middle" fill="#212529">1 - 1/n</text>
+<rect x="580" y="241" width="80" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="620" y="262" font-size="12.5" text-anchor="middle" fill="#212529">1개</text>
+<rect x="660" y="241" width="110" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="715" y="262" font-size="12.5" text-anchor="middle" fill="#212529">n-1</text>
+<rect x="770" y="241" width="170" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="855" y="262" font-size="12.5" text-anchor="middle" fill="#212529">n-1</text>
+<rect x="20" y="274" width="74" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="57" y="295" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">RAID 5</text>
+<rect x="94" y="274" width="256" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="222" y="295" font-size="12.5" text-anchor="middle" fill="#212529">블록 스트라이핑 + 분산 패리티</text>
+<rect x="350" y="274" width="80" height="33" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="390" y="295" font-size="12.5" text-anchor="middle" fill="#f08c00" font-weight="700">3</text>
+<rect x="430" y="274" width="150" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="505" y="295" font-size="12.5" text-anchor="middle" fill="#212529">1 - 1/n</text>
+<rect x="580" y="274" width="80" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="620" y="295" font-size="12.5" text-anchor="middle" fill="#212529">1개</text>
+<rect x="660" y="274" width="110" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="715" y="295" font-size="12.5" text-anchor="middle" fill="#212529">n</text>
+<rect x="770" y="274" width="170" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="855" y="295" font-size="12.5" text-anchor="middle" fill="#212529">한 섹터 1/4, 전체 줄 n-1</text>
+<rect x="20" y="307" width="74" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="57" y="328" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">RAID 6</text>
+<rect x="94" y="307" width="256" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="222" y="328" font-size="12.5" text-anchor="middle" fill="#212529">블록 스트라이핑 + 이중 분산 패리티</text>
+<rect x="350" y="307" width="80" height="33" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="390" y="328" font-size="12.5" text-anchor="middle" fill="#f08c00" font-weight="700">4</text>
+<rect x="430" y="307" width="150" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="505" y="328" font-size="12.5" text-anchor="middle" fill="#212529">1 - 2/n</text>
+<rect x="580" y="307" width="80" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="620" y="328" font-size="12.5" text-anchor="middle" fill="#212529">2개</text>
+<rect x="660" y="307" width="110" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="715" y="328" font-size="12.5" text-anchor="middle" fill="#212529">n</text>
+<rect x="770" y="307" width="170" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="855" y="328" font-size="12.5" text-anchor="middle" fill="#212529">한 섹터 1/6, 전체 줄 n-2</text>
+<text x="480" y="366" font-size="12.5" text-anchor="middle" fill="#212529">한 섹터만 고칠 때 RAID 5는 옛 데이터 · 옛 패리티 읽기와 새 값 쓰기로 4번, RAID 6은 6번 입출력한다.</text>
+<text x="480" y="386" font-size="12.5" text-anchor="middle" fill="#495057">실제로 많이 쓰는 레벨은 0, 1, 5, 6이다.</text>
+</svg>

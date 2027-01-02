@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" width="920" height="460" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>CISC와 RISC의 곱셈 수행 방식</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="460" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">CISC와 RISC의 곱셈 수행 방식</text>
+<text x="460" y="51" text-anchor="middle" font-size="12.5" fill="#495057">같은 작업을 CISC는 명령어 1개로, RISC는 단순한 명령어 4개로 수행한다 (예: M[0A] = 6, M[1F] = 7)</text>
+<rect x="15" y="68" width="435" height="376" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="470" y="68" width="435" height="376" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="29" y="90" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">CISC</text>
+<text x="484" y="90" font-size="14" text-anchor="start" fill="#e8590c" font-weight="700">RISC</text>
+<rect x="40" y="104" width="385" height="36" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="232.5" y="127.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">MUL 0A, 1F</text>
+<rect x="70" y="166" width="325" height="32" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="232.5" y="186.68" font-size="13" text-anchor="middle" fill="#212529">M[0A] = 6을 읽는다</text>
+<polyline points="232,140 232,166" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="70" y="210" width="325" height="32" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="232.5" y="230.68" font-size="13" text-anchor="middle" fill="#212529">M[1F] = 7을 읽는다</text>
+<polyline points="232,198 232,210" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="70" y="254" width="325" height="32" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="232.5" y="274.68" font-size="13" text-anchor="middle" fill="#212529">ALU에서 6 × 7 = 42를 계산한다</text>
+<polyline points="232,242 232,254" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="70" y="298" width="325" height="32" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="232.5" y="318.68" font-size="13" text-anchor="middle" fill="#212529">결과 42를 기억장치에 저장한다</text>
+<polyline points="232,286 232,298" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="232" y="362" font-size="12.5" text-anchor="middle" fill="#1c7ed6">명령어 1개 안에서 여러 단계를 모두 처리한다</text>
+<rect x="490" y="104" width="130" height="44" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="555" y="130.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">명령어</text>
+<rect x="620" y="104" width="145" height="44" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="692.5" y="130.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">동작</text>
+<rect x="765" y="104" width="60" height="44" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="795" y="130.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">A</text>
+<rect x="825" y="104" width="60" height="44" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="855" y="130.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">B</text>
+<rect x="490" y="148" width="130" height="44" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="555" y="174.68" font-size="13" text-anchor="middle" fill="#212529">LOAD A, 0A</text>
+<rect x="620" y="148" width="145" height="44" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="692.5" y="174.68" font-size="13" text-anchor="middle" fill="#212529">A ← M[0A]</text>
+<rect x="765" y="148" width="60" height="44" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="795" y="174.68" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">6</text>
+<rect x="825" y="148" width="60" height="44" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="855" y="174.68" font-size="13" text-anchor="middle" fill="#212529">—</text>
+<rect x="490" y="192" width="130" height="44" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="555" y="218.68" font-size="13" text-anchor="middle" fill="#212529">LOAD B, 1F</text>
+<rect x="620" y="192" width="145" height="44" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="692.5" y="218.68" font-size="13" text-anchor="middle" fill="#212529">B ← M[1F]</text>
+<rect x="765" y="192" width="60" height="44" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="795" y="218.68" font-size="13" text-anchor="middle" fill="#212529">6</text>
+<rect x="825" y="192" width="60" height="44" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="855" y="218.68" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">7</text>
+<rect x="490" y="236" width="130" height="44" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="555" y="262.68" font-size="13" text-anchor="middle" fill="#212529">MUL A, B</text>
+<rect x="620" y="236" width="145" height="44" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="692.5" y="262.68" font-size="13" text-anchor="middle" fill="#212529">A ← A × B</text>
+<rect x="765" y="236" width="60" height="44" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="795" y="262.68" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">42</text>
+<rect x="825" y="236" width="60" height="44" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="855" y="262.68" font-size="13" text-anchor="middle" fill="#212529">7</text>
+<rect x="490" y="280" width="130" height="44" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="555" y="306.68" font-size="13" text-anchor="middle" fill="#212529">STOR 1F, A</text>
+<rect x="620" y="280" width="145" height="44" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="692.5" y="306.68" font-size="13" text-anchor="middle" fill="#212529">M[1F] ← A</text>
+<rect x="765" y="280" width="60" height="44" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="795" y="306.68" font-size="13" text-anchor="middle" fill="#212529">42</text>
+<rect x="825" y="280" width="60" height="44" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="855" y="306.68" font-size="13" text-anchor="middle" fill="#212529">7</text>
+<text x="688" y="346" font-size="12.5" text-anchor="middle" fill="#e8590c">기억장치 접근은 LOAD와 STOR만 담당한다</text>
+<text x="688" y="366" font-size="12.5" text-anchor="middle" fill="#e8590c">MUL은 레지스터만 사용한다</text>
+<rect x="40" y="384" width="385" height="30.85" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="50" y="403.65" font-size="13" text-anchor="start" fill="#212529">명령어 1개, 명령어 해석: 복잡 (RAM 접근 포함)</text>
+<rect x="490" y="384" width="395" height="30.85" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="500" y="403.65" font-size="13" text-anchor="start" fill="#212529">명령어 4개, 명령어 해석: 단순</text>
+</svg>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 360" width="940" height="360" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>캐시 사상 방식의 비교</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">캐시 사상 방식의 비교</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">주기억장치 블록을 캐시의 어느 슬롯에 놓을 수 있는지가 다르다</text>
+<rect x="20" y="84" width="140" height="36" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="90" y="106.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">구분</text>
+<rect x="160" y="84" width="230" height="36" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="275" y="106.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">직접 매핑(Direct)</text>
+<rect x="390" y="84" width="240" height="36" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="510" y="106.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">연관 매핑(Associative)</text>
+<rect x="630" y="84" width="290" height="36" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="775" y="106.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">집합 연관 매핑(Set Associative)</text>
+<rect x="20" y="120" width="140" height="36" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="142.68" font-size="13" text-anchor="middle" fill="#212529">놓을 자리</text>
+<rect x="160" y="120" width="230" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="275" y="142.68" font-size="13" text-anchor="middle" fill="#212529">정해진 슬롯 1개</text>
+<rect x="390" y="120" width="240" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="510" y="142.68" font-size="13" text-anchor="middle" fill="#212529">아무 슬롯</text>
+<rect x="630" y="120" width="290" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="775" y="142.68" font-size="13" text-anchor="middle" fill="#212529">정해진 집합 안의 아무 슬롯</text>
+<rect x="20" y="156" width="140" height="36" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="178.68" font-size="13" text-anchor="middle" fill="#212529">주소 구성</text>
+<rect x="160" y="156" width="230" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="275" y="178.68" font-size="13" text-anchor="middle" fill="#212529">태그 | 슬롯 | 오프셋</text>
+<rect x="390" y="156" width="240" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="510" y="178.68" font-size="13" text-anchor="middle" fill="#212529">태그 | 오프셋</text>
+<rect x="630" y="156" width="290" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="775" y="178.68" font-size="13" text-anchor="middle" fill="#212529">태그 | 집합 | 오프셋</text>
+<rect x="20" y="192" width="140" height="36" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="214.68" font-size="13" text-anchor="middle" fill="#212529">태그 비교 횟수</text>
+<rect x="160" y="192" width="230" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="275" y="214.68" font-size="13" text-anchor="middle" fill="#212529">1개</text>
+<rect x="390" y="192" width="240" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="510" y="214.68" font-size="13" text-anchor="middle" fill="#212529">모든 슬롯</text>
+<rect x="630" y="192" width="290" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="775" y="214.68" font-size="13" text-anchor="middle" fill="#212529">집합 안의 슬롯 수</text>
+<rect x="20" y="228" width="140" height="36" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="250.68" font-size="13" text-anchor="middle" fill="#212529">교체 알고리즘</text>
+<rect x="160" y="228" width="230" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="275" y="250.68" font-size="13" text-anchor="middle" fill="#212529">필요 없음</text>
+<rect x="390" y="228" width="240" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="510" y="250.68" font-size="13" text-anchor="middle" fill="#212529">필요</text>
+<rect x="630" y="228" width="290" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="775" y="250.68" font-size="13" text-anchor="middle" fill="#212529">필요</text>
+<rect x="20" y="264" width="140" height="36" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="286.68" font-size="13" text-anchor="middle" fill="#212529">장점</text>
+<rect x="160" y="264" width="230" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="275" y="286.68" font-size="13" text-anchor="middle" fill="#212529">단순하고 빠르다</text>
+<rect x="390" y="264" width="240" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="510" y="286.68" font-size="13" text-anchor="middle" fill="#212529">충돌 실패가 없다</text>
+<rect x="630" y="264" width="290" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="775" y="286.68" font-size="13" text-anchor="middle" fill="#212529">두 방식의 절충이다</text>
+<rect x="20" y="300" width="140" height="36" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="322.68" font-size="13" text-anchor="middle" fill="#212529">단점</text>
+<rect x="160" y="300" width="230" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="275" y="322.68" font-size="13" text-anchor="middle" fill="#212529">같은 슬롯끼리 충돌한다</text>
+<rect x="390" y="300" width="240" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="510" y="322.68" font-size="13" text-anchor="middle" fill="#212529">비교 회로가 많고 비싸다</text>
+<rect x="630" y="300" width="290" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="775" y="322.68" font-size="13" text-anchor="middle" fill="#212529">직접 매핑보다 복잡하다</text>
+</svg>

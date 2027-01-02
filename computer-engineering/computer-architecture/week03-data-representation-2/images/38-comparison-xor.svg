@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 370" width="940" height="370" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>XOR을 이용한 비교</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">XOR을 이용한 비교</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">두 비트열이 같으면 XOR 결과가 모두 0이다</text>
+<text x="25" y="103" font-size="14" text-anchor="start" fill="#212529" font-weight="700">다른 경우: 1이 나온 자리가 서로 다른 비트이다</text>
+<text x="95" y="136" font-size="13.5" text-anchor="end" fill="#212529" font-weight="700">A</text>
+<text x="130" y="136" font-size="14" text-anchor="middle" fill="#7048e8" font-weight="700"></text>
+<rect x="160" y="115" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="176" y="136.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="192" y="115" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="208" y="136.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="224" y="115" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="240" y="136.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="256" y="115" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="272" y="136.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="288" y="115" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="304" y="136.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="320" y="115" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="336" y="136.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="352" y="115" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="368" y="136.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="384" y="115" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="400" y="136.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="95" y="176" font-size="13.5" text-anchor="end" fill="#212529" font-weight="700">B</text>
+<text x="130" y="176" font-size="14" text-anchor="middle" fill="#7048e8" font-weight="700">XOR</text>
+<rect x="160" y="155" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="176" y="176.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="192" y="155" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="208" y="176.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="224" y="155" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="240" y="176.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="256" y="155" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="272" y="176.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="288" y="155" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="304" y="176.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="320" y="155" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="336" y="176.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="352" y="155" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="368" y="176.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="384" y="155" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="400" y="176.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="95" y="216" font-size="13.5" text-anchor="end" fill="#212529" font-weight="700">C 결과</text>
+<text x="130" y="216" font-size="14" text-anchor="middle" fill="#7048e8" font-weight="700"></text>
+<rect x="160" y="195" width="32" height="32" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.1"/>
+<text x="176" y="216.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="192" y="195" width="32" height="32" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.1"/>
+<text x="208" y="216.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="224" y="195" width="32" height="32" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.1"/>
+<text x="240" y="216.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="256" y="195" width="32" height="32" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.1"/>
+<text x="272" y="216.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="288" y="195" width="32" height="32" rx="0" fill="#fff5f5" stroke="#e03131" stroke-width="1.1"/>
+<text x="304" y="216.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="320" y="195" width="32" height="32" rx="0" fill="#fff5f5" stroke="#e03131" stroke-width="1.1"/>
+<text x="336" y="216.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="352" y="195" width="32" height="32" rx="0" fill="#fff5f5" stroke="#e03131" stroke-width="1.1"/>
+<text x="368" y="216.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="384" y="195" width="32" height="32" rx="0" fill="#fff5f5" stroke="#e03131" stroke-width="1.1"/>
+<text x="400" y="216.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<polyline points="30,191 416,191" fill="none" stroke="#212529" stroke-width="1.8"/>
+<text x="95" y="286" font-size="13.5" text-anchor="end" fill="#212529" font-weight="700">A</text>
+<text x="130" y="286" font-size="14" text-anchor="middle" fill="#7048e8" font-weight="700"></text>
+<rect x="160" y="265" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="176" y="286.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="192" y="265" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="208" y="286.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="224" y="265" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="240" y="286.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="256" y="265" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="272" y="286.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="288" y="265" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="304" y="286.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="320" y="265" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="336" y="286.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="352" y="265" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="368" y="286.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="384" y="265" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="400" y="286.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="95" y="326" font-size="13.5" text-anchor="end" fill="#212529" font-weight="700">B</text>
+<text x="130" y="326" font-size="14" text-anchor="middle" fill="#7048e8" font-weight="700">XOR</text>
+<rect x="160" y="305" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="176" y="326.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="192" y="305" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="208" y="326.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="224" y="305" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="240" y="326.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="256" y="305" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="272" y="326.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="288" y="305" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="304" y="326.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="320" y="305" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="336" y="326.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="352" y="305" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="368" y="326.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="384" y="305" width="32" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="400" y="326.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="430" y="305" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">→ 0000 0000: 같다</text>
+<rect x="600" y="95" width="310" height="170.6" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="610" y="116.175" font-size="13.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">if (var1 == var2)</text>
+<text x="610" y="135.75" font-size="13.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">{</text>
+<text x="610" y="155.325" font-size="13.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">    printf("Equal");</text>
+<text x="610" y="174.9" font-size="13.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">}</text>
+<text x="610" y="194.475" font-size="13.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">else</text>
+<text x="610" y="214.05" font-size="13.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">{</text>
+<text x="610" y="233.625" font-size="13.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">    printf("Different");</text>
+<text x="610" y="253.2" font-size="13.5" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">}</text>
+<rect x="600" y="285" width="310" height="49.7" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="610" y="304.65" font-size="13" text-anchor="start" fill="#212529">CPU는 두 값을 연산한 결과가</text>
+<text x="610" y="323.5" font-size="13" text-anchor="start" fill="#212529">0인지 검사해 == 를 판정한다.</text>
+</svg>

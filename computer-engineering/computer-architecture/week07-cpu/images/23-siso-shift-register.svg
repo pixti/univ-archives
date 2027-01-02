@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 530" width="920" height="530" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>직렬 입력 · 직렬 출력(SISO) 레지스터</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="460" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">직렬 입력 · 직렬 출력(SISO) 레지스터</text>
+<text x="460" y="51" text-anchor="middle" font-size="12.5" fill="#495057">클럭마다 모든 비트가 오른쪽으로 한 칸 옮겨지므로 4비트 입력에 4클럭이 든다</text>
+<rect x="150" y="100" width="92" height="80" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="157" y="125" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">D₃</text>
+<text x="235" y="125" font-size="12.5" text-anchor="end" fill="#212529" font-weight="700">Q₃</text>
+<text x="196" y="148" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">FF-3</text>
+<polyline points="150,156 159,162 150,168" fill="none" stroke="#e8590c" stroke-width="1.5"/>
+<polyline points="136,210 136,162 150,162" fill="none" stroke="#2f9e44" stroke-width="1.7"/>
+<circle cx="136" cy="210" r="3.2" fill="#2f9e44"/>
+<rect x="350" y="100" width="92" height="80" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="357" y="125" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">D₂</text>
+<text x="435" y="125" font-size="12.5" text-anchor="end" fill="#212529" font-weight="700">Q₂</text>
+<text x="396" y="148" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">FF-2</text>
+<polyline points="350,156 359,162 350,168" fill="none" stroke="#e8590c" stroke-width="1.5"/>
+<polyline points="336,210 336,162 350,162" fill="none" stroke="#2f9e44" stroke-width="1.7"/>
+<circle cx="336" cy="210" r="3.2" fill="#2f9e44"/>
+<rect x="550" y="100" width="92" height="80" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="557" y="125" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">D₁</text>
+<text x="635" y="125" font-size="12.5" text-anchor="end" fill="#212529" font-weight="700">Q₁</text>
+<text x="596" y="148" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">FF-1</text>
+<polyline points="550,156 559,162 550,168" fill="none" stroke="#e8590c" stroke-width="1.5"/>
+<polyline points="536,210 536,162 550,162" fill="none" stroke="#2f9e44" stroke-width="1.7"/>
+<circle cx="536" cy="210" r="3.2" fill="#2f9e44"/>
+<rect x="750" y="100" width="92" height="80" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="757" y="125" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">D₀</text>
+<text x="835" y="125" font-size="12.5" text-anchor="end" fill="#212529" font-weight="700">Q₀</text>
+<text x="796" y="148" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">FF-0</text>
+<polyline points="750,156 759,162 750,168" fill="none" stroke="#e8590c" stroke-width="1.5"/>
+<polyline points="736,210 736,162 750,162" fill="none" stroke="#2f9e44" stroke-width="1.7"/>
+<polyline points="70,210 736,210" fill="none" stroke="#2f9e44" stroke-width="1.7"/>
+<text x="62" y="214" font-size="13" text-anchor="end" fill="#2f9e44" font-weight="700">CLK</text>
+<polyline points="70,200 78,200 78,186 90,186 90,200 102,200 102,186 114,186 114,200 126,200" fill="none" stroke="#2f9e44" stroke-width="1.6"/>
+<polyline points="80,120 150,120" fill="none" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#a1c7ed6)"/>
+<text x="72" y="125" font-size="13" text-anchor="end" fill="#1c7ed6" font-weight="700">Din</text>
+<polyline points="242,120 350,120" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<polyline points="442,120 550,120" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<polyline points="642,120 750,120" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<polyline points="842,120 900,120" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<text x="876" y="110" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">출력</text>
+<text x="40" y="265" font-size="13" text-anchor="start" fill="#212529" font-weight="700">0101 입력(최하위 비트부터 1, 0, 1, 0)</text>
+<rect x="40" y="272" width="70" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="75" y="292.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">CLK</text>
+<rect x="110" y="272" width="70" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="145" y="292.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">Din</text>
+<rect x="180" y="272" width="70" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="215" y="292.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">FF-3</text>
+<rect x="250" y="272" width="70" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="285" y="292.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">FF-2</text>
+<rect x="320" y="272" width="70" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="355" y="292.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">FF-1</text>
+<rect x="390" y="272" width="70" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="425" y="292.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">FF-0</text>
+<rect x="40" y="304" width="70" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="75" y="324.86" font-size="13.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="110" y="304" width="70" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="145" y="324.86" font-size="13.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="180" y="304" width="70" height="32" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="215" y="324.86" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">1</text>
+<rect x="250" y="304" width="70" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="285" y="324.86" font-size="13.5" text-anchor="middle" fill="#212529">−</text>
+<rect x="320" y="304" width="70" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="355" y="324.86" font-size="13.5" text-anchor="middle" fill="#212529">−</text>
+<rect x="390" y="304" width="70" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="425" y="324.86" font-size="13.5" text-anchor="middle" fill="#212529">−</text>
+<rect x="40" y="336" width="70" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="75" y="356.86" font-size="13.5" text-anchor="middle" fill="#212529">2</text>
+<rect x="110" y="336" width="70" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="145" y="356.86" font-size="13.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="180" y="336" width="70" height="32" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="215" y="356.86" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">0</text>
+<rect x="250" y="336" width="70" height="32" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="285" y="356.86" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">1</text>
+<rect x="320" y="336" width="70" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="355" y="356.86" font-size="13.5" text-anchor="middle" fill="#212529">−</text>
+<rect x="390" y="336" width="70" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="425" y="356.86" font-size="13.5" text-anchor="middle" fill="#212529">−</text>
+<rect x="40" y="368" width="70" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="75" y="388.86" font-size="13.5" text-anchor="middle" fill="#212529">3</text>
+<rect x="110" y="368" width="70" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="145" y="388.86" font-size="13.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="180" y="368" width="70" height="32" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="215" y="388.86" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">1</text>
+<rect x="250" y="368" width="70" height="32" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="285" y="388.86" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">0</text>
+<rect x="320" y="368" width="70" height="32" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="355" y="388.86" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">1</text>
+<rect x="390" y="368" width="70" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="425" y="388.86" font-size="13.5" text-anchor="middle" fill="#212529">−</text>
+<rect x="40" y="400" width="70" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="75" y="420.86" font-size="13.5" text-anchor="middle" fill="#212529">4</text>
+<rect x="110" y="400" width="70" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="145" y="420.86" font-size="13.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="180" y="400" width="70" height="32" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="215" y="420.86" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">0</text>
+<rect x="250" y="400" width="70" height="32" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="285" y="420.86" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">1</text>
+<rect x="320" y="400" width="70" height="32" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="355" y="420.86" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">0</text>
+<rect x="390" y="400" width="70" height="32" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="425" y="420.86" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">1</text>
+<text x="520" y="265" font-size="13" text-anchor="start" fill="#212529" font-weight="700">이어서 직렬로 꺼낼 때</text>
+<rect x="520" y="272" width="100" height="32" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="570" y="292.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">CLK</text>
+<rect x="620" y="272" width="160" height="32" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="700" y="292.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">FF-0 (출력)</text>
+<rect x="520" y="304" width="100" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="570" y="324.86" font-size="13.5" text-anchor="middle" fill="#212529">4</text>
+<rect x="620" y="304" width="160" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="700" y="324.86" font-size="13.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="520" y="336" width="100" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="570" y="356.86" font-size="13.5" text-anchor="middle" fill="#212529">5</text>
+<rect x="620" y="336" width="160" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="700" y="356.86" font-size="13.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="520" y="368" width="100" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="570" y="388.86" font-size="13.5" text-anchor="middle" fill="#212529">6</text>
+<rect x="620" y="368" width="160" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="700" y="388.86" font-size="13.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="520" y="400" width="100" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="570" y="420.86" font-size="13.5" text-anchor="middle" fill="#212529">7</text>
+<rect x="620" y="400" width="160" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="700" y="420.86" font-size="13.5" text-anchor="middle" fill="#212529">0</text>
+<text x="460" y="466" font-size="12.5" text-anchor="middle" fill="#495057">4클럭 뒤 FF-3 ~ FF-0에 0101이 채워지고 첫 출력 비트 1이 나온다. 나머지 비트는 3클럭 더 옮겨야 모두 나온다</text>
+<text x="460" y="490" font-size="12.5" text-anchor="middle" fill="#495057">−는 아직 입력이 도달하지 않아 이전 값이 남아 있는 칸이다</text>
+</svg>

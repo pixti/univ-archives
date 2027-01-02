@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 430" width="940" height="430" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>보조기억장치의 종류</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">보조기억장치의 종류</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">기록 매체에 따라 자기, 광학, 반도체로 나눈다</text>
+<rect x="20" y="148" width="284" height="266" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="328" y="148" width="284" height="266" rx="10" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<rect x="636" y="148" width="284" height="266" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="370" y="76" width="200" height="38" rx="6" fill="#495057" stroke="#495057" stroke-width="1.5"/>
+<text x="470" y="100.4" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">보조기억장치</text>
+<polyline points="470,114 470,132" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="162,132 778,132" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="162,132 162,148" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="162" y="173" font-size="15" text-anchor="middle" fill="#e8590c" font-weight="700">자기저장장치</text>
+<text x="162" y="193" font-size="12" text-anchor="middle" fill="#495057">자성체의 자화 방향(N-S)으로 기록</text>
+<rect x="34" y="206" width="256" height="48" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="162" y="226" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">하드디스크 (HDD)</text>
+<text x="162" y="244" font-size="11.5" text-anchor="middle" fill="#495057">직접 접근, 대용량</text>
+<rect x="34" y="262" width="256" height="48" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="162" y="282" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">플로피디스크 (FDD)</text>
+<text x="162" y="300" font-size="11.5" text-anchor="middle" fill="#495057">직접 접근, 1.2MB · 1.44MB</text>
+<rect x="34" y="318" width="256" height="48" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="162" y="338" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">자기테이프 (DAT, DLT)</text>
+<text x="162" y="356" font-size="11.5" text-anchor="middle" fill="#495057">순차적 접근, 백업용</text>
+<text x="162" y="396" font-size="12" text-anchor="middle" fill="#212529">약점: 강한 자석, 충격(HDD)</text>
+<polyline points="470,132 470,148" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="470" y="173" font-size="15" text-anchor="middle" fill="#7048e8" font-weight="700">광학저장장치</text>
+<text x="470" y="193" font-size="12" text-anchor="middle" fill="#495057">레이저 반사광의 차이로 판독</text>
+<rect x="342" y="206" width="256" height="48" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="470" y="226" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">CD, CD-RW</text>
+<text x="470" y="244" font-size="11.5" text-anchor="middle" fill="#495057">650MB, 700MB</text>
+<rect x="342" y="262" width="256" height="48" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="470" y="282" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">DVD, DVD-RW</text>
+<text x="470" y="300" font-size="11.5" text-anchor="middle" fill="#495057">단면 단일층 4.7GB</text>
+<rect x="342" y="318" width="256" height="48" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="470" y="338" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Blu-ray</text>
+<text x="470" y="356" font-size="11.5" text-anchor="middle" fill="#495057">단일층 25GB</text>
+<text x="470" y="396" font-size="12" text-anchor="middle" fill="#212529">약점: 표면 긁힘, 느린 접근</text>
+<polyline points="778,132 778,148" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="778" y="173" font-size="15" text-anchor="middle" fill="#2f9e44" font-weight="700">반도체저장장치</text>
+<text x="778" y="193" font-size="12" text-anchor="middle" fill="#495057">플래시 메모리 셀에 전하로 기록</text>
+<rect x="650" y="206" width="256" height="48" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="778" y="226" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">SSD (Solid State Drive)</text>
+<text x="778" y="244" font-size="11.5" text-anchor="middle" fill="#495057">HDD를 대체하는 고속 장치</text>
+<rect x="650" y="262" width="256" height="48" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="778" y="282" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">USB Thumb Drive</text>
+<text x="778" y="300" font-size="11.5" text-anchor="middle" fill="#495057">휴대용</text>
+<rect x="650" y="318" width="256" height="48" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="778" y="338" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">SD, MicroSD 등</text>
+<text x="778" y="356" font-size="11.5" text-anchor="middle" fill="#495057">카메라 · 휴대 기기용</text>
+<text x="778" y="396" font-size="12" text-anchor="middle" fill="#212529">약점: 쓰기 횟수 제한, 용량당 가격</text>
+</svg>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 500" width="940" height="500" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>2단계 캐시의 평균 접근 시간</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">2단계 캐시의 평균 접근 시간</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">캐시1 10ns(적중률 70%), 캐시2 30ns(적중률 20%), 주기억장치 150ns</text>
+<rect x="40" y="90" width="150" height="36" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="115" y="112.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">찾은 곳</text>
+<rect x="190" y="90" width="210" height="36" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="295" y="112.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">확률</text>
+<rect x="400" y="90" width="220" height="36" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="510" y="112.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">찾은 장치의 시간만</text>
+<rect x="620" y="90" width="280" height="36" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="760" y="112.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">거쳐 온 시간까지</text>
+<rect x="40" y="126" width="150" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="115" y="148.86" font-size="13.5" text-anchor="middle" fill="#212529">캐시1</text>
+<rect x="190" y="126" width="210" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="295" y="148.86" font-size="13.5" text-anchor="middle" fill="#212529">0.7</text>
+<rect x="400" y="126" width="220" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="510" y="148.86" font-size="13.5" text-anchor="middle" fill="#212529">10ns</text>
+<rect x="620" y="126" width="280" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="760" y="148.86" font-size="13.5" text-anchor="middle" fill="#212529">10ns</text>
+<rect x="40" y="162" width="150" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="115" y="184.86" font-size="13.5" text-anchor="middle" fill="#212529">캐시2</text>
+<rect x="190" y="162" width="210" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="295" y="184.86" font-size="13.5" text-anchor="middle" fill="#212529">0.3 × 0.2 = 0.06</text>
+<rect x="400" y="162" width="220" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="510" y="184.86" font-size="13.5" text-anchor="middle" fill="#212529">30ns</text>
+<rect x="620" y="162" width="280" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="760" y="184.86" font-size="13.5" text-anchor="middle" fill="#212529">10 + 30 = 40ns</text>
+<rect x="40" y="198" width="150" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="115" y="220.86" font-size="13.5" text-anchor="middle" fill="#212529">주기억장치</text>
+<rect x="190" y="198" width="210" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="295" y="220.86" font-size="13.5" text-anchor="middle" fill="#212529">0.3 × 0.8 = 0.24</text>
+<rect x="400" y="198" width="220" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="510" y="220.86" font-size="13.5" text-anchor="middle" fill="#212529">150ns</text>
+<rect x="620" y="198" width="280" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="760" y="220.86" font-size="13.5" text-anchor="middle" fill="#212529">10 + 30 + 150 = 190ns</text>
+<rect x="40" y="260" width="420" height="96" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="250" y="294.84" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">찾은 장치의 시간만 더하는 식</text>
+<text x="250" y="313.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0.7×10 + 0.06×30 + 0.24×150</text>
+<text x="250" y="331.24" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">= 7 + 1.8 + 36 = 44.8ns</text>
+<rect x="480" y="260" width="420" height="96" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="690" y="294.84" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">거쳐 온 시간을 모두 더하는 식</text>
+<text x="690" y="313.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0.7×10 + 0.06×40 + 0.24×190</text>
+<text x="690" y="331.24" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">= 7 + 2.4 + 45.6 = 55ns</text>
+<text x="470" y="394" font-size="13" text-anchor="middle" fill="#495057">오른쪽 식은 10 + 0.3 × (30 + 0.8 × 150) = 10 + 45 = 55ns로도 계산된다.</text>
+<text x="470" y="430" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">식 0.7×10 + 0.3×(0.2×30 + 0.8×190)의 값은 49ns가 아니라 54.4ns이다.</text>
+<text x="470" y="458" font-size="13" text-anchor="middle" fill="#495057">이 식은 캐시2 적중에서만 캐시1의 10ns를 빠뜨려 두 기준 어느 쪽과도 맞지 않는다.</text>
+</svg>

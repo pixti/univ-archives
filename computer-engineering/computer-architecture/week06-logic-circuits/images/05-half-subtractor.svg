@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 350" width="940" height="350" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>반감산기 (Half Subtractor)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">반감산기 (Half Subtractor)</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">X − Y의 차 D와 윗자리에서 빌린 자리내림 Bout을 만든다</text>
+<rect x="255" y="104" width="320" height="150" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="595" y="104" width="325" height="150" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="30" y="92" font-size="14" text-anchor="start" fill="#212529" font-weight="700">진리표</text>
+<rect x="30" y="104" width="100" height="27" fill="#1c7ed6" fill-opacity=".30" stroke="#1c7ed6"/>
+<text x="80" y="122" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">입력</text>
+<rect x="130" y="104" width="100" height="27" fill="#1c7ed6" fill-opacity=".30" stroke="#1c7ed6"/>
+<text x="180" y="122" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">출력</text>
+<rect x="30" y="131" width="50" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="55" y="149" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">X</text>
+<rect x="80" y="131" width="50" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="105" y="149" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">Y</text>
+<rect x="130" y="131" width="50" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="155" y="149" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">D</text>
+<rect x="180" y="131" width="50" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="205" y="149" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">Bout</text>
+<rect x="30" y="158" width="50" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="55" y="176" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="80" y="158" width="50" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="105" y="176" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="130" y="158" width="50" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="155" y="176" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="180" y="158" width="50" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="205" y="176" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="30" y="185" width="50" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="55" y="203" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="80" y="185" width="50" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="105" y="203" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="130" y="185" width="50" height="27" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="155" y="203" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="180" y="185" width="50" height="27" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="205" y="203" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="30" y="212" width="50" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="55" y="230" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="80" y="212" width="50" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="105" y="230" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="130" y="212" width="50" height="27" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="155" y="230" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="180" y="212" width="50" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="205" y="230" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="30" y="239" width="50" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="55" y="257" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="80" y="239" width="50" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="105" y="257" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="130" y="239" width="50" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="155" y="257" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="180" y="239" width="50" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="205" y="257" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<text x="262" y="92" font-size="14" text-anchor="start" fill="#212529" font-weight="700">반감산기 회로</text>
+<circle cx="300" cy="130" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="291" y="135" font-size="14" text-anchor="end" fill="#212529" font-weight="700">X</text>
+<circle cx="300" cy="150" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="291" y="155" font-size="14" text-anchor="end" fill="#212529" font-weight="700">Y</text>
+<path d="M410 120 H427.5 Q449 120 460 140 Q449 160 427.5 160 H410 Q422 140 410 120 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M403 120 Q415 140 403 160" fill="none" stroke="#212529" stroke-width="1.7"/>
+<polyline points="300,130 407.5,130" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="300,150 407.5,150" fill="none" stroke="#495057" stroke-width="1.7"/>
+<path d="M410 200 H440 A20 20 0 0 1 440 240 H410 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<polygon points="366,200 366,220 388,210" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="392.5" cy="210" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="344,130 344,210 366,210" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="397,210 410,210" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="322,150 322,230 410,230" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="510" cy="140" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="519" y="145" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">D</text>
+<polyline points="460,140 510,140" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="510" cy="220" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="519" y="225" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">Bout</text>
+<polyline points="460,220 510,220" fill="none" stroke="#495057" stroke-width="1.7"/>
+<text x="602" y="92" font-size="14" text-anchor="start" fill="#212529" font-weight="700">반가산기 회로 (비교)</text>
+<circle cx="640" cy="130" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="631" y="135" font-size="14" text-anchor="end" fill="#212529" font-weight="700">A</text>
+<circle cx="640" cy="150" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="631" y="155" font-size="14" text-anchor="end" fill="#212529" font-weight="700">B</text>
+<path d="M750 120 H767.5 Q789 120 800 140 Q789 160 767.5 160 H750 Q762 140 750 120 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M743 120 Q755 140 743 160" fill="none" stroke="#212529" stroke-width="1.7"/>
+<polyline points="640,130 747.5,130" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="640,150 747.5,150" fill="none" stroke="#495057" stroke-width="1.7"/>
+<path d="M750 200 H780 A20 20 0 0 1 780 240 H750 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="684,130 684,210 750,210" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="662,150 662,230 750,230" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="850" cy="140" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="859" y="145" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">S</text>
+<polyline points="800,140 850,140" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="850" cy="220" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="859" y="225" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">Cout</text>
+<polyline points="800,220 850,220" fill="none" stroke="#495057" stroke-width="1.7"/>
+<text x="30" y="298" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">D = X ⊕ Y</text>
+<text x="30" y="322" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">Bout = X' · Y</text>
+<rect x="255" y="268" width="665" height="48.25" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="265" y="287.125" font-size="12.5" text-anchor="start" fill="#212529">X=0, Y=1일 때만 윗자리에서 1을 빌려 와 10(2) − 1 = 1이 되므로 D=1, Bout=1이다.</text>
+<text x="265" y="305.25" font-size="12.5" text-anchor="start" fill="#212529">반가산기의 AND 입력 중 X 쪽에 NOT 하나를 더한 회로가 반감산기이다. D와 S의 식은 같다.</text>
+<circle cx="344" cy="130" r="3.2" fill="#495057"/>
+<circle cx="322" cy="150" r="3.2" fill="#495057"/>
+<circle cx="684" cy="130" r="3.2" fill="#495057"/>
+<circle cx="662" cy="150" r="3.2" fill="#495057"/>
+</svg>

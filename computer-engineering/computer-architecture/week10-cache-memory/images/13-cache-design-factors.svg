@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 370" width="940" height="370" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>캐시 메모리 설계 요소</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">캐시 메모리 설계 요소</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">크기와 블록을 정하고 인출, 사상, 교체, 쓰기 방식을 고른다</text>
+<rect x="30" y="84" width="220" height="33" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="140" y="105.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">설계 요소</text>
+<rect x="250" y="84" width="310" height="33" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="405" y="105.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">결정하는 내용</text>
+<rect x="560" y="84" width="350" height="33" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="735" y="105.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">선택지</text>
+<rect x="30" y="117" width="220" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="140" y="138.18" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">캐시 개수</text>
+<rect x="250" y="117" width="310" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="138.18" font-size="13" text-anchor="middle" fill="#212529">몇 단계로 둘 것인가</text>
+<rect x="560" y="117" width="350" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="138.18" font-size="13" text-anchor="middle" fill="#212529">L1, L2, L3</text>
+<rect x="30" y="150" width="220" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="140" y="171.18" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">캐시 크기</text>
+<rect x="250" y="150" width="310" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="171.18" font-size="13" text-anchor="middle" fill="#212529">얼마나 담을 것인가</text>
+<rect x="560" y="150" width="350" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="171.18" font-size="13" text-anchor="middle" fill="#212529">클수록 적중률이 높지만 비싸다</text>
+<rect x="30" y="183" width="220" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="140" y="204.18" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">블록 크기</text>
+<rect x="250" y="183" width="310" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="204.18" font-size="13" text-anchor="middle" fill="#212529">한 번에 얼마나 옮길 것인가</text>
+<rect x="560" y="183" width="350" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="204.18" font-size="13" text-anchor="middle" fill="#212529">클수록 공간 지역성에 유리하지만 블록 수가 준다</text>
+<rect x="30" y="216" width="220" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="140" y="237.18" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">인출 방식(Fetch)</text>
+<rect x="250" y="216" width="310" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="237.18" font-size="13" text-anchor="middle" fill="#212529">언제 가져올 것인가</text>
+<rect x="560" y="216" width="350" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="237.18" font-size="13" text-anchor="middle" fill="#212529">요구 인출, 선인출</text>
+<rect x="30" y="249" width="220" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="140" y="270.18" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">사상 방식(Mapping)</text>
+<rect x="250" y="249" width="310" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="270.18" font-size="13" text-anchor="middle" fill="#212529">캐시의 어디에 놓을 것인가</text>
+<rect x="560" y="249" width="350" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="270.18" font-size="13" text-anchor="middle" fill="#212529">직접, 연관, 집합 연관</text>
+<rect x="30" y="282" width="220" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="140" y="303.18" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">교체 알고리즘(Replacement)</text>
+<rect x="250" y="282" width="310" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="303.18" font-size="13" text-anchor="middle" fill="#212529">가득 차면 무엇을 내보낼 것인가</text>
+<rect x="560" y="282" width="350" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="303.18" font-size="13" text-anchor="middle" fill="#212529">Random, FIFO, LRU, LFU, MRU</text>
+<rect x="30" y="315" width="220" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="140" y="336.18" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">쓰기 정책(Write Policy)</text>
+<rect x="250" y="315" width="310" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="336.18" font-size="13" text-anchor="middle" fill="#212529">변경한 값을 언제 주기억장치에 쓸 것인가</text>
+<rect x="560" y="315" width="350" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="336.18" font-size="13" text-anchor="middle" fill="#212529">즉시 쓰기, 나중 쓰기</text>
+</svg>

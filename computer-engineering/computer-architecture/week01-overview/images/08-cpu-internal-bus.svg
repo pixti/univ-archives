@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>CPU의 내부 구성과 내부 버스</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="460" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">CPU의 내부 구성과 내부 버스</text>
+<text x="460" y="51" text-anchor="middle" font-size="12.5" fill="#495057">연산장치, 제어장치, 레지스터가 CPU 내부 버스로 연결된다</text>
+<rect x="30" y="80" width="370" height="335" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="44" y="102" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">CPU</text>
+<rect x="60" y="130" width="90" height="38" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="105" y="154.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">PC</text>
+<polyline points="150,149 215,149" fill="none" stroke="#e03131" stroke-width="2"/>
+<circle cx="215" cy="149" r="3.2" fill="#e03131"/>
+<polygon points="60,243 82,205 128,205 150,243 122,243 105.0,229 88,243" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="105" y="223" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">ALU</text>
+<polyline points="139,224 215,224" fill="none" stroke="#e03131" stroke-width="2"/>
+<circle cx="215" cy="224" r="3.2" fill="#e03131"/>
+<rect x="60" y="280" width="90" height="38" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="105" y="304.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">ACC</text>
+<polyline points="150,299 215,299" fill="none" stroke="#e03131" stroke-width="2"/>
+<circle cx="215" cy="299" r="3.2" fill="#e03131"/>
+<polyline points="215,105 215,385" fill="none" stroke="#e03131" stroke-width="4"/>
+<rect x="270" y="115" width="100" height="38" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="320" y="139.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">MAR</text>
+<polyline points="215,134 270,134" fill="none" stroke="#e03131" stroke-width="2"/>
+<circle cx="215" cy="134" r="3.2" fill="#e03131"/>
+<rect x="270" y="183" width="100" height="38" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="320" y="207.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">CU</text>
+<polyline points="215,202 270,202" fill="none" stroke="#e03131" stroke-width="2"/>
+<circle cx="215" cy="202" r="3.2" fill="#e03131"/>
+<rect x="270" y="251" width="100" height="38" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="320" y="275.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">IR</text>
+<polyline points="215,270 270,270" fill="none" stroke="#e03131" stroke-width="2"/>
+<circle cx="215" cy="270" r="3.2" fill="#e03131"/>
+<rect x="270" y="319" width="100" height="38" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="320" y="343.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">MBR</text>
+<polyline points="215,338 270,338" fill="none" stroke="#e03131" stroke-width="2"/>
+<circle cx="215" cy="338" r="3.2" fill="#e03131"/>
+<text x="215" y="405" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">CPU 내부 버스 (데이터 버스 · 제어 버스)</text>
+<rect x="420" y="92" width="55" height="31" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="447.5" y="112" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">약어</text>
+<rect x="475" y="92" width="165" height="31" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="557.5" y="112" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">이름</text>
+<rect x="640" y="92" width="260" height="31" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="770" y="112" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">역할</text>
+<rect x="420" y="123" width="55" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="447.5" y="143" font-size="12.5" text-anchor="middle" fill="#212529">PC</text>
+<rect x="475" y="123" width="165" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="557.5" y="143" font-size="12.5" text-anchor="middle" fill="#212529">프로그램 카운터</text>
+<rect x="640" y="123" width="260" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="770" y="143" font-size="12.5" text-anchor="middle" fill="#212529">다음에 실행할 명령어의 주소</text>
+<rect x="420" y="154" width="55" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="447.5" y="174" font-size="12.5" text-anchor="middle" fill="#212529">ACC</text>
+<rect x="475" y="154" width="165" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="557.5" y="174" font-size="12.5" text-anchor="middle" fill="#212529">누산기</text>
+<rect x="640" y="154" width="260" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="770" y="174" font-size="12.5" text-anchor="middle" fill="#212529">연산 대상과 결과를 임시 저장</text>
+<rect x="420" y="185" width="55" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="447.5" y="205" font-size="12.5" text-anchor="middle" fill="#212529">MAR</text>
+<rect x="475" y="185" width="165" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="557.5" y="205" font-size="12.5" text-anchor="middle" fill="#212529">메모리 주소 레지스터</text>
+<rect x="640" y="185" width="260" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="770" y="205" font-size="12.5" text-anchor="middle" fill="#212529">접근할 기억장치의 주소</text>
+<rect x="420" y="216" width="55" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="447.5" y="236" font-size="12.5" text-anchor="middle" fill="#212529">MBR</text>
+<rect x="475" y="216" width="165" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="557.5" y="236" font-size="12.5" text-anchor="middle" fill="#212529">메모리 버퍼 레지스터</text>
+<rect x="640" y="216" width="260" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="770" y="236" font-size="12.5" text-anchor="middle" fill="#212529">기억장치와 주고받는 데이터</text>
+<rect x="420" y="247" width="55" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="447.5" y="267" font-size="12.5" text-anchor="middle" fill="#212529">IR</text>
+<rect x="475" y="247" width="165" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="557.5" y="267" font-size="12.5" text-anchor="middle" fill="#212529">명령어 레지스터</text>
+<rect x="640" y="247" width="260" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="770" y="267" font-size="12.5" text-anchor="middle" fill="#212529">현재 실행 중인 명령어</text>
+<rect x="420" y="278" width="55" height="31" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="447.5" y="298" font-size="12.5" text-anchor="middle" fill="#e8590c" font-weight="700">ALU</text>
+<rect x="475" y="278" width="165" height="31" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="557.5" y="298" font-size="12.5" text-anchor="middle" fill="#e8590c" font-weight="700">산술논리연산장치</text>
+<rect x="640" y="278" width="260" height="31" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="770" y="298" font-size="12.5" text-anchor="middle" fill="#e8590c" font-weight="700">산술 연산과 논리 연산</text>
+<rect x="420" y="309" width="55" height="31" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="447.5" y="329" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">CU</text>
+<rect x="475" y="309" width="165" height="31" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="557.5" y="329" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">제어장치</text>
+<rect x="640" y="309" width="260" height="31" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="770" y="329" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">명령어 해석, 제어 신호 발생</text>
+<rect x="420" y="352" width="480" height="48.25" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="430" y="371.125" font-size="12.5" text-anchor="start" fill="#212529">내부 버스는 레지스터, ALU, CU 사이에서 데이터와 제어 신호를 나른다.</text>
+<text x="430" y="389.25" font-size="12.5" text-anchor="start" fill="#212529">구성은 데이터 버스와 제어 버스이다.</text>
+</svg>

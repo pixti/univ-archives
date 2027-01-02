@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 560" width="940" height="560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>스캐너의 원리와 종류</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">스캐너의 원리와 종류</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">문서에서 반사된 광 신호를 전기 신호로, 다시 디지털 신호로 변환한다</text>
+<rect x="20" y="74" width="560" height="216" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="600" y="74" width="320" height="216" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="620" y="116" width="120" height="120" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="780" y="116" width="120" height="120" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="34" y="96" font-size="14" text-anchor="start" fill="#212529" font-weight="700">플랫베드 스캐너의 판독 과정</text>
+<rect x="50" y="112" width="290" height="16" rx="1" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="195" y="123.96" font-size="11" text-anchor="middle" fill="#212529">원고 (글자 면이 아래로)</text>
+<rect x="50" y="132" width="290" height="8" rx="1" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="350" y="140" font-size="12" text-anchor="start" fill="#212529">유리판</text>
+<rect x="70" y="216" width="64" height="30" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="102" y="235.32" font-size="12" text-anchor="middle" fill="#212529">광원</text>
+<polyline points="110,214 150,144" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)"/>
+<polyline points="152,144 190,212" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)"/>
+<text x="92" y="182" font-size="12" text-anchor="middle" fill="#e8590c">빛</text>
+<text x="196" y="182" font-size="12" text-anchor="start" fill="#e8590c">반사광</text>
+<rect x="160" y="216" width="64" height="30" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="192" y="235.32" font-size="12" text-anchor="middle" fill="#212529">거울·렌즈</text>
+<polyline points="224,231 256,231" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)"/>
+<rect x="258" y="216" width="92" height="30" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="304" y="235.32" font-size="12" text-anchor="middle" fill="#212529">CCD 센서</text>
+<polyline points="350,231 388,231" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="390" y="216" width="60" height="30" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="420" y="235.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">ADC</text>
+<polyline points="450,231 476,231" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="480" y="217" width="20" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="490" y="235.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="500" y="217" width="20" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="510" y="235.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="520" y="217" width="20" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="530" y="235.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="540" y="217" width="20" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="550" y="235.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="304" y="266" font-size="12" text-anchor="middle" fill="#212529">광 → 전기(아날로그)</text>
+<text x="460" y="266" font-size="12" text-anchor="middle" fill="#212529">전기 → 디지털</text>
+<polyline points="60,272 60,278 200,278" fill="none" stroke="#495057" stroke-width="1.2"/>
+<polyline points="200,278 228,278" fill="none" stroke="#495057" stroke-width="1.2" marker-end="url(#a495057)"/>
+<text x="130" y="272" font-size="11.5" text-anchor="middle" fill="#212529">판독부 이동 방향</text>
+<text x="614" y="96" font-size="14" text-anchor="start" fill="#212529" font-weight="700">성능 단위 DPI (Dot Per Inch)</text>
+<circle cx="635" cy="131" r="10.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="635" cy="161" r="10.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="635" cy="191" r="10.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="635" cy="221" r="10.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="665" cy="131" r="10.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="665" cy="161" r="10.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="665" cy="191" r="10.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="665" cy="221" r="10.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="695" cy="131" r="10.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="695" cy="161" r="10.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="695" cy="191" r="10.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="695" cy="221" r="10.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="725" cy="131" r="10.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="725" cy="161" r="10.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="725" cy="191" r="10.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="725" cy="221" r="10.8" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<text x="680" y="254" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">4 DPI</text>
+<circle cx="787.5" cy="123.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="787.5" cy="138.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="787.5" cy="153.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="787.5" cy="168.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="787.5" cy="183.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="787.5" cy="198.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="787.5" cy="213.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="787.5" cy="228.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="802.5" cy="123.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="802.5" cy="138.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="802.5" cy="153.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="802.5" cy="168.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="802.5" cy="183.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="802.5" cy="198.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="802.5" cy="213.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="802.5" cy="228.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="817.5" cy="123.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="817.5" cy="138.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="817.5" cy="153.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="817.5" cy="168.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="817.5" cy="183.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="817.5" cy="198.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="817.5" cy="213.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="817.5" cy="228.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="832.5" cy="123.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="832.5" cy="138.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="832.5" cy="153.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="832.5" cy="168.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="832.5" cy="183.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="832.5" cy="198.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="832.5" cy="213.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="832.5" cy="228.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="847.5" cy="123.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="847.5" cy="138.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="847.5" cy="153.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="847.5" cy="168.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="847.5" cy="183.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="847.5" cy="198.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="847.5" cy="213.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="847.5" cy="228.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="862.5" cy="123.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="862.5" cy="138.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="862.5" cy="153.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="862.5" cy="168.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="862.5" cy="183.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="862.5" cy="198.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="862.5" cy="213.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="862.5" cy="228.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="877.5" cy="123.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="877.5" cy="138.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="877.5" cy="153.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="877.5" cy="168.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="877.5" cy="183.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="877.5" cy="198.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="877.5" cy="213.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="877.5" cy="228.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="892.5" cy="123.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="892.5" cy="138.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="892.5" cy="153.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="892.5" cy="168.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="892.5" cy="183.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="892.5" cy="198.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="892.5" cy="213.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="892.5" cy="228.5" r="5.4" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<text x="840" y="254" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">8 DPI</text>
+<text x="760" y="277" font-size="12.5" text-anchor="middle" fill="#212529">1인치 길이에 놓이는 점의 수, 클수록 정밀하다</text>
+<rect x="20" y="312" width="210" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="125" y="332.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">종류</text>
+<rect x="230" y="312" width="470" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="465" y="332.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">판독 방식</text>
+<rect x="700" y="312" width="220" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="810" y="332.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">용도</text>
+<rect x="20" y="344" width="210" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="364.68" font-size="13" text-anchor="middle" fill="#212529">플랫베드(평판, Flatbed)</text>
+<rect x="230" y="344" width="470" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="465" y="364.68" font-size="13" text-anchor="middle" fill="#212529">유리판 위에 원고를 놓고 판독부가 아래에서 이동한다</text>
+<rect x="700" y="344" width="220" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="810" y="364.68" font-size="13" text-anchor="middle" fill="#212529">책, 사진, 일반 문서</text>
+<rect x="20" y="376" width="210" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="396.68" font-size="13" text-anchor="middle" fill="#212529">시트피드(라인, Sheet-fed)</text>
+<rect x="230" y="376" width="470" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="465" y="396.68" font-size="13" text-anchor="middle" fill="#212529">고정된 판독부 위로 낱장 종이를 통과시킨다</text>
+<rect x="700" y="376" width="220" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="810" y="396.68" font-size="13" text-anchor="middle" fill="#212529">여러 장의 문서를 빠르게</text>
+<rect x="20" y="408" width="210" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="428.68" font-size="13" text-anchor="middle" fill="#212529">핸드헬드(Hand-held)</text>
+<rect x="230" y="408" width="470" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="465" y="428.68" font-size="13" text-anchor="middle" fill="#212529">사용자가 손으로 판독기를 움직인다</text>
+<rect x="700" y="408" width="220" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="810" y="428.68" font-size="13" text-anchor="middle" fill="#212529">휴대, 정확도는 낮음</text>
+<rect x="20" y="440" width="210" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="460.68" font-size="13" text-anchor="middle" fill="#212529">바코드(Barcode)</text>
+<rect x="230" y="440" width="470" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="465" y="460.68" font-size="13" text-anchor="middle" fill="#212529">막대와 여백의 반사 차이를 읽어 번호로 해석한다</text>
+<rect x="700" y="440" width="220" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="810" y="460.68" font-size="13" text-anchor="middle" fill="#212529">상품, 물류 관리</text>
+<rect x="20" y="472" width="210" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="492.68" font-size="13" text-anchor="middle" fill="#212529">드럼(Drum) / 필름(Film)</text>
+<rect x="230" y="472" width="470" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="465" y="492.68" font-size="13" text-anchor="middle" fill="#212529">회전 원통에 붙인 원고나 필름을 매우 높은 해상도로 읽는다</text>
+<rect x="700" y="472" width="220" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="810" y="492.68" font-size="13" text-anchor="middle" fill="#212529">전문 인쇄, 필름</text>
+<rect x="20" y="504" width="210" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="524.68" font-size="13" text-anchor="middle" fill="#212529">3D</text>
+<rect x="230" y="504" width="470" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="465" y="524.68" font-size="13" text-anchor="middle" fill="#212529">물체를 돌려 가며 표면까지의 거리를 재어 입체 좌표를 만든다</text>
+<rect x="700" y="504" width="220" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="810" y="524.68" font-size="13" text-anchor="middle" fill="#212529">입체 모형, 역설계</text>
+</svg>

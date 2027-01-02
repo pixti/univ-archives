@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 520" width="940" height="520" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>통신장치와 네트워크 연결</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">통신장치와 네트워크 연결</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">스위치는 같은 네트워크 안의 PC를, 라우터는 서로 다른 네트워크를 잇는다</text>
+<rect x="25" y="80" width="400" height="270" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="515" y="80" width="400" height="270" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="39" y="102" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">네트워크 1</text>
+<text x="529" y="102" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">네트워크 2</text>
+<ellipse cx="470" cy="145" rx="58" ry="30" fill="#fff4e6" stroke="#e8590c" stroke-width="1.4"/>
+<text x="470" y="150.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">라우터</text>
+<rect x="285" y="195" width="110" height="46" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="340" y="223.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">스위치</text>
+<rect x="545" y="195" width="110" height="46" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="600" y="223.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">스위치</text>
+<polyline points="340,195 425,164" fill="none" stroke="#e03131" stroke-width="2"/>
+<polyline points="600,195 515,164" fill="none" stroke="#e03131" stroke-width="2"/>
+<rect x="60" y="115" width="95" height="42" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="107.5" y="140.68" font-size="13" text-anchor="middle" fill="#212529">PC A</text>
+<polyline points="155,136 285,218" fill="none" stroke="#e03131" stroke-width="1.6"/>
+<rect x="60" y="190" width="95" height="42" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="107.5" y="215.68" font-size="13" text-anchor="middle" fill="#212529">PC B</text>
+<polyline points="155,211 285,218" fill="none" stroke="#e03131" stroke-width="1.6"/>
+<rect x="60" y="265" width="95" height="42" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="107.5" y="290.68" font-size="13" text-anchor="middle" fill="#212529">PC C</text>
+<polyline points="155,286 285,218" fill="none" stroke="#e03131" stroke-width="1.6"/>
+<rect x="785" y="115" width="95" height="42" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="832.5" y="140.68" font-size="13" text-anchor="middle" fill="#212529">PC D</text>
+<polyline points="785,136 655,218" fill="none" stroke="#e03131" stroke-width="1.6"/>
+<rect x="785" y="190" width="95" height="42" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="832.5" y="215.68" font-size="13" text-anchor="middle" fill="#212529">PC E</text>
+<polyline points="785,211 655,218" fill="none" stroke="#e03131" stroke-width="1.6"/>
+<rect x="785" y="265" width="95" height="42" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="832.5" y="290.68" font-size="13" text-anchor="middle" fill="#212529">PC F</text>
+<polyline points="785,286 655,218" fill="none" stroke="#e03131" stroke-width="1.6"/>
+<rect x="25" y="368" width="140" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="95" y="386" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">장치</text>
+<rect x="165" y="368" width="750" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="540" y="386" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">역할</text>
+<rect x="25" y="395" width="140" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="95" y="413" font-size="12.5" text-anchor="middle" fill="#212529">모뎀</text>
+<rect x="165" y="395" width="750" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="540" y="413" font-size="12.5" text-anchor="middle" fill="#212529">디지털 신호와 아날로그 신호를 변조 · 복조로 서로 바꿔 전화선 · 케이블에 연결</text>
+<rect x="25" y="422" width="140" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="95" y="440" font-size="12.5" text-anchor="middle" fill="#212529">랜카드</text>
+<rect x="165" y="422" width="750" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="540" y="440" font-size="12.5" text-anchor="middle" fill="#212529">컴퓨터를 유선 · 무선 근거리 통신망에 연결하는 네트워크 인터페이스</text>
+<rect x="25" y="449" width="140" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="95" y="467" font-size="12.5" text-anchor="middle" fill="#212529">스위칭 허브</text>
+<rect x="165" y="449" width="750" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="540" y="467" font-size="12.5" text-anchor="middle" fill="#212529">연결된 장치의 주소를 보고 해당 포트로만 데이터를 전달</text>
+<rect x="25" y="476" width="140" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="95" y="494" font-size="12.5" text-anchor="middle" fill="#212529">라우터</text>
+<rect x="165" y="476" width="750" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="540" y="494" font-size="12.5" text-anchor="middle" fill="#212529">패킷의 목적지 주소를 보고 경로를 골라 네트워크 사이를 중계</text>
+</svg>

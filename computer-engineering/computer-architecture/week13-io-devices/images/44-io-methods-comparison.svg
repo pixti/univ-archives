@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 340" width="940" height="340" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>입출력 방식의 비교</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">입출력 방식의 비교</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">CPU의 개입 정도와 데이터가 지나는 경로를 기준으로 비교한다</text>
+<rect x="20" y="76" width="120" height="31" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="80" y="96.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">구분</text>
+<rect x="140" y="76" width="250" height="31" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="265" y="96.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">프로그램 입출력</text>
+<rect x="390" y="76" width="260" height="31" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="520" y="96.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">인터럽트 구동 입출력</text>
+<rect x="650" y="76" width="270" height="31" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="785" y="96.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">DMA 입출력</text>
+<rect x="20" y="107" width="120" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="127.18" font-size="13" text-anchor="middle" fill="#212529">제어 주체</text>
+<rect x="140" y="107" width="250" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="265" y="127.18" font-size="13" text-anchor="middle" fill="#212529">CPU</text>
+<rect x="390" y="107" width="260" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="520" y="127.18" font-size="13" text-anchor="middle" fill="#212529">CPU</text>
+<rect x="650" y="107" width="270" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="785" y="127.18" font-size="13" text-anchor="middle" fill="#212529">DMA 제어기</text>
+<rect x="20" y="138" width="120" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="158.18" font-size="13" text-anchor="middle" fill="#212529">완료 확인</text>
+<rect x="140" y="138" width="250" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="265" y="158.18" font-size="13" text-anchor="middle" fill="#212529">CPU가 폴링으로 확인</text>
+<rect x="390" y="138" width="260" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="520" y="158.18" font-size="13" text-anchor="middle" fill="#212529">모듈이 워드마다 인터럽트</text>
+<rect x="650" y="138" width="270" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="785" y="158.18" font-size="13" text-anchor="middle" fill="#212529">블록 전송 후 인터럽트 1번</text>
+<rect x="20" y="169" width="120" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="189.18" font-size="13" text-anchor="middle" fill="#212529">데이터 경로</text>
+<rect x="140" y="169" width="250" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="265" y="189.18" font-size="13" text-anchor="middle" fill="#212529">모듈 → CPU → 메모리</text>
+<rect x="390" y="169" width="260" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="520" y="189.18" font-size="13" text-anchor="middle" fill="#212529">모듈 → CPU → 메모리</text>
+<rect x="650" y="169" width="270" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="785" y="189.18" font-size="13" text-anchor="middle" fill="#212529">모듈 → DMA → 메모리</text>
+<rect x="20" y="200" width="120" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="220.18" font-size="13" text-anchor="middle" fill="#212529">CPU 대기</text>
+<rect x="140" y="200" width="250" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="265" y="220.18" font-size="13" text-anchor="middle" fill="#212529">있음 (시간 낭비)</text>
+<rect x="390" y="200" width="260" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="520" y="220.18" font-size="13" text-anchor="middle" fill="#212529">없음</text>
+<rect x="650" y="200" width="270" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="785" y="220.18" font-size="13" text-anchor="middle" fill="#212529">없음</text>
+<rect x="20" y="231" width="120" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="251.18" font-size="13" text-anchor="middle" fill="#212529">CPU 개입</text>
+<rect x="140" y="231" width="250" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="265" y="251.18" font-size="13" text-anchor="middle" fill="#212529">모든 과정</text>
+<rect x="390" y="231" width="260" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="520" y="251.18" font-size="13" text-anchor="middle" fill="#212529">워드마다</text>
+<rect x="650" y="231" width="270" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="785" y="251.18" font-size="13" text-anchor="middle" fill="#212529">시작과 끝</text>
+<rect x="20" y="262" width="120" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="282.18" font-size="13" text-anchor="middle" fill="#212529">추가 하드웨어</text>
+<rect x="140" y="262" width="250" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="265" y="282.18" font-size="13" text-anchor="middle" fill="#212529">거의 없음</text>
+<rect x="390" y="262" width="260" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="520" y="282.18" font-size="13" text-anchor="middle" fill="#212529">인터럽트 회로</text>
+<rect x="650" y="262" width="270" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="785" y="282.18" font-size="13" text-anchor="middle" fill="#212529">DMA 제어기</text>
+<rect x="20" y="293" width="120" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="313.18" font-size="13" text-anchor="middle" fill="#212529">알맞은 경우</text>
+<rect x="140" y="293" width="250" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="265" y="313.18" font-size="13" text-anchor="middle" fill="#212529">단순하고 작은 시스템</text>
+<rect x="390" y="293" width="260" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="520" y="313.18" font-size="13" text-anchor="middle" fill="#212529">키보드처럼 느린 소량 전송</text>
+<rect x="650" y="293" width="270" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="785" y="313.18" font-size="13" text-anchor="middle" fill="#212529">디스크, 네트워크의 대량 전송</text>
+</svg>

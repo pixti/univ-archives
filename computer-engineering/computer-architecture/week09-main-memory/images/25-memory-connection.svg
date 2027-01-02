@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 440" width="940" height="440" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>주기억장치의 연결과 용량</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">주기억장치의 연결과 용량</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">주소 버스의 폭은 워드 개수를, 데이터 버스의 폭은 워드 크기를 정한다</text>
+<rect x="40" y="90" width="180" height="300" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="130" y="112" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">CPU</text>
+<rect x="400" y="90" width="150" height="300" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="475" y="245.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">기억장치</text>
+<rect x="80" y="140" width="100" height="42" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="130" y="166.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">MAR</text>
+<polyline points="180,161 400,161" fill="none" stroke="#e03131" stroke-width="2.6" marker-end="url(#ae03131)"/>
+<text x="310" y="152" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">주소 버스(n비트)</text>
+<text x="310" y="180" font-size="12.5" text-anchor="middle" fill="#495057">주소 지정</text>
+<rect x="80" y="230" width="100" height="42" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="130" y="256.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">CU</text>
+<polyline points="180,251 400,251" fill="none" stroke="#2f9e44" stroke-width="2.6" marker-end="url(#a2f9e44)"/>
+<text x="310" y="242" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">제어 버스</text>
+<text x="310" y="270" font-size="12.5" text-anchor="middle" fill="#495057">읽기/쓰기 신호</text>
+<rect x="80" y="320" width="100" height="42" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="130" y="346.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">MBR</text>
+<polyline points="180,341 400,341" fill="none" stroke="#1c7ed6" stroke-width="2.6" marker-end="url(#a1c7ed6)" marker-start="url(#a1c7ed6)"/>
+<text x="310" y="332" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">데이터 버스(m비트)</text>
+<text x="310" y="360" font-size="12.5" text-anchor="middle" fill="#495057">데이터 입출력</text>
+<rect x="590" y="100" width="320" height="120" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="750" y="128" font-size="13.5" text-anchor="middle" fill="#212529">워드 개수 = 2ⁿ (주소 버스 n비트)</text>
+<text x="750" y="156" font-size="13.5" text-anchor="middle" fill="#212529">1워드 크기 = m비트 (데이터 버스 m비트)</text>
+<text x="750" y="194" font-size="15.5" text-anchor="middle" fill="#e03131" font-weight="700">기억장치 용량 = 2ⁿ × m 비트</text>
+<text x="590" y="255" font-size="13" text-anchor="start" fill="#212529" font-weight="700">계산 예</text>
+<rect x="590" y="262" width="40" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="610" y="281.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">n</text>
+<rect x="630" y="262" width="40" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="650" y="281.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">m</text>
+<rect x="670" y="262" width="240" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="790" y="281.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">용량</text>
+<rect x="590" y="292" width="40" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="610" y="311.68" font-size="13" text-anchor="middle" fill="#212529">11</text>
+<rect x="630" y="292" width="40" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="650" y="311.68" font-size="13" text-anchor="middle" fill="#212529">8</text>
+<rect x="670" y="292" width="240" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="790" y="311.68" font-size="13" text-anchor="middle" fill="#212529">2K × 8 = 16,384비트 = 2KB</text>
+<rect x="590" y="322" width="40" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="610" y="341.68" font-size="13" text-anchor="middle" fill="#212529">16</text>
+<rect x="630" y="322" width="40" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="650" y="341.68" font-size="13" text-anchor="middle" fill="#212529">4</text>
+<rect x="670" y="322" width="240" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="790" y="341.68" font-size="13" text-anchor="middle" fill="#212529">64K × 4 = 262,144비트 = 32KB</text>
+<rect x="590" y="352" width="40" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="610" y="371.68" font-size="13" text-anchor="middle" fill="#212529">16</text>
+<rect x="630" y="352" width="40" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="650" y="371.68" font-size="13" text-anchor="middle" fill="#212529">32</text>
+<rect x="670" y="352" width="240" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="790" y="371.68" font-size="13" text-anchor="middle" fill="#212529">64K × 32 = 2,097,152비트 = 256KB</text>
+</svg>

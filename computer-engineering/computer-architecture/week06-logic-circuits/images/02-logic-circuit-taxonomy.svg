@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 420" width="940" height="420" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>논리회로의 분류와 기능</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">논리회로의 분류와 기능</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">조합 논리회로 6종과 순차 논리회로의 래치 · 플립플롭</text>
+<rect x="390" y="70" width="160" height="36" rx="6" fill="#495057" stroke="#495057" stroke-width="1.5"/>
+<text x="470" y="93.04" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">논리회로</text>
+<polyline points="470,106 470,122" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="235,138 235,122 765,122 765,138" fill="none" stroke="#495057" stroke-width="1.6"/>
+<rect x="135" y="138" width="200" height="34" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="235" y="160.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">조합 논리회로</text>
+<rect x="665" y="138" width="200" height="34" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="765" y="160.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">순차 논리회로</text>
+<rect x="20" y="188" width="150" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="95" y="207.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">회로</text>
+<rect x="170" y="188" width="130" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="235" y="207.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">입력 → 출력</text>
+<rect x="300" y="188" width="240" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="420" y="207.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">기능</text>
+<rect x="20" y="218" width="150" height="30" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="95" y="237.32" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">반가산기 · 전가산기</text>
+<rect x="170" y="218" width="130" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="235" y="237.32" font-size="12" text-anchor="middle" fill="#212529">2 · 3비트 → 2비트</text>
+<rect x="300" y="218" width="240" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="420" y="237.32" font-size="12" text-anchor="middle" fill="#212529">합 S와 자리올림 C</text>
+<rect x="20" y="248" width="150" height="30" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="95" y="267.32" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">반감산기 · 전감산기</text>
+<rect x="170" y="248" width="130" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="235" y="267.32" font-size="12" text-anchor="middle" fill="#212529">2 · 3비트 → 2비트</text>
+<rect x="300" y="248" width="240" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="420" y="267.32" font-size="12" text-anchor="middle" fill="#212529">차 D와 자리내림 B</text>
+<rect x="20" y="278" width="150" height="30" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="95" y="297.32" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">인코더</text>
+<rect x="170" y="278" width="130" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="235" y="297.32" font-size="12" text-anchor="middle" fill="#212529">2^N개 → N개</text>
+<rect x="300" y="278" width="240" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="420" y="297.32" font-size="12" text-anchor="middle" fill="#212529">켜진 입력선의 번호를 2진 코드로 변환</text>
+<rect x="20" y="308" width="150" height="30" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="95" y="327.32" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">디코더</text>
+<rect x="170" y="308" width="130" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="235" y="327.32" font-size="12" text-anchor="middle" fill="#212529">N개 → 2^N개</text>
+<rect x="300" y="308" width="240" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="420" y="327.32" font-size="12" text-anchor="middle" fill="#212529">2진 코드에 해당하는 출력선 하나만 1</text>
+<rect x="20" y="338" width="150" height="30" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="95" y="357.32" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">멀티플렉서(MUX)</text>
+<rect x="170" y="338" width="130" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="235" y="357.32" font-size="12" text-anchor="middle" fill="#212529">2^N개 → 1개</text>
+<rect x="300" y="338" width="240" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="420" y="357.32" font-size="12" text-anchor="middle" fill="#212529">선택선 N개로 입력 하나를 골라 출력</text>
+<rect x="20" y="368" width="150" height="30" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="95" y="387.32" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">디멀티플렉서(DEMUX)</text>
+<rect x="170" y="368" width="130" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="235" y="387.32" font-size="12" text-anchor="middle" fill="#212529">1개 → 2^N개</text>
+<rect x="300" y="368" width="240" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="420" y="387.32" font-size="12" text-anchor="middle" fill="#212529">선택선 N개로 출력 하나를 골라 전달</text>
+<rect x="560" y="188" width="120" height="30" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="620" y="207.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">회로</text>
+<rect x="680" y="188" width="240" height="30" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="800" y="207.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">동작</text>
+<rect x="560" y="218" width="120" height="30" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="620" y="237.32" font-size="12" text-anchor="middle" fill="#e8590c" font-weight="700">래치</text>
+<rect x="680" y="218" width="240" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="800" y="237.32" font-size="12" text-anchor="middle" fill="#212529">입력 레벨에 반응, 상태 유지</text>
+<rect x="560" y="248" width="120" height="30" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="620" y="267.32" font-size="12" text-anchor="middle" fill="#e8590c" font-weight="700">RS 플립플롭</text>
+<rect x="680" y="248" width="240" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="800" y="267.32" font-size="12" text-anchor="middle" fill="#212529">S로 1, R로 0. S=R=1은 불능</text>
+<rect x="560" y="278" width="120" height="30" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="620" y="297.32" font-size="12" text-anchor="middle" fill="#e8590c" font-weight="700">D 플립플롭</text>
+<rect x="680" y="278" width="240" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="800" y="297.32" font-size="12" text-anchor="middle" fill="#212529">D 값을 그대로 저장</text>
+<rect x="560" y="308" width="120" height="30" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="620" y="327.32" font-size="12" text-anchor="middle" fill="#e8590c" font-weight="700">JK 플립플롭</text>
+<rect x="680" y="308" width="240" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="800" y="327.32" font-size="12" text-anchor="middle" fill="#212529">RS의 불능을 반전(토글)으로 해결</text>
+<rect x="560" y="338" width="120" height="30" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="620" y="357.32" font-size="12" text-anchor="middle" fill="#e8590c" font-weight="700">T 플립플롭</text>
+<rect x="680" y="338" width="240" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="800" y="357.32" font-size="12" text-anchor="middle" fill="#212529">T=1이면 반전, T=0이면 유지</text>
+</svg>

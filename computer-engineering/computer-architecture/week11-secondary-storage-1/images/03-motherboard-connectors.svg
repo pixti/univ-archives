@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 560" width="940" height="560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>메인보드의 부품과 저장장치 연결 위치</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">메인보드의 부품과 저장장치 연결 위치</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">보조기억장치는 IDE, SATA, M.2 같은 커넥터를 거쳐 메인보드에 연결된다</text>
+<rect x="210" y="76" width="500" height="468" rx="8" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="228" y="92" width="110" height="104" rx="3" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="283" y="127.568" font-size="10.3" text-anchor="middle" fill="#212529">후면 I/O 포트</text>
+<text x="283" y="140.958" font-size="10.3" text-anchor="middle" fill="#212529">PS/2 키보드 · 마우스</text>
+<text x="283" y="154.348" font-size="10.3" text-anchor="middle" fill="#212529">직렬, 병렬</text>
+<text x="283" y="167.738" font-size="10.3" text-anchor="middle" fill="#212529">USB, 이더넷, 오디오</text>
+<rect x="228" y="210" width="64" height="70" rx="35" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="260" y="241.52" font-size="12" text-anchor="middle" fill="#212529">CMOS</text>
+<text x="260" y="257.12" font-size="12" text-anchor="middle" fill="#212529">배터리</text>
+<rect x="365" y="92" width="136" height="112" rx="3" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="433" y="153.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">CPU 소켓</text>
+<circle cx="359" cy="89" r="5" fill="#fff" stroke="#495057" stroke-width="1.4"/>
+<circle cx="505" cy="89" r="5" fill="#fff" stroke="#495057" stroke-width="1.4"/>
+<circle cx="359" cy="205" r="5" fill="#fff" stroke="#495057" stroke-width="1.4"/>
+<circle cx="505" cy="205" r="5" fill="#fff" stroke="#495057" stroke-width="1.4"/>
+<rect x="540" y="92" width="24" height="150" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="572" y="92" width="24" height="150" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="640" y="92" width="40" height="90" rx="3" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="660" y="125.72" font-size="12" text-anchor="middle" fill="#212529">ATX</text>
+<text x="660" y="141.32" font-size="12" text-anchor="middle" fill="#212529">전원</text>
+<text x="660" y="156.92" font-size="12" text-anchor="middle" fill="#212529">20핀</text>
+<rect x="365" y="226" width="136" height="54" rx="3" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="433" y="249.52" font-size="12" text-anchor="middle" fill="#212529">노스브리지(방열판)</text>
+<text x="433" y="265.12" font-size="12" text-anchor="middle" fill="#212529">고속 장치 담당</text>
+<rect x="365" y="360" width="136" height="60" rx="3" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="433" y="386.52" font-size="12" text-anchor="middle" fill="#212529">사우스브리지</text>
+<text x="433" y="402.12" font-size="12" text-anchor="middle" fill="#212529">저속 장치 · 저장장치</text>
+<rect x="228" y="304" width="250" height="16" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="353" y="340" font-size="12" text-anchor="middle" fill="#212529">AGP 슬롯: 그래픽 카드</text>
+<rect x="228" y="430" width="250" height="12" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="228" y="449" width="250" height="12" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="228" y="468" width="250" height="12" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="228" y="487" width="250" height="12" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="228" y="506" width="250" height="12" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="353" y="535" font-size="12" text-anchor="middle" fill="#212529">PCI 슬롯 5개: 확장 카드</text>
+<rect x="652" y="262" width="20" height="110" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="680" y="262" width="20" height="110" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="560" y="410" width="26" height="20" rx="2" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<rect x="594" y="410" width="26" height="20" rx="2" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<rect x="560" y="436" width="26" height="20" rx="2" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<rect x="594" y="436" width="26" height="20" rx="2" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<rect x="520" y="486" width="130" height="20" rx="2" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="585" y="500.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">M.2 슬롯</text>
+<polyline points="433,204 433,226" fill="none" stroke="#1c7ed6" stroke-width="2.5"/>
+<polyline points="501,250 520,250 520,170 540,170" fill="none" stroke="#1c7ed6" stroke-width="2.5"/>
+<polyline points="433,280 433,304" fill="none" stroke="#1c7ed6" stroke-width="2.5"/>
+<polyline points="501,270 520,270 520,380 501,380" fill="none" stroke="#1c7ed6" stroke-width="2.5"/>
+<polyline points="501,396 634,396 634,317 652,317" fill="none" stroke="#e8590c" stroke-width="2"/>
+<polyline points="540,396 540,433 560,433" fill="none" stroke="#e03131" stroke-width="2"/>
+<circle cx="540" cy="396" r="3.2" fill="#495057"/>
+<polyline points="501,412 528,412 528,486" fill="none" stroke="#7048e8" stroke-width="2"/>
+<text x="568" y="262" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">DRAM 슬롯 2개</text>
+<rect x="742" y="286" width="184" height="62" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="834" y="311" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">IDE 커넥터 2개</text>
+<text x="834" y="332" font-size="11.5" text-anchor="middle" fill="#212529">구형 HDD, ODD (병렬)</text>
+<polyline points="742,317 702,317" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)"/>
+<rect x="742" y="390" width="184" height="62" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="834" y="415" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">SATA 포트</text>
+<text x="834" y="436" font-size="11.5" text-anchor="middle" fill="#212529">HDD, SSD, ODD (직렬)</text>
+<polyline points="742,421 622,421" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<rect x="742" y="465" width="184" height="62" rx="6" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="834" y="490" font-size="13" text-anchor="middle" fill="#7048e8" font-weight="700">M.2 슬롯</text>
+<text x="834" y="511" font-size="11.5" text-anchor="middle" fill="#212529">막대형 SSD를 직접 꽂음</text>
+<polyline points="742,496 652,496" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<rect x="14" y="100" width="182" height="81.6" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="24" y="118.6" font-size="12" text-anchor="start" fill="#212529">구형 메인보드에는 저장</text>
+<text x="24" y="136" font-size="12" text-anchor="start" fill="#212529">장치용으로 IDE 커넥터만</text>
+<text x="24" y="153.4" font-size="12" text-anchor="start" fill="#212529">있다. 최근 제품은 SATA와</text>
+<text x="24" y="170.8" font-size="12" text-anchor="start" fill="#212529">M.2가 이를 대신한다.</text>
+<rect x="14" y="220" width="182" height="81.6" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="24" y="238.6" font-size="12" text-anchor="start" fill="#212529">노스브리지: CPU, 메모리,</text>
+<text x="24" y="256" font-size="12" text-anchor="start" fill="#212529">그래픽을 연결</text>
+<text x="24" y="273.4" font-size="12" text-anchor="start" fill="#212529">사우스브리지: 저장장치,</text>
+<text x="24" y="290.8" font-size="12" text-anchor="start" fill="#212529">PCI, 입출력 포트를 연결</text>
+</svg>

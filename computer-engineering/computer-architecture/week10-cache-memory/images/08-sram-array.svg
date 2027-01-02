@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 600" width="940" height="600" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>8×6 SRAM 배열</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">8×6 SRAM 배열</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">주소 3비트가 8행 중 1행을 고르고 6비트 데이터가 한 번에 드나든다</text>
+<polyline points="205,162 746,162" fill="none" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="205,202 746,202" fill="none" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="205,242 746,242" fill="none" stroke="#e03131" stroke-width="2.6"/>
+<polyline points="205,282 746,282" fill="none" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="205,322 746,322" fill="none" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="205,362 746,362" fill="none" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="205,402 746,402" fill="none" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="205,442 746,442" fill="none" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="274,124 274,478" fill="none" stroke="#1c7ed6" stroke-width="1.3"/>
+<polyline points="324,124 324,478" fill="none" stroke="#1c7ed6" stroke-width="1.3"/>
+<polyline points="354,124 354,478" fill="none" stroke="#1c7ed6" stroke-width="1.3"/>
+<polyline points="404,124 404,478" fill="none" stroke="#1c7ed6" stroke-width="1.3"/>
+<polyline points="434,124 434,478" fill="none" stroke="#1c7ed6" stroke-width="1.3"/>
+<polyline points="484,124 484,478" fill="none" stroke="#1c7ed6" stroke-width="1.3"/>
+<polyline points="514,124 514,478" fill="none" stroke="#1c7ed6" stroke-width="1.3"/>
+<polyline points="564,124 564,478" fill="none" stroke="#1c7ed6" stroke-width="1.3"/>
+<polyline points="594,124 594,478" fill="none" stroke="#1c7ed6" stroke-width="1.3"/>
+<polyline points="644,124 644,478" fill="none" stroke="#1c7ed6" stroke-width="1.3"/>
+<polyline points="674,124 674,478" fill="none" stroke="#1c7ed6" stroke-width="1.3"/>
+<polyline points="724,124 724,478" fill="none" stroke="#1c7ed6" stroke-width="1.3"/>
+<polygon points="160,150 205,128 205,470 160,448" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="182" y="290" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">주소</text>
+<text x="182" y="306.2" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">디코더</text>
+<text x="182" y="322.4" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">3→8</text>
+<polyline points="70,300 160,300" fill="none" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#a1c7ed6)"/>
+<text x="104" y="284" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">주소(MAR)</text>
+<polyline points="108,308 118,292" fill="none" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="113" y="324" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">3</text>
+<text x="214" y="157" font-size="11" text-anchor="middle" fill="#495057">0</text>
+<text x="214" y="197" font-size="11" text-anchor="middle" fill="#495057">1</text>
+<text x="214" y="237" font-size="11" text-anchor="middle" fill="#e03131" font-weight="700">2</text>
+<text x="214" y="277" font-size="11" text-anchor="middle" fill="#495057">3</text>
+<text x="214" y="317" font-size="11" text-anchor="middle" fill="#495057">4</text>
+<text x="214" y="357" font-size="11" text-anchor="middle" fill="#495057">5</text>
+<text x="214" y="397" font-size="11" text-anchor="middle" fill="#495057">6</text>
+<text x="214" y="437" font-size="11" text-anchor="middle" fill="#495057">7</text>
+<rect x="266" y="104" width="66" height="20" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="299" y="117.96" font-size="11" text-anchor="middle" fill="#212529">드라이버</text>
+<polygon points="268,478 330,478 299,510" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<polyline points="299,510 299,526" fill="none" stroke="#1c7ed6" stroke-width="1.6"/>
+<rect x="284" y="150" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="284" y="190" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="284" y="230" width="30" height="24" rx="2" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="284" y="270" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="284" y="310" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="284" y="350" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="284" y="390" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="284" y="430" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="346" y="104" width="66" height="20" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="379" y="117.96" font-size="11" text-anchor="middle" fill="#212529">드라이버</text>
+<polygon points="348,478 410,478 379,510" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<polyline points="379,510 379,526" fill="none" stroke="#1c7ed6" stroke-width="1.6"/>
+<rect x="364" y="150" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="364" y="190" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="364" y="230" width="30" height="24" rx="2" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="364" y="270" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="364" y="310" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="364" y="350" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="364" y="390" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="364" y="430" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="426" y="104" width="66" height="20" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="459" y="117.96" font-size="11" text-anchor="middle" fill="#212529">드라이버</text>
+<polygon points="428,478 490,478 459,510" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<polyline points="459,510 459,526" fill="none" stroke="#1c7ed6" stroke-width="1.6"/>
+<rect x="444" y="150" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="444" y="190" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="444" y="230" width="30" height="24" rx="2" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="444" y="270" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="444" y="310" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="444" y="350" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="444" y="390" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="444" y="430" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="506" y="104" width="66" height="20" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="539" y="117.96" font-size="11" text-anchor="middle" fill="#212529">드라이버</text>
+<polygon points="508,478 570,478 539,510" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<polyline points="539,510 539,526" fill="none" stroke="#1c7ed6" stroke-width="1.6"/>
+<rect x="524" y="150" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="524" y="190" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="524" y="230" width="30" height="24" rx="2" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="524" y="270" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="524" y="310" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="524" y="350" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="524" y="390" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="524" y="430" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="586" y="104" width="66" height="20" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="619" y="117.96" font-size="11" text-anchor="middle" fill="#212529">드라이버</text>
+<polygon points="588,478 650,478 619,510" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<polyline points="619,510 619,526" fill="none" stroke="#1c7ed6" stroke-width="1.6"/>
+<rect x="604" y="150" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="604" y="190" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="604" y="230" width="30" height="24" rx="2" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="604" y="270" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="604" y="310" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="604" y="350" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="604" y="390" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="604" y="430" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="666" y="104" width="66" height="20" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="699" y="117.96" font-size="11" text-anchor="middle" fill="#212529">드라이버</text>
+<polygon points="668,478 730,478 699,510" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<polyline points="699,510 699,526" fill="none" stroke="#1c7ed6" stroke-width="1.6"/>
+<rect x="684" y="150" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="684" y="190" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="684" y="230" width="30" height="24" rx="2" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="684" y="270" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="684" y="310" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="684" y="350" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="684" y="390" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="684" y="430" width="30" height="24" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<polyline points="299,526 699,526" fill="none" stroke="#1c7ed6" stroke-width="1.8"/>
+<polyline points="499,526 499,560" fill="none" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#a1c7ed6)"/>
+<polyline points="492,548 506,538" fill="none" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="516" y="550" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">6</text>
+<text x="499" y="578" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">데이터 출력(MBR)</text>
+<text x="196" y="88" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">데이터 입력(MBR)</text>
+<polyline points="260,84 699,84" fill="none" stroke="#1c7ed6" stroke-width="1.8"/>
+<polyline points="268,90 276,78" fill="none" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="284" y="80" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">6</text>
+<polyline points="299,84 299,104" fill="none" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#a1c7ed6)"/>
+<polyline points="379,84 379,104" fill="none" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#a1c7ed6)"/>
+<polyline points="459,84 459,104" fill="none" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#a1c7ed6)"/>
+<polyline points="539,84 539,104" fill="none" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#a1c7ed6)"/>
+<polyline points="619,84 619,104" fill="none" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#a1c7ed6)"/>
+<polyline points="699,84 699,104" fill="none" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#a1c7ed6)"/>
+<text x="762" y="120" font-size="12.5" text-anchor="start" fill="#1c7ed6" font-weight="700">비트선 구동기</text>
+<text x="762" y="182" font-size="12.5" text-anchor="start" fill="#e8590c" font-weight="700">SRAM 셀 8×6 = 48개</text>
+<text x="762" y="238" font-size="12.5" text-anchor="start" fill="#e03131" font-weight="700">워드선(가로) 8개</text>
+<text x="762" y="254.875" font-size="12.5" text-anchor="start" fill="#e03131" font-weight="700">예: 주소 010이면</text>
+<text x="762" y="271.75" font-size="12.5" text-anchor="start" fill="#e03131" font-weight="700">2번 행만 1</text>
+<text x="762" y="344" font-size="12.5" text-anchor="start" fill="#1c7ed6" font-weight="700">비트선(세로)</text>
+<text x="762" y="360.875" font-size="12.5" text-anchor="start" fill="#1c7ed6" font-weight="700">열마다 2개</text>
+<text x="762" y="377.75" font-size="12.5" text-anchor="start" fill="#1c7ed6" font-weight="700">(BL과 그 보수)</text>
+<text x="762" y="498" font-size="12.5" text-anchor="start" fill="#1c7ed6" font-weight="700">감지 증폭기</text>
+</svg>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 450" width="940" height="450" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>복수 명령, 단일 자료 (MISD)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">복수 명령, 단일 자료 (MISD)</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">Multiple Instruction, Single Data: N개의 처리부가 서로 다른 명령어로 같은 데이터를 처리한다</text>
+<text x="15" y="86" font-size="13" text-anchor="start" fill="#1c7ed6" font-weight="700">다른 코드, 같은 데이터 (Different Code, Same Data)</text>
+<rect x="15" y="98" width="128" height="33" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="79" y="119" font-size="12.5" text-anchor="middle" fill="#212529">prev instruct</text>
+<rect x="15" y="131" width="128" height="33" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="79" y="152" font-size="12.5" text-anchor="middle" fill="#212529">load A(1)</text>
+<rect x="15" y="164" width="128" height="33" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="79" y="185" font-size="12.5" text-anchor="middle" fill="#e03131">C(1)=A(1)*1</text>
+<rect x="15" y="197" width="128" height="33" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="79" y="218" font-size="12.5" text-anchor="middle" fill="#212529">store C(1)</text>
+<rect x="15" y="230" width="128" height="33" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="79" y="251" font-size="12.5" text-anchor="middle" fill="#212529">next instruct</text>
+<text x="79" y="283" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">P1</text>
+<rect x="155" y="98" width="128" height="33" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="219" y="119" font-size="12.5" text-anchor="middle" fill="#212529">prev instruct</text>
+<rect x="155" y="131" width="128" height="33" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="219" y="152" font-size="12.5" text-anchor="middle" fill="#212529">load A(1)</text>
+<rect x="155" y="164" width="128" height="33" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="219" y="185" font-size="12.5" text-anchor="middle" fill="#e03131">C(2)=A(1)*2</text>
+<rect x="155" y="197" width="128" height="33" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="219" y="218" font-size="12.5" text-anchor="middle" fill="#212529">store C(2)</text>
+<rect x="155" y="230" width="128" height="33" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="219" y="251" font-size="12.5" text-anchor="middle" fill="#212529">next instruct</text>
+<text x="219" y="283" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">P2</text>
+<rect x="295" y="98" width="128" height="33" rx="0" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="359" y="119" font-size="12.5" text-anchor="middle" fill="#212529">prev instruct</text>
+<rect x="295" y="131" width="128" height="33" rx="0" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="359" y="152" font-size="12.5" text-anchor="middle" fill="#212529">load A(1)</text>
+<rect x="295" y="164" width="128" height="33" rx="0" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="359" y="185" font-size="12.5" text-anchor="middle" fill="#e03131">C(n)=A(1)*n</text>
+<rect x="295" y="197" width="128" height="33" rx="0" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="359" y="218" font-size="12.5" text-anchor="middle" fill="#212529">store C(n)</text>
+<rect x="295" y="230" width="128" height="33" rx="0" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="359" y="251" font-size="12.5" text-anchor="middle" fill="#212529">next instruct</text>
+<text x="359" y="283" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Pn</text>
+<polyline points="439,100 439,294" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="447" y="200" font-size="12" text-anchor="start" fill="#212529">시간</text>
+<rect x="620" y="76" width="300" height="34" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="770" y="97.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">명령어 풀 (Instruction pool)</text>
+<rect x="540" y="128" width="48" height="218" rx="6" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="564" y="217.125" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">데이터</text>
+<text x="564" y="233.375" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">풀</text>
+<text x="564" y="249.625" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">(Data</text>
+<text x="564" y="265.875" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">pool)</text>
+<rect x="650" y="234" width="56" height="32" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="678" y="254.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">PU</text>
+<polyline points="678,110 678,234" fill="none" stroke="#2f9e44" stroke-width="1.8" marker-end="url(#a2f9e44)"/>
+<rect x="800" y="234" width="56" height="32" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="828" y="254.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">PU</text>
+<polyline points="828,110 828,234" fill="none" stroke="#2f9e44" stroke-width="1.8" marker-end="url(#a2f9e44)"/>
+<polyline points="588,310 828,310" fill="none" stroke="#7048e8" stroke-width="1.8"/>
+<polyline points="678,310 678,266" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<polyline points="828,310 828,266" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<circle cx="678" cy="310" r="3.2" fill="#7048e8"/>
+<text x="730" y="358" font-size="12" text-anchor="middle" fill="#495057">PU: 처리부 (Processing Unit)</text>
+<rect x="15" y="372" width="910" height="49.7" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="25" y="391.65" font-size="13" text-anchor="start" fill="#212529">모든 처리부가 같은 A(1)을 읽지만 곱하는 연산이 서로 다르다.</text>
+<text x="25" y="410.5" font-size="13" text-anchor="start" fill="#212529">많이 활용되는 아키텍처는 아니다.</text>
+</svg>

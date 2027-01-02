@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 400" width="940" height="400" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>입출력장치의 분류</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">입출력장치의 분류</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">입력장치는 2진 코드로 바꾸어 들여보내고, 출력장치는 사람이 확인할 수 있는 형태로 바꾸어 내보낸다</text>
+<rect x="20" y="176" width="290" height="204" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="325" y="176" width="290" height="204" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="630" y="176" width="290" height="204" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="20" y="90" width="120" height="56" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="80" y="114.23" font-size="13" text-anchor="middle" fill="#212529">사용자</text>
+<text x="80" y="131.13" font-size="13" text-anchor="middle" fill="#212529">외부 세계</text>
+<rect x="200" y="90" width="150" height="56" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="275" y="123.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">입력장치</text>
+<rect x="410" y="90" width="140" height="56" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="480" y="114.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">CPU</text>
+<text x="480" y="131.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">주기억장치</text>
+<rect x="610" y="90" width="150" height="56" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="685" y="123.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">출력장치</text>
+<rect x="810" y="90" width="110" height="56" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="865" y="114.23" font-size="13" text-anchor="middle" fill="#212529">사용자</text>
+<text x="865" y="131.13" font-size="13" text-anchor="middle" fill="#212529">외부 세계</text>
+<polyline points="140,118 198,118" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="350,118 408,118" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="550,118 608,118" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="760,118 808,118" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="380" y="84" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">2진 코드</text>
+<text x="580" y="84" font-size="12" text-anchor="middle" fill="#2f9e44" font-weight="700">2진 코드</text>
+<text x="34" y="198" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">입력장치</text>
+<text x="339" y="198" font-size="14" text-anchor="start" fill="#e8590c" font-weight="700">입출력장치</text>
+<text x="644" y="198" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">출력장치</text>
+<text x="34" y="224" font-size="13" text-anchor="start" fill="#212529">문자·명령: 키보드</text>
+<text x="34" y="247" font-size="13" text-anchor="start" fill="#212529">위치·명령: 마우스, 트랙볼, 터치패드</text>
+<text x="34" y="270" font-size="13" text-anchor="start" fill="#212529">좌표: 그래픽 태블릿(디지타이저)</text>
+<text x="34" y="293" font-size="13" text-anchor="start" fill="#212529">소리: 마이크로폰</text>
+<text x="34" y="316" font-size="13" text-anchor="start" fill="#212529">영상: 웹캠, 스캐너</text>
+<text x="34" y="339" font-size="13" text-anchor="start" fill="#212529">광학 판독: OMR, OCR, 바코드</text>
+<text x="34" y="362" font-size="13" text-anchor="start" fill="#212529">게임 조작: 게임 컨트롤러, 조이스틱</text>
+<text x="339" y="224" font-size="13" text-anchor="start" fill="#212529">입력과 출력을 동시에 수행한다</text>
+<text x="339" y="247" font-size="13" text-anchor="start" fill="#212529">변환: 사운드카드 (ADC, DAC)</text>
+<text x="339" y="270" font-size="13" text-anchor="start" fill="#212529">통신: 모뎀 (변조, 복조)</text>
+<text x="339" y="293" font-size="13" text-anchor="start" fill="#212529">통신: 네트워크 인터페이스 카드(NIC)</text>
+<text x="339" y="316" font-size="13" text-anchor="start" fill="#212529">터치스크린 (표시 + 터치 입력)</text>
+<text x="644" y="224" font-size="13" text-anchor="start" fill="#212529">표시: 모니터 (CRT, LCD, LED, OLED)</text>
+<text x="644" y="247" font-size="13" text-anchor="start" fill="#212529">인쇄: 프린터 (충격식, 비충격식)</text>
+<text x="644" y="270" font-size="13" text-anchor="start" fill="#212529">입체 조형: 3D 프린터</text>
+<text x="644" y="293" font-size="13" text-anchor="start" fill="#212529">대형 도면: 플로터</text>
+<text x="644" y="316" font-size="13" text-anchor="start" fill="#212529">소리: 스피커</text>
+<text x="644" y="339" font-size="13" text-anchor="start" fill="#212529">촉각: 브레일(점자) 표시기</text>
+</svg>

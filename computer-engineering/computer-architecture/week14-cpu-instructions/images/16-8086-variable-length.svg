@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>인텔 8086의 가변 길이 명령어 (1~6바이트)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="460" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">인텔 8086의 가변 길이 명령어 (1~6바이트)</text>
+<text x="460" y="51" text-anchor="middle" font-size="12.5" fill="#495057">첫 바이트인 연산코드와 둘째 바이트인 ModR/M을 보아야 전체 길이가 정해진다</text>
+<text x="40" y="92" font-size="13" text-anchor="start" fill="#212529" font-weight="700">명령어</text>
+<text x="330" y="92" font-size="13" text-anchor="start" fill="#212529" font-weight="700">기계어 (16진수)</text>
+<text x="820" y="92" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">길이</text>
+<text x="40" y="125" font-size="13" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">INC AX</text>
+<rect x="330" y="104" width="70" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="365" y="124.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">40</text>
+<text x="820" y="125" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1바이트</text>
+<text x="40" y="165" font-size="13" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">MOV AX, BX</text>
+<rect x="330" y="144" width="70" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="365" y="164.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">8B</text>
+<rect x="400" y="144" width="70" height="32" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="435" y="164.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">C3</text>
+<text x="820" y="165" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">2바이트</text>
+<text x="40" y="205" font-size="13" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">MOV AX, 1234h</text>
+<rect x="330" y="184" width="70" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="365" y="204.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">B8</text>
+<rect x="400" y="184" width="70" height="32" rx="0" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="435" y="204.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">34</text>
+<rect x="470" y="184" width="70" height="32" rx="0" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="505" y="204.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">12</text>
+<text x="820" y="205" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">3바이트</text>
+<text x="40" y="245" font-size="13" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">MOV AX, [BX+1234h]</text>
+<rect x="330" y="224" width="70" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="365" y="244.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">8B</text>
+<rect x="400" y="224" width="70" height="32" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="435" y="244.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">87</text>
+<rect x="470" y="224" width="70" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="505" y="244.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">34</text>
+<rect x="540" y="224" width="70" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="575" y="244.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">12</text>
+<text x="820" y="245" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">4바이트</text>
+<text x="40" y="285" font-size="13" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">MOV BYTE PTR [BX+1234h], 56h</text>
+<rect x="330" y="264" width="70" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="365" y="284.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">C6</text>
+<rect x="400" y="264" width="70" height="32" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="435" y="284.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">87</text>
+<rect x="470" y="264" width="70" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="505" y="284.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">34</text>
+<rect x="540" y="264" width="70" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="575" y="284.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">12</text>
+<rect x="610" y="264" width="70" height="32" rx="0" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="645" y="284.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">56</text>
+<text x="820" y="285" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">5바이트</text>
+<text x="40" y="325" font-size="13" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">MOV WORD PTR [BX+1234h], 5678h</text>
+<rect x="330" y="304" width="70" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="365" y="324.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">C7</text>
+<rect x="400" y="304" width="70" height="32" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="435" y="324.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">87</text>
+<rect x="470" y="304" width="70" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="505" y="324.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">34</text>
+<rect x="540" y="304" width="70" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="575" y="324.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">12</text>
+<rect x="610" y="304" width="70" height="32" rx="0" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="645" y="324.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">78</text>
+<rect x="680" y="304" width="70" height="32" rx="0" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="715" y="324.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">56</text>
+<text x="820" y="325" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">6바이트</text>
+<rect x="40" y="352" width="20" height="18" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="68" y="366" font-size="12.5" text-anchor="start" fill="#212529">연산코드</text>
+<rect x="190" y="352" width="20" height="18" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="218" y="366" font-size="12.5" text-anchor="start" fill="#212529">ModR/M (주소지정방식)</text>
+<rect x="430" y="352" width="20" height="18" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="458" y="366" font-size="12.5" text-anchor="start" fill="#212529">변위 (Displacement)</text>
+<rect x="650" y="352" width="20" height="18" rx="0" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="678" y="366" font-size="12.5" text-anchor="start" fill="#212529">즉치 데이터 (Immediate)</text>
+<text x="460" y="390" font-size="12" text-anchor="middle" fill="#495057">16비트 값은 하위 바이트를 먼저 저장한다 (리틀 엔디언): 1234h → 34 12</text>
+</svg>

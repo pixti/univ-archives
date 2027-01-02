@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 500" width="940" height="500" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>직렬 연결: 워드 개수 확장</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">직렬 연결: 워드 개수 확장</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">64K×4 칩 2개로 128K×4를 만든다. 상위 주소 1비트가 칩 하나를 고른다</text>
+<rect x="400" y="100" width="190" height="130" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="495" y="160.94" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">칩 0</text>
+<text x="495" y="179.14" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">64K×4 DRAM</text>
+<rect x="400" y="290" width="190" height="130" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="495" y="350.94" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">칩 1</text>
+<text x="495" y="369.14" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">64K×4 DRAM</text>
+<text x="50" y="152" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">A0~A7</text>
+<text x="50" y="170" font-size="12" text-anchor="start" fill="#495057">(행·열로 16비트)</text>
+<polyline points="170,147 400,147" fill="none" stroke="#1c7ed6" stroke-width="2.6" marker-end="url(#a1c7ed6)"/>
+<polyline points="330,147 330,337" fill="none" stroke="#1c7ed6" stroke-width="2.6"/>
+<polyline points="330,337 400,337" fill="none" stroke="#1c7ed6" stroke-width="2.6" marker-end="url(#a1c7ed6)"/>
+<circle cx="330" cy="147" r="3.2" fill="#1c7ed6"/>
+<text x="50" y="392" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">A8</text>
+<text x="50" y="410" font-size="12" text-anchor="start" fill="#495057">(17번째 주소 비트)</text>
+<polyline points="170,387 400,387" fill="none" stroke="#e03131" stroke-width="2" marker-end="url(#ae03131)"/>
+<circle cx="210" cy="387" r="3.2" fill="#e03131"/>
+<polyline points="210,387 210,202 240,202" fill="none" stroke="#e03131" stroke-width="2"/>
+<polygon points="240,187 240,217 274,202" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="278.5" cy="202" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="283,202 400,202" fill="none" stroke="#e03131" stroke-width="2" marker-end="url(#ae03131)"/>
+<text x="366" y="194" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">칩 선택</text>
+<text x="366" y="379" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">칩 선택</text>
+<polyline points="590,165 660,165 660,355 590,355" fill="none" stroke="#7048e8" stroke-width="2.6"/>
+<polyline points="660,260 740,260" fill="none" stroke="#7048e8" stroke-width="2.6" marker-end="url(#a7048e8)"/>
+<circle cx="660" cy="260" r="3.2" fill="#7048e8"/>
+<text x="750" y="265" font-size="13.5" text-anchor="start" fill="#7048e8" font-weight="700">DQ1~DQ4 (4비트 공용)</text>
+<rect x="690" y="320" width="40" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="710" y="338.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">A8</text>
+<rect x="730" y="320" width="90" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="775" y="338.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">동작하는 칩</text>
+<rect x="820" y="320" width="105" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="872.5" y="338.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">주소 범위</text>
+<rect x="690" y="348" width="40" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="710" y="366.32" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="730" y="348" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="775" y="366.32" font-size="12" text-anchor="middle" fill="#212529">칩 0</text>
+<rect x="820" y="348" width="105" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="872.5" y="366.32" font-size="12" text-anchor="middle" fill="#212529">00000~0FFFF</text>
+<rect x="690" y="376" width="40" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="710" y="394.32" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="730" y="376" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="775" y="394.32" font-size="12" text-anchor="middle" fill="#212529">칩 1</text>
+<rect x="820" y="376" width="105" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="872.5" y="394.32" font-size="12" text-anchor="middle" fill="#212529">10000~1FFFF</text>
+<text x="470" y="466" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">워드 개수 64K × 2 = 128K, 워드 길이 4비트 그대로 → 128K × 4</text>
+</svg>

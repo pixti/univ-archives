@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>오퍼랜드 필드 수의 증가에 따른 특징</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="460" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">오퍼랜드 필드 수의 증가에 따른 특징</text>
+<text x="460" y="51" text-anchor="middle" font-size="12.5" fill="#495057">X = (A + B) × (C + D)을 계산하는 프로그램의 비교</text>
+<rect x="15" y="72" width="215" height="30" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="122.5" y="91.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">0주소: 명령어 8개</text>
+<rect x="15" y="106" width="215" height="25" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="122.5" y="123" font-size="12.5" text-anchor="middle" fill="#212529">PUSH A</text>
+<rect x="15" y="131" width="215" height="25" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="122.5" y="148" font-size="12.5" text-anchor="middle" fill="#212529">PUSH B</text>
+<rect x="15" y="156" width="215" height="25" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="122.5" y="173" font-size="12.5" text-anchor="middle" fill="#212529">ADD</text>
+<rect x="15" y="181" width="215" height="25" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="122.5" y="198" font-size="12.5" text-anchor="middle" fill="#212529">PUSH C</text>
+<rect x="15" y="206" width="215" height="25" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="122.5" y="223" font-size="12.5" text-anchor="middle" fill="#212529">PUSH D</text>
+<rect x="15" y="231" width="215" height="25" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="122.5" y="248" font-size="12.5" text-anchor="middle" fill="#212529">ADD</text>
+<rect x="15" y="256" width="215" height="25" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="122.5" y="273" font-size="12.5" text-anchor="middle" fill="#212529">MUL</text>
+<rect x="15" y="281" width="215" height="25" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="122.5" y="298" font-size="12.5" text-anchor="middle" fill="#212529">POP X</text>
+<rect x="240" y="72" width="215" height="30" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="347.5" y="91.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">1주소: 명령어 7개</text>
+<rect x="240" y="106" width="215" height="25" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="347.5" y="123" font-size="12.5" text-anchor="middle" fill="#212529">LOAD A</text>
+<rect x="240" y="131" width="215" height="25" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="347.5" y="148" font-size="12.5" text-anchor="middle" fill="#212529">ADD B</text>
+<rect x="240" y="156" width="215" height="25" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="347.5" y="173" font-size="12.5" text-anchor="middle" fill="#212529">STORE T</text>
+<rect x="240" y="181" width="215" height="25" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="347.5" y="198" font-size="12.5" text-anchor="middle" fill="#212529">LOAD C</text>
+<rect x="240" y="206" width="215" height="25" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="347.5" y="223" font-size="12.5" text-anchor="middle" fill="#212529">ADD D</text>
+<rect x="240" y="231" width="215" height="25" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="347.5" y="248" font-size="12.5" text-anchor="middle" fill="#212529">MUL T</text>
+<rect x="240" y="256" width="215" height="25" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="347.5" y="273" font-size="12.5" text-anchor="middle" fill="#212529">STORE X</text>
+<rect x="465" y="72" width="215" height="30" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="572.5" y="91.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">2주소: 명령어 6개</text>
+<rect x="465" y="106" width="215" height="25" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="572.5" y="123" font-size="12.5" text-anchor="middle" fill="#212529">MOV R1, A</text>
+<rect x="465" y="131" width="215" height="25" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="572.5" y="148" font-size="12.5" text-anchor="middle" fill="#212529">ADD R1, B</text>
+<rect x="465" y="156" width="215" height="25" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="572.5" y="173" font-size="12.5" text-anchor="middle" fill="#212529">MOV R2, C</text>
+<rect x="465" y="181" width="215" height="25" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="572.5" y="198" font-size="12.5" text-anchor="middle" fill="#212529">ADD R2, D</text>
+<rect x="465" y="206" width="215" height="25" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="572.5" y="223" font-size="12.5" text-anchor="middle" fill="#212529">MUL R1, R2</text>
+<rect x="465" y="231" width="215" height="25" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="572.5" y="248" font-size="12.5" text-anchor="middle" fill="#212529">MOV X, R1</text>
+<rect x="690" y="72" width="215" height="30" rx="6" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="797.5" y="91.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">3주소: 명령어 3개</text>
+<rect x="690" y="106" width="215" height="25" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="797.5" y="123" font-size="12.5" text-anchor="middle" fill="#212529">ADD R1, A, B</text>
+<rect x="690" y="131" width="215" height="25" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="797.5" y="148" font-size="12.5" text-anchor="middle" fill="#212529">ADD R2, C, D</text>
+<rect x="690" y="156" width="215" height="25" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="797.5" y="173" font-size="12.5" text-anchor="middle" fill="#212529">MUL X, R1, R2</text>
+<polyline points="20,326 900,326" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<text x="460" y="318" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">오퍼랜드 필드 수 증가</text>
+<rect x="15" y="342" width="437" height="49.7" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="25" y="361.65" font-size="13" text-anchor="start" fill="#212529">장점</text>
+<text x="25" y="380.5" font-size="13" text-anchor="start" fill="#212529">프로그램 길이가 짧아진다 (명령어 수: 8 → 7 → 6 → 3)</text>
+<rect x="467" y="342" width="438" height="49.7" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="477" y="361.65" font-size="13" text-anchor="start" fill="#212529">단점</text>
+<text x="477" y="380.5" font-size="13" text-anchor="start" fill="#212529">마이크로코드가 복잡해지고 실행 시간이 오래 걸린다</text>
+</svg>

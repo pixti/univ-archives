@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 490" width="920" height="490" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>8비트 음수 표현 비교</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="460" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">8비트 음수 표현 비교</text>
+<text x="460" y="51" text-anchor="middle" font-size="12.5" fill="#495057">같은 10진수를 네 가지 표기법으로 나타낸 값이다</text>
+<rect x="30" y="80" width="120" height="26" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="90" y="97.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">10진수</text>
+<rect x="150" y="80" width="185" height="26" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="242.5" y="97.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">부호화-크기</text>
+<rect x="335" y="80" width="185" height="26" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="427.5" y="97.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">1의 보수</text>
+<rect x="520" y="80" width="185" height="26" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="612.5" y="97.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">2의 보수</text>
+<rect x="705" y="80" width="185" height="26" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="797.5" y="97.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">127 초과</text>
+<rect x="30" y="106" width="120" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="123.86" font-size="13.5" text-anchor="middle" fill="#212529">128</text>
+<rect x="150" y="106" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="242.5" y="123.86" font-size="13.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="335" y="106" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="427.5" y="123.86" font-size="13.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="520" y="106" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="612.5" y="123.86" font-size="13.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="705" y="106" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="797.5" y="123.86" font-size="13.5" text-anchor="middle" fill="#212529">1111 1111</text>
+<rect x="30" y="132" width="120" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="149.86" font-size="13.5" text-anchor="middle" fill="#212529">127</text>
+<rect x="150" y="132" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="242.5" y="149.86" font-size="13.5" text-anchor="middle" fill="#212529">0111 1111</text>
+<rect x="335" y="132" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="427.5" y="149.86" font-size="13.5" text-anchor="middle" fill="#212529">0111 1111</text>
+<rect x="520" y="132" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="612.5" y="149.86" font-size="13.5" text-anchor="middle" fill="#212529">0111 1111</text>
+<rect x="705" y="132" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="797.5" y="149.86" font-size="13.5" text-anchor="middle" fill="#212529">1111 1110</text>
+<rect x="30" y="158" width="120" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="175.86" font-size="13.5" text-anchor="middle" fill="#212529">…</text>
+<rect x="150" y="158" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="242.5" y="175.86" font-size="13.5" text-anchor="middle" fill="#212529">…</text>
+<rect x="335" y="158" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="427.5" y="175.86" font-size="13.5" text-anchor="middle" fill="#212529">…</text>
+<rect x="520" y="158" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="612.5" y="175.86" font-size="13.5" text-anchor="middle" fill="#212529">…</text>
+<rect x="705" y="158" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="797.5" y="175.86" font-size="13.5" text-anchor="middle" fill="#212529">…</text>
+<rect x="30" y="184" width="120" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="201.86" font-size="13.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="150" y="184" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="242.5" y="201.86" font-size="13.5" text-anchor="middle" fill="#212529">0000 0001</text>
+<rect x="335" y="184" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="427.5" y="201.86" font-size="13.5" text-anchor="middle" fill="#212529">0000 0001</text>
+<rect x="520" y="184" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="612.5" y="201.86" font-size="13.5" text-anchor="middle" fill="#212529">0000 0001</text>
+<rect x="705" y="184" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="797.5" y="201.86" font-size="13.5" text-anchor="middle" fill="#212529">1000 0000</text>
+<rect x="30" y="210" width="120" height="26" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="227.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">+0</text>
+<rect x="150" y="210" width="185" height="26" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="242.5" y="227.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">0000 0000</text>
+<rect x="335" y="210" width="185" height="26" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="427.5" y="227.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">0000 0000</text>
+<rect x="520" y="210" width="185" height="26" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="612.5" y="227.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">0000 0000</text>
+<rect x="705" y="210" width="185" height="26" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="797.5" y="227.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">0111 1111</text>
+<rect x="30" y="236" width="120" height="26" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="253.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">-0</text>
+<rect x="150" y="236" width="185" height="26" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="242.5" y="253.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">1000 0000</text>
+<rect x="335" y="236" width="185" height="26" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="427.5" y="253.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">1111 1111</text>
+<rect x="520" y="236" width="185" height="26" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="612.5" y="253.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">-</text>
+<rect x="705" y="236" width="185" height="26" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="797.5" y="253.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">-</text>
+<rect x="30" y="262" width="120" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="279.86" font-size="13.5" text-anchor="middle" fill="#212529">-1</text>
+<rect x="150" y="262" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="242.5" y="279.86" font-size="13.5" text-anchor="middle" fill="#212529">1000 0001</text>
+<rect x="335" y="262" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="427.5" y="279.86" font-size="13.5" text-anchor="middle" fill="#212529">1111 1110</text>
+<rect x="520" y="262" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="612.5" y="279.86" font-size="13.5" text-anchor="middle" fill="#212529">1111 1111</text>
+<rect x="705" y="262" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="797.5" y="279.86" font-size="13.5" text-anchor="middle" fill="#212529">0111 1110</text>
+<rect x="30" y="288" width="120" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="305.86" font-size="13.5" text-anchor="middle" fill="#212529">…</text>
+<rect x="150" y="288" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="242.5" y="305.86" font-size="13.5" text-anchor="middle" fill="#212529">…</text>
+<rect x="335" y="288" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="427.5" y="305.86" font-size="13.5" text-anchor="middle" fill="#212529">…</text>
+<rect x="520" y="288" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="612.5" y="305.86" font-size="13.5" text-anchor="middle" fill="#212529">…</text>
+<rect x="705" y="288" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="797.5" y="305.86" font-size="13.5" text-anchor="middle" fill="#212529">…</text>
+<rect x="30" y="314" width="120" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="331.86" font-size="13.5" text-anchor="middle" fill="#212529">-127</text>
+<rect x="150" y="314" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="242.5" y="331.86" font-size="13.5" text-anchor="middle" fill="#212529">1111 1111</text>
+<rect x="335" y="314" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="427.5" y="331.86" font-size="13.5" text-anchor="middle" fill="#212529">1000 0000</text>
+<rect x="520" y="314" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="612.5" y="331.86" font-size="13.5" text-anchor="middle" fill="#212529">1000 0001</text>
+<rect x="705" y="314" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="797.5" y="331.86" font-size="13.5" text-anchor="middle" fill="#212529">0000 0000</text>
+<rect x="30" y="340" width="120" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="357.86" font-size="13.5" text-anchor="middle" fill="#212529">-128</text>
+<rect x="150" y="340" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="242.5" y="357.86" font-size="13.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="335" y="340" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="427.5" y="357.86" font-size="13.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="520" y="340" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="612.5" y="357.86" font-size="13.5" text-anchor="middle" fill="#212529">1000 0000</text>
+<rect x="705" y="340" width="185" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="797.5" y="357.86" font-size="13.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="30" y="385" width="120" height="24" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="90" y="401.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">구분</text>
+<rect x="150" y="385" width="185" height="24" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="242.5" y="401.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">부호화-크기</text>
+<rect x="335" y="385" width="185" height="24" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="427.5" y="401.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1의 보수</text>
+<rect x="520" y="385" width="185" height="24" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="612.5" y="401.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">2의 보수</text>
+<rect x="705" y="385" width="185" height="24" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="797.5" y="401.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">127 초과</text>
+<rect x="30" y="409" width="120" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="425.68" font-size="13" text-anchor="middle" fill="#212529">표현 범위</text>
+<rect x="150" y="409" width="185" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="242.5" y="425.68" font-size="13" text-anchor="middle" fill="#212529">-127 ~ +127</text>
+<rect x="335" y="409" width="185" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="427.5" y="425.68" font-size="13" text-anchor="middle" fill="#212529">-127 ~ +127</text>
+<rect x="520" y="409" width="185" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="612.5" y="425.68" font-size="13" text-anchor="middle" fill="#212529">-128 ~ +127</text>
+<rect x="705" y="409" width="185" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="797.5" y="425.68" font-size="13" text-anchor="middle" fill="#212529">-127 ~ +128</text>
+<rect x="30" y="433" width="120" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="449.68" font-size="13" text-anchor="middle" fill="#212529">n비트 일반식</text>
+<rect x="150" y="433" width="185" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="242.5" y="449.68" font-size="13" text-anchor="middle" fill="#212529">±(2ⁿ⁻¹ - 1)</text>
+<rect x="335" y="433" width="185" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="427.5" y="449.68" font-size="13" text-anchor="middle" fill="#212529">±(2ⁿ⁻¹ - 1)</text>
+<rect x="520" y="433" width="185" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="612.5" y="449.68" font-size="13" text-anchor="middle" fill="#212529">-2ⁿ⁻¹ ~ 2ⁿ⁻¹ - 1</text>
+<rect x="705" y="433" width="185" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="797.5" y="449.68" font-size="13" text-anchor="middle" fill="#212529">-(2ⁿ⁻¹ - 1) ~ 2ⁿ⁻¹</text>
+<rect x="30" y="457" width="120" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="473.68" font-size="13" text-anchor="middle" fill="#212529">0의 개수</text>
+<rect x="150" y="457" width="185" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="242.5" y="473.68" font-size="13" text-anchor="middle" fill="#212529">2개</text>
+<rect x="335" y="457" width="185" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="427.5" y="473.68" font-size="13" text-anchor="middle" fill="#212529">2개</text>
+<rect x="520" y="457" width="185" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="612.5" y="473.68" font-size="13" text-anchor="middle" fill="#212529">1개</text>
+<rect x="705" y="457" width="185" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="797.5" y="473.68" font-size="13" text-anchor="middle" fill="#212529">1개</text>
+</svg>

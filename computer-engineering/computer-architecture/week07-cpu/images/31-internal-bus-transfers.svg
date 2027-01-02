@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 520" width="940" height="520" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>CPU 내부 버스의 역할</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">CPU 내부 버스의 역할</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">데이터 버스와 제어 버스로 이루어지며, CPU 안의 장치 사이를 잇는다</text>
+<rect x="20" y="76" width="500" height="290" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="540" y="76" width="380" height="290" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="34" y="98" font-size="14" text-anchor="start" fill="#212529" font-weight="700">CPU 내부의 데이터 이동</text>
+<rect x="60" y="120" width="130" height="54" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="125" y="152.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">ALU</text>
+<rect x="350" y="120" width="130" height="54" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="415" y="152.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">제어장치(CU)</text>
+<rect x="60" y="270" width="130" height="54" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="125" y="302.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">레지스터</text>
+<rect x="350" y="270" width="130" height="54" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="415" y="302.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">레지스터</text>
+<polyline points="190,147 350,147" fill="none" stroke="#212529" stroke-width="2" marker-end="url(#a212529)" marker-start="url(#a212529)"/>
+<text x="270" y="138" font-size="12.5" text-anchor="middle" fill="#212529">ALU ↔ 제어장치</text>
+<polyline points="125,174 125,270" fill="none" stroke="#212529" stroke-width="2" marker-end="url(#a212529)" marker-start="url(#a212529)"/>
+<text x="134" y="226" font-size="12.5" text-anchor="start" fill="#212529">ALU ↔ 레지스터</text>
+<polyline points="415,174 415,270" fill="none" stroke="#212529" stroke-width="2" marker-end="url(#a212529)" marker-start="url(#a212529)"/>
+<text x="406" y="226" font-size="12.5" text-anchor="end" fill="#212529">제어장치 ↔ 레지스터</text>
+<polyline points="190,297 350,297" fill="none" stroke="#212529" stroke-width="2" marker-end="url(#a212529)" marker-start="url(#a212529)"/>
+<text x="270" y="288" font-size="12.5" text-anchor="middle" fill="#212529">레지스터 ↔ 레지스터</text>
+<text x="270" y="350" font-size="12.5" text-anchor="middle" fill="#495057">모든 이동은 내부 버스를 거친다</text>
+<text x="554" y="98" font-size="14" text-anchor="start" fill="#212529" font-weight="700">시스템 버스와의 연결</text>
+<rect x="560" y="130" width="90" height="180" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="605" y="199.33" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">CPU</text>
+<text x="605" y="216.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">내부 버스</text>
+<text x="605" y="233.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700"></text>
+<text x="605" y="250.03" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">빠름</text>
+<rect x="810" y="130" width="90" height="180" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="855" y="199.33" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">시스템</text>
+<text x="855" y="216.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">버스</text>
+<text x="855" y="233.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700"></text>
+<text x="855" y="250.03" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">느림</text>
+<rect x="685" y="150" width="90" height="44" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="730" y="177.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">MAR</text>
+<rect x="685" y="246" width="90" height="44" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="730" y="273.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">MBR</text>
+<polyline points="650,172 685,172" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<polyline points="775,172 810,172" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<polyline points="650,268 685,268" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)" marker-start="url(#a212529)"/>
+<polyline points="775,268 810,268" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)" marker-start="url(#a212529)"/>
+<text x="730" y="212" font-size="12.5" text-anchor="middle" fill="#e03131">주소</text>
+<text x="730" y="308" font-size="12.5" text-anchor="middle" fill="#212529">데이터</text>
+<text x="730" y="346" font-size="12.5" text-anchor="middle" fill="#495057">두 버스는 직접 연결되지 않는다</text>
+<rect x="20" y="386" width="900" height="68.55" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="30" y="405.65" font-size="13" text-anchor="start" fill="#212529">MAR와 MBR은 내부 버스와 시스템 버스의 속도 차이를 메우는 버퍼이다.</text>
+<text x="30" y="424.5" font-size="13" text-anchor="start" fill="#212529">일부 자료에서는 내부 버스에 주소 버스까지 포함하여 세 종류로 나눈다.</text>
+<text x="30" y="443.35" font-size="13" text-anchor="start" fill="#212529">시스템 버스는 CPU 밖에서 주기억장치와 입출력장치를 잇는 주소 · 데이터 · 제어 버스이다.</text>
+</svg>

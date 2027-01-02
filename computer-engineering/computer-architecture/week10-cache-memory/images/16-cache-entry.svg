@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>캐시 엔트리의 구성</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">캐시 엔트리의 구성</text>
+<text x="450" y="51" text-anchor="middle" font-size="12.5" fill="#495057">데이터를 담는 블록에 태그와 유효 비트를 붙여 관리한다</text>
+<rect x="60" y="90" width="300" height="100" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="210" y="112" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">캐시 태그(Tag)</text>
+<rect x="75" y="126" width="150" height="50" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="150" y="156.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">태그 비트</text>
+<rect x="225" y="126" width="120" height="50" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="285" y="156.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">유효 비트</text>
+<rect x="360" y="90" width="480" height="100" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="600" y="145.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">캐시 블록(Cache Block)</text>
+<text x="90" y="232" font-size="14" text-anchor="start" fill="#e8590c" font-weight="700">태그 비트</text>
+<text x="190" y="232" font-size="13.5" text-anchor="start" fill="#212529">어느 주기억장치 블록인지 구분하는 고유한 식별값</text>
+<text x="90" y="262" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">유효 비트</text>
+<text x="190" y="262" font-size="13.5" text-anchor="start" fill="#212529">캐시 블록의 데이터가 올바른지 표시(1이면 유효)</text>
+<text x="90" y="292" font-size="14" text-anchor="start" fill="#495057" font-weight="700">캐시 블록</text>
+<text x="190" y="292" font-size="13.5" text-anchor="start" fill="#212529">실제 명령어나 데이터</text>
+</svg>

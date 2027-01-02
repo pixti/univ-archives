@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 530" width="960" height="530" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>데이터 해저드와 제어 해저드</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">데이터 해저드와 제어 해저드</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">앞 명령어의 결과(데이터 또는 분기 방향)가 나올 때까지 뒤 명령어가 멈춘다</text>
+<text x="30" y="90" font-size="13.5" text-anchor="start" fill="#212529" font-weight="700">데이터 해저드(Data Hazard): 앞 명령어의 결과를 다음 명령어가 입력으로 쓴다</text>
+<rect x="104" y="102" width="83" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="145.5" y="117.32" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="187" y="102" width="83" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="228.5" y="117.32" font-size="12" text-anchor="middle" fill="#212529">2</text>
+<rect x="270" y="102" width="83" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="311.5" y="117.32" font-size="12" text-anchor="middle" fill="#212529">3</text>
+<rect x="353" y="102" width="83" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="394.5" y="117.32" font-size="12" text-anchor="middle" fill="#212529">4</text>
+<rect x="436" y="102" width="83" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="477.5" y="117.32" font-size="12" text-anchor="middle" fill="#212529">5</text>
+<rect x="519" y="102" width="83" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="560.5" y="117.32" font-size="12" text-anchor="middle" fill="#212529">6</text>
+<rect x="602" y="102" width="83" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="643.5" y="117.32" font-size="12" text-anchor="middle" fill="#212529">7</text>
+<rect x="685" y="102" width="83" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="726.5" y="117.32" font-size="12" text-anchor="middle" fill="#212529">8</text>
+<rect x="768" y="102" width="83" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="809.5" y="117.32" font-size="12" text-anchor="middle" fill="#212529">9</text>
+<rect x="851" y="102" width="83" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="892.5" y="117.32" font-size="12" text-anchor="middle" fill="#212529">10</text>
+<text x="94" y="152" font-size="13" text-anchor="end" fill="#212529" font-weight="700">명령어 1</text>
+<rect x="104" y="130" width="83" height="34" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="145.5" y="151.5" font-size="12.5" text-anchor="middle" fill="#212529">IF</text>
+<rect x="187" y="130" width="83" height="34" rx="0" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="228.5" y="151.5" font-size="12.5" text-anchor="middle" fill="#212529">ID</text>
+<rect x="270" y="130" width="83" height="34" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="311.5" y="151.5" font-size="12.5" text-anchor="middle" fill="#212529">RR</text>
+<rect x="353" y="130" width="83" height="34" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="394.5" y="151.5" font-size="12.5" text-anchor="middle" fill="#212529">ALU</text>
+<rect x="436" y="130" width="83" height="34" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="477.5" y="151.5" font-size="12.5" text-anchor="middle" fill="#212529">MEM</text>
+<rect x="519" y="130" width="83" height="34" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="560.5" y="151.5" font-size="12.5" text-anchor="middle" fill="#212529">WB</text>
+<text x="94" y="192" font-size="13" text-anchor="end" fill="#212529" font-weight="700">명령어 2</text>
+<rect x="187" y="170" width="83" height="34" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="228.5" y="191.5" font-size="12.5" text-anchor="middle" fill="#212529">IF</text>
+<rect x="270" y="170" width="83" height="34" rx="0" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="311.5" y="191.5" font-size="12.5" text-anchor="middle" fill="#212529">ID</text>
+<rect x="353" y="170" width="83" height="34" rx="0" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="394.5" y="191.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">멈춤</text>
+<rect x="436" y="170" width="83" height="34" rx="0" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="477.5" y="191.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">멈춤</text>
+<rect x="519" y="170" width="83" height="34" rx="0" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="560.5" y="191.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">멈춤</text>
+<rect x="602" y="170" width="83" height="34" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="643.5" y="191.5" font-size="12.5" text-anchor="middle" fill="#212529">RR</text>
+<rect x="685" y="170" width="83" height="34" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="726.5" y="191.5" font-size="12.5" text-anchor="middle" fill="#212529">ALU</text>
+<rect x="768" y="170" width="83" height="34" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="809.5" y="191.5" font-size="12.5" text-anchor="middle" fill="#212529">MEM</text>
+<rect x="851" y="170" width="83" height="34" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="892.5" y="191.5" font-size="12.5" text-anchor="middle" fill="#212529">WB</text>
+<polyline points="589.55,164 626.9,170" fill="none" stroke="#e03131" stroke-width="2.2" marker-end="url(#ae03131)"/>
+<text x="30" y="232" font-size="12.5" text-anchor="start" fill="#495057">명령어 1이 6클럭에 레지스터에 기록한 값을 명령어 2가 7클럭의 RR(레지스터 읽기)에서 읽으므로 3클럭을 멈춘다</text>
+<text x="30" y="256" font-size="12.5" text-anchor="start" fill="#495057">예) ADD R1, R2, R3 다음에 SUB R4, R1, R5가 오면 R1이 기록될 때까지 기다린다</text>
+<text x="30" y="304" font-size="13.5" text-anchor="start" fill="#212529" font-weight="700">제어 해저드(Control Hazard): 분기 결과가 나와야 다음 명령어가 정해진다</text>
+<rect x="104" y="316" width="83" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="145.5" y="331.32" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="187" y="316" width="83" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="228.5" y="331.32" font-size="12" text-anchor="middle" fill="#212529">2</text>
+<rect x="270" y="316" width="83" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="311.5" y="331.32" font-size="12" text-anchor="middle" fill="#212529">3</text>
+<rect x="353" y="316" width="83" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="394.5" y="331.32" font-size="12" text-anchor="middle" fill="#212529">4</text>
+<rect x="436" y="316" width="83" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="477.5" y="331.32" font-size="12" text-anchor="middle" fill="#212529">5</text>
+<rect x="519" y="316" width="83" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="560.5" y="331.32" font-size="12" text-anchor="middle" fill="#212529">6</text>
+<rect x="602" y="316" width="83" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="643.5" y="331.32" font-size="12" text-anchor="middle" fill="#212529">7</text>
+<rect x="685" y="316" width="83" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="726.5" y="331.32" font-size="12" text-anchor="middle" fill="#212529">8</text>
+<rect x="768" y="316" width="83" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="809.5" y="331.32" font-size="12" text-anchor="middle" fill="#212529">9</text>
+<rect x="851" y="316" width="83" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="892.5" y="331.32" font-size="12" text-anchor="middle" fill="#212529">10</text>
+<text x="94" y="366" font-size="13" text-anchor="end" fill="#212529" font-weight="700">명령어 1</text>
+<rect x="104" y="344" width="83" height="34" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="145.5" y="365.5" font-size="12.5" text-anchor="middle" fill="#212529">IF</text>
+<rect x="187" y="344" width="83" height="34" rx="0" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="228.5" y="365.5" font-size="12.5" text-anchor="middle" fill="#212529">ID</text>
+<rect x="270" y="344" width="83" height="34" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="311.5" y="365.5" font-size="12.5" text-anchor="middle" fill="#212529">OF</text>
+<rect x="353" y="344" width="83" height="34" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="394.5" y="365.5" font-size="12.5" text-anchor="middle" fill="#212529">EXE</text>
+<rect x="436" y="344" width="83" height="34" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="477.5" y="365.5" font-size="12.5" text-anchor="middle" fill="#212529">WB</text>
+<text x="94" y="406" font-size="13" text-anchor="end" fill="#212529" font-weight="700">명령어 2</text>
+<rect x="187" y="384" width="83" height="34" rx="0" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="228.5" y="405.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">멈춤</text>
+<rect x="270" y="384" width="83" height="34" rx="0" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="311.5" y="405.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">멈춤</text>
+<rect x="353" y="384" width="83" height="34" rx="0" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="394.5" y="405.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">멈춤</text>
+<rect x="436" y="384" width="83" height="34" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="477.5" y="405.5" font-size="12.5" text-anchor="middle" fill="#212529">IF</text>
+<rect x="519" y="384" width="83" height="34" rx="0" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="560.5" y="405.5" font-size="12.5" text-anchor="middle" fill="#212529">ID</text>
+<rect x="602" y="384" width="83" height="34" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="643.5" y="405.5" font-size="12.5" text-anchor="middle" fill="#212529">OF</text>
+<rect x="685" y="384" width="83" height="34" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="726.5" y="405.5" font-size="12.5" text-anchor="middle" fill="#212529">EXE1</text>
+<rect x="768" y="384" width="83" height="34" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="809.5" y="405.5" font-size="12.5" text-anchor="middle" fill="#212529">EXE2</text>
+<rect x="851" y="384" width="83" height="34" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="892.5" y="405.5" font-size="12.5" text-anchor="middle" fill="#212529">WB</text>
+<polyline points="423.55,378 460.9,384" fill="none" stroke="#e03131" stroke-width="2.2" marker-end="url(#ae03131)"/>
+<text x="30" y="446" font-size="12.5" text-anchor="start" fill="#495057">분기 명령어인 명령어 1이 4클럭에 실행되어 다음 주소가 정해지므로, 명령어 2는 5클럭에야 인출을 시작한다</text>
+<text x="30" y="494" font-size="12.5" text-anchor="start" fill="#495057">RR: Register Read,  OF: Operand Fetch,  EXE: 실행(메모리 접근 포함),  WB: Write Back</text>
+</svg>

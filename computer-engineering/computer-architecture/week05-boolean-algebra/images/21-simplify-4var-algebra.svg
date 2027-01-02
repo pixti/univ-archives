@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 500" width="940" height="500" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>4변수 논리식의 대수적 간소화</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">4변수 논리식의 대수적 간소화</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">변수 하나만 다른 두 항을 반복해서 합친다</text>
+<rect x="310" y="70" width="610" height="78" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="310" y="164" width="610" height="78" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="310" y="258" width="610" height="54" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="310" y="328" width="610" height="54" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="310" y="398" width="610" height="54" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<rect x="20" y="70" width="36" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="38" y="87" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A</text>
+<rect x="56" y="70" width="36" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="74" y="87" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">B</text>
+<rect x="92" y="70" width="36" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="110" y="87" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">C</text>
+<rect x="128" y="70" width="36" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="146" y="87" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">D</text>
+<rect x="164" y="70" width="36" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="182" y="87" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">X</text>
+<rect x="200" y="70" width="84" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="242" y="87" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">최소항</text>
+<rect x="20" y="95" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="38" y="112" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">0</text>
+<rect x="56" y="95" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="74" y="112" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">0</text>
+<rect x="92" y="95" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="110" y="112" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">0</text>
+<rect x="128" y="95" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="146" y="112" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">0</text>
+<rect x="164" y="95" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="182" y="112" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="200" y="95" width="84" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="242" y="112" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700"><tspan text-decoration="overline">A</tspan><tspan text-decoration="overline" dx="2">B</tspan><tspan text-decoration="overline" dx="2">C</tspan><tspan text-decoration="overline" dx="2">D</tspan></text>
+<rect x="20" y="120" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="38" y="137" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">0</text>
+<rect x="56" y="120" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="74" y="137" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">0</text>
+<rect x="92" y="120" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="110" y="137" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">0</text>
+<rect x="128" y="120" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="146" y="137" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="164" y="120" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="182" y="137" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="200" y="120" width="84" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="242" y="137" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700"><tspan text-decoration="overline">A</tspan><tspan text-decoration="overline" dx="2">B</tspan><tspan text-decoration="overline" dx="2">C</tspan>D</text>
+<rect x="20" y="145" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="38" y="162" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="56" y="145" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="74" y="162" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="92" y="145" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="110" y="162" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="128" y="145" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="146" y="162" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="164" y="145" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="182" y="162" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="200" y="145" width="84" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="242" y="162" font-size="12.5" text-anchor="middle" fill="#212529"><tspan text-decoration="overline">A</tspan><tspan text-decoration="overline" dx="2">B</tspan>C<tspan text-decoration="overline">D</tspan></text>
+<rect x="20" y="170" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="38" y="187" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="56" y="170" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="74" y="187" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="92" y="170" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="110" y="187" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="128" y="170" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="146" y="187" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="164" y="170" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="182" y="187" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="200" y="170" width="84" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="242" y="187" font-size="12.5" text-anchor="middle" fill="#212529"><tspan text-decoration="overline">A</tspan><tspan text-decoration="overline" dx="2">B</tspan>CD</text>
+<rect x="20" y="195" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="38" y="212" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="56" y="195" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="74" y="212" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="92" y="195" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="110" y="212" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="128" y="195" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="146" y="212" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="164" y="195" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="182" y="212" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="200" y="195" width="84" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="242" y="212" font-size="12.5" text-anchor="middle" fill="#212529"><tspan text-decoration="overline">A</tspan>B<tspan text-decoration="overline">C</tspan><tspan text-decoration="overline" dx="2">D</tspan></text>
+<rect x="20" y="220" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="38" y="237" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="56" y="220" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="74" y="237" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="92" y="220" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="110" y="237" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="128" y="220" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="146" y="237" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="164" y="220" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="182" y="237" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="200" y="220" width="84" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="242" y="237" font-size="12.5" text-anchor="middle" fill="#212529"><tspan text-decoration="overline">A</tspan>B<tspan text-decoration="overline">C</tspan>D</text>
+<rect x="20" y="245" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="38" y="262" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">0</text>
+<rect x="56" y="245" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="74" y="262" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="92" y="245" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="110" y="262" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="128" y="245" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="146" y="262" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">0</text>
+<rect x="164" y="245" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="182" y="262" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="200" y="245" width="84" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="242" y="262" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700"><tspan text-decoration="overline">A</tspan>BC<tspan text-decoration="overline">D</tspan></text>
+<rect x="20" y="270" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="38" y="287" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">0</text>
+<rect x="56" y="270" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="74" y="287" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="92" y="270" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="110" y="287" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="128" y="270" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="146" y="287" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="164" y="270" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="182" y="287" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="200" y="270" width="84" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="242" y="287" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700"><tspan text-decoration="overline">A</tspan>BCD</text>
+<rect x="20" y="295" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="38" y="312" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="56" y="295" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="74" y="312" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">0</text>
+<rect x="92" y="295" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="110" y="312" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">0</text>
+<rect x="128" y="295" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="146" y="312" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">0</text>
+<rect x="164" y="295" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="182" y="312" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="200" y="295" width="84" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="242" y="312" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">A<tspan text-decoration="overline">B</tspan><tspan text-decoration="overline" dx="2">C</tspan><tspan text-decoration="overline" dx="2">D</tspan></text>
+<rect x="20" y="320" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="38" y="337" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="56" y="320" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="74" y="337" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">0</text>
+<rect x="92" y="320" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="110" y="337" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">0</text>
+<rect x="128" y="320" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="146" y="337" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="164" y="320" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="182" y="337" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="200" y="320" width="84" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="242" y="337" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">A<tspan text-decoration="overline">B</tspan><tspan text-decoration="overline" dx="2">C</tspan>D</text>
+<rect x="20" y="345" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="38" y="362" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="56" y="345" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="74" y="362" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="92" y="345" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="110" y="362" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="128" y="345" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="146" y="362" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="164" y="345" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="182" y="362" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="200" y="345" width="84" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="242" y="362" font-size="12.5" text-anchor="middle" fill="#212529">A<tspan text-decoration="overline">B</tspan>C<tspan text-decoration="overline">D</tspan></text>
+<rect x="20" y="370" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="38" y="387" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="56" y="370" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="74" y="387" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="92" y="370" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="110" y="387" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="128" y="370" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="146" y="387" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="164" y="370" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="182" y="387" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="200" y="370" width="84" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="242" y="387" font-size="12.5" text-anchor="middle" fill="#212529">A<tspan text-decoration="overline">B</tspan>CD</text>
+<rect x="20" y="395" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="38" y="412" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="56" y="395" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="74" y="412" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="92" y="395" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="110" y="412" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="128" y="395" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="146" y="412" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="164" y="395" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="182" y="412" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="200" y="395" width="84" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="242" y="412" font-size="12.5" text-anchor="middle" fill="#212529">AB<tspan text-decoration="overline">C</tspan><tspan text-decoration="overline" dx="2">D</tspan></text>
+<rect x="20" y="420" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="38" y="437" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="56" y="420" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="74" y="437" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="92" y="420" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="110" y="437" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="128" y="420" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="146" y="437" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="164" y="420" width="36" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="182" y="437" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="200" y="420" width="84" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="242" y="437" font-size="12.5" text-anchor="middle" fill="#212529">AB<tspan text-decoration="overline">C</tspan>D</text>
+<rect x="20" y="445" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="38" y="462" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="56" y="445" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="74" y="462" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="92" y="445" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="110" y="462" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="128" y="445" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="146" y="462" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">0</text>
+<rect x="164" y="445" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="182" y="462" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="200" y="445" width="84" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="242" y="462" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">ABC<tspan text-decoration="overline">D</tspan></text>
+<rect x="20" y="470" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="38" y="487" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="56" y="470" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="74" y="487" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="92" y="470" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="110" y="487" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="128" y="470" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="146" y="487" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="164" y="470" width="36" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="182" y="487" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="200" y="470" width="84" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="242" y="487" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">ABCD</text>
+<text x="324" y="90" font-size="12.5" text-anchor="start" fill="#1c7ed6" font-weight="700">1. 최소항의 합</text>
+<text x="340" y="112" font-size="15" text-anchor="start" fill="#212529"><tspan text-decoration="overline">A</tspan>·<tspan text-decoration="overline">B</tspan>·<tspan text-decoration="overline">C</tspan>·<tspan text-decoration="overline">D</tspan> + <tspan text-decoration="overline">A</tspan>·<tspan text-decoration="overline">B</tspan>·<tspan text-decoration="overline">C</tspan>·D + <tspan text-decoration="overline">A</tspan>·B·C·<tspan text-decoration="overline">D</tspan> + <tspan text-decoration="overline">A</tspan>·B·C·D</text>
+<text x="340" y="136" font-size="15" text-anchor="start" fill="#212529">+ A·<tspan text-decoration="overline">B</tspan>·<tspan text-decoration="overline">C</tspan>·<tspan text-decoration="overline">D</tspan> + A·<tspan text-decoration="overline">B</tspan>·<tspan text-decoration="overline">C</tspan>·D + A·B·C·<tspan text-decoration="overline">D</tspan> + A·B·C·D</text>
+<polyline points="615,148 615,164" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="324" y="184" font-size="12.5" text-anchor="start" fill="#1c7ed6" font-weight="700">2. D로 묶기</text>
+<text x="340" y="206" font-size="15" text-anchor="start" fill="#212529"><tspan text-decoration="overline">A</tspan>·<tspan text-decoration="overline">B</tspan>·<tspan text-decoration="overline">C</tspan>·(<tspan text-decoration="overline">D</tspan>+D) + <tspan text-decoration="overline">A</tspan>·B·C·(<tspan text-decoration="overline">D</tspan>+D)</text>
+<text x="340" y="230" font-size="15" text-anchor="start" fill="#212529">+ A·<tspan text-decoration="overline">B</tspan>·<tspan text-decoration="overline">C</tspan>·(<tspan text-decoration="overline">D</tspan>+D) + A·B·C·(<tspan text-decoration="overline">D</tspan>+D)</text>
+<polyline points="615,242 615,258" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="324" y="278" font-size="12.5" text-anchor="start" fill="#1c7ed6" font-weight="700">3. <tspan text-decoration="overline">D</tspan>+D = 1</text>
+<text x="340" y="300" font-size="15" text-anchor="start" fill="#212529"><tspan text-decoration="overline">A</tspan>·<tspan text-decoration="overline">B</tspan>·<tspan text-decoration="overline">C</tspan> + A·<tspan text-decoration="overline">B</tspan>·<tspan text-decoration="overline">C</tspan> + <tspan text-decoration="overline">A</tspan>·B·C + A·B·C</text>
+<polyline points="615,312 615,328" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="324" y="348" font-size="12.5" text-anchor="start" fill="#1c7ed6" font-weight="700">4. A로 묶기</text>
+<text x="340" y="370" font-size="15" text-anchor="start" fill="#212529">(<tspan text-decoration="overline">A</tspan>+A)·<tspan text-decoration="overline">B</tspan>·<tspan text-decoration="overline">C</tspan> + (<tspan text-decoration="overline">A</tspan>+A)·B·C</text>
+<polyline points="615,382 615,398" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="324" y="418" font-size="12.5" text-anchor="start" fill="#1c7ed6" font-weight="700">5. <tspan text-decoration="overline">A</tspan>+A = 1</text>
+<text x="340" y="440" font-size="15" text-anchor="start" fill="#e03131" font-weight="700"><tspan text-decoration="overline">B</tspan>·<tspan text-decoration="overline">C</tspan> + B·C</text>
+</svg>

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 508" width="940" height="508" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>기본 논리 게이트 7종</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">기본 논리 게이트 7종</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">입력은 0과 1이고 출력은 입력 조합만으로 정해진다</text>
+<rect x="20" y="100" width="110" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="130" y="100" width="170" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="300" y="100" width="150" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="450" y="100" width="190" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="640" y="100" width="280" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="20" y="156" width="110" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="130" y="156" width="170" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="300" y="156" width="150" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="450" y="156" width="190" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="640" y="156" width="280" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="20" y="212" width="110" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="130" y="212" width="170" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="300" y="212" width="150" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="450" y="212" width="190" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="640" y="212" width="280" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="20" y="268" width="110" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="130" y="268" width="170" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="300" y="268" width="150" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="450" y="268" width="190" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="640" y="268" width="280" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="20" y="324" width="110" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="130" y="324" width="170" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="300" y="324" width="150" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="450" y="324" width="190" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="640" y="324" width="280" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="20" y="380" width="110" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="130" y="380" width="170" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="300" y="380" width="150" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="450" y="380" width="190" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="640" y="380" width="280" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="20" y="436" width="110" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="130" y="436" width="170" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="300" y="436" width="150" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="450" y="436" width="190" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="640" y="436" width="280" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="20" y="70" width="110" height="30" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="75" y="89.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">게이트</text>
+<rect x="130" y="70" width="170" height="30" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="215" y="89.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">회로 기호</text>
+<rect x="300" y="70" width="150" height="30" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="375" y="89.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">논리식</text>
+<rect x="450" y="70" width="190" height="30" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="545" y="89.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">출력이 1인 조건</text>
+<rect x="640" y="70" width="280" height="30" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="780" y="89.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">성질</text>
+<text x="75" y="133" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">NOT</text>
+<polygon points="186,111 186,145 236,128" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="240.5" cy="128" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="162,128 186,128" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="156" y="132.5" font-size="12" text-anchor="end" fill="#1c7ed6" font-weight="700">A</text>
+<polyline points="245,128 268,128" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="273" y="132.5" font-size="12" text-anchor="start" fill="#e03131" font-weight="700">Q</text>
+<text x="375" y="134" font-size="16" text-anchor="middle" fill="#e03131" font-weight="700"><tspan text-decoration="overline">A</tspan></text>
+<text x="545" y="132.68" font-size="13" text-anchor="middle" fill="#212529">A의 반대</text>
+<text x="780" y="132.68" font-size="13" text-anchor="middle" fill="#212529">입력을 반전한다</text>
+<text x="75" y="189" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">AND</text>
+<path d="M186 167 H219 A17 17 0 0 1 219 201 H186 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="162,175.5 186,175.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="156" y="180" font-size="12" text-anchor="end" fill="#1c7ed6" font-weight="700">A</text>
+<polyline points="162,192.5 186,192.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="156" y="197" font-size="12" text-anchor="end" fill="#1c7ed6" font-weight="700">B</text>
+<polyline points="236,184 268,184" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="273" y="188.5" font-size="12" text-anchor="start" fill="#e03131" font-weight="700">Q</text>
+<text x="375" y="190" font-size="16" text-anchor="middle" fill="#e03131" font-weight="700">A·B</text>
+<text x="545" y="188.68" font-size="13" text-anchor="middle" fill="#212529">A와 B가 모두 1</text>
+<text x="780" y="188.68" font-size="13" text-anchor="middle" fill="#212529">하나라도 0이면 0이다</text>
+<text x="75" y="245" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">OR</text>
+<path d="M186 223 H203.5 Q225 223 236 240 Q225 257 203.5 257 H186 Q198 240 186 223 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="162,231.5 190.5,231.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="156" y="236" font-size="12" text-anchor="end" fill="#1c7ed6" font-weight="700">A</text>
+<polyline points="162,248.5 190.5,248.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="156" y="253" font-size="12" text-anchor="end" fill="#1c7ed6" font-weight="700">B</text>
+<polyline points="236,240 268,240" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="273" y="244.5" font-size="12" text-anchor="start" fill="#e03131" font-weight="700">Q</text>
+<text x="375" y="246" font-size="16" text-anchor="middle" fill="#e03131" font-weight="700">A+B</text>
+<text x="545" y="244.68" font-size="13" text-anchor="middle" fill="#212529">하나라도 1</text>
+<text x="780" y="244.68" font-size="13" text-anchor="middle" fill="#212529">모두 0일 때만 0이다</text>
+<text x="75" y="301" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">XOR</text>
+<path d="M186 279 H203.5 Q225 279 236 296 Q225 313 203.5 313 H186 Q198 296 186 279 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M179 279 Q191 296 179 313" fill="none" stroke="#212529" stroke-width="1.7"/>
+<polyline points="162,287.5 183.5,287.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="156" y="292" font-size="12" text-anchor="end" fill="#1c7ed6" font-weight="700">A</text>
+<polyline points="162,304.5 183.5,304.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="156" y="309" font-size="12" text-anchor="end" fill="#1c7ed6" font-weight="700">B</text>
+<polyline points="236,296 268,296" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="273" y="300.5" font-size="12" text-anchor="start" fill="#e03131" font-weight="700">Q</text>
+<text x="375" y="302" font-size="16" text-anchor="middle" fill="#e03131" font-weight="700">A⊕B</text>
+<text x="545" y="300.68" font-size="13" text-anchor="middle" fill="#212529">A와 B가 다름</text>
+<text x="780" y="300.68" font-size="13" text-anchor="middle" fill="#212529">A·<tspan text-decoration="overline">B</tspan> + <tspan text-decoration="overline">A</tspan>·B와 같다</text>
+<text x="75" y="357" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">NAND</text>
+<path d="M186 335 H219 A17 17 0 0 1 219 369 H186 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="240.5" cy="352" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="162,343.5 186,343.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="156" y="348" font-size="12" text-anchor="end" fill="#1c7ed6" font-weight="700">A</text>
+<polyline points="162,360.5 186,360.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="156" y="365" font-size="12" text-anchor="end" fill="#1c7ed6" font-weight="700">B</text>
+<polyline points="245,352 268,352" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="273" y="356.5" font-size="12" text-anchor="start" fill="#e03131" font-weight="700">Q</text>
+<text x="375" y="358" font-size="16" text-anchor="middle" fill="#e03131" font-weight="700"><tspan text-decoration="overline">A·B</tspan></text>
+<text x="545" y="356.68" font-size="13" text-anchor="middle" fill="#212529">하나라도 0</text>
+<text x="780" y="356.68" font-size="13" text-anchor="middle" fill="#212529">AND 출력을 반전한다</text>
+<text x="75" y="413" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">NOR</text>
+<path d="M186 391 H203.5 Q225 391 236 408 Q225 425 203.5 425 H186 Q198 408 186 391 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="240.5" cy="408" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="162,399.5 190.5,399.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="156" y="404" font-size="12" text-anchor="end" fill="#1c7ed6" font-weight="700">A</text>
+<polyline points="162,416.5 190.5,416.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="156" y="421" font-size="12" text-anchor="end" fill="#1c7ed6" font-weight="700">B</text>
+<polyline points="245,408 268,408" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="273" y="412.5" font-size="12" text-anchor="start" fill="#e03131" font-weight="700">Q</text>
+<text x="375" y="414" font-size="16" text-anchor="middle" fill="#e03131" font-weight="700"><tspan text-decoration="overline">A+B</tspan></text>
+<text x="545" y="412.68" font-size="13" text-anchor="middle" fill="#212529">모두 0</text>
+<text x="780" y="412.68" font-size="13" text-anchor="middle" fill="#212529">OR 출력을 반전한다</text>
+<text x="75" y="469" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">XNOR</text>
+<path d="M186 447 H203.5 Q225 447 236 464 Q225 481 203.5 481 H186 Q198 464 186 447 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M179 447 Q191 464 179 481" fill="none" stroke="#212529" stroke-width="1.7"/>
+<circle cx="240.5" cy="464" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="162,455.5 183.5,455.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="156" y="460" font-size="12" text-anchor="end" fill="#1c7ed6" font-weight="700">A</text>
+<polyline points="162,472.5 183.5,472.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="156" y="477" font-size="12" text-anchor="end" fill="#1c7ed6" font-weight="700">B</text>
+<polyline points="245,464 268,464" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="273" y="468.5" font-size="12" text-anchor="start" fill="#e03131" font-weight="700">Q</text>
+<text x="375" y="470" font-size="16" text-anchor="middle" fill="#e03131" font-weight="700"><tspan text-decoration="overline">A⊕B</tspan></text>
+<text x="545" y="468.68" font-size="13" text-anchor="middle" fill="#212529">A와 B가 같음</text>
+<text x="780" y="468.68" font-size="13" text-anchor="middle" fill="#212529">XOR 출력을 반전한다</text>
+</svg>

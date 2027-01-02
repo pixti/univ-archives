@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>클럭 속도와 코어 수</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">클럭 속도와 코어 수</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">클럭 주파수는 한 코어의 처리 속도를, 코어 수는 동시에 처리하는 작업 수를 늘린다</text>
+<rect x="20" y="76" width="520" height="280" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="130,119 130,163" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="176,119 176,163" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="222,119 222,163" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="268,119 268,163" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="314,119 314,163" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="360,119 360,163" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="406,119 406,163" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="452,119 452,163" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="498,119 498,163" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="130,209 130,253" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="153,209 153,253" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="176,209 176,253" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="199,209 199,253" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="222,209 222,253" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="245,209 245,253" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="268,209 268,253" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="291,209 291,253" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="314,209 314,253" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="337,209 337,253" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="360,209 360,253" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="383,209 383,253" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="406,209 406,253" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="429,209 429,253" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="452,209 452,253" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="475,209 475,253" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="498,209 498,253" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<rect x="560" y="76" width="380" height="280" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="34" y="98" font-size="14" text-anchor="start" fill="#212529" font-weight="700">클럭(Clock): 모든 동작이 이 신호에 맞추어 진행된다</text>
+<polyline points="130,125 176,125 176,157 222,157 222,125 268,125 268,157 314,157 314,125 360,125 360,157 406,157 406,125 452,125 452,157 498,157" fill="none" stroke="#1c7ed6" stroke-width="2.2"/>
+<text x="120" y="146" font-size="13" text-anchor="end" fill="#212529" font-weight="700">느린 클럭</text>
+<polyline points="130,215 153,215 153,247 176,247 176,215 199,215 199,247 222,247 222,215 245,215 245,247 268,247 268,215 291,215 291,247 314,247 314,215 337,215 337,247 360,247 360,215 383,215 383,247 406,247 406,215 429,215 429,247 452,247 452,215 475,215 475,247 498,247" fill="none" stroke="#e03131" stroke-width="2.2"/>
+<text x="120" y="236" font-size="13" text-anchor="end" fill="#212529" font-weight="700">빠른 클럭</text>
+<text x="130" y="186" font-size="12.5" text-anchor="start" fill="#1c7ed6">같은 시간에 4주기</text>
+<text x="130" y="276" font-size="12.5" text-anchor="start" fill="#e03131">같은 시간에 8주기 → 더 많은 명령어를 처리한다</text>
+<text x="280" y="312" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">주기(초) = 1 / 주파수(Hz)</text>
+<text x="280" y="336" font-size="12.5" text-anchor="middle" fill="#495057">예) 2 GHz → 0.5 ns, 4 GHz → 0.25 ns</text>
+<text x="574" y="98" font-size="14" text-anchor="start" fill="#212529" font-weight="700">코어(Core): CPU 역할을 하는 블록</text>
+<rect x="585" y="120" width="140" height="170" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="655" y="142" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">싱글 코어 칩</text>
+<rect x="615" y="170" width="80" height="80" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="655" y="215.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">코어</text>
+<text x="655" y="278" font-size="12" text-anchor="middle" fill="#495057">명령 흐름 1개</text>
+<rect x="755" y="120" width="165" height="170" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="837" y="142" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">멀티 코어 칩(쿼드)</text>
+<rect x="777" y="156" width="56" height="44" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="805" y="182.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">코어 0</text>
+<rect x="842" y="156" width="56" height="44" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="870" y="182.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">코어 1</text>
+<rect x="777" y="208" width="56" height="44" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="805" y="234.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">코어 2</text>
+<rect x="842" y="208" width="56" height="44" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="870" y="234.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">코어 3</text>
+<text x="837" y="278" font-size="12" text-anchor="middle" fill="#495057">명령 흐름 4개</text>
+<text x="655" y="322" font-size="12" text-anchor="middle" fill="#495057">과거: 칩 하나에 코어 하나</text>
+<text x="837" y="322" font-size="12" text-anchor="middle" fill="#495057">현재: 칩 하나에 여러 코어</text>
+<text x="20" y="389" font-size="13" text-anchor="start" fill="#212529" font-weight="700">코어 수에 따른 이름</text>
+<rect x="20" y="396" width="74" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="57" y="417.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">코어 수</text>
+<rect x="94" y="396" width="94" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="141" y="417.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="188" y="396" width="94" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="235" y="417.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">2</text>
+<rect x="282" y="396" width="94" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="329" y="417.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">3</text>
+<rect x="376" y="396" width="94" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="423" y="417.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">4</text>
+<rect x="470" y="396" width="94" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="517" y="417.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">6</text>
+<rect x="564" y="396" width="94" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="611" y="417.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">8</text>
+<rect x="658" y="396" width="94" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="705" y="417.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">10</text>
+<rect x="752" y="396" width="94" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="799" y="417.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">12</text>
+<rect x="846" y="396" width="94" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="893" y="417.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">16</text>
+<rect x="20" y="430" width="74" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="57" y="451.68" font-size="13" text-anchor="middle" fill="#212529">명칭</text>
+<rect x="94" y="430" width="94" height="34" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="141" y="451.68" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">싱글 코어</text>
+<rect x="188" y="430" width="94" height="34" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="235" y="451.68" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">듀얼 코어</text>
+<rect x="282" y="430" width="94" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="329" y="451.68" font-size="13" text-anchor="middle" fill="#212529">트리플 코어</text>
+<rect x="376" y="430" width="94" height="34" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="423" y="451.68" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">쿼드 코어</text>
+<rect x="470" y="430" width="94" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="517" y="451.68" font-size="13" text-anchor="middle" fill="#212529">헥사 코어</text>
+<rect x="564" y="430" width="94" height="34" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="611" y="451.68" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">옥타 코어</text>
+<rect x="658" y="430" width="94" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="705" y="451.68" font-size="13" text-anchor="middle" fill="#212529">데카 코어</text>
+<rect x="752" y="430" width="94" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="799" y="451.68" font-size="13" text-anchor="middle" fill="#212529">도데카 코어</text>
+<rect x="846" y="430" width="94" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="893" y="451.322" font-size="12" text-anchor="middle" fill="#212529">헥사데시멀 코어</text>
+</svg>

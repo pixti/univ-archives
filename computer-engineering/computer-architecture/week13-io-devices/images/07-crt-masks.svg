@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 400" width="940" height="400" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>쉐도우 마스크와 형광체 배열</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">쉐도우 마스크와 형광체 배열</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">마스크의 구멍이 R, G, B 전자빔을 각각 같은 색의 형광체에만 닿게 한다</text>
+<rect x="20" y="74" width="210" height="296" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="240" y="74" width="210" height="296" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="460" y="74" width="210" height="296" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="685" y="74" width="235" height="296" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="34" y="96" font-size="13" text-anchor="start" fill="#212529" font-weight="700">쉐도우 마스크 (Shadow mask)</text>
+<text x="254" y="96" font-size="13" text-anchor="start" fill="#212529" font-weight="700">애퍼처 그릴 (Aperture grille)</text>
+<text x="474" y="96" font-size="13" text-anchor="start" fill="#212529" font-weight="700">슬롯 마스크 (Slot mask)</text>
+<circle cx="46" cy="126" r="11" fill="#e03131" stroke="none" stroke-width="1"/>
+<circle cx="76" cy="126" r="11" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<circle cx="106" cy="126" r="11" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="136" cy="126" r="11" fill="#e03131" stroke="none" stroke-width="1"/>
+<circle cx="166" cy="126" r="11" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<circle cx="196" cy="126" r="11" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="61" cy="153" r="11" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="91" cy="153" r="11" fill="#e03131" stroke="none" stroke-width="1"/>
+<circle cx="121" cy="153" r="11" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<circle cx="151" cy="153" r="11" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="181" cy="153" r="11" fill="#e03131" stroke="none" stroke-width="1"/>
+<circle cx="211" cy="153" r="11" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<circle cx="46" cy="180" r="11" fill="#e03131" stroke="none" stroke-width="1"/>
+<circle cx="76" cy="180" r="11" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<circle cx="106" cy="180" r="11" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="136" cy="180" r="11" fill="#e03131" stroke="none" stroke-width="1"/>
+<circle cx="166" cy="180" r="11" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<circle cx="196" cy="180" r="11" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="61" cy="207" r="11" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="91" cy="207" r="11" fill="#e03131" stroke="none" stroke-width="1"/>
+<circle cx="121" cy="207" r="11" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<circle cx="151" cy="207" r="11" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="181" cy="207" r="11" fill="#e03131" stroke="none" stroke-width="1"/>
+<circle cx="211" cy="207" r="11" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<circle cx="46" cy="234" r="11" fill="#e03131" stroke="none" stroke-width="1"/>
+<circle cx="76" cy="234" r="11" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<circle cx="106" cy="234" r="11" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="136" cy="234" r="11" fill="#e03131" stroke="none" stroke-width="1"/>
+<circle cx="166" cy="234" r="11" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<circle cx="196" cy="234" r="11" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="61" cy="261" r="11" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="91" cy="261" r="11" fill="#e03131" stroke="none" stroke-width="1"/>
+<circle cx="121" cy="261" r="11" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<circle cx="151" cy="261" r="11" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<circle cx="181" cy="261" r="11" fill="#e03131" stroke="none" stroke-width="1"/>
+<circle cx="211" cy="261" r="11" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<rect x="262" y="112" width="22" height="150" rx="0" fill="#e03131" stroke="none" stroke-width="1"/>
+<rect x="290" y="112" width="22" height="150" rx="0" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<rect x="318" y="112" width="22" height="150" rx="0" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<rect x="346" y="112" width="22" height="150" rx="0" fill="#e03131" stroke="none" stroke-width="1"/>
+<rect x="374" y="112" width="22" height="150" rx="0" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<rect x="402" y="112" width="22" height="150" rx="0" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<rect x="482" y="112" width="22" height="32" rx="9" fill="#e03131" stroke="none" stroke-width="1"/>
+<rect x="482" y="150" width="22" height="32" rx="9" fill="#e03131" stroke="none" stroke-width="1"/>
+<rect x="482" y="188" width="22" height="32" rx="9" fill="#e03131" stroke="none" stroke-width="1"/>
+<rect x="482" y="226" width="22" height="32" rx="9" fill="#e03131" stroke="none" stroke-width="1"/>
+<rect x="510" y="112" width="22" height="32" rx="9" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<rect x="510" y="150" width="22" height="32" rx="9" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<rect x="510" y="188" width="22" height="32" rx="9" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<rect x="510" y="226" width="22" height="32" rx="9" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<rect x="538" y="112" width="22" height="32" rx="9" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<rect x="538" y="150" width="22" height="32" rx="9" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<rect x="538" y="188" width="22" height="32" rx="9" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<rect x="538" y="226" width="22" height="32" rx="9" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<rect x="566" y="112" width="22" height="32" rx="9" fill="#e03131" stroke="none" stroke-width="1"/>
+<rect x="566" y="150" width="22" height="32" rx="9" fill="#e03131" stroke="none" stroke-width="1"/>
+<rect x="566" y="188" width="22" height="32" rx="9" fill="#e03131" stroke="none" stroke-width="1"/>
+<rect x="566" y="226" width="22" height="32" rx="9" fill="#e03131" stroke="none" stroke-width="1"/>
+<rect x="594" y="112" width="22" height="32" rx="9" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<rect x="594" y="150" width="22" height="32" rx="9" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<rect x="594" y="188" width="22" height="32" rx="9" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<rect x="594" y="226" width="22" height="32" rx="9" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<rect x="622" y="112" width="22" height="32" rx="9" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<rect x="622" y="150" width="22" height="32" rx="9" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<rect x="622" y="188" width="22" height="32" rx="9" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<rect x="622" y="226" width="22" height="32" rx="9" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<text x="125" y="302" font-size="12.5" text-anchor="middle" fill="#212529">둥근 구멍, 점을 삼각형으로 배열</text>
+<text x="345" y="302" font-size="12.5" text-anchor="middle" fill="#212529">세로로 긴 틈, 줄무늬 배열</text>
+<text x="565" y="302" font-size="12.5" text-anchor="middle" fill="#212529">길쭉한 구멍, 세로 칸 배열</text>
+<text x="125" y="326" font-size="12" text-anchor="middle" fill="#495057">같은 색 점 사이 거리: 도트 피치</text>
+<text x="345" y="326" font-size="12" text-anchor="middle" fill="#495057">같은 색 줄 사이 거리: 그릴 피치</text>
+<text x="565" y="326" font-size="12" text-anchor="middle" fill="#495057">같은 색 칸 사이 거리: 슬롯 피치</text>
+<text x="345" y="390" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">세 방식 모두 피치가 작을수록 화면이 선명하다</text>
+<text x="699" y="96" font-size="13" text-anchor="start" fill="#212529" font-weight="700">색을 고르는 원리</text>
+<circle cx="712" cy="150" r="9" fill="#e03131" stroke="none" stroke-width="1"/>
+<text x="712" y="154" font-size="11" text-anchor="middle" fill="#fff" font-weight="700">R</text>
+<polyline points="721,153.659 890,222.358" fill="none" stroke="#e03131" stroke-width="1.8"/>
+<rect x="890" y="213.358" width="10" height="18" rx="0" fill="#e03131" stroke="none" stroke-width="1"/>
+<circle cx="712" cy="200" r="9" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<text x="712" y="204" font-size="11" text-anchor="middle" fill="#fff" font-weight="700">G</text>
+<polyline points="721,200 890,200" fill="none" stroke="#2f9e44" stroke-width="1.8"/>
+<rect x="890" y="191" width="10" height="18" rx="0" fill="#2f9e44" stroke="none" stroke-width="1"/>
+<circle cx="712" cy="250" r="9" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<text x="712" y="254" font-size="11" text-anchor="middle" fill="#fff" font-weight="700">B</text>
+<polyline points="721,246.341 890,177.642" fill="none" stroke="#1c7ed6" stroke-width="1.8"/>
+<rect x="890" y="168.642" width="10" height="18" rx="0" fill="#1c7ed6" stroke="none" stroke-width="1"/>
+<rect x="832" y="112" width="6" height="80" rx="0" fill="#212529" stroke="none" stroke-width="1"/>
+<rect x="832" y="208" width="6" height="80" rx="0" fill="#212529" stroke="none" stroke-width="1"/>
+<text x="712" y="128" font-size="12" text-anchor="middle" fill="#212529">전자총</text>
+<text x="832" y="106" font-size="12" text-anchor="middle" fill="#212529">마스크</text>
+<text x="890" y="160" font-size="12" text-anchor="middle" fill="#212529">형광체</text>
+<text x="802" y="318" font-size="12.5" text-anchor="middle" fill="#212529">빔마다 들어오는 각도가 달라</text>
+<text x="802" y="338" font-size="12.5" text-anchor="middle" fill="#212529">정해진 색의 형광체만 때린다.</text>
+</svg>

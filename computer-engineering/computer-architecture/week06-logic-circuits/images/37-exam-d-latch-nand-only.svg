@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 350" width="940" height="350" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>NAND만으로 만든 D 플립플롭</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">NAND만으로 만든 D 플립플롭</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">입력이 묶인 NAND가 NOT 역할을 하여 R = D'를 만든다</text>
+<rect x="20" y="72" width="600" height="262" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<circle cx="60" cy="120" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="51" y="125" font-size="14" text-anchor="end" fill="#212529" font-weight="700">D</text>
+<path d="M300 110 H330 A20 20 0 0 1 330 150 H300 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="354.5" cy="130" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<path d="M300 240 H330 A20 20 0 0 1 330 280 H300 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="354.5" cy="260" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="60,120 300,120" fill="none" stroke="#495057" stroke-width="1.7"/>
+<path d="M150 254 H174 A16 16 0 0 1 174 286 H150 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="194.5" cy="270" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="85,120 85,270 125,270" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="125,270 125,262 150,262" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="125,270 125,278 150,278" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="199,270 300,270" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="230" cy="195" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="221" y="200" font-size="14" text-anchor="end" fill="#212529" font-weight="700">CLK</text>
+<polyline points="230,195 270,195" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="270,195 270,140 300,140" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="270,195 270,250 300,250" fill="none" stroke="#495057" stroke-width="1.7"/>
+<path d="M430 120 H460 A20 20 0 0 1 460 160 H430 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="484.5" cy="140" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<path d="M430 230 H460 A20 20 0 0 1 460 270 H430 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="484.5" cy="250" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="504,140 504,166 410,224 410,240 430,240" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="504,250 504,224 410,166 410,150 430,150" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="359,130 430,130" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="359,260 430,260" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="570" cy="140" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="579" y="145" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">Q</text>
+<polyline points="489,140 570,140" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="570" cy="250" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="579" y="255" font-size="14" text-anchor="start" fill="#e03131" font-weight="700"><tspan text-decoration="overline">Q</tspan></text>
+<polyline points="489,250 570,250" fill="none" stroke="#495057" stroke-width="1.7"/>
+<text x="218" y="262" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">D'</text>
+<text x="388" y="118" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700"><tspan text-decoration="overline">S</tspan></text>
+<text x="388" y="280" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700"><tspan text-decoration="overline">R</tspan></text>
+<text x="650" y="97" font-size="13" text-anchor="start" fill="#212529" font-weight="700">동작</text>
+<rect x="650" y="104" width="46" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="673" y="121.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">CLK</text>
+<rect x="696" y="104" width="46" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="719" y="121.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">D</text>
+<rect x="742" y="104" width="46" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="765" y="121.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700"><tspan text-decoration="overline">S</tspan></text>
+<rect x="788" y="104" width="46" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="811" y="121.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700"><tspan text-decoration="overline">R</tspan></text>
+<rect x="834" y="104" width="76" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="872" y="121.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">Q(t+1)</text>
+<rect x="650" y="131" width="46" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="673" y="148.82" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="696" y="131" width="46" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="719" y="148.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="742" y="131" width="46" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="765" y="148.82" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="788" y="131" width="46" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="811" y="148.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="834" y="131" width="76" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="872" y="148.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="650" y="158" width="46" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="673" y="175.82" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="696" y="158" width="46" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="719" y="175.82" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="742" y="158" width="46" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="765" y="175.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="788" y="158" width="46" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="811" y="175.82" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="834" y="158" width="76" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="872" y="175.82" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="650" y="185" width="46" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="673" y="202.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="696" y="185" width="46" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="719" y="202.82" font-size="12" text-anchor="middle" fill="#212529">X</text>
+<rect x="742" y="185" width="46" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="765" y="202.82" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="788" y="185" width="46" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="811" y="202.82" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="834" y="185" width="76" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="872" y="202.82" font-size="12" text-anchor="middle" fill="#212529">유지</text>
+<rect x="640" y="232" width="282" height="84.5" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="650" y="251.125" font-size="12.5" text-anchor="start" fill="#212529">NAND 5개로 된 게이트형 D 래치이다.</text>
+<text x="650" y="269.25" font-size="12.5" text-anchor="start" fill="#212529">이 래치 두 개를 CLK를 반대로 하여</text>
+<text x="650" y="287.375" font-size="12.5" text-anchor="start" fill="#212529">이으면 에지에 반응하는 주종형</text>
+<text x="650" y="305.5" font-size="12.5" text-anchor="start" fill="#212529">D 플립플롭이 된다.</text>
+<circle cx="85" cy="120" r="3.2" fill="#495057"/>
+<circle cx="125" cy="270" r="3.2" fill="#495057"/>
+<circle cx="270" cy="195" r="3.2" fill="#495057"/>
+<circle cx="504" cy="140" r="3.2" fill="#495057"/>
+<circle cx="504" cy="250" r="3.2" fill="#495057"/>
+</svg>

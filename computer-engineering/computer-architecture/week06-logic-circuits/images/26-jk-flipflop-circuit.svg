@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 440" width="940" height="440" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>JK 플립플롭의 논리 회로</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">JK 플립플롭의 논리 회로</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">출력을 앞단 게이트로 되돌려 J = K = 1을 불능 대신 반전으로 만든다</text>
+<rect x="20" y="104" width="440" height="246" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="480" y="104" width="440" height="246" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="25" y="92" font-size="14" text-anchor="start" fill="#212529" font-weight="700">NAND 구성</text>
+<path d="M145 144 H173 A22 22 0 0 1 173 188 H145 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="199.5" cy="166" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<path d="M145 266 H173 A22 22 0 0 1 173 310 H145 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="199.5" cy="288" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<path d="M250 156 H280 A20 20 0 0 1 280 196 H250 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="304.5" cy="176" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<path d="M250 258 H280 A20 20 0 0 1 280 298 H250 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="304.5" cy="278" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="324,176 324,202 230,252 230,268 250,268" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="324,278 324,252 230,202 230,186 250,186" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="204,166 250,166" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="204,288 250,288" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="371,278 371,128 127,128 127,151.333 145,151.333" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="353,176 353,326 127,326 127,302.667 145,302.667" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="69" cy="166" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="60" y="171" font-size="14" text-anchor="end" fill="#212529" font-weight="700">J</text>
+<polyline points="69,166 145,166" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="69" cy="288" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="60" y="293" font-size="14" text-anchor="end" fill="#212529" font-weight="700">K</text>
+<polyline points="69,288 145,288" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="69" cy="227" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="60" y="232" font-size="14" text-anchor="end" fill="#212529" font-weight="700">CLK</text>
+<polyline points="69,227 111,227" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="111,227 111,180.667 145,180.667" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="111,227 111,273.333 145,273.333" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="407" cy="176" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="416" y="181" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">Q</text>
+<polyline points="309,176 407,176" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="407" cy="278" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="416" y="283" font-size="14" text-anchor="start" fill="#e03131" font-weight="700"><tspan text-decoration="overline">Q</tspan></text>
+<polyline points="309,278 407,278" fill="none" stroke="#495057" stroke-width="1.7"/>
+<text x="485" y="92" font-size="14" text-anchor="start" fill="#212529" font-weight="700">NOR 구성</text>
+<path d="M605 144 H633 A22 22 0 0 1 633 188 H605 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M605 266 H633 A22 22 0 0 1 633 310 H605 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M710 156 H727.5 Q749 156 760 176 Q749 196 727.5 196 H710 Q722 176 710 156 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="764.5" cy="176" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<path d="M710 258 H727.5 Q749 258 760 278 Q749 298 727.5 298 H710 Q722 278 710 258 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="764.5" cy="278" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="784,176 784,202 690,252 690,268 714.5,268" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="784,278 784,252 690,202 690,186 714.5,186" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="655,166 714.5,166" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="655,288 714.5,288" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="825,176 825,128 587,128 587,151.333 605,151.333" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="825,278 825,326 587,326 587,302.667 605,302.667" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="529" cy="166" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="520" y="171" font-size="14" text-anchor="end" fill="#212529" font-weight="700">K</text>
+<polyline points="529,166 605,166" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="529" cy="288" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="520" y="293" font-size="14" text-anchor="end" fill="#212529" font-weight="700">J</text>
+<polyline points="529,288 605,288" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="529" cy="227" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="520" y="232" font-size="14" text-anchor="end" fill="#212529" font-weight="700">CLK</text>
+<polyline points="529,227 571,227" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="571,227 571,180.667 605,180.667" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="571,227 571,273.333 605,273.333" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="867" cy="176" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="876" y="181" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">Q</text>
+<polyline points="769,176 867,176" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="867" cy="278" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="876" y="283" font-size="14" text-anchor="start" fill="#e03131" font-weight="700"><tspan text-decoration="overline">Q</tspan></text>
+<polyline points="769,278 867,278" fill="none" stroke="#495057" stroke-width="1.7"/>
+<rect x="20" y="366" width="900" height="66.375" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="30" y="385.125" font-size="12.5" text-anchor="start" fill="#212529">J 쪽 게이트에는 <tspan text-decoration="overline">Q</tspan>가, K 쪽 게이트에는 Q가 되돌아온다. Q = 0이면 J만, Q = 1이면 K만 통과하므로 S = R = 1이 생기지 않는다.</text>
+<text x="30" y="403.25" font-size="12.5" text-anchor="start" fill="#212529">NAND 구성은 J가 위, NOR 구성은 K가 위에 놓인다. 두 회로의 동작은 같다.</text>
+<text x="30" y="421.375" font-size="12.5" text-anchor="start" fill="#212529">CLK = 1이 길게 이어지면 J = K = 1에서 반전이 되풀이된다(레이스). 실제로는 에지 트리거나 주종(마스터-슬레이브) 구조로 막는다.</text>
+<circle cx="324" cy="176" r="3.2" fill="#495057"/>
+<circle cx="324" cy="278" r="3.2" fill="#495057"/>
+<circle cx="371" cy="278" r="3.2" fill="#495057"/>
+<circle cx="353" cy="176" r="3.2" fill="#495057"/>
+<circle cx="111" cy="227" r="3.2" fill="#495057"/>
+<circle cx="784" cy="176" r="3.2" fill="#495057"/>
+<circle cx="784" cy="278" r="3.2" fill="#495057"/>
+<circle cx="825" cy="176" r="3.2" fill="#495057"/>
+<circle cx="825" cy="278" r="3.2" fill="#495057"/>
+<circle cx="571" cy="227" r="3.2" fill="#495057"/>
+</svg>

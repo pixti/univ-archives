@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 350" width="940" height="350" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>용량 단위와 주소 공간</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">용량 단위와 주소 공간</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">주소가 n비트이면 바이트 단위로 2ⁿ바이트까지 가리킬 수 있다</text>
+<text x="40" y="97" font-size="13" text-anchor="start" fill="#212529" font-weight="700">1바이트 = 8비트</text>
+<rect x="40" y="104" width="80" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="80" y="125.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">단위</text>
+<rect x="120" y="104" width="130" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="185" y="125.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">2의 거듭제곱</text>
+<rect x="250" y="104" width="230" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="365" y="125.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">바이트 수</text>
+<rect x="40" y="138" width="80" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="159.86" font-size="13.5" text-anchor="middle" fill="#212529">KB</text>
+<rect x="120" y="138" width="130" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="185" y="159.86" font-size="13.5" text-anchor="middle" fill="#212529">2¹⁰</text>
+<rect x="250" y="138" width="230" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="365" y="159.86" font-size="13.5" text-anchor="middle" fill="#212529">1,024</text>
+<rect x="40" y="172" width="80" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="193.86" font-size="13.5" text-anchor="middle" fill="#212529">MB</text>
+<rect x="120" y="172" width="130" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="185" y="193.86" font-size="13.5" text-anchor="middle" fill="#212529">2²⁰</text>
+<rect x="250" y="172" width="230" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="365" y="193.86" font-size="13.5" text-anchor="middle" fill="#212529">1,048,576</text>
+<rect x="40" y="206" width="80" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="227.86" font-size="13.5" text-anchor="middle" fill="#212529">GB</text>
+<rect x="120" y="206" width="130" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="185" y="227.86" font-size="13.5" text-anchor="middle" fill="#212529">2³⁰</text>
+<rect x="250" y="206" width="230" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="365" y="227.86" font-size="13.5" text-anchor="middle" fill="#212529">1,073,741,824</text>
+<rect x="40" y="240" width="80" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="261.86" font-size="13.5" text-anchor="middle" fill="#212529">TB</text>
+<rect x="120" y="240" width="130" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="185" y="261.86" font-size="13.5" text-anchor="middle" fill="#212529">2⁴⁰</text>
+<rect x="250" y="240" width="230" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="365" y="261.86" font-size="13.5" text-anchor="middle" fill="#212529">1,099,511,627,776</text>
+<text x="520" y="97" font-size="13" text-anchor="start" fill="#212529" font-weight="700">주소 길이와 최대 용량</text>
+<rect x="520" y="104" width="90" height="34" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="565" y="125.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">시스템</text>
+<rect x="610" y="104" width="290" height="34" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="755" y="125.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">최대 주소 공간</text>
+<rect x="520" y="138" width="90" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="565" y="159.68" font-size="13" text-anchor="middle" fill="#212529">32비트</text>
+<rect x="610" y="138" width="290" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="755" y="159.68" font-size="13" text-anchor="middle" fill="#212529">2³² = 4,294,967,296바이트 = 4GB</text>
+<rect x="520" y="172" width="90" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="565" y="193.68" font-size="13" text-anchor="middle" fill="#212529">64비트</text>
+<rect x="610" y="172" width="290" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="755" y="193.68" font-size="13" text-anchor="middle" fill="#212529">2⁶⁴바이트 = 16EB(이론값)</text>
+<text x="710" y="240" font-size="12.5" text-anchor="middle" fill="#495057">64비트 시스템의 실제 한도는 CPU와</text>
+<text x="710" y="256.875" font-size="12.5" text-anchor="middle" fill="#495057">운영체제가 정하며 이론값보다 작다.</text>
+<text x="470" y="320" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">1TB = 1,024GB, 1GB = 1,024MB, 1MB = 1,024KB</text>
+</svg>

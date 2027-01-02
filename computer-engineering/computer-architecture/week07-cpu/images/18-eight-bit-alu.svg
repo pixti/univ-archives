@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 560" width="980" height="560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>8비트 산술 및 논리 유닛</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="490" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">8비트 산술 및 논리 유닛</text>
+<text x="490" y="51" text-anchor="middle" font-size="12.5" fill="#495057">1비트 ALU 8개를 이어 붙이고, 자리올림 출력을 다음 비트의 자리올림 입력으로 보낸다</text>
+<rect x="420" y="110" width="120" height="120" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="480" y="175.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">1비트 ALU</text>
+<polyline points="380,130 420,130" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="374" y="135" font-size="13" text-anchor="end" fill="#212529" font-weight="700">Cin</text>
+<polyline points="380,185 420,185" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<text x="374" y="190" font-size="13" text-anchor="end" fill="#7048e8" font-weight="700">F₀</text>
+<polyline points="380,210 420,210" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<text x="374" y="215" font-size="13" text-anchor="end" fill="#7048e8" font-weight="700">F₁</text>
+<polyline points="460,92 460,110" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="460" y="87" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">A</text>
+<polyline points="500,92 500,110" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="500" y="87" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">B</text>
+<polyline points="540,130 585,130" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="591" y="135" font-size="13" text-anchor="start" fill="#212529" font-weight="700">Cout</text>
+<polyline points="540,198 585,198" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="591" y="203" font-size="13" text-anchor="start" fill="#212529" font-weight="700">Out</text>
+<polyline points="50,430 858,430" fill="none" stroke="#7048e8" stroke-width="1.7"/>
+<polyline points="50,450 874,450" fill="none" stroke="#7048e8" stroke-width="1.7"/>
+<text x="44" y="434" font-size="13" text-anchor="end" fill="#7048e8" font-weight="700">F₀</text>
+<text x="44" y="455" font-size="13" text-anchor="end" fill="#7048e8" font-weight="700">F₁</text>
+<rect x="60" y="310" width="84" height="92" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="102" y="352.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1비트</text>
+<text x="102" y="369.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">ALU</text>
+<text x="84" y="282" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">A₀</text>
+<polyline points="84,288 84,310" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="120" y="282" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">B₀</text>
+<polyline points="120,288 120,310" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<polyline points="74,430 74,402" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<circle cx="74" cy="430" r="3.2" fill="#7048e8"/>
+<polyline points="90,450 90,402" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<circle cx="90" cy="450" r="3.2" fill="#7048e8"/>
+<polyline points="126,402 126,480" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="126" y="498" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Out₀</text>
+<rect x="172" y="310" width="84" height="92" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="214" y="352.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1비트</text>
+<text x="214" y="369.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">ALU</text>
+<text x="196" y="282" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">A₁</text>
+<polyline points="196,288 196,310" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="232" y="282" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">B₁</text>
+<polyline points="232,288 232,310" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<polyline points="186,430 186,402" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<circle cx="186" cy="430" r="3.2" fill="#7048e8"/>
+<polyline points="202,450 202,402" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<circle cx="202" cy="450" r="3.2" fill="#7048e8"/>
+<polyline points="238,402 238,480" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="238" y="498" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Out₁</text>
+<polyline points="144,332 172,332" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<rect x="284" y="310" width="84" height="92" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="326" y="352.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1비트</text>
+<text x="326" y="369.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">ALU</text>
+<text x="308" y="282" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">A₂</text>
+<polyline points="308,288 308,310" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="344" y="282" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">B₂</text>
+<polyline points="344,288 344,310" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<polyline points="298,430 298,402" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<circle cx="298" cy="430" r="3.2" fill="#7048e8"/>
+<polyline points="314,450 314,402" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<circle cx="314" cy="450" r="3.2" fill="#7048e8"/>
+<polyline points="350,402 350,480" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="350" y="498" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Out₂</text>
+<polyline points="256,332 284,332" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<rect x="396" y="310" width="84" height="92" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="438" y="352.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1비트</text>
+<text x="438" y="369.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">ALU</text>
+<text x="420" y="282" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">A₃</text>
+<polyline points="420,288 420,310" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="456" y="282" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">B₃</text>
+<polyline points="456,288 456,310" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<polyline points="410,430 410,402" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<circle cx="410" cy="430" r="3.2" fill="#7048e8"/>
+<polyline points="426,450 426,402" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<circle cx="426" cy="450" r="3.2" fill="#7048e8"/>
+<polyline points="462,402 462,480" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="462" y="498" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Out₃</text>
+<polyline points="368,332 396,332" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<rect x="508" y="310" width="84" height="92" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="550" y="352.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1비트</text>
+<text x="550" y="369.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">ALU</text>
+<text x="532" y="282" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">A₄</text>
+<polyline points="532,288 532,310" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="568" y="282" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">B₄</text>
+<polyline points="568,288 568,310" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<polyline points="522,430 522,402" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<circle cx="522" cy="430" r="3.2" fill="#7048e8"/>
+<polyline points="538,450 538,402" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<circle cx="538" cy="450" r="3.2" fill="#7048e8"/>
+<polyline points="574,402 574,480" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="574" y="498" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Out₄</text>
+<polyline points="480,332 508,332" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<rect x="620" y="310" width="84" height="92" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="662" y="352.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1비트</text>
+<text x="662" y="369.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">ALU</text>
+<text x="644" y="282" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">A₅</text>
+<polyline points="644,288 644,310" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="680" y="282" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">B₅</text>
+<polyline points="680,288 680,310" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<polyline points="634,430 634,402" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<circle cx="634" cy="430" r="3.2" fill="#7048e8"/>
+<polyline points="650,450 650,402" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<circle cx="650" cy="450" r="3.2" fill="#7048e8"/>
+<polyline points="686,402 686,480" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="686" y="498" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Out₅</text>
+<polyline points="592,332 620,332" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<rect x="732" y="310" width="84" height="92" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="774" y="352.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1비트</text>
+<text x="774" y="369.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">ALU</text>
+<text x="756" y="282" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">A₆</text>
+<polyline points="756,288 756,310" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="792" y="282" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">B₆</text>
+<polyline points="792,288 792,310" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<polyline points="746,430 746,402" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<circle cx="746" cy="430" r="3.2" fill="#7048e8"/>
+<polyline points="762,450 762,402" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<circle cx="762" cy="450" r="3.2" fill="#7048e8"/>
+<polyline points="798,402 798,480" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="798" y="498" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Out₆</text>
+<polyline points="704,332 732,332" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<rect x="844" y="310" width="84" height="92" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="886" y="352.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1비트</text>
+<text x="886" y="369.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">ALU</text>
+<text x="868" y="282" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">A₇</text>
+<polyline points="868,288 868,310" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="904" y="282" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">B₇</text>
+<polyline points="904,288 904,310" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<polyline points="858,430 858,402" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<circle cx="858" cy="430" r="3.2" fill="#7048e8"/>
+<polyline points="874,450 874,402" fill="none" stroke="#7048e8" stroke-width="1.8" marker-end="url(#a7048e8)"/>
+<circle cx="874" cy="450" r="3.2" fill="#7048e8"/>
+<polyline points="910,402 910,480" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="910" y="498" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Out₇</text>
+<polyline points="816,332 844,332" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<polyline points="30,332 60,332" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="28" y="322" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Cin</text>
+<polyline points="928,332 960,332" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="950" y="322" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Cout</text>
+<text x="490" y="536" font-size="12.5" text-anchor="middle" fill="#495057">F₀F₁은 8개 모두에 공통으로 들어가므로 모든 비트가 같은 연산을 한다. 왼쪽이 최하위 비트이다</text>
+</svg>

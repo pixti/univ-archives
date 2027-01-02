@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 290" width="940" height="290" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>그래픽 카드 확장 슬롯의 변화</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">그래픽 카드 확장 슬롯의 변화</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">화면 데이터가 커지면서 공유 버스에서 그래픽 전용, 다시 직렬 점대점 연결로 바뀌었다</text>
+<rect x="20" y="76" width="110" height="33" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="75" y="97.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">구분</text>
+<rect x="130" y="76" width="250" height="33" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="255" y="97.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">PCI</text>
+<rect x="380" y="76" width="200" height="33" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="480" y="97.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">AGP</text>
+<rect x="580" y="76" width="340" height="33" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="750" y="97.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">PCI Express</text>
+<rect x="20" y="109" width="110" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="75" y="130.18" font-size="13" text-anchor="middle" fill="#212529">이름</text>
+<rect x="130" y="109" width="250" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="255" y="130.18" font-size="13" text-anchor="middle" fill="#212529">Peripheral Component Interconnect</text>
+<rect x="380" y="109" width="200" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="130.18" font-size="13" text-anchor="middle" fill="#212529">Accelerated Graphics Port</text>
+<rect x="580" y="109" width="340" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="750" y="130.18" font-size="13" text-anchor="middle" fill="#212529">PCI Express</text>
+<rect x="20" y="142" width="110" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="75" y="163.18" font-size="13" text-anchor="middle" fill="#212529">전송 방식</text>
+<rect x="130" y="142" width="250" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="255" y="163.18" font-size="13" text-anchor="middle" fill="#212529">병렬 32비트</text>
+<rect x="380" y="142" width="200" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="163.18" font-size="13" text-anchor="middle" fill="#212529">병렬 32비트</text>
+<rect x="580" y="142" width="340" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="750" y="163.18" font-size="13" text-anchor="middle" fill="#212529">직렬, 레인(x1, x4, x8, x16) 묶음</text>
+<rect x="20" y="175" width="110" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="75" y="196.18" font-size="13" text-anchor="middle" fill="#212529">연결 구조</text>
+<rect x="130" y="175" width="250" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="255" y="196.18" font-size="13" text-anchor="middle" fill="#212529">여러 장치가 버스를 공유</text>
+<rect x="380" y="175" width="200" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="196.18" font-size="13" text-anchor="middle" fill="#212529">그래픽 카드 전용 (1개)</text>
+<rect x="580" y="175" width="340" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="750" y="196.18" font-size="13" text-anchor="middle" fill="#212529">장치마다 점대점 연결</text>
+<rect x="20" y="208" width="110" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="75" y="229.18" font-size="13" text-anchor="middle" fill="#212529">최대 전송률</text>
+<rect x="130" y="208" width="250" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="255" y="229.18" font-size="13" text-anchor="middle" fill="#212529">약 133 MB/s (33 MHz)</text>
+<rect x="380" y="208" width="200" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="229.18" font-size="13" text-anchor="middle" fill="#212529">약 2.1 GB/s (8배속)</text>
+<rect x="580" y="208" width="340" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="750" y="229.18" font-size="13" text-anchor="middle" fill="#212529">약 15.8 GB/s (3.0 x16), 31.5 GB/s (4.0 x16)</text>
+<rect x="20" y="241" width="110" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="75" y="262.18" font-size="13" text-anchor="middle" fill="#212529">현재</text>
+<rect x="130" y="241" width="250" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="255" y="262.18" font-size="13" text-anchor="middle" fill="#212529">거의 쓰이지 않음</text>
+<rect x="380" y="241" width="200" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="262.18" font-size="13" text-anchor="middle" fill="#212529">쓰이지 않음</text>
+<rect x="580" y="241" width="340" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="750" y="262.18" font-size="13" text-anchor="middle" fill="#212529">그래픽 카드, NVMe SSD의 표준</text>
+</svg>

@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 520" width="940" height="520" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>실린더와 플래터, 헤드의 배치</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">실린더와 플래터, 헤드의 배치</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">모든 면에서 반지름이 같은 트랙을 세로로 모으면 실린더가 된다</text>
+<rect x="660" y="76" width="262" height="176" rx="10" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<path d="M196 104 V476 A134 32 0 0 0 464 476 V104" fill="#e7f5ff" fill-opacity="1" stroke="#1c7ed6" stroke-width="2"/>
+<ellipse cx="330" cy="104" rx="134" ry="32" fill="#d0ebff" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="330,84 330,490" fill="none" stroke="#212529" stroke-width="7"/>
+<ellipse cx="330" cy="177" rx="190" ry="46" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<ellipse cx="330" cy="170" rx="190" ry="46" fill="#f8f9fa" stroke="#495057" stroke-width="1.4"/>
+<ellipse cx="330" cy="170" rx="140" ry="34" fill="#ffe066" stroke="#f08c00" stroke-width="1"/>
+<ellipse cx="330" cy="170" rx="120" ry="29" fill="#f8f9fa" stroke="#f08c00" stroke-width="1"/>
+<ellipse cx="330" cy="170" rx="90" ry="21.7895" fill="none" stroke="#ced4da" stroke-width="1"/>
+<ellipse cx="330" cy="170" rx="62" ry="15.0105" fill="none" stroke="#ced4da" stroke-width="1"/>
+<polygon points="140,170 140.463,173.209 141.849,176.402 144.152,179.564 147.36,182.679 151.458,185.733 156.426,188.71 162.24,191.596 168.871,194.376 176.287,197.038 184.452,199.568 193.325,201.954 330,170" fill="#ff8787" fill-opacity="1" stroke="#e03131" stroke-width="1"/>
+<polygon points="190,170 190.341,172.364 191.362,174.717 193.059,177.047 195.423,179.343 198.443,181.593 202.104,183.786 206.387,185.913 211.273,187.961 216.738,189.923 222.754,191.787 229.292,193.545 243.679,190.182 238.075,188.675 232.918,187.077 228.234,185.396 224.046,183.639 220.375,181.817 217.237,179.937 214.649,178.008 212.622,176.04 211.168,174.043 210.292,172.027 210,170" fill="#c92a2a" fill-opacity="1" stroke="#e03131" stroke-width="1"/>
+<polyline points="330,170 520,170" fill="none" stroke="#adb5bd" stroke-width="0.9"/>
+<polyline points="330,170 464.35,202.527" fill="none" stroke="#adb5bd" stroke-width="0.9"/>
+<polyline points="330,170 330,216" fill="none" stroke="#adb5bd" stroke-width="0.9"/>
+<polyline points="330,170 195.65,202.527" fill="none" stroke="#adb5bd" stroke-width="0.9"/>
+<polyline points="330,170 140,170" fill="none" stroke="#adb5bd" stroke-width="0.9"/>
+<polyline points="330,170 195.65,137.473" fill="none" stroke="#adb5bd" stroke-width="0.9"/>
+<polyline points="330,170 330,124" fill="none" stroke="#adb5bd" stroke-width="0.9"/>
+<polyline points="330,170 464.35,137.473" fill="none" stroke="#adb5bd" stroke-width="0.9"/>
+<polyline points="330,170 330,106" fill="none" stroke="#212529" stroke-width="7"/>
+<ellipse cx="330" cy="170" rx="9" ry="4" fill="#212529" stroke="#212529" stroke-width="1"/>
+<polygon points="426.609,144.94 426.609,151.94 600,176 600,162" fill="#ffe8cc" fill-opacity="1" stroke="#e8590c" stroke-width="1.3"/>
+<rect x="417.609" y="144.94" width="14" height="9" rx="2" fill="#e03131" stroke="#e03131" stroke-width="1.5"/>
+<ellipse cx="330" cy="297" rx="190" ry="46" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<ellipse cx="330" cy="290" rx="190" ry="46" fill="#f8f9fa" stroke="#495057" stroke-width="1.4"/>
+<ellipse cx="330" cy="290" rx="140" ry="34" fill="#ffe066" stroke="#f08c00" stroke-width="1"/>
+<ellipse cx="330" cy="290" rx="120" ry="29" fill="#f8f9fa" stroke="#f08c00" stroke-width="1"/>
+<ellipse cx="330" cy="290" rx="90" ry="21.7895" fill="none" stroke="#ced4da" stroke-width="1"/>
+<ellipse cx="330" cy="290" rx="62" ry="15.0105" fill="none" stroke="#ced4da" stroke-width="1"/>
+<polyline points="330,290 520,290" fill="none" stroke="#adb5bd" stroke-width="0.9"/>
+<polyline points="330,290 464.35,322.527" fill="none" stroke="#adb5bd" stroke-width="0.9"/>
+<polyline points="330,290 330,336" fill="none" stroke="#adb5bd" stroke-width="0.9"/>
+<polyline points="330,290 195.65,322.527" fill="none" stroke="#adb5bd" stroke-width="0.9"/>
+<polyline points="330,290 140,290" fill="none" stroke="#adb5bd" stroke-width="0.9"/>
+<polyline points="330,290 195.65,257.473" fill="none" stroke="#adb5bd" stroke-width="0.9"/>
+<polyline points="330,290 330,244" fill="none" stroke="#adb5bd" stroke-width="0.9"/>
+<polyline points="330,290 464.35,257.473" fill="none" stroke="#adb5bd" stroke-width="0.9"/>
+<polyline points="330,290 330,240" fill="none" stroke="#212529" stroke-width="7"/>
+<ellipse cx="330" cy="290" rx="9" ry="4" fill="#212529" stroke="#212529" stroke-width="1"/>
+<polygon points="426.609,264.94 426.609,271.94 600,296 600,282" fill="#ffe8cc" fill-opacity="1" stroke="#e8590c" stroke-width="1.3"/>
+<rect x="417.609" y="264.94" width="14" height="9" rx="2" fill="#e03131" stroke="#e03131" stroke-width="1.5"/>
+<ellipse cx="330" cy="417" rx="190" ry="46" fill="#ced4da" stroke="#495057" stroke-width="1"/>
+<ellipse cx="330" cy="410" rx="190" ry="46" fill="#f8f9fa" stroke="#495057" stroke-width="1.4"/>
+<ellipse cx="330" cy="410" rx="140" ry="34" fill="#ffe066" stroke="#f08c00" stroke-width="1"/>
+<ellipse cx="330" cy="410" rx="120" ry="29" fill="#f8f9fa" stroke="#f08c00" stroke-width="1"/>
+<ellipse cx="330" cy="410" rx="90" ry="21.7895" fill="none" stroke="#ced4da" stroke-width="1"/>
+<ellipse cx="330" cy="410" rx="62" ry="15.0105" fill="none" stroke="#ced4da" stroke-width="1"/>
+<polyline points="330,410 520,410" fill="none" stroke="#adb5bd" stroke-width="0.9"/>
+<polyline points="330,410 464.35,442.527" fill="none" stroke="#adb5bd" stroke-width="0.9"/>
+<polyline points="330,410 330,456" fill="none" stroke="#adb5bd" stroke-width="0.9"/>
+<polyline points="330,410 195.65,442.527" fill="none" stroke="#adb5bd" stroke-width="0.9"/>
+<polyline points="330,410 140,410" fill="none" stroke="#adb5bd" stroke-width="0.9"/>
+<polyline points="330,410 195.65,377.473" fill="none" stroke="#adb5bd" stroke-width="0.9"/>
+<polyline points="330,410 330,364" fill="none" stroke="#adb5bd" stroke-width="0.9"/>
+<polyline points="330,410 464.35,377.473" fill="none" stroke="#adb5bd" stroke-width="0.9"/>
+<polyline points="330,410 330,360" fill="none" stroke="#212529" stroke-width="7"/>
+<ellipse cx="330" cy="410" rx="9" ry="4" fill="#212529" stroke="#212529" stroke-width="1"/>
+<polygon points="426.609,384.94 426.609,391.94 600,416 600,402" fill="#ffe8cc" fill-opacity="1" stroke="#e8590c" stroke-width="1.3"/>
+<rect x="417.609" y="384.94" width="14" height="9" rx="2" fill="#e03131" stroke="#e03131" stroke-width="1.5"/>
+<rect x="594" y="110" width="14" height="346" rx="4" fill="#495057" stroke="#495057" stroke-width="1.5"/>
+<path d="M296 494 Q330 514 364 494" fill="none" stroke="#212529" stroke-width="2" marker-end="url(#a212529)"/>
+<text x="118" y="134" font-size="13" text-anchor="end" fill="#e8590c" font-weight="700">트랙 (track)</text>
+<polyline points="123,130 222,150" fill="none" stroke="#e8590c" stroke-width="1.3"/>
+<circle cx="222" cy="150" r="3.2" fill="#e8590c"/>
+<text x="118" y="210" font-size="13" text-anchor="end" fill="#e03131" font-weight="700">섹터 (sector)</text>
+<polyline points="123,206 200,186" fill="none" stroke="#e03131" stroke-width="1.3"/>
+<circle cx="200" cy="186" r="3.2" fill="#e03131"/>
+<text x="118" y="240" font-size="13" text-anchor="end" fill="#1c7ed6" font-weight="700">실린더 (cylinder)</text>
+<polyline points="123,236 196,236" fill="none" stroke="#1c7ed6" stroke-width="1.3"/>
+<circle cx="196" cy="236" r="3.2" fill="#1c7ed6"/>
+<text x="624" y="286" font-size="13" text-anchor="start" fill="#e8590c" font-weight="700">읽기 · 쓰기 헤드</text>
+<text x="624" y="305" font-size="12" text-anchor="start" fill="#212529">모든 암이 한 몸처럼</text>
+<text x="624" y="322" font-size="12" text-anchor="start" fill="#212529">함께 움직인다</text>
+<text x="674" y="98" font-size="13" text-anchor="start" fill="#868e96" font-weight="700">헤드와 표면의 단면</text>
+<polygon points="842,104 896,104 886,128 852,128" fill="#ffe8cc" fill-opacity="1" stroke="#e8590c" stroke-width="1.3"/>
+<text x="834" y="121" font-size="12" text-anchor="end" fill="#e8590c" font-weight="700">헤드</text>
+<path d="M856 134 Q869 141 882 134" fill="none" fill-opacity="1" stroke="#1c7ed6" stroke-width="1.3"/>
+<path d="M854 139 Q869 146 884 139" fill="none" fill-opacity="1" stroke="#1c7ed6" stroke-width="1.3"/>
+<path d="M852 144 Q869 151 886 144" fill="none" fill-opacity="1" stroke="#1c7ed6" stroke-width="1.3"/>
+<text x="834" y="146" font-size="11.5" text-anchor="end" fill="#1c7ed6">공기층 위에 뜸</text>
+<rect x="672" y="158" width="98" height="38" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="721" y="181.32" font-size="12" text-anchor="middle" fill="#212529">자성층</text>
+<rect x="672" y="196" width="238" height="30" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="791" y="215.32" font-size="12" text-anchor="middle" fill="#212529">알루미늄 원판</text>
+<rect x="770" y="158" width="46.7" height="38" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<circle cx="781" cy="170" r="3" fill="#212529" stroke="none" stroke-width="0"/>
+<circle cx="781" cy="184" r="3" fill="#212529" stroke="none" stroke-width="0"/>
+<circle cx="793" cy="170" r="3" fill="#212529" stroke="none" stroke-width="0"/>
+<circle cx="793" cy="184" r="3" fill="#212529" stroke="none" stroke-width="0"/>
+<circle cx="805" cy="170" r="3" fill="#212529" stroke="none" stroke-width="0"/>
+<circle cx="805" cy="184" r="3" fill="#212529" stroke="none" stroke-width="0"/>
+<rect x="816.7" y="158" width="46.7" height="38" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<circle cx="827.7" cy="170" r="3" fill="#212529" stroke="none" stroke-width="0"/>
+<circle cx="827.7" cy="184" r="3" fill="#212529" stroke="none" stroke-width="0"/>
+<circle cx="839.7" cy="170" r="3" fill="#212529" stroke="none" stroke-width="0"/>
+<circle cx="839.7" cy="184" r="3" fill="#212529" stroke="none" stroke-width="0"/>
+<circle cx="851.7" cy="170" r="3" fill="#212529" stroke="none" stroke-width="0"/>
+<circle cx="851.7" cy="184" r="3" fill="#212529" stroke="none" stroke-width="0"/>
+<rect x="863.4" y="158" width="46.7" height="38" rx="0" fill="#e8590c" stroke="#e8590c" stroke-width="1.5"/>
+<circle cx="874.4" cy="170" r="3" fill="#fff" stroke="none" stroke-width="0"/>
+<circle cx="874.4" cy="184" r="3" fill="#fff" stroke="none" stroke-width="0"/>
+<circle cx="886.4" cy="170" r="3" fill="#fff" stroke="none" stroke-width="0"/>
+<circle cx="886.4" cy="184" r="3" fill="#fff" stroke="none" stroke-width="0"/>
+<circle cx="898.4" cy="170" r="3" fill="#fff" stroke="none" stroke-width="0"/>
+<circle cx="898.4" cy="184" r="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="793" y="243" font-size="11.5" text-anchor="middle" fill="#212529">칸 하나 = 1비트</text>
+<rect x="624" y="350" width="298" height="99" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="634" y="368.6" font-size="12" text-anchor="start" fill="#212529">트랙: 한 면에 있는 동심원</text>
+<text x="634" y="386" font-size="12" text-anchor="start" fill="#212529">실린더: 모든 면의 같은 번호 트랙 모음</text>
+<text x="634" y="403.4" font-size="12" text-anchor="start" fill="#212529">같은 실린더 안의 데이터는 암을 움직이지</text>
+<text x="634" y="420.8" font-size="12" text-anchor="start" fill="#212529">않고 헤드만 바꾸어 읽을 수 있다.</text>
+<text x="634" y="438.2" font-size="12" text-anchor="start" fill="#212529">용량 = 면 수 × 트랙 수 × 섹터 수 × 섹터 크기</text>
+</svg>

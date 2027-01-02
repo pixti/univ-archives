@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>주소 지정 방식별 메모리 접근 횟수</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">주소 지정 방식별 메모리 접근 횟수</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">칸 하나가 메모리 접근 1회, 명령어 인출도 1회로 센다</text>
+<rect x="118" y="68" width="300" height="330" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="438" y="68" width="510" height="330" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="132" y="90" font-size="14" text-anchor="start" fill="#212529" font-weight="700">ADD 100 (피연산자 1개)</text>
+<text x="106" y="138" font-size="15" text-anchor="end" fill="#212529" font-weight="700">즉치</text>
+<rect x="130" y="112" width="78" height="44" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="169" y="130.52" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">명령어</text>
+<text x="169" y="146.12" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">인출</text>
+<text x="132" y="176" font-size="13" text-anchor="start" fill="#e03131" font-weight="700">인출 포함 1회,  인출 제외 0회</text>
+<text x="106" y="232" font-size="15" text-anchor="end" fill="#212529" font-weight="700">직접</text>
+<rect x="130" y="206" width="78" height="44" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="169" y="224.52" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">명령어</text>
+<text x="169" y="240.12" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">인출</text>
+<rect x="214" y="206" width="78" height="44" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="253" y="224.52" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">M[100]</text>
+<text x="253" y="240.12" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">값</text>
+<text x="132" y="270" font-size="13" text-anchor="start" fill="#e03131" font-weight="700">인출 포함 2회,  인출 제외 1회</text>
+<text x="106" y="326" font-size="15" text-anchor="end" fill="#212529" font-weight="700">간접</text>
+<rect x="130" y="300" width="78" height="44" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="169" y="318.52" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">명령어</text>
+<text x="169" y="334.12" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">인출</text>
+<rect x="214" y="300" width="78" height="44" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="253" y="318.52" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">M[100]</text>
+<text x="253" y="334.12" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">주소</text>
+<rect x="298" y="300" width="78" height="44" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="337" y="318.52" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">M[M[100]]</text>
+<text x="337" y="334.12" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">값</text>
+<text x="132" y="364" font-size="13" text-anchor="start" fill="#e03131" font-weight="700">인출 포함 3회,  인출 제외 2회</text>
+<text x="452" y="90" font-size="14" text-anchor="start" fill="#212529" font-weight="700">ADD 100, 200 (피연산자 2개)</text>
+<rect x="450" y="112" width="90" height="44" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="495" y="130.52" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">명령어</text>
+<text x="495" y="146.12" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">인출</text>
+<text x="452" y="176" font-size="13" text-anchor="start" fill="#e03131" font-weight="700">인출 포함 1회,  인출 제외 0회</text>
+<rect x="450" y="206" width="90" height="44" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="495" y="224.52" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">명령어</text>
+<text x="495" y="240.12" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">인출</text>
+<rect x="547" y="206" width="90" height="44" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="592" y="224.52" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">M[100]</text>
+<text x="592" y="240.12" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">값</text>
+<rect x="644" y="206" width="90" height="44" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="689" y="224.52" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">M[200]</text>
+<text x="689" y="240.12" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">값</text>
+<text x="452" y="270" font-size="13" text-anchor="start" fill="#e03131" font-weight="700">인출 포함 3회,  인출 제외 2회</text>
+<rect x="450" y="300" width="90" height="44" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="495" y="318.52" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">명령어</text>
+<text x="495" y="334.12" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">인출</text>
+<rect x="547" y="300" width="90" height="44" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="592" y="318.52" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">M[100]</text>
+<text x="592" y="334.12" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">주소</text>
+<rect x="644" y="300" width="90" height="44" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="689" y="318.52" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">M[M[100]]</text>
+<text x="689" y="334.12" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">값</text>
+<rect x="741" y="300" width="90" height="44" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="786" y="318.52" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">M[200]</text>
+<text x="786" y="334.12" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">주소</text>
+<rect x="838" y="300" width="90" height="44" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="883" y="318.52" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">M[M[200]]</text>
+<text x="883" y="334.12" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">값</text>
+<text x="452" y="364" font-size="13" text-anchor="start" fill="#e03131" font-weight="700">인출 포함 5회,  인출 제외 4회</text>
+<rect x="20" y="412" width="920" height="66.375" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="30" y="431.125" font-size="12.5" text-anchor="start" fill="#212529">즉치는 피연산자 값이 명령어와 함께 인출되므로 추가 접근이 없고, 직접은 피연산자마다 1회, 간접은 피연산자마다 2회 더 접근한다.</text>
+<text x="30" y="449.25" font-size="12.5" text-anchor="start" fill="#212529">피연산자를 읽는 횟수만 센 값이며, 연산 결과를 메모리에 다시 쓰는 접근은 포함하지 않는다.</text>
+<text x="30" y="467.375" font-size="12.5" text-anchor="start" fill="#212529">명령어 전체를 한 번에 인출한다고 본다.</text>
+</svg>

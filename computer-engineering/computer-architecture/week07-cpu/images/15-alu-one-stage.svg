@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 540" width="940" height="540" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>산술 연산기와 논리 연산기를 합친 ALU 한 단</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">산술 연산기와 논리 연산기를 합친 ALU 한 단</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">S₂ = 0이면 산술 회로, S₂ = 1이면 논리 회로의 출력을 2×1 멀티플렉서가 고른다</text>
+<rect x="400" y="90" width="190" height="190" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="515" y="180" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">산술 회로</text>
+<text x="515" y="198.9" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">한 단</text>
+<rect x="400" y="320" width="190" height="150" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="515" y="390" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">논리 회로</text>
+<text x="515" y="408.9" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">한 단</text>
+<text x="150" y="115" font-size="14" text-anchor="end" fill="#212529" font-weight="700">Cᵢ</text>
+<polyline points="158,110 400,110" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="408" y="115" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">Cᵢ</text>
+<text x="150" y="150" font-size="14" text-anchor="end" fill="#1c7ed6" font-weight="700">Aᵢ</text>
+<polyline points="158,145 400,145" fill="none" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#a1c7ed6)"/>
+<text x="408" y="150" font-size="12.5" text-anchor="start" fill="#1c7ed6" font-weight="700">Aᵢ</text>
+<text x="150" y="185" font-size="14" text-anchor="end" fill="#e8590c" font-weight="700">Bᵢ</text>
+<polyline points="158,180 400,180" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)"/>
+<text x="408" y="185" font-size="12.5" text-anchor="start" fill="#e8590c" font-weight="700">Bᵢ</text>
+<text x="150" y="220" font-size="14" text-anchor="end" fill="#2f9e44" font-weight="700">S₀</text>
+<polyline points="158,215 400,215" fill="none" stroke="#2f9e44" stroke-width="1.8" marker-end="url(#a2f9e44)"/>
+<text x="408" y="220" font-size="12.5" text-anchor="start" fill="#2f9e44" font-weight="700">S₀</text>
+<text x="150" y="255" font-size="14" text-anchor="end" fill="#2f9e44" font-weight="700">S₁</text>
+<polyline points="158,250 400,250" fill="none" stroke="#2f9e44" stroke-width="1.8" marker-end="url(#a2f9e44)"/>
+<text x="408" y="255" font-size="12.5" text-anchor="start" fill="#2f9e44" font-weight="700">S₁</text>
+<polyline points="340,145 340,340" fill="none" stroke="#1c7ed6" stroke-width="1.7"/>
+<polyline points="340,340 400,340" fill="none" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#a1c7ed6)"/>
+<circle cx="340" cy="145" r="3.2" fill="#1c7ed6"/>
+<text x="408" y="345" font-size="12.5" text-anchor="start" fill="#1c7ed6" font-weight="700">Aᵢ</text>
+<polyline points="305,180 305,373" fill="none" stroke="#e8590c" stroke-width="1.7"/>
+<polyline points="305,373 400,373" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)"/>
+<circle cx="305" cy="180" r="3.2" fill="#e8590c"/>
+<text x="408" y="378" font-size="12.5" text-anchor="start" fill="#e8590c" font-weight="700">Bᵢ</text>
+<polyline points="270,215 270,406" fill="none" stroke="#2f9e44" stroke-width="1.7"/>
+<polyline points="270,406 400,406" fill="none" stroke="#2f9e44" stroke-width="1.8" marker-end="url(#a2f9e44)"/>
+<circle cx="270" cy="215" r="3.2" fill="#2f9e44"/>
+<text x="408" y="411" font-size="12.5" text-anchor="start" fill="#2f9e44" font-weight="700">S₀</text>
+<polyline points="235,250 235,439" fill="none" stroke="#2f9e44" stroke-width="1.7"/>
+<polyline points="235,439 400,439" fill="none" stroke="#2f9e44" stroke-width="1.8" marker-end="url(#a2f9e44)"/>
+<circle cx="235" cy="250" r="3.2" fill="#2f9e44"/>
+<text x="408" y="444" font-size="12.5" text-anchor="start" fill="#2f9e44" font-weight="700">S₁</text>
+<polyline points="590,110 700,110" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="708" y="115" font-size="13" text-anchor="start" fill="#212529" font-weight="700">Cᵢ₊₁ (다음 단의 자리올림)</text>
+<rect x="720" y="230" width="110" height="160" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="785" y="290" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">2×1</text>
+<text x="785" y="308.9" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">MUX</text>
+<text x="730" y="265" font-size="13" text-anchor="start" fill="#212529" font-weight="700">0</text>
+<text x="730" y="355" font-size="13" text-anchor="start" fill="#212529" font-weight="700">1</text>
+<text x="775" y="382" font-size="13" text-anchor="middle" fill="#7048e8" font-weight="700">S</text>
+<polyline points="590,200 660,200 660,260 720,260" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<polyline points="590,400 660,400 660,350 720,350" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<polyline points="830,310 900,310" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="870" y="300" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">Gᵢ</text>
+<text x="150" y="497" font-size="14" text-anchor="end" fill="#7048e8" font-weight="700">S₂</text>
+<polyline points="158,492 775,492 775,390" fill="none" stroke="#7048e8" stroke-width="1.7" marker-end="url(#a7048e8)"/>
+<text x="60" y="300" font-size="12.5" text-anchor="start" fill="#495057">Cin은 첫 단의</text>
+<text x="60" y="318" font-size="12.5" text-anchor="start" fill="#495057">C₀로 들어간다</text>
+<text x="470" y="524" font-size="12.5" text-anchor="middle" fill="#495057">S₁S₀는 두 회로에 함께 들어가 산술 연산의 종류 또는 논리 연산의 종류를 고른다</text>
+</svg>

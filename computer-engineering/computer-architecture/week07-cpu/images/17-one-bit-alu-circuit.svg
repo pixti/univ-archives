@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 790" width="980" height="790" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>1비트 산술 및 논리 유닛</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="490" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">1비트 산술 및 논리 유닛</text>
+<text x="490" y="51" text-anchor="middle" font-size="12.5" fill="#495057">디코더가 F₀F₁을 해석해 네 결과 중 하나만 출력으로 통과시킨다</text>
+<rect x="428" y="76" width="165" height="206" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="100" y="332" width="214" height="256" rx="10" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<rect x="428" y="394" width="350" height="200" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="510" y="92" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">논리 유닛</text>
+<text x="207" y="350" font-size="12" text-anchor="middle" fill="#212529"></text>
+<text x="207" y="606" font-size="13" text-anchor="middle" fill="#7048e8" font-weight="700">디코더</text>
+<text x="603" y="612" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">산술 유닛(전가산기)</text>
+<polygon points="475,101 475,129 507,115" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="511.5" cy="115" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<path d="M475 157 H493.9 Q517.12 157 529 175 Q517.12 193 493.9 193 H475 Q487.96 175 475 157 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M475 227 H511 A18 18 0 0 1 511 263 H475 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<text x="60" y="119" font-size="14" text-anchor="end" fill="#1c7ed6" font-weight="700">A</text>
+<text x="60" y="188" font-size="14" text-anchor="end" fill="#e8590c" font-weight="700">B</text>
+<text x="20" y="302" font-size="13" text-anchor="start" fill="#212529" font-weight="700">Carry In</text>
+<polyline points="68,115 475,115" fill="none" stroke="#1c7ed6" stroke-width="1.6"/>
+<polyline points="68,184 479.86,184" fill="none" stroke="#e8590c" stroke-width="1.6"/>
+<polyline points="455,115 455,236 475,236" fill="none" stroke="#1c7ed6" stroke-width="1.6"/>
+<polyline points="455,166 479.86,166" fill="none" stroke="#1c7ed6" stroke-width="1.6"/>
+<polyline points="440,184 440,254 475,254" fill="none" stroke="#e8590c" stroke-width="1.6"/>
+<circle cx="455" cy="115" r="3.2" fill="#1c7ed6"/>
+<circle cx="455" cy="166" r="3.2" fill="#1c7ed6"/>
+<circle cx="440" cy="184" r="3.2" fill="#e8590c"/>
+<circle cx="390" cy="115" r="3.2" fill="#1c7ed6"/>
+<circle cx="375" cy="184" r="3.2" fill="#e8590c"/>
+<path d="M505 422 H523.9 Q547.12 422 559 440 Q547.12 458 523.9 458 H505 Q517.96 440 505 422 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M498 422 Q510.96 440 498 458" fill="none" stroke="#212529" stroke-width="1.7"/>
+<path d="M605 413 H623.9 Q647.12 413 659 431 Q647.12 449 623.9 449 H605 Q617.96 431 605 413 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M598 413 Q610.96 431 598 449" fill="none" stroke="#212529" stroke-width="1.7"/>
+<path d="M610 482 H646 A18 18 0 0 1 646 518 H610 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M505 542 H541 A18 18 0 0 1 541 578 H505 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M705 512 H723.9 Q747.12 512 759 530 Q747.12 548 723.9 548 H705 Q717.96 530 705 512 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="390,115 390,431 502.86,431" fill="none" stroke="#1c7ed6" stroke-width="1.6"/>
+<polyline points="375,184 375,449 502.86,449" fill="none" stroke="#e8590c" stroke-width="1.6"/>
+<polyline points="20,310 405,310 405,408 582,408 582,422 602.86,422" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="559,440 602.86,440" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="582,422 582,491 610,491" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="582" cy="422" r="3.2" fill="#212529"/>
+<polyline points="569,440 569,509 610,509" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="569" cy="440" r="3.2" fill="#212529"/>
+<polyline points="462,431 462,551 505,551" fill="none" stroke="#1c7ed6" stroke-width="1.6"/>
+<circle cx="462" cy="431" r="3.2" fill="#1c7ed6"/>
+<polyline points="446,449 446,569 505,569" fill="none" stroke="#e8590c" stroke-width="1.6"/>
+<circle cx="446" cy="449" r="3.2" fill="#e8590c"/>
+<polyline points="664,500 685,500 685,521 709.86,521" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="559,560 685,560 685,539 709.86,539" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="759,530 950,530" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="900" y="520" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Carry Out</text>
+<path d="M725 97 H761 A18 18 0 0 1 761 133 H725 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M725 157 H761 A18 18 0 0 1 761 193 H725 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M725 217 H761 A18 18 0 0 1 761 253 H725 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M725 277 H761 A18 18 0 0 1 761 313 H725 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="516,115 605,115 605,106 725,106" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="529,175 614,175 614,166 725,166" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="529,245 623,245 623,226 725,226" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="659,431 680,431 680,286 725,286" fill="none" stroke="#212529" stroke-width="1.6"/>
+<path d="M860 173 H878.9 Q902.12 173 914 205 Q902.12 237 878.9 237 H860 Q872.96 205 860 173 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="779,115 828,115 828,181 862.835,181" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="779,175 812,175 812,197 866.075,197" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="779,235 812,235 812,213 866.075,213" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="779,295 828,295 828,229 862.835,229" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="914,205 960,205" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="940" y="195" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Output</text>
+<path d="M240 350 H274 A20 20 0 0 1 274 390 H240 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<text x="265.92" y="373.96" font-size="11" text-anchor="middle" fill="#212529">00</text>
+<path d="M240 410 H274 A20 20 0 0 1 274 450 H240 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<text x="265.92" y="433.96" font-size="11" text-anchor="middle" fill="#212529">01</text>
+<path d="M240 470 H274 A20 20 0 0 1 274 510 H240 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<text x="265.92" y="493.96" font-size="11" text-anchor="middle" fill="#212529">10</text>
+<path d="M240 530 H274 A20 20 0 0 1 274 570 H240 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<text x="265.92" y="553.96" font-size="11" text-anchor="middle" fill="#212529">11</text>
+<polygon points="132,348 132,372 158,360" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="162.5" cy="360" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polygon points="168,388 168,412 194,400" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="198.5" cy="400" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<text x="60" y="365" font-size="14" text-anchor="end" fill="#7048e8" font-weight="700">F₀</text>
+<text x="60" y="405" font-size="14" text-anchor="end" fill="#7048e8" font-weight="700">F₁</text>
+<polyline points="68,360 132,360" fill="none" stroke="#7048e8" stroke-width="1.6"/>
+<polyline points="68,400 168,400" fill="none" stroke="#7048e8" stroke-width="1.6"/>
+<polyline points="167,360 240,360" fill="none" stroke="#7048e8" stroke-width="1.6"/>
+<polyline points="203,400 212,400 212,380 240,380" fill="none" stroke="#7048e8" stroke-width="1.6"/>
+<polyline points="225,360 225,420 240,420" fill="none" stroke="#7048e8" stroke-width="1.6"/>
+<circle cx="225" cy="360" r="3.2" fill="#7048e8"/>
+<polyline points="212,400 212,500 240,500" fill="none" stroke="#7048e8" stroke-width="1.6"/>
+<circle cx="212" cy="400" r="3.2" fill="#7048e8"/>
+<polyline points="152,400 152,560 240,560" fill="none" stroke="#7048e8" stroke-width="1.6"/>
+<circle cx="152" cy="400" r="3.2" fill="#7048e8"/>
+<polyline points="152,440 240,440" fill="none" stroke="#7048e8" stroke-width="1.6"/>
+<circle cx="152" cy="440" r="3.2" fill="#7048e8"/>
+<polyline points="116,360 116,540 240,540" fill="none" stroke="#7048e8" stroke-width="1.6"/>
+<circle cx="116" cy="360" r="3.2" fill="#7048e8"/>
+<polyline points="116,480 240,480" fill="none" stroke="#7048e8" stroke-width="1.6"/>
+<circle cx="116" cy="480" r="3.2" fill="#7048e8"/>
+<polyline points="294,370 322,370 322,330 638,330 638,124 725,124" fill="none" stroke="#7048e8" stroke-width="1.6"/>
+<polyline points="294,430 333,430 333,345 648,345 648,184 725,184" fill="none" stroke="#7048e8" stroke-width="1.6"/>
+<polyline points="294,490 344,490 344,360 658,360 658,244 725,244" fill="none" stroke="#7048e8" stroke-width="1.6"/>
+<polyline points="294,550 355,550 355,375 668,375 668,304 725,304" fill="none" stroke="#7048e8" stroke-width="1.6"/>
+<rect x="40" y="650" width="80" height="24" fill="#7048e8" fill-opacity=".18" stroke="#7048e8" stroke-width="1"/>
+<text x="80" y="666.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">F₀F₁</text>
+<rect x="120" y="650" width="150" height="24" fill="#7048e8" fill-opacity=".18" stroke="#7048e8" stroke-width="1"/>
+<text x="195" y="666.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">출력</text>
+<rect x="270" y="650" width="190" height="24" fill="#7048e8" fill-opacity=".18" stroke="#7048e8" stroke-width="1"/>
+<text x="365" y="666.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A=1, B=0, Cin=0일 때</text>
+<rect x="40" y="674" width="80" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="690.5" font-size="12.5" text-anchor="middle" fill="#212529">00</text>
+<rect x="120" y="674" width="150" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="195" y="690.5" font-size="12.5" text-anchor="middle" fill="#212529">NOT A</text>
+<rect x="270" y="674" width="190" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="365" y="690.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="40" y="698" width="80" height="24" fill="#f3f0ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="714.5" font-size="12.5" text-anchor="middle" fill="#7048e8" font-weight="700">01</text>
+<rect x="120" y="698" width="150" height="24" fill="#f3f0ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="195" y="714.5" font-size="12.5" text-anchor="middle" fill="#7048e8" font-weight="700">A OR B</text>
+<rect x="270" y="698" width="190" height="24" fill="#f3f0ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="365" y="714.5" font-size="12.5" text-anchor="middle" fill="#7048e8" font-weight="700">1</text>
+<rect x="40" y="722" width="80" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="738.5" font-size="12.5" text-anchor="middle" fill="#212529">10</text>
+<rect x="120" y="722" width="150" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="195" y="738.5" font-size="12.5" text-anchor="middle" fill="#212529">A AND B</text>
+<rect x="270" y="722" width="190" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="365" y="738.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="40" y="746" width="80" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="762.5" font-size="12.5" text-anchor="middle" fill="#212529">11</text>
+<rect x="120" y="746" width="150" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="195" y="762.5" font-size="12.5" text-anchor="middle" fill="#212529">A + B (+ Cin)</text>
+<rect x="270" y="746" width="190" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="365" y="762.5" font-size="12.5" text-anchor="middle" fill="#212529">합 1, 자리올림 0</text>
+<text x="520" y="654" font-size="13.5" text-anchor="start" fill="#212529" font-weight="700">명령어 = 연산 코드 + 데이터</text>
+<rect x="520" y="668" width="90" height="34" rx="0" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="565" y="690.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">01</text>
+<text x="565" y="720" font-size="12" text-anchor="middle" fill="#495057">F₀F₁ (OR)</text>
+<rect x="610" y="668" width="70" height="34" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="645" y="690.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="645" y="720" font-size="12" text-anchor="middle" fill="#495057">A</text>
+<rect x="680" y="668" width="70" height="34" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="715" y="690.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="715" y="720" font-size="12" text-anchor="middle" fill="#495057">B</text>
+<text x="770" y="690" font-size="13.5" text-anchor="start" fill="#212529" font-weight="700">→ 출력 = 1 OR 0 = 1</text>
+<text x="520" y="752" font-size="12.5" text-anchor="start" fill="#495057">두 선이 교차해도 점이 없으면 연결되지 않은 것이다</text>
+</svg>

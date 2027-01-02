@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 660" width="940" height="660" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>8086 회전 연산과 시프트 연산</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">8086 회전 연산과 시프트 연산</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">실행 전 값이 1011 0011, CF = 0일 때 1비트 이동한 결과이다</text>
+<rect x="15" y="70" width="448" height="186" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="477" y="70" width="448" height="186" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="15" y="266" width="448" height="186" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="477" y="266" width="448" height="186" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="15" y="462" width="448" height="186" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="477" y="462" width="448" height="186" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="29" y="92" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">ROL</text>
+<text x="77" y="92" font-size="12.5" text-anchor="start" fill="#212529">왼쪽 회전: MSB가 LSB로 들어간다</text>
+<rect x="135" y="140" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="149" y="158.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="163" y="140" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="177" y="158.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="191" y="140" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="205" y="158.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="219" y="140" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="233" y="158.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="247" y="140" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="261" y="158.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="275" y="140" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="289" y="158.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="303" y="140" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="317" y="158.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="331" y="140" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="345" y="158.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="65" y="140" width="30" height="28" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="80" y="158.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="80" y="133" font-size="11.5" text-anchor="middle" fill="#495057" font-weight="700">CF</text>
+<text x="29" y="159" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">전</text>
+<polyline points="135,154 95,154" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<polyline points="117,154 117,184 377,184 377,154" fill="none" stroke="#e03131" stroke-width="1.8"/>
+<polyline points="377,154 359,154" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<circle cx="117" cy="154" r="3.2" fill="#e03131"/>
+<rect x="135" y="202" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="149" y="220.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="163" y="202" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="177" y="220.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="191" y="202" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="205" y="220.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="219" y="202" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="233" y="220.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="247" y="202" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="261" y="220.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="275" y="202" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="289" y="220.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="303" y="202" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="317" y="220.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="331" y="202" width="28" height="28" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.1"/>
+<text x="345" y="220.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="65" y="202" width="30" height="28" rx="0" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="80" y="220.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="29" y="221" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">후</text>
+<text x="239" y="248" font-size="12" text-anchor="middle" fill="#495057">179 → 103, CF = 1</text>
+<text x="491" y="92" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">ROR</text>
+<text x="539" y="92" font-size="12.5" text-anchor="start" fill="#212529">오른쪽 회전: LSB가 MSB로 들어간다</text>
+<rect x="567" y="140" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="581" y="158.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="595" y="140" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="609" y="158.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="623" y="140" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="637" y="158.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="651" y="140" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="665" y="158.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="679" y="140" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="693" y="158.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="707" y="140" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="721" y="158.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="735" y="140" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="749" y="158.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="763" y="140" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="777" y="158.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="845" y="140" width="30" height="28" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="860" y="158.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="860" y="133" font-size="11.5" text-anchor="middle" fill="#495057" font-weight="700">CF</text>
+<text x="491" y="159" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">전</text>
+<polyline points="791,154 845,154" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<polyline points="809,154 809,184 549,184 549,154" fill="none" stroke="#e03131" stroke-width="1.8"/>
+<polyline points="549,154 567,154" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<circle cx="809" cy="154" r="3.2" fill="#e03131"/>
+<rect x="567" y="202" width="28" height="28" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.1"/>
+<text x="581" y="220.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="595" y="202" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="609" y="220.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="623" y="202" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="637" y="220.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="651" y="202" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="665" y="220.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="679" y="202" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="693" y="220.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="707" y="202" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="721" y="220.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="735" y="202" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="749" y="220.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="763" y="202" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="777" y="220.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="845" y="202" width="30" height="28" rx="0" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="860" y="220.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="491" y="221" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">후</text>
+<text x="701" y="248" font-size="12" text-anchor="middle" fill="#495057">179 → 217, CF = 1</text>
+<text x="29" y="288" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">RCL</text>
+<text x="77" y="288" font-size="12.5" text-anchor="start" fill="#212529">CF를 포함한 왼쪽 회전: CF가 LSB로 들어간다</text>
+<rect x="135" y="336" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="149" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="163" y="336" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="177" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="191" y="336" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="205" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="219" y="336" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="233" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="247" y="336" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="261" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="275" y="336" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="289" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="303" y="336" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="317" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="331" y="336" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="345" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="65" y="336" width="30" height="28" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="80" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="80" y="329" font-size="11.5" text-anchor="middle" fill="#495057" font-weight="700">CF</text>
+<text x="29" y="355" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">전</text>
+<polyline points="135,350 95,350" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<polyline points="80,364 80,380 377,380 377,350" fill="none" stroke="#e03131" stroke-width="1.8"/>
+<polyline points="377,350 359,350" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<rect x="135" y="398" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="149" y="416.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="163" y="398" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="177" y="416.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="191" y="398" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="205" y="416.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="219" y="398" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="233" y="416.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="247" y="398" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="261" y="416.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="275" y="398" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="289" y="416.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="303" y="398" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="317" y="416.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="331" y="398" width="28" height="28" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.1"/>
+<text x="345" y="416.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="65" y="398" width="30" height="28" rx="0" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="80" y="416.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="29" y="417" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">후</text>
+<text x="239" y="444" font-size="12" text-anchor="middle" fill="#495057">179 → 102, CF = 1</text>
+<text x="491" y="288" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">RCR</text>
+<text x="539" y="288" font-size="12.5" text-anchor="start" fill="#212529">CF를 포함한 오른쪽 회전: CF가 MSB로 들어간다</text>
+<rect x="567" y="336" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="581" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="595" y="336" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="609" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="623" y="336" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="637" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="651" y="336" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="665" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="679" y="336" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="693" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="707" y="336" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="721" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="735" y="336" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="749" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="763" y="336" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="777" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="845" y="336" width="30" height="28" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="860" y="354.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="860" y="329" font-size="11.5" text-anchor="middle" fill="#495057" font-weight="700">CF</text>
+<text x="491" y="355" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">전</text>
+<polyline points="791,350 845,350" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<polyline points="860,364 860,380 549,380 549,350" fill="none" stroke="#e03131" stroke-width="1.8"/>
+<polyline points="549,350 567,350" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<rect x="567" y="398" width="28" height="28" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.1"/>
+<text x="581" y="416.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="595" y="398" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="609" y="416.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="623" y="398" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="637" y="416.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="651" y="398" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="665" y="416.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="679" y="398" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="693" y="416.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="707" y="398" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="721" y="416.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="735" y="398" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="749" y="416.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="763" y="398" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="777" y="416.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="845" y="398" width="30" height="28" rx="0" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="860" y="416.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="491" y="417" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">후</text>
+<text x="701" y="444" font-size="12" text-anchor="middle" fill="#495057">179 → 89, CF = 1</text>
+<text x="29" y="484" font-size="14" text-anchor="start" fill="#e8590c" font-weight="700">SHL</text>
+<text x="77" y="484" font-size="12.5" text-anchor="start" fill="#212529">왼쪽 이동: LSB에 0을 채운다 (× 2)</text>
+<rect x="135" y="532" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="149" y="550.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="163" y="532" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="177" y="550.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="191" y="532" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="205" y="550.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="219" y="532" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="233" y="550.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="247" y="532" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="261" y="550.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="275" y="532" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="289" y="550.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="303" y="532" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="317" y="550.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="331" y="532" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="345" y="550.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="65" y="532" width="30" height="28" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="80" y="550.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="80" y="525" font-size="11.5" text-anchor="middle" fill="#495057" font-weight="700">CF</text>
+<text x="29" y="551" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">전</text>
+<polyline points="135,546 95,546" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<polyline points="393,546 359,546" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<text x="403" y="551" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">0</text>
+<rect x="135" y="594" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="149" y="612.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="163" y="594" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="177" y="612.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="191" y="594" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="205" y="612.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="219" y="594" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="233" y="612.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="247" y="594" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="261" y="612.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="275" y="594" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="289" y="612.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="303" y="594" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="317" y="612.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="331" y="594" width="28" height="28" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.1"/>
+<text x="345" y="612.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="65" y="594" width="30" height="28" rx="0" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="80" y="612.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="29" y="613" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">후</text>
+<text x="239" y="640" font-size="12" text-anchor="middle" fill="#495057">179 → 102, CF = 1 (179 × 2 = 358 = 256 + 102)</text>
+<text x="491" y="484" font-size="14" text-anchor="start" fill="#e8590c" font-weight="700">SHR</text>
+<text x="539" y="484" font-size="12.5" text-anchor="start" fill="#212529">오른쪽 이동: MSB에 0을 채운다 (부호 없는 ÷ 2)</text>
+<rect x="567" y="532" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="581" y="550.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="595" y="532" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="609" y="550.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="623" y="532" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="637" y="550.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="651" y="532" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="665" y="550.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="679" y="532" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="693" y="550.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="707" y="532" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="721" y="550.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="735" y="532" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="749" y="550.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="763" y="532" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="777" y="550.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="845" y="532" width="30" height="28" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="860" y="550.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="860" y="525" font-size="11.5" text-anchor="middle" fill="#495057" font-weight="700">CF</text>
+<text x="491" y="551" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">전</text>
+<polyline points="791,546 845,546" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<polyline points="533,546 567,546" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<text x="525" y="551" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">0</text>
+<rect x="567" y="594" width="28" height="28" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.1"/>
+<text x="581" y="612.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="595" y="594" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="609" y="612.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="623" y="594" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="637" y="612.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="651" y="594" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="665" y="612.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="679" y="594" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="693" y="612.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="707" y="594" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="721" y="612.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="735" y="594" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="749" y="612.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="763" y="594" width="28" height="28" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="777" y="612.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="845" y="594" width="30" height="28" rx="0" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="860" y="612.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="491" y="613" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">후</text>
+<text x="701" y="640" font-size="12" text-anchor="middle" fill="#495057">179 → 89, CF = 1</text>
+</svg>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="900" height="370" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>DRAM과 SRAM의 비교</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">DRAM과 SRAM의 비교</text>
+<text x="450" y="51" text-anchor="middle" font-size="12.5" fill="#495057">DRAM은 용량, SRAM은 속도가 강점이다</text>
+<rect x="30" y="84" width="160" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="110" y="103.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">구분</text>
+<rect x="190" y="84" width="340" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="360" y="103.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">DRAM(Dynamic RAM)</text>
+<rect x="530" y="84" width="340" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="700" y="103.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">SRAM(Static RAM)</text>
+<rect x="30" y="114" width="160" height="30" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="110" y="133.68" font-size="13" text-anchor="middle" fill="#212529">저장 소자</text>
+<rect x="190" y="114" width="340" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="360" y="133.68" font-size="13" text-anchor="middle" fill="#212529">커패시터(전하 유무)</text>
+<rect x="530" y="114" width="340" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="700" y="133.68" font-size="13" text-anchor="middle" fill="#212529">플립플롭</text>
+<rect x="30" y="144" width="160" height="30" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="110" y="163.68" font-size="13" text-anchor="middle" fill="#212529">1비트 구성</text>
+<rect x="190" y="144" width="340" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="360" y="163.68" font-size="13" text-anchor="middle" fill="#212529">트랜지스터 1개 + 커패시터 1개</text>
+<rect x="530" y="144" width="340" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="700" y="163.68" font-size="13" text-anchor="middle" fill="#212529">트랜지스터 4~6개</text>
+<rect x="30" y="174" width="160" height="30" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="110" y="193.68" font-size="13" text-anchor="middle" fill="#212529">재충전(Refresh)</text>
+<rect x="190" y="174" width="340" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="360" y="193.68" font-size="13" text-anchor="middle" fill="#212529">필요(방전 현상)</text>
+<rect x="530" y="174" width="340" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="700" y="193.68" font-size="13" text-anchor="middle" fill="#212529">불필요(전원이 있는 동안 유지)</text>
+<rect x="30" y="204" width="160" height="30" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="110" y="223.68" font-size="13" text-anchor="middle" fill="#212529">집적도</text>
+<rect x="190" y="204" width="340" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="360" y="223.68" font-size="13" text-anchor="middle" fill="#212529">높음</text>
+<rect x="530" y="204" width="340" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="700" y="223.68" font-size="13" text-anchor="middle" fill="#212529">낮음</text>
+<rect x="30" y="234" width="160" height="30" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="110" y="253.68" font-size="13" text-anchor="middle" fill="#212529">속도</text>
+<rect x="190" y="234" width="340" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="360" y="253.68" font-size="13" text-anchor="middle" fill="#212529">느림</text>
+<rect x="530" y="234" width="340" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="700" y="253.68" font-size="13" text-anchor="middle" fill="#212529">빠름(DRAM의 5배 이상)</text>
+<rect x="30" y="264" width="160" height="30" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="110" y="283.68" font-size="13" text-anchor="middle" fill="#212529">가격</text>
+<rect x="190" y="264" width="340" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="360" y="283.68" font-size="13" text-anchor="middle" fill="#212529">낮음</text>
+<rect x="530" y="264" width="340" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="700" y="283.68" font-size="13" text-anchor="middle" fill="#212529">높음</text>
+<rect x="30" y="294" width="160" height="30" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="110" y="313.68" font-size="13" text-anchor="middle" fill="#212529">용도</text>
+<rect x="190" y="294" width="340" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="360" y="313.68" font-size="13" text-anchor="middle" fill="#212529">주기억장치</text>
+<rect x="530" y="294" width="340" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="700" y="313.68" font-size="13" text-anchor="middle" fill="#212529">캐시 메모리</text>
+<rect x="30" y="324" width="160" height="30" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="110" y="343.68" font-size="13" text-anchor="middle" fill="#212529">휘발성</text>
+<rect x="190" y="324" width="340" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="360" y="343.68" font-size="13" text-anchor="middle" fill="#212529">휘발성</text>
+<rect x="530" y="324" width="340" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="700" y="343.68" font-size="13" text-anchor="middle" fill="#212529">휘발성</text>
+</svg>

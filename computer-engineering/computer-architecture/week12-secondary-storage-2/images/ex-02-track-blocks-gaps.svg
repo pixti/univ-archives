@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 420" width="940" height="420" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>트랙 위의 블록과 갭</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">트랙 위의 블록과 갭</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">블록 B = 512바이트, 블록 사이의 갭 G = 128바이트, 트랙당 블록 20개</text>
+<text x="30" y="88" font-size="13" text-anchor="start" fill="#212529" font-weight="700">트랙 한 바퀴를 펼친 모습(실제 비율)</text>
+<rect x="30" y="100" width="35.2" height="46" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="47.6" y="127.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="65.2" y="100" width="8.8" height="46" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="74" y="100" width="35.2" height="46" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="91.6" y="127.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">2</text>
+<rect x="109.2" y="100" width="8.8" height="46" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="118" y="100" width="35.2" height="46" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="135.6" y="127.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">3</text>
+<rect x="153.2" y="100" width="8.8" height="46" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="162" y="100" width="35.2" height="46" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="179.6" y="127.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">4</text>
+<rect x="197.2" y="100" width="8.8" height="46" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="206" y="100" width="35.2" height="46" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="223.6" y="127.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">5</text>
+<rect x="241.2" y="100" width="8.8" height="46" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="250" y="100" width="35.2" height="46" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="267.6" y="127.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">6</text>
+<rect x="285.2" y="100" width="8.8" height="46" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="294" y="100" width="35.2" height="46" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="311.6" y="127.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">7</text>
+<rect x="329.2" y="100" width="8.8" height="46" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="338" y="100" width="35.2" height="46" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="355.6" y="127.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">8</text>
+<rect x="373.2" y="100" width="8.8" height="46" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="382" y="100" width="35.2" height="46" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="399.6" y="127.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">9</text>
+<rect x="417.2" y="100" width="8.8" height="46" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="426" y="100" width="35.2" height="46" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="443.6" y="127.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">10</text>
+<rect x="461.2" y="100" width="8.8" height="46" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="470" y="100" width="35.2" height="46" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="487.6" y="127.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">11</text>
+<rect x="505.2" y="100" width="8.8" height="46" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="514" y="100" width="35.2" height="46" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="531.6" y="127.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">12</text>
+<rect x="549.2" y="100" width="8.8" height="46" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="558" y="100" width="35.2" height="46" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="575.6" y="127.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">13</text>
+<rect x="593.2" y="100" width="8.8" height="46" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="602" y="100" width="35.2" height="46" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="619.6" y="127.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">14</text>
+<rect x="637.2" y="100" width="8.8" height="46" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="646" y="100" width="35.2" height="46" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="663.6" y="127.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">15</text>
+<rect x="681.2" y="100" width="8.8" height="46" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="690" y="100" width="35.2" height="46" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="707.6" y="127.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">16</text>
+<rect x="725.2" y="100" width="8.8" height="46" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="734" y="100" width="35.2" height="46" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="751.6" y="127.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">17</text>
+<rect x="769.2" y="100" width="8.8" height="46" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="778" y="100" width="35.2" height="46" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="795.6" y="127.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">18</text>
+<rect x="813.2" y="100" width="8.8" height="46" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="822" y="100" width="35.2" height="46" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="839.6" y="127.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">19</text>
+<rect x="857.2" y="100" width="8.8" height="46" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="866" y="100" width="35.2" height="46" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="883.6" y="127.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">20</text>
+<rect x="901.2" y="100" width="8.8" height="46" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<polyline points="30,146 150,190" fill="none" stroke="#495057" stroke-width="1" stroke-dasharray="6 4"/>
+<polyline points="74,146 790,190" fill="none" stroke="#495057" stroke-width="1" stroke-dasharray="6 4"/>
+<rect x="150" y="190" width="512" height="56" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="406" y="223.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">블록 512바이트 (실제 데이터)</text>
+<rect x="662" y="190" width="128" height="56" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="726" y="222.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">갭 128바이트</text>
+<polyline points="152,262 788,262" fill="none" stroke="#495057" stroke-width="1.6" marker-end="url(#a495057)" marker-start="url(#a495057)"/>
+<text x="470" y="280" font-size="13" text-anchor="middle" fill="#212529">블록 하나가 차지하는 길이 B + G = 640바이트</text>
+<rect x="70" y="306" width="200" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="170" y="324.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">구분</text>
+<rect x="270" y="306" width="240" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="390" y="324.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">계산</text>
+<rect x="510" y="306" width="210" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="615" y="324.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">트랙 용량</text>
+<rect x="720" y="306" width="150" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="795" y="324.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">비율</text>
+<rect x="70" y="334" width="200" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="170" y="352.68" font-size="13" text-anchor="middle" fill="#212529">총 용량(갭 포함)</text>
+<rect x="270" y="334" width="240" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="390" y="352.68" font-size="13" text-anchor="middle" fill="#212529">20 × (512 + 128)</text>
+<rect x="510" y="334" width="210" height="28" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="615" y="352.68" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">12,800바이트</text>
+<rect x="720" y="334" width="150" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="795" y="352.68" font-size="13" text-anchor="middle" fill="#212529">100%</text>
+<rect x="70" y="362" width="200" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="170" y="380.68" font-size="13" text-anchor="middle" fill="#212529">유효 용량(갭 제외)</text>
+<rect x="270" y="362" width="240" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="390" y="380.68" font-size="13" text-anchor="middle" fill="#212529">20 × 512</text>
+<rect x="510" y="362" width="210" height="28" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="615" y="380.68" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">10,240바이트</text>
+<rect x="720" y="362" width="150" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="795" y="380.68" font-size="13" text-anchor="middle" fill="#212529">80%</text>
+<text x="470" y="410" font-size="12.5" text-anchor="middle" fill="#212529">갭은 블록의 경계와 제어 정보에 쓰여 데이터를 담지 못한다.</text>
+</svg>

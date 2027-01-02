@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 420" width="940" height="420" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>직렬 전송과 병렬 전송</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">직렬 전송과 병렬 전송</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">8비트 문자 'A'(0100 0001)를 보내는 두 방법</text>
+<rect x="20" y="74" width="440" height="326" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="480" y="74" width="440" height="326" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="34" y="96" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">직렬 (Serial): RS-232C, USB, PCIe</text>
+<text x="494" y="96" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">병렬 (Parallel): 프린터 포트, PCI</text>
+<rect x="36" y="150" width="70" height="70" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="71" y="190.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">송신</text>
+<rect x="374" y="150" width="70" height="70" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="409" y="190.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">수신</text>
+<polyline points="106,206 372,206" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="118" y="160" width="26" height="30" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="131" y="179.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="131" y="150" font-size="11" text-anchor="middle" fill="#495057">t8</text>
+<rect x="148" y="160" width="26" height="30" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="161" y="179.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="161" y="150" font-size="11" text-anchor="middle" fill="#495057">t7</text>
+<rect x="178" y="160" width="26" height="30" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="191" y="179.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="191" y="150" font-size="11" text-anchor="middle" fill="#495057">t6</text>
+<rect x="208" y="160" width="26" height="30" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="221" y="179.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="221" y="150" font-size="11" text-anchor="middle" fill="#495057">t5</text>
+<rect x="238" y="160" width="26" height="30" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="251" y="179.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="251" y="150" font-size="11" text-anchor="middle" fill="#495057">t4</text>
+<rect x="268" y="160" width="26" height="30" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="281" y="179.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="281" y="150" font-size="11" text-anchor="middle" fill="#495057">t3</text>
+<rect x="298" y="160" width="26" height="30" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="311" y="179.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="311" y="150" font-size="11" text-anchor="middle" fill="#495057">t2</text>
+<rect x="328" y="160" width="26" height="30" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="341" y="179.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="341" y="150" font-size="11" text-anchor="middle" fill="#495057">t1</text>
+<text x="240" y="238" font-size="12.5" text-anchor="middle" fill="#212529">낮은 자리 비트(t1)부터 한 번에 1비트씩 보낸다</text>
+<polyline points="566,116 834,116" fill="none" stroke="#495057" stroke-width="1"/>
+<rect x="686" y="108" width="28" height="16" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="700" y="120.14" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="578" y="113" font-size="11" text-anchor="start" fill="#495057">D7</text>
+<polyline points="714,116 832,116" fill="none" stroke="#495057" stroke-width="1" marker-end="url(#a495057)"/>
+<polyline points="566,134 834,134" fill="none" stroke="#495057" stroke-width="1"/>
+<rect x="686" y="126" width="28" height="16" rx="2" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="700" y="138.14" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="578" y="131" font-size="11" text-anchor="start" fill="#495057">D6</text>
+<polyline points="714,134 832,134" fill="none" stroke="#495057" stroke-width="1" marker-end="url(#a495057)"/>
+<polyline points="566,152 834,152" fill="none" stroke="#495057" stroke-width="1"/>
+<rect x="686" y="144" width="28" height="16" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="700" y="156.14" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="578" y="149" font-size="11" text-anchor="start" fill="#495057">D5</text>
+<polyline points="714,152 832,152" fill="none" stroke="#495057" stroke-width="1" marker-end="url(#a495057)"/>
+<polyline points="566,170 834,170" fill="none" stroke="#495057" stroke-width="1"/>
+<rect x="686" y="162" width="28" height="16" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="700" y="174.14" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="578" y="167" font-size="11" text-anchor="start" fill="#495057">D4</text>
+<polyline points="714,170 832,170" fill="none" stroke="#495057" stroke-width="1" marker-end="url(#a495057)"/>
+<polyline points="566,188 834,188" fill="none" stroke="#495057" stroke-width="1"/>
+<rect x="686" y="180" width="28" height="16" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="700" y="192.14" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="578" y="185" font-size="11" text-anchor="start" fill="#495057">D3</text>
+<polyline points="714,188 832,188" fill="none" stroke="#495057" stroke-width="1" marker-end="url(#a495057)"/>
+<polyline points="566,206 834,206" fill="none" stroke="#495057" stroke-width="1"/>
+<rect x="686" y="198" width="28" height="16" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="700" y="210.14" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="578" y="203" font-size="11" text-anchor="start" fill="#495057">D2</text>
+<polyline points="714,206 832,206" fill="none" stroke="#495057" stroke-width="1" marker-end="url(#a495057)"/>
+<polyline points="566,224 834,224" fill="none" stroke="#495057" stroke-width="1"/>
+<rect x="686" y="216" width="28" height="16" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="700" y="228.14" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="578" y="221" font-size="11" text-anchor="start" fill="#495057">D1</text>
+<polyline points="714,224 832,224" fill="none" stroke="#495057" stroke-width="1" marker-end="url(#a495057)"/>
+<polyline points="566,242 834,242" fill="none" stroke="#495057" stroke-width="1"/>
+<rect x="686" y="234" width="28" height="16" rx="2" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="700" y="246.14" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="578" y="239" font-size="11" text-anchor="start" fill="#495057">D0</text>
+<polyline points="714,242 832,242" fill="none" stroke="#495057" stroke-width="1" marker-end="url(#a495057)"/>
+<rect x="496" y="106" width="70" height="148" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="531" y="185.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">송신</text>
+<rect x="834" y="106" width="70" height="148" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="869" y="185.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">수신</text>
+<text x="240" y="288" font-size="13" text-anchor="middle" fill="#212529">신호선 1개로 8번에 나누어 보낸다</text>
+<text x="240" y="313" font-size="13" text-anchor="middle" fill="#212529">선이 적어 먼 거리에 유리하고 값이 싸다</text>
+<text x="240" y="338" font-size="13" text-anchor="middle" fill="#212529">클럭을 매우 높일 수 있어</text>
+<text x="240" y="363" font-size="13" text-anchor="middle" fill="#212529">오늘날 고속 인터페이스는 대부분 직렬이다</text>
+<text x="700" y="288" font-size="13" text-anchor="middle" fill="#212529">신호선 8개로 한 번에 8비트를 보낸다</text>
+<text x="700" y="313" font-size="13" text-anchor="middle" fill="#212529">같은 클럭이면 직렬보다 8배 빠르다</text>
+<text x="700" y="338" font-size="13" text-anchor="middle" fill="#212529">선마다 도착 시각이 어긋나(스큐)</text>
+<text x="700" y="363" font-size="13" text-anchor="middle" fill="#212529">클럭을 높이거나 거리를 늘리기 어렵다</text>
+</svg>

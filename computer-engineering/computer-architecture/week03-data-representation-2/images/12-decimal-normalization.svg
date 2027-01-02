@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>10진 실수의 정규화</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="460" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">10진 실수의 정규화</text>
+<text x="460" y="51" text-anchor="middle" font-size="12.5" fill="#495057">소수점을 첫 번째 유효숫자 바로 뒤로 옮기고 지수로 보정한다</text>
+<rect x="30" y="82" width="200" height="31" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="130" y="102.54" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">원래 표기</text>
+<rect x="230" y="82" width="260" height="31" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="360" y="102.54" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">소수점 이동</text>
+<rect x="490" y="82" width="290" height="31" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="635" y="102.54" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">정규화 표기</text>
+<rect x="780" y="82" width="110" height="31" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="835" y="102.54" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">지수</text>
+<rect x="30" y="113" width="200" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="130" y="133.54" font-size="14" text-anchor="middle" fill="#212529">3.141592</text>
+<rect x="230" y="113" width="260" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="360" y="133.54" font-size="14" text-anchor="middle" fill="#212529">이동 없음</text>
+<rect x="490" y="113" width="290" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="635" y="133.54" font-size="14" text-anchor="middle" fill="#212529">3.141592 × 10⁰</text>
+<rect x="780" y="113" width="110" height="31" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="835" y="133.54" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">0</text>
+<rect x="30" y="144" width="200" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="130" y="164.54" font-size="14" text-anchor="middle" fill="#212529">0.3141592</text>
+<rect x="230" y="144" width="260" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="360" y="164.54" font-size="14" text-anchor="middle" fill="#212529">오른쪽으로 1칸</text>
+<rect x="490" y="144" width="290" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="635" y="164.54" font-size="14" text-anchor="middle" fill="#212529">3.141592 × 10⁻¹</text>
+<rect x="780" y="144" width="110" height="31" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="835" y="164.54" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">-1</text>
+<rect x="30" y="175" width="200" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="130" y="195.54" font-size="14" text-anchor="middle" fill="#212529">31.41592</text>
+<rect x="230" y="175" width="260" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="360" y="195.54" font-size="14" text-anchor="middle" fill="#212529">왼쪽으로 1칸</text>
+<rect x="490" y="175" width="290" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="635" y="195.54" font-size="14" text-anchor="middle" fill="#212529">3.141592 × 10¹</text>
+<rect x="780" y="175" width="110" height="31" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="835" y="195.54" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<rect x="30" y="206" width="200" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="130" y="226.54" font-size="14" text-anchor="middle" fill="#212529">314.1592</text>
+<rect x="230" y="206" width="260" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="360" y="226.54" font-size="14" text-anchor="middle" fill="#212529">왼쪽으로 2칸</text>
+<rect x="490" y="206" width="290" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="635" y="226.54" font-size="14" text-anchor="middle" fill="#212529">3.141592 × 10²</text>
+<rect x="780" y="206" width="110" height="31" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="835" y="226.54" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">2</text>
+<text x="300" y="305" font-size="30" text-anchor="middle" fill="#1c7ed6" font-weight="700">5.566</text>
+<text x="430" y="305" font-size="24" text-anchor="middle" fill="#212529">×</text>
+<text x="480" y="305" font-size="30" text-anchor="middle" fill="#2f9e44" font-weight="700">10</text>
+<text x="510" y="287" font-size="18" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<text x="150" y="300" font-size="14" text-anchor="middle" fill="#1c7ed6" font-weight="700">가수 (Mantissa)</text>
+<polyline points="208,295 253.45,295" fill="none" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#a1c7ed6)"/>
+<text x="660" y="285" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">지수 (Exponent)</text>
+<polyline points="600,280 522,280" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<text x="480" y="363" font-size="14" text-anchor="middle" fill="#2f9e44" font-weight="700">기수 (Base, Radix)</text>
+<polyline points="480,345 480,313" fill="none" stroke="#2f9e44" stroke-width="1.8" marker-end="url(#a2f9e44)"/>
+<text x="283.25" y="363" font-size="14" text-anchor="middle" fill="#e8590c" font-weight="700">소수점</text>
+<polyline points="283.25,345 283.25,313" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)"/>
+<text x="460" y="400" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">일반형: ±M × B^(±E)  →  부호, 가수(M), 기수(B), 지수(E)로 구성</text>
+</svg>

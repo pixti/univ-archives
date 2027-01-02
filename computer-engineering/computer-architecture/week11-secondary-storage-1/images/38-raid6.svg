@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>RAID 6: 블록 단위 스트라이핑과 이중 분산 패리티</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="500" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">RAID 6: 블록 단위 스트라이핑과 이중 분산 패리티</text>
+<text x="500" y="51" text-anchor="middle" font-size="12.5" fill="#495057">줄마다 패리티를 두 개 두어 디스크 두 개가 동시에 고장 나도 복구한다</text>
+<path d="M460 85 V205 A42.0 9 0 0 0 544 205 V85" fill="#f8f9fa" fill-opacity="1" stroke="#868e96" stroke-width="1.5"/>
+<ellipse cx="502" cy="85" rx="42" ry="9" fill="#e9ecef" stroke="#868e96" stroke-width="1.5"/>
+<rect x="465" y="99" width="74" height="24" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="502" y="115.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A1</text>
+<rect x="465" y="126" width="74" height="24" rx="3" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.1"/>
+<text x="502" y="142.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">B1</text>
+<rect x="465" y="153" width="74" height="24" rx="3" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.1"/>
+<text x="502" y="169.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">C1</text>
+<rect x="465" y="180" width="74" height="24" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.1"/>
+<text x="502" y="196.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">Dpt</text>
+<text x="502" y="231" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">디스크 1</text>
+<path d="M566 85 V205 A42.0 9 0 0 0 650 205 V85" fill="#f8f9fa" fill-opacity="1" stroke="#868e96" stroke-width="1.5"/>
+<ellipse cx="608" cy="85" rx="42" ry="9" fill="#e9ecef" stroke="#868e96" stroke-width="1.5"/>
+<rect x="571" y="99" width="74" height="24" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="608" y="115.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A2</text>
+<rect x="571" y="126" width="74" height="24" rx="3" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.1"/>
+<text x="608" y="142.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">B2</text>
+<rect x="571" y="153" width="74" height="24" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.1"/>
+<text x="608" y="169.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">Cpt</text>
+<rect x="571" y="180" width="74" height="24" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.1"/>
+<text x="608" y="196.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">Dpt</text>
+<text x="608" y="231" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">디스크 2</text>
+<path d="M672 85 V205 A42.0 9 0 0 0 756 205 V85" fill="#f8f9fa" fill-opacity="1" stroke="#868e96" stroke-width="1.5"/>
+<ellipse cx="714" cy="85" rx="42" ry="9" fill="#e9ecef" stroke="#868e96" stroke-width="1.5"/>
+<rect x="677" y="99" width="74" height="24" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="714" y="115.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A3</text>
+<rect x="677" y="126" width="74" height="24" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.1"/>
+<text x="714" y="142.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">Bpt</text>
+<rect x="677" y="153" width="74" height="24" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.1"/>
+<text x="714" y="169.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">Cpt</text>
+<rect x="677" y="180" width="74" height="24" rx="3" fill="#fff9db" stroke="#f08c00" stroke-width="1.1"/>
+<text x="714" y="196.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">D1</text>
+<text x="714" y="231" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">디스크 3</text>
+<path d="M778 85 V205 A42.0 9 0 0 0 862 205 V85" fill="#f8f9fa" fill-opacity="1" stroke="#868e96" stroke-width="1.5"/>
+<ellipse cx="820" cy="85" rx="42" ry="9" fill="#e9ecef" stroke="#868e96" stroke-width="1.5"/>
+<rect x="783" y="99" width="74" height="24" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.1"/>
+<text x="820" y="115.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">Apt</text>
+<rect x="783" y="126" width="74" height="24" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.1"/>
+<text x="820" y="142.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">Bpt</text>
+<rect x="783" y="153" width="74" height="24" rx="3" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.1"/>
+<text x="820" y="169.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">C2</text>
+<rect x="783" y="180" width="74" height="24" rx="3" fill="#fff9db" stroke="#f08c00" stroke-width="1.1"/>
+<text x="820" y="196.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">D2</text>
+<text x="820" y="231" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">디스크 4</text>
+<path d="M884 85 V205 A42.0 9 0 0 0 968 205 V85" fill="#f8f9fa" fill-opacity="1" stroke="#868e96" stroke-width="1.5"/>
+<ellipse cx="926" cy="85" rx="42" ry="9" fill="#e9ecef" stroke="#868e96" stroke-width="1.5"/>
+<rect x="889" y="99" width="74" height="24" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.1"/>
+<text x="926" y="115.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">Apt</text>
+<rect x="889" y="126" width="74" height="24" rx="3" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.1"/>
+<text x="926" y="142.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">B3</text>
+<rect x="889" y="153" width="74" height="24" rx="3" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.1"/>
+<text x="926" y="169.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">C3</text>
+<rect x="889" y="180" width="74" height="24" rx="3" fill="#fff9db" stroke="#f08c00" stroke-width="1.1"/>
+<text x="926" y="196.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">D3</text>
+<text x="926" y="231" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">디스크 5</text>
+<text x="20" y="92" font-size="13" text-anchor="start" fill="#212529" font-weight="700">데이터 (블록)</text>
+<rect x="20" y="102" width="48" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="44" y="120.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">A1</text>
+<rect x="68" y="102" width="48" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="92" y="120.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">A2</text>
+<rect x="116" y="102" width="48" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="140" y="120.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">A3</text>
+<rect x="164" y="102" width="48" height="28" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.1"/>
+<text x="188" y="120.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">B1</text>
+<rect x="212" y="102" width="48" height="28" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.1"/>
+<text x="236" y="120.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">B2</text>
+<rect x="260" y="102" width="48" height="28" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.1"/>
+<text x="284" y="120.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">B3</text>
+<rect x="308" y="102" width="48" height="28" rx="0" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.1"/>
+<text x="332" y="120.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">C1</text>
+<rect x="356" y="102" width="48" height="28" rx="0" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.1"/>
+<text x="380" y="120.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">C2</text>
+<rect x="20" y="150" width="100" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="70" y="170.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">항목</text>
+<rect x="120" y="150" width="92" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="166" y="170.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">4개 (N = 4)</text>
+<rect x="212" y="150" width="126" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="275" y="170.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">5개, 그림 (N = 5)</text>
+<rect x="338" y="150" width="82" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="379" y="170.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">일반식</text>
+<rect x="20" y="182" width="100" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="70" y="202.5" font-size="12.5" text-anchor="middle" fill="#212529">최소 디스크</text>
+<rect x="120" y="182" width="92" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="166" y="202.5" font-size="12.5" text-anchor="middle" fill="#212529">4개</text>
+<rect x="212" y="182" width="126" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="275" y="202.5" font-size="12.5" text-anchor="middle" fill="#212529">4개</text>
+<rect x="338" y="182" width="82" height="32" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="379" y="202.5" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">4개</text>
+<rect x="20" y="214" width="100" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="70" y="234.5" font-size="12.5" text-anchor="middle" fill="#212529">용량 (1TB씩)</text>
+<rect x="120" y="214" width="92" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="166" y="234.5" font-size="12.5" text-anchor="middle" fill="#212529">2TB</text>
+<rect x="212" y="214" width="126" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="275" y="234.5" font-size="12.5" text-anchor="middle" fill="#212529">3TB</text>
+<rect x="338" y="214" width="82" height="32" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="379" y="234.5" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">N-2</text>
+<rect x="20" y="246" width="100" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="70" y="266.5" font-size="12.5" text-anchor="middle" fill="#212529">속도</text>
+<rect x="120" y="246" width="92" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="166" y="266.5" font-size="12.5" text-anchor="middle" fill="#212529">2배</text>
+<rect x="212" y="246" width="126" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="275" y="266.5" font-size="12.5" text-anchor="middle" fill="#212529">3배</text>
+<rect x="338" y="246" width="82" height="32" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="379" y="266.5" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">N-2</text>
+<rect x="20" y="278" width="100" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="70" y="298.5" font-size="12.5" text-anchor="middle" fill="#212529">고장 허용</text>
+<rect x="120" y="278" width="92" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="166" y="298.5" font-size="12.5" text-anchor="middle" fill="#212529">2개</text>
+<rect x="212" y="278" width="126" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="275" y="298.5" font-size="12.5" text-anchor="middle" fill="#212529">2개</text>
+<rect x="338" y="278" width="82" height="32" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="379" y="298.5" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">2개</text>
+<rect x="20" y="326" width="400" height="66.375" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="30" y="345.125" font-size="12.5" text-anchor="start" fill="#212529">한 줄의 두 패리티는 서로 다른 식으로 계산한다.</text>
+<text x="30" y="363.25" font-size="12.5" text-anchor="start" fill="#212529">그래서 미지수가 두 개(고장 2개)여도 풀 수 있다.</text>
+<text x="30" y="381.375" font-size="12.5" text-anchor="start" fill="#212529">RAID 5보다 용량을 더 쓰고 쓰기가 더 느리다.</text>
+</svg>

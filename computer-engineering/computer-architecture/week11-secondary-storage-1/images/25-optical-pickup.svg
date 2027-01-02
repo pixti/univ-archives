@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>광학 픽업의 구조와 빛의 경로</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">광학 픽업의 구조와 빛의 경로</text>
+<text x="450" y="51" text-anchor="middle" font-size="12.5" fill="#495057">레이저는 분리기에서 위로 꺾여 디스크에 닿고, 반사광은 분리기를 통과해 아래로 내려간다</text>
+<rect x="620" y="420" width="250" height="160" rx="10" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="190" y="76" width="280" height="16" rx="1" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="480" y="89" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">디스크 (Disc)</text>
+<ellipse cx="330" cy="150" rx="74" ry="13" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="236" y="136" width="18" height="28" rx="2" fill="#495057" stroke="#495057" stroke-width="1.5"/>
+<rect x="406" y="136" width="18" height="28" rx="2" fill="#495057" stroke="#495057" stroke-width="1.5"/>
+<text x="226" y="146" font-size="12" text-anchor="end" fill="#212529" font-weight="700">보이스 코일 모터와 스프링</text>
+<text x="226" y="163" font-size="11.5" text-anchor="end" fill="#495057">렌즈를 움직여 초점을 맞춤</text>
+<text x="436" y="154" font-size="12.5" text-anchor="start" fill="#1c7ed6" font-weight="700">대물렌즈 (Objective lens)</text>
+<ellipse cx="330" cy="226" rx="74" ry="10" fill="#d3f9d8" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="436" y="230" font-size="12.5" text-anchor="start" fill="#2f9e44" font-weight="700">콜리메이터 렌즈: 빛을 평행하게 만듦</text>
+<rect x="262" y="272" width="136" height="10" rx="0" fill="#2f9e44" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="262" y="282" width="136" height="110" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<polyline points="262,392 398,282" fill="none" stroke="#212529" stroke-width="2"/>
+<text x="412" y="282" font-size="12.5" text-anchor="start" fill="#2f9e44" font-weight="700">λ/4 판: 편광을 바꿈</text>
+<text x="412" y="326" font-size="12.5" text-anchor="start" fill="#1c7ed6" font-weight="700">편광 빔 분리기 (Polarization beam splitter)</text>
+<text x="412" y="345" font-size="12" text-anchor="start" fill="#495057">나가는 빛은 반사하고 돌아온 빛은 통과시킴</text>
+<rect x="64" y="314" width="62" height="46" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="95" y="333.665" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">레이저</text>
+<text x="95" y="348.615" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">다이오드</text>
+<rect x="186" y="300" width="12" height="74" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="192" y="392" font-size="12" text-anchor="middle" fill="#e8590c" font-weight="700">회절격자 (Grating)</text>
+<polyline points="126,337 186,337" fill="none" stroke="#e03131" stroke-width="2.4" marker-end="url(#ae03131)"/>
+<polyline points="198,337 322,337" fill="none" stroke="#e03131" stroke-width="2.4" marker-end="url(#ae03131)"/>
+<polyline points="322,337 322,238" fill="none" stroke="#e03131" stroke-width="2.4" marker-end="url(#ae03131)"/>
+<polyline points="322,216 322,166" fill="none" stroke="#e03131" stroke-width="2.4" marker-end="url(#ae03131)"/>
+<polyline points="322,138 329,94" fill="none" stroke="#e03131" stroke-width="2.4" marker-end="url(#ae03131)"/>
+<polyline points="333,94 342,138" fill="none" stroke="#1c7ed6" stroke-width="2.4" marker-end="url(#a1c7ed6)"/>
+<polyline points="342,162 342,215" fill="none" stroke="#1c7ed6" stroke-width="2.4" marker-end="url(#a1c7ed6)"/>
+<polyline points="342,236 342,438" fill="none" stroke="#1c7ed6" stroke-width="2.4" marker-end="url(#a1c7ed6)"/>
+<ellipse cx="330" cy="450" rx="70" ry="11" fill="#fff3bf" stroke="#f08c00" stroke-width="1.5"/>
+<text x="412" y="454" font-size="12.5" text-anchor="start" fill="#e8590c" font-weight="700">원통 렌즈 (Cylindrical lens)</text>
+<polyline points="342,461 334,530" fill="none" stroke="#1c7ed6" stroke-width="2.4" marker-end="url(#a1c7ed6)"/>
+<rect x="270" y="532" width="120" height="14" rx="0" fill="#e03131" stroke="#e03131" stroke-width="1.5"/>
+<rect x="262" y="546" width="136" height="24" rx="0" fill="#495057" stroke="#495057" stroke-width="1.5"/>
+<text x="330" y="562.32" font-size="12" text-anchor="middle" fill="#fff" font-weight="700">포토다이오드 IC</text>
+<text x="254" y="545" font-size="12" text-anchor="end" fill="#212529">반사광의 세기를</text>
+<text x="254" y="562" font-size="12" text-anchor="end" fill="#212529">전기 신호로 변환</text>
+<text x="634" y="442" font-size="13" text-anchor="start" fill="#868e96" font-weight="700">4분할 검출기</text>
+<rect x="640" y="456" width="34" height="92" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="657" y="507.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">E</text>
+<rect x="816" y="456" width="34" height="92" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="833" y="507.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">F</text>
+<rect x="692" y="456" width="53" height="46" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="718.5" y="484.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">C</text>
+<rect x="745" y="456" width="53" height="46" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="771.5" y="484.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">D</text>
+<rect x="692" y="502" width="53" height="46" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="718.5" y="530.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">B</text>
+<rect x="745" y="502" width="53" height="46" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="771.5" y="530.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">A</text>
+<text x="745" y="568" font-size="11.5" text-anchor="middle" fill="#495057">A~D: 신호와 초점, E·F: 트랙 이탈 검출</text>
+<polyline points="390,539 600,539 620,539" fill="none" stroke="#495057" stroke-width="1.3" stroke-dasharray="6 4"/>
+<polyline points="40,596 90,596" fill="none" stroke="#e03131" stroke-width="2.4" marker-end="url(#ae03131)"/>
+<text x="98" y="600" font-size="12.5" text-anchor="start" fill="#e03131" font-weight="700">디스크로 가는 빛</text>
+<polyline points="240,596 290,596" fill="none" stroke="#1c7ed6" stroke-width="2.4" marker-end="url(#a1c7ed6)"/>
+<text x="298" y="600" font-size="12.5" text-anchor="start" fill="#1c7ed6" font-weight="700">반사되어 돌아오는 빛</text>
+</svg>

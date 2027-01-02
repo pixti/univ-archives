@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 760" width="940" height="760" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>NAND만으로 구성한 논리 게이트</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">NAND만으로 구성한 논리 게이트</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">NAND는 범용 논리 게이트(Universal Gate)다</text>
+<rect x="20" y="68" width="445" height="110" rx="10" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="73.5,124 150,124" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="73.5,141 150,141" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="205,132.5 256.5,132.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<rect x="475" y="68" width="445" height="110" rx="10" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="528.5,132 590,132" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="590,132 590,123.5 605,123.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="590,132 590,140.5 605,140.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="660,132 711.5,132" fill="none" stroke="#495057" stroke-width="1.6"/>
+<rect x="20" y="188" width="445" height="110" rx="10" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="73.5,244 140,244" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="73.5,261 140,261" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="195,252.5 260,252.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="260,252.5 260,244 275,244" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="260,252.5 260,261 275,261" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="330,252.5 366.5,252.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<rect x="475" y="188" width="445" height="110" rx="10" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="528.5,252 580,252" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="580,252 580,243.5 595,243.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="580,252 580,260.5 595,260.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="650,252 715,252" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="715,252 715,243.5 730,243.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="715,252 715,260.5 730,260.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="785,252 821.5,252" fill="none" stroke="#495057" stroke-width="1.6"/>
+<rect x="20" y="308" width="445" height="160" rx="10" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="63.5,366 95,366" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="95,366 95,357.5 110,357.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="95,366 95,374.5 110,374.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="63.5,430 95,430" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="95,430 95,421.5 110,421.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="95,430 95,438.5 110,438.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="165,366 192,366 192,389.5 215,389.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="165,430 192,430 192,406.5 215,406.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="270,398 316.5,398" fill="none" stroke="#495057" stroke-width="1.6"/>
+<rect x="475" y="308" width="445" height="160" rx="10" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="518.5,366 550,366" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="550,366 550,357.5 565,357.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="550,366 550,374.5 565,374.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="518.5,430 550,430" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="550,430 550,421.5 565,421.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="550,430 550,438.5 565,438.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="620,366 647,366 647,389.5 670,389.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="620,430 647,430 647,406.5 670,406.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="725,398 770,398" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="770,398 770,389.5 785,389.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="770,398 770,406.5 785,406.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="840,398 856.5,398" fill="none" stroke="#495057" stroke-width="1.6"/>
+<rect x="20" y="478" width="445" height="190" rx="10" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="475" y="478" width="445" height="190" rx="10" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="63.5,564 104,564 104,575.5 130,575.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="63.5,604 104,604 104,592.5 130,592.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="63.5,564 82,564 82,535.5 240,535.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="185,584 214,584 214,552.5 240,552.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="185,584 214,584 214,615.5 240,615.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="63.5,604 82,604 82,632.5 240,632.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="295,544 317,544 317,575.5 340,575.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="295,624 317,624 317,592.5 340,592.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="395,584 408.5,584" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="518.5,522.5 685,522.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="518.5,539.5 685,539.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="518.5,522.5 553,522.5 553,584 580,584" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="580,584 580,575.5 595,575.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="580,584 580,592.5 595,592.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="518.5,539.5 535,539.5 535,638 580,638" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="580,638 580,629.5 595,629.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="580,638 580,646.5 595,646.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="650,584 672,584 672,602.5 695,602.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="650,638 672,638 672,619.5 695,619.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="740,531 777,531 777,562.5 800,562.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="750,611 777,611 777,579.5 800,579.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="855,571 863.5,571" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="34" y="90" font-size="14" text-anchor="start" fill="#868e96" font-weight="700">NAND 기호</text>
+<text x="62" y="128.5" font-size="14" text-anchor="end" fill="#1c7ed6" font-weight="700">A</text>
+<circle cx="70" cy="124" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<text x="62" y="145.5" font-size="14" text-anchor="end" fill="#1c7ed6" font-weight="700">B</text>
+<circle cx="70" cy="141" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<path d="M150 115.5 H179 A17 17 0 0 1 179 149.5 H150 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="200.5" cy="132.5" r="4.5" fill="#fff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="260" cy="132.5" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<text x="269" y="137" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">Q = <tspan text-decoration="overline">A·B</tspan></text>
+<text x="489" y="90" font-size="14" text-anchor="start" fill="#868e96" font-weight="700">NOT: 두 입력을 묶는다</text>
+<text x="517" y="136.5" font-size="14" text-anchor="end" fill="#1c7ed6" font-weight="700">A</text>
+<circle cx="525" cy="132" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<path d="M605 115 H634 A17 17 0 0 1 634 149 H605 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="655.5" cy="132" r="4.5" fill="#fff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="590" cy="132" r="3.2" fill="#495057"/>
+<circle cx="715" cy="132" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<text x="724" y="136.5" font-size="14" text-anchor="start" fill="#e03131" font-weight="700"><tspan text-decoration="overline">A</tspan></text>
+<text x="34" y="210" font-size="14" text-anchor="start" fill="#868e96" font-weight="700">AND: NAND 뒤에 NOT</text>
+<text x="62" y="248.5" font-size="14" text-anchor="end" fill="#1c7ed6" font-weight="700">A</text>
+<circle cx="70" cy="244" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<text x="62" y="265.5" font-size="14" text-anchor="end" fill="#1c7ed6" font-weight="700">B</text>
+<circle cx="70" cy="261" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<path d="M140 235.5 H169 A17 17 0 0 1 169 269.5 H140 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="190.5" cy="252.5" r="4.5" fill="#fff" stroke="#1c7ed6" stroke-width="1.7"/>
+<path d="M275 235.5 H304 A17 17 0 0 1 304 269.5 H275 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="325.5" cy="252.5" r="4.5" fill="#fff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="260" cy="252.5" r="3.2" fill="#495057"/>
+<text x="227" y="240" font-size="12" text-anchor="middle" fill="#1c7ed6"><tspan text-decoration="overline">A·B</tspan></text>
+<circle cx="370" cy="252.5" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<text x="379" y="257" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">A·B</text>
+<text x="489" y="210" font-size="14" text-anchor="start" fill="#868e96" font-weight="700">버퍼: NOT 두 번</text>
+<text x="517" y="256.5" font-size="14" text-anchor="end" fill="#1c7ed6" font-weight="700">A</text>
+<circle cx="525" cy="252" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<path d="M595 235 H624 A17 17 0 0 1 624 269 H595 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="645.5" cy="252" r="4.5" fill="#fff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="580" cy="252" r="3.2" fill="#495057"/>
+<path d="M730 235 H759 A17 17 0 0 1 759 269 H730 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="780.5" cy="252" r="4.5" fill="#fff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="715" cy="252" r="3.2" fill="#495057"/>
+<text x="682" y="242" font-size="12" text-anchor="middle" fill="#1c7ed6"><tspan text-decoration="overline">A</tspan></text>
+<circle cx="825" cy="252" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<text x="834" y="256.5" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">A</text>
+<text x="34" y="330" font-size="14" text-anchor="start" fill="#868e96" font-weight="700">OR: 두 입력을 반전한 뒤 NAND</text>
+<text x="52" y="370.5" font-size="14" text-anchor="end" fill="#1c7ed6" font-weight="700">A</text>
+<circle cx="60" cy="366" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<text x="52" y="434.5" font-size="14" text-anchor="end" fill="#1c7ed6" font-weight="700">B</text>
+<circle cx="60" cy="430" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<path d="M110 349 H139 A17 17 0 0 1 139 383 H110 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="160.5" cy="366" r="4.5" fill="#fff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="95" cy="366" r="3.2" fill="#495057"/>
+<path d="M110 413 H139 A17 17 0 0 1 139 447 H110 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="160.5" cy="430" r="4.5" fill="#fff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="95" cy="430" r="3.2" fill="#495057"/>
+<text x="176" y="358" font-size="12" text-anchor="middle" fill="#1c7ed6"><tspan text-decoration="overline">A</tspan></text>
+<text x="176" y="450" font-size="12" text-anchor="middle" fill="#1c7ed6"><tspan text-decoration="overline">B</tspan></text>
+<path d="M215 381 H244 A17 17 0 0 1 244 415 H215 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="265.5" cy="398" r="4.5" fill="#fff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="320" cy="398" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<text x="329" y="402.5" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">A+B</text>
+<text x="489" y="330" font-size="14" text-anchor="start" fill="#868e96" font-weight="700">NOR: OR 뒤에 NOT</text>
+<text x="507" y="370.5" font-size="14" text-anchor="end" fill="#1c7ed6" font-weight="700">A</text>
+<circle cx="515" cy="366" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<text x="507" y="434.5" font-size="14" text-anchor="end" fill="#1c7ed6" font-weight="700">B</text>
+<circle cx="515" cy="430" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<path d="M565 349 H594 A17 17 0 0 1 594 383 H565 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="615.5" cy="366" r="4.5" fill="#fff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="550" cy="366" r="3.2" fill="#495057"/>
+<path d="M565 413 H594 A17 17 0 0 1 594 447 H565 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="615.5" cy="430" r="4.5" fill="#fff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="550" cy="430" r="3.2" fill="#495057"/>
+<text x="631" y="358" font-size="12" text-anchor="middle" fill="#1c7ed6"><tspan text-decoration="overline">A</tspan></text>
+<text x="631" y="450" font-size="12" text-anchor="middle" fill="#1c7ed6"><tspan text-decoration="overline">B</tspan></text>
+<path d="M670 381 H699 A17 17 0 0 1 699 415 H670 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="720.5" cy="398" r="4.5" fill="#fff" stroke="#1c7ed6" stroke-width="1.7"/>
+<text x="748" y="388" font-size="12" text-anchor="middle" fill="#1c7ed6">A+B</text>
+<path d="M785 381 H814 A17 17 0 0 1 814 415 H785 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="835.5" cy="398" r="4.5" fill="#fff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="770" cy="398" r="3.2" fill="#495057"/>
+<circle cx="860" cy="398" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<text x="869" y="402.5" font-size="14" text-anchor="start" fill="#e03131" font-weight="700"><tspan text-decoration="overline">A+B</tspan></text>
+<text x="34" y="500" font-size="14" text-anchor="start" fill="#868e96" font-weight="700">XOR: 4개</text>
+<text x="489" y="500" font-size="14" text-anchor="start" fill="#868e96" font-weight="700">XNOR: 5개</text>
+<text x="52" y="568.5" font-size="14" text-anchor="end" fill="#1c7ed6" font-weight="700">A</text>
+<circle cx="60" cy="564" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<text x="52" y="608.5" font-size="14" text-anchor="end" fill="#1c7ed6" font-weight="700">B</text>
+<circle cx="60" cy="604" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<path d="M130 567 H159 A17 17 0 0 1 159 601 H130 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="180.5" cy="584" r="4.5" fill="#fff" stroke="#1c7ed6" stroke-width="1.7"/>
+<path d="M240 527 H269 A17 17 0 0 1 269 561 H240 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="290.5" cy="544" r="4.5" fill="#fff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="82" cy="564" r="3.2" fill="#495057"/>
+<path d="M240 607 H269 A17 17 0 0 1 269 641 H240 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="290.5" cy="624" r="4.5" fill="#fff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="214" cy="584" r="3.2" fill="#495057"/>
+<circle cx="82" cy="604" r="3.2" fill="#495057"/>
+<path d="M340 567 H369 A17 17 0 0 1 369 601 H340 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="390.5" cy="584" r="4.5" fill="#fff" stroke="#1c7ed6" stroke-width="1.7"/>
+<text x="186" y="574" font-size="12" text-anchor="middle" fill="#212529"></text>
+<text x="130" y="616" font-size="12" text-anchor="middle" fill="#212529"></text>
+<text x="312" y="528" font-size="12" text-anchor="middle" fill="#1c7ed6"><tspan text-decoration="overline">A</tspan>+B</text>
+<text x="312" y="650" font-size="12" text-anchor="middle" fill="#1c7ed6">A+<tspan text-decoration="overline">B</tspan></text>
+<text x="146" y="558" font-size="12" text-anchor="middle" fill="#1c7ed6"><tspan text-decoration="overline">A·B</tspan></text>
+<circle cx="412" cy="584" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<text x="421" y="588.5" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">A⊕B</text>
+<text x="507" y="527" font-size="14" text-anchor="end" fill="#1c7ed6" font-weight="700">A</text>
+<circle cx="515" cy="522.5" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<text x="507" y="544" font-size="14" text-anchor="end" fill="#1c7ed6" font-weight="700">B</text>
+<circle cx="515" cy="539.5" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<path d="M685 514 H714 A17 17 0 0 1 714 548 H685 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="735.5" cy="531" r="4.5" fill="#fff" stroke="#1c7ed6" stroke-width="1.7"/>
+<path d="M595 567 H624 A17 17 0 0 1 624 601 H595 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="645.5" cy="584" r="4.5" fill="#fff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="553" cy="522.5" r="3.2" fill="#495057"/>
+<circle cx="580" cy="584" r="3.2" fill="#495057"/>
+<path d="M595 621 H624 A17 17 0 0 1 624 655 H595 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="645.5" cy="638" r="4.5" fill="#fff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="535" cy="539.5" r="3.2" fill="#495057"/>
+<circle cx="580" cy="638" r="3.2" fill="#495057"/>
+<path d="M695 594 H724 A17 17 0 0 1 724 628 H695 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="745.5" cy="611" r="4.5" fill="#fff" stroke="#1c7ed6" stroke-width="1.7"/>
+<path d="M800 554 H829 A17 17 0 0 1 829 588 H800 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="850.5" cy="571" r="4.5" fill="#fff" stroke="#1c7ed6" stroke-width="1.7"/>
+<text x="661" y="575" font-size="12" text-anchor="middle" fill="#1c7ed6"><tspan text-decoration="overline">A</tspan></text>
+<text x="661" y="656" font-size="12" text-anchor="middle" fill="#1c7ed6"><tspan text-decoration="overline">B</tspan></text>
+<text x="775" y="519" font-size="12" text-anchor="middle" fill="#1c7ed6"><tspan text-decoration="overline">A·B</tspan></text>
+<text x="787" y="633" font-size="12" text-anchor="middle" fill="#1c7ed6">A+B</text>
+<circle cx="867" cy="571" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<text x="876" y="575.5" font-size="14" text-anchor="start" fill="#e03131" font-weight="700"><tspan text-decoration="overline">A⊕B</tspan></text>
+<rect x="20" y="700" width="900" height="33.926" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="30" y="721.915" font-size="12.3" text-anchor="start" fill="#212529">OR는 드모르간의 법칙을 쓴다: A+B는 <tspan text-decoration="overline">A</tspan>와 <tspan text-decoration="overline">B</tspan>의 NAND와 같다. NOT, AND, OR를 모두 만들 수 있으므로 NAND 하나로 모든 회로를 만든다.</text>
+</svg>

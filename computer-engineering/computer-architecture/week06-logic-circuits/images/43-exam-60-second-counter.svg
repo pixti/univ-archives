@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 420" width="940" height="420" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>디지털 시계의 60초 카운터</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">디지털 시계의 60초 카운터</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">10진 카운터와 6진 카운터를 이어 00~59를 센다</text>
+<rect x="20" y="76" width="900" height="226" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<circle cx="100" cy="170" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="91" y="175" font-size="13" text-anchor="end" fill="#212529" font-weight="700">1 Hz</text>
+<rect x="190" y="125" width="200" height="90" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="290" y="166.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">일의 자리: 10진 카운터</text>
+<text x="290" y="183.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">JK 플립플롭 4개</text>
+<rect x="560" y="125" width="200" height="90" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="660" y="166.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">십의 자리: 6진 카운터</text>
+<text x="660" y="183.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">JK 플립플롭 3개</text>
+<polyline points="100,170 190,170" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="390,170 560,170" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="475" y="161" font-size="12" text-anchor="middle" fill="#495057" font-weight="700">Q3 (하강 에지)</text>
+<polyline points="760,170 835,170" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="842" y="174" font-size="12.5" text-anchor="start" fill="#212529">분 단위로</text>
+<polyline points="290,125 290,104" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="300" y="112" font-size="12" text-anchor="start" fill="#212529" font-weight="700">Q3Q2Q1Q0 = 0~9</text>
+<polyline points="660,125 660,104" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="670" y="112" font-size="12" text-anchor="start" fill="#212529" font-weight="700">Q2Q1Q0 = 0~5</text>
+<rect x="210" y="250" width="160" height="34" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="290" y="271.5" font-size="12.5" text-anchor="middle" fill="#212529">1010(10)이면 리셋</text>
+<polyline points="290,250 290,215" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="300" y="237" font-size="12" text-anchor="start" fill="#e03131" font-weight="700">CLR = Q3·Q1</text>
+<rect x="580" y="250" width="160" height="34" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="660" y="271.5" font-size="12.5" text-anchor="middle" fill="#212529">110(6)이면 리셋</text>
+<polyline points="660,250 660,215" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="670" y="237" font-size="12" text-anchor="start" fill="#e03131" font-weight="700">CLR = Q2·Q1</text>
+<rect x="20" y="318" width="900" height="84.5" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="30" y="337.125" font-size="12.5" text-anchor="start" fill="#212529">JK(J = K = 1) 또는 T 플립플롭은 클록마다 반전하므로 카운터에 알맞다. 필요한 개수는 4 + 3 = 7개이다.</text>
+<text x="30" y="355.25" font-size="12.5" text-anchor="start" fill="#212529">일의 자리가 9(1001)에서 0(0000)으로 돌아갈 때 Q3이 1 → 0으로 떨어져 십의 자리가 1 증가한다.</text>
+<text x="30" y="373.375" font-size="12.5" text-anchor="start" fill="#212529">십의 자리가 5에서 0으로 돌아갈 때 분 카운터로 자리올림을 보낸다.</text>
+<text x="30" y="391.5" font-size="12.5" text-anchor="start" fill="#212529">표시가 필요 없으면 2^6 = 64 ≥ 60이므로 플립플롭 6개로 만든 60진 카운터로도 충분하다.</text>
+</svg>

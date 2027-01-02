@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 480" width="920" height="480" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>세그먼트의 주기억장치 배치</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="460" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">세그먼트의 주기억장치 배치</text>
+<text x="460" y="51" text-anchor="middle" font-size="12.5" fill="#495057">세그먼트는 물리 메모리를 가변 크기로 분할한 공간이며, 영역이 서로 겹칠 수 있다</text>
+<text x="310" y="84" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">주기억장치</text>
+<rect x="200" y="94" width="220" height="366" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="200" y="294.536" width="220" height="91.5" rx="0" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="310" y="336.516" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">세그먼트 1</text>
+<text x="310" y="353.416" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">세그먼트 주소 0x0CEF</text>
+<rect x="200" y="226.961" width="220" height="42.8236" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="310" y="244.603" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">세그먼트 2</text>
+<text x="310" y="261.503" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">세그먼트 주소 0x2143</text>
+<rect x="200" y="178.285" width="220" height="48.6764" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="310" y="207.303" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">2와 3이 겹치는 영역</text>
+<rect x="200" y="135.461" width="220" height="42.8236" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="310" y="161.553" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">세그먼트 3 (주소 0x28C0)</text>
+<text x="192" y="390.036" font-size="12" text-anchor="end" fill="#495057" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">0x0CEF0</text>
+<text x="192" y="298.537" font-size="12" text-anchor="end" fill="#495057" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">0x1CEEF</text>
+<text x="192" y="273.785" font-size="12" text-anchor="end" fill="#495057" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">0x21430</text>
+<text x="192" y="230.961" font-size="12" text-anchor="end" fill="#495057" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">0x28C00</text>
+<text x="192" y="182.286" font-size="12" text-anchor="end" fill="#495057" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">0x3142F</text>
+<text x="192" y="139.462" font-size="12" text-anchor="end" fill="#495057" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">0x38BFF</text>
+<text x="432" y="104" font-size="12" text-anchor="start" fill="#495057">높은 주소</text>
+<text x="432" y="458" font-size="12" text-anchor="start" fill="#495057">낮은 주소</text>
+<polyline points="428,178.285 436,178.285 436,269.785 428,269.785" fill="none" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="444" y="238.035" font-size="13" text-anchor="start" fill="#2f9e44" font-weight="700">2</text>
+<polyline points="456,135.461 464,135.461 464,226.961 456,226.961" fill="none" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="472" y="186.212" font-size="13" text-anchor="start" fill="#1c7ed6" font-weight="700">3</text>
+<text x="510" y="143" font-size="13" text-anchor="start" fill="#212529" font-weight="700">8086 기준, 크기가 64KB일 때</text>
+<rect x="510" y="150" width="135" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="577.5" y="169.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">세그먼트</text>
+<rect x="645" y="150" width="130" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="710" y="169.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">시작 물리 주소</text>
+<rect x="775" y="150" width="130" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="840" y="169.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">끝 물리 주소</text>
+<rect x="510" y="180" width="135" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="577.5" y="199.5" font-size="12.5" text-anchor="middle" fill="#212529">1 (0x0CEF)</text>
+<rect x="645" y="180" width="130" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="710" y="199.5" font-size="12.5" text-anchor="middle" fill="#212529">0x0CEF0</text>
+<rect x="775" y="180" width="130" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="199.5" font-size="12.5" text-anchor="middle" fill="#212529">0x1CEEF</text>
+<rect x="510" y="210" width="135" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="577.5" y="229.5" font-size="12.5" text-anchor="middle" fill="#212529">2 (0x2143)</text>
+<rect x="645" y="210" width="130" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="710" y="229.5" font-size="12.5" text-anchor="middle" fill="#212529">0x21430</text>
+<rect x="775" y="210" width="130" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="229.5" font-size="12.5" text-anchor="middle" fill="#212529">0x3142F</text>
+<rect x="510" y="240" width="135" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="577.5" y="259.5" font-size="12.5" text-anchor="middle" fill="#212529">3 (0x28C0)</text>
+<rect x="645" y="240" width="130" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="710" y="259.5" font-size="12.5" text-anchor="middle" fill="#212529">0x28C00</text>
+<rect x="775" y="240" width="130" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="259.5" font-size="12.5" text-anchor="middle" fill="#212529">0x38BFF</text>
+<rect x="510" y="290" width="395" height="87.4" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="520" y="309.65" font-size="13" text-anchor="start" fill="#212529">물리 주소 = 세그먼트 주소 × 16 + 오프셋</text>
+<text x="520" y="328.5" font-size="13" text-anchor="start" fill="#212529">예: 0x2143 × 16 + 0x0010 = 0x21440</text>
+<text x="520" y="347.35" font-size="13" text-anchor="start" fill="#212529">베이스 레지스터가 세그먼트의 시작을 가리키고</text>
+<text x="520" y="366.2" font-size="13" text-anchor="start" fill="#212529">변위가 세그먼트 안의 위치(오프셋)를 나타낸다.</text>
+</svg>

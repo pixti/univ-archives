@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 490" width="940" height="490" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>4비트 이동 레지스터와 직렬-병렬 변환</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">4비트 이동 레지스터와 직렬-병렬 변환</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">모든 플립플롭이 같은 클록을 받고, 앞단의 Q가 다음 단의 D로 들어간다</text>
+<circle cx="60" cy="165" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="60" y="156" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">직렬 입력</text>
+<circle cx="60" cy="262" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="51" y="267" font-size="14" text-anchor="end" fill="#212529" font-weight="700">CLK</text>
+<rect x="130" y="140" width="80" height="100" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1.8"/>
+<text x="137" y="170" font-size="14" text-anchor="start" fill="#212529" font-weight="700">D</text>
+<polyline points="130,208 142,215 130,222" fill="none" stroke="#212529" stroke-width="1.6"/>
+<text x="203" y="170" font-size="14" text-anchor="end" fill="#212529" font-weight="700">Q</text>
+<text x="203" y="220" font-size="14" text-anchor="end" fill="#212529" font-weight="700"><tspan text-decoration="overline">Q</tspan></text>
+<text x="170" y="254" font-size="12" text-anchor="middle" fill="#495057" font-weight="700">FF3</text>
+<polyline points="60,165 130,165" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="105,262 105,215 130,215" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="210,165 255,165" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="245" cy="100" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="254" y="105" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">Q3</text>
+<polyline points="245,165 245,100" fill="none" stroke="#495057" stroke-width="1.7"/>
+<rect x="330" y="140" width="80" height="100" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1.8"/>
+<text x="337" y="170" font-size="14" text-anchor="start" fill="#212529" font-weight="700">D</text>
+<polyline points="330,208 342,215 330,222" fill="none" stroke="#212529" stroke-width="1.6"/>
+<text x="403" y="170" font-size="14" text-anchor="end" fill="#212529" font-weight="700">Q</text>
+<text x="403" y="220" font-size="14" text-anchor="end" fill="#212529" font-weight="700"><tspan text-decoration="overline">Q</tspan></text>
+<text x="370" y="254" font-size="12" text-anchor="middle" fill="#495057" font-weight="700">FF2</text>
+<polyline points="255,165 330,165" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="305,262 305,215 330,215" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="410,165 455,165" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="445" cy="100" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="454" y="105" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">Q2</text>
+<polyline points="445,165 445,100" fill="none" stroke="#495057" stroke-width="1.7"/>
+<rect x="530" y="140" width="80" height="100" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1.8"/>
+<text x="537" y="170" font-size="14" text-anchor="start" fill="#212529" font-weight="700">D</text>
+<polyline points="530,208 542,215 530,222" fill="none" stroke="#212529" stroke-width="1.6"/>
+<text x="603" y="170" font-size="14" text-anchor="end" fill="#212529" font-weight="700">Q</text>
+<text x="603" y="220" font-size="14" text-anchor="end" fill="#212529" font-weight="700"><tspan text-decoration="overline">Q</tspan></text>
+<text x="570" y="254" font-size="12" text-anchor="middle" fill="#495057" font-weight="700">FF1</text>
+<polyline points="455,165 530,165" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="505,262 505,215 530,215" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="610,165 655,165" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="645" cy="100" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="654" y="105" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">Q1</text>
+<polyline points="645,165 645,100" fill="none" stroke="#495057" stroke-width="1.7"/>
+<rect x="730" y="140" width="80" height="100" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1.8"/>
+<text x="737" y="170" font-size="14" text-anchor="start" fill="#212529" font-weight="700">D</text>
+<polyline points="730,208 742,215 730,222" fill="none" stroke="#212529" stroke-width="1.6"/>
+<text x="803" y="170" font-size="14" text-anchor="end" fill="#212529" font-weight="700">Q</text>
+<text x="803" y="220" font-size="14" text-anchor="end" fill="#212529" font-weight="700"><tspan text-decoration="overline">Q</tspan></text>
+<text x="770" y="254" font-size="12" text-anchor="middle" fill="#495057" font-weight="700">FF0</text>
+<polyline points="655,165 730,165" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="705,262 705,215 730,215" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="880" cy="165" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="880" y="184" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">직렬 출력</text>
+<polyline points="810,165 880,165" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="815" cy="100" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="824" y="105" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">Q0</text>
+<polyline points="815,165 815,100" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="60,262 705,262" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="105" cy="262" r="3.2" fill="#495057"/>
+<circle cx="245" cy="165" r="3.2" fill="#495057"/>
+<circle cx="305" cy="262" r="3.2" fill="#495057"/>
+<circle cx="445" cy="165" r="3.2" fill="#495057"/>
+<circle cx="505" cy="262" r="3.2" fill="#495057"/>
+<circle cx="645" cy="165" r="3.2" fill="#495057"/>
+<circle cx="815" cy="165" r="3.2" fill="#495057"/>
+<text x="20" y="305" font-size="13" text-anchor="start" fill="#212529" font-weight="700">1, 0, 1, 1을 차례로 넣은 경우</text>
+<rect x="20" y="312" width="60" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="50" y="328.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">클록</text>
+<rect x="80" y="312" width="90" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="125" y="328.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">직렬 입력</text>
+<rect x="170" y="312" width="60" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="200" y="328.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">Q3</text>
+<rect x="230" y="312" width="60" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="260" y="328.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">Q2</text>
+<rect x="290" y="312" width="60" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="320" y="328.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">Q1</text>
+<rect x="350" y="312" width="60" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="380" y="328.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">Q0</text>
+<rect x="20" y="337" width="60" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="50" y="353.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="80" y="337" width="90" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="353.82" font-size="12" text-anchor="middle" fill="#212529">-</text>
+<rect x="170" y="337" width="60" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="200" y="353.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="230" y="337" width="60" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="260" y="353.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="290" y="337" width="60" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="320" y="353.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="350" y="337" width="60" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="380" y="353.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="20" y="362" width="60" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="50" y="378.82" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="80" y="362" width="90" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="378.82" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="170" y="362" width="60" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="200" y="378.82" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="230" y="362" width="60" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="260" y="378.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="290" y="362" width="60" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="320" y="378.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="350" y="362" width="60" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="380" y="378.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="20" y="387" width="60" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="50" y="403.82" font-size="12" text-anchor="middle" fill="#212529">2</text>
+<rect x="80" y="387" width="90" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="403.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="170" y="387" width="60" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="200" y="403.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="230" y="387" width="60" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="260" y="403.82" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="290" y="387" width="60" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="320" y="403.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="350" y="387" width="60" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="380" y="403.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="20" y="412" width="60" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="50" y="428.82" font-size="12" text-anchor="middle" fill="#212529">3</text>
+<rect x="80" y="412" width="90" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="428.82" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="170" y="412" width="60" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="200" y="428.82" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="230" y="412" width="60" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="260" y="428.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="290" y="412" width="60" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="320" y="428.82" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="350" y="412" width="60" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="380" y="428.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="20" y="437" width="60" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="50" y="453.82" font-size="12" text-anchor="middle" fill="#2f9e44" font-weight="700">4</text>
+<rect x="80" y="437" width="90" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="453.82" font-size="12" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="170" y="437" width="60" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="200" y="453.82" font-size="12" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="230" y="437" width="60" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="260" y="453.82" font-size="12" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="290" y="437" width="60" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="320" y="453.82" font-size="12" text-anchor="middle" fill="#2f9e44" font-weight="700">0</text>
+<rect x="350" y="437" width="60" height="25" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="380" y="453.82" font-size="12" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="440" y="312" width="480" height="84.5" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="450" y="331.125" font-size="12.5" text-anchor="start" fill="#212529">직렬-병렬 변환(SIPO): 클록 4번 뒤 Q3Q2Q1Q0을 한꺼번에 읽는다.</text>
+<text x="450" y="349.25" font-size="12.5" text-anchor="start" fill="#212529">먼저 들어간 비트가 가장 오른쪽 Q0에 놓인다.</text>
+<text x="450" y="367.375" font-size="12.5" text-anchor="start" fill="#212529">직렬 출력(SISO)으로 쓰면 4클록 늦게 같은 순서로 나온다.</text>
+<text x="450" y="385.5" font-size="12.5" text-anchor="start" fill="#212529">오른쪽으로 한 칸 이동은 부호 없는 수를 2로 나누는 것과 같다.</text>
+</svg>

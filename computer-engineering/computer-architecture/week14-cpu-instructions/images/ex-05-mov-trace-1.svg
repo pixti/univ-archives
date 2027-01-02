@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 463" width="960" height="463" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>MOV 명령의 주소 지정 방식 추적 (1)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">MOV 명령의 주소 지정 방식 추적 (1)</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">처음 값 R1 = 10, R2 = 20, 각 명령은 앞 명령의 결과를 이어받는다</text>
+<text x="16" y="93" font-size="13" text-anchor="start" fill="#212529" font-weight="700">메모리</text>
+<rect x="16" y="100" width="62" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="47" y="120.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">주소</text>
+<rect x="78" y="100" width="62" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="109" y="120.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">내용</text>
+<rect x="16" y="132" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="47" y="152.68" font-size="13" text-anchor="middle" fill="#212529">19</text>
+<rect x="78" y="132" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="109" y="152.68" font-size="13" text-anchor="middle" fill="#212529">60</text>
+<rect x="16" y="164" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="47" y="184.68" font-size="13" text-anchor="middle" fill="#212529">20</text>
+<rect x="78" y="164" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="109" y="184.68" font-size="13" text-anchor="middle" fill="#212529">70</text>
+<rect x="16" y="196" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="47" y="216.68" font-size="13" text-anchor="middle" fill="#212529">21</text>
+<rect x="78" y="196" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="109" y="216.68" font-size="13" text-anchor="middle" fill="#212529">80</text>
+<rect x="16" y="228" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="47" y="248.68" font-size="13" text-anchor="middle" fill="#212529">60</text>
+<rect x="78" y="228" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="109" y="248.68" font-size="13" text-anchor="middle" fill="#212529">90</text>
+<rect x="16" y="260" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="47" y="280.68" font-size="13" text-anchor="middle" fill="#212529">70</text>
+<rect x="78" y="260" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="109" y="280.68" font-size="13" text-anchor="middle" fill="#212529">100</text>
+<rect x="16" y="292" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="47" y="312.68" font-size="13" text-anchor="middle" fill="#212529">100</text>
+<rect x="78" y="292" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="109" y="312.68" font-size="13" text-anchor="middle" fill="#212529">200</text>
+<rect x="16" y="324" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="47" y="344.68" font-size="13" text-anchor="middle" fill="#212529">150</text>
+<rect x="78" y="324" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="109" y="344.68" font-size="13" text-anchor="middle" fill="#212529">250</text>
+<rect x="16" y="356" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="47" y="376.68" font-size="13" text-anchor="middle" fill="#212529">200</text>
+<rect x="78" y="356" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="109" y="376.68" font-size="13" text-anchor="middle" fill="#212529">300</text>
+<text x="160" y="93" font-size="13" text-anchor="start" fill="#212529" font-weight="700">실행 추적</text>
+<rect x="160" y="100" width="134" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="227" y="120.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">명령</text>
+<rect x="294" y="100" width="100" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="344" y="120.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">방식</text>
+<rect x="394" y="100" width="164" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="476" y="120.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">유효 주소</text>
+<rect x="558" y="100" width="262" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="689" y="120.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">동작</text>
+<rect x="820" y="100" width="62" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="851" y="120.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">R1</text>
+<rect x="882" y="100" width="62" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="913" y="120.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">R2</text>
+<rect x="160" y="132" width="134" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="227" y="152.5" font-size="12.5" text-anchor="middle" fill="#212529">–</text>
+<rect x="294" y="132" width="100" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="344" y="152.5" font-size="12.5" text-anchor="middle" fill="#212529">처음 상태</text>
+<rect x="394" y="132" width="164" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="476" y="152.5" font-size="12.5" text-anchor="middle" fill="#212529">–</text>
+<rect x="558" y="132" width="262" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="689" y="152.5" font-size="12.5" text-anchor="middle" fill="#212529">–</text>
+<rect x="820" y="132" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="851" y="152.5" font-size="12.5" text-anchor="middle" fill="#212529">10</text>
+<rect x="882" y="132" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="913" y="152.5" font-size="12.5" text-anchor="middle" fill="#212529">20</text>
+<rect x="160" y="164" width="134" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="227" y="184.5" font-size="12.5" text-anchor="middle" fill="#212529">MOV R1, #50</text>
+<rect x="294" y="164" width="100" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="344" y="184.5" font-size="12.5" text-anchor="middle" fill="#212529">즉치</text>
+<rect x="394" y="164" width="164" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="476" y="184.5" font-size="12.5" text-anchor="middle" fill="#212529">없음(값이 명령어 안)</text>
+<rect x="558" y="164" width="262" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="689" y="184.5" font-size="12.5" text-anchor="middle" fill="#212529">R1 ← 50</text>
+<rect x="820" y="164" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="851" y="184.5" font-size="12.5" text-anchor="middle" fill="#212529">50</text>
+<rect x="882" y="164" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="913" y="184.5" font-size="12.5" text-anchor="middle" fill="#212529">20</text>
+<rect x="160" y="196" width="134" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="227" y="216.5" font-size="12.5" text-anchor="middle" fill="#212529">MOV R1, R2</text>
+<rect x="294" y="196" width="100" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="344" y="216.5" font-size="12.5" text-anchor="middle" fill="#212529">레지스터</text>
+<rect x="394" y="196" width="164" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="476" y="216.5" font-size="12.5" text-anchor="middle" fill="#212529">없음(레지스터)</text>
+<rect x="558" y="196" width="262" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="689" y="216.5" font-size="12.5" text-anchor="middle" fill="#212529">R1 ← R2</text>
+<rect x="820" y="196" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="851" y="216.5" font-size="12.5" text-anchor="middle" fill="#212529">20</text>
+<rect x="882" y="196" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="913" y="216.5" font-size="12.5" text-anchor="middle" fill="#212529">20</text>
+<rect x="160" y="228" width="134" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="227" y="248.5" font-size="12.5" text-anchor="middle" fill="#212529">MOV R1, 100</text>
+<rect x="294" y="228" width="100" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="344" y="248.5" font-size="12.5" text-anchor="middle" fill="#212529">직접</text>
+<rect x="394" y="228" width="164" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="476" y="248.5" font-size="12.5" text-anchor="middle" fill="#212529">100</text>
+<rect x="558" y="228" width="262" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="689" y="248.5" font-size="12.5" text-anchor="middle" fill="#212529">R1 ← M[100]</text>
+<rect x="820" y="228" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="851" y="248.5" font-size="12.5" text-anchor="middle" fill="#212529">200</text>
+<rect x="882" y="228" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="913" y="248.5" font-size="12.5" text-anchor="middle" fill="#212529">20</text>
+<rect x="160" y="260" width="134" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="227" y="280.5" font-size="12.5" text-anchor="middle" fill="#212529">MOV R1, @100</text>
+<rect x="294" y="260" width="100" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="344" y="280.5" font-size="12.5" text-anchor="middle" fill="#212529">간접</text>
+<rect x="394" y="260" width="164" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="476" y="280.5" font-size="12.5" text-anchor="middle" fill="#212529">M[100] = 200</text>
+<rect x="558" y="260" width="262" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="689" y="280.5" font-size="12.5" text-anchor="middle" fill="#212529">R1 ← M[M[100]] = M[200]</text>
+<rect x="820" y="260" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="851" y="280.5" font-size="12.5" text-anchor="middle" fill="#212529">300</text>
+<rect x="882" y="260" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="913" y="280.5" font-size="12.5" text-anchor="middle" fill="#212529">20</text>
+<rect x="160" y="292" width="134" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="227" y="312.5" font-size="12.5" text-anchor="middle" fill="#212529">MOV R1, --(R2)</text>
+<rect x="294" y="292" width="100" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="344" y="312.5" font-size="12.5" text-anchor="middle" fill="#212529">자동 감소</text>
+<rect x="394" y="292" width="164" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="476" y="312.5" font-size="12.5" text-anchor="middle" fill="#212529">20 − 1 = 19</text>
+<rect x="558" y="292" width="262" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="689" y="312.5" font-size="12.5" text-anchor="middle" fill="#212529">R2 ← 20−1, R1 ← M[19]</text>
+<rect x="820" y="292" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="851" y="312.5" font-size="12.5" text-anchor="middle" fill="#212529">60</text>
+<rect x="882" y="292" width="62" height="32" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="913" y="312.5" font-size="12.5" text-anchor="middle" fill="#e8590c" font-weight="700">19</text>
+<rect x="160" y="324" width="134" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="227" y="344.5" font-size="12.5" text-anchor="middle" fill="#212529">MOV R1, (R2)++</text>
+<rect x="294" y="324" width="100" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="344" y="344.5" font-size="12.5" text-anchor="middle" fill="#212529">자동 증가</text>
+<rect x="394" y="324" width="164" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="476" y="344.5" font-size="12.5" text-anchor="middle" fill="#212529">R2 = 19</text>
+<rect x="558" y="324" width="262" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="689" y="344.5" font-size="12.5" text-anchor="middle" fill="#212529">R1 ← M[19], R2 ← 19+1</text>
+<rect x="820" y="324" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="851" y="344.5" font-size="12.5" text-anchor="middle" fill="#212529">60</text>
+<rect x="882" y="324" width="62" height="32" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="913" y="344.5" font-size="12.5" text-anchor="middle" fill="#e8590c" font-weight="700">20</text>
+<rect x="160" y="356" width="134" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="227" y="376.5" font-size="12.5" text-anchor="middle" fill="#212529">MOV R1, 50(R2)</text>
+<rect x="294" y="356" width="100" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="344" y="376.5" font-size="12.5" text-anchor="middle" fill="#212529">변위(인덱스)</text>
+<rect x="394" y="356" width="164" height="32" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="476" y="376.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">50 + 20 = 70</text>
+<rect x="558" y="356" width="262" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="689" y="376.5" font-size="12.5" text-anchor="middle" fill="#212529">R1 ← M[50+20] = M[70]</text>
+<rect x="820" y="356" width="62" height="32" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="851" y="376.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">100</text>
+<rect x="882" y="356" width="62" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="913" y="376.5" font-size="12.5" text-anchor="middle" fill="#212529">20</text>
+<rect x="16" y="402" width="928" height="48.25" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="26" y="421.125" font-size="12.5" text-anchor="start" fill="#212529">--(R2)는 R2를 먼저 1 줄여 그 주소를 쓰고, (R2)++는 현재 주소를 쓴 뒤 R2를 1 늘린다. 주황 칸은 R2가 바뀐 곳이다.</text>
+<text x="26" y="439.25" font-size="12.5" text-anchor="start" fill="#212529">마지막 명령의 유효 주소는 50 + 20 = 70이고 R1 = M[70] = 100이다.</text>
+</svg>

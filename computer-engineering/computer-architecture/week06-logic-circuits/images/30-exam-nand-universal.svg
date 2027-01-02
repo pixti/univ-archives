@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 310" width="940" height="310" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>NAND만으로 만든 NOT · AND · OR</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">NAND만으로 만든 NOT · AND · OR</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">드모르간 법칙으로 세 기본 게이트를 모두 만들 수 있어 NAND를 범용 게이트라 한다</text>
+<rect x="20" y="76" width="230" height="216" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="265" y="76" width="310" height="216" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="590" y="76" width="330" height="216" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="34" y="98" font-size="14" text-anchor="start" fill="#212529" font-weight="700">NOT</text>
+<text x="135" y="276" font-size="14" text-anchor="middle" fill="#1c7ed6" font-weight="700">(A·A)' = A'</text>
+<text x="279" y="98" font-size="14" text-anchor="start" fill="#212529" font-weight="700">AND</text>
+<text x="420" y="276" font-size="14" text-anchor="middle" fill="#1c7ed6" font-weight="700">((A·B)')' = A·B</text>
+<text x="604" y="98" font-size="14" text-anchor="start" fill="#212529" font-weight="700">OR</text>
+<text x="755" y="276" font-size="14" text-anchor="middle" fill="#1c7ed6" font-weight="700">(A'·B')' = A + B</text>
+<circle cx="60" cy="170" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="51" y="175" font-size="14" text-anchor="end" fill="#212529" font-weight="700">A</text>
+<path d="M120 152 H148 A18 18 0 0 1 148 188 H120 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="170.5" cy="170" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="60,170 100,170" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="100,170 100,161 120,161" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="100,170 100,179 120,179" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="205" cy="170" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="214" y="175" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">A'</text>
+<polyline points="175,170 205,170" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="300" cy="161" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="291" y="166" font-size="14" text-anchor="end" fill="#212529" font-weight="700">A</text>
+<circle cx="300" cy="179" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="291" y="184" font-size="14" text-anchor="end" fill="#212529" font-weight="700">B</text>
+<path d="M335 152 H363 A18 18 0 0 1 363 188 H335 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="385.5" cy="170" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="300,161 335,161" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="300,179 335,179" fill="none" stroke="#495057" stroke-width="1.7"/>
+<path d="M440 152 H468 A18 18 0 0 1 468 188 H440 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="490.5" cy="170" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="390,170 420,170" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="420,170 420,161 440,161" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="420,170 420,179 440,179" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="515" cy="170" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="524" y="175" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">A·B</text>
+<polyline points="495,170 515,170" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="630" cy="130" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="621" y="135" font-size="14" text-anchor="end" fill="#212529" font-weight="700">A</text>
+<path d="M690 112 H718 A18 18 0 0 1 718 148 H690 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="740.5" cy="130" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="630,130 670,130" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="670,130 670,121 690,121" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="670,130 670,139 690,139" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="630" cy="210" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="621" y="215" font-size="14" text-anchor="end" fill="#212529" font-weight="700">B</text>
+<path d="M690 192 H718 A18 18 0 0 1 718 228 H690 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="740.5" cy="210" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="630,210 670,210" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="670,210 670,201 690,201" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="670,210 670,219 690,219" fill="none" stroke="#495057" stroke-width="1.7"/>
+<path d="M790 152 H818 A18 18 0 0 1 818 188 H790 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="840.5" cy="170" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="745,130 768,130 768,161 790,161" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="745,210 768,210 768,179 790,179" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="866" cy="170" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="875" y="175" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">A+B</text>
+<polyline points="845,170 866,170" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="100" cy="170" r="3.2" fill="#495057"/>
+<circle cx="420" cy="170" r="3.2" fill="#495057"/>
+<circle cx="670" cy="130" r="3.2" fill="#495057"/>
+<circle cx="670" cy="210" r="3.2" fill="#495057"/>
+</svg>

@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 390" width="940" height="390" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>백라이트의 종류</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">백라이트의 종류</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">LED 모니터는 LCD의 광원을 CCFL에서 LED로 바꾼 것이며, 화면을 만드는 것은 여전히 액정이다</text>
+<rect x="20" y="74" width="290" height="296" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="325" y="74" width="290" height="296" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="630" y="74" width="290" height="296" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="34" y="96" font-size="14" text-anchor="start" fill="#212529" font-weight="700">CCFL 백라이트</text>
+<rect x="40" y="108" width="250" height="140" rx="3" fill="#343a40" stroke="#212529" stroke-width="2"/>
+<rect x="50" y="118" width="230" height="6" rx="3" fill="#fff3bf" stroke="none" stroke-width="1"/>
+<rect x="50" y="134" width="230" height="6" rx="3" fill="#fff3bf" stroke="none" stroke-width="1"/>
+<rect x="50" y="150" width="230" height="6" rx="3" fill="#fff3bf" stroke="none" stroke-width="1"/>
+<rect x="50" y="166" width="230" height="6" rx="3" fill="#fff3bf" stroke="none" stroke-width="1"/>
+<rect x="50" y="182" width="230" height="6" rx="3" fill="#fff3bf" stroke="none" stroke-width="1"/>
+<rect x="50" y="198" width="230" height="6" rx="3" fill="#fff3bf" stroke="none" stroke-width="1"/>
+<rect x="50" y="214" width="230" height="6" rx="3" fill="#fff3bf" stroke="none" stroke-width="1"/>
+<rect x="50" y="230" width="230" height="6" rx="3" fill="#fff3bf" stroke="none" stroke-width="1"/>
+<text x="165" y="280" font-size="13" text-anchor="middle" fill="#212529">냉음극 형광 램프를 뒤에 늘어놓는다</text>
+<text x="165" y="305" font-size="13" text-anchor="middle" fill="#212529">두껍고 소비 전력이 크다</text>
+<text x="165" y="330" font-size="13" text-anchor="middle" fill="#212529">화면 일부만 끄기 어렵다</text>
+<text x="339" y="96" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">Edge LED 백라이트</text>
+<rect x="345" y="108" width="250" height="140" rx="3" fill="#343a40" stroke="#212529" stroke-width="2"/>
+<circle cx="357" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="357" cy="129.7" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="357" cy="143.4" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="357" cy="157.1" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="357" cy="170.8" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="357" cy="184.5" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="357" cy="198.2" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="357" cy="211.9" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="357" cy="225.6" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="357" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="370.3" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="370.3" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="383.6" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="383.6" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="396.9" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="396.9" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="410.2" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="410.2" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="423.5" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="423.5" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="436.8" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="436.8" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="450.1" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="450.1" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="463.4" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="463.4" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="476.7" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="476.7" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="490" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="490" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="503.3" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="503.3" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="516.6" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="516.6" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="529.9" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="529.9" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="543.2" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="543.2" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="556.5" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="556.5" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="569.8" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="569.8" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="583.1" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="583.1" cy="129.7" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="583.1" cy="143.4" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="583.1" cy="157.1" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="583.1" cy="170.8" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="583.1" cy="184.5" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="583.1" cy="198.2" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="583.1" cy="211.9" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="583.1" cy="225.6" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="583.1" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="470" y="280" font-size="13" text-anchor="middle" fill="#212529">테두리에만 LED를 두고</text>
+<text x="470" y="305" font-size="13" text-anchor="middle" fill="#212529">도광판으로 빛을 화면 전체에 퍼뜨린다</text>
+<text x="470" y="330" font-size="13" text-anchor="middle" fill="#212529">가장 얇게 만들 수 있다</text>
+<text x="644" y="96" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">Direct LED 백라이트</text>
+<rect x="650" y="108" width="250" height="140" rx="3" fill="#343a40" stroke="#212529" stroke-width="2"/>
+<circle cx="662" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="662" cy="129.7" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="662" cy="143.4" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="662" cy="157.1" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="662" cy="170.8" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="662" cy="184.5" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="662" cy="198.2" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="662" cy="211.9" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="662" cy="225.6" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="662" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="675.3" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="675.3" cy="129.7" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="675.3" cy="143.4" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="675.3" cy="157.1" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="675.3" cy="170.8" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="675.3" cy="184.5" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="675.3" cy="198.2" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="675.3" cy="211.9" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="675.3" cy="225.6" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="675.3" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="688.6" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="688.6" cy="129.7" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="688.6" cy="143.4" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="688.6" cy="157.1" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="688.6" cy="170.8" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="688.6" cy="184.5" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="688.6" cy="198.2" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="688.6" cy="211.9" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="688.6" cy="225.6" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="688.6" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="701.9" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="701.9" cy="129.7" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="701.9" cy="143.4" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="701.9" cy="157.1" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="701.9" cy="170.8" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="701.9" cy="184.5" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="701.9" cy="198.2" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="701.9" cy="211.9" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="701.9" cy="225.6" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="701.9" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="715.2" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="715.2" cy="129.7" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="715.2" cy="143.4" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="715.2" cy="157.1" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="715.2" cy="170.8" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="715.2" cy="184.5" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="715.2" cy="198.2" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="715.2" cy="211.9" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="715.2" cy="225.6" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="715.2" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="728.5" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="728.5" cy="129.7" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="728.5" cy="143.4" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="728.5" cy="157.1" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="728.5" cy="170.8" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="728.5" cy="184.5" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="728.5" cy="198.2" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="728.5" cy="211.9" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="728.5" cy="225.6" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="728.5" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="741.8" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="741.8" cy="129.7" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="741.8" cy="143.4" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="741.8" cy="157.1" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="741.8" cy="170.8" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="741.8" cy="184.5" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="741.8" cy="198.2" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="741.8" cy="211.9" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="741.8" cy="225.6" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="741.8" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="755.1" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="755.1" cy="129.7" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="755.1" cy="143.4" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="755.1" cy="157.1" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="755.1" cy="170.8" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="755.1" cy="184.5" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="755.1" cy="198.2" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="755.1" cy="211.9" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="755.1" cy="225.6" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="755.1" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="768.4" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="768.4" cy="129.7" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="768.4" cy="143.4" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="768.4" cy="157.1" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="768.4" cy="170.8" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="768.4" cy="184.5" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="768.4" cy="198.2" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="768.4" cy="211.9" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="768.4" cy="225.6" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="768.4" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="781.7" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="781.7" cy="129.7" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="781.7" cy="143.4" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="781.7" cy="157.1" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="781.7" cy="170.8" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="781.7" cy="184.5" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="781.7" cy="198.2" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="781.7" cy="211.9" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="781.7" cy="225.6" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="781.7" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="795" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="795" cy="129.7" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="795" cy="143.4" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="795" cy="157.1" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="795" cy="170.8" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="795" cy="184.5" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="795" cy="198.2" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="795" cy="211.9" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="795" cy="225.6" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="795" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="808.3" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="808.3" cy="129.7" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="808.3" cy="143.4" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="808.3" cy="157.1" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="808.3" cy="170.8" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="808.3" cy="184.5" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="808.3" cy="198.2" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="808.3" cy="211.9" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="808.3" cy="225.6" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="808.3" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="821.6" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="821.6" cy="129.7" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="821.6" cy="143.4" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="821.6" cy="157.1" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="821.6" cy="170.8" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="821.6" cy="184.5" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="821.6" cy="198.2" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="821.6" cy="211.9" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="821.6" cy="225.6" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="821.6" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="834.9" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="834.9" cy="129.7" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="834.9" cy="143.4" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="834.9" cy="157.1" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="834.9" cy="170.8" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="834.9" cy="184.5" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="834.9" cy="198.2" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="834.9" cy="211.9" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="834.9" cy="225.6" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="834.9" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="848.2" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="848.2" cy="129.7" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="848.2" cy="143.4" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="848.2" cy="157.1" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="848.2" cy="170.8" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="848.2" cy="184.5" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="848.2" cy="198.2" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="848.2" cy="211.9" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="848.2" cy="225.6" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="848.2" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="861.5" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="861.5" cy="129.7" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="861.5" cy="143.4" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="861.5" cy="157.1" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="861.5" cy="170.8" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="861.5" cy="184.5" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="861.5" cy="198.2" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="861.5" cy="211.9" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="861.5" cy="225.6" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="861.5" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="874.8" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="874.8" cy="129.7" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="874.8" cy="143.4" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="874.8" cy="157.1" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="874.8" cy="170.8" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="874.8" cy="184.5" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="874.8" cy="198.2" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="874.8" cy="211.9" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="874.8" cy="225.6" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="874.8" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="888.1" cy="116" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="888.1" cy="129.7" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="888.1" cy="143.4" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="888.1" cy="157.1" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="888.1" cy="170.8" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="888.1" cy="184.5" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="888.1" cy="198.2" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="888.1" cy="211.9" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="888.1" cy="225.6" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="888.1" cy="239.3" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="775" y="280" font-size="13" text-anchor="middle" fill="#212529">화면 뒤 전체에 LED를 깐다</text>
+<text x="775" y="305" font-size="13" text-anchor="middle" fill="#212529">구역별 밝기 조절(로컬 디밍)이 쉽다</text>
+<text x="775" y="330" font-size="13" text-anchor="middle" fill="#212529">명암비가 좋으나 두꺼워진다</text>
+</svg>

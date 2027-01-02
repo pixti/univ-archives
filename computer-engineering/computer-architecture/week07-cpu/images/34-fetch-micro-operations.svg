@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 640" width="940" height="640" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>인출 단계의 마이크로연산</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">인출 단계의 마이크로연산</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">PC가 가리키는 주기억장치의 명령어를 IR로 가져온다</text>
+<rect x="30" y="76" width="70" height="38" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="65" y="99.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">클록</text>
+<rect x="100" y="76" width="280" height="38" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="240" y="99.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">마이크로연산</text>
+<rect x="380" y="76" width="530" height="38" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="645" y="99.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">동작</text>
+<rect x="30" y="114" width="70" height="38" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="65" y="137.86" font-size="13.5" text-anchor="middle" fill="#212529">t0</text>
+<rect x="100" y="114" width="280" height="38" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="240" y="137.86" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">PC → MAR</text>
+<rect x="380" y="114" width="530" height="38" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="645" y="137.86" font-size="13.5" text-anchor="middle" fill="#212529">PC의 주소를 MAR로 보낸다</text>
+<rect x="30" y="152" width="70" height="38" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="65" y="175.86" font-size="13.5" text-anchor="middle" fill="#212529">t1</text>
+<rect x="100" y="152" width="280" height="38" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="240" y="167.085" font-size="13.5" text-anchor="middle" fill="#e8590c" font-weight="700">M(MAR) → MBR</text>
+<text x="240" y="184.635" font-size="13.5" text-anchor="middle" fill="#e8590c" font-weight="700">PC + 1 → PC</text>
+<rect x="380" y="152" width="530" height="38" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="645" y="167.085" font-size="13.5" text-anchor="middle" fill="#212529">주소 버스로 주소를 보내고, 데이터 버스로 명령어를 MBR에 받는다</text>
+<text x="645" y="184.635" font-size="13.5" text-anchor="middle" fill="#212529">동시에 PC를 다음 명령어의 주소로 늘린다</text>
+<rect x="30" y="190" width="70" height="38" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="65" y="213.86" font-size="13.5" text-anchor="middle" fill="#212529">t2</text>
+<rect x="100" y="190" width="280" height="38" fill="#f3f0ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="240" y="213.86" font-size="13.5" text-anchor="middle" fill="#7048e8" font-weight="700">MBR → IR</text>
+<rect x="380" y="190" width="530" height="38" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="645" y="213.86" font-size="13.5" text-anchor="middle" fill="#212529">MBR의 명령어를 IR로 보낸다</text>
+<rect x="90" y="246" width="340" height="350" rx="4" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="90" y="246" width="340" height="36" rx="4" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="260" y="269.4" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">CPU</text>
+<polyline points="487,282 487,596" fill="none" stroke="#e03131" stroke-width="2.4"/>
+<text x="487" y="270" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">주소 버스</text>
+<polyline points="567,282 567,596" fill="none" stroke="#212529" stroke-width="2.4"/>
+<text x="567" y="270" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">데이터 버스</text>
+<polyline points="647,282 647,596" fill="none" stroke="#2f9e44" stroke-width="2.4"/>
+<text x="647" y="270" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">제어 버스</text>
+<polyline points="250,302 250,582" fill="none" stroke="#212529" stroke-width="3"/>
+<text x="258" y="308" font-size="11.5" text-anchor="start" fill="#495057">내부 버스</text>
+<polyline points="202,361 250,361" fill="none" stroke="#212529" stroke-width="1.8"/>
+<polyline points="202,433 250,433" fill="none" stroke="#212529" stroke-width="1.8"/>
+<polyline points="202,506 250,506" fill="none" stroke="#212529" stroke-width="1.8"/>
+<polyline points="250,342 302,342" fill="none" stroke="#212529" stroke-width="1.8"/>
+<polyline points="250,411 302,411" fill="none" stroke="#212529" stroke-width="1.8"/>
+<polyline points="250,477 302,477" fill="none" stroke="#212529" stroke-width="1.8"/>
+<polyline points="250,544 302,544" fill="none" stroke="#212529" stroke-width="1.8"/>
+<polyline points="347,492 347,528" fill="none" stroke="#212529" stroke-width="1.8"/>
+<polyline points="392,342 487,342" fill="none" stroke="#e03131" stroke-width="2"/>
+<polyline points="487,376 720,376" fill="none" stroke="#e03131" stroke-width="2"/>
+<circle cx="487" cy="342" r="3.2" fill="#e03131"/>
+<circle cx="487" cy="376" r="3.2" fill="#e03131"/>
+<polyline points="392,411 647,411" fill="none" stroke="#2f9e44" stroke-width="2"/>
+<polyline points="647,431 720,431" fill="none" stroke="#2f9e44" stroke-width="2"/>
+<circle cx="647" cy="411" r="3.2" fill="#2f9e44"/>
+<circle cx="647" cy="431" r="3.2" fill="#2f9e44"/>
+<polyline points="392,544 567,544" fill="none" stroke="#212529" stroke-width="2"/>
+<polyline points="567,501 720,501" fill="none" stroke="#212529" stroke-width="2"/>
+<circle cx="567" cy="544" r="3.2" fill="#212529"/>
+<circle cx="567" cy="501" r="3.2" fill="#212529"/>
+<rect x="112" y="346" width="90" height="30" rx="3" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="157" y="366.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">PC</text>
+<rect x="112" y="491" width="90" height="30" rx="3" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="157" y="511.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">ACC</text>
+<rect x="302" y="327" width="90" height="30" rx="3" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="347" y="347.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">MAR</text>
+<rect x="302" y="396" width="90" height="30" rx="3" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="347" y="416.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">CU</text>
+<rect x="302" y="462" width="90" height="30" rx="3" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="347" y="482.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">IR</text>
+<rect x="302" y="529" width="90" height="30" rx="3" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="347" y="549.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">MBR</text>
+<polygon points="132,411 182,411 204,456 176,456 168,443 146,443 138,456 110,456" fill="#fff4e6" stroke="#e8590c" stroke-width="1.6"/>
+<text x="157" y="433" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">ALU</text>
+<rect x="720" y="346" width="112" height="190" rx="4" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="776" y="436.94" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">주기억장치</text>
+<text x="776" y="455.14" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">(Memory)</text>
+<polyline points="202,361 250,361 250,342 302,342" fill="none" stroke="#1c7ed6" stroke-width="4" stroke-dasharray="6 4"/>
+<polyline points="250,342 302,342" fill="none" stroke="#1c7ed6" stroke-width="3" marker-end="url(#a1c7ed6)"/>
+<polyline points="392,342 487,342 487,376 720,376" fill="none" stroke="#e8590c" stroke-width="4" stroke-dasharray="6 4"/>
+<polyline points="487,376 720,376" fill="none" stroke="#e8590c" stroke-width="3" marker-end="url(#ae8590c)"/>
+<polyline points="720,501 567,501 567,544 392,544" fill="none" stroke="#e8590c" stroke-width="4" stroke-dasharray="6 4"/>
+<polyline points="567,544 392,544" fill="none" stroke="#e8590c" stroke-width="3" marker-end="url(#ae8590c)"/>
+<polyline points="347,529 347,492" fill="none" stroke="#7048e8" stroke-width="4" stroke-dasharray="6 4"/>
+<polyline points="347,529 347,492" fill="none" stroke="#7048e8" stroke-width="3" marker-end="url(#a7048e8)"/>
+<circle cx="228" cy="344" r="12" fill="#1c7ed6"/>
+<text x="228" y="348.3" font-size="12" text-anchor="middle" fill="#fff" font-weight="700">t0</text>
+<circle cx="448" cy="326" r="12" fill="#e8590c"/>
+<text x="448" y="330.3" font-size="12" text-anchor="middle" fill="#fff" font-weight="700">t1</text>
+<circle cx="680" cy="485" r="12" fill="#e8590c"/>
+<text x="680" y="489.3" font-size="12" text-anchor="middle" fill="#fff" font-weight="700">t1</text>
+<circle cx="368" cy="511" r="12" fill="#7048e8"/>
+<text x="368" y="515.3" font-size="12" text-anchor="middle" fill="#fff" font-weight="700">t2</text>
+<text x="470" y="624" font-size="12.5" text-anchor="middle" fill="#495057">PC + 1은 한 명령어만큼 증가한다는 뜻이다. 해독 단계에서는 제어장치가 IR의 명령어를 해석한다</text>
+</svg>

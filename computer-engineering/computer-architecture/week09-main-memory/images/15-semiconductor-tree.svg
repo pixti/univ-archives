@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 440" width="940" height="440" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>반도체 기억장치의 분류</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">반도체 기억장치의 분류</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">모두 임의 접근이며 RAM은 휘발성, ROM은 비휘발성이다</text>
+<rect x="30" y="215" width="150" height="46" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="105" y="243.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">반도체 기억장치</text>
+<rect x="250" y="118" width="130" height="50" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="315" y="138.94" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">RAM</text>
+<text x="315" y="157.14" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">(휘발성)</text>
+<rect x="250" y="307" width="130" height="50" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="315" y="327.94" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">ROM</text>
+<text x="315" y="346.14" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">(비휘발성)</text>
+<polyline points="180,238 215,238 215,143 250,143" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="180,238 215,238 215,332 250,332" fill="none" stroke="#495057" stroke-width="1.6"/>
+<rect x="450" y="84" width="120" height="38" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="510" y="108.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">DRAM</text>
+<polyline points="380,143 415,143 415,103 450,103" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="586" y="108" font-size="13" text-anchor="start" fill="#212529">커패시터의 전하로 저장, 재충전(Refresh) 필요</text>
+<rect x="450" y="146" width="120" height="38" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="510" y="170.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">SRAM</text>
+<polyline points="380,143 415,143 415,165 450,165" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="586" y="170" font-size="13" text-anchor="start" fill="#212529">플립플롭으로 저장, 재충전 불필요</text>
+<rect x="450" y="216" width="120" height="38" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="510" y="240.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">Mask ROM</text>
+<polyline points="380,332 415,332 415,235 450,235" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="586" y="240" font-size="13" text-anchor="start" fill="#212529">제조 과정에서 마스크로 기록, 읽기만 가능</text>
+<rect x="450" y="270" width="120" height="38" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="510" y="294.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">PROM</text>
+<polyline points="380,332 415,332 415,289 450,289" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="586" y="294" font-size="13" text-anchor="start" fill="#212529">사용자가 한 번만 기록(퓨즈를 끊음)</text>
+<rect x="450" y="324" width="120" height="38" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="510" y="348.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">EPROM</text>
+<polyline points="380,332 415,332 415,343 450,343" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="586" y="348" font-size="13" text-anchor="start" fill="#212529">자외선(UV)으로 지우고 다시 기록</text>
+<rect x="450" y="378" width="120" height="38" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="510" y="402.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">EEPROM</text>
+<polyline points="380,332 415,332 415,397 450,397" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="586" y="402" font-size="13" text-anchor="start" fill="#212529">전기로 지우고 다시 기록(E²PROM)</text>
+</svg>

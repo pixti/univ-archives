@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 420" width="940" height="420" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>자기테이프의 기록 원리</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">자기테이프의 기록 원리</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">신호 전류가 만든 자기장이 틈을 지나는 테이프의 자성 입자를 한 방향으로 정렬한다</text>
+<rect x="684" y="76" width="236" height="134" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="684" y="222" width="236" height="92" rx="10" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<rect x="684" y="326" width="236" height="66" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="40" y="290" width="620" height="42" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="40" y="332" width="620" height="16" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="52,302 69,302" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="52,320 69,320" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="77,302 94,302" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="77,320 94,320" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="102,302 119,302" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="102,320 119,320" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="127,302 144,302" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="127,320 144,320" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="152,302 169,302" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="152,320 169,320" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="177,302 194,302" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="177,320 194,320" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="202,302 219,302" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="202,320 219,320" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="227,302 244,302" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="227,320 244,320" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="252,302 269,302" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="252,320 269,320" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="277,302 294,302" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="277,320 294,320" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="302,302 319,302" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="302,320 319,320" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="327,302 344,302" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="327,320 344,320" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="395.382,295.027 396.618,308.973" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="390.418,315.776 401.582,324.224" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="425.554,297.74 414.446,306.26" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="416.062,314.213 423.938,325.787" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="437.602,299.16 450.398,304.84" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="449.699,315.935 438.301,324.065" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="461.92,305.469 474.08,298.531" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="465.835,326.657 470.165,313.343" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="491.351,308.97 492.649,295.03" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="490.767,313.109 493.233,326.891" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="522.818,303.587 509.182,300.413" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="517.162,313.097 514.838,326.903" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="536.727,295.812 543.273,308.188" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="534.5,315.671 545.5,324.329" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="562.443,295.175 565.557,308.825" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="557.723,323.099 570.277,316.901" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="584.686,308.166 591.314,295.834" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="585.577,326.567 590.423,313.433" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="609.835,308.657 614.165,295.343" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="609.56,313.439 614.44,326.561" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="638.564,295.487 633.436,308.513" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<polyline points="640.898,325.001 631.102,314.999" fill="none" stroke="#212529" stroke-width="1.3" marker-end="url(#a212529)"/>
+<path d="M371 284 A84 84 0 1 0 361 284 L361 246 A46 46 0 1 1 371 246 Z" fill="#adb5bd" fill-opacity="1" stroke="#495057" stroke-width="1.6"/>
+<polyline points="350.267,161.058 328.387,119.339" fill="none" stroke="#e03131" stroke-width="2.4"/>
+<polyline points="360.155,158.409 349.018,112.635" fill="none" stroke="#e03131" stroke-width="2.4"/>
+<polyline points="370.39,158.23 370.658,111.122" fill="none" stroke="#e03131" stroke-width="2.4"/>
+<polyline points="380.365,160.533 392.021,114.889" fill="none" stroke="#e03131" stroke-width="2.4"/>
+<polyline points="389.486,165.18 411.838,123.712" fill="none" stroke="#e03131" stroke-width="2.4"/>
+<polyline points="250,104 318.387,104 328.387,119.339" fill="none" stroke="#e03131" stroke-width="2" marker-end="url(#ae03131)"/>
+<polyline points="411.838,123.712 421.838,104 500,104" fill="none" stroke="#e03131" stroke-width="2" marker-end="url(#ae03131)"/>
+<text x="240" y="109" font-size="12.5" text-anchor="end" fill="#e03131" font-weight="700">신호 전류 (Signal current)</text>
+<path d="M359 286 Q366 306 373 286" fill="none" fill-opacity="1" stroke="#1c7ed6" stroke-width="2"/>
+<path d="M352 285 Q366 320 380 285" fill="none" fill-opacity="1" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="466" y="200" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">테이프 헤드 (Tape head)</text>
+<text x="466" y="262" font-size="12.5" text-anchor="start" fill="#1c7ed6" font-weight="700">틈의 자기장 (Magnetic field)</text>
+<polyline points="460,258 384,290" fill="none" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="190" y="278" font-size="12.5" text-anchor="middle" fill="#212529">기록된 구간: 방향이 정렬됨</text>
+<text x="530" y="282" font-size="12" text-anchor="middle" fill="#212529"></text>
+<text x="530" y="368" font-size="12.5" text-anchor="middle" fill="#212529">아직 기록되지 않은 구간: 방향이 제각각</text>
+<polyline points="230,392 90,392" fill="none" stroke="#212529" stroke-width="2.2" marker-end="url(#a212529)"/>
+<text x="242" y="397" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">테이프 이동 방향 (Tape motion)</text>
+<text x="50" y="368" font-size="12.5" text-anchor="start" fill="#212529">산화 물질 자성층 + 폴리에스테르 바탕</text>
+<text x="698" y="98" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">장점</text>
+<text x="700" y="124" font-size="13" text-anchor="start" fill="#212529">대용량</text>
+<text x="700" y="141.55" font-size="13" text-anchor="start" fill="#212529">장기 보관</text>
+<text x="700" y="159.1" font-size="13" text-anchor="start" fill="#212529">낮은 가격</text>
+<text x="700" y="176.65" font-size="13" text-anchor="start" fill="#212529">내구성</text>
+<text x="698" y="244" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">단점</text>
+<text x="700" y="270" font-size="13" text-anchor="start" fill="#212529">순차적 접근</text>
+<text x="700" y="287.55" font-size="13" text-anchor="start" fill="#212529">느린 접근시간, 복잡한 구동 방식</text>
+<text x="698" y="348" font-size="14" text-anchor="start" fill="#212529" font-weight="700">용도</text>
+<text x="700" y="372" font-size="13" text-anchor="start" fill="#212529">백업, 아카이브 (DAT, DLT)</text>
+</svg>

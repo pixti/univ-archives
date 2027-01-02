@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 540" width="940" height="540" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>3D 프린터의 적층 원리와 방식</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">3D 프린터의 적층 원리와 방식</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">설계 모형을 얇은 층으로 자르고, 재료를 아래층부터 한 층씩 쌓아 입체를 만든다</text>
+<rect x="20" y="74" width="440" height="286" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="480" y="74" width="440" height="286" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="34" y="96" font-size="14" text-anchor="start" fill="#212529" font-weight="700">FDM 방식의 구조</text>
+<polyline points="70,330 70,128 300,128 300,330" fill="none" stroke="#495057" stroke-width="8"/>
+<polyline points="70,190 300,190" fill="none" stroke="#868e96" stroke-width="5"/>
+<circle cx="390" cy="128" r="34" fill="#fff" stroke="#e8590c" stroke-width="2"/>
+<circle cx="390" cy="128" r="10" fill="#fff" stroke="#e8590c" stroke-width="2"/>
+<text x="390" y="182" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">필라멘트</text>
+<path d="M374 98 Q300 86 210 104 Q186 120 186 170" fill="none" stroke="#e8590c" stroke-width="4"/>
+<rect x="162" y="168" width="48" height="40" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="186" y="192.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">가열</text>
+<polygon points="176,208 196,208 188,222 184,222" fill="#e03131" stroke="#e03131" stroke-width="1.3"/>
+<rect x="138" y="300" width="96" height="13" rx="5" fill="#ffd8a8" stroke="#e8590c" stroke-width="1"/>
+<rect x="144" y="285" width="84" height="13" rx="5" fill="#ffd8a8" stroke="#e8590c" stroke-width="1"/>
+<rect x="151" y="270" width="70" height="13" rx="5" fill="#ffd8a8" stroke="#e8590c" stroke-width="1"/>
+<rect x="157" y="255" width="58" height="13" rx="5" fill="#ffd8a8" stroke="#e8590c" stroke-width="1"/>
+<rect x="162" y="240" width="48" height="13" rx="5" fill="#ffd8a8" stroke="#e8590c" stroke-width="1"/>
+<rect x="166" y="225" width="40" height="13" rx="5" fill="#ffd8a8" stroke="#e8590c" stroke-width="1"/>
+<rect x="166" y="211" width="20" height="11" rx="5" fill="#ffd8a8" stroke="#e8590c" stroke-width="1"/>
+<rect x="90" y="315" width="190" height="12" rx="2" fill="#495057" stroke="none" stroke-width="1"/>
+<text x="318" y="208" font-size="12.5" text-anchor="start" fill="#212529">노즐이 X·Y로 이동</text>
+<text x="318" y="262" font-size="12.5" text-anchor="start" fill="#212529">한 층을 그린 뒤</text>
+<text x="318" y="281" font-size="12.5" text-anchor="start" fill="#212529">Z 방향으로</text>
+<text x="318" y="300" font-size="12.5" text-anchor="start" fill="#212529">한 층 높이만큼 이동</text>
+<text x="185" y="350" font-size="12.5" text-anchor="middle" fill="#212529">조형판 (Bed)</text>
+<text x="494" y="96" font-size="14" text-anchor="start" fill="#212529" font-weight="700">출력 순서</text>
+<rect x="500" y="112" width="110" height="40" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="555" y="136.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1. 모델링</text>
+<text x="765" y="136.68" font-size="13" text-anchor="middle" fill="#212529">3D 설계 프로그램이나 3D 스캐너로 모형을 만든다</text>
+<polyline points="555,152 555,170" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="500" y="172" width="110" height="40" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="555" y="196.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">2. 슬라이싱</text>
+<text x="765" y="196.68" font-size="13" text-anchor="middle" fill="#212529">모형을 수평으로 얇게 잘라 층별 경로를 만든다</text>
+<polyline points="555,212 555,230" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="500" y="232" width="110" height="40" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="555" y="256.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">3. 적층</text>
+<text x="765" y="256.68" font-size="13" text-anchor="middle" fill="#212529">아래층부터 재료를 녹이거나 굳혀 차례로 쌓는다</text>
+<polyline points="555,272 555,290" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="500" y="292" width="110" height="40" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="555" y="316.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">4. 후가공</text>
+<text x="765" y="316.68" font-size="13" text-anchor="middle" fill="#212529">지지대를 떼어 내고 표면을 다듬는다</text>
+<rect x="20" y="382" width="90" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="65" y="400.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">방식</text>
+<rect x="110" y="382" width="260" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="240" y="400.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">이름</text>
+<rect x="370" y="382" width="220" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="480" y="400.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">재료</text>
+<rect x="590" y="382" width="330" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="755" y="400.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">굳히는 수단</text>
+<rect x="20" y="410" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="65" y="428.68" font-size="13" text-anchor="middle" fill="#212529">FDM</text>
+<rect x="110" y="410" width="260" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="240" y="428.68" font-size="13" text-anchor="middle" fill="#212529">Fused Deposition Modeling</text>
+<rect x="370" y="410" width="220" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="428.68" font-size="13" text-anchor="middle" fill="#212529">플라스틱 필라멘트</text>
+<rect x="590" y="410" width="330" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="755" y="428.68" font-size="13" text-anchor="middle" fill="#212529">열로 녹여 압출한 뒤 식힌다</text>
+<rect x="20" y="438" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="65" y="456.68" font-size="13" text-anchor="middle" fill="#212529">SLA</text>
+<rect x="110" y="438" width="260" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="240" y="456.68" font-size="13" text-anchor="middle" fill="#212529">Stereolithography</text>
+<rect x="370" y="438" width="220" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="456.68" font-size="13" text-anchor="middle" fill="#212529">액체 광경화 수지</text>
+<rect x="590" y="438" width="330" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="755" y="456.68" font-size="13" text-anchor="middle" fill="#212529">레이저로 한 점씩 굳힌다</text>
+<rect x="20" y="466" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="65" y="484.68" font-size="13" text-anchor="middle" fill="#212529">SLM</text>
+<rect x="110" y="466" width="260" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="240" y="484.68" font-size="13" text-anchor="middle" fill="#212529">Selective Laser Melting</text>
+<rect x="370" y="466" width="220" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="484.68" font-size="13" text-anchor="middle" fill="#212529">금속 분말</text>
+<rect x="590" y="466" width="330" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="755" y="484.68" font-size="13" text-anchor="middle" fill="#212529">레이저로 분말을 녹여 붙인다</text>
+<rect x="20" y="494" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="65" y="512.68" font-size="13" text-anchor="middle" fill="#212529">DLP</text>
+<rect x="110" y="494" width="260" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="240" y="512.68" font-size="13" text-anchor="middle" fill="#212529">Digital Light Processing</text>
+<rect x="370" y="494" width="220" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="512.68" font-size="13" text-anchor="middle" fill="#212529">액체 광경화 수지</text>
+<rect x="590" y="494" width="330" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="755" y="512.68" font-size="13" text-anchor="middle" fill="#212529">프로젝터 빛으로 한 층을 한꺼번에 굳힌다</text>
+</svg>

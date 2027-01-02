@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>10진수의 자릿값과 자리 분리</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">10진수의 자릿값과 자리 분리</text>
+<text x="450" y="51" text-anchor="middle" font-size="12.5" fill="#495057">10으로 나눈 나머지를 거꾸로 읽으면 원래 숫자가 된다</text>
+<rect x="50" y="90" width="85" height="46" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="92.5" y="120.2" font-size="20" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="92" y="158" font-size="14" text-anchor="middle" fill="#212529">× 10³</text>
+<text x="92" y="184" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">= 1000</text>
+<text x="145" y="184" font-size="14" text-anchor="middle" fill="#212529">+</text>
+<rect x="155" y="90" width="85" height="46" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="197.5" y="120.2" font-size="20" text-anchor="middle" fill="#212529" font-weight="700">2</text>
+<text x="197" y="158" font-size="14" text-anchor="middle" fill="#212529">× 10²</text>
+<text x="197" y="184" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">= 200</text>
+<text x="250" y="184" font-size="14" text-anchor="middle" fill="#212529">+</text>
+<rect x="260" y="90" width="85" height="46" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="302.5" y="120.2" font-size="20" text-anchor="middle" fill="#212529" font-weight="700">3</text>
+<text x="302" y="158" font-size="14" text-anchor="middle" fill="#212529">× 10¹</text>
+<text x="302" y="184" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">= 30</text>
+<text x="355" y="184" font-size="14" text-anchor="middle" fill="#212529">+</text>
+<rect x="365" y="90" width="85" height="46" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="407.5" y="120.2" font-size="20" text-anchor="middle" fill="#212529" font-weight="700">4</text>
+<text x="407" y="158" font-size="14" text-anchor="middle" fill="#212529">× 10⁰</text>
+<text x="407" y="184" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">= 4</text>
+<rect x="50" y="210" width="400" height="68.55" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="60" y="229.65" font-size="13" text-anchor="start" fill="#212529">1234(10) = 1×10³ + 2×10² + 3×10¹ + 4×10⁰</text>
+<text x="60" y="248.5" font-size="13" text-anchor="start" fill="#212529">= 1×1000 + 2×100 + 3×10 + 4×1</text>
+<text x="60" y="267.35" font-size="13" text-anchor="start" fill="#212529">= 1000 + 200 + 30 + 4 = 1234(10)</text>
+<text x="542" y="107" font-size="14" text-anchor="middle" fill="#495057">10</text>
+<polyline points="562,87 562,125 630,125" fill="none" stroke="#212529" stroke-width="1.5"/>
+<text x="596" y="107" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">1234</text>
+<text x="542" y="151" font-size="14" text-anchor="middle" fill="#495057">10</text>
+<polyline points="562,131 562,169 630,169" fill="none" stroke="#212529" stroke-width="1.5"/>
+<text x="596" y="151" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">123</text>
+<text x="648" y="151" font-size="14" text-anchor="middle" fill="#495057">→</text>
+<text x="675" y="151" font-size="15" text-anchor="middle" fill="#e03131" font-weight="700">4</text>
+<text x="542" y="195" font-size="14" text-anchor="middle" fill="#495057">10</text>
+<polyline points="562,175 562,213 630,213" fill="none" stroke="#212529" stroke-width="1.5"/>
+<text x="596" y="195" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">12</text>
+<text x="648" y="195" font-size="14" text-anchor="middle" fill="#495057">→</text>
+<text x="675" y="195" font-size="15" text-anchor="middle" fill="#e03131" font-weight="700">3</text>
+<text x="542" y="239" font-size="14" text-anchor="middle" fill="#495057">10</text>
+<polyline points="562,219 562,257 630,257" fill="none" stroke="#212529" stroke-width="1.5"/>
+<text x="596" y="239" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="648" y="239" font-size="14" text-anchor="middle" fill="#495057">→</text>
+<text x="675" y="239" font-size="15" text-anchor="middle" fill="#e03131" font-weight="700">2</text>
+<text x="596" y="283" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="648" y="283" font-size="14" text-anchor="middle" fill="#495057">→</text>
+<text x="675" y="283" font-size="15" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<polyline points="702,285 702,137" fill="none" stroke="#e03131" stroke-width="2" marker-end="url(#ae03131)"/>
+<text x="735" y="180" font-size="13" text-anchor="start" fill="#e03131" font-weight="700">아래에서 위로 읽기</text>
+<text x="735" y="197.55" font-size="13" text-anchor="start" fill="#e03131" font-weight="700">1 → 2 → 3 → 4</text>
+</svg>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>명령어 사이클: 3단계와 4단계</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">명령어 사이클: 3단계와 4단계</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">인출과 저장은 메모리에서, 해석은 제어장치(CU)에서, 실행은 ALU에서 이루어진다</text>
+<text x="20" y="92" font-size="14" text-anchor="start" fill="#212529" font-weight="700">3단계: 인출 → 해석 → 실행</text>
+<rect x="20" y="106" width="80" height="110" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="60" y="166.04" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">메모리</text>
+<rect x="100" y="106" width="365" height="110" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="20" y="226" width="80" height="110" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="60" y="286.04" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">CPU</text>
+<rect x="100" y="226" width="182" height="110" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="282" y="226" width="183" height="110" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="100" y="344" width="182" height="32" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="191" y="364.68" font-size="13" text-anchor="middle" fill="#212529">ALU, 논리 장치</text>
+<rect x="282" y="344" width="183" height="32" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="373.5" y="364.68" font-size="13" text-anchor="middle" fill="#212529">제어장치(CU)</text>
+<ellipse cx="282" cy="161" rx="58" ry="26" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="282" y="157.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">인출</text>
+<text x="282" y="174.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Fetch</text>
+<ellipse cx="373" cy="281" rx="58" ry="26" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="373" y="277.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">해석</text>
+<text x="373" y="294.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Decode</text>
+<ellipse cx="191" cy="281" rx="58" ry="26" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="191" y="277.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">실행</text>
+<text x="191" y="294.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Execute</text>
+<polyline points="315,281 249,281" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<polyline points="316,183 363,255" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<polyline points="201,255 248,183" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<text x="495" y="92" font-size="14" text-anchor="start" fill="#212529" font-weight="700">4단계: 인출 → 해석 → 실행 → 저장</text>
+<rect x="495" y="106" width="80" height="110" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="535" y="166.04" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">메모리</text>
+<rect x="575" y="106" width="365" height="110" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="495" y="226" width="80" height="110" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="535" y="286.04" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">CPU</text>
+<rect x="575" y="226" width="182" height="110" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="757" y="226" width="183" height="110" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="575" y="344" width="182" height="32" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="666" y="364.68" font-size="13" text-anchor="middle" fill="#212529">ALU, 논리 장치</text>
+<rect x="757" y="344" width="183" height="32" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="848.5" y="364.68" font-size="13" text-anchor="middle" fill="#212529">제어장치(CU)</text>
+<ellipse cx="848" cy="161" rx="58" ry="26" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="848" y="157.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">인출</text>
+<text x="848" y="174.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Fetch</text>
+<ellipse cx="848" cy="281" rx="58" ry="26" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="848" y="277.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">해석</text>
+<text x="848" y="294.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Decode</text>
+<ellipse cx="666" cy="281" rx="58" ry="26" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="666" y="277.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">실행</text>
+<text x="666" y="294.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Execute</text>
+<polyline points="790,281 724,281" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<ellipse cx="666" cy="161" rx="58" ry="26" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="666" y="157.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">저장</text>
+<text x="666" y="174.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Store</text>
+<polyline points="848,187 848,255" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<polyline points="666,255 666,187" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<polyline points="724,161 790,161" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<text x="480" y="404" font-size="12.5" text-anchor="middle" fill="#495057">머신 사이클과 명령어 사이클을 같은 뜻으로 쓰기도 한다</text>
+</svg>

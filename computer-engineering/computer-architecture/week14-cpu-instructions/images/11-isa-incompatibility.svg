@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" width="900" height="350" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>명령어 집합이 다르면 실행할 수 없다</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">명령어 집합이 다르면 실행할 수 없다</text>
+<text x="450" y="51" text-anchor="middle" font-size="12.5" fill="#495057">기계어는 특정 명령어 집합에 맞추어 만들어진다</text>
+<rect x="20" y="80" width="260" height="44" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="150" y="107.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">윈도우 S/W</text>
+<rect x="20" y="150" width="260" height="44" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="150" y="176.86" font-size="13.5" text-anchor="middle" fill="#212529">x86 기계어</text>
+<rect x="20" y="250" width="260" height="44" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="150" y="277.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">x86 CPU (PC)</text>
+<polyline points="150,124 150,150" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="150,194 150,250" fill="none" stroke="#2f9e44" stroke-width="1.8" marker-end="url(#a2f9e44)"/>
+<text x="162" y="226" font-size="12.5" text-anchor="start" fill="#2f9e44" font-weight="700">실행 가능</text>
+<rect x="620" y="80" width="260" height="44" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="750" y="107.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">안드로이드 앱 (네이티브)</text>
+<rect x="620" y="150" width="260" height="44" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="750" y="176.86" font-size="13.5" text-anchor="middle" fill="#212529">ARM 기계어</text>
+<rect x="620" y="250" width="260" height="44" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="750" y="277.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">ARM CPU (스마트폰)</text>
+<polyline points="750,124 750,150" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="750,194 750,250" fill="none" stroke="#2f9e44" stroke-width="1.8" marker-end="url(#a2f9e44)"/>
+<text x="762" y="226" font-size="12.5" text-anchor="start" fill="#2f9e44" font-weight="700">실행 가능</text>
+<polyline points="280,166 400,208" fill="none" stroke="#e03131" stroke-width="1.8" stroke-dasharray="6 4"/>
+<polyline points="500,232 620,272" fill="none" stroke="#e03131" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#ae03131)"/>
+<polyline points="620,166 500,208" fill="none" stroke="#e03131" stroke-width="1.8" stroke-dasharray="6 4"/>
+<polyline points="400,232 280,272" fill="none" stroke="#e03131" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#ae03131)"/>
+<rect x="390" y="196" width="120" height="48" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="450" y="225.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">실행 불가</text>
+<rect x="20" y="308" width="860" height="30.125" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="30" y="327.125" font-size="12.5" text-anchor="start" fill="#212529">실행하려면 대상 CPU용으로 다시 컴파일하거나, 에뮬레이터로 명령어를 변환해야 한다. 운영체제가 다르면 시스템 호출 방식도 다르다.</text>
+</svg>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>폰 노이만 구조와 프로그램 내장 방식</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">폰 노이만 구조와 프로그램 내장 방식</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">명령어와 데이터를 같은 주기억장치에 두고, CPU가 버스로 하나씩 가져와 처리한다</text>
+<rect x="260" y="80" width="420" height="320" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="330" y="190" width="280" height="196" rx="10" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="470" y="100" font-size="14" text-anchor="middle" fill="#e8590c" font-weight="700">CPU</text>
+<text x="470" y="210" font-size="12.5" text-anchor="middle" fill="#495057" font-weight="700">처리부(Processor)</text>
+<rect x="390" y="112" width="160" height="54" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="470" y="135.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">제어장치</text>
+<text x="470" y="152.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Control Unit</text>
+<rect x="390" y="220" width="160" height="42" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="470" y="245.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">레지스터(Registers)</text>
+<rect x="390" y="300" width="160" height="66" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="470" y="329.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">조합 논리(ALU)</text>
+<text x="470" y="346.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Combinational Logic</text>
+<rect x="60" y="312" width="110" height="48" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="115" y="332.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">입력장치</text>
+<text x="115" y="349.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Input</text>
+<rect x="790" y="312" width="110" height="48" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="845" y="332.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">출력장치</text>
+<text x="845" y="349.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Output</text>
+<rect x="390" y="434" width="160" height="52" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="470" y="456.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">주기억장치</text>
+<text x="470" y="473.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Main Memory</text>
+<polyline points="390,120 115,120 115,312" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)" marker-start="url(#ae03131)"/>
+<polyline points="390,132 285,132 285,468 390,468" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)" marker-start="url(#ae03131)"/>
+<polyline points="390,144 308,144 308,324 390,324" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)" marker-start="url(#ae03131)"/>
+<polyline points="390,157 350,157 350,234 390,234" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)" marker-start="url(#ae03131)"/>
+<polyline points="550,122 845,122 845,312" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)" marker-start="url(#ae03131)"/>
+<polyline points="20,336 60,336" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<polyline points="170,336 390,336" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<polyline points="550,336 790,336" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<polyline points="900,336 940,336" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<polyline points="390,250 370,250 370,309 390,309" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<polyline points="550,312 578,312 578,241 550,241" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<polyline points="550,352 630,352 630,448 550,448" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<polyline points="390,448 350,448 350,352 390,352" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<polyline points="550,472 655,472 655,150 550,150" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="600" y="143" font-size="12" text-anchor="middle" fill="#212529">명령어</text>
+<polyline points="720,440 760,440" fill="none" stroke="#e03131" stroke-width="2" marker-end="url(#ae03131)" marker-start="url(#ae03131)"/>
+<text x="770" y="444" font-size="12.5" text-anchor="start" fill="#212529">제어 신호</text>
+<polyline points="720,466 760,466" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="770" y="470" font-size="12.5" text-anchor="start" fill="#212529">명령어 · 데이터</text>
+<text x="60" y="530" font-size="13.5" text-anchor="start" fill="#212529" font-weight="700">명령어 실행 5단계</text>
+<rect x="60" y="545" width="150" height="58" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="135" y="570.375" font-size="12.5" text-anchor="middle" fill="#212529">인출(Fetch)</text>
+<text x="135" y="586.625" font-size="12.5" text-anchor="middle" fill="#212529">메모리 → IR</text>
+<rect x="232" y="545" width="150" height="58" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="307" y="570.375" font-size="12.5" text-anchor="middle" fill="#212529">해독(Decode)</text>
+<text x="307" y="586.625" font-size="12.5" text-anchor="middle" fill="#212529">제어장치가 해석</text>
+<polyline points="210,574 232,574" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="404" y="545" width="150" height="58" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="479" y="570.375" font-size="12.5" text-anchor="middle" fill="#212529">실행(Execute)</text>
+<text x="479" y="586.625" font-size="12.5" text-anchor="middle" fill="#212529">ALU가 연산</text>
+<polyline points="382,574 404,574" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="576" y="545" width="150" height="58" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="651" y="570.375" font-size="12.5" text-anchor="middle" fill="#212529">저장(Memory)</text>
+<text x="651" y="586.625" font-size="12.5" text-anchor="middle" fill="#212529">메모리 접근</text>
+<polyline points="554,574 576,574" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="748" y="545" width="150" height="58" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="823" y="570.375" font-size="12.5" text-anchor="middle" fill="#212529">라이트백(Write Back)</text>
+<text x="823" y="586.625" font-size="12.5" text-anchor="middle" fill="#212529">결과를 레지스터에 기록</text>
+<polyline points="726,574 748,574" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="480" y="626" font-size="12.5" text-anchor="middle" fill="#495057">라이트백: 연산 결과를 다음 명령어의 입력으로 쓸 수 있도록 레지스터에 다시 기록한다</text>
+</svg>

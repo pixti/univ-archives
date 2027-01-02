@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 460" width="940" height="460" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>레이저 프린터의 인쇄 과정</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">레이저 프린터의 인쇄 과정</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">정전기로 드럼에 토너를 붙이고, 종이로 옮긴 뒤 열과 압력으로 녹여 붙인다</text>
+<rect x="20" y="74" width="530" height="366" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="570" y="74" width="350" height="366" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="34" y="96" font-size="14" text-anchor="start" fill="#212529" font-weight="700">드럼 주위의 배치 (드럼은 시계 방향으로 회전)</text>
+<circle cx="300" cy="240" r="78" fill="#ebfbee" stroke="#2f9e44" stroke-width="2.5"/>
+<text x="300" y="236" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">감광 드럼</text>
+<text x="300" y="256" font-size="12.5" text-anchor="middle" fill="#212529">(Drum)</text>
+<path d="M256 206 A56 56 0 0 1 344 206" fill="none" stroke="#2f9e44" stroke-width="2" marker-end="url(#a2f9e44)"/>
+<circle cx="232.118" cy="172.118" r="18" fill="#fff9db" stroke="#f08c00" stroke-width="1.8"/>
+<text x="206.118" y="177.118" font-size="13" text-anchor="end" fill="#212529" font-weight="700">① 대전 롤러</text>
+<rect x="440" y="104" width="90" height="34" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="485" y="125.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">레이저</text>
+<polygon points="384,112 404,124 398,134 378,122" fill="#99e9f2" stroke="#1c7ed6" stroke-width="1.3"/>
+<polyline points="440,121 392,124" fill="none" stroke="#e03131" stroke-width="2"/>
+<polyline points="390,126 339,172.45" fill="none" stroke="#e03131" stroke-width="2" marker-end="url(#ae03131)"/>
+<text x="352" y="118" font-size="13" text-anchor="end" fill="#212529" font-weight="700">② 노광</text>
+<text x="408" y="152" font-size="12" text-anchor="middle" fill="#212529">거울</text>
+<circle cx="395" cy="240" r="17" fill="#f1f3f5" stroke="#212529" stroke-width="1.6"/>
+<rect x="414" y="206" width="116" height="68" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="472" y="236.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">③ 현상</text>
+<text x="472" y="253.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">토너 통</text>
+<circle cx="378.417" cy="263.974" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="371.719" cy="279.754" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="361.886" cy="293.797" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="349.349" cy="305.488" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="334.655" cy="314.317" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="318.446" cy="319.898" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<polyline points="540,322 40,322" fill="none" stroke="#1c7ed6" stroke-width="3" marker-end="url(#a1c7ed6)"/>
+<text x="510" y="342" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">용지</text>
+<circle cx="300" cy="343" r="18" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.8"/>
+<text x="300" y="380" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">④ 전사 롤러 (용지 뒤 양전하)</text>
+<circle cx="140" cy="316" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="156" cy="316" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="172" cy="316" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="188" cy="316" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="204" cy="316" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="220" cy="316" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="236" cy="316" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="252" cy="316" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="268" cy="316" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="284" cy="316" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="110" cy="302" r="17" fill="#fff5f5" stroke="#e03131" stroke-width="1.8"/>
+<circle cx="110" cy="342" r="17" fill="#fff5f5" stroke="#e03131" stroke-width="1.8"/>
+<text x="110" y="380" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">⑤ 정착기 (Fuser)</text>
+<polygon points="220,230 188,218 188,242" fill="#ced4da" stroke="#495057" stroke-width="1.3"/>
+<text x="182" y="235" font-size="13" text-anchor="end" fill="#212529" font-weight="700">⑥ 청소 날</text>
+<text x="285" y="424" font-size="12.5" text-anchor="middle" fill="#495057">용지는 오른쪽에서 왼쪽으로 이동한다</text>
+<text x="584" y="96" font-size="14" text-anchor="start" fill="#212529" font-weight="700">단계별 동작</text>
+<text x="586" y="126" font-size="13" text-anchor="start" fill="#1c7ed6" font-weight="700">① 대전 (Charging)</text>
+<text x="736" y="118" font-size="12.5" text-anchor="start" fill="#212529">드럼 표면 전체를</text>
+<text x="736" y="136" font-size="12.5" text-anchor="start" fill="#212529">음전하로 고르게 채운다</text>
+<text x="586" y="179" font-size="13" text-anchor="start" fill="#1c7ed6" font-weight="700">② 노광 (Exposing)</text>
+<text x="736" y="171" font-size="12.5" text-anchor="start" fill="#212529">인쇄할 곳에 레이저를 쏘아</text>
+<text x="736" y="189" font-size="12.5" text-anchor="start" fill="#212529">그 부분의 전하를 없앤다</text>
+<text x="586" y="232" font-size="13" text-anchor="start" fill="#1c7ed6" font-weight="700">③ 현상 (Developing)</text>
+<text x="736" y="224" font-size="12.5" text-anchor="start" fill="#212529">음전하를 띤 토너가</text>
+<text x="736" y="242" font-size="12.5" text-anchor="start" fill="#212529">노광된 곳에만 달라붙는다</text>
+<text x="586" y="285" font-size="13" text-anchor="start" fill="#1c7ed6" font-weight="700">④ 전사 (Transferring)</text>
+<text x="736" y="277" font-size="12.5" text-anchor="start" fill="#212529">용지 뒤쪽의 양전하가</text>
+<text x="736" y="295" font-size="12.5" text-anchor="start" fill="#212529">토너를 종이로 끌어당긴다</text>
+<text x="586" y="338" font-size="13" text-anchor="start" fill="#1c7ed6" font-weight="700">⑤ 정착 (Fusing)</text>
+<text x="736" y="330" font-size="12.5" text-anchor="start" fill="#212529">열과 압력으로</text>
+<text x="736" y="348" font-size="12.5" text-anchor="start" fill="#212529">토너를 녹여 종이에 붙인다</text>
+<text x="586" y="391" font-size="13" text-anchor="start" fill="#1c7ed6" font-weight="700">⑥ 청소 (Cleaning)</text>
+<text x="736" y="383" font-size="12.5" text-anchor="start" fill="#212529">드럼에 남은 토너를 긁어내고</text>
+<text x="736" y="401" font-size="12.5" text-anchor="start" fill="#212529">남은 전하를 없앤다</text>
+</svg>

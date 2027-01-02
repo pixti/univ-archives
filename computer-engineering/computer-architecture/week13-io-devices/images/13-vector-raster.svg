@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 520" width="940" height="520" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>벡터 디스플레이와 래스터 디스플레이</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">벡터 디스플레이와 래스터 디스플레이</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">벡터는 선의 끝점을 따라 그리고, 래스터는 화면 전체를 한 줄씩 훑으며 그린다</text>
+<rect x="20" y="74" width="440" height="260" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="480" y="74" width="440" height="260" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="34" y="96" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">벡터 (Vector, Calligraphic, Stroke)</text>
+<text x="494" y="96" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">래스터 (Raster)</text>
+<rect x="34" y="112" width="126" height="140" rx="12" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="97,132 140,230" fill="none" stroke="#1c7ed6" stroke-width="2.5" marker-end="url(#a1c7ed6)"/>
+<circle cx="97" cy="132" r="3.5" fill="#e03131" stroke="none" stroke-width="1"/>
+<circle cx="54" cy="230" r="3.5" fill="#e03131" stroke="none" stroke-width="1"/>
+<circle cx="140" cy="230" r="3.5" fill="#e03131" stroke="none" stroke-width="1"/>
+<text x="97" y="272" font-size="12.5" text-anchor="middle" fill="#212529">① 첫 번째 선</text>
+<rect x="173" y="112" width="126" height="140" rx="12" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="236,132 279,230" fill="none" stroke="#212529" stroke-width="2.5" marker-end="url(#a212529)"/>
+<polyline points="279,230 193,230" fill="none" stroke="#1c7ed6" stroke-width="2.5" marker-end="url(#a1c7ed6)"/>
+<circle cx="236" cy="132" r="3.5" fill="#e03131" stroke="none" stroke-width="1"/>
+<circle cx="193" cy="230" r="3.5" fill="#e03131" stroke="none" stroke-width="1"/>
+<circle cx="279" cy="230" r="3.5" fill="#e03131" stroke="none" stroke-width="1"/>
+<text x="236" y="272" font-size="12.5" text-anchor="middle" fill="#212529">② 두 번째 선</text>
+<rect x="312" y="112" width="126" height="140" rx="12" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="375,132 418,230" fill="none" stroke="#212529" stroke-width="2.5" marker-end="url(#a212529)"/>
+<polyline points="418,230 332,230" fill="none" stroke="#212529" stroke-width="2.5" marker-end="url(#a212529)"/>
+<polyline points="332,230 375,132" fill="none" stroke="#1c7ed6" stroke-width="2.5" marker-end="url(#a1c7ed6)"/>
+<circle cx="375" cy="132" r="3.5" fill="#e03131" stroke="none" stroke-width="1"/>
+<circle cx="332" cy="230" r="3.5" fill="#e03131" stroke="none" stroke-width="1"/>
+<circle cx="418" cy="230" r="3.5" fill="#e03131" stroke="none" stroke-width="1"/>
+<text x="375" y="272" font-size="12.5" text-anchor="middle" fill="#212529">③ 세 번째 선</text>
+<rect x="494" y="112" width="126" height="140" rx="12" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="504,130 610,130" fill="none" stroke="#e03131" stroke-width="1" stroke-dasharray="6 4"/>
+<circle cx="557" cy="130" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="557" cy="130" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<polyline points="504,142.5 610,142.5" fill="none" stroke="#e03131" stroke-width="1" stroke-dasharray="6 4"/>
+<circle cx="551.625" cy="142.5" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="562.375" cy="142.5" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<polyline points="504,155 610,155" fill="none" stroke="#e03131" stroke-width="1" stroke-dasharray="6 4"/>
+<circle cx="546.25" cy="155" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="567.75" cy="155" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<text x="557" y="272" font-size="12.5" text-anchor="middle" fill="#212529">주사선 3개까지</text>
+<rect x="633" y="112" width="126" height="140" rx="12" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="643,130 749,130" fill="none" stroke="#e03131" stroke-width="1" stroke-dasharray="6 4"/>
+<circle cx="696" cy="130" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="696" cy="130" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<polyline points="643,142.5 749,142.5" fill="none" stroke="#e03131" stroke-width="1" stroke-dasharray="6 4"/>
+<circle cx="690.625" cy="142.5" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="701.375" cy="142.5" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<polyline points="643,155 749,155" fill="none" stroke="#e03131" stroke-width="1" stroke-dasharray="6 4"/>
+<circle cx="685.25" cy="155" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="706.75" cy="155" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<polyline points="643,167.5 749,167.5" fill="none" stroke="#e03131" stroke-width="1" stroke-dasharray="6 4"/>
+<circle cx="679.875" cy="167.5" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="712.125" cy="167.5" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<polyline points="643,180 749,180" fill="none" stroke="#e03131" stroke-width="1" stroke-dasharray="6 4"/>
+<circle cx="674.5" cy="180" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="717.5" cy="180" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<polyline points="643,192.5 749,192.5" fill="none" stroke="#e03131" stroke-width="1" stroke-dasharray="6 4"/>
+<circle cx="669.125" cy="192.5" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="722.875" cy="192.5" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<text x="696" y="272" font-size="12.5" text-anchor="middle" fill="#212529">주사선 6개까지</text>
+<rect x="772" y="112" width="126" height="140" rx="12" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="782,130 888,130" fill="none" stroke="#e03131" stroke-width="1" stroke-dasharray="6 4"/>
+<circle cx="835" cy="130" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="835" cy="130" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<polyline points="782,142.5 888,142.5" fill="none" stroke="#e03131" stroke-width="1" stroke-dasharray="6 4"/>
+<circle cx="829.625" cy="142.5" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="840.375" cy="142.5" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<polyline points="782,155 888,155" fill="none" stroke="#e03131" stroke-width="1" stroke-dasharray="6 4"/>
+<circle cx="824.25" cy="155" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="845.75" cy="155" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<polyline points="782,167.5 888,167.5" fill="none" stroke="#e03131" stroke-width="1" stroke-dasharray="6 4"/>
+<circle cx="818.875" cy="167.5" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="851.125" cy="167.5" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<polyline points="782,180 888,180" fill="none" stroke="#e03131" stroke-width="1" stroke-dasharray="6 4"/>
+<circle cx="813.5" cy="180" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="856.5" cy="180" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<polyline points="782,192.5 888,192.5" fill="none" stroke="#e03131" stroke-width="1" stroke-dasharray="6 4"/>
+<circle cx="808.125" cy="192.5" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="861.875" cy="192.5" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<polyline points="782,205 888,205" fill="none" stroke="#e03131" stroke-width="1" stroke-dasharray="6 4"/>
+<circle cx="802.75" cy="205" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="867.25" cy="205" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<polyline points="782,217.5 888,217.5" fill="none" stroke="#e03131" stroke-width="1" stroke-dasharray="6 4"/>
+<circle cx="797.375" cy="217.5" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="872.625" cy="217.5" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<polyline points="782,230 888,230" fill="none" stroke="#e03131" stroke-width="1" stroke-dasharray="6 4"/>
+<circle cx="792" cy="230" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="801.556" cy="230" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="811.111" cy="230" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="820.667" cy="230" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="830.222" cy="230" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="839.778" cy="230" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="849.333" cy="230" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="858.889" cy="230" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="868.444" cy="230" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<circle cx="878" cy="230" r="3.2" fill="#212529" stroke="none" stroke-width="1"/>
+<text x="835" y="272" font-size="12.5" text-anchor="middle" fill="#212529">주사선 9개까지</text>
+<text x="240" y="300" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">빔이 도형의 선만 따라 이동한다</text>
+<text x="700" y="300" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">빔이 모든 줄을 지나며 점을 켜고 끈다</text>
+<text x="240" y="322" font-size="12.5" text-anchor="middle" fill="#495057">예: 오실로스코프, 초기 레이더와 게임기</text>
+<text x="700" y="322" font-size="12.5" text-anchor="middle" fill="#495057">예: 오늘날의 모니터와 TV</text>
+<rect x="20" y="352" width="160" height="29" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="100" y="371.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">구분</text>
+<rect x="180" y="352" width="370" height="29" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="365" y="371.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">벡터 디스플레이</text>
+<rect x="550" y="352" width="370" height="29" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="735" y="371.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">래스터 디스플레이</text>
+<rect x="20" y="381" width="160" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="100" y="400.18" font-size="13" text-anchor="middle" fill="#212529">저장 구조</text>
+<rect x="180" y="381" width="370" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="365" y="400.18" font-size="13" text-anchor="middle" fill="#212529">디스플레이 리스트 (그리기 명령 목록)</text>
+<rect x="550" y="381" width="370" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="400.18" font-size="13" text-anchor="middle" fill="#212529">프레임 버퍼 (모든 화소의 값)</text>
+<rect x="20" y="410" width="160" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="100" y="429.18" font-size="13" text-anchor="middle" fill="#212529">사용하지 않는 것</text>
+<rect x="180" y="410" width="370" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="365" y="429.18" font-size="13" text-anchor="middle" fill="#212529">프레임 버퍼</text>
+<rect x="550" y="410" width="370" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="429.18" font-size="13" text-anchor="middle" fill="#212529">디스플레이 리스트</text>
+<rect x="20" y="439" width="160" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="100" y="458.18" font-size="13" text-anchor="middle" fill="#212529">장점</text>
+<rect x="180" y="439" width="370" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="365" y="458.18" font-size="13" text-anchor="middle" fill="#212529">선이 매끄럽고 계단 현상이 없다</text>
+<rect x="550" y="439" width="370" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="458.18" font-size="13" text-anchor="middle" fill="#212529">면을 채운 그림과 사진을 표현한다</text>
+<rect x="20" y="468" width="160" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="100" y="487.18" font-size="13" text-anchor="middle" fill="#212529">단점</text>
+<rect x="180" y="468" width="370" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="365" y="487.18" font-size="13" text-anchor="middle" fill="#212529">선이 많아지면 깜빡이고 면 표현이 어렵다</text>
+<rect x="550" y="468" width="370" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="487.18" font-size="13" text-anchor="middle" fill="#212529">비스듬한 선에 계단 현상이 생긴다</text>
+</svg>

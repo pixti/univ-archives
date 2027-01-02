@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>인텔 x86 SIMD 명령어 집합의 발전</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">인텔 x86 SIMD 명령어 집합의 발전</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">새 프로세서는 이전 명령어 집합을 모두 지원하면서 새 명령어를 추가한다</text>
+<polyline points="170.5,70 170.5,428" fill="none" stroke="#868e96" stroke-width="1" stroke-dasharray="6 4"/>
+<polyline points="632.5,70 632.5,428" fill="none" stroke="#868e96" stroke-width="1" stroke-dasharray="6 4"/>
+<polyline points="786.5,70 786.5,428" fill="none" stroke="#868e96" stroke-width="1" stroke-dasharray="6 4"/>
+<rect x="18" y="397" width="74" height="25" rx="2" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="55" y="413.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">MMX</text>
+<text x="55.5" y="450.14" font-size="11.5" text-anchor="middle" fill="#212529">펜티엄 MMX</text>
+<text x="55.5" y="480" font-size="12" text-anchor="middle" fill="#495057">1997</text>
+<rect x="95" y="397" width="74" height="25" rx="2" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="132" y="413.82" font-size="12" text-anchor="middle" fill="#212529">MMX</text>
+<text x="132.5" y="442.665" font-size="11.5" text-anchor="middle" fill="#212529">펜티엄 II</text>
+<text x="132.5" y="457.615" font-size="11.5" text-anchor="middle" fill="#212529">(Klamath)</text>
+<text x="132.5" y="480" font-size="12" text-anchor="middle" fill="#495057">1997</text>
+<rect x="172" y="397" width="74" height="25" rx="2" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="209" y="413.82" font-size="12" text-anchor="middle" fill="#212529">MMX</text>
+<rect x="172" y="370" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="209" y="386.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">SSE</text>
+<text x="209.5" y="442.665" font-size="11.5" text-anchor="middle" fill="#212529">펜티엄 III</text>
+<text x="209.5" y="457.615" font-size="11.5" text-anchor="middle" fill="#212529">(Katmai)</text>
+<text x="209.5" y="480" font-size="12" text-anchor="middle" fill="#495057">1999</text>
+<rect x="249" y="397" width="74" height="25" rx="2" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="286" y="413.82" font-size="12" text-anchor="middle" fill="#212529">MMX</text>
+<rect x="249" y="370" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="286" y="386.82" font-size="12" text-anchor="middle" fill="#212529">SSE</text>
+<rect x="249" y="343" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="286" y="359.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">SSE2</text>
+<text x="286.5" y="442.665" font-size="11.5" text-anchor="middle" fill="#212529">펜티엄 4</text>
+<text x="286.5" y="457.615" font-size="11.5" text-anchor="middle" fill="#212529">(Willamette)</text>
+<text x="286.5" y="480" font-size="12" text-anchor="middle" fill="#495057">2000</text>
+<rect x="326" y="397" width="74" height="25" rx="2" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="363" y="413.82" font-size="12" text-anchor="middle" fill="#212529">MMX</text>
+<rect x="326" y="370" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="363" y="386.82" font-size="12" text-anchor="middle" fill="#212529">SSE</text>
+<rect x="326" y="343" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="363" y="359.82" font-size="12" text-anchor="middle" fill="#212529">SSE2</text>
+<rect x="326" y="316" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="363" y="332.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">SSE3</text>
+<text x="363.5" y="442.665" font-size="11.5" text-anchor="middle" fill="#212529">펜티엄 4</text>
+<text x="363.5" y="457.615" font-size="11.5" text-anchor="middle" fill="#212529">(Prescott)</text>
+<text x="363.5" y="480" font-size="12" text-anchor="middle" fill="#495057">2004</text>
+<rect x="403" y="397" width="74" height="25" rx="2" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="440" y="413.82" font-size="12" text-anchor="middle" fill="#212529">MMX</text>
+<rect x="403" y="370" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="440" y="386.82" font-size="12" text-anchor="middle" fill="#212529">SSE</text>
+<rect x="403" y="343" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="440" y="359.82" font-size="12" text-anchor="middle" fill="#212529">SSE2</text>
+<rect x="403" y="316" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="440" y="332.82" font-size="12" text-anchor="middle" fill="#212529">SSE3</text>
+<rect x="403" y="289" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="440" y="305.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">SSSE3</text>
+<text x="440.5" y="442.665" font-size="11.5" text-anchor="middle" fill="#212529">Core</text>
+<text x="440.5" y="457.615" font-size="11.5" text-anchor="middle" fill="#212529">(Merom)</text>
+<text x="440.5" y="480" font-size="12" text-anchor="middle" fill="#495057">2006</text>
+<rect x="480" y="397" width="74" height="25" rx="2" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="517" y="413.82" font-size="12" text-anchor="middle" fill="#212529">MMX</text>
+<rect x="480" y="370" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="517" y="386.82" font-size="12" text-anchor="middle" fill="#212529">SSE</text>
+<rect x="480" y="343" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="517" y="359.82" font-size="12" text-anchor="middle" fill="#212529">SSE2</text>
+<rect x="480" y="316" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="517" y="332.82" font-size="12" text-anchor="middle" fill="#212529">SSE3</text>
+<rect x="480" y="289" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="517" y="305.82" font-size="12" text-anchor="middle" fill="#212529">SSSE3</text>
+<rect x="480" y="262" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="517" y="278.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">SSE4.1</text>
+<text x="517.5" y="442.665" font-size="11.5" text-anchor="middle" fill="#212529">Core</text>
+<text x="517.5" y="457.615" font-size="11.5" text-anchor="middle" fill="#212529">(Penryn)</text>
+<text x="517.5" y="480" font-size="12" text-anchor="middle" fill="#495057">2007</text>
+<rect x="557" y="397" width="74" height="25" rx="2" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="594" y="413.82" font-size="12" text-anchor="middle" fill="#212529">MMX</text>
+<rect x="557" y="370" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="594" y="386.82" font-size="12" text-anchor="middle" fill="#212529">SSE</text>
+<rect x="557" y="343" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="594" y="359.82" font-size="12" text-anchor="middle" fill="#212529">SSE2</text>
+<rect x="557" y="316" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="594" y="332.82" font-size="12" text-anchor="middle" fill="#212529">SSE3</text>
+<rect x="557" y="289" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="594" y="305.82" font-size="12" text-anchor="middle" fill="#212529">SSSE3</text>
+<rect x="557" y="262" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="594" y="278.82" font-size="12" text-anchor="middle" fill="#212529">SSE4.1</text>
+<rect x="557" y="235" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="594" y="251.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">SSE4.2</text>
+<text x="594.5" y="442.665" font-size="11.5" text-anchor="middle" fill="#212529">Core</text>
+<text x="594.5" y="457.615" font-size="11.5" text-anchor="middle" fill="#212529">(Nehalem)</text>
+<text x="594.5" y="480" font-size="12" text-anchor="middle" fill="#495057">2008</text>
+<rect x="634" y="397" width="74" height="25" rx="2" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="671" y="413.82" font-size="12" text-anchor="middle" fill="#212529">MMX</text>
+<rect x="634" y="370" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="671" y="386.82" font-size="12" text-anchor="middle" fill="#212529">SSE</text>
+<rect x="634" y="343" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="671" y="359.82" font-size="12" text-anchor="middle" fill="#212529">SSE2</text>
+<rect x="634" y="316" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="671" y="332.82" font-size="12" text-anchor="middle" fill="#212529">SSE3</text>
+<rect x="634" y="289" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="671" y="305.82" font-size="12" text-anchor="middle" fill="#212529">SSSE3</text>
+<rect x="634" y="262" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="671" y="278.82" font-size="12" text-anchor="middle" fill="#212529">SSE4.1</text>
+<rect x="634" y="235" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="671" y="251.82" font-size="12" text-anchor="middle" fill="#212529">SSE4.2</text>
+<rect x="634" y="208" width="74" height="25" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="671" y="224.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">AVX</text>
+<text x="671.5" y="442.665" font-size="11.5" text-anchor="middle" fill="#212529">Core</text>
+<text x="671.5" y="457.615" font-size="11.5" text-anchor="middle" fill="#212529">(Sandy Br.)</text>
+<text x="671.5" y="480" font-size="12" text-anchor="middle" fill="#495057">2011</text>
+<rect x="711" y="397" width="74" height="25" rx="2" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="748" y="413.82" font-size="12" text-anchor="middle" fill="#212529">MMX</text>
+<rect x="711" y="370" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="748" y="386.82" font-size="12" text-anchor="middle" fill="#212529">SSE</text>
+<rect x="711" y="343" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="748" y="359.82" font-size="12" text-anchor="middle" fill="#212529">SSE2</text>
+<rect x="711" y="316" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="748" y="332.82" font-size="12" text-anchor="middle" fill="#212529">SSE3</text>
+<rect x="711" y="289" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="748" y="305.82" font-size="12" text-anchor="middle" fill="#212529">SSSE3</text>
+<rect x="711" y="262" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="748" y="278.82" font-size="12" text-anchor="middle" fill="#212529">SSE4.1</text>
+<rect x="711" y="235" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="748" y="251.82" font-size="12" text-anchor="middle" fill="#212529">SSE4.2</text>
+<rect x="711" y="208" width="74" height="25" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="748" y="224.82" font-size="12" text-anchor="middle" fill="#212529">AVX</text>
+<rect x="711" y="181" width="74" height="25" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="748" y="197.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">AVX2</text>
+<text x="748.5" y="442.665" font-size="11.5" text-anchor="middle" fill="#212529">Core</text>
+<text x="748.5" y="457.615" font-size="11.5" text-anchor="middle" fill="#212529">(Haswell)</text>
+<text x="748.5" y="480" font-size="12" text-anchor="middle" fill="#495057">2013</text>
+<rect x="788" y="397" width="74" height="25" rx="2" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="825" y="413.82" font-size="12" text-anchor="middle" fill="#212529">MMX</text>
+<rect x="788" y="370" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="825" y="386.82" font-size="12" text-anchor="middle" fill="#212529">SSE</text>
+<rect x="788" y="343" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="825" y="359.82" font-size="12" text-anchor="middle" fill="#212529">SSE2</text>
+<rect x="788" y="316" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="825" y="332.82" font-size="12" text-anchor="middle" fill="#212529">SSE3</text>
+<rect x="788" y="289" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="825" y="305.82" font-size="12" text-anchor="middle" fill="#212529">SSSE3</text>
+<rect x="788" y="262" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="825" y="278.82" font-size="12" text-anchor="middle" fill="#212529">SSE4.1</text>
+<rect x="788" y="235" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="825" y="251.82" font-size="12" text-anchor="middle" fill="#212529">SSE4.2</text>
+<rect x="788" y="208" width="74" height="25" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="825" y="224.82" font-size="12" text-anchor="middle" fill="#212529">AVX</text>
+<rect x="788" y="181" width="74" height="25" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="825" y="197.82" font-size="12" text-anchor="middle" fill="#212529">AVX2</text>
+<rect x="788" y="154" width="74" height="25" rx="2" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="825" y="170.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">AVX-512F</text>
+<rect x="788" y="118" width="74" height="34" rx="2" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="825" y="131.81" font-size="11" text-anchor="middle" fill="#212529" font-weight="700">AVX-512</text>
+<text x="825" y="146.11" font-size="11" text-anchor="middle" fill="#212529" font-weight="700">ER/CD</text>
+<text x="825.5" y="442.665" font-size="11.5" text-anchor="middle" fill="#212529">Xeon Phi</text>
+<text x="825.5" y="457.615" font-size="11.5" text-anchor="middle" fill="#212529">(KNL)</text>
+<text x="825.5" y="480" font-size="12" text-anchor="middle" fill="#495057">2016</text>
+<rect x="865" y="397" width="74" height="25" rx="2" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="902" y="413.82" font-size="12" text-anchor="middle" fill="#212529">MMX</text>
+<rect x="865" y="370" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="902" y="386.82" font-size="12" text-anchor="middle" fill="#212529">SSE</text>
+<rect x="865" y="343" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="902" y="359.82" font-size="12" text-anchor="middle" fill="#212529">SSE2</text>
+<rect x="865" y="316" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="902" y="332.82" font-size="12" text-anchor="middle" fill="#212529">SSE3</text>
+<rect x="865" y="289" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="902" y="305.82" font-size="12" text-anchor="middle" fill="#212529">SSSE3</text>
+<rect x="865" y="262" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="902" y="278.82" font-size="12" text-anchor="middle" fill="#212529">SSE4.1</text>
+<rect x="865" y="235" width="74" height="25" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="902" y="251.82" font-size="12" text-anchor="middle" fill="#212529">SSE4.2</text>
+<rect x="865" y="208" width="74" height="25" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="902" y="224.82" font-size="12" text-anchor="middle" fill="#212529">AVX</text>
+<rect x="865" y="181" width="74" height="25" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="902" y="197.82" font-size="12" text-anchor="middle" fill="#212529">AVX2</text>
+<rect x="865" y="154" width="74" height="25" rx="2" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="902" y="170.82" font-size="12" text-anchor="middle" fill="#212529">AVX-512F</text>
+<rect x="865" y="118" width="74" height="34" rx="2" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="902" y="131.81" font-size="11" text-anchor="middle" fill="#212529" font-weight="700">AVX-512</text>
+<text x="902" y="146.11" font-size="11" text-anchor="middle" fill="#212529" font-weight="700">DQ/BW/VL</text>
+<text x="902.5" y="442.729" font-size="11.3" text-anchor="middle" fill="#212529">Skylake-X/SP</text>
+<text x="902.5" y="457.419" font-size="11.3" text-anchor="middle" fill="#212529">Cannon Lake</text>
+<text x="902.5" y="480" font-size="12" text-anchor="middle" fill="#495057">2017</text>
+<text x="902.5" y="496.2" font-size="12" text-anchor="middle" fill="#495057">2018</text>
+<text x="95" y="88" font-size="13.5" text-anchor="middle" fill="#2f9e44" font-weight="700">64비트 SIMD</text>
+<text x="403" y="88" font-size="13.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">128비트 SIMD</text>
+<text x="711" y="88" font-size="13.5" text-anchor="middle" fill="#e8590c" font-weight="700">256비트 SIMD</text>
+<text x="865" y="88" font-size="13.5" text-anchor="middle" fill="#7048e8" font-weight="700">512비트 SIMD</text>
+</svg>

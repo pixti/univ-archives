@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>하드웨어 용어: 처리 · 기억 · 메인보드</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">하드웨어 용어: 처리 · 기억 · 메인보드</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">연산과 저장을 맡는 부품, 그리고 이를 연결하는 기판과 제어 기술</text>
+<text x="20" y="89" font-size="13" text-anchor="start" fill="#212529" font-weight="700">처리장치</text>
+<rect x="20" y="96" width="135" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="87.5" y="112.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">용어</text>
+<rect x="155" y="96" width="320" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="315" y="112.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">뜻</text>
+<rect x="20" y="121" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="87.5" y="137.82" font-size="12" text-anchor="middle" fill="#212529">CPU</text>
+<rect x="155" y="121" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="315" y="137.82" font-size="12" text-anchor="middle" fill="#212529">명령어를 해석하고 실행하는 중앙처리장치</text>
+<rect x="20" y="146" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="87.5" y="162.82" font-size="12" text-anchor="middle" fill="#212529">ALU</text>
+<rect x="155" y="146" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="315" y="162.82" font-size="12" text-anchor="middle" fill="#212529">산술 연산과 논리 연산을 하는 CPU 내부 장치</text>
+<rect x="20" y="171" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="87.5" y="187.82" font-size="12" text-anchor="middle" fill="#212529">레지스터</text>
+<rect x="155" y="171" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="315" y="187.82" font-size="12" text-anchor="middle" fill="#212529">CPU 안에서 값을 잠시 담는 가장 빠른 기억장치</text>
+<rect x="20" y="196" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="87.5" y="212.82" font-size="12" text-anchor="middle" fill="#212529">GPU</text>
+<rect x="155" y="196" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="315" y="212.82" font-size="12" text-anchor="middle" fill="#212529">영상과 병렬 연산을 맡는 그래픽 처리장치</text>
+<rect x="20" y="221" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="87.5" y="237.82" font-size="12" text-anchor="middle" fill="#212529">듀얼코어</text>
+<rect x="155" y="221" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="315" y="237.82" font-size="12" text-anchor="middle" fill="#212529">CPU 하나에 코어가 2개</text>
+<rect x="20" y="246" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="87.5" y="262.82" font-size="12" text-anchor="middle" fill="#212529">쿼드코어</text>
+<rect x="155" y="246" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="315" y="262.82" font-size="12" text-anchor="middle" fill="#212529">CPU 하나에 코어가 4개</text>
+<rect x="20" y="271" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="87.5" y="287.82" font-size="12" text-anchor="middle" fill="#212529">파이프라인</text>
+<rect x="155" y="271" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="315" y="287.82" font-size="12" text-anchor="middle" fill="#212529">명령어 처리 단계를 겹쳐 처리량을 높이는 기법</text>
+<text x="20" y="323" font-size="13" text-anchor="start" fill="#212529" font-weight="700">메인보드와 제어</text>
+<rect x="20" y="330" width="135" height="25" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="87.5" y="346.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">용어</text>
+<rect x="155" y="330" width="320" height="25" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="315" y="346.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">뜻</text>
+<rect x="20" y="355" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="87.5" y="371.82" font-size="12" text-anchor="middle" fill="#212529">메인보드</text>
+<rect x="155" y="355" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="315" y="371.82" font-size="12" text-anchor="middle" fill="#212529">부품을 꽂아 연결하는 주기판(마더보드)</text>
+<rect x="20" y="380" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="87.5" y="396.82" font-size="12" text-anchor="middle" fill="#212529">버스</text>
+<rect x="155" y="380" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="315" y="396.82" font-size="12" text-anchor="middle" fill="#212529">장치 사이에서 정보를 나르는 공용 신호선</text>
+<rect x="20" y="405" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="87.5" y="421.82" font-size="12" text-anchor="middle" fill="#212529">BIOS</text>
+<rect x="155" y="405" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="315" y="421.82" font-size="12" text-anchor="middle" fill="#212529">전원을 켤 때 점검과 부팅을 맡는 펌웨어</text>
+<rect x="20" y="430" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="87.5" y="446.82" font-size="12" text-anchor="middle" fill="#212529">DMA</text>
+<rect x="155" y="430" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="315" y="446.82" font-size="12" text-anchor="middle" fill="#212529">CPU를 거치지 않고 메모리와 직접 전송하는 방식</text>
+<rect x="20" y="455" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="87.5" y="471.82" font-size="12" text-anchor="middle" fill="#212529">파워서플라이</text>
+<rect x="155" y="455" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="315" y="471.82" font-size="12" text-anchor="middle" fill="#212529">교류를 직류로 바꿔 부품에 공급하는 전원장치</text>
+<text x="485" y="89" font-size="13" text-anchor="start" fill="#212529" font-weight="700">기억장치</text>
+<rect x="485" y="96" width="135" height="25" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="552.5" y="112.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">용어</text>
+<rect x="620" y="96" width="320" height="25" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="780" y="112.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">뜻</text>
+<rect x="485" y="121" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="552.5" y="137.82" font-size="12" text-anchor="middle" fill="#212529">캐시 메모리</text>
+<rect x="620" y="121" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="137.82" font-size="12" text-anchor="middle" fill="#212529">CPU와 RAM의 속도 차를 줄이는 고속 메모리</text>
+<rect x="485" y="146" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="552.5" y="162.82" font-size="12" text-anchor="middle" fill="#212529">램(RAM)</text>
+<rect x="620" y="146" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="162.82" font-size="12" text-anchor="middle" fill="#212529">실행 중인 프로그램을 담는 주기억장치, 휘발성</text>
+<rect x="485" y="171" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="552.5" y="187.82" font-size="12" text-anchor="middle" fill="#212529">하드디스크(HDD)</text>
+<rect x="620" y="171" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="187.82" font-size="12" text-anchor="middle" fill="#212529">회전하는 자기 원판에 기록하는 보조기억장치</text>
+<rect x="485" y="196" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="552.5" y="212.82" font-size="12" text-anchor="middle" fill="#212529">SSD</text>
+<rect x="620" y="196" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="212.82" font-size="12" text-anchor="middle" fill="#212529">플래시 메모리에 기록, 구동부가 없어 빠름</text>
+<rect x="485" y="221" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="552.5" y="237.82" font-size="12" text-anchor="middle" fill="#212529">SSHD</text>
+<rect x="620" y="221" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="237.82" font-size="12" text-anchor="middle" fill="#212529">HDD에 소용량 플래시를 더한 혼합형</text>
+<rect x="485" y="246" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="552.5" y="262.82" font-size="12" text-anchor="middle" fill="#212529">광학디스크(ODD)</text>
+<rect x="620" y="246" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="262.82" font-size="12" text-anchor="middle" fill="#212529">CD · DVD를 레이저로 읽고 쓰는 장치</text>
+<rect x="485" y="271" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="552.5" y="287.82" font-size="12" text-anchor="middle" fill="#212529">플로피디스크(FDD)</text>
+<rect x="620" y="271" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="287.82" font-size="12" text-anchor="middle" fill="#212529">얇은 자기 원판을 쓰는 구형 저장장치</text>
+<rect x="485" y="296" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="552.5" y="312.82" font-size="12" text-anchor="middle" fill="#212529">NAS</text>
+<rect x="620" y="296" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="312.82" font-size="12" text-anchor="middle" fill="#212529">네트워크에 연결해 함께 쓰는 저장장치</text>
+</svg>

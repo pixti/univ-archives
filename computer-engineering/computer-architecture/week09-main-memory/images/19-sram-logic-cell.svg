@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 600" width="940" height="600" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>SRAM 셀의 논리 회로</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">SRAM 셀의 논리 회로</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">NOR 게이트 2개를 교차 연결한 플립플롭이 1비트를 유지한다</text>
+<rect x="150" y="100" width="620" height="330" rx="8" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="250" y="82" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Select</text>
+<polyline points="250,88 250,120" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="250,110 250,304 360,304" fill="none" stroke="#495057" stroke-width="1.6"/>
+<circle cx="250" cy="174" r="3.2" fill="#495057"/>
+<polyline points="250,174 360,174" fill="none" stroke="#495057" stroke-width="1.6"/>
+<circle cx="250" cy="120" r="3.2" fill="#495057"/>
+<polyline points="250,120 600,120" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="70" y="195" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Data In</text>
+<polyline points="98,190 150,190" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="150,190 360,190" fill="none" stroke="#495057" stroke-width="1.6"/>
+<circle cx="200" cy="190" r="3.2" fill="#495057"/>
+<polygon points="185,225 215,225 200,251" fill="#fff" stroke="#212529" stroke-width="1.7"/><circle cx="200" cy="255" r="4.2" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="200,190 200,225" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="200,259.5 200,320 360,320" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="324" y="476" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">W</text>
+<polyline points="319.32,464.04 328.68,464.04" fill="none" stroke="#212529" stroke-width="1.3"/>
+<text x="312" y="476" font-size="13" text-anchor="end" fill="#212529" font-weight="700">R/</text>
+<polyline points="310,460 310,430" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="310,432 310,405" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polygon points="295,405 325,405 310,379" fill="#fff" stroke="#212529" stroke-width="1.7"/><circle cx="310" cy="375" r="4.2" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="310,370.5 310,206 360,206" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="310,336 360,336" fill="none" stroke="#495057" stroke-width="1.6"/>
+<circle cx="310" cy="336" r="3.2" fill="#495057"/>
+<circle cx="310" cy="418" r="3.2" fill="#495057"/>
+<polyline points="310,418 580,418 580,140 600,140" fill="none" stroke="#495057" stroke-width="1.6"/>
+<path d="M360 166 H390 A24 24 0 0 1 390 214 H360 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M360 296 H390 A24 24 0 0 1 390 344 H360 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M470 179 H488.9 Q512.12 179 524 201 Q512.12 223 488.9 223 H470 Q482.96 201 470 179 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="528.5" cy="201" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<path d="M470 287 H488.9 Q512.12 287 524 309 Q512.12 331 488.9 331 H470 Q482.96 309 470 287 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="528.5" cy="309" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="414,190 474.86,190" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="414,320 474.86,320" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="533,201 548,201 548,236 452,276 452,298 474.86,298" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="548,309 548,276 452,236 452,212 474.86,212" fill="none" stroke="#495057" stroke-width="1.6"/>
+<circle cx="548" cy="309" r="3.2" fill="#495057"/>
+<path d="M600 110 H634 A20 20 0 0 1 634 150 H600 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="654,130 690,130 690,299" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polygon points="665,289 665,329 715,309" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="533,309 665,309" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="715,309 800,309" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="840" y="314" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Data Out</text>
+<text x="612" y="300" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">Q</text>
+<text x="560" y="193" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">Q</text>
+<polyline points="554.96,180.12 565.04,180.12" fill="none" stroke="#e03131" stroke-width="1.3"/>
+<text x="500" y="395" font-size="12" text-anchor="middle" fill="#495057">플립플롭(1비트 저장)</text>
+<text x="717" y="352" font-size="12" text-anchor="middle" fill="#495057">3상태 버퍼</text>
+<rect x="150" y="492" width="90" height="24" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="195" y="508.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">Select</text>
+<rect x="240" y="492" width="90" height="24" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="285" y="508.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">R/W</text>
+<rect x="330" y="492" width="130" height="24" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="395" y="508.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">동작</text>
+<rect x="460" y="492" width="150" height="24" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="535" y="508.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">Q</text>
+<rect x="610" y="492" width="160" height="24" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="690" y="508.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">Data Out</text>
+<rect x="150" y="516" width="90" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="195" y="532.32" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="240" y="516" width="90" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="285" y="532.32" font-size="12" text-anchor="middle" fill="#212529">무관</text>
+<rect x="330" y="516" width="130" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="395" y="532.32" font-size="12" text-anchor="middle" fill="#212529">유지</text>
+<rect x="460" y="516" width="150" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="535" y="532.32" font-size="12" text-anchor="middle" fill="#212529">이전 값</text>
+<rect x="610" y="516" width="160" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="690" y="532.32" font-size="12" text-anchor="middle" fill="#212529">차단(Hi-Z)</text>
+<rect x="150" y="540" width="90" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="195" y="556.32" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="240" y="540" width="90" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="285" y="556.32" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="330" y="540" width="130" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="395" y="556.32" font-size="12" text-anchor="middle" fill="#212529">쓰기</text>
+<rect x="460" y="540" width="150" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="535" y="556.32" font-size="12" text-anchor="middle" fill="#212529">Data In</text>
+<rect x="610" y="540" width="160" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="690" y="556.32" font-size="12" text-anchor="middle" fill="#212529">차단(Hi-Z)</text>
+<rect x="150" y="564" width="90" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="195" y="580.32" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="240" y="564" width="90" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="285" y="580.32" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="330" y="564" width="130" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="395" y="580.32" font-size="12" text-anchor="middle" fill="#212529">읽기</text>
+<rect x="460" y="564" width="150" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="535" y="580.32" font-size="12" text-anchor="middle" fill="#212529">이전 값</text>
+<rect x="610" y="564" width="160" height="24" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="690" y="580.32" font-size="12" text-anchor="middle" fill="#212529">Q</text>
+<polyline points="286,496 297,496" fill="none" stroke="#212529" stroke-width="1.2"/>
+</svg>

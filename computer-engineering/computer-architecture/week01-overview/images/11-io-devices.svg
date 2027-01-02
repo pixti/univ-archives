@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>입력장치와 출력장치</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">입력장치와 출력장치</text>
+<text x="450" y="51" text-anchor="middle" font-size="12.5" fill="#495057">구분 기준은 컴퓨터를 중심으로 본 데이터의 방향이다</text>
+<rect x="25" y="80" width="340" height="225" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="620" y="80" width="255" height="225" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="39" y="102" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">입력장치 (Input)</text>
+<text x="634" y="102" font-size="14" text-anchor="start" fill="#e8590c" font-weight="700">출력장치 (Output)</text>
+<rect x="45" y="115" width="145" height="36" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="117.5" y="137.68" font-size="13" text-anchor="middle" fill="#212529">키보드</text>
+<rect x="200" y="115" width="145" height="36" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="272.5" y="137.68" font-size="13" text-anchor="middle" fill="#212529">마우스</text>
+<rect x="45" y="161" width="145" height="36" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="117.5" y="183.68" font-size="13" text-anchor="middle" fill="#212529">스캐너</text>
+<rect x="200" y="161" width="145" height="36" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="272.5" y="183.68" font-size="13" text-anchor="middle" fill="#212529">마이크</text>
+<rect x="45" y="207" width="145" height="36" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="117.5" y="229.68" font-size="13" text-anchor="middle" fill="#212529">트랙볼</text>
+<rect x="200" y="207" width="145" height="36" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="272.5" y="229.68" font-size="13" text-anchor="middle" fill="#212529">터치패드</text>
+<rect x="45" y="253" width="145" height="36" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="117.5" y="275.68" font-size="13" text-anchor="middle" fill="#212529">조이스틱</text>
+<rect x="645" y="118" width="205" height="42" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="747.5" y="143.68" font-size="13" text-anchor="middle" fill="#212529">모니터</text>
+<rect x="645" y="176" width="205" height="42" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="747.5" y="201.68" font-size="13" text-anchor="middle" fill="#212529">프린터</text>
+<rect x="645" y="234" width="205" height="42" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="747.5" y="259.68" font-size="13" text-anchor="middle" fill="#212529">스피커</text>
+<rect x="430" y="155" width="125" height="75" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="492.5" y="188.15" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">컴퓨터</text>
+<text x="492.5" y="207.65" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">(처리)</text>
+<polyline points="365,192 428,192" fill="none" stroke="#1c7ed6" stroke-width="2.5" marker-end="url(#a1c7ed6)"/>
+<polyline points="555,192 618,192" fill="none" stroke="#e8590c" stroke-width="2.5" marker-end="url(#ae8590c)"/>
+<text x="396" y="180" font-size="12" text-anchor="middle" fill="#1c7ed6">데이터</text>
+<text x="587" y="180" font-size="12" text-anchor="middle" fill="#e8590c">결과</text>
+</svg>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>광학 디스크의 용량</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="460" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">광학 디스크의 용량</text>
+<text x="460" y="51" text-anchor="middle" font-size="12.5" fill="#495057">기록층과 기록면을 늘리면 용량이 커지고, 블루레이 한 층은 DVD 한 층의 약 5배다</text>
+<text x="150" y="97" font-size="12.5" text-anchor="end" fill="#212529" font-weight="700">CD</text>
+<rect x="290" y="78" width="6.72" height="28" rx="2" fill="#495057" stroke="#495057" stroke-width="1.5"/>
+<text x="304.72" y="97" font-size="13" text-anchor="start" fill="#212529" font-weight="700">650~700MB</text>
+<rect x="170" y="80" width="96" height="24" rx="1" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<polyline points="174,84 262,84" fill="none" stroke="#495057" stroke-width="3"/>
+<text x="150" y="137" font-size="12.5" text-anchor="end" fill="#212529" font-weight="700">DVD 단면 단일층</text>
+<rect x="290" y="118" width="45.12" height="28" rx="2" fill="#e03131" stroke="#e03131" stroke-width="1.5"/>
+<text x="343.12" y="137" font-size="13" text-anchor="start" fill="#212529" font-weight="700">4.7GB</text>
+<rect x="170" y="120" width="96" height="24" rx="1" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<polyline points="174,140 262,140" fill="none" stroke="#e03131" stroke-width="2.4"/>
+<text x="150" y="177" font-size="12.5" text-anchor="end" fill="#212529" font-weight="700">DVD 단면 이중층</text>
+<rect x="290" y="158" width="81.6" height="28" rx="2" fill="#e03131" stroke="#e03131" stroke-width="1.5"/>
+<text x="379.6" y="177" font-size="13" text-anchor="start" fill="#212529" font-weight="700">8.5GB</text>
+<rect x="170" y="160" width="96" height="24" rx="1" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<polyline points="174,180 262,180" fill="none" stroke="#e03131" stroke-width="2.4"/>
+<polyline points="174,175 262,175" fill="none" stroke="#e03131" stroke-width="2.4"/>
+<text x="150" y="217" font-size="12.5" text-anchor="end" fill="#212529" font-weight="700">DVD 양면 단일층</text>
+<rect x="290" y="198" width="90.24" height="28" rx="2" fill="#e03131" stroke="#e03131" stroke-width="1.5"/>
+<text x="388.24" y="217" font-size="13" text-anchor="start" fill="#212529" font-weight="700">9.4GB</text>
+<rect x="170" y="200" width="96" height="24" rx="1" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<polyline points="174,220 262,220" fill="none" stroke="#e03131" stroke-width="2.4"/>
+<polyline points="174,204 262,204" fill="none" stroke="#e03131" stroke-width="2.4"/>
+<text x="150" y="257" font-size="12.5" text-anchor="end" fill="#212529" font-weight="700">DVD 양면 이중층</text>
+<rect x="290" y="238" width="163.2" height="28" rx="2" fill="#e03131" stroke="#e03131" stroke-width="1.5"/>
+<text x="461.2" y="257" font-size="13" text-anchor="start" fill="#212529" font-weight="700">약 17GB</text>
+<rect x="170" y="240" width="96" height="24" rx="1" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<polyline points="174,260 262,260" fill="none" stroke="#e03131" stroke-width="2.4"/>
+<polyline points="174,255 262,255" fill="none" stroke="#e03131" stroke-width="2.4"/>
+<polyline points="174,244 262,244" fill="none" stroke="#e03131" stroke-width="2.4"/>
+<polyline points="174,249 262,249" fill="none" stroke="#e03131" stroke-width="2.4"/>
+<text x="150" y="297" font-size="12.5" text-anchor="end" fill="#212529" font-weight="700">Blu-ray 단일층</text>
+<rect x="290" y="278" width="240" height="28" rx="2" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="538" y="297" font-size="13" text-anchor="start" fill="#212529" font-weight="700">25GB</text>
+<rect x="170" y="280" width="96" height="24" rx="1" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<polyline points="174,300 262,300" fill="none" stroke="#1c7ed6" stroke-width="2.4"/>
+<text x="150" y="337" font-size="12.5" text-anchor="end" fill="#212529" font-weight="700">Blu-ray 이중층</text>
+<rect x="290" y="318" width="480" height="28" rx="2" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="778" y="337" font-size="13" text-anchor="start" fill="#212529" font-weight="700">50GB</text>
+<rect x="170" y="320" width="96" height="24" rx="1" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<polyline points="174,340 262,340" fill="none" stroke="#1c7ed6" stroke-width="2.4"/>
+<polyline points="174,335 262,335" fill="none" stroke="#1c7ed6" stroke-width="2.4"/>
+<text x="218" y="368" font-size="11.5" text-anchor="middle" fill="#495057">단면의 기록층</text>
+<rect x="290" y="362" width="610" height="48.25" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="300" y="381.125" font-size="12.5" text-anchor="start" fill="#212529">Blu-ray 25GB ÷ DVD 4.7GB = 5.3배, DVD 4.7GB ÷ CD 700MB = 6.7배</text>
+<text x="300" y="399.25" font-size="12.5" text-anchor="start" fill="#212529">CD 650MB는 오디오 약 74분, 700MB는 약 80분 분량이다.</text>
+</svg>

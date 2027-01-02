@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 420" width="940" height="420" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>입출력장치의 연결 방식과 인터페이스</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">입출력장치의 연결 방식과 인터페이스</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">인터페이스는 컴퓨터와 외부 장치가 데이터와 제어 신호를 교환하는 표준화된 방법이다</text>
+<rect x="20" y="74" width="290" height="124" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="325" y="74" width="290" height="124" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="630" y="74" width="290" height="124" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="34" y="96" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">유선</text>
+<text x="165" y="124" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">USB, HDMI, VGA, DVI, Ethernet</text>
+<text x="165" y="150" font-size="13" text-anchor="middle" fill="#212529">케이블과 포트로 직접 연결한다</text>
+<text x="165" y="176" font-size="13" text-anchor="middle" fill="#212529">안정적이고 빠르나 거리와 이동이 제한된다</text>
+<text x="339" y="96" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">무선</text>
+<text x="470" y="124" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">Wi-Fi, Bluetooth, NFC</text>
+<text x="470" y="150" font-size="13" text-anchor="middle" fill="#212529">전파로 연결한다</text>
+<text x="470" y="176" font-size="13" text-anchor="middle" fill="#212529">편리하나 유선보다 느리고 간섭을 받는다</text>
+<text x="644" y="96" font-size="14" text-anchor="start" fill="#e8590c" font-weight="700">네트워크</text>
+<text x="775" y="124" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">네트워크 프린터, NAS</text>
+<text x="775" y="150" font-size="13" text-anchor="middle" fill="#212529">같은 네트워크 안에서 연결한다</text>
+<text x="775" y="176" font-size="13" text-anchor="middle" fill="#212529">여러 컴퓨터가 장치 하나를 공유한다</text>
+<rect x="20" y="216" width="200" height="31" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="120" y="236.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">인터페이스</text>
+<rect x="220" y="216" width="70" height="31" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="255" y="236.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">연결</text>
+<rect x="290" y="216" width="170" height="31" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="375" y="236.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">전달하는 것</text>
+<rect x="460" y="216" width="460" height="31" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="690" y="236.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">특징과 용도</text>
+<rect x="20" y="247" width="200" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="120" y="267.18" font-size="13" text-anchor="middle" fill="#212529">USB (Universal Serial Bus)</text>
+<rect x="220" y="247" width="70" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="255" y="267.18" font-size="13" text-anchor="middle" fill="#212529">유선</text>
+<rect x="290" y="247" width="170" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="375" y="267.18" font-size="13" text-anchor="middle" fill="#212529">데이터, 전원</text>
+<rect x="460" y="247" width="460" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="690" y="267.18" font-size="13" text-anchor="middle" fill="#212529">키보드부터 외장 디스크까지 범용, 전원이 켜진 채 연결(플러그 앤 플레이)</text>
+<rect x="20" y="278" width="200" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="120" y="298.18" font-size="13" text-anchor="middle" fill="#212529">HDMI</text>
+<rect x="220" y="278" width="70" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="255" y="298.18" font-size="13" text-anchor="middle" fill="#212529">유선</text>
+<rect x="290" y="278" width="170" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="375" y="298.18" font-size="13" text-anchor="middle" fill="#212529">영상, 음성 (디지털)</text>
+<rect x="460" y="278" width="460" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="690" y="298.18" font-size="13" text-anchor="middle" fill="#212529">케이블 하나로 모니터, TV, 프로젝터 연결</text>
+<rect x="20" y="309" width="200" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="120" y="329.18" font-size="13" text-anchor="middle" fill="#212529">Ethernet</text>
+<rect x="220" y="309" width="70" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="255" y="329.18" font-size="13" text-anchor="middle" fill="#212529">유선</text>
+<rect x="290" y="309" width="170" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="375" y="329.18" font-size="13" text-anchor="middle" fill="#212529">네트워크 데이터</text>
+<rect x="460" y="309" width="460" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="690" y="329.18" font-size="13" text-anchor="middle" fill="#212529">LAN과 인터넷에 안정적으로 연결</text>
+<rect x="20" y="340" width="200" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="120" y="360.18" font-size="13" text-anchor="middle" fill="#212529">Bluetooth</text>
+<rect x="220" y="340" width="70" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="255" y="360.18" font-size="13" text-anchor="middle" fill="#212529">무선</text>
+<rect x="290" y="340" width="170" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="375" y="360.18" font-size="13" text-anchor="middle" fill="#212529">데이터, 음성</text>
+<rect x="460" y="340" width="460" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="690" y="360.18" font-size="13" text-anchor="middle" fill="#212529">짧은 거리의 키보드, 마우스, 헤드셋</text>
+<rect x="20" y="371" width="200" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="120" y="391.18" font-size="13" text-anchor="middle" fill="#212529">Thunderbolt</text>
+<rect x="220" y="371" width="70" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="255" y="391.18" font-size="13" text-anchor="middle" fill="#212529">유선</text>
+<rect x="290" y="371" width="170" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="375" y="391.18" font-size="13" text-anchor="middle" fill="#212529">데이터, 영상, 전원</text>
+<rect x="460" y="371" width="460" height="31" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="690" y="391.18" font-size="13" text-anchor="middle" fill="#212529">PCIe와 DisplayPort 신호를 함께 전송하는 고속 인터페이스</text>
+</svg>

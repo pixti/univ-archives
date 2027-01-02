@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>디스크 용량의 단계별 계산</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">디스크 용량의 단계별 계산</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">블록 20개/트랙, 400트랙/면, 양면 원판 15장이므로 표면은 30개</text>
+<rect x="20" y="190" width="150" height="82" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="95" y="211" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">블록 1개</text>
+<text x="95" y="234" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">총 640</text>
+<text x="95" y="256" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">유효 512</text>
+<rect x="250" y="190" width="196" height="82" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="348" y="211" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">트랙 (블록 20개)</text>
+<text x="348" y="234" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">총 12,800</text>
+<text x="348" y="256" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">유효 10,240</text>
+<rect x="250" y="90" width="196" height="82" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="348" y="111" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">표면 (400트랙)</text>
+<text x="348" y="134" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">총 5,120,000</text>
+<text x="348" y="156" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">유효 4,096,000</text>
+<rect x="500" y="90" width="196" height="82" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="598" y="111" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">원판 (표면 2개)</text>
+<text x="598" y="134" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">총 10,240,000</text>
+<text x="598" y="156" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">유효 8,192,000</text>
+<rect x="480" y="300" width="196" height="82" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="578" y="321" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">실린더 (트랙 30개)</text>
+<text x="578" y="344" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">총 384,000</text>
+<text x="578" y="366" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">유효 307,200</text>
+<rect x="744" y="190" width="196" height="82" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="842" y="211" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">디스크 (원판 15장)</text>
+<text x="842" y="234" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">총 153,600,000</text>
+<text x="842" y="256" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">유효 122,880,000</text>
+<polyline points="170,231 250,231" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="210" y="222" font-size="13" text-anchor="middle" fill="#495057" font-weight="700">×20</text>
+<polyline points="348,190 348,172" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="378" y="186" font-size="13" text-anchor="middle" fill="#495057" font-weight="700">×400</text>
+<polyline points="446,131 500,131" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="472" y="122" font-size="13" text-anchor="middle" fill="#495057" font-weight="700">×2</text>
+<polyline points="696,131 842,131 842,190" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="770" y="122" font-size="13" text-anchor="middle" fill="#495057" font-weight="700">×15</text>
+<polyline points="348,272 348,341 480,341" fill="none" stroke="#2f9e44" stroke-width="1.8" marker-end="url(#a2f9e44)"/>
+<text x="414" y="332" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="700">×30</text>
+<polyline points="676,341 842,341 842,272" fill="none" stroke="#2f9e44" stroke-width="1.8" marker-end="url(#a2f9e44)"/>
+<text x="758" y="332" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="700">×400</text>
+<text x="20" y="90" font-size="12" text-anchor="start" fill="#495057">단위: 바이트</text>
+<rect x="20" y="402" width="920" height="48.25" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="30" y="421.125" font-size="12.5" text-anchor="start" fill="#212529">실린더 수는 면당 트랙 수와 같은 400개이고, 실린더 하나는 표면 30개의 같은 번호 트랙으로 이루어진다.</text>
+<text x="30" y="439.25" font-size="12.5" text-anchor="start" fill="#212529">원판으로 묶어도(×400 ×2 ×15), 실린더로 묶어도(×30 ×400) 디스크 용량은 같다.</text>
+</svg>

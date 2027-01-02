@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 590" width="960" height="590" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>CD, DVD, HD DVD, Blu-ray의 기록 밀도</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">CD, DVD, HD DVD, Blu-ray의 기록 밀도</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">파장이 짧을수록 초점이 작아져 피트와 트랙 간격을 줄이고 더 많이 기록한다</text>
+<text x="202" y="88" font-size="17" text-anchor="middle" fill="#212529" font-weight="700">CD</text>
+<rect x="127" y="100" width="150" height="150" rx="4" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="148.2" y="161.5" width="36.0" height="27.0" rx="13.5" fill="#adb5bd"/>
+<rect x="220.2" y="161.5" width="36.0" height="27.0" rx="13.5" fill="#adb5bd"/>
+<circle cx="202" cy="175" r="36.0" fill="#868e96" fill-opacity=".45" stroke="#868e96" stroke-width="1.5"/>
+<path d="M127 285 L128 282.8 L129 280.6 L130 278.5 L131 276.6 L132 274.9 L133 273.5 L134 272.4 L135 271.6 L136 271.1 L137 271.0 L138 271.3 L139 271.9 L140 272.9 L141 274.2 L142 275.7 L143 277.5 L144 279.5 L145 281.6 L146 283.9 L147 286.1 L148 288.4 L149 290.5 L150 292.5 L151 294.3 L152 295.8 L153 297.1 L154 298.1 L155 298.7 L156 299.0 L157 298.9 L158 298.4 L159 297.6 L160 296.5 L161 295.1 L162 293.4 L163 291.5 L164 289.4 L165 287.2 L166 285.0 L167 282.8 L168 280.6 L169 278.5 L170 276.6 L171 274.9 L172 273.5 L173 272.4 L174 271.6 L175 271.1 L176 271.0 L177 271.3 L178 271.9 L179 272.9 L180 274.2 L181 275.7 L182 277.5 L183 279.5 L184 281.6 L185 283.9 L186 286.1 L187 288.4 L188 290.5 L189 292.5 L190 294.3 L191 295.8 L192 297.1 L193 298.1 L194 298.7 L195 299.0 L196 298.9 L197 298.4 L198 297.6 L199 296.5 L200 295.1 L201 293.4 L202 291.5 L203 289.4 L204 287.2 L205 285.0 L206 282.8 L207 280.6 L208 278.5 L209 276.6 L210 274.9 L211 273.5 L212 272.4 L213 271.6 L214 271.1 L215 271.0 L216 271.3 L217 271.9 L218 272.9 L219 274.2 L220 275.7 L221 277.5 L222 279.5 L223 281.6 L224 283.9 L225 286.1 L226 288.4 L227 290.5 L228 292.5 L229 294.3 L230 295.8 L231 297.1 L232 298.1 L233 298.7 L234 299.0 L235 298.9 L236 298.4 L237 297.6 L238 296.5 L239 295.1 L240 293.4 L241 291.5 L242 289.4 L243 287.2 L244 285.0 L245 282.8 L246 280.6 L247 278.5 L248 276.6 L249 274.9 L250 273.5 L251 272.4 L252 271.6 L253 271.1 L254 271.0 L255 271.3 L256 271.9 L257 272.9 L258 274.2 L259 275.7 L260 277.5 L261 279.5 L262 281.6 L263 283.9 L264 286.1 L265 288.4 L266 290.5 L267 292.5 L268 294.3 L269 295.8 L270 297.1 L271 298.1 L272 298.7 L273 299.0 L274 298.9 L275 298.4 L276 297.6 L277 296.5" fill="none" fill-opacity="1" stroke="#868e96" stroke-width="1.6"/>
+<rect x="127" y="318" width="150" height="72" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<polyline points="127,324 277,324" fill="none" stroke="#212529" stroke-width="2"/>
+<polygon points="202,324 156,418 248,418" fill="#868e96" fill-opacity="0.3" stroke="#868e96" stroke-width="0.5"/>
+<ellipse cx="202" cy="418" rx="62" ry="7" fill="#a5d8ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="282" y="325" font-size="11" text-anchor="start" fill="#495057">0.1</text>
+<text x="282" y="361" font-size="11" text-anchor="start" fill="#495057">1.1</text>
+<text x="414" y="88" font-size="17" text-anchor="middle" fill="#212529" font-weight="700">DVD</text>
+<rect x="339" y="100" width="150" height="150" rx="4" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="349.6" y="134.5" width="28.8" height="14.4" rx="7.2" fill="#adb5bd"/>
+<rect x="401.8" y="134.5" width="18.0" height="14.4" rx="7.2" fill="#adb5bd"/>
+<rect x="452.2" y="134.5" width="18.0" height="14.4" rx="7.2" fill="#adb5bd"/>
+<rect x="352.0" y="167.8" width="43.2" height="14.4" rx="7.2" fill="#adb5bd"/>
+<rect x="427.6" y="167.8" width="28.8" height="14.4" rx="7.2" fill="#adb5bd"/>
+<rect x="347.5" y="201.1" width="18.0" height="14.4" rx="7.2" fill="#adb5bd"/>
+<rect x="383.5" y="201.1" width="28.8" height="14.4" rx="7.2" fill="#adb5bd"/>
+<rect x="435.7" y="201.1" width="28.8" height="14.4" rx="7.2" fill="#adb5bd"/>
+<circle cx="414" cy="175" r="24.8" fill="#e03131" fill-opacity=".45" stroke="#e03131" stroke-width="1.5"/>
+<path d="M339 285 L340 282.3 L341 279.7 L342 277.3 L343 275.2 L344 273.5 L345 272.2 L346 271.3 L347 271.0 L348 271.2 L349 271.9 L350 273.1 L351 274.7 L352 276.8 L353 279.1 L354 281.6 L355 284.3 L356 287.0 L357 289.6 L358 292.1 L359 294.3 L360 296.1 L361 297.5 L362 298.5 L363 299.0 L364 298.9 L365 298.3 L366 297.2 L367 295.7 L368 293.8 L369 291.5 L370 289.0 L371 286.4 L372 283.6 L373 281.0 L374 278.5 L375 276.2 L376 274.3 L377 272.8 L378 271.7 L379 271.1 L380 271.0 L381 271.5 L382 272.5 L383 273.9 L384 275.7 L385 277.9 L386 280.4 L387 283.0 L388 285.7 L389 288.4 L390 290.9 L391 293.2 L392 295.3 L393 296.9 L394 298.1 L395 298.8 L396 299.0 L397 298.7 L398 297.8 L399 296.5 L400 294.8 L401 292.7 L402 290.3 L403 287.7 L404 285.0 L405 282.3 L406 279.7 L407 277.3 L408 275.2 L409 273.5 L410 272.2 L411 271.3 L412 271.0 L413 271.2 L414 271.9 L415 273.1 L416 274.7 L417 276.8 L418 279.1 L419 281.6 L420 284.3 L421 287.0 L422 289.6 L423 292.1 L424 294.3 L425 296.1 L426 297.5 L427 298.5 L428 299.0 L429 298.9 L430 298.3 L431 297.2 L432 295.7 L433 293.8 L434 291.5 L435 289.0 L436 286.4 L437 283.6 L438 281.0 L439 278.5 L440 276.2 L441 274.3 L442 272.8 L443 271.7 L444 271.1 L445 271.0 L446 271.5 L447 272.5 L448 273.9 L449 275.7 L450 277.9 L451 280.4 L452 283.0 L453 285.7 L454 288.4 L455 290.9 L456 293.2 L457 295.3 L458 296.9 L459 298.1 L460 298.8 L461 299.0 L462 298.7 L463 297.8 L464 296.5 L465 294.8 L466 292.7 L467 290.3 L468 287.7 L469 285.0 L470 282.3 L471 279.7 L472 277.3 L473 275.2 L474 273.5 L475 272.2 L476 271.3 L477 271.0 L478 271.2 L479 271.9 L480 273.1 L481 274.7 L482 276.8 L483 279.1 L484 281.6 L485 284.3 L486 287.0 L487 289.6 L488 292.1 L489 294.3" fill="none" fill-opacity="1" stroke="#e03131" stroke-width="1.6"/>
+<rect x="339" y="318" width="150" height="72" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<polyline points="339,354 489,354" fill="none" stroke="#212529" stroke-width="2"/>
+<polygon points="414,354 368,418 460,418" fill="#e03131" fill-opacity="0.3" stroke="#e03131" stroke-width="0.5"/>
+<ellipse cx="414" cy="418" rx="62" ry="7" fill="#a5d8ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="494" y="340" font-size="11" text-anchor="start" fill="#495057">0.6</text>
+<text x="494" y="376" font-size="11" text-anchor="start" fill="#495057">0.6</text>
+<text x="626" y="88" font-size="17" text-anchor="middle" fill="#212529" font-weight="700">HD DVD</text>
+<rect x="551" y="100" width="150" height="150" rx="4" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="559.0" y="116.5" width="9.0" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="584.2" y="116.5" width="9.0" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="602.2" y="116.5" width="9.0" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="620.2" y="116.5" width="9.0" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="640.9" y="116.5" width="9.0" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="658.9" y="116.5" width="14.4" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="559.5" y="134.5" width="21.6" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="592.8" y="134.5" width="14.4" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="623.4" y="134.5" width="14.4" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="649.5" y="134.5" width="21.6" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="558.2" y="152.5" width="21.6" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="596.0" y="152.5" width="9.0" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="616.7" y="152.5" width="14.4" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="642.8" y="152.5" width="14.4" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="673.4" y="152.5" width="21.6" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="557.6" y="170.5" width="21.6" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="590.9" y="170.5" width="9.0" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="611.6" y="170.5" width="9.0" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="636.8" y="170.5" width="14.4" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="662.9" y="170.5" width="14.4" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="556.4" y="188.5" width="9.0" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="577.1" y="188.5" width="14.4" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="607.7" y="188.5" width="9.0" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="628.4" y="188.5" width="9.0" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="646.4" y="188.5" width="9.0" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="664.4" y="188.5" width="9.0" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="685.1" y="188.5" width="9.0" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="558.4" y="206.5" width="9.0" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="579.1" y="206.5" width="9.0" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="597.1" y="206.5" width="9.0" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="617.8" y="206.5" width="9.0" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="635.8" y="206.5" width="14.4" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="661.9" y="206.5" width="9.0" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="679.9" y="206.5" width="9.0" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="559.3" y="224.5" width="9.0" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="577.3" y="224.5" width="9.0" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="598.0" y="224.5" width="14.4" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="621.4" y="224.5" width="9.0" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="646.6" y="224.5" width="9.0" height="9.0" rx="4.5" fill="#adb5bd"/>
+<rect x="671.8" y="224.5" width="9.0" height="9.0" rx="4.5" fill="#adb5bd"/>
+<circle cx="626" cy="175" r="13.9" fill="#7048e8" fill-opacity=".45" stroke="#7048e8" stroke-width="1.5"/>
+<path d="M551 285 L552 280.7 L553 276.9 L554 273.8 L555 271.8 L556 271.0 L557 271.6 L558 273.5 L559 276.4 L560 280.2 L561 284.5 L562 288.8 L563 292.7 L564 295.9 L565 298.1 L566 299.0 L567 298.6 L568 296.8 L569 294.0 L570 290.3 L571 286.1 L572 281.8 L573 277.8 L574 274.5 L575 272.1 L576 271.1 L577 271.3 L578 272.9 L579 275.6 L580 279.2 L581 283.4 L582 287.7 L583 291.8 L584 295.2 L585 297.6 L586 298.9 L587 298.8 L588 297.4 L589 294.8 L590 291.3 L591 287.2 L592 282.8 L593 278.7 L594 275.2 L595 272.6 L596 271.2 L597 271.1 L598 272.4 L599 274.8 L600 278.2 L601 282.3 L602 286.6 L603 290.8 L604 294.4 L605 297.1 L606 298.7 L607 298.9 L608 297.9 L609 295.5 L610 292.2 L611 288.2 L612 283.9 L613 279.7 L614 276.0 L615 273.2 L616 271.4 L617 271.0 L618 271.9 L619 274.1 L620 277.3 L621 281.2 L622 285.5 L623 289.8 L624 293.6 L625 296.5 L626 298.4 L627 299.0 L628 298.2 L629 296.2 L630 293.1 L631 289.3 L632 285.0 L633 280.7 L634 276.9 L635 273.8 L636 271.8 L637 271.0 L638 271.6 L639 273.5 L640 276.4 L641 280.2 L642 284.5 L643 288.8 L644 292.7 L645 295.9 L646 298.1 L647 299.0 L648 298.6 L649 296.8 L650 294.0 L651 290.3 L652 286.1 L653 281.8 L654 277.8 L655 274.5 L656 272.1 L657 271.1 L658 271.3 L659 272.9 L660 275.6 L661 279.2 L662 283.4 L663 287.7 L664 291.8 L665 295.2 L666 297.6 L667 298.9 L668 298.8 L669 297.4 L670 294.8 L671 291.3 L672 287.2 L673 282.8 L674 278.7 L675 275.2 L676 272.6 L677 271.2 L678 271.1 L679 272.4 L680 274.8 L681 278.2 L682 282.3 L683 286.6 L684 290.8 L685 294.4 L686 297.1 L687 298.7 L688 298.9 L689 297.9 L690 295.5 L691 292.2 L692 288.2 L693 283.9 L694 279.7 L695 276.0 L696 273.2 L697 271.4 L698 271.0 L699 271.9 L700 274.1 L701 277.3" fill="none" fill-opacity="1" stroke="#7048e8" stroke-width="1.6"/>
+<rect x="551" y="318" width="150" height="72" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<polyline points="551,354 701,354" fill="none" stroke="#212529" stroke-width="2"/>
+<polygon points="626,354 580,418 672,418" fill="#7048e8" fill-opacity="0.3" stroke="#7048e8" stroke-width="0.5"/>
+<ellipse cx="626" cy="418" rx="62" ry="7" fill="#a5d8ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="706" y="340" font-size="11" text-anchor="start" fill="#495057">0.6</text>
+<text x="706" y="376" font-size="11" text-anchor="start" fill="#495057">0.6</text>
+<text x="838" y="88" font-size="17" text-anchor="middle" fill="#212529" font-weight="700">Blu-ray</text>
+<rect x="763" y="100" width="150" height="150" rx="4" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="769.7" y="114.5" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="783.2" y="114.5" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="796.7" y="114.5" width="10.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="819.6" y="114.5" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="835.2" y="114.5" width="10.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="854.7" y="114.5" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="870.3" y="114.5" width="16.2" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="898.6" y="114.5" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="769.9" y="128.9" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="785.4" y="128.9" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="798.9" y="128.9" width="10.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="816.5" y="128.9" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="832.0" y="128.9" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="850.9" y="128.9" width="16.2" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="875.9" y="128.9" width="10.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="893.4" y="128.9" width="10.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="769.0" y="143.3" width="16.2" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="797.4" y="143.3" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="816.3" y="143.3" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="835.2" y="143.3" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="850.7" y="143.3" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="864.2" y="143.3" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="877.7" y="143.3" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="893.2" y="143.3" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="770.4" y="157.7" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="789.3" y="157.7" width="16.2" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="812.2" y="157.7" width="10.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="829.8" y="157.7" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="848.7" y="157.7" width="10.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="868.2" y="157.7" width="16.2" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="893.2" y="157.7" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="768.3" y="172.1" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="781.8" y="172.1" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="795.3" y="172.1" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="808.8" y="172.1" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="822.3" y="172.1" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="835.8" y="172.1" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="849.3" y="172.1" width="16.2" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="874.3" y="172.1" width="10.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="767.7" y="186.5" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="786.6" y="186.5" width="16.2" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="811.6" y="186.5" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="830.5" y="186.5" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="846.0" y="186.5" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="859.5" y="186.5" width="16.2" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="884.5" y="186.5" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="769.1" y="200.9" width="10.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="792.0" y="200.9" width="10.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="811.6" y="200.9" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="830.5" y="200.9" width="16.2" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="853.4" y="200.9" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="869.0" y="200.9" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="887.9" y="200.9" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="768.4" y="215.3" width="16.2" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="793.4" y="215.3" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="812.3" y="215.3" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="825.8" y="215.3" width="10.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="843.3" y="215.3" width="10.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="862.9" y="215.3" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="876.4" y="215.3" width="16.2" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="899.3" y="215.3" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="768.3" y="229.7" width="16.2" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="791.3" y="229.7" width="10.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="810.8" y="229.7" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="826.4" y="229.7" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="839.9" y="229.7" width="6.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="858.8" y="229.7" width="10.8" height="5.8" rx="2.9" fill="#adb5bd"/>
+<rect x="881.7" y="229.7" width="16.2" height="5.8" rx="2.9" fill="#adb5bd"/>
+<circle cx="838" cy="175" r="10.8" fill="#7048e8" fill-opacity=".45" stroke="#7048e8" stroke-width="1.5"/>
+<path d="M763 285 L764 280.7 L765 276.9 L766 273.8 L767 271.8 L768 271.0 L769 271.6 L770 273.5 L771 276.4 L772 280.2 L773 284.5 L774 288.8 L775 292.7 L776 295.9 L777 298.1 L778 299.0 L779 298.6 L780 296.8 L781 294.0 L782 290.3 L783 286.1 L784 281.8 L785 277.8 L786 274.5 L787 272.1 L788 271.1 L789 271.3 L790 272.9 L791 275.6 L792 279.2 L793 283.4 L794 287.7 L795 291.8 L796 295.2 L797 297.6 L798 298.9 L799 298.8 L800 297.4 L801 294.8 L802 291.3 L803 287.2 L804 282.8 L805 278.7 L806 275.2 L807 272.6 L808 271.2 L809 271.1 L810 272.4 L811 274.8 L812 278.2 L813 282.3 L814 286.6 L815 290.8 L816 294.4 L817 297.1 L818 298.7 L819 298.9 L820 297.9 L821 295.5 L822 292.2 L823 288.2 L824 283.9 L825 279.7 L826 276.0 L827 273.2 L828 271.4 L829 271.0 L830 271.9 L831 274.1 L832 277.3 L833 281.2 L834 285.5 L835 289.8 L836 293.6 L837 296.5 L838 298.4 L839 299.0 L840 298.2 L841 296.2 L842 293.1 L843 289.3 L844 285.0 L845 280.7 L846 276.9 L847 273.8 L848 271.8 L849 271.0 L850 271.6 L851 273.5 L852 276.4 L853 280.2 L854 284.5 L855 288.8 L856 292.7 L857 295.9 L858 298.1 L859 299.0 L860 298.6 L861 296.8 L862 294.0 L863 290.3 L864 286.1 L865 281.8 L866 277.8 L867 274.5 L868 272.1 L869 271.1 L870 271.3 L871 272.9 L872 275.6 L873 279.2 L874 283.4 L875 287.7 L876 291.8 L877 295.2 L878 297.6 L879 298.9 L880 298.8 L881 297.4 L882 294.8 L883 291.3 L884 287.2 L885 282.8 L886 278.7 L887 275.2 L888 272.6 L889 271.2 L890 271.1 L891 272.4 L892 274.8 L893 278.2 L894 282.3 L895 286.6 L896 290.8 L897 294.4 L898 297.1 L899 298.7 L900 298.9 L901 297.9 L902 295.5 L903 292.2 L904 288.2 L905 283.9 L906 279.7 L907 276.0 L908 273.2 L909 271.4 L910 271.0 L911 271.9 L912 274.1 L913 277.3" fill="none" fill-opacity="1" stroke="#7048e8" stroke-width="1.6"/>
+<rect x="763" y="318" width="150" height="72" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<polyline points="763,384 913,384" fill="none" stroke="#212529" stroke-width="2"/>
+<polygon points="838,384 792,418 884,418" fill="#7048e8" fill-opacity="0.3" stroke="#7048e8" stroke-width="0.5"/>
+<ellipse cx="838" cy="418" rx="62" ry="7" fill="#a5d8ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="918" y="355" font-size="11" text-anchor="start" fill="#495057">1.1</text>
+<text x="918" y="391" font-size="11" text-anchor="start" fill="#495057">0.1</text>
+<text x="66" y="172" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">피트 배열과</text>
+<text x="66" y="188.2" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">초점 (동일 축척)</text>
+<text x="66" y="282" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">레이저 파장</text>
+<text x="66" y="298.2" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">(동일 축척)</text>
+<text x="66" y="345" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">단면 (mm)</text>
+<text x="66" y="361.2" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">검은 선이</text>
+<text x="66" y="377.4" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">기록층</text>
+<text x="66" y="420" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">대물렌즈</text>
+<rect x="20" y="440" width="120" height="23" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="80" y="456" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">구분</text>
+<rect x="140" y="440" width="200" height="23" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="240" y="456" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">CD</text>
+<rect x="340" y="440" width="200" height="23" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="440" y="456" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">DVD</text>
+<rect x="540" y="440" width="200" height="23" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="640" y="456" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">HD DVD</text>
+<rect x="740" y="440" width="200" height="23" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="840" y="456" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">Blu-ray</text>
+<rect x="20" y="463" width="120" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="479" font-size="12.5" text-anchor="middle" fill="#212529">최소 피트 길이</text>
+<rect x="140" y="463" width="200" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="240" y="479" font-size="12.5" text-anchor="middle" fill="#212529">800nm</text>
+<rect x="340" y="463" width="200" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="440" y="479" font-size="12.5" text-anchor="middle" fill="#212529">400nm</text>
+<rect x="540" y="463" width="200" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="640" y="479" font-size="12.5" text-anchor="middle" fill="#212529">200nm</text>
+<rect x="740" y="463" width="200" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="479" font-size="12.5" text-anchor="middle" fill="#212529">150nm</text>
+<rect x="20" y="486" width="120" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="502" font-size="12.5" text-anchor="middle" fill="#212529">피트 폭</text>
+<rect x="140" y="486" width="200" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="240" y="502" font-size="12.5" text-anchor="middle" fill="#212529">600nm</text>
+<rect x="340" y="486" width="200" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="440" y="502" font-size="12.5" text-anchor="middle" fill="#212529">320nm</text>
+<rect x="540" y="486" width="200" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="640" y="502" font-size="12.5" text-anchor="middle" fill="#212529">200nm</text>
+<rect x="740" y="486" width="200" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="502" font-size="12.5" text-anchor="middle" fill="#212529">130nm</text>
+<rect x="20" y="509" width="120" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="525" font-size="12.5" text-anchor="middle" fill="#212529">트랙 간격</text>
+<rect x="140" y="509" width="200" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="240" y="525" font-size="12.5" text-anchor="middle" fill="#212529">1.6µm</text>
+<rect x="340" y="509" width="200" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="440" y="525" font-size="12.5" text-anchor="middle" fill="#212529">740nm</text>
+<rect x="540" y="509" width="200" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="640" y="525" font-size="12.5" text-anchor="middle" fill="#212529">400nm</text>
+<rect x="740" y="509" width="200" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="525" font-size="12.5" text-anchor="middle" fill="#212529">320nm</text>
+<rect x="20" y="532" width="120" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="548" font-size="12.5" text-anchor="middle" fill="#212529">초점 지름</text>
+<rect x="140" y="532" width="200" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="240" y="548" font-size="12.5" text-anchor="middle" fill="#212529">1.6µm</text>
+<rect x="340" y="532" width="200" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="440" y="548" font-size="12.5" text-anchor="middle" fill="#212529">1.1µm</text>
+<rect x="540" y="532" width="200" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="640" y="548" font-size="12.5" text-anchor="middle" fill="#212529">620nm</text>
+<rect x="740" y="532" width="200" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="548" font-size="12.5" text-anchor="middle" fill="#212529">480nm</text>
+<rect x="20" y="555" width="120" height="23" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="571" font-size="12.5" text-anchor="middle" fill="#f08c00" font-weight="700">레이저 파장</text>
+<rect x="140" y="555" width="200" height="23" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="240" y="571" font-size="12.5" text-anchor="middle" fill="#f08c00" font-weight="700">780nm (적외선)</text>
+<rect x="340" y="555" width="200" height="23" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="440" y="571" font-size="12.5" text-anchor="middle" fill="#f08c00" font-weight="700">650nm (적색)</text>
+<rect x="540" y="555" width="200" height="23" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="640" y="571" font-size="12.5" text-anchor="middle" fill="#f08c00" font-weight="700">405nm (청자색)</text>
+<rect x="740" y="555" width="200" height="23" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="571" font-size="12.5" text-anchor="middle" fill="#f08c00" font-weight="700">405nm (청자색)</text>
+</svg>

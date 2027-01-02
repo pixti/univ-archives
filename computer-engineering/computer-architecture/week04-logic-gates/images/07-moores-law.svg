@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 560" width="940" height="560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>무어의 법칙</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">무어의 법칙</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">칩 하나의 트랜지스터 수는 약 2년마다 2배가 된다 (세로축은 로그 눈금)</text>
+<polyline points="120,490 710,490" fill="none" stroke="#868e96" stroke-width="0.5"/>
+<polyline points="120,432.857 710,432.857" fill="none" stroke="#868e96" stroke-width="0.5"/>
+<polyline points="120,375.714 710,375.714" fill="none" stroke="#868e96" stroke-width="0.5"/>
+<polyline points="120,318.571 710,318.571" fill="none" stroke="#868e96" stroke-width="0.5"/>
+<polyline points="120,261.429 710,261.429" fill="none" stroke="#868e96" stroke-width="0.5"/>
+<polyline points="120,204.286 710,204.286" fill="none" stroke="#868e96" stroke-width="0.5"/>
+<polyline points="120,147.143 710,147.143" fill="none" stroke="#868e96" stroke-width="0.5"/>
+<polyline points="120,90 710,90" fill="none" stroke="#868e96" stroke-width="0.5"/>
+<text x="112" y="494" font-size="11" text-anchor="end" fill="#495057">1,000</text>
+<text x="112" y="436.857" font-size="11" text-anchor="end" fill="#495057">10,000</text>
+<text x="112" y="379.714" font-size="11" text-anchor="end" fill="#495057">100,000</text>
+<text x="112" y="322.571" font-size="11" text-anchor="end" fill="#495057">1,000,000</text>
+<text x="112" y="265.429" font-size="11" text-anchor="end" fill="#495057">10,000,000</text>
+<text x="112" y="208.286" font-size="11" text-anchor="end" fill="#495057">100,000,000</text>
+<text x="112" y="151.143" font-size="11" text-anchor="end" fill="#495057">1,000,000,000</text>
+<text x="112" y="94" font-size="11" text-anchor="end" fill="#495057">10,000,000,000</text>
+<polyline points="120,90 120,490 710,490" fill="none" stroke="#212529" stroke-width="1.5"/>
+<polyline points="120,490 120,495" fill="none" stroke="#212529" stroke-width="1.5"/>
+<text x="120" y="509" font-size="11.5" text-anchor="middle" fill="#212529">1971</text>
+<polyline points="280.909,490 280.909,495" fill="none" stroke="#212529" stroke-width="1.5"/>
+<text x="280.909" y="509" font-size="11.5" text-anchor="middle" fill="#212529">1980</text>
+<polyline points="459.697,490 459.697,495" fill="none" stroke="#212529" stroke-width="1.5"/>
+<text x="459.697" y="509" font-size="11.5" text-anchor="middle" fill="#212529">1990</text>
+<polyline points="638.485,490 638.485,495" fill="none" stroke="#212529" stroke-width="1.5"/>
+<text x="638.485" y="509" font-size="11.5" text-anchor="middle" fill="#212529">2000</text>
+<polyline points="710,490 710,495" fill="none" stroke="#212529" stroke-width="1.5"/>
+<text x="710" y="509" font-size="11.5" text-anchor="middle" fill="#212529">2004</text>
+<polyline points="120,469.33 710,90.8921" fill="none" stroke="#e8590c" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="120,469.33 710,185.502" fill="none" stroke="#1c7ed6" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="120" cy="469.33" r="4" fill="#212529"/>
+<text x="88" y="473.33" font-size="11" text-anchor="start" fill="#212529">4004</text>
+<circle cx="137.879" cy="467.261" r="4" fill="#212529"/>
+<text x="145.879" y="481.261" font-size="11" text-anchor="start" fill="#212529">8008</text>
+<circle cx="173.636" cy="452.674" r="4" fill="#212529"/>
+<text x="181.636" y="464.674" font-size="11" text-anchor="start" fill="#212529">8080</text>
+<circle cx="245.152" cy="406.434" r="4" fill="#212529"/>
+<text x="253.152" y="419.434" font-size="11" text-anchor="start" fill="#212529">8086</text>
+<circle cx="316.667" cy="368.451" r="4" fill="#212529"/>
+<text x="324.667" y="383.451" font-size="11" text-anchor="start" fill="#212529">286</text>
+<circle cx="370.303" cy="350.61" r="4" fill="#212529"/>
+<text x="378.303" y="364.61" font-size="11" text-anchor="start" fill="#212529">386</text>
+<circle cx="441.818" cy="314.047" r="4" fill="#212529"/>
+<text x="449.818" y="328.047" font-size="11" text-anchor="start" fill="#212529">486</text>
+<circle cx="513.333" cy="290.494" r="4" fill="#212529"/>
+<text x="521.333" y="304.494" font-size="11" text-anchor="start" fill="#212529">Pentium</text>
+<circle cx="584.848" cy="268.568" r="4" fill="#212529"/>
+<text x="568.848" y="285.568" font-size="11" text-anchor="start" fill="#212529">Pentium II</text>
+<circle cx="620.606" cy="262.702" r="4" fill="#212529"/>
+<text x="628.606" y="270.702" font-size="11" text-anchor="start" fill="#212529">Pentium III</text>
+<circle cx="638.485" cy="225.814" r="4" fill="#212529"/>
+<text x="572.485" y="220.814" font-size="11" text-anchor="start" fill="#212529">Pentium 4</text>
+<circle cx="656.364" cy="238.689" r="4" fill="#212529"/>
+<text x="664.364" y="246.689" font-size="11" text-anchor="start" fill="#212529">Itanium</text>
+<circle cx="692.121" cy="184.719" r="4" fill="#212529"/>
+<text x="630.121" y="180.719" font-size="11" text-anchor="start" fill="#212529">Itanium 2</text>
+<circle cx="710" cy="160.153" r="4" fill="#212529"/>
+<text x="650" y="146.153" font-size="11" text-anchor="start" fill="#212529">Itanium 2</text>
+<text x="650" y="161.003" font-size="11" text-anchor="start" fill="#212529">(9MB)</text>
+<text x="300" y="178" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">18개월마다 2배</text>
+<polyline points="352,184 432.879,265.643" fill="none" stroke="#e8590c" stroke-width="1.3" marker-end="url(#ae8590c)"/>
+<text x="560" y="440" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">24개월마다 2배</text>
+<polyline points="540,424 406.061,334.716" fill="none" stroke="#1c7ed6" stroke-width="1.3" marker-end="url(#a1c7ed6)"/>
+<rect x="728" y="90" width="196" height="151.2" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="738" y="108.6" font-size="12" text-anchor="start" fill="#212529">1965년 고든 무어가 제시했다.</text>
+<text x="738" y="126" font-size="12" text-anchor="start" fill="#212529"></text>
+<text x="738" y="143.4" font-size="12" text-anchor="start" fill="#212529">1971년 2,300개(4004)에서</text>
+<text x="738" y="160.8" font-size="12" text-anchor="start" fill="#212529">2004년까지 33년 동안</text>
+<text x="738" y="178.2" font-size="12" text-anchor="start" fill="#212529"> 24개월 주기: 2의 16.5제곱배</text>
+<text x="738" y="195.6" font-size="12" text-anchor="start" fill="#212529">  약 2.1억 개</text>
+<text x="738" y="213" font-size="12" text-anchor="start" fill="#212529"> 18개월 주기: 2의 22제곱배</text>
+<text x="738" y="230.4" font-size="12" text-anchor="start" fill="#212529">  약 96억 개</text>
+<rect x="728" y="270" width="196" height="81.6" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="738" y="288.6" font-size="12" text-anchor="start" fill="#212529">황의 법칙(2002년)</text>
+<text x="738" y="306" font-size="12" text-anchor="start" fill="#212529">메모리 반도체의 집적도는</text>
+<text x="738" y="323.4" font-size="12" text-anchor="start" fill="#212529">1년에 2배씩 늘어난다.</text>
+<text x="738" y="340.8" font-size="12" text-anchor="start" fill="#212529">2008년에 법칙이 깨졌다.</text>
+<rect x="728" y="372" width="196" height="81.6" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="738" y="390.6" font-size="12" text-anchor="start" fill="#212529">둔화 요인</text>
+<text x="738" y="408" font-size="12" text-anchor="start" fill="#212529">공정이 나노미터 수준이 되어</text>
+<text x="738" y="425.4" font-size="12" text-anchor="start" fill="#212529">크기를 줄이기 어렵고</text>
+<text x="738" y="442.8" font-size="12" text-anchor="start" fill="#212529">비용도 크게 늘어난다.</text>
+</svg>

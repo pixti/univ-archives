@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 500" width="940" height="500" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>시스템 버스와 CPU의 연결</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">시스템 버스와 CPU의 연결</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">MAR은 주소 버스, CU는 제어 버스, MBR은 데이터 버스에 이어진다</text>
+<rect x="25" y="80" width="365" height="395" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="39" y="102" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">CPU</text>
+<rect x="45" y="145" width="90" height="38" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="90" y="169.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">PC</text>
+<polyline points="135,164 200,164" fill="none" stroke="#e03131" stroke-width="2"/>
+<circle cx="200" cy="164" r="3.2" fill="#e03131"/>
+<polygon points="45,258 67,220 113,220 135,258 107,258 90.0,244 73,258" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="90" y="238" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">ALU</text>
+<polyline points="124,239 200,239" fill="none" stroke="#e03131" stroke-width="2"/>
+<circle cx="200" cy="239" r="3.2" fill="#e03131"/>
+<rect x="45" y="295" width="90" height="38" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="90" y="319.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">ACC</text>
+<polyline points="135,314 200,314" fill="none" stroke="#e03131" stroke-width="2"/>
+<circle cx="200" cy="314" r="3.2" fill="#e03131"/>
+<polyline points="200,110 200,435" fill="none" stroke="#e03131" stroke-width="4"/>
+<text x="200" y="456" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">CPU 내부 버스</text>
+<rect x="250" y="130" width="100" height="40" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="300" y="155.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">MAR</text>
+<polyline points="200,150 250,150" fill="none" stroke="#e03131" stroke-width="2"/>
+<circle cx="200" cy="150" r="3.2" fill="#e03131"/>
+<rect x="250" y="210" width="100" height="40" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="300" y="235.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">CU</text>
+<polyline points="200,230 250,230" fill="none" stroke="#e03131" stroke-width="2"/>
+<circle cx="200" cy="230" r="3.2" fill="#e03131"/>
+<rect x="250" y="290" width="100" height="40" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="300" y="315.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">IR</text>
+<polyline points="200,310 250,310" fill="none" stroke="#e03131" stroke-width="2"/>
+<circle cx="200" cy="310" r="3.2" fill="#e03131"/>
+<rect x="250" y="370" width="100" height="40" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="300" y="395.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">MBR</text>
+<polyline points="200,390 250,390" fill="none" stroke="#e03131" stroke-width="2"/>
+<circle cx="200" cy="390" r="3.2" fill="#e03131"/>
+<polyline points="300,330 300,370" fill="none" stroke="#495057" stroke-width="2"/>
+<polyline points="470,118 470,460" fill="none" stroke="#e8590c" stroke-width="3.5"/>
+<text x="470" y="104" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">주소 버스</text>
+<polyline points="550,118 550,460" fill="none" stroke="#212529" stroke-width="3.5"/>
+<text x="550" y="104" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">데이터 버스</text>
+<polyline points="630,118 630,460" fill="none" stroke="#2f9e44" stroke-width="3.5"/>
+<text x="630" y="104" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="700">제어 버스</text>
+<polyline points="350,150 468,150" fill="none" stroke="#e8590c" stroke-width="2" marker-end="url(#ae8590c)"/>
+<polyline points="350,230 628,230" fill="none" stroke="#2f9e44" stroke-width="2" marker-end="url(#a2f9e44)" marker-start="url(#a2f9e44)"/>
+<polyline points="350,390 548,390" fill="none" stroke="#212529" stroke-width="2" marker-end="url(#a212529)" marker-start="url(#a212529)"/>
+<rect x="740" y="125" width="170" height="145" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="825" y="193.15" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">기억장치</text>
+<text x="825" y="212.65" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">(Memory)</text>
+<rect x="740" y="315" width="170" height="145" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="825" y="383.15" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">입출력장치</text>
+<text x="825" y="402.65" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">(I/O Devices)</text>
+<polyline points="470,145 738,145" fill="none" stroke="#e8590c" stroke-width="2" marker-end="url(#ae8590c)"/>
+<circle cx="470" cy="145" r="3.2" fill="#e8590c"/>
+<polyline points="630,195 738,195" fill="none" stroke="#2f9e44" stroke-width="2" marker-end="url(#a2f9e44)" marker-start="url(#a2f9e44)"/>
+<polyline points="550,245 738,245" fill="none" stroke="#212529" stroke-width="2" marker-end="url(#a212529)" marker-start="url(#a212529)"/>
+<polyline points="470,335 738,335" fill="none" stroke="#e8590c" stroke-width="2" marker-end="url(#ae8590c)"/>
+<circle cx="470" cy="335" r="3.2" fill="#e8590c"/>
+<polyline points="630,385 738,385" fill="none" stroke="#2f9e44" stroke-width="2" marker-end="url(#a2f9e44)" marker-start="url(#a2f9e44)"/>
+<polyline points="550,435 738,435" fill="none" stroke="#212529" stroke-width="2" marker-end="url(#a212529)" marker-start="url(#a212529)"/>
+</svg>

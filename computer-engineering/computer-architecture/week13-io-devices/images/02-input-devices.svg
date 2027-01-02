@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 370" width="940" height="370" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>주요 입력장치와 변환 원리</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">주요 입력장치와 변환 원리</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">문자, 소리, 이미지 정보를 2진 코드로 변환하여 CPU에 전달하거나 주기억장치에 저장한다</text>
+<rect x="20" y="76" width="200" height="35" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="120" y="98.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">장치</text>
+<rect x="220" y="76" width="160" height="35" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="300" y="98.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">입력하는 정보</text>
+<rect x="380" y="76" width="540" height="35" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="650" y="98.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">2진 코드로 바꾸는 원리</text>
+<rect x="20" y="111" width="200" height="35" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="120" y="133.18" font-size="13" text-anchor="middle" fill="#212529">키보드</text>
+<rect x="220" y="111" width="160" height="35" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="300" y="133.18" font-size="13" text-anchor="middle" fill="#212529">문자, 숫자, 명령</text>
+<rect x="380" y="111" width="540" height="35" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="650" y="133.18" font-size="13" text-anchor="middle" fill="#212529">눌린 키의 행과 열이 만나는 위치를 찾아 키 코드(스캔 코드)로 보낸다</text>
+<rect x="20" y="146" width="200" height="35" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="120" y="168.18" font-size="13" text-anchor="middle" fill="#212529">마우스 / 트랙볼</text>
+<rect x="220" y="146" width="160" height="35" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="300" y="168.18" font-size="13" text-anchor="middle" fill="#212529">커서 이동, 클릭</text>
+<rect x="380" y="146" width="540" height="35" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="650" y="168.18" font-size="13" text-anchor="middle" fill="#212529">바닥면 또는 볼의 움직임을 광센서로 읽어 변위(Δx, Δy)로 보낸다</text>
+<rect x="20" y="181" width="200" height="35" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="120" y="203.18" font-size="13" text-anchor="middle" fill="#212529">터치패드</text>
+<rect x="220" y="181" width="160" height="35" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="300" y="203.18" font-size="13" text-anchor="middle" fill="#212529">커서 이동, 클릭</text>
+<rect x="380" y="181" width="540" height="35" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="650" y="203.18" font-size="13" text-anchor="middle" fill="#212529">손가락이 닿은 곳의 정전 용량 변화를 감지하여 좌표로 바꾼다</text>
+<rect x="20" y="216" width="200" height="35" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="120" y="238.18" font-size="13" text-anchor="middle" fill="#212529">마이크로폰</text>
+<rect x="220" y="216" width="160" height="35" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="300" y="238.18" font-size="13" text-anchor="middle" fill="#212529">소리</text>
+<rect x="380" y="216" width="540" height="35" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="650" y="238.18" font-size="13" text-anchor="middle" fill="#212529">진동판의 떨림을 전기 신호로 바꾸고 ADC로 표본화한다</text>
+<rect x="20" y="251" width="200" height="35" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="120" y="273.18" font-size="13" text-anchor="middle" fill="#212529">웹캠</text>
+<rect x="220" y="251" width="160" height="35" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="300" y="273.18" font-size="13" text-anchor="middle" fill="#212529">이미지, 동영상</text>
+<rect x="380" y="251" width="540" height="35" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="650" y="273.18" font-size="13" text-anchor="middle" fill="#212529">이미지 센서가 화소별 빛의 세기를 전기 신호로 바꾸고 ADC를 거친다</text>
+<rect x="20" y="286" width="200" height="35" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="120" y="308.18" font-size="13" text-anchor="middle" fill="#212529">그래픽 태블릿 / 디지타이저</text>
+<rect x="220" y="286" width="160" height="35" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="300" y="308.18" font-size="13" text-anchor="middle" fill="#212529">그림 형태의 좌표</text>
+<rect x="380" y="286" width="540" height="35" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="650" y="308.18" font-size="13" text-anchor="middle" fill="#212529">펜의 위치(x, y)와 누르는 압력을 수치로 읽는다</text>
+<rect x="20" y="321" width="200" height="35" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="120" y="343.18" font-size="13" text-anchor="middle" fill="#212529">게임 컨트롤러 / 조이스틱</text>
+<rect x="220" y="321" width="160" height="35" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="300" y="343.18" font-size="13" text-anchor="middle" fill="#212529">게임 조작 정보</text>
+<rect x="380" y="321" width="540" height="35" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="650" y="343.18" font-size="13" text-anchor="middle" fill="#212529">버튼의 접점 상태와 스틱이 기운 각도를 수치로 읽는다</text>
+</svg>

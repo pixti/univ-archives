@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 340" width="940" height="340" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>산술적 이동(Arithmetic Shift)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">산술적 이동(Arithmetic Shift)</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">왼쪽 이동은 LSB를 0으로 채우고, 오른쪽 이동은 MSB인 부호 비트를 유지한다</text>
+<rect x="60" y="125" width="38" height="34" rx="0" fill="#fff5f5" stroke="#e03131" stroke-width="1.1"/>
+<text x="79" y="147.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="98" y="125" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="117" y="147.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="136" y="125" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="155" y="147.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="174" y="125" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="193" y="147.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="212" y="125" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="231" y="147.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="250" y="125" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="269" y="147.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="288" y="125" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="307" y="147.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="326" y="125" width="38" height="34" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="345" y="147.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="79" y="118" font-size="12" text-anchor="middle" fill="#495057">7</text>
+<text x="117" y="118" font-size="12" text-anchor="middle" fill="#495057">6</text>
+<text x="155" y="118" font-size="12" text-anchor="middle" fill="#495057">5</text>
+<text x="193" y="118" font-size="12" text-anchor="middle" fill="#495057">4</text>
+<text x="231" y="118" font-size="12" text-anchor="middle" fill="#495057">3</text>
+<text x="269" y="118" font-size="12" text-anchor="middle" fill="#495057">2</text>
+<text x="307" y="118" font-size="12" text-anchor="middle" fill="#495057">1</text>
+<text x="345" y="118" font-size="12" text-anchor="middle" fill="#495057">0</text>
+<text x="79" y="100" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">MSB</text>
+<text x="345" y="100" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">LSB</text>
+<rect x="60" y="221" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="79" y="243.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="98" y="221" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="117" y="243.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="136" y="221" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="155" y="243.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="174" y="221" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="193" y="243.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="212" y="221" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="231" y="243.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="250" y="221" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="269" y="243.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="288" y="221" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="307" y="243.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="326" y="221" width="38" height="34" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.1"/>
+<text x="345" y="243.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<polyline points="117,160 79,220" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="155,160 117,220" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="193,160 155,220" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="231,160 193,220" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="269,160 231,220" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="307,160 269,220" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="345,160 307,220" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="396" y="221" width="38" height="34" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="415" y="243.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<polyline points="395,238 366,238" fill="none" stroke="#e8590c" stroke-width="2" marker-end="url(#ae8590c)"/>
+<text x="50" y="147" font-size="12.5" text-anchor="end" fill="#495057">버림</text>
+<text x="212" y="279" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">왼쪽: 0001 0111 (23) → 0010 1110 (46)</text>
+<rect x="550" y="125" width="38" height="34" rx="0" fill="#fff5f5" stroke="#e03131" stroke-width="1.1"/>
+<text x="569" y="147.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="588" y="125" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="607" y="147.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="626" y="125" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="645" y="147.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="664" y="125" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="683" y="147.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="702" y="125" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="721" y="147.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="740" y="125" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="759" y="147.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="778" y="125" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="797" y="147.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="816" y="125" width="38" height="34" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="835" y="147.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="569" y="118" font-size="12" text-anchor="middle" fill="#495057">7</text>
+<text x="607" y="118" font-size="12" text-anchor="middle" fill="#495057">6</text>
+<text x="645" y="118" font-size="12" text-anchor="middle" fill="#495057">5</text>
+<text x="683" y="118" font-size="12" text-anchor="middle" fill="#495057">4</text>
+<text x="721" y="118" font-size="12" text-anchor="middle" fill="#495057">3</text>
+<text x="759" y="118" font-size="12" text-anchor="middle" fill="#495057">2</text>
+<text x="797" y="118" font-size="12" text-anchor="middle" fill="#495057">1</text>
+<text x="835" y="118" font-size="12" text-anchor="middle" fill="#495057">0</text>
+<text x="569" y="100" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">MSB</text>
+<text x="835" y="100" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">LSB</text>
+<rect x="550" y="221" width="38" height="34" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.1"/>
+<text x="569" y="243.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="588" y="221" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="607" y="243.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="626" y="221" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="645" y="243.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="664" y="221" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="683" y="243.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="702" y="221" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="721" y="243.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="740" y="221" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="759" y="243.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="778" y="221" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="797" y="243.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="816" y="221" width="38" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="835" y="243.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<polyline points="569,160 607,220" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="607,160 645,220" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="645,160 683,220" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="683,160 721,220" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="721,160 759,220" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="759,160 797,220" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="797,160 835,220" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="569,160 569,220" fill="none" stroke="#e8590c" stroke-width="2.2" marker-end="url(#ae8590c)"/>
+<text x="866" y="147" font-size="12.5" text-anchor="start" fill="#495057">버림</text>
+<text x="702" y="279" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">오른쪽: 1001 0111 (-105) → 1100 1011 (-53)</text>
+<text x="212" y="305" font-size="13" text-anchor="middle" fill="#495057">곱셈(× 2)과 같다</text>
+<text x="702" y="305" font-size="13" text-anchor="middle" fill="#495057">나눗셈(÷ 2, 내림)과 같다</text>
+</svg>

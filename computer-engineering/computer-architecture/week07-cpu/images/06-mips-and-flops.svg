@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>명령어 처리 속도 단위: MIPS와 FLOPS</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">명령어 처리 속도 단위: MIPS와 FLOPS</text>
+<text x="450" y="51" text-anchor="middle" font-size="12.5" fill="#495057">MIPS는 모든 명령어를, FLOPS는 부동소수점 연산만 센다</text>
+<rect x="30" y="84" width="120" height="36" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="90" y="106.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">구분</text>
+<rect x="150" y="84" width="360" height="36" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="330" y="106.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">MIPS</text>
+<rect x="510" y="84" width="360" height="36" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="690" y="106.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">FLOPS</text>
+<rect x="30" y="120" width="120" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="142.68" font-size="13" text-anchor="middle" fill="#212529">원어</text>
+<rect x="150" y="120" width="360" height="36" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="330" y="142.68" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">Million Instructions Per Second</text>
+<rect x="510" y="120" width="360" height="36" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="690" y="142.68" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">Floating-point Operations Per Second</text>
+<rect x="30" y="156" width="120" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="178.68" font-size="13" text-anchor="middle" fill="#212529">의미</text>
+<rect x="150" y="156" width="360" height="36" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="330" y="178.68" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">1초에 실행하는 명령어 수(백만 개 단위)</text>
+<rect x="510" y="156" width="360" height="36" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="690" y="178.68" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">1초에 실행하는 부동소수점 연산 수</text>
+<rect x="30" y="192" width="120" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="214.68" font-size="13" text-anchor="middle" fill="#212529">특징</text>
+<rect x="150" y="192" width="360" height="36" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="330" y="214.68" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">명령어 종류를 구분하지 않는다</text>
+<rect x="510" y="192" width="360" height="36" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="690" y="214.68" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">실수 계산 능력만 측정한다</text>
+<rect x="30" y="228" width="120" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="250.68" font-size="13" text-anchor="middle" fill="#212529">한계 · 용도</text>
+<rect x="150" y="228" width="360" height="36" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="330" y="250.68" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">명령어별 특성을 무시하여 신뢰도가 낮다</text>
+<rect x="510" y="228" width="360" height="36" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="690" y="250.68" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">슈퍼컴퓨터와 과학 계산의 성능 비교에 쓴다</text>
+<rect x="30" y="288" width="410" height="68.55" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="40" y="307.65" font-size="13" text-anchor="start" fill="#212529">MIPS = 명령어 수 / (실행 시간 × 10⁶)</text>
+<text x="40" y="326.5" font-size="13" text-anchor="start" fill="#212529">         = 클럭 주파수 / (CPI × 10⁶)</text>
+<text x="40" y="345.35" font-size="13" text-anchor="start" fill="#212529">예) 2 GHz, CPI 2 → 2×10⁹ / (2×10⁶) = 1000 MIPS</text>
+<rect x="462" y="288" width="78" height="26" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="501" y="305.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">접두어</text>
+<rect x="540" y="288" width="66" height="26" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="573" y="305.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">M</text>
+<rect x="606" y="288" width="66" height="26" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="639" y="305.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">G</text>
+<rect x="672" y="288" width="66" height="26" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="705" y="305.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">T</text>
+<rect x="738" y="288" width="66" height="26" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="771" y="305.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">P</text>
+<rect x="804" y="288" width="66" height="26" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="837" y="305.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">E</text>
+<rect x="462" y="314" width="78" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="501" y="331.68" font-size="13" text-anchor="middle" fill="#212529">이름</text>
+<rect x="540" y="314" width="66" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="573" y="331.68" font-size="13" text-anchor="middle" fill="#212529">메가</text>
+<rect x="606" y="314" width="66" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="639" y="331.68" font-size="13" text-anchor="middle" fill="#212529">기가</text>
+<rect x="672" y="314" width="66" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="705" y="331.68" font-size="13" text-anchor="middle" fill="#212529">테라</text>
+<rect x="738" y="314" width="66" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="771" y="331.68" font-size="13" text-anchor="middle" fill="#212529">페타</text>
+<rect x="804" y="314" width="66" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="837" y="331.68" font-size="13" text-anchor="middle" fill="#212529">엑사</text>
+<rect x="462" y="340" width="78" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="501" y="357.68" font-size="13" text-anchor="middle" fill="#212529">크기</text>
+<rect x="540" y="340" width="66" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="573" y="357.68" font-size="13" text-anchor="middle" fill="#212529">10⁶</text>
+<rect x="606" y="340" width="66" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="639" y="357.68" font-size="13" text-anchor="middle" fill="#212529">10⁹</text>
+<rect x="672" y="340" width="66" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="705" y="357.68" font-size="13" text-anchor="middle" fill="#212529">10¹²</text>
+<rect x="738" y="340" width="66" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="771" y="357.68" font-size="13" text-anchor="middle" fill="#212529">10¹⁵</text>
+<rect x="804" y="340" width="66" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="837" y="357.68" font-size="13" text-anchor="middle" fill="#212529">10¹⁸</text>
+<text x="30" y="400" font-size="12.5" text-anchor="start" fill="#495057">CPI(Cycles Per Instruction): 명령어 하나를 실행하는 데 드는 평균 클럭 수</text>
+</svg>

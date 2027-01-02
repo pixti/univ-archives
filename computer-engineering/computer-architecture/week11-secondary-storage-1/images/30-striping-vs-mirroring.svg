@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>RAID의 두 가지 기본 기술</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="460" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">RAID의 두 가지 기본 기술</text>
+<text x="460" y="51" text-anchor="middle" font-size="12.5" fill="#495057">RAID (Redundant Array of Independent / Inexpensive Disks): 여러 디스크를 하나처럼 묶는다</text>
+<rect x="20" y="70" width="430" height="276" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="470" y="70" width="430" height="276" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="34" y="92" font-size="14.5" text-anchor="start" fill="#1c7ed6" font-weight="700">스트라이핑 (Striping)</text>
+<text x="235" y="116" font-size="12.5" text-anchor="middle" fill="#212529">하나의 데이터를 나누어 여러 장치에 동시에 저장</text>
+<text x="120" y="150" font-size="12.5" text-anchor="end" fill="#212529" font-weight="700">데이터</text>
+<rect x="130" y="132" width="54" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="157" y="150.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">A1</text>
+<rect x="184" y="132" width="54" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="211" y="150.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">A2</text>
+<rect x="238" y="132" width="54" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="265" y="150.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">A3</text>
+<rect x="292" y="132" width="54" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="319" y="150.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">A4</text>
+<polyline points="237,162 164,180" fill="none" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#a1c7ed6)"/>
+<path d="M122 191 V283 A42.0 9 0 0 0 206 283 V191" fill="#f8f9fa" fill-opacity="1" stroke="#868e96" stroke-width="1.5"/>
+<ellipse cx="164" cy="191" rx="42" ry="9" fill="#e9ecef" stroke="#868e96" stroke-width="1.5"/>
+<rect x="127" y="205" width="74" height="17" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="164" y="218" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A1</text>
+<rect x="127" y="225" width="74" height="17" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="164" y="238" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A3</text>
+<text x="164" y="309" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">디스크 1</text>
+<polyline points="237,162 314,180" fill="none" stroke="#1c7ed6" stroke-width="1.8" marker-end="url(#a1c7ed6)"/>
+<path d="M272 191 V283 A42.0 9 0 0 0 356 283 V191" fill="#f8f9fa" fill-opacity="1" stroke="#868e96" stroke-width="1.5"/>
+<ellipse cx="314" cy="191" rx="42" ry="9" fill="#e9ecef" stroke="#868e96" stroke-width="1.5"/>
+<rect x="277" y="205" width="74" height="17" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="314" y="218" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A2</text>
+<rect x="277" y="225" width="74" height="17" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="314" y="238" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A4</text>
+<text x="314" y="309" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">디스크 2</text>
+<text x="235" y="340" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">빠르고 용량을 모두 쓰지만, 하나만 고장 나도 모두 잃음</text>
+<text x="484" y="92" font-size="14.5" text-anchor="start" fill="#2f9e44" font-weight="700">미러링 (Mirroring)</text>
+<text x="685" y="116" font-size="12.5" text-anchor="middle" fill="#212529">하나의 데이터를 중복하여 여러 장치에 저장</text>
+<text x="570" y="150" font-size="12.5" text-anchor="end" fill="#212529" font-weight="700">데이터</text>
+<rect x="580" y="132" width="54" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="607" y="150.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">A1</text>
+<rect x="634" y="132" width="54" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="661" y="150.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">A2</text>
+<rect x="688" y="132" width="54" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="715" y="150.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">A3</text>
+<rect x="742" y="132" width="54" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="769" y="150.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">A4</text>
+<polyline points="687,162 614,180" fill="none" stroke="#2f9e44" stroke-width="1.8" marker-end="url(#a2f9e44)"/>
+<path d="M572 191 V283 A42.0 9 0 0 0 656 283 V191" fill="#f8f9fa" fill-opacity="1" stroke="#868e96" stroke-width="1.5"/>
+<ellipse cx="614" cy="191" rx="42" ry="9" fill="#e9ecef" stroke="#868e96" stroke-width="1.5"/>
+<rect x="577" y="205" width="74" height="17" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="614" y="218" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A1</text>
+<rect x="577" y="225" width="74" height="17" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="614" y="238" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A2</text>
+<rect x="577" y="245" width="74" height="17" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="614" y="258" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A3</text>
+<rect x="577" y="265" width="74" height="17" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="614" y="278" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A4</text>
+<text x="614" y="309" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">디스크 1</text>
+<polyline points="687,162 764,180" fill="none" stroke="#2f9e44" stroke-width="1.8" marker-end="url(#a2f9e44)"/>
+<path d="M722 191 V283 A42.0 9 0 0 0 806 283 V191" fill="#f8f9fa" fill-opacity="1" stroke="#868e96" stroke-width="1.5"/>
+<ellipse cx="764" cy="191" rx="42" ry="9" fill="#e9ecef" stroke="#868e96" stroke-width="1.5"/>
+<rect x="727" y="205" width="74" height="17" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="764" y="218" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A1</text>
+<rect x="727" y="225" width="74" height="17" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="764" y="238" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A2</text>
+<rect x="727" y="245" width="74" height="17" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="764" y="258" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A3</text>
+<rect x="727" y="265" width="74" height="17" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="764" y="278" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A4</text>
+<text x="764" y="309" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">디스크 2</text>
+<text x="685" y="340" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">하나가 고장 나도 안전하지만, 용량은 디스크 한 개분</text>
+</svg>

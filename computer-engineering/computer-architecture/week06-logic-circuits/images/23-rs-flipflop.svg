@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 420" width="940" height="420" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>RS 플립플롭</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">RS 플립플롭</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">RS 래치 앞에 AND를 두어 CLK(Enable)가 1일 때만 S와 R을 받아들인다</text>
+<rect x="340" y="104" width="400" height="216" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="20" y="92" font-size="14" text-anchor="start" fill="#212529" font-weight="700">특성표</text>
+<rect x="20" y="104" width="144" height="28" fill="#1c7ed6" fill-opacity=".30" stroke="#1c7ed6"/>
+<text x="92" y="122.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">입력</text>
+<rect x="164" y="104" width="140" height="28" fill="#1c7ed6" fill-opacity=".30" stroke="#1c7ed6"/>
+<text x="234" y="122.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">출력</text>
+<rect x="20" y="132" width="48" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="44" y="150.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">CLK</text>
+<rect x="68" y="132" width="48" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="92" y="150.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">S</text>
+<rect x="116" y="132" width="48" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="140" y="150.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">R</text>
+<rect x="164" y="132" width="70" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="199" y="150.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">Q(t+1)</text>
+<rect x="234" y="132" width="70" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="269" y="150.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700"><tspan text-decoration="overline">Q</tspan>(t+1)</text>
+<rect x="20" y="160" width="48" height="28" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="44" y="178.5" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">1</text>
+<rect x="68" y="160" width="48" height="28" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="92" y="178.5" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">0</text>
+<rect x="116" y="160" width="48" height="28" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="140" y="178.5" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">0</text>
+<rect x="164" y="160" width="70" height="28" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="199" y="178.5" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">유지</text>
+<rect x="234" y="160" width="70" height="28" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="269" y="178.5" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">유지</text>
+<rect x="20" y="188" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="44" y="206.5" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="68" y="188" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="92" y="206.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="116" y="188" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="140" y="206.5" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="164" y="188" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="199" y="206.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="234" y="188" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="269" y="206.5" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="20" y="216" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="44" y="234.5" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="68" y="216" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="92" y="234.5" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="116" y="216" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="140" y="234.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="164" y="216" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="199" y="234.5" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="234" y="216" width="70" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="269" y="234.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="20" y="244" width="48" height="28" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="44" y="262.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<rect x="68" y="244" width="48" height="28" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="92" y="262.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<rect x="116" y="244" width="48" height="28" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="140" y="262.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<rect x="164" y="244" width="70" height="28" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="199" y="262.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">불능</text>
+<rect x="234" y="244" width="70" height="28" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="269" y="262.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">불능</text>
+<rect x="20" y="272" width="48" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="44" y="290.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="68" y="272" width="48" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="92" y="290.5" font-size="12.5" text-anchor="middle" fill="#212529">X</text>
+<rect x="116" y="272" width="48" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="140" y="290.5" font-size="12.5" text-anchor="middle" fill="#212529">X</text>
+<rect x="164" y="272" width="70" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="199" y="290.5" font-size="12.5" text-anchor="middle" fill="#212529">유지</text>
+<rect x="234" y="272" width="70" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="269" y="290.5" font-size="12.5" text-anchor="middle" fill="#212529">유지</text>
+<text x="345" y="92" font-size="14" text-anchor="start" fill="#212529" font-weight="700">논리 회로</text>
+<path d="M455 130 H485 A20 20 0 0 1 485 170 H455 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M455 250 H485 A20 20 0 0 1 485 290 H455 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M575 140 H592.5 Q614 140 625 160 Q614 180 592.5 180 H575 Q587 160 575 140 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="629.5" cy="160" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<path d="M575 240 H592.5 Q614 240 625 260 Q614 280 592.5 280 H575 Q587 260 575 240 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="629.5" cy="260" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="649,160 649,186 555,234 555,250 579.5,250" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="649,260 649,234 555,186 555,170 579.5,170" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="505,150 579.5,150" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="505,270 579.5,270" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="390" cy="140" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="381" y="145" font-size="14" text-anchor="end" fill="#212529" font-weight="700">R</text>
+<polyline points="390,140 455,140" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="390" cy="280" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="381" y="285" font-size="14" text-anchor="end" fill="#212529" font-weight="700">S</text>
+<polyline points="390,280 455,280" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="390" cy="210" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="381" y="215" font-size="14" text-anchor="end" fill="#212529" font-weight="700">CLK</text>
+<polyline points="390,210 430,210" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="430,210 430,160 455,160" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="430,210 430,260 455,260" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="695" cy="160" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="704" y="165" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">Q</text>
+<polyline points="634,160 695,160" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="695" cy="260" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="704" y="265" font-size="14" text-anchor="start" fill="#e03131" font-weight="700"><tspan text-decoration="overline">Q</tspan></text>
+<polyline points="634,260 695,260" fill="none" stroke="#495057" stroke-width="1.7"/>
+<text x="770" y="92" font-size="14" text-anchor="start" fill="#212529" font-weight="700">논리 기호</text>
+<rect x="815" y="130" width="76" height="110" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1.8"/>
+<text x="822" y="153.333" font-size="14" text-anchor="start" fill="#212529" font-weight="700">S</text>
+<polyline points="815,178 827,185 815,192" fill="none" stroke="#212529" stroke-width="1.6"/>
+<text x="822" y="226.667" font-size="14" text-anchor="start" fill="#212529" font-weight="700">R</text>
+<text x="884" y="153.333" font-size="14" text-anchor="end" fill="#212529" font-weight="700">Q</text>
+<text x="884" y="226.667" font-size="14" text-anchor="end" fill="#212529" font-weight="700"><tspan text-decoration="overline">Q</tspan></text>
+<polyline points="791,148.333 815,148.333" fill="none" stroke="#212529" stroke-width="1.8"/>
+<polyline points="791,185 815,185" fill="none" stroke="#212529" stroke-width="1.8"/>
+<polyline points="791,221.667 815,221.667" fill="none" stroke="#212529" stroke-width="1.8"/>
+<polyline points="891,148.333 915,148.333" fill="none" stroke="#212529" stroke-width="1.8"/>
+<polyline points="891,221.667 915,221.667" fill="none" stroke="#212529" stroke-width="1.8"/>
+<text x="786" y="189.5" font-size="11.5" text-anchor="end" fill="#495057">CLK</text>
+<rect x="20" y="338" width="900" height="66.375" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="30" y="357.125" font-size="12.5" text-anchor="start" fill="#212529">CLK = 0이면 두 AND의 출력이 모두 0이라 S, R과 관계없이 상태를 유지한다. 이 성질을 클록 동기화라 한다.</text>
+<text x="30" y="375.25" font-size="12.5" text-anchor="start" fill="#212529">특성식은 Q(t+1) = S + R'·Q(t)이고, 조건은 S·R = 0이다.</text>
+<text x="30" y="393.375" font-size="12.5" text-anchor="start" fill="#212529">회로는 게이트형 래치(레벨 반응)이고, 기호의 삼각형은 에지에 반응하는 플립플롭을 뜻한다.</text>
+<circle cx="649" cy="160" r="3.2" fill="#495057"/>
+<circle cx="649" cy="260" r="3.2" fill="#495057"/>
+<circle cx="430" cy="210" r="3.2" fill="#495057"/>
+</svg>

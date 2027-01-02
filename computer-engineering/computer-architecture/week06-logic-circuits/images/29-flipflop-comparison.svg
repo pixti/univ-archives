@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 400" width="940" height="400" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>플립플롭 4종 비교</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">플립플롭 4종 비교</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">특성식은 다음 상태를, 여기표는 원하는 전이에 필요한 입력을 나타낸다</text>
+<rect x="20" y="84" width="70" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="55" y="103.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">종류</text>
+<rect x="90" y="84" width="70" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="125" y="103.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">입력</text>
+<rect x="160" y="84" width="210" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="265" y="103.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">특성식 Q(t+1)</text>
+<rect x="370" y="84" width="290" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="515" y="103.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">동작</text>
+<rect x="660" y="84" width="260" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="790" y="103.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">특징</text>
+<rect x="20" y="114" width="70" height="30" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="55" y="133.32" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">RS</text>
+<rect x="90" y="114" width="70" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="133.32" font-size="12" text-anchor="middle" fill="#212529">S, R</text>
+<rect x="160" y="114" width="210" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="265" y="133.32" font-size="12" text-anchor="middle" fill="#212529">S + R'·Q  (S·R = 0)</text>
+<rect x="370" y="114" width="290" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="515" y="133.32" font-size="12" text-anchor="middle" fill="#212529">00 유지, 01 리셋, 10 셋</text>
+<rect x="660" y="114" width="260" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="790" y="133.32" font-size="12" text-anchor="middle" fill="#212529">11은 불능이라 사용 금지</text>
+<rect x="20" y="144" width="70" height="30" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="55" y="163.32" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">D</text>
+<rect x="90" y="144" width="70" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="163.32" font-size="12" text-anchor="middle" fill="#212529">D</text>
+<rect x="160" y="144" width="210" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="265" y="163.32" font-size="12" text-anchor="middle" fill="#212529">D</text>
+<rect x="370" y="144" width="290" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="515" y="163.32" font-size="12" text-anchor="middle" fill="#212529">입력을 그대로 저장</text>
+<rect x="660" y="144" width="260" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="790" y="163.32" font-size="12" text-anchor="middle" fill="#212529">불능 입력이 없음, 레지스터</text>
+<rect x="20" y="174" width="70" height="30" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="55" y="193.32" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">JK</text>
+<rect x="90" y="174" width="70" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="193.32" font-size="12" text-anchor="middle" fill="#212529">J, K</text>
+<rect x="160" y="174" width="210" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="265" y="193.32" font-size="12" text-anchor="middle" fill="#212529">J·Q' + K'·Q</text>
+<rect x="370" y="174" width="290" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="515" y="193.32" font-size="12" text-anchor="middle" fill="#212529">00 유지, 01 리셋, 10 셋, 11 반전</text>
+<rect x="660" y="174" width="260" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="790" y="193.32" font-size="12" text-anchor="middle" fill="#212529">RS의 불능을 반전으로 해결</text>
+<rect x="20" y="204" width="70" height="30" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="55" y="223.32" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">T</text>
+<rect x="90" y="204" width="70" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="223.32" font-size="12" text-anchor="middle" fill="#212529">T</text>
+<rect x="160" y="204" width="210" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="265" y="223.32" font-size="12" text-anchor="middle" fill="#212529">T ⊕ Q</text>
+<rect x="370" y="204" width="290" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="515" y="223.32" font-size="12" text-anchor="middle" fill="#212529">0 유지, 1 반전</text>
+<rect x="660" y="204" width="260" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="790" y="223.32" font-size="12" text-anchor="middle" fill="#212529">JK의 입력을 묶은 것, 카운터</text>
+<text x="150" y="265" font-size="13" text-anchor="start" fill="#212529" font-weight="700">여기표 (X는 0과 1 모두 가능)</text>
+<rect x="150" y="272" width="90" height="23" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="195" y="287.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">Q(t)</text>
+<rect x="240" y="272" width="110" height="23" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="295" y="287.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">Q(t+1)</text>
+<rect x="350" y="272" width="110" height="23" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="405" y="287.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">S R</text>
+<rect x="460" y="272" width="110" height="23" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="515" y="287.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">D</text>
+<rect x="570" y="272" width="110" height="23" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="625" y="287.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">J K</text>
+<rect x="680" y="272" width="110" height="23" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="735" y="287.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">T</text>
+<rect x="150" y="295" width="90" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="195" y="310.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="240" y="295" width="110" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="295" y="310.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="350" y="295" width="110" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="310.82" font-size="12" text-anchor="middle" fill="#212529">0 X</text>
+<rect x="460" y="295" width="110" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="515" y="310.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="570" y="295" width="110" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="625" y="310.82" font-size="12" text-anchor="middle" fill="#212529">0 X</text>
+<rect x="680" y="295" width="110" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="310.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="150" y="318" width="90" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="195" y="333.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="240" y="318" width="110" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="295" y="333.82" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="350" y="318" width="110" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="333.82" font-size="12" text-anchor="middle" fill="#212529">1 0</text>
+<rect x="460" y="318" width="110" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="515" y="333.82" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="570" y="318" width="110" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="625" y="333.82" font-size="12" text-anchor="middle" fill="#212529">1 X</text>
+<rect x="680" y="318" width="110" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="333.82" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="150" y="341" width="90" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="195" y="356.82" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="240" y="341" width="110" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="295" y="356.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="350" y="341" width="110" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="356.82" font-size="12" text-anchor="middle" fill="#212529">0 1</text>
+<rect x="460" y="341" width="110" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="515" y="356.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="570" y="341" width="110" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="625" y="356.82" font-size="12" text-anchor="middle" fill="#212529">X 1</text>
+<rect x="680" y="341" width="110" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="356.82" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="150" y="364" width="90" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="195" y="379.82" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="240" y="364" width="110" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="295" y="379.82" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="350" y="364" width="110" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="379.82" font-size="12" text-anchor="middle" fill="#212529">X 0</text>
+<rect x="460" y="364" width="110" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="515" y="379.82" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="570" y="364" width="110" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="625" y="379.82" font-size="12" text-anchor="middle" fill="#212529">X 0</text>
+<rect x="680" y="364" width="110" height="23" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="379.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+</svg>

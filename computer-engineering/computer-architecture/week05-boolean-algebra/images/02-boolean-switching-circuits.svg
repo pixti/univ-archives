@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 690" width="940" height="690" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>부울 법칙과 스위치 회로</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">부울 법칙과 스위치 회로</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">병렬 연결은 OR, 직렬 연결은 AND이고 닫힌 스위치는 1, 열린 스위치는 0이다</text>
+<rect x="14" y="98" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="120" y="98" width="122" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="242" y="98" width="118" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="360" y="98" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="14" y="170" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="120" y="170" width="122" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="242" y="170" width="118" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="360" y="170" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="14" y="242" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="120" y="242" width="122" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="242" y="242" width="118" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="360" y="242" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="14" y="314" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="120" y="314" width="122" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="242" y="314" width="118" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="360" y="314" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="14" y="386" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="120" y="386" width="122" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="242" y="386" width="118" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="360" y="386" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="14" y="458" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="120" y="458" width="122" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="242" y="458" width="118" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="360" y="458" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="474" y="98" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="580" y="98" width="122" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="702" y="98" width="118" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="820" y="98" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="474" y="170" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="580" y="170" width="122" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="702" y="170" width="118" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="820" y="170" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="474" y="242" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="580" y="242" width="122" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="702" y="242" width="118" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="820" y="242" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="474" y="314" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="580" y="314" width="122" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="702" y="314" width="118" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="820" y="314" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="474" y="386" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="580" y="386" width="122" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="702" y="386" width="118" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="820" y="386" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="474" y="458" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="580" y="458" width="122" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="702" y="458" width="118" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="820" y="458" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="474" y="530" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="580" y="530" width="122" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="702" y="530" width="118" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="820" y="530" width="106" height="72" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="14" y="70" width="106" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="67" y="88.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">부울 식</text>
+<rect x="120" y="70" width="122" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="181" y="88.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">설명</text>
+<rect x="242" y="70" width="118" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="301" y="88.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">스위치 회로</text>
+<rect x="360" y="70" width="106" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="413" y="88.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">법칙</text>
+<text x="67" y="138.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">A+1 = 1</text>
+<text x="181" y="130.665" font-size="11.5" text-anchor="middle" fill="#212529">A와 닫힌 선의 병렬</text>
+<text x="181" y="145.615" font-size="11.5" text-anchor="middle" fill="#212529">항상 닫힘</text>
+<circle cx="290" cy="123" r="2.8" fill="#212529"/>
+<circle cx="312" cy="123" r="2.8" fill="#212529"/>
+<polyline points="284,123 290,123" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="312,123 318,123" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="290,123 311,112" fill="none" stroke="#212529" stroke-width="2"/>
+<text x="296" y="114" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">A</text>
+<polyline points="265,123 284,123" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="318,123 337,123" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="284,151 288,151" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="314,151 318,151" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="292" cy="151" r="3.5" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<circle cx="310" cy="151" r="3.5" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<polyline points="290,146 312,146" fill="none" stroke="#212529" stroke-width="2.2"/>
+<text x="301" y="141" font-size="11" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<polyline points="265,151 284,151" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="318,151 337,151" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="265,123 265,151" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="265,137 249,137" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="265" cy="137" r="2.8" fill="#212529"/>
+<polyline points="337,123 337,151" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="337,137 353,137" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="337" cy="137" r="2.8" fill="#212529"/>
+<text x="413" y="130.665" font-size="11.5" text-anchor="middle" fill="#212529">지배</text>
+<text x="413" y="145.615" font-size="11.5" text-anchor="middle" fill="#212529">(Annulment)</text>
+<text x="67" y="210.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">A+0 = A</text>
+<text x="181" y="202.665" font-size="11.5" text-anchor="middle" fill="#212529">A와 열린 선의 병렬</text>
+<text x="181" y="217.615" font-size="11.5" text-anchor="middle" fill="#212529">A와 같음</text>
+<circle cx="290" cy="195" r="2.8" fill="#212529"/>
+<circle cx="312" cy="195" r="2.8" fill="#212529"/>
+<polyline points="284,195 290,195" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="312,195 318,195" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="290,195 311,184" fill="none" stroke="#212529" stroke-width="2"/>
+<text x="296" y="186" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">A</text>
+<polyline points="265,195 284,195" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="318,195 337,195" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="284,223 288,223" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="314,223 318,223" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="292" cy="223" r="3.5" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<circle cx="310" cy="223" r="3.5" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="301" y="213" font-size="11" text-anchor="middle" fill="#e03131" font-weight="700">0</text>
+<polyline points="265,223 284,223" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="318,223 337,223" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="265,195 265,223" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="265,209 249,209" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="265" cy="209" r="2.8" fill="#212529"/>
+<polyline points="337,195 337,223" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="337,209 353,209" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="337" cy="209" r="2.8" fill="#212529"/>
+<text x="413" y="202.665" font-size="11.5" text-anchor="middle" fill="#212529">항등</text>
+<text x="413" y="217.615" font-size="11.5" text-anchor="middle" fill="#212529">(Identity)</text>
+<text x="67" y="282.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">A·1 = A</text>
+<text x="181" y="274.665" font-size="11.5" text-anchor="middle" fill="#212529">A와 닫힌 선의 직렬</text>
+<text x="181" y="289.615" font-size="11.5" text-anchor="middle" fill="#212529">A와 같음</text>
+<circle cx="269" cy="283" r="2.8" fill="#212529"/>
+<circle cx="291" cy="283" r="2.8" fill="#212529"/>
+<polyline points="263,283 269,283" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="291,283 297,283" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="269,283 290,272" fill="none" stroke="#212529" stroke-width="2"/>
+<text x="275" y="274" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">A</text>
+<polyline points="305,283 309,283" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="335,283 339,283" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="313" cy="283" r="3.5" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<circle cx="331" cy="283" r="3.5" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<polyline points="311,278 333,278" fill="none" stroke="#212529" stroke-width="2.2"/>
+<text x="322" y="273" font-size="11" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<polyline points="297,283 305,283" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="249,283 263,283" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="339,283 353,283" fill="none" stroke="#212529" stroke-width="1.6"/>
+<text x="413" y="274.665" font-size="11.5" text-anchor="middle" fill="#212529">항등</text>
+<text x="413" y="289.615" font-size="11.5" text-anchor="middle" fill="#212529">(Identity)</text>
+<text x="67" y="354.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">A·0 = 0</text>
+<text x="181" y="346.665" font-size="11.5" text-anchor="middle" fill="#212529">A와 열린 선의 직렬</text>
+<text x="181" y="361.615" font-size="11.5" text-anchor="middle" fill="#212529">항상 열림</text>
+<circle cx="269" cy="355" r="2.8" fill="#212529"/>
+<circle cx="291" cy="355" r="2.8" fill="#212529"/>
+<polyline points="263,355 269,355" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="291,355 297,355" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="269,355 290,344" fill="none" stroke="#212529" stroke-width="2"/>
+<text x="275" y="346" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">A</text>
+<polyline points="305,355 309,355" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="335,355 339,355" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="313" cy="355" r="3.5" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<circle cx="331" cy="355" r="3.5" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="322" y="345" font-size="11" text-anchor="middle" fill="#e03131" font-weight="700">0</text>
+<polyline points="297,355 305,355" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="249,355 263,355" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="339,355 353,355" fill="none" stroke="#212529" stroke-width="1.6"/>
+<text x="413" y="346.665" font-size="11.5" text-anchor="middle" fill="#212529">지배</text>
+<text x="413" y="361.615" font-size="11.5" text-anchor="middle" fill="#212529">(Annulment)</text>
+<text x="67" y="426.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">A+A = A</text>
+<text x="181" y="418.665" font-size="11.5" text-anchor="middle" fill="#212529">A와 A의 병렬</text>
+<text x="181" y="433.615" font-size="11.5" text-anchor="middle" fill="#212529">A와 같음</text>
+<circle cx="290" cy="411" r="2.8" fill="#212529"/>
+<circle cx="312" cy="411" r="2.8" fill="#212529"/>
+<polyline points="284,411 290,411" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="312,411 318,411" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="290,411 311,400" fill="none" stroke="#212529" stroke-width="2"/>
+<text x="296" y="402" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">A</text>
+<polyline points="265,411 284,411" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="318,411 337,411" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="290" cy="439" r="2.8" fill="#212529"/>
+<circle cx="312" cy="439" r="2.8" fill="#212529"/>
+<polyline points="284,439 290,439" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="312,439 318,439" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="290,439 311,428" fill="none" stroke="#212529" stroke-width="2"/>
+<text x="296" y="430" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">A</text>
+<polyline points="265,439 284,439" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="318,439 337,439" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="265,411 265,439" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="265,425 249,425" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="265" cy="425" r="2.8" fill="#212529"/>
+<polyline points="337,411 337,439" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="337,425 353,425" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="337" cy="425" r="2.8" fill="#212529"/>
+<text x="413" y="418.665" font-size="11.5" text-anchor="middle" fill="#212529">멱등</text>
+<text x="413" y="433.615" font-size="11.5" text-anchor="middle" fill="#212529">(Idempotent)</text>
+<text x="67" y="498.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">A·A = A</text>
+<text x="181" y="490.665" font-size="11.5" text-anchor="middle" fill="#212529">A와 A의 직렬</text>
+<text x="181" y="505.615" font-size="11.5" text-anchor="middle" fill="#212529">A와 같음</text>
+<circle cx="269" cy="499" r="2.8" fill="#212529"/>
+<circle cx="291" cy="499" r="2.8" fill="#212529"/>
+<polyline points="263,499 269,499" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="291,499 297,499" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="269,499 290,488" fill="none" stroke="#212529" stroke-width="2"/>
+<text x="275" y="490" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">A</text>
+<circle cx="311" cy="499" r="2.8" fill="#212529"/>
+<circle cx="333" cy="499" r="2.8" fill="#212529"/>
+<polyline points="305,499 311,499" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="333,499 339,499" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="311,499 332,488" fill="none" stroke="#212529" stroke-width="2"/>
+<text x="317" y="490" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">A</text>
+<polyline points="297,499 305,499" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="249,499 263,499" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="339,499 353,499" fill="none" stroke="#212529" stroke-width="1.6"/>
+<text x="413" y="490.665" font-size="11.5" text-anchor="middle" fill="#212529">멱등</text>
+<text x="413" y="505.615" font-size="11.5" text-anchor="middle" fill="#212529">(Idempotent)</text>
+<rect x="474" y="70" width="106" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="527" y="88.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">부울 식</text>
+<rect x="580" y="70" width="122" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="641" y="88.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">설명</text>
+<rect x="702" y="70" width="118" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="761" y="88.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">스위치 회로</text>
+<rect x="820" y="70" width="106" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="873" y="88.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">법칙</text>
+<text x="527" y="138.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">(A')' = A</text>
+<text x="641" y="130.665" font-size="11.5" text-anchor="middle" fill="#212529">두 번 반전하면</text>
+<text x="641" y="145.615" font-size="11.5" text-anchor="middle" fill="#212529">원래 값이다</text>
+<text x="761" y="138" font-size="11.5" text-anchor="middle" fill="#868e96">해당 없음</text>
+<text x="873" y="130.71" font-size="11.3" text-anchor="middle" fill="#212529">이중 부정</text>
+<text x="873" y="145.4" font-size="11.3" text-anchor="middle" fill="#212529">(Double Negation)</text>
+<text x="527" y="210.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">A+<tspan text-decoration="overline">A</tspan> = 1</text>
+<text x="641" y="202.665" font-size="11.5" text-anchor="middle" fill="#212529">A와 NOT A의 병렬</text>
+<text x="641" y="217.615" font-size="11.5" text-anchor="middle" fill="#212529">항상 닫힘</text>
+<circle cx="750" cy="195" r="2.8" fill="#212529"/>
+<circle cx="772" cy="195" r="2.8" fill="#212529"/>
+<polyline points="744,195 750,195" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="772,195 778,195" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="750,195 771,184" fill="none" stroke="#212529" stroke-width="2"/>
+<text x="756" y="186" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">A</text>
+<polyline points="725,195 744,195" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="778,195 797,195" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="750" cy="223" r="2.8" fill="#212529"/>
+<circle cx="772" cy="223" r="2.8" fill="#212529"/>
+<polyline points="744,223 750,223" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="772,223 778,223" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="750,223 771,220" fill="none" stroke="#212529" stroke-width="2"/>
+<text x="756" y="214" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700"><tspan text-decoration="overline">A</tspan></text>
+<polyline points="725,223 744,223" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="778,223 797,223" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="725,195 725,223" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="725,209 709,209" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="725" cy="209" r="2.8" fill="#212529"/>
+<polyline points="797,195 797,223" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="797,209 813,209" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="797" cy="209" r="2.8" fill="#212529"/>
+<text x="873" y="202.665" font-size="11.5" text-anchor="middle" fill="#212529">보수</text>
+<text x="873" y="217.615" font-size="11.5" text-anchor="middle" fill="#212529">(Complement)</text>
+<text x="527" y="282.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">A·<tspan text-decoration="overline">A</tspan> = 0</text>
+<text x="641" y="274.665" font-size="11.5" text-anchor="middle" fill="#212529">A와 NOT A의 직렬</text>
+<text x="641" y="289.615" font-size="11.5" text-anchor="middle" fill="#212529">항상 열림</text>
+<circle cx="729" cy="283" r="2.8" fill="#212529"/>
+<circle cx="751" cy="283" r="2.8" fill="#212529"/>
+<polyline points="723,283 729,283" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="751,283 757,283" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="729,283 750,272" fill="none" stroke="#212529" stroke-width="2"/>
+<text x="735" y="274" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">A</text>
+<circle cx="771" cy="283" r="2.8" fill="#212529"/>
+<circle cx="793" cy="283" r="2.8" fill="#212529"/>
+<polyline points="765,283 771,283" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="793,283 799,283" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="771,283 792,280" fill="none" stroke="#212529" stroke-width="2"/>
+<text x="777" y="274" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700"><tspan text-decoration="overline">A</tspan></text>
+<polyline points="757,283 765,283" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="709,283 723,283" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="799,283 813,283" fill="none" stroke="#212529" stroke-width="1.6"/>
+<text x="873" y="274.665" font-size="11.5" text-anchor="middle" fill="#212529">보수</text>
+<text x="873" y="289.615" font-size="11.5" text-anchor="middle" fill="#212529">(Complement)</text>
+<text x="527" y="354.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">A+B = B+A</text>
+<text x="641" y="346.665" font-size="11.5" text-anchor="middle" fill="#212529">병렬 순서를</text>
+<text x="641" y="361.615" font-size="11.5" text-anchor="middle" fill="#212529">바꿔도 같다</text>
+<circle cx="750" cy="339" r="2.8" fill="#212529"/>
+<circle cx="772" cy="339" r="2.8" fill="#212529"/>
+<polyline points="744,339 750,339" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="772,339 778,339" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="750,339 771,328" fill="none" stroke="#212529" stroke-width="2"/>
+<text x="756" y="330" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">A</text>
+<polyline points="725,339 744,339" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="778,339 797,339" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="750" cy="367" r="2.8" fill="#212529"/>
+<circle cx="772" cy="367" r="2.8" fill="#212529"/>
+<polyline points="744,367 750,367" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="772,367 778,367" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="750,367 771,356" fill="none" stroke="#212529" stroke-width="2"/>
+<text x="756" y="358" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">B</text>
+<polyline points="725,367 744,367" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="778,367 797,367" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="725,339 725,367" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="725,353 709,353" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="725" cy="353" r="2.8" fill="#212529"/>
+<polyline points="797,339 797,367" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="797,353 813,353" fill="none" stroke="#212529" stroke-width="1.6"/>
+<circle cx="797" cy="353" r="2.8" fill="#212529"/>
+<text x="873" y="346.665" font-size="11.5" text-anchor="middle" fill="#212529">교환</text>
+<text x="873" y="361.615" font-size="11.5" text-anchor="middle" fill="#212529">(Commutative)</text>
+<text x="527" y="426.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">A·B = B·A</text>
+<text x="641" y="418.665" font-size="11.5" text-anchor="middle" fill="#212529">직렬 순서를</text>
+<text x="641" y="433.615" font-size="11.5" text-anchor="middle" fill="#212529">바꿔도 같다</text>
+<circle cx="729" cy="427" r="2.8" fill="#212529"/>
+<circle cx="751" cy="427" r="2.8" fill="#212529"/>
+<polyline points="723,427 729,427" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="751,427 757,427" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="729,427 750,416" fill="none" stroke="#212529" stroke-width="2"/>
+<text x="735" y="418" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">A</text>
+<circle cx="771" cy="427" r="2.8" fill="#212529"/>
+<circle cx="793" cy="427" r="2.8" fill="#212529"/>
+<polyline points="765,427 771,427" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="793,427 799,427" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="771,427 792,416" fill="none" stroke="#212529" stroke-width="2"/>
+<text x="777" y="418" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">B</text>
+<polyline points="757,427 765,427" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="709,427 723,427" fill="none" stroke="#212529" stroke-width="1.6"/>
+<polyline points="799,427 813,427" fill="none" stroke="#212529" stroke-width="1.6"/>
+<text x="873" y="418.665" font-size="11.5" text-anchor="middle" fill="#212529">교환</text>
+<text x="873" y="433.615" font-size="11.5" text-anchor="middle" fill="#212529">(Commutative)</text>
+<text x="527" y="498.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700"><tspan text-decoration="overline">A+B</tspan> = <tspan text-decoration="overline">A</tspan>·<tspan text-decoration="overline">B</tspan></text>
+<text x="641" y="490.665" font-size="11.5" text-anchor="middle" fill="#212529">각각 반전하고</text>
+<text x="641" y="505.615" font-size="11.5" text-anchor="middle" fill="#212529">OR를 AND로 바꾼다</text>
+<text x="761" y="498" font-size="11.5" text-anchor="middle" fill="#868e96">해당 없음</text>
+<text x="873" y="490.665" font-size="11.5" text-anchor="middle" fill="#212529">드모르간</text>
+<text x="873" y="505.615" font-size="11.5" text-anchor="middle" fill="#212529">(De Morgan)</text>
+<text x="527" y="570.86" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700"><tspan text-decoration="overline">A·B</tspan> = <tspan text-decoration="overline">A</tspan>+<tspan text-decoration="overline">B</tspan></text>
+<text x="641" y="562.665" font-size="11.5" text-anchor="middle" fill="#212529">각각 반전하고</text>
+<text x="641" y="577.615" font-size="11.5" text-anchor="middle" fill="#212529">AND를 OR로 바꾼다</text>
+<text x="761" y="570" font-size="11.5" text-anchor="middle" fill="#868e96">해당 없음</text>
+<text x="873" y="562.665" font-size="11.5" text-anchor="middle" fill="#212529">드모르간</text>
+<text x="873" y="577.615" font-size="11.5" text-anchor="middle" fill="#212529">(De Morgan)</text>
+<rect x="14" y="550" width="452" height="84.5" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="24" y="569.125" font-size="12.5" text-anchor="start" fill="#212529">변수 스위치는 값이 1이면 닫히고 0이면 열린다.</text>
+<text x="24" y="587.25" font-size="12.5" text-anchor="start" fill="#212529">그림에는 A=0, B=0인 상태를 그렸다.</text>
+<text x="24" y="605.375" font-size="12.5" text-anchor="start" fill="#212529">그래서 A와 B는 열려 있고 NOT A는 닫혀 있다.</text>
+<text x="24" y="623.5" font-size="12.5" text-anchor="start" fill="#212529">회로 양 끝이 이어지면 식의 값은 1이다.</text>
+</svg>

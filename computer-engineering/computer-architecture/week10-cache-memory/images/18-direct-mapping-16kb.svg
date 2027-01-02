@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" width="960" height="660" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>직접 매핑: 16KB 주기억장치와 256바이트 캐시</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">직접 매핑: 16KB 주기억장치와 256바이트 캐시</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">슬롯 번호 = 블록 번호 mod 64</text>
+<rect x="330" y="104" width="120" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="390" y="125.68" font-size="13" text-anchor="middle" fill="#212529">라인 0</text>
+<rect x="330" y="138" width="120" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="390" y="159.68" font-size="13" text-anchor="middle" fill="#212529">라인 1</text>
+<rect x="330" y="172" width="120" height="224" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="390,177 390,391" fill="none" stroke="#868e96" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect x="330" y="396" width="120" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="390" y="417.68" font-size="13" text-anchor="middle" fill="#212529">라인 62</text>
+<rect x="330" y="430" width="120" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="390" y="451.68" font-size="13" text-anchor="middle" fill="#212529">라인 63</text>
+<rect x="610" y="104" width="120" height="26" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="670" y="121.68" font-size="13" text-anchor="middle" fill="#212529">블록 0</text>
+<rect x="610" y="130" width="120" height="26" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="670" y="147.68" font-size="13" text-anchor="middle" fill="#212529">블록 1</text>
+<rect x="610" y="156" width="120" height="50.6667" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="670,161 670,201.667" fill="none" stroke="#868e96" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect x="610" y="206.667" width="120" height="26" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="670" y="224.347" font-size="13" text-anchor="middle" fill="#212529">블록 64</text>
+<rect x="610" y="232.667" width="120" height="26" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="670" y="250.347" font-size="13" text-anchor="middle" fill="#212529">블록 65</text>
+<rect x="610" y="258.667" width="120" height="50.6667" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="670,263.667 670,304.333" fill="none" stroke="#868e96" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect x="610" y="309.333" width="120" height="26" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="670" y="327.013" font-size="13" text-anchor="middle" fill="#212529">블록 255</text>
+<rect x="610" y="335.333" width="120" height="26" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="670" y="353.013" font-size="13" text-anchor="middle" fill="#212529">블록 256</text>
+<rect x="610" y="361.333" width="120" height="50.6667" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="670,366.333 670,407" fill="none" stroke="#868e96" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect x="610" y="412" width="120" height="26" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="670" y="429.68" font-size="13" text-anchor="middle" fill="#212529">블록 4094</text>
+<rect x="610" y="438" width="120" height="26" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="670" y="455.68" font-size="13" text-anchor="middle" fill="#212529">블록 4095</text>
+<text x="390" y="94" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">캐시(64라인)</text>
+<text x="670" y="94" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">주기억장치(4,096블록)</text>
+<rect x="210" y="109" width="120" height="24" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="270" y="125.5" font-size="12.5" text-anchor="middle" fill="#212529">태그[5:0]</text>
+<rect x="210" y="143" width="120" height="24" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="270" y="159.5" font-size="12.5" text-anchor="middle" fill="#212529">태그[5:0]</text>
+<rect x="210" y="401" width="120" height="24" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="270" y="417.5" font-size="12.5" text-anchor="middle" fill="#212529">태그[5:0]</text>
+<rect x="210" y="435" width="120" height="24" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="270" y="451.5" font-size="12.5" text-anchor="middle" fill="#212529">태그[5:0]</text>
+<polyline points="450,121 610,117" fill="none" stroke="#1c7ed6" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polyline points="450,155 610,143" fill="none" stroke="#e03131" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polyline points="450,121 610,219.667" fill="none" stroke="#1c7ed6" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polyline points="450,155 610,245.667" fill="none" stroke="#e03131" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polyline points="450,447 610,322.333" fill="none" stroke="#2f9e44" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polyline points="450,121 610,348.333" fill="none" stroke="#1c7ed6" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polyline points="450,413 610,425" fill="none" stroke="#e8590c" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polyline points="450,447 610,451" fill="none" stroke="#2f9e44" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="750" y="120" font-size="13.5" text-anchor="start" fill="#212529" font-weight="700">조건</text>
+<text x="750" y="144" font-size="13" text-anchor="start" fill="#212529">주기억장치 16KB</text>
+<text x="750" y="163.5" font-size="13" text-anchor="start" fill="#212529">캐시 256바이트</text>
+<text x="750" y="183" font-size="13" text-anchor="start" fill="#212529">블록 4바이트</text>
+<text x="750" y="202.5" font-size="13" text-anchor="start" fill="#212529">연관도 1</text>
+<text x="750" y="222" font-size="13" text-anchor="start" fill="#212529">슬롯 64개</text>
+<text x="750" y="280" font-size="13.5" text-anchor="start" fill="#212529" font-weight="700">비트 수 계산</text>
+<text x="750" y="304" font-size="13" text-anchor="start" fill="#212529">주소 2¹⁴ → 14비트</text>
+<text x="750" y="323.5" font-size="13" text-anchor="start" fill="#212529">블록 2¹² → 12비트</text>
+<text x="750" y="343" font-size="13" text-anchor="start" fill="#212529">슬롯 2⁶ → 6비트</text>
+<text x="750" y="362.5" font-size="13" text-anchor="start" fill="#212529">태그 12 - 6 = 6비트</text>
+<text x="40" y="498" font-size="13.5" text-anchor="start" fill="#212529" font-weight="700">주소 구성(14비트)</text>
+<rect x="40" y="522" width="27" height="28" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.1"/>
+<text x="53.5" y="540.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="67" y="522" width="27" height="28" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.1"/>
+<text x="80.5" y="540.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="94" y="522" width="27" height="28" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.1"/>
+<text x="107.5" y="540.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="121" y="522" width="27" height="28" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.1"/>
+<text x="134.5" y="540.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="148" y="522" width="27" height="28" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.1"/>
+<text x="161.5" y="540.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="175" y="522" width="27" height="28" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.1"/>
+<text x="188.5" y="540.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="202" y="522" width="27" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="215.5" y="540.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="229" y="522" width="27" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="242.5" y="540.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="256" y="522" width="27" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="269.5" y="540.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="283" y="522" width="27" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="296.5" y="540.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="310" y="522" width="27" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="323.5" y="540.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="337" y="522" width="27" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="350.5" y="540.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="364" y="522" width="27" height="28" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.1"/>
+<text x="377.5" y="540.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="391" y="522" width="27" height="28" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.1"/>
+<text x="404.5" y="540.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="121" y="570" font-size="12.5" text-anchor="middle" fill="#e8590c" font-weight="700">태그 [13:8] 6비트</text>
+<text x="283" y="570" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">슬롯 [7:2] 6비트</text>
+<text x="391" y="588" font-size="12.5" text-anchor="middle" fill="#495057" font-weight="700">오프셋 [1:0]</text>
+<polyline points="391,552 391,574" fill="none" stroke="#495057" stroke-width="1.2"/>
+<text x="460" y="498" font-size="13.5" text-anchor="start" fill="#212529" font-weight="700">블록 1과 같은 슬롯을 쓰는 블록(태그 | 인덱스)</text>
+<text x="460" y="524" font-size="13" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">000000 | 000001</text>
+<text x="460" y="542" font-size="12" text-anchor="start" fill="#495057">블록 1</text>
+<text x="625" y="524" font-size="13" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">000001 | 000001</text>
+<text x="625" y="542" font-size="12" text-anchor="start" fill="#495057">블록 65</text>
+<text x="790" y="524" font-size="13" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">000010 | 000001</text>
+<text x="790" y="542" font-size="12" text-anchor="start" fill="#495057">블록 129</text>
+<text x="460" y="572" font-size="13" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">000011 | 000001</text>
+<text x="460" y="590" font-size="12" text-anchor="start" fill="#495057">블록 193</text>
+<text x="625" y="572" font-size="13" text-anchor="start" fill="#212529" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">111111 | 000001</text>
+<text x="625" y="590" font-size="12" text-anchor="start" fill="#495057">블록 4,033까지 같은 간격</text>
+<text x="480" y="636" font-size="12.5" text-anchor="middle" fill="#495057">오프셋 2비트는 블록 안의 4바이트 가운데 하나를 가리킨다.</text>
+</svg>

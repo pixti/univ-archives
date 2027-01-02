@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 370" width="920" height="370" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>산술 연산과 논리 연산</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="460" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">산술 연산과 논리 연산</text>
+<text x="460" y="51" text-anchor="middle" font-size="12.5" fill="#495057">CPU 안의 ALU(Arithmetic Logic Unit, 산술논리연산장치)가 수행한다</text>
+<rect x="25" y="80" width="300" height="265" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="45" y="112" width="260" height="215" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="39" y="102" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">CPU</text>
+<text x="59" y="134" font-size="14" text-anchor="start" fill="#e8590c" font-weight="700">ALU</text>
+<rect x="60" y="145" width="230" height="76" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="175" y="179.23" font-size="13" text-anchor="middle" fill="#212529">산술 연산</text>
+<text x="175" y="196.13" font-size="13" text-anchor="middle" fill="#212529">덧셈, 뺄셈, 곱셈, 나눗셈</text>
+<rect x="60" y="235" width="230" height="76" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="175" y="269.23" font-size="13" text-anchor="middle" fill="#212529">논리 연산</text>
+<text x="175" y="286.13" font-size="13" text-anchor="middle" fill="#212529">AND, OR, NOT, XOR</text>
+<text x="350" y="98" font-size="13" text-anchor="start" fill="#212529" font-weight="700">2입력 진리표</text>
+<rect x="350" y="105" width="60" height="29" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="380" y="124.54" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">I1</text>
+<rect x="410" y="105" width="60" height="29" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="440" y="124.54" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">I2</text>
+<rect x="470" y="105" width="75" height="29" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="507.5" y="124.54" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">AND</text>
+<rect x="545" y="105" width="75" height="29" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="582.5" y="124.54" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">OR</text>
+<rect x="620" y="105" width="75" height="29" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="657.5" y="124.54" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">XOR</text>
+<rect x="350" y="134" width="60" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="380" y="153.54" font-size="14" text-anchor="middle" fill="#212529">0</text>
+<rect x="410" y="134" width="60" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="440" y="153.54" font-size="14" text-anchor="middle" fill="#212529">0</text>
+<rect x="470" y="134" width="75" height="29" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="507.5" y="153.54" font-size="14" text-anchor="middle" fill="#f08c00" font-weight="700">0</text>
+<rect x="545" y="134" width="75" height="29" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="582.5" y="153.54" font-size="14" text-anchor="middle" fill="#f08c00" font-weight="700">0</text>
+<rect x="620" y="134" width="75" height="29" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="657.5" y="153.54" font-size="14" text-anchor="middle" fill="#f08c00" font-weight="700">0</text>
+<rect x="350" y="163" width="60" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="380" y="182.54" font-size="14" text-anchor="middle" fill="#212529">0</text>
+<rect x="410" y="163" width="60" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="440" y="182.54" font-size="14" text-anchor="middle" fill="#212529">1</text>
+<rect x="470" y="163" width="75" height="29" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="507.5" y="182.54" font-size="14" text-anchor="middle" fill="#f08c00" font-weight="700">0</text>
+<rect x="545" y="163" width="75" height="29" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="582.5" y="182.54" font-size="14" text-anchor="middle" fill="#f08c00" font-weight="700">1</text>
+<rect x="620" y="163" width="75" height="29" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="657.5" y="182.54" font-size="14" text-anchor="middle" fill="#f08c00" font-weight="700">1</text>
+<rect x="350" y="192" width="60" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="380" y="211.54" font-size="14" text-anchor="middle" fill="#212529">1</text>
+<rect x="410" y="192" width="60" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="440" y="211.54" font-size="14" text-anchor="middle" fill="#212529">0</text>
+<rect x="470" y="192" width="75" height="29" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="507.5" y="211.54" font-size="14" text-anchor="middle" fill="#f08c00" font-weight="700">0</text>
+<rect x="545" y="192" width="75" height="29" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="582.5" y="211.54" font-size="14" text-anchor="middle" fill="#f08c00" font-weight="700">1</text>
+<rect x="620" y="192" width="75" height="29" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="657.5" y="211.54" font-size="14" text-anchor="middle" fill="#f08c00" font-weight="700">1</text>
+<rect x="350" y="221" width="60" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="380" y="240.54" font-size="14" text-anchor="middle" fill="#212529">1</text>
+<rect x="410" y="221" width="60" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="440" y="240.54" font-size="14" text-anchor="middle" fill="#212529">1</text>
+<rect x="470" y="221" width="75" height="29" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="507.5" y="240.54" font-size="14" text-anchor="middle" fill="#f08c00" font-weight="700">1</text>
+<rect x="545" y="221" width="75" height="29" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="582.5" y="240.54" font-size="14" text-anchor="middle" fill="#f08c00" font-weight="700">1</text>
+<rect x="620" y="221" width="75" height="29" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="657.5" y="240.54" font-size="14" text-anchor="middle" fill="#f08c00" font-weight="700">0</text>
+<text x="730" y="98" font-size="13" text-anchor="start" fill="#212529" font-weight="700">1입력 진리표</text>
+<rect x="730" y="105" width="70" height="29" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="765" y="124.54" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">I</text>
+<rect x="800" y="105" width="90" height="29" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="845" y="124.54" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">NOT</text>
+<rect x="730" y="134" width="70" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="765" y="153.54" font-size="14" text-anchor="middle" fill="#212529">0</text>
+<rect x="800" y="134" width="90" height="29" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="845" y="153.54" font-size="14" text-anchor="middle" fill="#f08c00" font-weight="700">1</text>
+<rect x="730" y="163" width="70" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="765" y="182.54" font-size="14" text-anchor="middle" fill="#212529">1</text>
+<rect x="800" y="163" width="90" height="29" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="845" y="182.54" font-size="14" text-anchor="middle" fill="#f08c00" font-weight="700">0</text>
+<rect x="350" y="265" width="125" height="32" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="412.5" y="285.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">논리곱 (AND)</text>
+<rect x="475" y="265" width="125" height="32" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="537.5" y="285.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">논리합 (OR)</text>
+<rect x="600" y="265" width="110" height="32" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="655" y="285.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">부정 (NOT)</text>
+<rect x="710" y="265" width="180" height="32" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="800" y="285.471" font-size="12.4" text-anchor="middle" fill="#212529" font-weight="700">배타적 논리합 (Exclusive OR)</text>
+<rect x="350" y="297" width="125" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="412.5" y="317.68" font-size="13" text-anchor="middle" fill="#212529">모두 1이면 1</text>
+<rect x="475" y="297" width="125" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="537.5" y="317.68" font-size="13" text-anchor="middle" fill="#212529">하나라도 1이면 1</text>
+<rect x="600" y="297" width="110" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="655" y="317.68" font-size="13" text-anchor="middle" fill="#212529">0과 1을 반전</text>
+<rect x="710" y="297" width="180" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="800" y="317.68" font-size="13" text-anchor="middle" fill="#212529">서로 다르면 1</text>
+</svg>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 560" width="940" height="560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>RS 플립플롭의 파형과 상태도</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">RS 플립플롭의 파형과 상태도</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">CLK = 1인 구간에서만 S와 R이 출력에 반영된다</text>
+<polyline points="254,92 254,338" fill="none" stroke="#868e96" stroke-width="1" stroke-dasharray="6 4"/>
+<polyline points="358,92 358,338" fill="none" stroke="#868e96" stroke-width="1" stroke-dasharray="6 4"/>
+<polyline points="462,92 462,338" fill="none" stroke="#868e96" stroke-width="1" stroke-dasharray="6 4"/>
+<polyline points="566,92 566,338" fill="none" stroke="#868e96" stroke-width="1" stroke-dasharray="6 4"/>
+<polyline points="670,92 670,338" fill="none" stroke="#868e96" stroke-width="1" stroke-dasharray="6 4"/>
+<polyline points="774,92 774,338" fill="none" stroke="#868e96" stroke-width="1" stroke-dasharray="6 4"/>
+<polyline points="150,122 898.8,122" fill="none" stroke="#ced4da" stroke-width="1" stroke-dasharray="6 4"/>
+<polyline points="150,162 898.8,162" fill="none" stroke="#ced4da" stroke-width="1" stroke-dasharray="6 4"/>
+<polyline points="150,202 898.8,202" fill="none" stroke="#ced4da" stroke-width="1" stroke-dasharray="6 4"/>
+<polyline points="150,244 898.8,244" fill="none" stroke="#ced4da" stroke-width="1" stroke-dasharray="6 4"/>
+<polyline points="150,284 898.8,284" fill="none" stroke="#ced4da" stroke-width="1" stroke-dasharray="6 4"/>
+<polyline points="150,328 898.8,328" fill="none" stroke="#ced4da" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="20" y="88" font-size="14" text-anchor="start" fill="#212529" font-weight="700">파형</text>
+<rect x="254" y="92" width="104" height="246" fill="#1c7ed6" fill-opacity=".07"/>
+<rect x="462" y="92" width="104" height="246" fill="#1c7ed6" fill-opacity=".07"/>
+<rect x="670" y="92" width="104" height="246" fill="#1c7ed6" fill-opacity=".07"/>
+<polyline points="150,122 254,122 254,98 358,98 358,122 462,122 462,98 566,98 566,122 670,122 670,98 774,98 774,122 898.8,122" fill="none" stroke="#212529" stroke-width="2.2"/>
+<text x="140" y="115" font-size="13.5" text-anchor="end" fill="#212529" font-weight="700">CLK</text>
+<polyline points="150,162 243.6,162 243.6,138 274.8,138 274.8,162 524.4,162 524.4,138 618,138 618,162 898.8,162" fill="none" stroke="#2f9e44" stroke-width="2.2"/>
+<text x="140" y="155" font-size="13.5" text-anchor="end" fill="#2f9e44" font-weight="700">S</text>
+<polyline points="150,202 342.4,202 342.4,178 446.4,178 446.4,202 638.8,202 638.8,178 836.4,178 836.4,202 898.8,202" fill="none" stroke="#1c7ed6" stroke-width="2.2"/>
+<text x="140" y="195" font-size="13.5" text-anchor="end" fill="#1c7ed6" font-weight="700">R</text>
+<polyline points="150,244 254,244 254,220 342.4,220 342.4,244 524.4,244 524.4,220 670,220 670,244 898.8,244" fill="none" stroke="#e03131" stroke-width="2.2"/>
+<text x="140" y="237" font-size="13.5" text-anchor="end" fill="#e03131" font-weight="700">Q (레벨)</text>
+<polyline points="150,260 254,260 254,284 342.4,284 342.4,260 524.4,260 524.4,284 670,284 670,260 898.8,260" fill="none" stroke="#e8590c" stroke-width="2.2"/>
+<text x="140" y="277" font-size="13.5" text-anchor="end" fill="#e8590c" font-weight="700"><tspan text-decoration="overline">Q</tspan> (레벨)</text>
+<polyline points="150,328 254,328 254,304 670,304 670,328 898.8,328" fill="none" stroke="#7048e8" stroke-width="2.2"/>
+<text x="140" y="321" font-size="13.5" text-anchor="end" fill="#7048e8" font-weight="700">Q (상승 에지)</text>
+<text x="20" y="372" font-size="14" text-anchor="start" fill="#212529" font-weight="700">상태도 (입력 표기: SR)</text>
+<ellipse cx="160" cy="450" rx="26" ry="26" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="160" y="456.12" font-size="17" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<ellipse cx="310" cy="450" rx="26" ry="26" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.4"/>
+<text x="310" y="456.12" font-size="17" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<path d="M178.72 431.28 Q235 398 291.28 431.28" fill="none" stroke="#212529" stroke-width="1.6" marker-end="url(#a212529)"/>
+<path d="M291.28 468.72 Q235 502 178.72 468.72" fill="none" stroke="#212529" stroke-width="1.6" marker-end="url(#a212529)"/>
+<path d="M141.28 468.72 C82 492 82 408 141.28 431.28" fill="none" stroke="#212529" stroke-width="1.6" marker-end="url(#a212529)"/>
+<path d="M328.72 468.72 C388 492 388 408 328.72 431.28" fill="none" stroke="#212529" stroke-width="1.6" marker-end="url(#a212529)"/>
+<text x="235" y="407" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">10</text>
+<text x="235" y="503" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">01</text>
+<text x="88" y="446" font-size="14" text-anchor="end" fill="#1c7ed6" font-weight="700">00</text>
+<text x="88" y="464.9" font-size="14" text-anchor="end" fill="#1c7ed6" font-weight="700">01</text>
+<text x="382" y="446" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">00</text>
+<text x="382" y="464.9" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">10</text>
+<rect x="450" y="372" width="470" height="102.625" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="460" y="391.125" font-size="12.5" text-anchor="start" fill="#212529">교안의 파형은 CLK = 1인 동안 계속 반응하는 레벨 방식이다.</text>
+<text x="460" y="409.25" font-size="12.5" text-anchor="start" fill="#212529">첫 번째 CLK: S = 1로 Q = 1, CLK가 1인 동안 R = 1이 되어 Q = 0</text>
+<text x="460" y="427.375" font-size="12.5" text-anchor="start" fill="#212529">두 번째 CLK: 중간에 S = 1이 되어 그 순간 Q = 1</text>
+<text x="460" y="445.5" font-size="12.5" text-anchor="start" fill="#212529">세 번째 CLK: R = 1이 이미 들어와 있어 시작과 함께 Q = 0</text>
+<text x="460" y="463.625" font-size="12.5" text-anchor="start" fill="#212529">맨 아래 줄은 상승 에지의 S, R만 반영한 경우이며 결과가 다르다.</text>
+<text x="450" y="505" font-size="12.5" text-anchor="start" fill="#212529">상태도에서 0 → 1은 SR = 10, 1 → 0은 SR = 01일 때만 일어난다.</text>
+</svg>

@@ -1,0 +1,961 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>완성형(EUC-KR) 한글 코드표 일부</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">완성형(EUC-KR) 한글 코드표 일부</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">행 번호와 열 번호를 더한 값이 둘째 바이트이다. 예: B0 행렬의 A0 + 01 → 가 = B0A1</text>
+<rect x="20" y="82" width="34" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="37" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">B0</text>
+<rect x="54" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="67" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">00</text>
+<rect x="80" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="93" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">01</text>
+<rect x="106" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="119" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">02</text>
+<rect x="132" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="145" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">03</text>
+<rect x="158" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="171" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">04</text>
+<rect x="184" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="197" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">05</text>
+<rect x="210" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="223" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">06</text>
+<rect x="236" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="249" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">07</text>
+<rect x="262" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="275" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">08</text>
+<rect x="288" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="301" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">09</text>
+<rect x="314" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="327" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0A</text>
+<rect x="340" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="353" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0B</text>
+<rect x="366" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="379" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0C</text>
+<rect x="392" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="405" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0D</text>
+<rect x="418" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="431" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0E</text>
+<rect x="444" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="457" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0F</text>
+<rect x="20" y="110" width="34" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="37" y="128.68" font-size="13" text-anchor="middle" fill="#212529">A0</text>
+<rect x="54" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="67" y="128.68" font-size="13" text-anchor="middle" fill="#212529"></text>
+<rect x="80" y="110" width="26" height="28" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="93" y="128.68" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">가</text>
+<rect x="106" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="119" y="128.68" font-size="13" text-anchor="middle" fill="#212529">각</text>
+<rect x="132" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="145" y="128.68" font-size="13" text-anchor="middle" fill="#212529">간</text>
+<rect x="158" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="171" y="128.68" font-size="13" text-anchor="middle" fill="#212529">갇</text>
+<rect x="184" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="197" y="128.68" font-size="13" text-anchor="middle" fill="#212529">갈</text>
+<rect x="210" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="223" y="128.68" font-size="13" text-anchor="middle" fill="#212529">갉</text>
+<rect x="236" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="249" y="128.68" font-size="13" text-anchor="middle" fill="#212529">갊</text>
+<rect x="262" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="275" y="128.68" font-size="13" text-anchor="middle" fill="#212529">감</text>
+<rect x="288" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="301" y="128.68" font-size="13" text-anchor="middle" fill="#212529">갑</text>
+<rect x="314" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="327" y="128.68" font-size="13" text-anchor="middle" fill="#212529">값</text>
+<rect x="340" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="353" y="128.68" font-size="13" text-anchor="middle" fill="#212529">갓</text>
+<rect x="366" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="379" y="128.68" font-size="13" text-anchor="middle" fill="#212529">갔</text>
+<rect x="392" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="128.68" font-size="13" text-anchor="middle" fill="#212529">강</text>
+<rect x="418" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="431" y="128.68" font-size="13" text-anchor="middle" fill="#212529">갖</text>
+<rect x="444" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="457" y="128.68" font-size="13" text-anchor="middle" fill="#212529">갗</text>
+<rect x="20" y="138" width="34" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="37" y="156.68" font-size="13" text-anchor="middle" fill="#212529">B0</text>
+<rect x="54" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="67" y="156.68" font-size="13" text-anchor="middle" fill="#212529">같</text>
+<rect x="80" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="93" y="156.68" font-size="13" text-anchor="middle" fill="#212529">갚</text>
+<rect x="106" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="119" y="156.68" font-size="13" text-anchor="middle" fill="#212529">갛</text>
+<rect x="132" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="145" y="156.68" font-size="13" text-anchor="middle" fill="#212529">개</text>
+<rect x="158" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="171" y="156.68" font-size="13" text-anchor="middle" fill="#212529">객</text>
+<rect x="184" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="197" y="156.68" font-size="13" text-anchor="middle" fill="#212529">갠</text>
+<rect x="210" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="223" y="156.68" font-size="13" text-anchor="middle" fill="#212529">갤</text>
+<rect x="236" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="249" y="156.68" font-size="13" text-anchor="middle" fill="#212529">갬</text>
+<rect x="262" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="275" y="156.68" font-size="13" text-anchor="middle" fill="#212529">갭</text>
+<rect x="288" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="301" y="156.68" font-size="13" text-anchor="middle" fill="#212529">갯</text>
+<rect x="314" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="327" y="156.68" font-size="13" text-anchor="middle" fill="#212529">갰</text>
+<rect x="340" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="353" y="156.68" font-size="13" text-anchor="middle" fill="#212529">갱</text>
+<rect x="366" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="379" y="156.68" font-size="13" text-anchor="middle" fill="#212529">갸</text>
+<rect x="392" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="156.68" font-size="13" text-anchor="middle" fill="#212529">갹</text>
+<rect x="418" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="431" y="156.68" font-size="13" text-anchor="middle" fill="#212529">갼</text>
+<rect x="444" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="457" y="156.68" font-size="13" text-anchor="middle" fill="#212529">걀</text>
+<rect x="20" y="166" width="34" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="37" y="184.68" font-size="13" text-anchor="middle" fill="#212529">C0</text>
+<rect x="54" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="67" y="184.68" font-size="13" text-anchor="middle" fill="#212529">걋</text>
+<rect x="80" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="93" y="184.68" font-size="13" text-anchor="middle" fill="#212529">걍</text>
+<rect x="106" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="119" y="184.68" font-size="13" text-anchor="middle" fill="#212529">걔</text>
+<rect x="132" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="145" y="184.68" font-size="13" text-anchor="middle" fill="#212529">걘</text>
+<rect x="158" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="171" y="184.68" font-size="13" text-anchor="middle" fill="#212529">걜</text>
+<rect x="184" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="197" y="184.68" font-size="13" text-anchor="middle" fill="#212529">거</text>
+<rect x="210" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="223" y="184.68" font-size="13" text-anchor="middle" fill="#212529">걱</text>
+<rect x="236" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="249" y="184.68" font-size="13" text-anchor="middle" fill="#212529">건</text>
+<rect x="262" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="275" y="184.68" font-size="13" text-anchor="middle" fill="#212529">걷</text>
+<rect x="288" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="301" y="184.68" font-size="13" text-anchor="middle" fill="#212529">걸</text>
+<rect x="314" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="327" y="184.68" font-size="13" text-anchor="middle" fill="#212529">걺</text>
+<rect x="340" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="353" y="184.68" font-size="13" text-anchor="middle" fill="#212529">검</text>
+<rect x="366" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="379" y="184.68" font-size="13" text-anchor="middle" fill="#212529">겁</text>
+<rect x="392" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="184.68" font-size="13" text-anchor="middle" fill="#212529">것</text>
+<rect x="418" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="431" y="184.68" font-size="13" text-anchor="middle" fill="#212529">겄</text>
+<rect x="444" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="457" y="184.68" font-size="13" text-anchor="middle" fill="#212529">겅</text>
+<rect x="20" y="194" width="34" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="37" y="212.68" font-size="13" text-anchor="middle" fill="#212529">D0</text>
+<rect x="54" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="67" y="212.68" font-size="13" text-anchor="middle" fill="#212529">겆</text>
+<rect x="80" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="93" y="212.68" font-size="13" text-anchor="middle" fill="#212529">겉</text>
+<rect x="106" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="119" y="212.68" font-size="13" text-anchor="middle" fill="#212529">겊</text>
+<rect x="132" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="145" y="212.68" font-size="13" text-anchor="middle" fill="#212529">겋</text>
+<rect x="158" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="171" y="212.68" font-size="13" text-anchor="middle" fill="#212529">게</text>
+<rect x="184" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="197" y="212.68" font-size="13" text-anchor="middle" fill="#212529">겐</text>
+<rect x="210" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="223" y="212.68" font-size="13" text-anchor="middle" fill="#212529">겔</text>
+<rect x="236" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="249" y="212.68" font-size="13" text-anchor="middle" fill="#212529">겜</text>
+<rect x="262" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="275" y="212.68" font-size="13" text-anchor="middle" fill="#212529">겝</text>
+<rect x="288" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="301" y="212.68" font-size="13" text-anchor="middle" fill="#212529">겟</text>
+<rect x="314" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="327" y="212.68" font-size="13" text-anchor="middle" fill="#212529">겠</text>
+<rect x="340" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="353" y="212.68" font-size="13" text-anchor="middle" fill="#212529">겡</text>
+<rect x="366" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="379" y="212.68" font-size="13" text-anchor="middle" fill="#212529">겨</text>
+<rect x="392" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="212.68" font-size="13" text-anchor="middle" fill="#212529">격</text>
+<rect x="418" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="431" y="212.68" font-size="13" text-anchor="middle" fill="#212529">겪</text>
+<rect x="444" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="457" y="212.68" font-size="13" text-anchor="middle" fill="#212529">견</text>
+<rect x="20" y="222" width="34" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="37" y="240.68" font-size="13" text-anchor="middle" fill="#212529">E0</text>
+<rect x="54" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="67" y="240.68" font-size="13" text-anchor="middle" fill="#212529">겯</text>
+<rect x="80" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="93" y="240.68" font-size="13" text-anchor="middle" fill="#212529">결</text>
+<rect x="106" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="119" y="240.68" font-size="13" text-anchor="middle" fill="#212529">겸</text>
+<rect x="132" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="145" y="240.68" font-size="13" text-anchor="middle" fill="#212529">겹</text>
+<rect x="158" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="171" y="240.68" font-size="13" text-anchor="middle" fill="#212529">겻</text>
+<rect x="184" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="197" y="240.68" font-size="13" text-anchor="middle" fill="#212529">겼</text>
+<rect x="210" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="223" y="240.68" font-size="13" text-anchor="middle" fill="#212529">경</text>
+<rect x="236" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="249" y="240.68" font-size="13" text-anchor="middle" fill="#212529">곁</text>
+<rect x="262" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="275" y="240.68" font-size="13" text-anchor="middle" fill="#212529">계</text>
+<rect x="288" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="301" y="240.68" font-size="13" text-anchor="middle" fill="#212529">곈</text>
+<rect x="314" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="327" y="240.68" font-size="13" text-anchor="middle" fill="#212529">곌</text>
+<rect x="340" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="353" y="240.68" font-size="13" text-anchor="middle" fill="#212529">곕</text>
+<rect x="366" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="379" y="240.68" font-size="13" text-anchor="middle" fill="#212529">곗</text>
+<rect x="392" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="240.68" font-size="13" text-anchor="middle" fill="#212529">고</text>
+<rect x="418" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="431" y="240.68" font-size="13" text-anchor="middle" fill="#212529">곡</text>
+<rect x="444" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="457" y="240.68" font-size="13" text-anchor="middle" fill="#212529">곤</text>
+<rect x="20" y="250" width="34" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="37" y="268.68" font-size="13" text-anchor="middle" fill="#212529">F0</text>
+<rect x="54" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="67" y="268.68" font-size="13" text-anchor="middle" fill="#212529">곧</text>
+<rect x="80" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="93" y="268.68" font-size="13" text-anchor="middle" fill="#212529">골</text>
+<rect x="106" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="119" y="268.68" font-size="13" text-anchor="middle" fill="#212529">곪</text>
+<rect x="132" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="145" y="268.68" font-size="13" text-anchor="middle" fill="#212529">곬</text>
+<rect x="158" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="171" y="268.68" font-size="13" text-anchor="middle" fill="#212529">곯</text>
+<rect x="184" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="197" y="268.68" font-size="13" text-anchor="middle" fill="#212529">곰</text>
+<rect x="210" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="223" y="268.68" font-size="13" text-anchor="middle" fill="#212529">곱</text>
+<rect x="236" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="249" y="268.68" font-size="13" text-anchor="middle" fill="#212529">곳</text>
+<rect x="262" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="275" y="268.68" font-size="13" text-anchor="middle" fill="#212529">공</text>
+<rect x="288" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="301" y="268.68" font-size="13" text-anchor="middle" fill="#212529">곶</text>
+<rect x="314" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="327" y="268.68" font-size="13" text-anchor="middle" fill="#212529">과</text>
+<rect x="340" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="353" y="268.68" font-size="13" text-anchor="middle" fill="#212529">곽</text>
+<rect x="366" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="379" y="268.68" font-size="13" text-anchor="middle" fill="#212529">관</text>
+<rect x="392" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="268.68" font-size="13" text-anchor="middle" fill="#212529">괄</text>
+<rect x="418" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="431" y="268.68" font-size="13" text-anchor="middle" fill="#212529">괆</text>
+<rect x="444" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="457" y="268.68" font-size="13" text-anchor="middle" fill="#212529"></text>
+<rect x="486" y="82" width="34" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="503" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">B1</text>
+<rect x="520" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="533" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">00</text>
+<rect x="546" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="559" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">01</text>
+<rect x="572" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="585" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">02</text>
+<rect x="598" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="611" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">03</text>
+<rect x="624" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="637" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">04</text>
+<rect x="650" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="663" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">05</text>
+<rect x="676" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="689" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">06</text>
+<rect x="702" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="715" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">07</text>
+<rect x="728" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="741" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">08</text>
+<rect x="754" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="767" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">09</text>
+<rect x="780" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="793" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0A</text>
+<rect x="806" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="819" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0B</text>
+<rect x="832" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="845" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0C</text>
+<rect x="858" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="871" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0D</text>
+<rect x="884" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="897" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0E</text>
+<rect x="910" y="82" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="923" y="100.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0F</text>
+<rect x="486" y="110" width="34" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="503" y="128.68" font-size="13" text-anchor="middle" fill="#212529">A0</text>
+<rect x="520" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="533" y="128.68" font-size="13" text-anchor="middle" fill="#212529"></text>
+<rect x="546" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="559" y="128.68" font-size="13" text-anchor="middle" fill="#212529">괌</text>
+<rect x="572" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="585" y="128.68" font-size="13" text-anchor="middle" fill="#212529">괍</text>
+<rect x="598" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="611" y="128.68" font-size="13" text-anchor="middle" fill="#212529">괏</text>
+<rect x="624" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="637" y="128.68" font-size="13" text-anchor="middle" fill="#212529">광</text>
+<rect x="650" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="663" y="128.68" font-size="13" text-anchor="middle" fill="#212529">괘</text>
+<rect x="676" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="689" y="128.68" font-size="13" text-anchor="middle" fill="#212529">괜</text>
+<rect x="702" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="715" y="128.68" font-size="13" text-anchor="middle" fill="#212529">괠</text>
+<rect x="728" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="741" y="128.68" font-size="13" text-anchor="middle" fill="#212529">괩</text>
+<rect x="754" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="767" y="128.68" font-size="13" text-anchor="middle" fill="#212529">괬</text>
+<rect x="780" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="793" y="128.68" font-size="13" text-anchor="middle" fill="#212529">괭</text>
+<rect x="806" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="819" y="128.68" font-size="13" text-anchor="middle" fill="#212529">괴</text>
+<rect x="832" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="845" y="128.68" font-size="13" text-anchor="middle" fill="#212529">괵</text>
+<rect x="858" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="871" y="128.68" font-size="13" text-anchor="middle" fill="#212529">괸</text>
+<rect x="884" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="897" y="128.68" font-size="13" text-anchor="middle" fill="#212529">괼</text>
+<rect x="910" y="110" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="923" y="128.68" font-size="13" text-anchor="middle" fill="#212529">굄</text>
+<rect x="486" y="138" width="34" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="503" y="156.68" font-size="13" text-anchor="middle" fill="#212529">B0</text>
+<rect x="520" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="533" y="156.68" font-size="13" text-anchor="middle" fill="#212529">굅</text>
+<rect x="546" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="559" y="156.68" font-size="13" text-anchor="middle" fill="#212529">굇</text>
+<rect x="572" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="585" y="156.68" font-size="13" text-anchor="middle" fill="#212529">굉</text>
+<rect x="598" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="611" y="156.68" font-size="13" text-anchor="middle" fill="#212529">교</text>
+<rect x="624" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="637" y="156.68" font-size="13" text-anchor="middle" fill="#212529">굔</text>
+<rect x="650" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="663" y="156.68" font-size="13" text-anchor="middle" fill="#212529">굘</text>
+<rect x="676" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="689" y="156.68" font-size="13" text-anchor="middle" fill="#212529">굡</text>
+<rect x="702" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="715" y="156.68" font-size="13" text-anchor="middle" fill="#212529">굣</text>
+<rect x="728" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="741" y="156.68" font-size="13" text-anchor="middle" fill="#212529">구</text>
+<rect x="754" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="767" y="156.68" font-size="13" text-anchor="middle" fill="#212529">국</text>
+<rect x="780" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="793" y="156.68" font-size="13" text-anchor="middle" fill="#212529">군</text>
+<rect x="806" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="819" y="156.68" font-size="13" text-anchor="middle" fill="#212529">굳</text>
+<rect x="832" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="845" y="156.68" font-size="13" text-anchor="middle" fill="#212529">굴</text>
+<rect x="858" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="871" y="156.68" font-size="13" text-anchor="middle" fill="#212529">굵</text>
+<rect x="884" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="897" y="156.68" font-size="13" text-anchor="middle" fill="#212529">굶</text>
+<rect x="910" y="138" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="923" y="156.68" font-size="13" text-anchor="middle" fill="#212529">굻</text>
+<rect x="486" y="166" width="34" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="503" y="184.68" font-size="13" text-anchor="middle" fill="#212529">C0</text>
+<rect x="520" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="533" y="184.68" font-size="13" text-anchor="middle" fill="#212529">굼</text>
+<rect x="546" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="559" y="184.68" font-size="13" text-anchor="middle" fill="#212529">굽</text>
+<rect x="572" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="585" y="184.68" font-size="13" text-anchor="middle" fill="#212529">굿</text>
+<rect x="598" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="611" y="184.68" font-size="13" text-anchor="middle" fill="#212529">궁</text>
+<rect x="624" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="637" y="184.68" font-size="13" text-anchor="middle" fill="#212529">궂</text>
+<rect x="650" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="663" y="184.68" font-size="13" text-anchor="middle" fill="#212529">궈</text>
+<rect x="676" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="689" y="184.68" font-size="13" text-anchor="middle" fill="#212529">궉</text>
+<rect x="702" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="715" y="184.68" font-size="13" text-anchor="middle" fill="#212529">권</text>
+<rect x="728" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="741" y="184.68" font-size="13" text-anchor="middle" fill="#212529">궐</text>
+<rect x="754" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="767" y="184.68" font-size="13" text-anchor="middle" fill="#212529">궜</text>
+<rect x="780" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="793" y="184.68" font-size="13" text-anchor="middle" fill="#212529">궝</text>
+<rect x="806" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="819" y="184.68" font-size="13" text-anchor="middle" fill="#212529">궤</text>
+<rect x="832" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="845" y="184.68" font-size="13" text-anchor="middle" fill="#212529">궷</text>
+<rect x="858" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="871" y="184.68" font-size="13" text-anchor="middle" fill="#212529">귀</text>
+<rect x="884" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="897" y="184.68" font-size="13" text-anchor="middle" fill="#212529">귁</text>
+<rect x="910" y="166" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="923" y="184.68" font-size="13" text-anchor="middle" fill="#212529">귄</text>
+<rect x="486" y="194" width="34" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="503" y="212.68" font-size="13" text-anchor="middle" fill="#212529">D0</text>
+<rect x="520" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="533" y="212.68" font-size="13" text-anchor="middle" fill="#212529">귈</text>
+<rect x="546" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="559" y="212.68" font-size="13" text-anchor="middle" fill="#212529">귐</text>
+<rect x="572" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="585" y="212.68" font-size="13" text-anchor="middle" fill="#212529">귑</text>
+<rect x="598" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="611" y="212.68" font-size="13" text-anchor="middle" fill="#212529">귓</text>
+<rect x="624" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="637" y="212.68" font-size="13" text-anchor="middle" fill="#212529">규</text>
+<rect x="650" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="663" y="212.68" font-size="13" text-anchor="middle" fill="#212529">균</text>
+<rect x="676" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="689" y="212.68" font-size="13" text-anchor="middle" fill="#212529">귤</text>
+<rect x="702" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="715" y="212.68" font-size="13" text-anchor="middle" fill="#212529">그</text>
+<rect x="728" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="741" y="212.68" font-size="13" text-anchor="middle" fill="#212529">극</text>
+<rect x="754" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="767" y="212.68" font-size="13" text-anchor="middle" fill="#212529">근</text>
+<rect x="780" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="793" y="212.68" font-size="13" text-anchor="middle" fill="#212529">귿</text>
+<rect x="806" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="819" y="212.68" font-size="13" text-anchor="middle" fill="#212529">글</text>
+<rect x="832" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="845" y="212.68" font-size="13" text-anchor="middle" fill="#212529">긁</text>
+<rect x="858" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="871" y="212.68" font-size="13" text-anchor="middle" fill="#212529">금</text>
+<rect x="884" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="897" y="212.68" font-size="13" text-anchor="middle" fill="#212529">급</text>
+<rect x="910" y="194" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="923" y="212.68" font-size="13" text-anchor="middle" fill="#212529">긋</text>
+<rect x="486" y="222" width="34" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="503" y="240.68" font-size="13" text-anchor="middle" fill="#212529">E0</text>
+<rect x="520" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="533" y="240.68" font-size="13" text-anchor="middle" fill="#212529">긍</text>
+<rect x="546" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="559" y="240.68" font-size="13" text-anchor="middle" fill="#212529">긔</text>
+<rect x="572" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="585" y="240.68" font-size="13" text-anchor="middle" fill="#212529">기</text>
+<rect x="598" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="611" y="240.68" font-size="13" text-anchor="middle" fill="#212529">긱</text>
+<rect x="624" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="637" y="240.68" font-size="13" text-anchor="middle" fill="#212529">긴</text>
+<rect x="650" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="663" y="240.68" font-size="13" text-anchor="middle" fill="#212529">긷</text>
+<rect x="676" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="689" y="240.68" font-size="13" text-anchor="middle" fill="#212529">길</text>
+<rect x="702" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="715" y="240.68" font-size="13" text-anchor="middle" fill="#212529">긺</text>
+<rect x="728" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="741" y="240.68" font-size="13" text-anchor="middle" fill="#212529">김</text>
+<rect x="754" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="767" y="240.68" font-size="13" text-anchor="middle" fill="#212529">깁</text>
+<rect x="780" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="793" y="240.68" font-size="13" text-anchor="middle" fill="#212529">깃</text>
+<rect x="806" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="819" y="240.68" font-size="13" text-anchor="middle" fill="#212529">깅</text>
+<rect x="832" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="845" y="240.68" font-size="13" text-anchor="middle" fill="#212529">깆</text>
+<rect x="858" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="871" y="240.68" font-size="13" text-anchor="middle" fill="#212529">깊</text>
+<rect x="884" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="897" y="240.68" font-size="13" text-anchor="middle" fill="#212529">까</text>
+<rect x="910" y="222" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="923" y="240.68" font-size="13" text-anchor="middle" fill="#212529">깍</text>
+<rect x="486" y="250" width="34" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="503" y="268.68" font-size="13" text-anchor="middle" fill="#212529">F0</text>
+<rect x="520" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="533" y="268.68" font-size="13" text-anchor="middle" fill="#212529">깎</text>
+<rect x="546" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="559" y="268.68" font-size="13" text-anchor="middle" fill="#212529">깐</text>
+<rect x="572" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="585" y="268.68" font-size="13" text-anchor="middle" fill="#212529">깔</text>
+<rect x="598" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="611" y="268.68" font-size="13" text-anchor="middle" fill="#212529">깖</text>
+<rect x="624" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="637" y="268.68" font-size="13" text-anchor="middle" fill="#212529">깜</text>
+<rect x="650" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="663" y="268.68" font-size="13" text-anchor="middle" fill="#212529">깝</text>
+<rect x="676" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="689" y="268.68" font-size="13" text-anchor="middle" fill="#212529">깟</text>
+<rect x="702" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="715" y="268.68" font-size="13" text-anchor="middle" fill="#212529">깠</text>
+<rect x="728" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="741" y="268.68" font-size="13" text-anchor="middle" fill="#212529">깡</text>
+<rect x="754" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="767" y="268.68" font-size="13" text-anchor="middle" fill="#212529">깥</text>
+<rect x="780" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="793" y="268.68" font-size="13" text-anchor="middle" fill="#212529">깨</text>
+<rect x="806" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="819" y="268.68" font-size="13" text-anchor="middle" fill="#212529">깩</text>
+<rect x="832" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="845" y="268.68" font-size="13" text-anchor="middle" fill="#212529">깬</text>
+<rect x="858" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="871" y="268.68" font-size="13" text-anchor="middle" fill="#212529">깰</text>
+<rect x="884" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="897" y="268.68" font-size="13" text-anchor="middle" fill="#212529">깸</text>
+<rect x="910" y="250" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="923" y="268.68" font-size="13" text-anchor="middle" fill="#212529"></text>
+<rect x="20" y="297" width="34" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="37" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">B2</text>
+<rect x="54" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="67" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">00</text>
+<rect x="80" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="93" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">01</text>
+<rect x="106" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="119" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">02</text>
+<rect x="132" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="145" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">03</text>
+<rect x="158" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="171" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">04</text>
+<rect x="184" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="197" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">05</text>
+<rect x="210" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="223" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">06</text>
+<rect x="236" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="249" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">07</text>
+<rect x="262" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="275" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">08</text>
+<rect x="288" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="301" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">09</text>
+<rect x="314" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="327" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0A</text>
+<rect x="340" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="353" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0B</text>
+<rect x="366" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="379" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0C</text>
+<rect x="392" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="405" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0D</text>
+<rect x="418" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="431" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0E</text>
+<rect x="444" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="457" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0F</text>
+<rect x="20" y="325" width="34" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="37" y="343.68" font-size="13" text-anchor="middle" fill="#212529">A0</text>
+<rect x="54" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="67" y="343.68" font-size="13" text-anchor="middle" fill="#212529"></text>
+<rect x="80" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="93" y="343.68" font-size="13" text-anchor="middle" fill="#212529">깹</text>
+<rect x="106" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="119" y="343.68" font-size="13" text-anchor="middle" fill="#212529">깻</text>
+<rect x="132" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="145" y="343.68" font-size="13" text-anchor="middle" fill="#212529">깼</text>
+<rect x="158" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="171" y="343.68" font-size="13" text-anchor="middle" fill="#212529">깽</text>
+<rect x="184" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="197" y="343.68" font-size="13" text-anchor="middle" fill="#212529">꺄</text>
+<rect x="210" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="223" y="343.68" font-size="13" text-anchor="middle" fill="#212529">꺅</text>
+<rect x="236" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="249" y="343.68" font-size="13" text-anchor="middle" fill="#212529">꺌</text>
+<rect x="262" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="275" y="343.68" font-size="13" text-anchor="middle" fill="#212529">꺼</text>
+<rect x="288" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="301" y="343.68" font-size="13" text-anchor="middle" fill="#212529">꺽</text>
+<rect x="314" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="327" y="343.68" font-size="13" text-anchor="middle" fill="#212529">꺾</text>
+<rect x="340" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="353" y="343.68" font-size="13" text-anchor="middle" fill="#212529">껀</text>
+<rect x="366" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="379" y="343.68" font-size="13" text-anchor="middle" fill="#212529">껄</text>
+<rect x="392" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="343.68" font-size="13" text-anchor="middle" fill="#212529">껌</text>
+<rect x="418" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="431" y="343.68" font-size="13" text-anchor="middle" fill="#212529">껍</text>
+<rect x="444" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="457" y="343.68" font-size="13" text-anchor="middle" fill="#212529">껏</text>
+<rect x="20" y="353" width="34" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="37" y="371.68" font-size="13" text-anchor="middle" fill="#212529">B0</text>
+<rect x="54" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="67" y="371.68" font-size="13" text-anchor="middle" fill="#212529">껐</text>
+<rect x="80" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="93" y="371.68" font-size="13" text-anchor="middle" fill="#212529">껑</text>
+<rect x="106" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="119" y="371.68" font-size="13" text-anchor="middle" fill="#212529">께</text>
+<rect x="132" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="145" y="371.68" font-size="13" text-anchor="middle" fill="#212529">껙</text>
+<rect x="158" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="171" y="371.68" font-size="13" text-anchor="middle" fill="#212529">껜</text>
+<rect x="184" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="197" y="371.68" font-size="13" text-anchor="middle" fill="#212529">껨</text>
+<rect x="210" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="223" y="371.68" font-size="13" text-anchor="middle" fill="#212529">껫</text>
+<rect x="236" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="249" y="371.68" font-size="13" text-anchor="middle" fill="#212529">껭</text>
+<rect x="262" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="275" y="371.68" font-size="13" text-anchor="middle" fill="#212529">껴</text>
+<rect x="288" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="301" y="371.68" font-size="13" text-anchor="middle" fill="#212529">껸</text>
+<rect x="314" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="327" y="371.68" font-size="13" text-anchor="middle" fill="#212529">껼</text>
+<rect x="340" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="353" y="371.68" font-size="13" text-anchor="middle" fill="#212529">꼇</text>
+<rect x="366" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="379" y="371.68" font-size="13" text-anchor="middle" fill="#212529">꼈</text>
+<rect x="392" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="371.68" font-size="13" text-anchor="middle" fill="#212529">꼍</text>
+<rect x="418" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="431" y="371.68" font-size="13" text-anchor="middle" fill="#212529">꼐</text>
+<rect x="444" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="457" y="371.68" font-size="13" text-anchor="middle" fill="#212529">꼬</text>
+<rect x="20" y="381" width="34" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="37" y="399.68" font-size="13" text-anchor="middle" fill="#212529">C0</text>
+<rect x="54" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="67" y="399.68" font-size="13" text-anchor="middle" fill="#212529">꼭</text>
+<rect x="80" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="93" y="399.68" font-size="13" text-anchor="middle" fill="#212529">꼰</text>
+<rect x="106" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="119" y="399.68" font-size="13" text-anchor="middle" fill="#212529">꼲</text>
+<rect x="132" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="145" y="399.68" font-size="13" text-anchor="middle" fill="#212529">꼴</text>
+<rect x="158" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="171" y="399.68" font-size="13" text-anchor="middle" fill="#212529">꼼</text>
+<rect x="184" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="197" y="399.68" font-size="13" text-anchor="middle" fill="#212529">꼽</text>
+<rect x="210" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="223" y="399.68" font-size="13" text-anchor="middle" fill="#212529">꼿</text>
+<rect x="236" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="249" y="399.68" font-size="13" text-anchor="middle" fill="#212529">꽁</text>
+<rect x="262" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="275" y="399.68" font-size="13" text-anchor="middle" fill="#212529">꽂</text>
+<rect x="288" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="301" y="399.68" font-size="13" text-anchor="middle" fill="#212529">꽃</text>
+<rect x="314" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="327" y="399.68" font-size="13" text-anchor="middle" fill="#212529">꽈</text>
+<rect x="340" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="353" y="399.68" font-size="13" text-anchor="middle" fill="#212529">꽉</text>
+<rect x="366" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="379" y="399.68" font-size="13" text-anchor="middle" fill="#212529">꽐</text>
+<rect x="392" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="399.68" font-size="13" text-anchor="middle" fill="#212529">꽜</text>
+<rect x="418" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="431" y="399.68" font-size="13" text-anchor="middle" fill="#212529">꽝</text>
+<rect x="444" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="457" y="399.68" font-size="13" text-anchor="middle" fill="#212529">꽤</text>
+<rect x="20" y="409" width="34" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="37" y="427.68" font-size="13" text-anchor="middle" fill="#212529">D0</text>
+<rect x="54" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="67" y="427.68" font-size="13" text-anchor="middle" fill="#212529">꽥</text>
+<rect x="80" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="93" y="427.68" font-size="13" text-anchor="middle" fill="#212529">꽹</text>
+<rect x="106" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="119" y="427.68" font-size="13" text-anchor="middle" fill="#212529">꾀</text>
+<rect x="132" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="145" y="427.68" font-size="13" text-anchor="middle" fill="#212529">꾄</text>
+<rect x="158" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="171" y="427.68" font-size="13" text-anchor="middle" fill="#212529">꾈</text>
+<rect x="184" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="197" y="427.68" font-size="13" text-anchor="middle" fill="#212529">꾐</text>
+<rect x="210" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="223" y="427.68" font-size="13" text-anchor="middle" fill="#212529">꾑</text>
+<rect x="236" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="249" y="427.68" font-size="13" text-anchor="middle" fill="#212529">꾕</text>
+<rect x="262" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="275" y="427.68" font-size="13" text-anchor="middle" fill="#212529">꾜</text>
+<rect x="288" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="301" y="427.68" font-size="13" text-anchor="middle" fill="#212529">꾸</text>
+<rect x="314" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="327" y="427.68" font-size="13" text-anchor="middle" fill="#212529">꾹</text>
+<rect x="340" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="353" y="427.68" font-size="13" text-anchor="middle" fill="#212529">꾼</text>
+<rect x="366" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="379" y="427.68" font-size="13" text-anchor="middle" fill="#212529">꿀</text>
+<rect x="392" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="427.68" font-size="13" text-anchor="middle" fill="#212529">꿇</text>
+<rect x="418" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="431" y="427.68" font-size="13" text-anchor="middle" fill="#212529">꿈</text>
+<rect x="444" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="457" y="427.68" font-size="13" text-anchor="middle" fill="#212529">꿉</text>
+<rect x="20" y="437" width="34" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="37" y="455.68" font-size="13" text-anchor="middle" fill="#212529">E0</text>
+<rect x="54" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="67" y="455.68" font-size="13" text-anchor="middle" fill="#212529">꿋</text>
+<rect x="80" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="93" y="455.68" font-size="13" text-anchor="middle" fill="#212529">꿍</text>
+<rect x="106" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="119" y="455.68" font-size="13" text-anchor="middle" fill="#212529">꿎</text>
+<rect x="132" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="145" y="455.68" font-size="13" text-anchor="middle" fill="#212529">꿔</text>
+<rect x="158" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="171" y="455.68" font-size="13" text-anchor="middle" fill="#212529">꿜</text>
+<rect x="184" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="197" y="455.68" font-size="13" text-anchor="middle" fill="#212529">꿨</text>
+<rect x="210" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="223" y="455.68" font-size="13" text-anchor="middle" fill="#212529">꿩</text>
+<rect x="236" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="249" y="455.68" font-size="13" text-anchor="middle" fill="#212529">꿰</text>
+<rect x="262" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="275" y="455.68" font-size="13" text-anchor="middle" fill="#212529">꿱</text>
+<rect x="288" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="301" y="455.68" font-size="13" text-anchor="middle" fill="#212529">꿴</text>
+<rect x="314" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="327" y="455.68" font-size="13" text-anchor="middle" fill="#212529">꿸</text>
+<rect x="340" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="353" y="455.68" font-size="13" text-anchor="middle" fill="#212529">뀀</text>
+<rect x="366" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="379" y="455.68" font-size="13" text-anchor="middle" fill="#212529">뀁</text>
+<rect x="392" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="455.68" font-size="13" text-anchor="middle" fill="#212529">뀄</text>
+<rect x="418" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="431" y="455.68" font-size="13" text-anchor="middle" fill="#212529">뀌</text>
+<rect x="444" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="457" y="455.68" font-size="13" text-anchor="middle" fill="#212529">뀐</text>
+<rect x="20" y="465" width="34" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="37" y="483.68" font-size="13" text-anchor="middle" fill="#212529">F0</text>
+<rect x="54" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="67" y="483.68" font-size="13" text-anchor="middle" fill="#212529">뀔</text>
+<rect x="80" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="93" y="483.68" font-size="13" text-anchor="middle" fill="#212529">뀜</text>
+<rect x="106" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="119" y="483.68" font-size="13" text-anchor="middle" fill="#212529">뀝</text>
+<rect x="132" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="145" y="483.68" font-size="13" text-anchor="middle" fill="#212529">뀨</text>
+<rect x="158" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="171" y="483.68" font-size="13" text-anchor="middle" fill="#212529">끄</text>
+<rect x="184" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="197" y="483.68" font-size="13" text-anchor="middle" fill="#212529">끅</text>
+<rect x="210" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="223" y="483.68" font-size="13" text-anchor="middle" fill="#212529">끈</text>
+<rect x="236" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="249" y="483.68" font-size="13" text-anchor="middle" fill="#212529">끊</text>
+<rect x="262" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="275" y="483.68" font-size="13" text-anchor="middle" fill="#212529">끌</text>
+<rect x="288" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="301" y="483.68" font-size="13" text-anchor="middle" fill="#212529">끎</text>
+<rect x="314" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="327" y="483.68" font-size="13" text-anchor="middle" fill="#212529">끓</text>
+<rect x="340" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="353" y="483.68" font-size="13" text-anchor="middle" fill="#212529">끔</text>
+<rect x="366" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="379" y="483.68" font-size="13" text-anchor="middle" fill="#212529">끕</text>
+<rect x="392" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="405" y="483.68" font-size="13" text-anchor="middle" fill="#212529">끗</text>
+<rect x="418" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="431" y="483.68" font-size="13" text-anchor="middle" fill="#212529">끙</text>
+<rect x="444" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="457" y="483.68" font-size="13" text-anchor="middle" fill="#212529"></text>
+<rect x="486" y="297" width="34" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="503" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">B3</text>
+<rect x="520" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="533" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">00</text>
+<rect x="546" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="559" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">01</text>
+<rect x="572" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="585" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">02</text>
+<rect x="598" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="611" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">03</text>
+<rect x="624" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="637" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">04</text>
+<rect x="650" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="663" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">05</text>
+<rect x="676" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="689" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">06</text>
+<rect x="702" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="715" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">07</text>
+<rect x="728" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="741" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">08</text>
+<rect x="754" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="767" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">09</text>
+<rect x="780" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="793" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0A</text>
+<rect x="806" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="819" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0B</text>
+<rect x="832" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="845" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0C</text>
+<rect x="858" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="871" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0D</text>
+<rect x="884" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="897" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0E</text>
+<rect x="910" y="297" width="26" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="923" y="315.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0F</text>
+<rect x="486" y="325" width="34" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="503" y="343.68" font-size="13" text-anchor="middle" fill="#212529">A0</text>
+<rect x="520" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="533" y="343.68" font-size="13" text-anchor="middle" fill="#212529"></text>
+<rect x="546" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="559" y="343.68" font-size="13" text-anchor="middle" fill="#212529">끝</text>
+<rect x="572" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="585" y="343.68" font-size="13" text-anchor="middle" fill="#212529">끼</text>
+<rect x="598" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="611" y="343.68" font-size="13" text-anchor="middle" fill="#212529">끽</text>
+<rect x="624" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="637" y="343.68" font-size="13" text-anchor="middle" fill="#212529">낀</text>
+<rect x="650" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="663" y="343.68" font-size="13" text-anchor="middle" fill="#212529">낄</text>
+<rect x="676" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="689" y="343.68" font-size="13" text-anchor="middle" fill="#212529">낌</text>
+<rect x="702" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="715" y="343.68" font-size="13" text-anchor="middle" fill="#212529">낍</text>
+<rect x="728" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="741" y="343.68" font-size="13" text-anchor="middle" fill="#212529">낏</text>
+<rect x="754" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="767" y="343.68" font-size="13" text-anchor="middle" fill="#212529">낑</text>
+<rect x="780" y="325" width="26" height="28" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="793" y="343.68" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">나</text>
+<rect x="806" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="819" y="343.68" font-size="13" text-anchor="middle" fill="#212529">낙</text>
+<rect x="832" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="845" y="343.68" font-size="13" text-anchor="middle" fill="#212529">낚</text>
+<rect x="858" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="871" y="343.68" font-size="13" text-anchor="middle" fill="#212529">난</text>
+<rect x="884" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="897" y="343.68" font-size="13" text-anchor="middle" fill="#212529">낟</text>
+<rect x="910" y="325" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="923" y="343.68" font-size="13" text-anchor="middle" fill="#212529">날</text>
+<rect x="486" y="353" width="34" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="503" y="371.68" font-size="13" text-anchor="middle" fill="#212529">B0</text>
+<rect x="520" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="533" y="371.68" font-size="13" text-anchor="middle" fill="#212529">낡</text>
+<rect x="546" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="559" y="371.68" font-size="13" text-anchor="middle" fill="#212529">낢</text>
+<rect x="572" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="585" y="371.68" font-size="13" text-anchor="middle" fill="#212529">남</text>
+<rect x="598" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="611" y="371.68" font-size="13" text-anchor="middle" fill="#212529">납</text>
+<rect x="624" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="637" y="371.68" font-size="13" text-anchor="middle" fill="#212529">낫</text>
+<rect x="650" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="663" y="371.68" font-size="13" text-anchor="middle" fill="#212529">났</text>
+<rect x="676" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="689" y="371.68" font-size="13" text-anchor="middle" fill="#212529">낭</text>
+<rect x="702" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="715" y="371.68" font-size="13" text-anchor="middle" fill="#212529">낮</text>
+<rect x="728" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="741" y="371.68" font-size="13" text-anchor="middle" fill="#212529">낯</text>
+<rect x="754" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="767" y="371.68" font-size="13" text-anchor="middle" fill="#212529">낱</text>
+<rect x="780" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="793" y="371.68" font-size="13" text-anchor="middle" fill="#212529">낳</text>
+<rect x="806" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="819" y="371.68" font-size="13" text-anchor="middle" fill="#212529">내</text>
+<rect x="832" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="845" y="371.68" font-size="13" text-anchor="middle" fill="#212529">낵</text>
+<rect x="858" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="871" y="371.68" font-size="13" text-anchor="middle" fill="#212529">낸</text>
+<rect x="884" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="897" y="371.68" font-size="13" text-anchor="middle" fill="#212529">낼</text>
+<rect x="910" y="353" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="923" y="371.68" font-size="13" text-anchor="middle" fill="#212529">냄</text>
+<rect x="486" y="381" width="34" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="503" y="399.68" font-size="13" text-anchor="middle" fill="#212529">C0</text>
+<rect x="520" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="533" y="399.68" font-size="13" text-anchor="middle" fill="#212529">냅</text>
+<rect x="546" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="559" y="399.68" font-size="13" text-anchor="middle" fill="#212529">냇</text>
+<rect x="572" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="585" y="399.68" font-size="13" text-anchor="middle" fill="#212529">냈</text>
+<rect x="598" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="611" y="399.68" font-size="13" text-anchor="middle" fill="#212529">냉</text>
+<rect x="624" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="637" y="399.68" font-size="13" text-anchor="middle" fill="#212529">냐</text>
+<rect x="650" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="663" y="399.68" font-size="13" text-anchor="middle" fill="#212529">냑</text>
+<rect x="676" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="689" y="399.68" font-size="13" text-anchor="middle" fill="#212529">냔</text>
+<rect x="702" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="715" y="399.68" font-size="13" text-anchor="middle" fill="#212529">냘</text>
+<rect x="728" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="741" y="399.68" font-size="13" text-anchor="middle" fill="#212529">냠</text>
+<rect x="754" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="767" y="399.68" font-size="13" text-anchor="middle" fill="#212529">냥</text>
+<rect x="780" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="793" y="399.68" font-size="13" text-anchor="middle" fill="#212529">너</text>
+<rect x="806" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="819" y="399.68" font-size="13" text-anchor="middle" fill="#212529">넉</text>
+<rect x="832" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="845" y="399.68" font-size="13" text-anchor="middle" fill="#212529">넋</text>
+<rect x="858" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="871" y="399.68" font-size="13" text-anchor="middle" fill="#212529">넌</text>
+<rect x="884" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="897" y="399.68" font-size="13" text-anchor="middle" fill="#212529">널</text>
+<rect x="910" y="381" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="923" y="399.68" font-size="13" text-anchor="middle" fill="#212529">넒</text>
+<rect x="486" y="409" width="34" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="503" y="427.68" font-size="13" text-anchor="middle" fill="#212529">D0</text>
+<rect x="520" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="533" y="427.68" font-size="13" text-anchor="middle" fill="#212529">넓</text>
+<rect x="546" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="559" y="427.68" font-size="13" text-anchor="middle" fill="#212529">넘</text>
+<rect x="572" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="585" y="427.68" font-size="13" text-anchor="middle" fill="#212529">넙</text>
+<rect x="598" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="611" y="427.68" font-size="13" text-anchor="middle" fill="#212529">넛</text>
+<rect x="624" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="637" y="427.68" font-size="13" text-anchor="middle" fill="#212529">넜</text>
+<rect x="650" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="663" y="427.68" font-size="13" text-anchor="middle" fill="#212529">넝</text>
+<rect x="676" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="689" y="427.68" font-size="13" text-anchor="middle" fill="#212529">넣</text>
+<rect x="702" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="715" y="427.68" font-size="13" text-anchor="middle" fill="#212529">네</text>
+<rect x="728" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="741" y="427.68" font-size="13" text-anchor="middle" fill="#212529">넥</text>
+<rect x="754" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="767" y="427.68" font-size="13" text-anchor="middle" fill="#212529">넨</text>
+<rect x="780" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="793" y="427.68" font-size="13" text-anchor="middle" fill="#212529">넬</text>
+<rect x="806" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="819" y="427.68" font-size="13" text-anchor="middle" fill="#212529">넴</text>
+<rect x="832" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="845" y="427.68" font-size="13" text-anchor="middle" fill="#212529">넵</text>
+<rect x="858" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="871" y="427.68" font-size="13" text-anchor="middle" fill="#212529">넷</text>
+<rect x="884" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="897" y="427.68" font-size="13" text-anchor="middle" fill="#212529">넸</text>
+<rect x="910" y="409" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="923" y="427.68" font-size="13" text-anchor="middle" fill="#212529">넹</text>
+<rect x="486" y="437" width="34" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="503" y="455.68" font-size="13" text-anchor="middle" fill="#212529">E0</text>
+<rect x="520" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="533" y="455.68" font-size="13" text-anchor="middle" fill="#212529">녀</text>
+<rect x="546" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="559" y="455.68" font-size="13" text-anchor="middle" fill="#212529">녁</text>
+<rect x="572" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="585" y="455.68" font-size="13" text-anchor="middle" fill="#212529">년</text>
+<rect x="598" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="611" y="455.68" font-size="13" text-anchor="middle" fill="#212529">녈</text>
+<rect x="624" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="637" y="455.68" font-size="13" text-anchor="middle" fill="#212529">념</text>
+<rect x="650" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="663" y="455.68" font-size="13" text-anchor="middle" fill="#212529">녑</text>
+<rect x="676" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="689" y="455.68" font-size="13" text-anchor="middle" fill="#212529">녔</text>
+<rect x="702" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="715" y="455.68" font-size="13" text-anchor="middle" fill="#212529">녕</text>
+<rect x="728" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="741" y="455.68" font-size="13" text-anchor="middle" fill="#212529">녘</text>
+<rect x="754" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="767" y="455.68" font-size="13" text-anchor="middle" fill="#212529">녜</text>
+<rect x="780" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="793" y="455.68" font-size="13" text-anchor="middle" fill="#212529">녠</text>
+<rect x="806" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="819" y="455.68" font-size="13" text-anchor="middle" fill="#212529">노</text>
+<rect x="832" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="845" y="455.68" font-size="13" text-anchor="middle" fill="#212529">녹</text>
+<rect x="858" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="871" y="455.68" font-size="13" text-anchor="middle" fill="#212529">논</text>
+<rect x="884" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="897" y="455.68" font-size="13" text-anchor="middle" fill="#212529">놀</text>
+<rect x="910" y="437" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="923" y="455.68" font-size="13" text-anchor="middle" fill="#212529">놂</text>
+<rect x="486" y="465" width="34" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="503" y="483.68" font-size="13" text-anchor="middle" fill="#212529">F0</text>
+<rect x="520" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="533" y="483.68" font-size="13" text-anchor="middle" fill="#212529">놈</text>
+<rect x="546" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="559" y="483.68" font-size="13" text-anchor="middle" fill="#212529">놉</text>
+<rect x="572" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="585" y="483.68" font-size="13" text-anchor="middle" fill="#212529">놋</text>
+<rect x="598" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="611" y="483.68" font-size="13" text-anchor="middle" fill="#212529">농</text>
+<rect x="624" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="637" y="483.68" font-size="13" text-anchor="middle" fill="#212529">높</text>
+<rect x="650" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="663" y="483.68" font-size="13" text-anchor="middle" fill="#212529">놓</text>
+<rect x="676" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="689" y="483.68" font-size="13" text-anchor="middle" fill="#212529">놔</text>
+<rect x="702" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="715" y="483.68" font-size="13" text-anchor="middle" fill="#212529">놘</text>
+<rect x="728" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="741" y="483.68" font-size="13" text-anchor="middle" fill="#212529">놜</text>
+<rect x="754" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="767" y="483.68" font-size="13" text-anchor="middle" fill="#212529">놨</text>
+<rect x="780" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="793" y="483.68" font-size="13" text-anchor="middle" fill="#212529">뇌</text>
+<rect x="806" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="819" y="483.68" font-size="13" text-anchor="middle" fill="#212529">뇐</text>
+<rect x="832" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="845" y="483.68" font-size="13" text-anchor="middle" fill="#212529">뇔</text>
+<rect x="858" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="871" y="483.68" font-size="13" text-anchor="middle" fill="#212529">뇜</text>
+<rect x="884" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="897" y="483.68" font-size="13" text-anchor="middle" fill="#212529">뇝</text>
+<rect x="910" y="465" width="26" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="923" y="483.68" font-size="13" text-anchor="middle" fill="#212529"></text>
+<text x="480" y="508" font-size="13" text-anchor="middle" fill="#495057">첫째 바이트 B0 ~ B3 부분이다. 한글 2,350자는 B0A1 ~ C8FE에 가나다순으로 배치된다.</text>
+</svg>

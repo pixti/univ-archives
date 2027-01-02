@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 530" width="940" height="530" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>8086 데이터 이동 명령어와 스택의 동작</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">8086 데이터 이동 명령어와 스택의 동작</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">PUSH는 SP를 2 줄인 뒤 저장하고, POP은 읽은 뒤 SP를 2 늘린다</text>
+<rect x="15" y="72" width="90" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="60" y="90" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">명령어</text>
+<rect x="105" y="72" width="560" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="385" y="90" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">동작</text>
+<rect x="665" y="72" width="260" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="795" y="90" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">예</text>
+<rect x="15" y="99" width="90" height="27" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="60" y="117" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">MOV</text>
+<rect x="105" y="99" width="560" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="385" y="117" font-size="12.5" text-anchor="middle" fill="#212529">레지스터, 기억장치, 누산기 사이에서 데이터를 복사한다</text>
+<rect x="665" y="99" width="260" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="795" y="117" font-size="12.5" text-anchor="middle" fill="#212529">MOV AX, BX</text>
+<rect x="15" y="126" width="90" height="27" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="60" y="144" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">PUSH</text>
+<rect x="105" y="126" width="560" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="385" y="144" font-size="12.5" text-anchor="middle" fill="#212529">레지스터나 기억장치의 내용을 스택의 맨 위에 저장한다</text>
+<rect x="665" y="126" width="260" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="795" y="144" font-size="12.5" text-anchor="middle" fill="#212529">PUSH AX</text>
+<rect x="15" y="153" width="90" height="27" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="60" y="171" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">POP</text>
+<rect x="105" y="153" width="560" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="385" y="171" font-size="12.5" text-anchor="middle" fill="#212529">스택의 맨 위에서 2바이트를 읽어 저장한다</text>
+<rect x="665" y="153" width="260" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="795" y="171" font-size="12.5" text-anchor="middle" fill="#212529">POP BX</text>
+<rect x="15" y="180" width="90" height="27" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="60" y="198" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">LDS</text>
+<rect x="105" y="180" width="560" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="385" y="198" font-size="12.5" text-anchor="middle" fill="#212529">1워드를 레지스터에, 다음 1워드를 DS에 적재한다</text>
+<rect x="665" y="180" width="260" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="795" y="198" font-size="12.5" text-anchor="middle" fill="#212529">LDS SI, [BX]</text>
+<rect x="15" y="207" width="90" height="27" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="60" y="225" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">LES</text>
+<rect x="105" y="207" width="560" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="385" y="225" font-size="12.5" text-anchor="middle" fill="#212529">1워드를 레지스터에, 다음 1워드를 ES에 적재한다</text>
+<rect x="665" y="207" width="260" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="795" y="225" font-size="12.5" text-anchor="middle" fill="#212529">LES DI, [BX]</text>
+<rect x="15" y="234" width="90" height="27" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="60" y="252" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">LEA</text>
+<rect x="105" y="234" width="560" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="385" y="252" font-size="12.5" text-anchor="middle" fill="#212529">데이터가 아니라 오프셋 주소를 레지스터에 적재한다</text>
+<rect x="665" y="234" width="260" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="795" y="252" font-size="12.5" text-anchor="middle" fill="#212529">LEA AX, [BX+4]</text>
+<text x="95" y="300" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">초기 상태</text>
+<rect x="70" y="312" width="110" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="62" y="333" font-size="12" text-anchor="end" fill="#495057" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">00FCh</text>
+<rect x="70" y="344" width="110" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="62" y="365" font-size="12" text-anchor="end" fill="#495057" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">00FEh</text>
+<rect x="70" y="376" width="110" height="32" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="125" y="396.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">기존 값</text>
+<text x="62" y="397" font-size="12" text-anchor="end" fill="#495057" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">0100h</text>
+<polyline points="218,392 182,392" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<text x="222" y="396" font-size="12.5" text-anchor="start" fill="#e03131" font-weight="700">SP</text>
+<text x="95" y="430" font-size="12.5" text-anchor="middle" fill="#212529">AX = 1234h, SP = 0100h</text>
+<text x="410" y="300" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">PUSH AX 실행 후</text>
+<rect x="385" y="312" width="110" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="377" y="333" font-size="12" text-anchor="end" fill="#495057" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">00FCh</text>
+<rect x="385" y="344" width="110" height="32" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="440" y="364.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1234h</text>
+<text x="377" y="365" font-size="12" text-anchor="end" fill="#495057" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">00FEh</text>
+<polyline points="533,360 497,360" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<text x="537" y="364" font-size="12.5" text-anchor="start" fill="#e03131" font-weight="700">SP</text>
+<rect x="385" y="376" width="110" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="440" y="396.68" font-size="13" text-anchor="middle" fill="#212529">기존 값</text>
+<text x="377" y="397" font-size="12" text-anchor="end" fill="#495057" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">0100h</text>
+<text x="410" y="430" font-size="12.5" text-anchor="middle" fill="#212529">SP = 0100h - 2 = 00FEh</text>
+<text x="725" y="300" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">POP BX 실행 후</text>
+<rect x="700" y="312" width="110" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="692" y="333" font-size="12" text-anchor="end" fill="#495057" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">00FCh</text>
+<rect x="700" y="344" width="110" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="692" y="365" font-size="12" text-anchor="end" fill="#495057" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">00FEh</text>
+<rect x="700" y="376" width="110" height="32" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="755" y="396.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">기존 값</text>
+<text x="692" y="397" font-size="12" text-anchor="end" fill="#495057" font-family="Consolas,'D2Coding','Malgun Gothic',monospace" xml:space="preserve">0100h</text>
+<polyline points="848,392 812,392" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<text x="852" y="396" font-size="12.5" text-anchor="start" fill="#e03131" font-weight="700">SP</text>
+<text x="725" y="430" font-size="12.5" text-anchor="middle" fill="#212529">BX = 1234h, SP = 0100h</text>
+<polyline points="262,344 310,344" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="577,344 625,344" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="15" y="448" width="450" height="66.375" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="25" y="467.125" font-size="12.5" text-anchor="start" fill="#212529">BX = 0200h, M[0204h] = 5678h일 때</text>
+<text x="25" y="485.25" font-size="12.5" text-anchor="start" fill="#212529">MOV AX, [BX+4] → AX = 5678h (주소의 내용)</text>
+<text x="25" y="503.375" font-size="12.5" text-anchor="start" fill="#212529">LEA AX, [BX+4] → AX = 0204h (주소 자체)</text>
+<rect x="480" y="448" width="445" height="66.375" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="490" y="467.125" font-size="12.5" text-anchor="start" fill="#212529">M[BX] = 0010h, M[BX+2] = 2000h일 때</text>
+<text x="490" y="485.25" font-size="12.5" text-anchor="start" fill="#212529">LDS SI, [BX] → SI = 0010h, DS = 2000h</text>
+<text x="490" y="503.375" font-size="12.5" text-anchor="start" fill="#212529">LES는 DS 대신 ES에 적재한다</text>
+</svg>

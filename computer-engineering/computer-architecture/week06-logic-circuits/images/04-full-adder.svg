@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 440" width="940" height="440" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>전가산기 (Full Adder)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">전가산기 (Full Adder)</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">아랫자리에서 올라온 Cin까지 세 비트를 더한다</text>
+<rect x="432" y="104" width="496" height="226" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="622" y="206" width="246" height="119" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="30" y="92" font-size="14" text-anchor="start" fill="#212529" font-weight="700">진리표</text>
+<rect x="20" y="104" width="126" height="26" fill="#1c7ed6" fill-opacity=".30" stroke="#1c7ed6"/>
+<text x="83" y="121.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">입력</text>
+<rect x="146" y="104" width="84" height="26" fill="#1c7ed6" fill-opacity=".30" stroke="#1c7ed6"/>
+<text x="188" y="121.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">출력</text>
+<rect x="20" y="130" width="42" height="26" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="41" y="147.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A</text>
+<rect x="62" y="130" width="42" height="26" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="83" y="147.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">B</text>
+<rect x="104" y="130" width="42" height="26" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="125" y="147.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">Cin</text>
+<rect x="146" y="130" width="42" height="26" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="167" y="147.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">Cout</text>
+<rect x="188" y="130" width="42" height="26" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="209" y="147.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">S</text>
+<rect x="20" y="156" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="41" y="173.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="62" y="156" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="83" y="173.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="104" y="156" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="173.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="146" y="156" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="167" y="173.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="188" y="156" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="209" y="173.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="20" y="182" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="41" y="199.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="62" y="182" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="83" y="199.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="104" y="182" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="199.5" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="146" y="182" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="167" y="199.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="188" y="182" width="42" height="26" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="209" y="199.5" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="20" y="208" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="41" y="225.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="62" y="208" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="83" y="225.5" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="104" y="208" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="225.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="146" y="208" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="167" y="225.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="188" y="208" width="42" height="26" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="209" y="225.5" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="20" y="234" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="41" y="251.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="62" y="234" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="83" y="251.5" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="104" y="234" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="251.5" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="146" y="234" width="42" height="26" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="167" y="251.5" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="188" y="234" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="209" y="251.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="20" y="260" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="41" y="277.5" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="62" y="260" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="83" y="277.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="104" y="260" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="277.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="146" y="260" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="167" y="277.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="188" y="260" width="42" height="26" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="209" y="277.5" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="20" y="286" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="41" y="303.5" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="62" y="286" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="83" y="303.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="104" y="286" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="303.5" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="146" y="286" width="42" height="26" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="167" y="303.5" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="188" y="286" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="209" y="303.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="20" y="312" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="41" y="329.5" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="62" y="312" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="83" y="329.5" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="104" y="312" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="329.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="146" y="312" width="42" height="26" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="167" y="329.5" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="188" y="312" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="209" y="329.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="20" y="338" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="41" y="355.5" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="62" y="338" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="83" y="355.5" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="104" y="338" width="42" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="355.5" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="146" y="338" width="42" height="26" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="167" y="355.5" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<rect x="188" y="338" width="42" height="26" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="209" y="355.5" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">1</text>
+<text x="250" y="92" font-size="14" text-anchor="start" fill="#212529" font-weight="700">블록 기호</text>
+<rect x="295" y="155" width="84" height="84" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="337" y="193.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1비트</text>
+<text x="337" y="210.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">전가산기</text>
+<polyline points="318,125 318,155" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="356,125 356,155" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="318" y="119" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">A</text>
+<text x="356" y="119" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">B</text>
+<polyline points="412,197 379,197" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="398" y="190" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">Cin</text>
+<polyline points="295,197 262,197" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="260" y="190" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">Cout</text>
+<polyline points="337,239 337,270" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="337" y="285" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">S</text>
+<text x="440" y="92" font-size="14" text-anchor="start" fill="#212529" font-weight="700">논리 회로</text>
+<circle cx="478" cy="126" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="469" y="131" font-size="14" text-anchor="end" fill="#212529" font-weight="700">A</text>
+<circle cx="478" cy="146" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="469" y="151" font-size="14" text-anchor="end" fill="#212529" font-weight="700">B</text>
+<circle cx="478" cy="190" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="469" y="195" font-size="14" text-anchor="end" fill="#212529" font-weight="700">Cin</text>
+<path d="M558 116 H575.5 Q597 116 608 136 Q597 156 575.5 156 H558 Q570 136 558 116 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M551 116 Q563 136 551 156" fill="none" stroke="#212529" stroke-width="1.7"/>
+<polyline points="478,126 555.5,126" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="478,146 555.5,146" fill="none" stroke="#495057" stroke-width="1.7"/>
+<path d="M728 126 H745.5 Q767 126 778 146 Q767 166 745.5 166 H728 Q740 146 728 126 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M721 126 Q733 146 721 166" fill="none" stroke="#212529" stroke-width="1.7"/>
+<polyline points="608,136 725.5,136" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="478,190 700,190 700,156 725.5,156" fill="none" stroke="#495057" stroke-width="1.7"/>
+<path d="M728 216 H758 A20 20 0 0 1 758 256 H728 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M728 286 H758 A20 20 0 0 1 758 326 H728 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="638,136 638,226 728,226" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="664,190 664,246 728,246" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="526,126 526,296 728,296" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="502,146 502,316 728,316" fill="none" stroke="#495057" stroke-width="1.7"/>
+<path d="M818 251 H835.5 Q857 251 868 271 Q857 291 835.5 291 H818 Q830 271 818 251 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="778,236 800,236 800,261 822.5,261" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="778,306 800,306 800,281 822.5,281" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="882" cy="146" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="891" y="151" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">S</text>
+<polyline points="778,146 882,146" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="882" cy="271" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="891" y="276" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">Cout</text>
+<polyline points="868,271 882,271" fill="none" stroke="#495057" stroke-width="1.7"/>
+<text x="862" y="221" font-size="11.5" text-anchor="end" fill="#e8590c" font-weight="700">자리올림부</text>
+<text x="650" y="130" font-size="11.5" text-anchor="start" fill="#1c7ed6" font-weight="700">P = A ⊕ B</text>
+<text x="30" y="386" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">S = A ⊕ B ⊕ Cin</text>
+<text x="30" y="410" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">Cout = A·B + Cin·(A ⊕ B)</text>
+<rect x="300" y="345" width="628" height="66.375" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="310" y="364.125" font-size="12.5" text-anchor="start" fill="#212529">세 입력에서 1이 홀수 개면 S=1, 두 개 이상이면 Cout=1이다.</text>
+<text x="310" y="382.25" font-size="12.5" text-anchor="start" fill="#212529">반가산기 2개와 OR 게이트 1개로 구성된다.</text>
+<text x="310" y="400.375" font-size="12.5" text-anchor="start" fill="#212529">Cout은 다음 자리의 Cin이 되므로 자리올림부의 지연이 덧셈 속도를 정한다.</text>
+<circle cx="638" cy="136" r="3.2" fill="#495057"/>
+<circle cx="664" cy="190" r="3.2" fill="#495057"/>
+<circle cx="526" cy="126" r="3.2" fill="#495057"/>
+<circle cx="502" cy="146" r="3.2" fill="#495057"/>
+</svg>

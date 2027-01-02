@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 590" width="960" height="590" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>벨라디의 이상 현상(Belady’s Anomaly)</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">벨라디의 이상 현상(Belady’s Anomaly)</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">FIFO에서는 슬롯을 3개에서 4개로 늘렸는데 실패가 9회에서 10회로 늘어난다</text>
+<text x="14" y="109" font-size="15" text-anchor="start" fill="#212529" font-weight="700">슬롯 3개</text>
+<text x="128" y="107.5" font-size="13" text-anchor="end" fill="#212529" font-weight="700">접근</text>
+<rect x="140" y="88" width="52" height="29" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1"/>
+<text x="166" y="107.36" font-size="13.5" text-anchor="middle" fill="#fff" font-weight="700">1</text>
+<rect x="192" y="88" width="52" height="29" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1"/>
+<text x="218" y="107.36" font-size="13.5" text-anchor="middle" fill="#fff" font-weight="700">2</text>
+<rect x="244" y="88" width="52" height="29" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1"/>
+<text x="270" y="107.36" font-size="13.5" text-anchor="middle" fill="#fff" font-weight="700">3</text>
+<rect x="296" y="88" width="52" height="29" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1"/>
+<text x="322" y="107.36" font-size="13.5" text-anchor="middle" fill="#fff" font-weight="700">4</text>
+<rect x="348" y="88" width="52" height="29" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1"/>
+<text x="374" y="107.36" font-size="13.5" text-anchor="middle" fill="#fff" font-weight="700">1</text>
+<rect x="400" y="88" width="52" height="29" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1"/>
+<text x="426" y="107.36" font-size="13.5" text-anchor="middle" fill="#fff" font-weight="700">2</text>
+<rect x="452" y="88" width="52" height="29" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1"/>
+<text x="478" y="107.36" font-size="13.5" text-anchor="middle" fill="#fff" font-weight="700">5</text>
+<rect x="504" y="88" width="52" height="29" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1"/>
+<text x="530" y="107.36" font-size="13.5" text-anchor="middle" fill="#fff" font-weight="700">1</text>
+<rect x="556" y="88" width="52" height="29" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1"/>
+<text x="582" y="107.36" font-size="13.5" text-anchor="middle" fill="#fff" font-weight="700">2</text>
+<rect x="608" y="88" width="52" height="29" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1"/>
+<text x="634" y="107.36" font-size="13.5" text-anchor="middle" fill="#fff" font-weight="700">3</text>
+<rect x="660" y="88" width="52" height="29" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1"/>
+<text x="686" y="107.36" font-size="13.5" text-anchor="middle" fill="#fff" font-weight="700">4</text>
+<rect x="712" y="88" width="52" height="29" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1"/>
+<text x="738" y="107.36" font-size="13.5" text-anchor="middle" fill="#fff" font-weight="700">5</text>
+<text x="128" y="136.5" font-size="13" text-anchor="end" fill="#212529">슬롯 1</text>
+<rect x="140" y="117" width="52" height="29" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<text x="166" y="136.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="192" y="117" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="218" y="136.36" font-size="13.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="244" y="117" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="270" y="136.36" font-size="13.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="296" y="117" width="52" height="29" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<text x="322" y="136.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">4</text>
+<rect x="348" y="117" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="374" y="136.36" font-size="13.5" text-anchor="middle" fill="#212529">4</text>
+<rect x="400" y="117" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="426" y="136.36" font-size="13.5" text-anchor="middle" fill="#212529">4</text>
+<rect x="452" y="117" width="52" height="29" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<text x="478" y="136.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">5</text>
+<rect x="504" y="117" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="530" y="136.36" font-size="13.5" text-anchor="middle" fill="#212529">5</text>
+<rect x="556" y="117" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="582" y="136.36" font-size="13.5" text-anchor="middle" fill="#212529">5</text>
+<rect x="608" y="117" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="634" y="136.36" font-size="13.5" text-anchor="middle" fill="#212529">5</text>
+<rect x="660" y="117" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="686" y="136.36" font-size="13.5" text-anchor="middle" fill="#212529">5</text>
+<rect x="712" y="117" width="52" height="29" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1"/>
+<text x="738" y="136.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">5</text>
+<text x="128" y="165.5" font-size="13" text-anchor="end" fill="#212529">슬롯 2</text>
+<rect x="140" y="146" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="166" y="165.36" font-size="13.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="192" y="146" width="52" height="29" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<text x="218" y="165.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">2</text>
+<rect x="244" y="146" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="270" y="165.36" font-size="13.5" text-anchor="middle" fill="#212529">2</text>
+<rect x="296" y="146" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="322" y="165.36" font-size="13.5" text-anchor="middle" fill="#212529">2</text>
+<rect x="348" y="146" width="52" height="29" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<text x="374" y="165.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="400" y="146" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="426" y="165.36" font-size="13.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="452" y="146" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="478" y="165.36" font-size="13.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="504" y="146" width="52" height="29" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1"/>
+<text x="530" y="165.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="556" y="146" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="582" y="165.36" font-size="13.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="608" y="146" width="52" height="29" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<text x="634" y="165.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">3</text>
+<rect x="660" y="146" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="686" y="165.36" font-size="13.5" text-anchor="middle" fill="#212529">3</text>
+<rect x="712" y="146" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="738" y="165.36" font-size="13.5" text-anchor="middle" fill="#212529">3</text>
+<text x="128" y="194.5" font-size="13" text-anchor="end" fill="#212529">슬롯 3</text>
+<rect x="140" y="175" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="166" y="194.36" font-size="13.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="192" y="175" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="218" y="194.36" font-size="13.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="244" y="175" width="52" height="29" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<text x="270" y="194.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">3</text>
+<rect x="296" y="175" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="322" y="194.36" font-size="13.5" text-anchor="middle" fill="#212529">3</text>
+<rect x="348" y="175" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="374" y="194.36" font-size="13.5" text-anchor="middle" fill="#212529">3</text>
+<rect x="400" y="175" width="52" height="29" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<text x="426" y="194.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">2</text>
+<rect x="452" y="175" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="478" y="194.36" font-size="13.5" text-anchor="middle" fill="#212529">2</text>
+<rect x="504" y="175" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="530" y="194.36" font-size="13.5" text-anchor="middle" fill="#212529">2</text>
+<rect x="556" y="175" width="52" height="29" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1"/>
+<text x="582" y="194.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">2</text>
+<rect x="608" y="175" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="634" y="194.36" font-size="13.5" text-anchor="middle" fill="#212529">2</text>
+<rect x="660" y="175" width="52" height="29" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<text x="686" y="194.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">4</text>
+<rect x="712" y="175" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="738" y="194.36" font-size="13.5" text-anchor="middle" fill="#212529">4</text>
+<text x="128" y="223.5" font-size="13" text-anchor="end" fill="#212529" font-weight="700">결과</text>
+<text x="128" y="252.5" font-size="13" text-anchor="end" fill="#212529">교체된 블록</text>
+<rect x="140" y="204" width="52" height="29" rx="0" fill="#e03131" stroke="#e03131" stroke-width="1"/>
+<text x="166" y="223" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="700">Miss</text>
+<rect x="140" y="233" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="166" y="252" font-size="12.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="192" y="204" width="52" height="29" rx="0" fill="#e03131" stroke="#e03131" stroke-width="1"/>
+<text x="218" y="223" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="700">Miss</text>
+<rect x="192" y="233" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="218" y="252" font-size="12.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="244" y="204" width="52" height="29" rx="0" fill="#e03131" stroke="#e03131" stroke-width="1"/>
+<text x="270" y="223" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="700">Miss</text>
+<rect x="244" y="233" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="270" y="252" font-size="12.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="296" y="204" width="52" height="29" rx="0" fill="#e03131" stroke="#e03131" stroke-width="1"/>
+<text x="322" y="223" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="700">Miss</text>
+<rect x="296" y="233" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="322" y="252" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="348" y="204" width="52" height="29" rx="0" fill="#e03131" stroke="#e03131" stroke-width="1"/>
+<text x="374" y="223" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="700">Miss</text>
+<rect x="348" y="233" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="374" y="252" font-size="12.5" text-anchor="middle" fill="#212529">2</text>
+<rect x="400" y="204" width="52" height="29" rx="0" fill="#e03131" stroke="#e03131" stroke-width="1"/>
+<text x="426" y="223" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="700">Miss</text>
+<rect x="400" y="233" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="426" y="252" font-size="12.5" text-anchor="middle" fill="#212529">3</text>
+<rect x="452" y="204" width="52" height="29" rx="0" fill="#e03131" stroke="#e03131" stroke-width="1"/>
+<text x="478" y="223" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="700">Miss</text>
+<rect x="452" y="233" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="478" y="252" font-size="12.5" text-anchor="middle" fill="#212529">4</text>
+<rect x="504" y="204" width="52" height="29" rx="0" fill="#2f9e44" stroke="#2f9e44" stroke-width="1"/>
+<text x="530" y="223" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="700">Hit</text>
+<rect x="504" y="233" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="530" y="252" font-size="12.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="556" y="204" width="52" height="29" rx="0" fill="#2f9e44" stroke="#2f9e44" stroke-width="1"/>
+<text x="582" y="223" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="700">Hit</text>
+<rect x="556" y="233" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="582" y="252" font-size="12.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="608" y="204" width="52" height="29" rx="0" fill="#e03131" stroke="#e03131" stroke-width="1"/>
+<text x="634" y="223" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="700">Miss</text>
+<rect x="608" y="233" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="634" y="252" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="660" y="204" width="52" height="29" rx="0" fill="#e03131" stroke="#e03131" stroke-width="1"/>
+<text x="686" y="223" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="700">Miss</text>
+<rect x="660" y="233" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="686" y="252" font-size="12.5" text-anchor="middle" fill="#212529">2</text>
+<rect x="712" y="204" width="52" height="29" rx="0" fill="#2f9e44" stroke="#2f9e44" stroke-width="1"/>
+<text x="738" y="223" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="700">Hit</text>
+<rect x="712" y="233" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="738" y="252" font-size="12.5" text-anchor="middle" fill="#212529">-</text>
+<text x="790" y="154" font-size="15" text-anchor="start" fill="#212529" font-weight="700">적중 3회</text>
+<text x="790" y="178" font-size="15" text-anchor="start" fill="#212529" font-weight="700">실패 9회</text>
+<text x="790" y="202" font-size="15" text-anchor="start" fill="#212529" font-weight="700">적중률 25.00%</text>
+<text x="14" y="313" font-size="15" text-anchor="start" fill="#212529" font-weight="700">슬롯 4개</text>
+<text x="128" y="311.5" font-size="13" text-anchor="end" fill="#212529" font-weight="700">접근</text>
+<rect x="140" y="292" width="52" height="29" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1"/>
+<text x="166" y="311.36" font-size="13.5" text-anchor="middle" fill="#fff" font-weight="700">1</text>
+<rect x="192" y="292" width="52" height="29" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1"/>
+<text x="218" y="311.36" font-size="13.5" text-anchor="middle" fill="#fff" font-weight="700">2</text>
+<rect x="244" y="292" width="52" height="29" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1"/>
+<text x="270" y="311.36" font-size="13.5" text-anchor="middle" fill="#fff" font-weight="700">3</text>
+<rect x="296" y="292" width="52" height="29" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1"/>
+<text x="322" y="311.36" font-size="13.5" text-anchor="middle" fill="#fff" font-weight="700">4</text>
+<rect x="348" y="292" width="52" height="29" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1"/>
+<text x="374" y="311.36" font-size="13.5" text-anchor="middle" fill="#fff" font-weight="700">1</text>
+<rect x="400" y="292" width="52" height="29" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1"/>
+<text x="426" y="311.36" font-size="13.5" text-anchor="middle" fill="#fff" font-weight="700">2</text>
+<rect x="452" y="292" width="52" height="29" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1"/>
+<text x="478" y="311.36" font-size="13.5" text-anchor="middle" fill="#fff" font-weight="700">5</text>
+<rect x="504" y="292" width="52" height="29" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1"/>
+<text x="530" y="311.36" font-size="13.5" text-anchor="middle" fill="#fff" font-weight="700">1</text>
+<rect x="556" y="292" width="52" height="29" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1"/>
+<text x="582" y="311.36" font-size="13.5" text-anchor="middle" fill="#fff" font-weight="700">2</text>
+<rect x="608" y="292" width="52" height="29" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1"/>
+<text x="634" y="311.36" font-size="13.5" text-anchor="middle" fill="#fff" font-weight="700">3</text>
+<rect x="660" y="292" width="52" height="29" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1"/>
+<text x="686" y="311.36" font-size="13.5" text-anchor="middle" fill="#fff" font-weight="700">4</text>
+<rect x="712" y="292" width="52" height="29" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1"/>
+<text x="738" y="311.36" font-size="13.5" text-anchor="middle" fill="#fff" font-weight="700">5</text>
+<text x="128" y="340.5" font-size="13" text-anchor="end" fill="#212529">슬롯 1</text>
+<rect x="140" y="321" width="52" height="29" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<text x="166" y="340.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="192" y="321" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="218" y="340.36" font-size="13.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="244" y="321" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="270" y="340.36" font-size="13.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="296" y="321" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="322" y="340.36" font-size="13.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="348" y="321" width="52" height="29" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1"/>
+<text x="374" y="340.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="400" y="321" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="426" y="340.36" font-size="13.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="452" y="321" width="52" height="29" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<text x="478" y="340.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">5</text>
+<rect x="504" y="321" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="530" y="340.36" font-size="13.5" text-anchor="middle" fill="#212529">5</text>
+<rect x="556" y="321" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="582" y="340.36" font-size="13.5" text-anchor="middle" fill="#212529">5</text>
+<rect x="608" y="321" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="634" y="340.36" font-size="13.5" text-anchor="middle" fill="#212529">5</text>
+<rect x="660" y="321" width="52" height="29" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<text x="686" y="340.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">4</text>
+<rect x="712" y="321" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="738" y="340.36" font-size="13.5" text-anchor="middle" fill="#212529">4</text>
+<text x="128" y="369.5" font-size="13" text-anchor="end" fill="#212529">슬롯 2</text>
+<rect x="140" y="350" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="166" y="369.36" font-size="13.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="192" y="350" width="52" height="29" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<text x="218" y="369.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">2</text>
+<rect x="244" y="350" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="270" y="369.36" font-size="13.5" text-anchor="middle" fill="#212529">2</text>
+<rect x="296" y="350" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="322" y="369.36" font-size="13.5" text-anchor="middle" fill="#212529">2</text>
+<rect x="348" y="350" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="374" y="369.36" font-size="13.5" text-anchor="middle" fill="#212529">2</text>
+<rect x="400" y="350" width="52" height="29" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1"/>
+<text x="426" y="369.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">2</text>
+<rect x="452" y="350" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="478" y="369.36" font-size="13.5" text-anchor="middle" fill="#212529">2</text>
+<rect x="504" y="350" width="52" height="29" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<text x="530" y="369.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="556" y="350" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="582" y="369.36" font-size="13.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="608" y="350" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="634" y="369.36" font-size="13.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="660" y="350" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="686" y="369.36" font-size="13.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="712" y="350" width="52" height="29" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<text x="738" y="369.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">5</text>
+<text x="128" y="398.5" font-size="13" text-anchor="end" fill="#212529">슬롯 3</text>
+<rect x="140" y="379" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="166" y="398.36" font-size="13.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="192" y="379" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="218" y="398.36" font-size="13.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="244" y="379" width="52" height="29" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<text x="270" y="398.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">3</text>
+<rect x="296" y="379" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="322" y="398.36" font-size="13.5" text-anchor="middle" fill="#212529">3</text>
+<rect x="348" y="379" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="374" y="398.36" font-size="13.5" text-anchor="middle" fill="#212529">3</text>
+<rect x="400" y="379" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="426" y="398.36" font-size="13.5" text-anchor="middle" fill="#212529">3</text>
+<rect x="452" y="379" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="478" y="398.36" font-size="13.5" text-anchor="middle" fill="#212529">3</text>
+<rect x="504" y="379" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="530" y="398.36" font-size="13.5" text-anchor="middle" fill="#212529">3</text>
+<rect x="556" y="379" width="52" height="29" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<text x="582" y="398.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">2</text>
+<rect x="608" y="379" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="634" y="398.36" font-size="13.5" text-anchor="middle" fill="#212529">2</text>
+<rect x="660" y="379" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="686" y="398.36" font-size="13.5" text-anchor="middle" fill="#212529">2</text>
+<rect x="712" y="379" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="738" y="398.36" font-size="13.5" text-anchor="middle" fill="#212529">2</text>
+<text x="128" y="427.5" font-size="13" text-anchor="end" fill="#212529">슬롯 4</text>
+<rect x="140" y="408" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="166" y="427.36" font-size="13.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="192" y="408" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="218" y="427.36" font-size="13.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="244" y="408" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="270" y="427.36" font-size="13.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="296" y="408" width="52" height="29" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<text x="322" y="427.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">4</text>
+<rect x="348" y="408" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="374" y="427.36" font-size="13.5" text-anchor="middle" fill="#212529">4</text>
+<rect x="400" y="408" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="426" y="427.36" font-size="13.5" text-anchor="middle" fill="#212529">4</text>
+<rect x="452" y="408" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="478" y="427.36" font-size="13.5" text-anchor="middle" fill="#212529">4</text>
+<rect x="504" y="408" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="530" y="427.36" font-size="13.5" text-anchor="middle" fill="#212529">4</text>
+<rect x="556" y="408" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="582" y="427.36" font-size="13.5" text-anchor="middle" fill="#212529">4</text>
+<rect x="608" y="408" width="52" height="29" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<text x="634" y="427.36" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">3</text>
+<rect x="660" y="408" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="686" y="427.36" font-size="13.5" text-anchor="middle" fill="#212529">3</text>
+<rect x="712" y="408" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="738" y="427.36" font-size="13.5" text-anchor="middle" fill="#212529">3</text>
+<text x="128" y="456.5" font-size="13" text-anchor="end" fill="#212529" font-weight="700">결과</text>
+<text x="128" y="485.5" font-size="13" text-anchor="end" fill="#212529">교체된 블록</text>
+<rect x="140" y="437" width="52" height="29" rx="0" fill="#e03131" stroke="#e03131" stroke-width="1"/>
+<text x="166" y="456" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="700">Miss</text>
+<rect x="140" y="466" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="166" y="485" font-size="12.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="192" y="437" width="52" height="29" rx="0" fill="#e03131" stroke="#e03131" stroke-width="1"/>
+<text x="218" y="456" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="700">Miss</text>
+<rect x="192" y="466" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="218" y="485" font-size="12.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="244" y="437" width="52" height="29" rx="0" fill="#e03131" stroke="#e03131" stroke-width="1"/>
+<text x="270" y="456" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="700">Miss</text>
+<rect x="244" y="466" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="270" y="485" font-size="12.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="296" y="437" width="52" height="29" rx="0" fill="#e03131" stroke="#e03131" stroke-width="1"/>
+<text x="322" y="456" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="700">Miss</text>
+<rect x="296" y="466" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="322" y="485" font-size="12.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="348" y="437" width="52" height="29" rx="0" fill="#2f9e44" stroke="#2f9e44" stroke-width="1"/>
+<text x="374" y="456" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="700">Hit</text>
+<rect x="348" y="466" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="374" y="485" font-size="12.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="400" y="437" width="52" height="29" rx="0" fill="#2f9e44" stroke="#2f9e44" stroke-width="1"/>
+<text x="426" y="456" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="700">Hit</text>
+<rect x="400" y="466" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="426" y="485" font-size="12.5" text-anchor="middle" fill="#212529">-</text>
+<rect x="452" y="437" width="52" height="29" rx="0" fill="#e03131" stroke="#e03131" stroke-width="1"/>
+<text x="478" y="456" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="700">Miss</text>
+<rect x="452" y="466" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="478" y="485" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="504" y="437" width="52" height="29" rx="0" fill="#e03131" stroke="#e03131" stroke-width="1"/>
+<text x="530" y="456" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="700">Miss</text>
+<rect x="504" y="466" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="530" y="485" font-size="12.5" text-anchor="middle" fill="#212529">2</text>
+<rect x="556" y="437" width="52" height="29" rx="0" fill="#e03131" stroke="#e03131" stroke-width="1"/>
+<text x="582" y="456" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="700">Miss</text>
+<rect x="556" y="466" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="582" y="485" font-size="12.5" text-anchor="middle" fill="#212529">3</text>
+<rect x="608" y="437" width="52" height="29" rx="0" fill="#e03131" stroke="#e03131" stroke-width="1"/>
+<text x="634" y="456" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="700">Miss</text>
+<rect x="608" y="466" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="634" y="485" font-size="12.5" text-anchor="middle" fill="#212529">4</text>
+<rect x="660" y="437" width="52" height="29" rx="0" fill="#e03131" stroke="#e03131" stroke-width="1"/>
+<text x="686" y="456" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="700">Miss</text>
+<rect x="660" y="466" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="686" y="485" font-size="12.5" text-anchor="middle" fill="#212529">5</text>
+<rect x="712" y="437" width="52" height="29" rx="0" fill="#e03131" stroke="#e03131" stroke-width="1"/>
+<text x="738" y="456" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="700">Miss</text>
+<rect x="712" y="466" width="52" height="29" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="738" y="485" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<text x="790" y="358" font-size="15" text-anchor="start" fill="#e03131" font-weight="700">적중 2회</text>
+<text x="790" y="382" font-size="15" text-anchor="start" fill="#e03131" font-weight="700">실패 10회</text>
+<text x="790" y="406" font-size="15" text-anchor="start" fill="#e03131" font-weight="700">적중률 16.67%</text>
+<text x="480" y="535" font-size="13" text-anchor="middle" fill="#495057">LRU는 같은 접근에서 적중이 2회에서 4회로 늘어난다. LRU에서는 이 현상이 생기지 않는다.</text>
+</svg>

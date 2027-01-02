@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 606" width="940" height="606" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>XNOR 게이트</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">XNOR 게이트</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">두 입력이 같으면 출력이 1이다</text>
+<rect x="20" y="68" width="400" height="190" rx="10" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="440" y="68" width="480" height="190" rx="10" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="20" y="270" width="440" height="324" rx="10" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="476" y="270" width="444" height="324" rx="10" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="519.5,347 650,347" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="519.5,441 560,441 560,365 650,365" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="519.5,347 580,347 580,423 654.14,423" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="519.5,441 654.14,441" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="696,356 742,356 742,385 774.14,385" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="705,432 742,432 742,403 774.14,403" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="34" y="90" font-size="14" text-anchor="start" fill="#868e96" font-weight="700">기호와 논리식</text>
+<path d="M150 101 H175.9 Q207.72 101 224 128 Q207.72 155 175.9 155 H150 Q167.76 128 150 101 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M143 101 Q160.76 128 143 155" fill="none" stroke="#212529" stroke-width="1.7"/>
+<circle cx="228.5" cy="128" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="104,114.5 149.66,114.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="96" y="119.5" font-size="15" text-anchor="end" fill="#1c7ed6" font-weight="700">A</text>
+<polyline points="104,141.5 149.66,141.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="96" y="146.5" font-size="15" text-anchor="end" fill="#1c7ed6" font-weight="700">B</text>
+<polyline points="233,128 276,128" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="284" y="133" font-size="15" text-anchor="start" fill="#e03131" font-weight="700">Q</text>
+<text x="220" y="186" font-size="18" text-anchor="middle" fill="#e03131" font-weight="700">Q = <tspan text-decoration="overline">A⊕B</tspan> = A·B + <tspan text-decoration="overline">A</tspan>·<tspan text-decoration="overline">B</tspan></text>
+<path d="M112 210 H128.1 Q147.88 210 158 226 Q147.88 242 128.1 242 H112 Q123.04 226 112 210 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M105 210 Q116.04 226 105 242" fill="none" stroke="#212529" stroke-width="1.7"/>
+<polygon points="192,213 192,239 220,226" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="224.5" cy="226" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="158,226 192,226" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="88,218 109.14,218" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="88,234 109.14,234" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="229,226 253,226" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="269" y="230" font-size="12" text-anchor="start" fill="#212529">XOR 출력을 NOT으로 반전</text>
+<text x="454" y="90" font-size="14" text-anchor="start" fill="#868e96" font-weight="700">진리표</text>
+<rect x="452" y="106" width="48" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="476" y="124.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A</text>
+<rect x="500" y="106" width="48" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="524" y="124.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">B</text>
+<rect x="548" y="106" width="48" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="572" y="124.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">Q</text>
+<rect x="452" y="134" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="476" y="152.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="500" y="134" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="524" y="152.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="548" y="134" width="48" height="28" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="572" y="152.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<rect x="452" y="162" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="476" y="180.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="500" y="162" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="524" y="180.5" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="548" y="162" width="48" height="28" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="572" y="180.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">0</text>
+<rect x="452" y="190" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="476" y="208.5" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="500" y="190" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="524" y="208.5" font-size="12.5" text-anchor="middle" fill="#212529">0</text>
+<rect x="548" y="190" width="48" height="28" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="572" y="208.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">0</text>
+<rect x="452" y="218" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="476" y="236.5" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="500" y="218" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="524" y="236.5" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="548" y="218" width="48" height="28" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="572" y="236.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<rect x="606" y="106" width="48" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="630" y="124.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A</text>
+<rect x="654" y="106" width="48" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="678" y="124.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">B</text>
+<rect x="702" y="106" width="48" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="726" y="124.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">Q</text>
+<rect x="606" y="134" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="630" y="152.5" font-size="12.5" text-anchor="middle" fill="#212529">False</text>
+<rect x="654" y="134" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="678" y="152.5" font-size="12.5" text-anchor="middle" fill="#212529">False</text>
+<rect x="702" y="134" width="48" height="28" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="726" y="152.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">True</text>
+<rect x="606" y="162" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="630" y="180.5" font-size="12.5" text-anchor="middle" fill="#212529">False</text>
+<rect x="654" y="162" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="678" y="180.5" font-size="12.5" text-anchor="middle" fill="#212529">True</text>
+<rect x="702" y="162" width="48" height="28" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="726" y="180.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">False</text>
+<rect x="606" y="190" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="630" y="208.5" font-size="12.5" text-anchor="middle" fill="#212529">True</text>
+<rect x="654" y="190" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="678" y="208.5" font-size="12.5" text-anchor="middle" fill="#212529">False</text>
+<rect x="702" y="190" width="48" height="28" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="726" y="208.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">False</text>
+<rect x="606" y="218" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="630" y="236.5" font-size="12.5" text-anchor="middle" fill="#212529">True</text>
+<rect x="654" y="218" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="678" y="236.5" font-size="12.5" text-anchor="middle" fill="#212529">True</text>
+<rect x="702" y="218" width="48" height="28" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="726" y="236.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">True</text>
+<rect x="760" y="106" width="48" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="784" y="124.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A</text>
+<rect x="808" y="106" width="48" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="832" y="124.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">B</text>
+<rect x="856" y="106" width="48" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="880" y="124.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">Q</text>
+<rect x="760" y="134" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="784" y="152.5" font-size="12.5" text-anchor="middle" fill="#212529">Low</text>
+<rect x="808" y="134" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="832" y="152.5" font-size="12.5" text-anchor="middle" fill="#212529">Low</text>
+<rect x="856" y="134" width="48" height="28" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="880" y="152.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">High</text>
+<rect x="760" y="162" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="784" y="180.5" font-size="12.5" text-anchor="middle" fill="#212529">Low</text>
+<rect x="808" y="162" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="832" y="180.5" font-size="12.5" text-anchor="middle" fill="#212529">High</text>
+<rect x="856" y="162" width="48" height="28" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="880" y="180.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">Low</text>
+<rect x="760" y="190" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="784" y="208.5" font-size="12.5" text-anchor="middle" fill="#212529">High</text>
+<rect x="808" y="190" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="832" y="208.5" font-size="12.5" text-anchor="middle" fill="#212529">Low</text>
+<rect x="856" y="190" width="48" height="28" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="880" y="208.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">Low</text>
+<rect x="760" y="218" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="784" y="236.5" font-size="12.5" text-anchor="middle" fill="#212529">High</text>
+<rect x="808" y="218" width="48" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="832" y="236.5" font-size="12.5" text-anchor="middle" fill="#212529">High</text>
+<rect x="856" y="218" width="48" height="28" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="880" y="236.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">High</text>
+<text x="34" y="292" font-size="14" text-anchor="start" fill="#868e96" font-weight="700">IC 핀 배치</text>
+<path d="M46 336 H434 V520 H46 V441.0 A13 13 0 0 0 46 415.0 Z" fill="#fff" stroke="#212529" stroke-width="1.8"/>
+<rect x="63" y="520" width="30" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+<text x="78" y="535.32" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="63" y="314" width="30" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+<text x="78" y="329.32" font-size="12" text-anchor="middle" fill="#212529">14</text>
+<rect x="117" y="520" width="30" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+<text x="132" y="535.32" font-size="12" text-anchor="middle" fill="#212529">2</text>
+<rect x="117" y="314" width="30" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+<text x="132" y="329.32" font-size="12" text-anchor="middle" fill="#212529">13</text>
+<rect x="171" y="520" width="30" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+<text x="186" y="535.32" font-size="12" text-anchor="middle" fill="#212529">3</text>
+<rect x="171" y="314" width="30" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+<text x="186" y="329.32" font-size="12" text-anchor="middle" fill="#212529">12</text>
+<rect x="225" y="520" width="30" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+<text x="240" y="535.32" font-size="12" text-anchor="middle" fill="#212529">4</text>
+<rect x="225" y="314" width="30" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+<text x="240" y="329.32" font-size="12" text-anchor="middle" fill="#212529">11</text>
+<rect x="279" y="520" width="30" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+<text x="294" y="535.32" font-size="12" text-anchor="middle" fill="#212529">5</text>
+<rect x="279" y="314" width="30" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+<text x="294" y="329.32" font-size="12" text-anchor="middle" fill="#212529">10</text>
+<rect x="333" y="520" width="30" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+<text x="348" y="535.32" font-size="12" text-anchor="middle" fill="#212529">6</text>
+<rect x="333" y="314" width="30" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+<text x="348" y="329.32" font-size="12" text-anchor="middle" fill="#212529">9</text>
+<rect x="387" y="520" width="30" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+<text x="402" y="535.32" font-size="12" text-anchor="middle" fill="#212529">7</text>
+<rect x="387" y="314" width="30" height="22" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+<text x="402" y="329.32" font-size="12" text-anchor="middle" fill="#212529">8</text>
+<text x="78" y="308" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">Vcc</text>
+<text x="402" y="557" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">GND</text>
+<path d="M108 454 H122.7 Q140.76 454 150 470 Q140.76 486 122.7 486 H108 Q118.08 470 108 454 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M101 454 Q111.08 470 101 486" fill="none" stroke="#212529" stroke-width="1.7"/>
+<circle cx="154.5" cy="470" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="78,520 78,462 104.78,462" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="132,520 132,498 92,498 92,478 104.78,478" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="159,470 186,470 186,520" fill="none" stroke="#495057" stroke-width="1.5"/>
+<g transform="translate(636,0) scale(-1,1)">
+<path d="M318 454 H332.7 Q350.76 454 360 470 Q350.76 486 332.7 486 H318 Q328.08 470 318 454 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M311 454 Q321.08 470 311 486" fill="none" stroke="#212529" stroke-width="1.7"/>
+<circle cx="364.5" cy="470" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+</g>
+<polyline points="348,520 348,462 321.22,462" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="294,520 294,498 334,498 334,478 321.22,478" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="267,470 240,470 240,520" fill="none" stroke="#495057" stroke-width="1.5"/>
+<path d="M162 370 H176.7 Q194.76 370 204 386 Q194.76 402 176.7 402 H162 Q172.08 386 162 370 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M155 370 Q165.08 386 155 402" fill="none" stroke="#212529" stroke-width="1.7"/>
+<circle cx="208.5" cy="386" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="132,336 132,394 158.78,394" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="186,336 186,358 146,358 146,378 158.78,378" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="213,386 240,386 240,336" fill="none" stroke="#495057" stroke-width="1.5"/>
+<g transform="translate(744,0) scale(-1,1)">
+<path d="M372 370 H386.7 Q404.76 370 414 386 Q404.76 402 386.7 402 H372 Q382.08 386 372 370 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M365 370 Q375.08 386 365 402" fill="none" stroke="#212529" stroke-width="1.7"/>
+<circle cx="418.5" cy="386" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+</g>
+<polyline points="402,336 402,394 375.22,394" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="348,336 348,358 388,358 388,378 375.22,378" fill="none" stroke="#495057" stroke-width="1.5"/>
+<polyline points="321,386 294,386 294,336" fill="none" stroke="#495057" stroke-width="1.5"/>
+<text x="240" y="557" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">IC 74266 (2입력 XNOR 4개)</text>
+<text x="490" y="292" font-size="14" text-anchor="start" fill="#868e96" font-weight="700">기본 게이트로 만든 XNOR</text>
+<text x="508" y="351.5" font-size="14" text-anchor="end" fill="#1c7ed6" font-weight="700">A</text>
+<circle cx="516" cy="347" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<text x="508" y="445.5" font-size="14" text-anchor="end" fill="#1c7ed6" font-weight="700">B</text>
+<circle cx="516" cy="441" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<path d="M650 338 H678 A18 18 0 0 1 678 374 H650 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="560" cy="441" r="3.2" fill="#495057"/>
+<path d="M650 414 H666.1 Q685.88 414 696 432 Q685.88 450 666.1 450 H650 Q661.04 432 650 414 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="700.5" cy="432" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="580" cy="347" r="3.2" fill="#495057"/>
+<path d="M770 376 H786.1 Q805.88 376 816 394 Q805.88 412 786.1 412 H770 Q781.04 394 770 376 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="816,394 840,394" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="846" y="399" font-size="15" text-anchor="start" fill="#e03131" font-weight="700">Q</text>
+<text x="708" y="348" font-size="12.5" text-anchor="start" fill="#e03131" font-weight="700">A·B</text>
+<text x="712" y="452" font-size="12.5" text-anchor="start" fill="#e03131" font-weight="700"><tspan text-decoration="overline">A</tspan>·<tspan text-decoration="overline">B</tspan></text>
+<rect x="486" y="494" width="424" height="91.76" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="496" y="515.6" font-size="12" text-anchor="start" fill="#212529">A와 B가 모두 1이거나 모두 0일 때 Q가 1이므로 두 경우를 OR로 합친다.</text>
+<text x="496" y="535.04" font-size="12" text-anchor="start" fill="#212529"><tspan text-decoration="overline">A</tspan>·<tspan text-decoration="overline">B</tspan>는 드모르간의 법칙에 따라 NOR 게이트 하나로 만든다.</text>
+<text x="496" y="554.48" font-size="12" text-anchor="start" fill="#212529">74266은 3, 4, 10, 11번 핀이 출력이다.</text>
+<text x="496" y="573.92" font-size="12" text-anchor="start" fill="#212529">오픈 컬렉터 출력이라 풀업 저항이 필요하다.</text>
+</svg>

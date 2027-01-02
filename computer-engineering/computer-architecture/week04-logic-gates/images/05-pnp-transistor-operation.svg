@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 458" width="940" height="458" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>PNP 트랜지스터의 순방향 접합과 역방향 접합</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">PNP 트랜지스터의 순방향 접합과 역방향 접합</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">한쪽 접합은 순방향, 반대쪽 접합은 역방향으로 전원을 연결한다</text>
+<rect x="20" y="70" width="290" height="262" rx="10" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="325" y="70" width="290" height="262" rx="10" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="630" y="70" width="290" height="262" rx="10" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="34" y="92" font-size="14" text-anchor="start" fill="#868e96" font-weight="700">전원 구성</text>
+<rect x="55" y="150" width="100" height="70" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="105" y="142" font-size="11" text-anchor="middle" fill="#212529" font-weight="700">이미터</text>
+<text x="105" y="168" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">P</text>
+<rect x="155" y="150" width="20" height="70" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="165" y="142" font-size="11" text-anchor="middle" fill="#212529" font-weight="700">베이스</text>
+<text x="165" y="168" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">N</text>
+<rect x="175" y="150" width="100" height="70" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="225" y="142" font-size="11" text-anchor="middle" fill="#212529" font-weight="700">컬렉터</text>
+<text x="225" y="168" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">P</text>
+<polyline points="100,256 100,284" fill="none" stroke="#212529" stroke-width="2.2"/>
+<polyline points="110,262 110,278" fill="none" stroke="#212529" stroke-width="4"/>
+<text x="91" y="262" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">+</text>
+<text x="119" y="262" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">−</text>
+<text x="105" y="300" font-size="12" text-anchor="middle" fill="#212529">순방향</text>
+<polyline points="218,256 218,284" fill="none" stroke="#212529" stroke-width="2.2"/>
+<polyline points="228,262 228,278" fill="none" stroke="#212529" stroke-width="4"/>
+<text x="209" y="262" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">+</text>
+<text x="237" y="262" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">−</text>
+<text x="223" y="300" font-size="12" text-anchor="middle" fill="#212529">역방향</text>
+<polyline points="55,185 35,185 35,270 100,270" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="110,270 165,270 165,220" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="165,270 218,270" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="228,270 295,270 295,185 275,185" fill="none" stroke="#495057" stroke-width="1.6"/>
+<circle cx="165" cy="270" r="3.2" fill="#495057"/>
+<text x="339" y="92" font-size="14" text-anchor="start" fill="#868e96" font-weight="700">순방향 접합만 연결</text>
+<rect x="360" y="150" width="100" height="70" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="410" y="142" font-size="11" text-anchor="middle" fill="#212529" font-weight="700">이미터</text>
+<text x="410" y="168" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">P</text>
+<rect x="460" y="150" width="20" height="70" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="470" y="142" font-size="11" text-anchor="middle" fill="#212529" font-weight="700">베이스</text>
+<text x="470" y="168" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">N</text>
+<rect x="480" y="150" width="100" height="70" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="530" y="142" font-size="11" text-anchor="middle" fill="#212529" font-weight="700">컬렉터</text>
+<text x="530" y="168" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">P</text>
+<polyline points="405,256 405,284" fill="none" stroke="#212529" stroke-width="2.2"/>
+<polyline points="415,262 415,278" fill="none" stroke="#212529" stroke-width="4"/>
+<text x="396" y="262" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">+</text>
+<text x="424" y="262" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">−</text>
+<text x="410" y="300" font-size="12" text-anchor="middle" fill="#212529">순방향</text>
+<polyline points="523,256 523,284" fill="none" stroke="#212529" stroke-width="2.2"/>
+<polyline points="533,262 533,278" fill="none" stroke="#212529" stroke-width="4"/>
+<text x="514" y="262" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">+</text>
+<text x="542" y="262" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">−</text>
+<text x="528" y="300" font-size="12" text-anchor="middle" fill="#212529">역방향</text>
+<polyline points="360,185 340,185 340,270 405,270" fill="none" stroke="#e03131" stroke-width="2.6"/>
+<polyline points="415,270 470,270 470,220" fill="none" stroke="#e03131" stroke-width="2.2"/>
+<polyline points="470,270 523,270" fill="none" stroke="#495057" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polyline points="533,270 600,270 600,185 580,185" fill="none" stroke="#495057" stroke-width="1.6" stroke-dasharray="6 4"/>
+<circle cx="470" cy="270" r="3.2" fill="#495057"/>
+<polyline points="380,196 468,196" fill="none" stroke="#e03131" stroke-width="3" marker-end="url(#ae03131)"/>
+<text x="644" y="92" font-size="14" text-anchor="start" fill="#868e96" font-weight="700">양쪽 모두 연결</text>
+<rect x="665" y="150" width="100" height="70" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="715" y="142" font-size="11" text-anchor="middle" fill="#212529" font-weight="700">이미터</text>
+<text x="715" y="168" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">P</text>
+<rect x="765" y="150" width="20" height="70" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="775" y="142" font-size="11" text-anchor="middle" fill="#212529" font-weight="700">베이스</text>
+<text x="775" y="168" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">N</text>
+<rect x="785" y="150" width="100" height="70" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="835" y="142" font-size="11" text-anchor="middle" fill="#212529" font-weight="700">컬렉터</text>
+<text x="835" y="168" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">P</text>
+<polyline points="710,256 710,284" fill="none" stroke="#212529" stroke-width="2.2"/>
+<polyline points="720,262 720,278" fill="none" stroke="#212529" stroke-width="4"/>
+<text x="701" y="262" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">+</text>
+<text x="729" y="262" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">−</text>
+<text x="715" y="300" font-size="12" text-anchor="middle" fill="#212529">순방향</text>
+<polyline points="828,256 828,284" fill="none" stroke="#212529" stroke-width="2.2"/>
+<polyline points="838,262 838,278" fill="none" stroke="#212529" stroke-width="4"/>
+<text x="819" y="262" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">+</text>
+<text x="847" y="262" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">−</text>
+<text x="833" y="300" font-size="12" text-anchor="middle" fill="#212529">역방향</text>
+<polyline points="665,185 645,185 645,270 710,270" fill="none" stroke="#e03131" stroke-width="2.6"/>
+<polyline points="720,270 775,270 775,220" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="775,270 828,270" fill="none" stroke="#e03131" stroke-width="2.6"/>
+<polyline points="838,270 905,270 905,185 885,185" fill="none" stroke="#e03131" stroke-width="2.6"/>
+<circle cx="775" cy="270" r="3.2" fill="#495057"/>
+<polyline points="679,196 871,196" fill="none" stroke="#e03131" stroke-width="4" marker-end="url(#ae03131)"/>
+<text x="833" y="214" font-size="11" text-anchor="middle" fill="#e03131" font-weight="700">양공 이동</text>
+<rect x="20" y="344" width="900" height="84.5" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="30" y="363.125" font-size="12.5" text-anchor="start" fill="#212529">전원 구성: 이미터와 베이스 접합(p-n)은 순방향, 베이스와 컬렉터 접합(n-p)은 역방향으로 전원을 건다.</text>
+<text x="30" y="381.25" font-size="12.5" text-anchor="start" fill="#212529">순방향 접합만 연결: 이미터의 양공이 베이스로 넘어가 이미터에서 베이스로 전류가 흐른다.</text>
+<text x="30" y="399.375" font-size="12.5" text-anchor="start" fill="#212529">양쪽 모두 연결: 베이스가 매우 얇아 양공 대부분이 베이스를 지나 컬렉터까지 간다. 베이스로는 작은 전류만 흐른다.</text>
+<text x="30" y="417.5" font-size="12.5" text-anchor="start" fill="#212529">베이스의 작은 전류가 이미터와 컬렉터 사이의 큰 전류를 켜고 끄므로 트랜지스터는 스위치와 증폭기로 쓰인다.</text>
+</svg>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 480" width="940" height="480" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>빅 엔디언과 리틀 엔디언의 바이트 배치</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">빅 엔디언과 리틀 엔디언의 바이트 배치</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">32비트 정수 0x0A0B0C0D를 주소 a부터 4바이트에 저장한다</text>
+<rect x="390" y="84" width="40" height="40" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="410" y="109.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0A</text>
+<rect x="430" y="84" width="40" height="40" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="450" y="109.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0B</text>
+<rect x="470" y="84" width="40" height="40" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="490" y="109.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0C</text>
+<rect x="510" y="84" width="40" height="40" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="530" y="109.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0D</text>
+<text x="380" y="109" font-size="12.5" text-anchor="end" fill="#495057">최상위(MSB)</text>
+<text x="560" y="109" font-size="12.5" text-anchor="start" fill="#495057">최하위(LSB)</text>
+<text x="295" y="188" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">빅 엔디언(Big-Endian)</text>
+<rect x="250" y="200" width="90" height="40" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="295" y="225.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0A</text>
+<text x="240" y="225" font-size="13" text-anchor="end" fill="#495057">a</text>
+<rect x="250" y="240" width="90" height="40" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="295" y="265.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0B</text>
+<text x="240" y="265" font-size="13" text-anchor="end" fill="#495057">a+1</text>
+<rect x="250" y="280" width="90" height="40" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="295" y="305.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0C</text>
+<text x="240" y="305" font-size="13" text-anchor="end" fill="#495057">a+2</text>
+<rect x="250" y="320" width="90" height="40" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="295" y="345.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0D</text>
+<text x="240" y="345" font-size="13" text-anchor="end" fill="#495057">a+3</text>
+<text x="705" y="188" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">리틀 엔디언(Little-Endian)</text>
+<rect x="660" y="200" width="90" height="40" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="705" y="225.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0D</text>
+<text x="650" y="225" font-size="13" text-anchor="end" fill="#495057">a</text>
+<rect x="660" y="240" width="90" height="40" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="705" y="265.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0C</text>
+<text x="650" y="265" font-size="13" text-anchor="end" fill="#495057">a+1</text>
+<rect x="660" y="280" width="90" height="40" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="705" y="305.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0B</text>
+<text x="650" y="305" font-size="13" text-anchor="end" fill="#495057">a+2</text>
+<rect x="660" y="320" width="90" height="40" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="705" y="345.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">0A</text>
+<text x="650" y="345" font-size="13" text-anchor="end" fill="#495057">a+3</text>
+<polyline points="410,124 410,348" fill="none" stroke="#1c7ed6" stroke-width="1.7"/>
+<circle cx="410" cy="212" r="3" fill="#1c7ed6"/>
+<polyline points="410,212 340,212" fill="none" stroke="#1c7ed6" stroke-width="1.7" marker-end="url(#a1c7ed6)"/>
+<polyline points="410,348 618,348" fill="none" stroke="#1c7ed6" stroke-width="1.7" marker-end="url(#a1c7ed6)"/>
+<polyline points="450,124 450,308" fill="none" stroke="#2f9e44" stroke-width="1.7"/>
+<circle cx="450" cy="252" r="3" fill="#2f9e44"/>
+<polyline points="450,252 340,252" fill="none" stroke="#2f9e44" stroke-width="1.7" marker-end="url(#a2f9e44)"/>
+<polyline points="450,308 618,308" fill="none" stroke="#2f9e44" stroke-width="1.7" marker-end="url(#a2f9e44)"/>
+<polyline points="490,124 490,292" fill="none" stroke="#868e96" stroke-width="1.7"/>
+<circle cx="490" cy="268" r="3" fill="#868e96"/>
+<polyline points="490,292 340,292" fill="none" stroke="#868e96" stroke-width="1.7" marker-end="url(#a868e96)"/>
+<polyline points="490,268 618,268" fill="none" stroke="#868e96" stroke-width="1.7" marker-end="url(#a868e96)"/>
+<polyline points="530,124 530,332" fill="none" stroke="#e8590c" stroke-width="1.7"/>
+<circle cx="530" cy="228" r="3" fill="#e8590c"/>
+<polyline points="530,332 340,332" fill="none" stroke="#e8590c" stroke-width="1.7" marker-end="url(#ae8590c)"/>
+<polyline points="530,228 618,228" fill="none" stroke="#e8590c" stroke-width="1.7" marker-end="url(#ae8590c)"/>
+<text x="205" y="385" font-size="13" text-anchor="middle" fill="#212529">최상위 바이트부터 낮은 주소에 저장</text>
+<text x="205" y="407" font-size="12.5" text-anchor="middle" fill="#495057">PowerPC, SPARC, MIPS 등</text>
+<text x="705" y="385" font-size="13" text-anchor="middle" fill="#212529">최하위 바이트부터 낮은 주소에 저장</text>
+<text x="705" y="407" font-size="12.5" text-anchor="middle" fill="#495057">인텔 x86 계열</text>
+<text x="470" y="452" font-size="13" text-anchor="middle" fill="#212529">바이트의 순서만 바뀌고, 한 바이트 안의 비트 순서는 바뀌지 않는다</text>
+</svg>

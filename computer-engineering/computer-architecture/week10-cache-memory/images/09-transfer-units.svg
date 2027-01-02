@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>캐시와 데이터 전송 단위</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">캐시와 데이터 전송 단위</text>
+<text x="450" y="51" text-anchor="middle" font-size="12.5" fill="#495057">CPU와 캐시는 워드 단위, 캐시와 주기억장치는 블록 단위로 주고받는다</text>
+<rect x="100" y="90" width="400" height="34" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="300" y="112.4" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">CPU</text>
+<rect x="100" y="124" width="140" height="150" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="170" y="194.94" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">프로세서</text>
+<text x="170" y="213.14" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">(레지스터)</text>
+<rect x="360" y="124" width="140" height="150" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="430" y="204.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">캐시</text>
+<text x="490" y="264" font-size="12" text-anchor="end" fill="#495057">SRAM</text>
+<rect x="660" y="90" width="140" height="34" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="730" y="112.4" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">RAM</text>
+<rect x="660" y="124" width="140" height="150" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="730" y="204.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">주기억장치</text>
+<text x="790" y="264" font-size="12" text-anchor="end" fill="#495057">DRAM</text>
+<polyline points="240,202 360,202" fill="none" stroke="#e03131" stroke-width="2.2" marker-end="url(#ae03131)" marker-start="url(#ae03131)"/>
+<polyline points="500,193 660,193" fill="none" stroke="#e03131" stroke-width="2" marker-end="url(#ae03131)" marker-start="url(#ae03131)"/>
+<polyline points="500,202 660,202" fill="none" stroke="#e03131" stroke-width="2" marker-end="url(#ae03131)" marker-start="url(#ae03131)"/>
+<polyline points="500,211 660,211" fill="none" stroke="#e03131" stroke-width="2" marker-end="url(#ae03131)" marker-start="url(#ae03131)"/>
+<text x="300" y="170" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">워드(Word)</text>
+<text x="300" y="187.55" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">전송</text>
+<text x="300" y="228" font-size="13" text-anchor="middle" fill="#212529">빠름</text>
+<text x="580" y="160" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">블록(Block)</text>
+<text x="580" y="177.55" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">전송</text>
+<text x="580" y="236" font-size="13" text-anchor="middle" fill="#212529">느림</text>
+<text x="450" y="306" font-size="12.5" text-anchor="middle" fill="#495057">블록은 이웃한 여러 워드의 묶음이다. 한 번 가져오면 이웃 워드도 캐시에 들어온다.</text>
+</svg>

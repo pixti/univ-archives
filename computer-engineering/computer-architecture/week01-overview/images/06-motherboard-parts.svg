@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>메인보드의 구성</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">메인보드의 구성</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">소켓과 슬롯에 부품을 꽂고 노스브리지와 사우스브리지가 신호를 중계한다</text>
+<rect x="25" y="80" width="500" height="455" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="40" y="95" width="110" height="62" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="95" y="130.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">외부 연결 단자</text>
+<rect x="40" y="165" width="110" height="26" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="95" y="182.32" font-size="12" text-anchor="middle" fill="#212529">PS/2</text>
+<rect x="40" y="195" width="110" height="26" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="95" y="212.32" font-size="12" text-anchor="middle" fill="#212529">시리얼 · 패러렐</text>
+<rect x="40" y="225" width="110" height="26" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="95" y="242.32" font-size="12" text-anchor="middle" fill="#212529">USB · 이더넷</text>
+<rect x="40" y="255" width="110" height="26" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="95" y="272.32" font-size="12" text-anchor="middle" fill="#212529">오디오</text>
+<rect x="185" y="105" width="140" height="120" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="205" y="122" width="100" height="86" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="255" y="169.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">① CPU 소켓</text>
+<ellipse cx="178" cy="98" rx="6" ry="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.4"/>
+<ellipse cx="332" cy="98" rx="6" ry="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.4"/>
+<ellipse cx="178" cy="232" rx="6" ry="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.4"/>
+<ellipse cx="332" cy="232" rx="6" ry="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.4"/>
+<text x="255" y="252" font-size="12" text-anchor="middle" fill="#212529">② 쿨러 고정 구멍 (4곳)</text>
+<rect x="362" y="105" width="22" height="180" rx="3" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<rect x="392" y="105" width="22" height="180" rx="3" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="388" y="302" font-size="12" text-anchor="middle" fill="#7048e8" font-weight="700">③ DRAM 슬롯 ×2</text>
+<rect x="440" y="105" width="68" height="110" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="474" y="149.418" font-size="11.3" text-anchor="middle" fill="#212529">④ ATX</text>
+<text x="474" y="164.108" font-size="11.3" text-anchor="middle" fill="#212529">전원 커넥터</text>
+<text x="474" y="178.798" font-size="11.3" text-anchor="middle" fill="#212529">(20핀)</text>
+<rect x="440" y="235" width="68" height="50" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="474" y="256.52" font-size="12" text-anchor="middle" fill="#212529">⑤ IDE</text>
+<text x="474" y="272.12" font-size="12" text-anchor="middle" fill="#212529">커넥터 ×2</text>
+<rect x="200" y="275" width="110" height="58" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="255" y="300.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">⑥ 노스브리지</text>
+<text x="255" y="317.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">(방열판)</text>
+<rect x="385" y="345" width="120" height="54" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="445" y="376.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">⑦ 사우스브리지</text>
+<rect x="45" y="350" width="250" height="20" rx="6" fill="#495057" stroke="#495057" stroke-width="1.5"/>
+<text x="170" y="364.32" font-size="12" text-anchor="middle" fill="#fff">⑧ AGP 슬롯</text>
+<rect x="45" y="382" width="270" height="19" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="180" y="395.82" font-size="12" text-anchor="middle" fill="#212529">⑨ PCI 슬롯 ×5</text>
+<rect x="45" y="410" width="270" height="19" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="45" y="438" width="270" height="19" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="45" y="466" width="270" height="19" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="45" y="494" width="270" height="19" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<ellipse cx="445" cy="465" rx="34" ry="34" fill="#f1f3f5" stroke="#868e96" stroke-width="1.4"/>
+<text x="445" y="461.52" font-size="12" text-anchor="middle" fill="#212529">⑩ CMOS</text>
+<text x="445" y="477.12" font-size="12" text-anchor="middle" fill="#212529">배터리</text>
+<rect x="540" y="90" width="130" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="605" y="110.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">부품</text>
+<rect x="670" y="90" width="275" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="807.5" y="110.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">역할</text>
+<rect x="540" y="122" width="130" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="605" y="142.32" font-size="12" text-anchor="middle" fill="#212529">① CPU 소켓</text>
+<rect x="670" y="122" width="275" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="807.5" y="142.32" font-size="12" text-anchor="middle" fill="#212529">CPU를 장착하는 자리</text>
+<rect x="540" y="154" width="130" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="605" y="174.32" font-size="12" text-anchor="middle" fill="#212529">② 쿨러 고정 구멍</text>
+<rect x="670" y="154" width="275" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="807.5" y="174.32" font-size="12" text-anchor="middle" fill="#212529">CPU 팬과 방열판을 고정</text>
+<rect x="540" y="186" width="130" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="605" y="206.32" font-size="12" text-anchor="middle" fill="#212529">③ DRAM 슬롯</text>
+<rect x="670" y="186" width="275" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="807.5" y="206.32" font-size="12" text-anchor="middle" fill="#212529">주기억장치(RAM)를 장착</text>
+<rect x="540" y="218" width="130" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="605" y="238.32" font-size="12" text-anchor="middle" fill="#212529">④ ATX 전원 커넥터</text>
+<rect x="670" y="218" width="275" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="807.5" y="238.32" font-size="12" text-anchor="middle" fill="#212529">파워서플라이의 직류 전원을 받음</text>
+<rect x="540" y="250" width="130" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="605" y="270.32" font-size="12" text-anchor="middle" fill="#212529">⑤ IDE 커넥터</text>
+<rect x="670" y="250" width="275" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="807.5" y="270.32" font-size="12" text-anchor="middle" fill="#212529">HDD · ODD를 병렬 방식으로 연결</text>
+<rect x="540" y="282" width="130" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="605" y="302.32" font-size="12" text-anchor="middle" fill="#212529">⑥ 노스브리지</text>
+<rect x="670" y="282" width="275" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="807.5" y="302.32" font-size="12" text-anchor="middle" fill="#212529">CPU, RAM, 그래픽 등 고속 장치를 중계</text>
+<rect x="540" y="314" width="130" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="605" y="334.32" font-size="12" text-anchor="middle" fill="#212529">⑦ 사우스브리지</text>
+<rect x="670" y="314" width="275" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="807.5" y="334.32" font-size="12" text-anchor="middle" fill="#212529">저장장치, USB, PCI 등 저속 장치를 중계</text>
+<rect x="540" y="346" width="130" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="605" y="366.32" font-size="12" text-anchor="middle" fill="#212529">⑧ AGP 슬롯</text>
+<rect x="670" y="346" width="275" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="807.5" y="366.32" font-size="12" text-anchor="middle" fill="#212529">그래픽카드 전용 슬롯</text>
+<rect x="540" y="378" width="130" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="605" y="398.32" font-size="12" text-anchor="middle" fill="#212529">⑨ PCI 슬롯</text>
+<rect x="670" y="378" width="275" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="807.5" y="398.32" font-size="12" text-anchor="middle" fill="#212529">사운드카드 · 랜카드 등 확장 카드용</text>
+<rect x="540" y="410" width="130" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="605" y="430.32" font-size="12" text-anchor="middle" fill="#212529">⑩ CMOS 배터리</text>
+<rect x="670" y="410" width="275" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="807.5" y="430.32" font-size="12" text-anchor="middle" fill="#212529">전원이 꺼져도 BIOS 설정과 시계를 유지</text>
+<rect x="540" y="442" width="130" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="605" y="462.32" font-size="12" text-anchor="middle" fill="#212529">외부 연결 단자</text>
+<rect x="670" y="442" width="275" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="807.5" y="462.221" font-size="11.7" text-anchor="middle" fill="#212529">PS/2, 시리얼, 패러렐, USB(6), 이더넷, 오디오(3)</text>
+<rect x="540" y="482" width="405" height="46.8" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="550" y="500.6" font-size="12" text-anchor="start" fill="#212529">최근 메인보드는 노스브리지 기능이 CPU에 통합되고,</text>
+<text x="550" y="518" font-size="12" text-anchor="start" fill="#212529">AGP는 PCI Express로, IDE는 SATA로 대체되었다.</text>
+</svg>

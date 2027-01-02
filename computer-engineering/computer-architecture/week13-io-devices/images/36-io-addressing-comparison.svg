@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 350" width="940" height="350" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>입출력 주소 지정 방식의 비교</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">입출력 주소 지정 방식의 비교</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">주소 공간을 함께 쓰는지, 명령어를 함께 쓰는지가 핵심 차이이다</text>
+<rect x="20" y="76" width="120" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="80" y="96.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">구분</text>
+<rect x="140" y="76" width="390" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="335" y="96.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">메모리 사상 입출력</text>
+<rect x="530" y="76" width="390" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="725" y="96.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">분리형 입출력</text>
+<rect x="20" y="108" width="120" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="128.68" font-size="13" text-anchor="middle" fill="#212529">다른 이름</text>
+<rect x="140" y="108" width="390" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="335" y="128.68" font-size="13" text-anchor="middle" fill="#212529">Memory-mapped I/O</text>
+<rect x="530" y="108" width="390" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="725" y="128.68" font-size="13" text-anchor="middle" fill="#212529">Isolated I/O, I/O-mapped, Port-mapped I/O</text>
+<rect x="20" y="140" width="120" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="160.68" font-size="13" text-anchor="middle" fill="#212529">주소 공간</text>
+<rect x="140" y="140" width="390" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="335" y="160.68" font-size="13" text-anchor="middle" fill="#212529">주기억장치와 공유 (일부를 장치에 할당)</text>
+<rect x="530" y="140" width="390" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="725" y="160.68" font-size="13" text-anchor="middle" fill="#212529">입출력장치 고유의 주소 공간</text>
+<rect x="20" y="172" width="120" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="192.68" font-size="13" text-anchor="middle" fill="#212529">명령어</text>
+<rect x="140" y="172" width="390" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="335" y="192.68" font-size="13" text-anchor="middle" fill="#212529">메모리 명령어 사용 (LOAD, STORE)</text>
+<rect x="530" y="172" width="390" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="725" y="192.68" font-size="13" text-anchor="middle" fill="#212529">별도 입출력 명령어 사용 (IN, OUT)</text>
+<rect x="20" y="204" width="120" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="224.68" font-size="13" text-anchor="middle" fill="#212529">제어 신호</text>
+<rect x="140" y="204" width="390" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="335" y="224.68" font-size="13" text-anchor="middle" fill="#212529">메모리 읽기/쓰기 신호를 함께 사용</text>
+<rect x="530" y="204" width="390" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="725" y="224.68" font-size="13" text-anchor="middle" fill="#212529">입출력 읽기/쓰기 신호를 따로 사용</text>
+<rect x="20" y="236" width="120" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="256.68" font-size="13" text-anchor="middle" fill="#212529">장점</text>
+<rect x="140" y="236" width="390" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="335" y="256.68" font-size="13" text-anchor="middle" fill="#212529">명령어 수가 적고 프로그래밍이 쉽다</text>
+<rect x="530" y="236" width="390" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="725" y="256.68" font-size="13" text-anchor="middle" fill="#212529">주기억장치 주소 공간을 모두 쓸 수 있다</text>
+<rect x="20" y="268" width="120" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="288.68" font-size="13" text-anchor="middle" fill="#212529">단점</text>
+<rect x="140" y="268" width="390" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="335" y="288.68" font-size="13" text-anchor="middle" fill="#212529">주기억장치로 쓸 주소 공간이 줄어든다</text>
+<rect x="530" y="268" width="390" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="725" y="288.68" font-size="13" text-anchor="middle" fill="#212529">CPU 설계와 프로그래밍이 복잡하다</text>
+<rect x="20" y="300" width="120" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="80" y="320.68" font-size="13" text-anchor="middle" fill="#212529">예</text>
+<rect x="140" y="300" width="390" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="335" y="320.68" font-size="13" text-anchor="middle" fill="#212529">ARM, RISC-V</text>
+<rect x="530" y="300" width="390" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="725" y="320.68" font-size="13" text-anchor="middle" fill="#212529">x86의 IN, OUT 명령어</text>
+</svg>

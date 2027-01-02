@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>프로그램 상태 레지스터(PSW)와 플래그</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">프로그램 상태 레지스터(PSW)와 플래그</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">인텔 8086의 16비트 상태 워드이며, 비트마다 연산 결과나 CPU 동작 상태를 나타낸다</text>
+<text x="70" y="121" font-size="12.5" text-anchor="end" fill="#495057">비트</text>
+<rect x="80" y="86" width="52" height="24" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="106" y="102.32" font-size="12" text-anchor="middle" fill="#212529">15</text>
+<rect x="80" y="110" width="52" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="132" y="86" width="52" height="24" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="158" y="102.32" font-size="12" text-anchor="middle" fill="#212529">14</text>
+<rect x="132" y="110" width="52" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="184" y="86" width="52" height="24" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="210" y="102.32" font-size="12" text-anchor="middle" fill="#212529">13</text>
+<rect x="184" y="110" width="52" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="236" y="86" width="52" height="24" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="262" y="102.32" font-size="12" text-anchor="middle" fill="#212529">12</text>
+<rect x="236" y="110" width="52" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="288" y="86" width="52" height="24" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="314" y="102.32" font-size="12" text-anchor="middle" fill="#212529">11</text>
+<rect x="288" y="110" width="52" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="314" y="131.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">O</text>
+<rect x="340" y="86" width="52" height="24" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="366" y="102.32" font-size="12" text-anchor="middle" fill="#212529">10</text>
+<rect x="340" y="110" width="52" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<text x="366" y="131.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">D</text>
+<rect x="392" y="86" width="52" height="24" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="418" y="102.32" font-size="12" text-anchor="middle" fill="#212529">9</text>
+<rect x="392" y="110" width="52" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<text x="418" y="131.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">I</text>
+<rect x="444" y="86" width="52" height="24" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="470" y="102.32" font-size="12" text-anchor="middle" fill="#212529">8</text>
+<rect x="444" y="110" width="52" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<text x="470" y="131.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">T</text>
+<rect x="496" y="86" width="52" height="24" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="522" y="102.32" font-size="12" text-anchor="middle" fill="#212529">7</text>
+<rect x="496" y="110" width="52" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="522" y="131.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">S</text>
+<rect x="548" y="86" width="52" height="24" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="574" y="102.32" font-size="12" text-anchor="middle" fill="#212529">6</text>
+<rect x="548" y="110" width="52" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="574" y="131.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">Z</text>
+<rect x="600" y="86" width="52" height="24" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="626" y="102.32" font-size="12" text-anchor="middle" fill="#212529">5</text>
+<rect x="600" y="110" width="52" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="652" y="86" width="52" height="24" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="678" y="102.32" font-size="12" text-anchor="middle" fill="#212529">4</text>
+<rect x="652" y="110" width="52" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="678" y="131.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">A</text>
+<rect x="704" y="86" width="52" height="24" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="730" y="102.32" font-size="12" text-anchor="middle" fill="#212529">3</text>
+<rect x="704" y="110" width="52" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="756" y="86" width="52" height="24" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="782" y="102.32" font-size="12" text-anchor="middle" fill="#212529">2</text>
+<rect x="756" y="110" width="52" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="782" y="131.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">P</text>
+<rect x="808" y="86" width="52" height="24" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="834" y="102.32" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="808" y="110" width="52" height="32" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="860" y="86" width="52" height="24" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="886" y="102.32" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="860" y="110" width="52" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="886" y="131.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">C</text>
+<text x="480" y="166" font-size="12.5" text-anchor="middle" fill="#495057">파랑: 연산 결과를 나타내는 상태 플래그, 주황: 동작을 정하는 제어 플래그, 빈칸: 사용하지 않는 비트</text>
+<rect x="20" y="184" width="100" height="33" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="70" y="205.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">기호</text>
+<rect x="120" y="184" width="200" height="33" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="220" y="205.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">이름</text>
+<rect x="320" y="184" width="620" height="33" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="630" y="205.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">참(1)이 되는 조건과 의미</text>
+<rect x="20" y="217" width="100" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="70" y="238.18" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">Z</text>
+<rect x="120" y="217" width="200" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="220" y="238.18" font-size="13" text-anchor="middle" fill="#212529">제로 플래그</text>
+<rect x="320" y="217" width="620" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="630" y="238.18" font-size="13" text-anchor="middle" fill="#212529">연산 결과가 0일 때</text>
+<rect x="20" y="250" width="100" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="70" y="271.18" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">C</text>
+<rect x="120" y="250" width="200" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="220" y="271.18" font-size="13" text-anchor="middle" fill="#212529">캐리 플래그</text>
+<rect x="320" y="250" width="620" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="630" y="271.18" font-size="13" text-anchor="middle" fill="#212529">부호 없는 수의 연산 결과가 비트 범위를 넘었을 때</text>
+<rect x="20" y="283" width="100" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="70" y="304.18" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">A</text>
+<rect x="120" y="283" width="200" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="220" y="304.18" font-size="13" text-anchor="middle" fill="#212529">보조 캐리 플래그</text>
+<rect x="320" y="283" width="620" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="630" y="304.18" font-size="13" text-anchor="middle" fill="#212529">하위 니블(4비트)에서 범위를 넘었을 때. 이진화 십진법(BCD) 연산에 쓴다</text>
+<rect x="20" y="316" width="100" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="70" y="337.18" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">V / O / W</text>
+<rect x="120" y="316" width="200" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="220" y="337.18" font-size="13" text-anchor="middle" fill="#212529">오버플로 플래그</text>
+<rect x="320" y="316" width="620" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="630" y="337.18" font-size="13" text-anchor="middle" fill="#212529">부호 있는 수의 연산 결과가 비트 범위를 넘었을 때</text>
+<rect x="20" y="349" width="100" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="70" y="370.18" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">N / S</text>
+<rect x="120" y="349" width="200" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="220" y="370.18" font-size="13" text-anchor="middle" fill="#212529">네거티브 / 사인 플래그</text>
+<rect x="320" y="349" width="620" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="630" y="370.18" font-size="13" text-anchor="middle" fill="#212529">연산 결과가 음수일 때</text>
+<rect x="20" y="382" width="100" height="33" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="70" y="403.18" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">I / E</text>
+<rect x="120" y="382" width="200" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="220" y="403.18" font-size="13" text-anchor="middle" fill="#212529">인터럽트 플래그</text>
+<rect x="320" y="382" width="620" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="630" y="403.18" font-size="13" text-anchor="middle" fill="#212529">1일 때만 인터럽트 요구를 허용한다. 보통 관리자 모드에서만 바꿀 수 있다</text>
+<rect x="20" y="415" width="100" height="33" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="70" y="436.18" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">P</text>
+<rect x="120" y="415" width="200" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="220" y="436.18" font-size="13" text-anchor="middle" fill="#212529">패리티 플래그</text>
+<rect x="320" y="415" width="620" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="630" y="436.18" font-size="13" text-anchor="middle" fill="#212529">연산 결과에서 1인 비트의 수가 짝수일 때</text>
+<rect x="20" y="448" width="100" height="33" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="70" y="469.18" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">D</text>
+<rect x="120" y="448" width="200" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="220" y="469.18" font-size="13" text-anchor="middle" fill="#212529">디렉션 플래그</text>
+<rect x="320" y="448" width="620" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="630" y="469.18" font-size="13" text-anchor="middle" fill="#212529">문자열 조작에서 1이면 주소 레지스터가 자동 감소, 0이면 자동 증가한다</text>
+<rect x="20" y="481" width="100" height="33" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="70" y="502.18" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">D / T</text>
+<rect x="120" y="481" width="200" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="220" y="502.18" font-size="13" text-anchor="middle" fill="#212529">디버그 / 트랩 플래그</text>
+<rect x="320" y="481" width="620" height="33" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="630" y="502.18" font-size="13" text-anchor="middle" fill="#212529">1이면 명령 하나를 실행할 때마다 인터럽트가 발생한다. 디버깅에 쓴다</text>
+<text x="480" y="540" font-size="12.5" text-anchor="middle" fill="#212529">C는 부호 없는 연산의 범위 초과, O는 부호 있는 연산의 범위 초과를 나타낸다</text>
+</svg>

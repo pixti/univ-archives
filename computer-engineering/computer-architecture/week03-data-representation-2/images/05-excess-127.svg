@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 370" width="920" height="370" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>초과(바이어스) 표기법</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="460" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">초과(바이어스) 표기법</text>
+<text x="460" y="51" text-anchor="middle" font-size="12.5" fill="#495057">표현할 값에 127을 더해 0 이상의 2진수로 저장한다</text>
+<rect x="30" y="85" width="120" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="90" y="106.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">실제 값</text>
+<rect x="150" y="85" width="110" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="205" y="106.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">+ 127</text>
+<rect x="260" y="85" width="170" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="345" y="106.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">저장하는 8비트</text>
+<rect x="30" y="117" width="120" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="138.04" font-size="14" text-anchor="middle" fill="#212529">+128</text>
+<rect x="150" y="117" width="110" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="205" y="138.04" font-size="14" text-anchor="middle" fill="#212529">255</text>
+<rect x="260" y="117" width="170" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="345" y="138.04" font-size="14" text-anchor="middle" fill="#212529">1111 1111</text>
+<rect x="30" y="149" width="120" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="170.04" font-size="14" text-anchor="middle" fill="#212529">+1</text>
+<rect x="150" y="149" width="110" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="205" y="170.04" font-size="14" text-anchor="middle" fill="#212529">128</text>
+<rect x="260" y="149" width="170" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="345" y="170.04" font-size="14" text-anchor="middle" fill="#212529">1000 0000</text>
+<rect x="30" y="181" width="120" height="32" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="202.04" font-size="14" text-anchor="middle" fill="#f08c00" font-weight="700">0</text>
+<rect x="150" y="181" width="110" height="32" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="205" y="202.04" font-size="14" text-anchor="middle" fill="#f08c00" font-weight="700">127</text>
+<rect x="260" y="181" width="170" height="32" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="345" y="202.04" font-size="14" text-anchor="middle" fill="#f08c00" font-weight="700">0111 1111</text>
+<rect x="30" y="213" width="120" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="234.04" font-size="14" text-anchor="middle" fill="#212529">-1</text>
+<rect x="150" y="213" width="110" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="205" y="234.04" font-size="14" text-anchor="middle" fill="#212529">126</text>
+<rect x="260" y="213" width="170" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="345" y="234.04" font-size="14" text-anchor="middle" fill="#212529">0111 1110</text>
+<rect x="30" y="245" width="120" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="90" y="266.04" font-size="14" text-anchor="middle" fill="#212529">-127</text>
+<rect x="150" y="245" width="110" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="205" y="266.04" font-size="14" text-anchor="middle" fill="#212529">0</text>
+<rect x="260" y="245" width="170" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="345" y="266.04" font-size="14" text-anchor="middle" fill="#212529">0000 0000</text>
+<rect x="470" y="85" width="420" height="87.4" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="480" y="104.65" font-size="13" text-anchor="start" fill="#212529">저장 값 = 실제 값 + 127</text>
+<text x="480" y="123.5" font-size="13" text-anchor="start" fill="#212529">실제 값 = 저장 값 - 127</text>
+<text x="480" y="142.35" font-size="13" text-anchor="start" fill="#212529">0은 0111 1111 하나뿐이다(0이 1개).</text>
+<text x="480" y="161.2" font-size="13" text-anchor="start" fill="#212529">음수도 부호 비트 없이 저장하므로 크기 비교가 쉽다.</text>
+<polyline points="70,320 850,320" fill="none" stroke="#212529" stroke-width="2"/>
+<polyline points="70,313 70,327" fill="none" stroke="#212529" stroke-width="2"/>
+<text x="70" y="304" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">실제 -127</text>
+<text x="70" y="347" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">저장 0</text>
+<polyline points="460,313 460,327" fill="none" stroke="#212529" stroke-width="2"/>
+<text x="460" y="304" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">실제 0</text>
+<text x="460" y="347" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">저장 127</text>
+<polyline points="850,313 850,327" fill="none" stroke="#212529" stroke-width="2"/>
+<text x="850" y="304" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">실제 128</text>
+<text x="850" y="347" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">저장 255</text>
+</svg>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 480" width="940" height="480" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>카르노 맵의 이웃 관계</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">카르노 맵의 이웃 관계</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">좌우 끝과 상하 끝도 서로 이웃한다</text>
+<polyline points="84,114 110,140" fill="none" stroke="#495057" stroke-width="1.2"/>
+<text x="106" y="125" font-size="12" text-anchor="start" fill="#1c7ed6" font-weight="700">CD</text>
+<text x="80" y="136" font-size="12" text-anchor="end" fill="#e8590c" font-weight="700">AB</text>
+<text x="150" y="133" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">00</text>
+<text x="230" y="133" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">01</text>
+<text x="310" y="133" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">11</text>
+<text x="390" y="133" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">10</text>
+<text x="102" y="172" font-size="12" text-anchor="end" fill="#e8590c" font-weight="700">00</text>
+<rect x="110" y="140" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="190" y="140" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="270" y="140" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="350" y="140" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="102" y="228" font-size="12" text-anchor="end" fill="#e8590c" font-weight="700">01</text>
+<rect x="110" y="196" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="190" y="196" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="270" y="196" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="350" y="196" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="102" y="284" font-size="12" text-anchor="end" fill="#e8590c" font-weight="700">11</text>
+<rect x="110" y="252" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="190" y="252" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="270" y="252" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="350" y="252" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="102" y="340" font-size="12" text-anchor="end" fill="#e8590c" font-weight="700">10</text>
+<rect x="110" y="308" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="190" y="308" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="270" y="308" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="350" y="308" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="270" y="92" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">좌우 이웃</text>
+<polyline points="164,176 216,176" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)" marker-start="url(#a1c7ed6)"/>
+<polyline points="244,176 296,176" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)" marker-start="url(#a1c7ed6)"/>
+<polyline points="324,176 376,176" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)" marker-start="url(#a1c7ed6)"/>
+<path d="M128 173 C140 146 400 146 412 173" fill="none" stroke="#e03131" stroke-width="1.6" marker-end="url(#ae03131)" marker-start="url(#ae03131)"/>
+<polyline points="164,232 216,232" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)" marker-start="url(#a1c7ed6)"/>
+<polyline points="244,232 296,232" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)" marker-start="url(#a1c7ed6)"/>
+<polyline points="324,232 376,232" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)" marker-start="url(#a1c7ed6)"/>
+<path d="M128 229 C140 202 400 202 412 229" fill="none" stroke="#e03131" stroke-width="1.6" marker-end="url(#ae03131)" marker-start="url(#ae03131)"/>
+<polyline points="164,288 216,288" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)" marker-start="url(#a1c7ed6)"/>
+<polyline points="244,288 296,288" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)" marker-start="url(#a1c7ed6)"/>
+<polyline points="324,288 376,288" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)" marker-start="url(#a1c7ed6)"/>
+<path d="M128 285 C140 258 400 258 412 285" fill="none" stroke="#e03131" stroke-width="1.6" marker-end="url(#ae03131)" marker-start="url(#ae03131)"/>
+<polyline points="164,344 216,344" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)" marker-start="url(#a1c7ed6)"/>
+<polyline points="244,344 296,344" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)" marker-start="url(#a1c7ed6)"/>
+<polyline points="324,344 376,344" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)" marker-start="url(#a1c7ed6)"/>
+<path d="M128 341 C140 314 400 314 412 341" fill="none" stroke="#e03131" stroke-width="1.6" marker-end="url(#ae03131)" marker-start="url(#ae03131)"/>
+<polyline points="544,114 570,140" fill="none" stroke="#495057" stroke-width="1.2"/>
+<text x="566" y="125" font-size="12" text-anchor="start" fill="#1c7ed6" font-weight="700">CD</text>
+<text x="540" y="136" font-size="12" text-anchor="end" fill="#e8590c" font-weight="700">AB</text>
+<text x="610" y="133" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">00</text>
+<text x="690" y="133" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">01</text>
+<text x="770" y="133" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">11</text>
+<text x="850" y="133" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">10</text>
+<text x="562" y="172" font-size="12" text-anchor="end" fill="#e8590c" font-weight="700">00</text>
+<rect x="570" y="140" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="650" y="140" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="730" y="140" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="810" y="140" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="562" y="228" font-size="12" text-anchor="end" fill="#e8590c" font-weight="700">01</text>
+<rect x="570" y="196" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="650" y="196" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="730" y="196" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="810" y="196" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="562" y="284" font-size="12" text-anchor="end" fill="#e8590c" font-weight="700">11</text>
+<rect x="570" y="252" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="650" y="252" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="730" y="252" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="810" y="252" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="562" y="340" font-size="12" text-anchor="end" fill="#e8590c" font-weight="700">10</text>
+<rect x="570" y="308" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="650" y="308" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="730" y="308" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="810" y="308" width="80" height="56" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="730" y="92" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">상하 이웃</text>
+<polyline points="620,178 620,214" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)" marker-start="url(#a1c7ed6)"/>
+<polyline points="620,234 620,270" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)" marker-start="url(#a1c7ed6)"/>
+<polyline points="620,290 620,326" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)" marker-start="url(#a1c7ed6)"/>
+<path d="M606 154 C580 164 580 340 606 350" fill="none" stroke="#e03131" stroke-width="1.6" marker-end="url(#ae03131)" marker-start="url(#ae03131)"/>
+<polyline points="700,178 700,214" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)" marker-start="url(#a1c7ed6)"/>
+<polyline points="700,234 700,270" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)" marker-start="url(#a1c7ed6)"/>
+<polyline points="700,290 700,326" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)" marker-start="url(#a1c7ed6)"/>
+<path d="M686 154 C660 164 660 340 686 350" fill="none" stroke="#e03131" stroke-width="1.6" marker-end="url(#ae03131)" marker-start="url(#ae03131)"/>
+<polyline points="780,178 780,214" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)" marker-start="url(#a1c7ed6)"/>
+<polyline points="780,234 780,270" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)" marker-start="url(#a1c7ed6)"/>
+<polyline points="780,290 780,326" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)" marker-start="url(#a1c7ed6)"/>
+<path d="M766 154 C740 164 740 340 766 350" fill="none" stroke="#e03131" stroke-width="1.6" marker-end="url(#ae03131)" marker-start="url(#ae03131)"/>
+<polyline points="860,178 860,214" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)" marker-start="url(#a1c7ed6)"/>
+<polyline points="860,234 860,270" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)" marker-start="url(#a1c7ed6)"/>
+<polyline points="860,290 860,326" fill="none" stroke="#1c7ed6" stroke-width="1.6" marker-end="url(#a1c7ed6)" marker-start="url(#a1c7ed6)"/>
+<path d="M846 154 C820 164 820 340 846 350" fill="none" stroke="#e03131" stroke-width="1.6" marker-end="url(#ae03131)" marker-start="url(#ae03131)"/>
+<rect x="20" y="384" width="900" height="84.5" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="30" y="403.125" font-size="12.5" text-anchor="start" fill="#212529">1. 1인 칸을 2, 4, 8, 16개 단위의 직사각형으로 묶는다. 한 칸을 여러 묶음에 중복해서 쓸 수 있다.</text>
+<text x="30" y="421.25" font-size="12.5" text-anchor="start" fill="#212529">2. 묶음은 가능한 한 크게, 묶음 수는 가능한 한 적게 한다.</text>
+<text x="30" y="439.375" font-size="12.5" text-anchor="start" fill="#212529">3. 묶음 안에서 0과 1이 모두 나오는 변수는 지우고, 값이 일정한 변수만 남긴다.</text>
+<text x="30" y="457.5" font-size="12.5" text-anchor="start" fill="#212529">4. 묶음마다 얻은 항을 OR(+)로 연결한다.</text>
+</svg>

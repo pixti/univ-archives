@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 370" width="940" height="370" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>모뎀의 변조와 복조</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">모뎀의 변조와 복조</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">변조(Modulation)로 디지털을 아날로그로, 복조(Demodulation)로 아날로그를 디지털로 바꾼다</text>
+<polyline points="40,190 40,246" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="84,190 84,246" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="128,190 128,246" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="172,190 172,246" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="216,190 216,246" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="260,190 260,246" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="680,190 680,246" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="724,190 724,246" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="768,190 768,246" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="812,190 812,246" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="856,190 856,246" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="900,190 900,246" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<rect x="20" y="90" width="116" height="50" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="78" y="120.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">컴퓨터 A</text>
+<rect x="258" y="90" width="116" height="50" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="316" y="120.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">모뎀 (변조)</text>
+<rect x="566" y="90" width="116" height="50" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="624" y="120.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">모뎀 (복조)</text>
+<rect x="804" y="90" width="116" height="50" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="862" y="120.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">컴퓨터 B</text>
+<polyline points="136,115 256,115" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="374,115 564,115" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="682,115 802,115" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="197" y="104" font-size="12.5" text-anchor="middle" fill="#1c7ed6">디지털</text>
+<text x="470" y="104" font-size="12.5" text-anchor="middle" fill="#e03131">전화망 (아날로그)</text>
+<text x="743" y="104" font-size="12.5" text-anchor="middle" fill="#1c7ed6">디지털</text>
+<polyline points="40,196 84,196 84,240 128,240 128,196 172,196 172,196 216,196 216,240 260,240" fill="none" stroke="#1c7ed6" stroke-width="2.2"/>
+<text x="62" y="182" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="106" y="182" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="150" y="182" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="194" y="182" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="238" y="182" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<polyline points="680,196 724,196 724,240 768,240 768,196 812,196 812,196 856,196 856,240 900,240" fill="none" stroke="#1c7ed6" stroke-width="2.2"/>
+<text x="702" y="182" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="746" y="182" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="790" y="182" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="834" y="182" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="878" y="182" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<polyline points="360,218 361,206.106 362,197.988 363,196.224 364,201.374 365,211.802 366,224.198 367,234.626 368,239.776 369,238.012 370,229.894 371,218 372,206.106 373,197.988 374,196.224 375,201.374 376,211.802 377,224.198 378,234.626 379,239.776 380,238.012 381,229.894 382,218 383,206.106 384,197.988 385,196.224 386,201.374 387,211.802 388,224.198 389,234.626 390,239.776 391,238.012 392,229.894 393,218 394,206.106 395,197.988 396,196.224 397,201.374 398,211.802 399,224.198 400,234.626 401,239.776 402,238.012 403,229.894 404,218 405,211.802 406,206.106 407,201.374 408,197.988 409,196.224 410,196.224 411,197.988 412,201.374 413,206.106 414,211.802 415,218 416,224.198 417,229.894 418,234.626 419,238.012 420,239.776 421,239.776 422,238.012 423,234.626 424,229.894 425,224.198 426,218 427,211.802 428,206.106 429,201.374 430,197.988 431,196.224 432,196.224 433,197.988 434,201.374 435,206.106 436,211.802 437,218 438,224.198 439,229.894 440,234.626 441,238.012 442,239.776 443,239.776 444,238.012 445,234.626 446,229.894 447,224.198 448,218 449,206.106 450,197.988 451,196.224 452,201.374 453,211.802 454,224.198 455,234.626 456,239.776 457,238.012 458,229.894 459,218 460,206.106 461,197.988 462,196.224 463,201.374 464,211.802 465,224.198 466,234.626 467,239.776 468,238.012 469,229.894 470,218 471,206.106 472,197.988 473,196.224 474,201.374 475,211.802 476,224.198 477,234.626 478,239.776 479,238.012 480,229.894 481,218 482,206.106 483,197.988 484,196.224 485,201.374 486,211.802 487,224.198 488,234.626 489,239.776 490,238.012 491,229.894 492,218 493,206.106 494,197.988 495,196.224 496,201.374 497,211.802 498,224.198 499,234.626 500,239.776 501,238.012 502,229.894 503,218 504,206.106 505,197.988 506,196.224 507,201.374 508,211.802 509,224.198 510,234.626 511,239.776 512,238.012 513,229.894 514,218 515,206.106 516,197.988 517,196.224 518,201.374 519,211.802 520,224.198 521,234.626 522,239.776 523,238.012 524,229.894 525,218 526,206.106 527,197.988 528,196.224 529,201.374 530,211.802 531,224.198 532,234.626 533,239.776 534,238.012 535,229.894 536,218 537,211.802 538,206.106 539,201.374 540,197.988 541,196.224 542,196.224 543,197.988 544,201.374 545,206.106 546,211.802 547,218 548,224.198 549,229.894 550,234.626 551,238.012 552,239.776 553,239.776 554,238.012 555,234.626 556,229.894 557,224.198 558,218 559,211.802 560,206.106 561,201.374 562,197.988 563,196.224 564,196.224 565,197.988 566,201.374 567,206.106 568,211.802 569,218 570,224.198 571,229.894 572,234.626 573,238.012 574,239.776 575,239.776 576,238.012 577,234.626 578,229.894 579,224.198" fill="none" stroke="#e03131" stroke-width="1.8"/>
+<text x="382" y="182" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="426" y="182" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="470" y="182" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="514" y="182" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<text x="558" y="182" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<polyline points="360,188 360,248" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="404,188 404,248" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="448,188 448,248" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="492,188 492,248" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="536,188 536,248" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="580,188 580,248" fill="none" stroke="#868e96" stroke-width="0.6" stroke-dasharray="6 4"/>
+<polyline points="275,218 345,218" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="310" y="206" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">변조</text>
+<polyline points="595,218 665,218" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="630" y="206" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">복조</text>
+<text x="470" y="274" font-size="13" text-anchor="middle" fill="#212529">1은 높은 주파수, 0은 낮은 주파수로 보낸 예 (주파수 편이 변조)</text>
+<rect x="150" y="294" width="640" height="49.7" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="470" y="313.65" font-size="13" text-anchor="middle" fill="#212529">모뎀(Modem) = MOdulator + DEModulator</text>
+<text x="470" y="332.5" font-size="13" text-anchor="middle" fill="#212529">음성용으로 만든 전화망에 디지털 신호를 싣기 위한 아날로그 ↔ 디지털 변환 장치이다.</text>
+</svg>

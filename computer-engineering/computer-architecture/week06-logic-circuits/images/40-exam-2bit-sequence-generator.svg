@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 400" width="940" height="400" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>2비트 2진 시퀀스 생성기</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">2비트 2진 시퀀스 생성기</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">D 플립플롭 2개로 00 → 01 → 10 → 11을 반복한다</text>
+<rect x="20" y="76" width="560" height="250" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="130" y="130" width="80" height="100" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1.8"/>
+<text x="137" y="160" font-size="14" text-anchor="start" fill="#212529" font-weight="700">D</text>
+<polyline points="130,198 142,205 130,212" fill="none" stroke="#212529" stroke-width="1.6"/>
+<text x="203" y="160" font-size="14" text-anchor="end" fill="#212529" font-weight="700">Q</text>
+<text x="203" y="210" font-size="14" text-anchor="end" fill="#212529" font-weight="700"><tspan text-decoration="overline">Q</tspan></text>
+<text x="170" y="123" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">FF0</text>
+<rect x="400" y="130" width="80" height="100" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1.8"/>
+<text x="407" y="160" font-size="14" text-anchor="start" fill="#212529" font-weight="700">D</text>
+<polyline points="400,198 412,205 400,212" fill="none" stroke="#212529" stroke-width="1.6"/>
+<text x="473" y="160" font-size="14" text-anchor="end" fill="#212529" font-weight="700">Q</text>
+<text x="473" y="210" font-size="14" text-anchor="end" fill="#212529" font-weight="700"><tspan text-decoration="overline">Q</tspan></text>
+<text x="440" y="123" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">FF1</text>
+<circle cx="60" cy="285" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="51" y="290" font-size="14" text-anchor="end" fill="#212529" font-weight="700">CLK</text>
+<polyline points="60,285 375,285 375,205 400,205" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="110,285 110,205 130,205" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="210,205 235,205 235,105 105,105 105,155 130,155" fill="none" stroke="#495057" stroke-width="1.7"/>
+<path d="M310 147 H326.1 Q345.88 147 356 165 Q345.88 183 326.1 183 H310 Q321.04 165 310 147 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M303 147 Q314.04 165 303 183" fill="none" stroke="#212529" stroke-width="1.7"/>
+<polyline points="210,155 255,155 255,156 307.14,156" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="356,165 382,165 382,155 400,155" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="545" cy="255" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="554" y="260" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">Q0</text>
+<polyline points="270,156 270,255 530,255 545,255" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="505,155 505,98 285,98 285,174 307.14,174" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="545" cy="155" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="554" y="160" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">Q1</text>
+<polyline points="480,155 545,155" fill="none" stroke="#495057" stroke-width="1.7"/>
+<text x="610" y="97" font-size="13" text-anchor="start" fill="#212529" font-weight="700">현재 상태와 다음 상태</text>
+<rect x="610" y="104" width="44" height="26" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="632" y="121.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">Q1</text>
+<rect x="654" y="104" width="44" height="26" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="676" y="121.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">Q0</text>
+<rect x="698" y="104" width="44" height="26" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="720" y="121.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">D1</text>
+<rect x="742" y="104" width="44" height="26" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="764" y="121.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">D0</text>
+<rect x="610" y="130" width="44" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="632" y="147.32" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="654" y="130" width="44" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="676" y="147.32" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="698" y="130" width="44" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="720" y="147.32" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="742" y="130" width="44" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="764" y="147.32" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="610" y="156" width="44" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="632" y="173.32" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="654" y="156" width="44" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="676" y="173.32" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="698" y="156" width="44" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="720" y="173.32" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="742" y="156" width="44" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="764" y="173.32" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="610" y="182" width="44" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="632" y="199.32" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="654" y="182" width="44" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="676" y="199.32" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="698" y="182" width="44" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="720" y="199.32" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="742" y="182" width="44" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="764" y="199.32" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="610" y="208" width="44" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="632" y="225.32" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="654" y="208" width="44" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="676" y="225.32" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="698" y="208" width="44" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="720" y="225.32" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="742" y="208" width="44" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="764" y="225.32" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<ellipse cx="640" cy="275" rx="22" ry="22" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="640" y="280.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">00</text>
+<ellipse cx="745" cy="275" rx="22" ry="22" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="745" y="280.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">01</text>
+<ellipse cx="745" cy="350" rx="22" ry="22" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="745" y="355.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">10</text>
+<ellipse cx="640" cy="350" rx="22" ry="22" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.4"/>
+<text x="640" y="355.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">11</text>
+<polyline points="662,275 722,275" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="745,297 745,327" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="723,350 663,350" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="640,328 640,298" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="800" y="300" font-size="13.5" text-anchor="start" fill="#1c7ed6" font-weight="700">D0 = Q0'</text>
+<text x="800" y="324" font-size="13.5" text-anchor="start" fill="#1c7ed6" font-weight="700">D1 = Q1 ⊕ Q0</text>
+<text x="300" y="355" font-size="12.5" text-anchor="middle" fill="#212529">현재 상태가 다음 입력을 정하므로 클록마다 정해진 순서로 바뀐다. 2비트 동기식 카운터와 같다.</text>
+<circle cx="110" cy="285" r="3.2" fill="#495057"/>
+<circle cx="270" cy="156" r="3.2" fill="#495057"/>
+<circle cx="505" cy="155" r="3.2" fill="#495057"/>
+</svg>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 600" width="940" height="600" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>기록면 10개 디스크의 용량과 접근 시간</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">기록면 10개 디스크의 용량과 접근 시간</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">면당 600트랙, 트랙당 50섹터, 섹터 1KB, 갭 0.2KB, 5000rpm, 탐색 15ms</text>
+<rect x="40" y="76" width="240" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="160" y="93.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">항목</text>
+<rect x="280" y="76" width="400" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="480" y="93.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">계산</text>
+<rect x="680" y="76" width="220" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="790" y="93.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">값</text>
+<rect x="40" y="101" width="240" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="160" y="118.18" font-size="13" text-anchor="middle" fill="#212529">트랙 용량(총 / 유효)</text>
+<rect x="280" y="101" width="400" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="118.18" font-size="13" text-anchor="middle" fill="#212529">50 × 1.2KB / 50 × 1KB</text>
+<rect x="680" y="101" width="220" height="25" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="790" y="118.18" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">60KB / 50KB</text>
+<rect x="40" y="126" width="240" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="160" y="143.18" font-size="13" text-anchor="middle" fill="#212529">실린더 용량(총 / 유효)</text>
+<rect x="280" y="126" width="400" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="143.18" font-size="13" text-anchor="middle" fill="#212529">트랙 용량 × 10면</text>
+<rect x="680" y="126" width="220" height="25" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="790" y="143.18" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">600KB / 500KB</text>
+<rect x="40" y="151" width="240" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="160" y="168.18" font-size="13" text-anchor="middle" fill="#212529">디스크 용량(총 / 유효)</text>
+<rect x="280" y="151" width="400" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="168.18" font-size="13" text-anchor="middle" fill="#212529">실린더 용량 × 600</text>
+<rect x="680" y="151" width="220" height="25" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="790" y="168.18" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">360,000KB / 300,000KB</text>
+<rect x="40" y="176" width="240" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="160" y="193.18" font-size="13" text-anchor="middle" fill="#212529">1회전, 평균 회전 지연</text>
+<rect x="280" y="176" width="400" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="193.18" font-size="13" text-anchor="middle" fill="#212529">60,000ms ÷ 5000회, 그 절반</text>
+<rect x="680" y="176" width="220" height="25" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="790" y="193.18" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">12ms, 6ms</text>
+<rect x="40" y="201" width="240" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="160" y="218.18" font-size="13" text-anchor="middle" fill="#212529">전송 속도</text>
+<rect x="280" y="201" width="400" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="218.18" font-size="13" text-anchor="middle" fill="#212529">60KB ÷ 12ms</text>
+<rect x="680" y="201" width="220" height="25" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="790" y="218.18" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">5KB/ms</text>
+<rect x="40" y="226" width="240" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="160" y="243.18" font-size="13" text-anchor="middle" fill="#212529">섹터 전송(갭 제외 / 포함)</text>
+<rect x="280" y="226" width="400" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="243.18" font-size="13" text-anchor="middle" fill="#212529">1KB ÷ 5 / 1.2KB ÷ 5</text>
+<rect x="680" y="226" width="220" height="25" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="790" y="243.18" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">0.2ms / 0.24ms</text>
+<rect x="40" y="251" width="240" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="160" y="268.18" font-size="13" text-anchor="middle" fill="#212529">섹터 1개 접근</text>
+<rect x="280" y="251" width="400" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="480" y="268.18" font-size="13" text-anchor="middle" fill="#212529">15 + 6 + 0.2</text>
+<rect x="680" y="251" width="220" height="25" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="790" y="268.18" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">21.2ms</text>
+<text x="60" y="303" font-size="13.5" text-anchor="start" fill="#e03131" font-weight="700">임의 10블록: 10 × (15 + 6 + 0.2) = 10 × 21.2 = 212ms</text>
+<rect x="60" y="313" width="58.0189" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="118.019" y="313" width="23.2075" height="32" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="141.226" y="313" width="0.773585" height="32" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="0.6"/>
+<rect x="142" y="313" width="58.0189" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="200.019" y="313" width="23.2075" height="32" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="223.226" y="313" width="0.773585" height="32" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="0.6"/>
+<rect x="224" y="313" width="58.0189" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="282.019" y="313" width="23.2075" height="32" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="305.226" y="313" width="0.773585" height="32" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="0.6"/>
+<rect x="306" y="313" width="58.0189" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="364.019" y="313" width="23.2075" height="32" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="387.226" y="313" width="0.773585" height="32" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="0.6"/>
+<rect x="388" y="313" width="58.0189" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="446.019" y="313" width="23.2075" height="32" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="469.226" y="313" width="0.773585" height="32" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="0.6"/>
+<rect x="470" y="313" width="58.0189" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="528.019" y="313" width="23.2075" height="32" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="551.226" y="313" width="0.773585" height="32" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="0.6"/>
+<rect x="552" y="313" width="58.0189" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="610.019" y="313" width="23.2075" height="32" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="633.226" y="313" width="0.773585" height="32" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="0.6"/>
+<rect x="634" y="313" width="58.0189" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="692.019" y="313" width="23.2075" height="32" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="715.226" y="313" width="0.773585" height="32" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="0.6"/>
+<rect x="716" y="313" width="58.0189" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="774.019" y="313" width="23.2075" height="32" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="797.226" y="313" width="0.773585" height="32" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="0.6"/>
+<rect x="798" y="313" width="58.0189" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="856.019" y="313" width="23.2075" height="32" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="879.226" y="313" width="0.773585" height="32" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="0.6"/>
+<text x="60" y="369" font-size="12.5" text-anchor="start" fill="#212529">같은 눈금으로 그린 연속 10블록</text>
+<rect x="60" y="377" width="58.0189" height="24" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<rect x="118.019" y="377" width="23.2075" height="24" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="141.226" y="377" width="9.28302" height="24" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1"/>
+<polyline points="60,411 849.585,411" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<polyline points="60,407 60,415" fill="none" stroke="#495057" stroke-width="1.4"/>
+<text x="60" y="429" font-size="11.5" text-anchor="middle" fill="#495057">0</text>
+<polyline points="156.698,407 156.698,415" fill="none" stroke="#495057" stroke-width="1.4"/>
+<text x="156.698" y="429" font-size="11.5" text-anchor="middle" fill="#495057">25</text>
+<polyline points="253.396,407 253.396,415" fill="none" stroke="#495057" stroke-width="1.4"/>
+<text x="253.396" y="429" font-size="11.5" text-anchor="middle" fill="#495057">50</text>
+<polyline points="350.094,407 350.094,415" fill="none" stroke="#495057" stroke-width="1.4"/>
+<text x="350.094" y="429" font-size="11.5" text-anchor="middle" fill="#495057">75</text>
+<polyline points="446.792,407 446.792,415" fill="none" stroke="#495057" stroke-width="1.4"/>
+<text x="446.792" y="429" font-size="11.5" text-anchor="middle" fill="#495057">100</text>
+<polyline points="543.491,407 543.491,415" fill="none" stroke="#495057" stroke-width="1.4"/>
+<text x="543.491" y="429" font-size="11.5" text-anchor="middle" fill="#495057">125</text>
+<polyline points="640.189,407 640.189,415" fill="none" stroke="#495057" stroke-width="1.4"/>
+<text x="640.189" y="429" font-size="11.5" text-anchor="middle" fill="#495057">150</text>
+<polyline points="736.887,407 736.887,415" fill="none" stroke="#495057" stroke-width="1.4"/>
+<text x="736.887" y="429" font-size="11.5" text-anchor="middle" fill="#495057">175</text>
+<polyline points="833.585,407 833.585,415" fill="none" stroke="#495057" stroke-width="1.4"/>
+<text x="833.585" y="429" font-size="11.5" text-anchor="middle" fill="#495057">200</text>
+<text x="853.585" y="429" font-size="11.5" text-anchor="middle" fill="#495057">ms</text>
+<polyline points="60,453 880,453" fill="none" stroke="#ced4da" stroke-width="1"/>
+<text x="60" y="477" font-size="13" text-anchor="start" fill="#212529" font-weight="700">연속 접근 확대</text>
+<text x="60" y="504" font-size="13" text-anchor="start" fill="#e03131" font-weight="700">갭 포함: 15 + 6 + 10 × 0.24 = 23.4ms</text>
+<rect x="60" y="511" width="512.821" height="32" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="316.41" y="531.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">탐색 15</text>
+<rect x="572.821" y="511" width="205.128" height="32" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="675.385" y="531.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">회전 지연 6</text>
+<rect x="777.949" y="511" width="82.0513" height="32" rx="0" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="818.974" y="531.5" font-size="12.5" text-anchor="middle" fill="#fff" font-weight="700">전송 2.4</text>
+<rect x="40" y="557" width="860" height="30.125" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="50" y="576.125" font-size="12.5" text-anchor="start" fill="#212529">연속 10개는 섹터 사이의 갭도 헤드 밑을 지나가므로 0.24ms씩 센다. 임의 접근은 연속 접근의 약 9.1배 걸린다.</text>
+</svg>

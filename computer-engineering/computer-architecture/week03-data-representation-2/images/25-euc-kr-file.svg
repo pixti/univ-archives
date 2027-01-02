@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>완성형 한글의 저장</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="460" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">완성형 한글의 저장</text>
+<text x="460" y="51" text-anchor="middle" font-size="12.5" fill="#495057">한글 한 글자가 2바이트로 저장된다</text>
+<rect x="25" y="78" width="260" height="105" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="39" y="100" font-size="14" text-anchor="start" fill="#212529" font-weight="700">메모장</text>
+<text x="45" y="135" font-size="24" text-anchor="start" fill="#212529" font-weight="700">가나</text>
+<text x="45" y="168" font-size="13" text-anchor="start" fill="#495057">인코딩: ANSI (EUC-KR)</text>
+<polyline points="287,130 330,130" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<text x="340" y="92" font-size="13.5" text-anchor="start" fill="#212529" font-weight="700">저장된 바이트 (16진수와 2진수)</text>
+<rect x="340" y="103" width="95" height="36" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="387.5" y="126.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">B0</text>
+<text x="387.5" y="158.32" font-size="12" text-anchor="middle" fill="#495057">1011 0000</text>
+<rect x="435" y="103" width="95" height="36" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="482.5" y="126.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">A1</text>
+<text x="482.5" y="158.32" font-size="12" text-anchor="middle" fill="#495057">1010 0001</text>
+<polyline points="344,176 526,176" fill="none" stroke="#212529" stroke-width="2"/>
+<text x="435" y="197" font-size="17" text-anchor="middle" fill="#212529" font-weight="700">가</text>
+<text x="435" y="216" font-size="12.5" text-anchor="middle" fill="#495057">2바이트</text>
+<rect x="530" y="103" width="95" height="36" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="577.5" y="126.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">B3</text>
+<text x="577.5" y="158.32" font-size="12" text-anchor="middle" fill="#495057">1011 0011</text>
+<rect x="625" y="103" width="95" height="36" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="672.5" y="126.76" font-size="16" text-anchor="middle" fill="#212529" font-weight="700">AA</text>
+<text x="672.5" y="158.32" font-size="12" text-anchor="middle" fill="#495057">1010 1010</text>
+<polyline points="534,176 716,176" fill="none" stroke="#212529" stroke-width="2"/>
+<text x="625" y="197" font-size="17" text-anchor="middle" fill="#212529" font-weight="700">나</text>
+<text x="625" y="216" font-size="12.5" text-anchor="middle" fill="#495057">2바이트</text>
+<rect x="25" y="235" width="120" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="85" y="254.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">문자열</text>
+<rect x="145" y="235" width="140" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="215" y="254.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">인코딩</text>
+<rect x="285" y="235" width="120" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="345" y="254.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">파일 크기</text>
+<rect x="25" y="265" width="120" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="85" y="284.86" font-size="13.5" text-anchor="middle" fill="#212529">가나</text>
+<rect x="145" y="265" width="140" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="215" y="284.86" font-size="13.5" text-anchor="middle" fill="#212529">ANSI (EUC-KR)</text>
+<rect x="285" y="265" width="120" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="345" y="284.86" font-size="13.5" text-anchor="middle" fill="#212529">4바이트</text>
+<rect x="430" y="235" width="465" height="49.7" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="440" y="254.65" font-size="13" text-anchor="start" fill="#212529">가 = B0A1, 나 = B3AA (완성형 코드표의 값)</text>
+<text x="440" y="273.5" font-size="13" text-anchor="start" fill="#212529">각 바이트의 첫 비트가 1이어서 ASCII와 구분된다.</text>
+</svg>

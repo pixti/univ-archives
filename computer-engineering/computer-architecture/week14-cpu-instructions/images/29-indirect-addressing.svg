@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>간접(Indirect) 주소지정방식</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="460" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">간접(Indirect) 주소지정방식</text>
+<text x="460" y="51" text-anchor="middle" font-size="12.5" fill="#495057">EA = (A)</text>
+<rect x="20" y="80" width="123" height="41" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="81.5" y="105.18" font-size="13" text-anchor="middle" fill="#212529">OP code</text>
+<rect x="143" y="80" width="307.5" height="41" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="296.75" y="105.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Operand A</text>
+<text x="368.5" y="166.25" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">주기억장치</text>
+<rect x="296.75" y="172.25" width="143.5" height="41" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<rect x="296.75" y="213.25" width="143.5" height="41" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1"/>
+<text x="368.5" y="238.43" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">데이터의 주소</text>
+<rect x="296.75" y="254.25" width="143.5" height="41" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<rect x="296.75" y="295.25" width="143.5" height="41" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1"/>
+<text x="368.5" y="320.43" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">데이터</text>
+<rect x="296.75" y="336.25" width="143.5" height="41" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<polyline points="225,121 225,233.75 296.75,233.75" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<text x="278.3" y="223.5" font-size="14" text-anchor="middle" fill="#1c7ed6" font-weight="700">A</text>
+<polyline points="440.25,233.75 462.8,233.75 462.8,315.75 440.25,315.75" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<rect x="500" y="76" width="405" height="68.55" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="510" y="95.65" font-size="13" text-anchor="start" fill="#212529">정의</text>
+<text x="510" y="114.5" font-size="13" text-anchor="start" fill="#212529">오퍼랜드 필드는 EA를 저장한</text>
+<text x="510" y="133.35" font-size="13" text-anchor="start" fill="#212529">기억장치의 주소이다.</text>
+<rect x="500" y="156" width="405" height="68.55" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="510" y="175.65" font-size="13" text-anchor="start" fill="#212529">장점</text>
+<text x="510" y="194.5" font-size="13" text-anchor="start" fill="#212529">1워드가 n비트이면 2ⁿ개의 주소</text>
+<text x="510" y="213.35" font-size="13" text-anchor="start" fill="#212529">공간을 사용할 수 있다.</text>
+<rect x="500" y="236" width="405" height="68.55" rx="6" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="510" y="255.65" font-size="13" text-anchor="start" fill="#212529">단점</text>
+<text x="510" y="274.5" font-size="13" text-anchor="start" fill="#212529">주기억장치를 2번 접근해야 데이터를</text>
+<text x="510" y="293.35" font-size="13" text-anchor="start" fill="#212529">얻을 수 있어 느리다.</text>
+<rect x="500" y="318" width="405" height="40" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="702.5" y="342.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">A = 20, M[20] = 50, M[50] = 700 → 데이터 = 700</text>
+<text x="20" y="402" font-size="13" text-anchor="start" fill="#212529" font-weight="700">직접 / 간접 구분</text>
+<rect x="140" y="384" width="90" height="30" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="185" y="403.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">OP code</text>
+<rect x="230" y="384" width="70" height="30" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="265" y="403.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">mode</text>
+<rect x="300" y="384" width="180" height="30" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="390" y="403.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Operand A</text>
+<text x="500" y="404" font-size="13" text-anchor="start" fill="#212529">mode = 0이면 직접, mode = 1이면 간접 주소지정방식이다</text>
+</svg>

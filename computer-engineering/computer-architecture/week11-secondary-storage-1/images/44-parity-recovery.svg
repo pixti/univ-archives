@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>디스크 한 대가 고장 났을 때의 복구</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="460" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">디스크 한 대가 고장 났을 때의 복구</text>
+<text x="460" y="51" text-anchor="middle" font-size="12.5" fill="#495057">RAID 1은 복사본을 그대로 읽고, RAID 5는 남은 데이터와 패리티를 XOR하여 되살린다</text>
+<rect x="20" y="70" width="300" height="316" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="340" y="70" width="560" height="316" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="34" y="92" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">RAID 1</text>
+<text x="354" y="92" font-size="14" text-anchor="start" fill="#1c7ed6" font-weight="700">RAID 5</text>
+<path d="M66 115 V235 A42.0 9 0 0 0 150 235 V115" fill="#f8f9fa" fill-opacity="1" stroke="#868e96" stroke-width="1.5"/>
+<ellipse cx="108" cy="115" rx="42" ry="9" fill="#e9ecef" stroke="#868e96" stroke-width="1.5"/>
+<rect x="71" y="129" width="74" height="24" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="108" y="145.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A1</text>
+<rect x="71" y="156" width="74" height="24" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="108" y="172.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A2</text>
+<rect x="71" y="183" width="74" height="24" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="108" y="199.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A3</text>
+<rect x="71" y="210" width="74" height="24" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="108" y="226.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A4</text>
+<text x="108" y="261" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">디스크 1</text>
+<path d="M190 115 V235 A42.0 9 0 0 0 274 235 V115" fill="#f8f9fa" fill-opacity="1" stroke="#868e96" stroke-width="1.5"/>
+<ellipse cx="232" cy="115" rx="42" ry="9" fill="#e9ecef" stroke="#868e96" stroke-width="1.5"/>
+<rect x="195" y="129" width="74" height="24" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="232" y="145.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A1</text>
+<rect x="195" y="156" width="74" height="24" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="232" y="172.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A2</text>
+<rect x="195" y="183" width="74" height="24" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="232" y="199.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A3</text>
+<rect x="195" y="210" width="74" height="24" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="232" y="226.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A4</text>
+<text x="232" y="261" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">디스크 2</text>
+<polyline points="66,118 150,238" fill="none" stroke="#e03131" stroke-width="4"/>
+<polyline points="150,118 66,238" fill="none" stroke="#e03131" stroke-width="4"/>
+<text x="170" y="290" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">디스크 1 고장</text>
+<text x="170" y="314" font-size="12.5" text-anchor="middle" fill="#212529">디스크 2의 복사본으로 계속 서비스한다.</text>
+<text x="170" y="330.875" font-size="12.5" text-anchor="middle" fill="#212529">새 디스크를 넣고 그대로 복사한다.</text>
+<text x="170" y="347.75" font-size="12.5" text-anchor="middle" fill="#212529">계산이 없어 복구가 빠르다.</text>
+<path d="M372 115 V181 A50.0 9 0 0 0 472 181 V115" fill="#f8f9fa" fill-opacity="1" stroke="#868e96" stroke-width="1.5"/>
+<ellipse cx="422" cy="115" rx="50" ry="9" fill="#e9ecef" stroke="#868e96" stroke-width="1.5"/>
+<rect x="377" y="129" width="90" height="24" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="422" y="145.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A1</text>
+<rect x="377" y="156" width="90" height="24" rx="3" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="422" y="172.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">1011</text>
+<text x="422" y="207" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">디스크 1</text>
+<path d="M504 115 V181 A50.0 9 0 0 0 604 181 V115" fill="#f8f9fa" fill-opacity="1" stroke="#868e96" stroke-width="1.5"/>
+<ellipse cx="554" cy="115" rx="50" ry="9" fill="#e9ecef" stroke="#868e96" stroke-width="1.5"/>
+<rect x="509" y="129" width="90" height="24" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="554" y="145.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A2</text>
+<rect x="509" y="156" width="90" height="24" rx="3" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="554" y="172.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">0110</text>
+<text x="554" y="207" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">디스크 2</text>
+<path d="M636 115 V181 A50.0 9 0 0 0 736 181 V115" fill="#f8f9fa" fill-opacity="1" stroke="#868e96" stroke-width="1.5"/>
+<ellipse cx="686" cy="115" rx="50" ry="9" fill="#e9ecef" stroke="#868e96" stroke-width="1.5"/>
+<rect x="641" y="129" width="90" height="24" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="686" y="145.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">A3</text>
+<rect x="641" y="156" width="90" height="24" rx="3" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="686" y="172.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">1100</text>
+<text x="686" y="207" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">디스크 3</text>
+<path d="M768 115 V181 A50.0 9 0 0 0 868 181 V115" fill="#f8f9fa" fill-opacity="1" stroke="#868e96" stroke-width="1.5"/>
+<ellipse cx="818" cy="115" rx="50" ry="9" fill="#e9ecef" stroke="#868e96" stroke-width="1.5"/>
+<rect x="773" y="129" width="90" height="24" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.1"/>
+<text x="818" y="145.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">Apt</text>
+<rect x="773" y="156" width="90" height="24" rx="3" fill="#ffffff" stroke="#868e96" stroke-width="1.1"/>
+<text x="818" y="172.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">0001</text>
+<text x="818" y="207" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">디스크 4</text>
+<polyline points="504,118 604,188" fill="none" stroke="#e03131" stroke-width="4"/>
+<polyline points="604,118 504,188" fill="none" stroke="#e03131" stroke-width="4"/>
+<text x="620" y="226" font-size="13" text-anchor="middle" fill="#212529">기록할 때: Apt = A1 ⊕ A2 ⊕ A3 = 1011 ⊕ 0110 ⊕ 1100 = 0001</text>
+<text x="620" y="256" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">디스크 2 고장</text>
+<rect x="370" y="270" width="500" height="34" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="620" y="291.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">A2 = A1 ⊕ A3 ⊕ Apt = 1011 ⊕ 1100 ⊕ 0001 = 0110</text>
+<text x="620" y="328" font-size="12.5" text-anchor="middle" fill="#212529">고장 난 디스크의 데이터를 읽을 때마다 계산이 필요해 느려진다.</text>
+<text x="620" y="344.875" font-size="12.5" text-anchor="middle" fill="#212529">이 상태에서 하나가 더 고장 나면 데이터를 잃는다.</text>
+<text x="620" y="361.75" font-size="12.5" text-anchor="middle" fill="#212529">RAID 6은 여기서 하나가 더 고장 나도 견딘다.</text>
+</svg>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 440" width="940" height="440" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>자기 기록의 쓰기와 읽기</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">자기 기록의 쓰기와 읽기</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">쓰기는 전류로 자화 방향을 정하고, 읽기는 자화 방향의 변화를 저항 변화로 감지한다</text>
+<rect x="70" y="76" width="300" height="190" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="480" y="76" width="390" height="190" rx="10" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<rect x="60" y="290" width="100" height="46" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="73" y="318" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">S</text>
+<text x="147" y="318" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">N</text>
+<polyline points="86,313 134,313" fill="none" stroke="#e8590c" stroke-width="2.4" marker-end="url(#ae8590c)"/>
+<rect x="160" y="290" width="100" height="46" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="173" y="318" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">N</text>
+<text x="247" y="318" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">S</text>
+<polyline points="234,313 186,313" fill="none" stroke="#1c7ed6" stroke-width="2.4" marker-end="url(#a1c7ed6)"/>
+<rect x="260" y="290" width="100" height="46" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="273" y="318" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">S</text>
+<text x="347" y="318" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">N</text>
+<polyline points="286,313 334,313" fill="none" stroke="#e8590c" stroke-width="2.4" marker-end="url(#ae8590c)"/>
+<rect x="360" y="290" width="100" height="46" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="373" y="318" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">S</text>
+<text x="447" y="318" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">N</text>
+<polyline points="386,313 434,313" fill="none" stroke="#e8590c" stroke-width="2.4" marker-end="url(#ae8590c)"/>
+<rect x="460" y="290" width="100" height="46" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="473" y="318" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">N</text>
+<text x="547" y="318" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">S</text>
+<polyline points="534,313 486,313" fill="none" stroke="#1c7ed6" stroke-width="2.4" marker-end="url(#a1c7ed6)"/>
+<rect x="560" y="290" width="100" height="46" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="573" y="318" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">N</text>
+<text x="647" y="318" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">S</text>
+<polyline points="634,313 586,313" fill="none" stroke="#1c7ed6" stroke-width="2.4" marker-end="url(#a1c7ed6)"/>
+<rect x="660" y="290" width="100" height="46" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="673" y="318" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">S</text>
+<text x="747" y="318" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">N</text>
+<polyline points="686,313 734,313" fill="none" stroke="#e8590c" stroke-width="2.4" marker-end="url(#ae8590c)"/>
+<rect x="760" y="290" width="100" height="46" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="773" y="318" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">N</text>
+<text x="847" y="318" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">S</text>
+<polyline points="834,313 786,313" fill="none" stroke="#1c7ed6" stroke-width="2.4" marker-end="url(#a1c7ed6)"/>
+<rect x="60" y="336" width="800" height="16" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="470" y="372" font-size="12.5" text-anchor="middle" fill="#212529">기록 매체 (Recording medium): 자성층에 N-S 방향이 다른 작은 자석이 줄지어 있다</text>
+<polyline points="800,402 660,402" fill="none" stroke="#212529" stroke-width="2.2" marker-end="url(#a212529)"/>
+<text x="648" y="407" font-size="12.5" text-anchor="end" fill="#212529" font-weight="700">매체 이동 방향</text>
+<text x="60" y="407" font-size="12.5" text-anchor="start" fill="#212529">화살표: 자화 방향 (Magnetization)</text>
+<text x="84" y="98" font-size="14" text-anchor="start" fill="#2f9e44" font-weight="700">읽기 헤드</text>
+<rect x="140" y="140" width="34" height="110" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="196" y="140" width="30" height="110" rx="2" fill="#2f9e44" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="248" y="140" width="34" height="110" rx="2" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<polyline points="203,140 203,106" fill="none" stroke="#2f9e44" stroke-width="2"/>
+<polyline points="219,106 219,140" fill="none" stroke="#2f9e44" stroke-width="2" marker-end="url(#a2f9e44)"/>
+<text x="236" y="122" font-size="12" text-anchor="start" fill="#2f9e44">읽기 전류</text>
+<text x="290" y="165" font-size="12" text-anchor="start" fill="#212529" font-weight="700">차폐막</text>
+<text x="290" y="182" font-size="11.5" text-anchor="start" fill="#212529">(Shield)</text>
+<text x="134" y="165" font-size="12" text-anchor="end" fill="#2f9e44" font-weight="700">MR 센서</text>
+<text x="290" y="214" font-size="12" text-anchor="start" fill="#212529">주변 자기장</text>
+<text x="290" y="231" font-size="12" text-anchor="start" fill="#212529">차단</text>
+<polyline points="138,161 139,161" fill="none" stroke="#2f9e44" stroke-width="1"/>
+<text x="134" y="182" font-size="11.5" text-anchor="end" fill="#2f9e44">저항 변화</text>
+<text x="494" y="98" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">쓰기 헤드 (Inductive write element)</text>
+<path d="M560 250 V130 H740 V250 H676 V232 H706 V164 H594 V232 H646 V250 Z" fill="#ced4da" fill-opacity="1" stroke="#495057" stroke-width="1.5"/>
+<polyline points="614,168 622,126" fill="none" stroke="#e03131" stroke-width="2.4"/>
+<polyline points="632,168 640,126" fill="none" stroke="#e03131" stroke-width="2.4"/>
+<polyline points="650,168 658,126" fill="none" stroke="#e03131" stroke-width="2.4"/>
+<polyline points="668,168 676,126" fill="none" stroke="#e03131" stroke-width="2.4"/>
+<polyline points="686,168 694,126" fill="none" stroke="#e03131" stroke-width="2.4"/>
+<polyline points="694,126 694,110 800,110" fill="none" stroke="#e03131" stroke-width="2" marker-end="url(#ae03131)"/>
+<text x="806" y="114" font-size="12" text-anchor="start" fill="#e03131" font-weight="700">쓰기 전류</text>
+<text x="650" y="206" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">코일</text>
+<path d="M646 252 Q661 284 676 252" fill="none" fill-opacity="1" stroke="#e03131" stroke-width="1.8"/>
+<text x="752" y="214" font-size="12" text-anchor="start" fill="#212529">틈에서 나온</text>
+<text x="752" y="230.2" font-size="12" text-anchor="start" fill="#212529">자기장이 매체를</text>
+<text x="752" y="246.4" font-size="12" text-anchor="start" fill="#212529">한 방향으로 자화</text>
+</svg>

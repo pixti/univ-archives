@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 560" width="940" height="560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>80386 프로세서 내부 배치</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">80386 프로세서 내부 배치</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">캐시와 큐, 마이크로코드처럼 저장을 맡는 영역이 연산 회로와 함께 칩 안에 놓인다</text>
+<rect x="46.2" y="79.8" width="555.52" height="458.85" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="68.52" y="89.3" width="117.8" height="52.25" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="127.42" y="111.8" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">페이지 캐시</text>
+<text x="127.42" y="128.05" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">(Page Cache)</text>
+<rect x="195" y="103.55" width="150.04" height="71.25" rx="3" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="270.02" y="135.55" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">페이징 장치</text>
+<text x="270.02" y="151.8" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">(Paging Unit)</text>
+<rect x="353.72" y="103.55" width="229.4" height="101.65" rx="3" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="468.42" y="150.75" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">버스 인터페이스 장치</text>
+<text x="468.42" y="167" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">(Bus Interface Unit)</text>
+<rect x="78.44" y="181.45" width="266.6" height="37.05" rx="3" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="211.74" y="204.475" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">선인출 장치(Prefetch Unit)</text>
+<rect x="78.44" y="222.3" width="145.08" height="22.8" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="150.98" y="238.2" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">선인출 큐</text>
+<rect x="78.44" y="248.9" width="145.08" height="76" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="150.98" y="283.275" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">세그먼트</text>
+<text x="150.98" y="299.525" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">디스크립터 캐시</text>
+<rect x="229.72" y="248.9" width="111.6" height="115.9" rx="3" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="285.52" y="303.225" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">세그먼트</text>
+<text x="285.52" y="319.475" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">장치</text>
+<rect x="347.52" y="212.8" width="130.2" height="99.75" rx="3" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="412.62" y="259.05" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">명령어 해독 장치</text>
+<text x="412.62" y="275.3" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">(Decode Unit)</text>
+<rect x="483.92" y="212.8" width="102.92" height="76" rx="3" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="535.38" y="247.175" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">보호 검사</text>
+<text x="535.38" y="263.425" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">장치</text>
+<rect x="527.32" y="315.4" width="55.8" height="36.1" rx="3" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="555.22" y="337.95" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">클록</text>
+<rect x="347.52" y="364.8" width="99.2" height="39.9" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="397.12" y="389.25" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">명령어 큐</text>
+<rect x="78.44" y="328.7" width="145.08" height="205.2" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="150.98" y="419.55" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">ALU</text>
+<text x="150.98" y="435.8" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">배럴 시프터</text>
+<text x="150.98" y="452.05" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">32비트 레지스터 파일</text>
+<rect x="229.72" y="370.5" width="111.6" height="163.4" rx="3" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="285.52" y="448.575" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">데이터 장치</text>
+<text x="285.52" y="464.825" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">(Data Unit)</text>
+<rect x="347.52" y="410.4" width="99.2" height="123.5" rx="3" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="397.12" y="468.532" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">제어 장치</text>
+<text x="397.12" y="484.782" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">(Control Unit)</text>
+<rect x="452.92" y="383.8" width="133.92" height="150.1" rx="3" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="519.88" y="455.225" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">마이크로코드</text>
+<text x="519.88" y="471.475" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">(Microcode)</text>
+<rect x="650" y="110" width="26" height="26" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="688" y="128" font-size="13" text-anchor="start" fill="#212529">캐시·큐: 미리 가져온</text>
+<text x="688" y="145.55" font-size="13" text-anchor="start" fill="#212529">내용을 보관</text>
+<rect x="650" y="166" width="26" height="26" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="688" y="184" font-size="13" text-anchor="start" fill="#212529">연산기와 레지스터</text>
+<rect x="650" y="222" width="26" height="26" rx="3" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="688" y="240" font-size="13" text-anchor="start" fill="#212529">제어용 명령 저장(ROM)</text>
+<rect x="650" y="278" width="26" height="26" rx="3" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="688" y="296" font-size="13" text-anchor="start" fill="#212529">제어·주소 처리 회로</text>
+<rect x="650" y="334" width="26" height="26" rx="3" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="688" y="352" font-size="13" text-anchor="start" fill="#212529">클록 발생</text>
+<rect x="640" y="420" width="280" height="66.375" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="650" y="439.125" font-size="12.5" text-anchor="start" fill="#212529">80386의 페이지 캐시는 주소 변환</text>
+<text x="650" y="457.25" font-size="12.5" text-anchor="start" fill="#212529">결과를 보관하는 TLB이다. 명령어와</text>
+<text x="650" y="475.375" font-size="12.5" text-anchor="start" fill="#212529">데이터를 담는 캐시는 칩 밖에 두었다.</text>
+</svg>

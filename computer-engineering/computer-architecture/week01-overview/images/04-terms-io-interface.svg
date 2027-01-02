@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 609" width="960" height="609" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>하드웨어 용어: 입출력 · 통신 · 연결 규격</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">하드웨어 용어: 입출력 · 통신 · 연결 규격</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">사용자와 만나는 장치, 확장 카드, 장치를 잇는 슬롯과 포트</text>
+<text x="20" y="89" font-size="13" text-anchor="start" fill="#212529" font-weight="700">입력장치</text>
+<rect x="20" y="96" width="135" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="87.5" y="112.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">용어</text>
+<rect x="155" y="96" width="320" height="25" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="315" y="112.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">뜻</text>
+<rect x="20" y="121" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="87.5" y="137.82" font-size="12" text-anchor="middle" fill="#212529">키보드</text>
+<rect x="155" y="121" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="315" y="137.82" font-size="12" text-anchor="middle" fill="#212529">글자와 명령을 입력</text>
+<rect x="20" y="146" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="87.5" y="162.82" font-size="12" text-anchor="middle" fill="#212529">마우스</text>
+<rect x="155" y="146" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="315" y="162.82" font-size="12" text-anchor="middle" fill="#212529">위치 이동과 클릭을 입력</text>
+<rect x="20" y="171" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="87.5" y="187.82" font-size="12" text-anchor="middle" fill="#212529">스캐너</text>
+<rect x="155" y="171" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="315" y="187.82" font-size="12" text-anchor="middle" fill="#212529">문서와 사진을 디지털 영상으로 변환</text>
+<rect x="20" y="196" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="87.5" y="212.82" font-size="12" text-anchor="middle" fill="#212529">마이크</text>
+<rect x="155" y="196" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="315" y="212.82" font-size="12" text-anchor="middle" fill="#212529">소리를 전기 신호로 변환</text>
+<rect x="20" y="221" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="87.5" y="237.82" font-size="12" text-anchor="middle" fill="#212529">웹캠</text>
+<rect x="155" y="221" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="315" y="237.82" font-size="12" text-anchor="middle" fill="#212529">실시간 영상을 촬영해 입력</text>
+<text x="20" y="273" font-size="13" text-anchor="start" fill="#212529" font-weight="700">내부 연결 규격</text>
+<rect x="20" y="280" width="135" height="25" fill="#7048e8" fill-opacity=".18" stroke="#7048e8" stroke-width="1"/>
+<text x="87.5" y="296.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">용어</text>
+<rect x="155" y="280" width="320" height="25" fill="#7048e8" fill-opacity=".18" stroke="#7048e8" stroke-width="1"/>
+<text x="315" y="296.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">뜻</text>
+<rect x="20" y="305" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="87.5" y="321.82" font-size="12" text-anchor="middle" fill="#212529">PCI</text>
+<rect x="155" y="305" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="315" y="321.82" font-size="12" text-anchor="middle" fill="#212529">확장 카드용 병렬 버스 규격</text>
+<rect x="20" y="330" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="87.5" y="346.82" font-size="12" text-anchor="middle" fill="#212529">PCI Express</text>
+<rect x="155" y="330" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="315" y="346.82" font-size="12" text-anchor="middle" fill="#212529">PCI를 대체한 고속 직렬 규격</text>
+<rect x="20" y="355" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="87.5" y="371.82" font-size="12" text-anchor="middle" fill="#212529">AGP</text>
+<rect x="155" y="355" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="315" y="371.82" font-size="12" text-anchor="middle" fill="#212529">PCI Express 이전의 그래픽카드 전용 슬롯</text>
+<rect x="20" y="380" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="87.5" y="396.82" font-size="12" text-anchor="middle" fill="#212529">IDE(EIDE)</text>
+<rect x="155" y="380" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="315" y="396.82" font-size="12" text-anchor="middle" fill="#212529">HDD · ODD를 잇는 병렬 규격(PATA)</text>
+<rect x="20" y="405" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="87.5" y="421.82" font-size="12" text-anchor="middle" fill="#212529">SATA</text>
+<rect x="155" y="405" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="315" y="421.82" font-size="12" text-anchor="middle" fill="#212529">IDE를 대체한 직렬 저장장치 규격</text>
+<text x="485" y="89" font-size="13" text-anchor="start" fill="#212529" font-weight="700">출력장치</text>
+<rect x="485" y="96" width="135" height="25" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="552.5" y="112.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">용어</text>
+<rect x="620" y="96" width="320" height="25" fill="#e8590c" fill-opacity=".18" stroke="#e8590c" stroke-width="1"/>
+<text x="780" y="112.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">뜻</text>
+<rect x="485" y="121" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="552.5" y="137.82" font-size="12" text-anchor="middle" fill="#212529">모니터</text>
+<rect x="620" y="121" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="137.82" font-size="12" text-anchor="middle" fill="#212529">처리 결과를 화면에 표시</text>
+<rect x="485" y="146" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="552.5" y="162.82" font-size="12" text-anchor="middle" fill="#212529">프린터</text>
+<rect x="620" y="146" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="162.82" font-size="12" text-anchor="middle" fill="#212529">결과를 종이에 인쇄</text>
+<rect x="485" y="171" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="552.5" y="187.82" font-size="12" text-anchor="middle" fill="#212529">스피커</text>
+<rect x="620" y="171" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="187.82" font-size="12" text-anchor="middle" fill="#212529">소리를 밖으로 재생</text>
+<rect x="485" y="196" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="552.5" y="212.82" font-size="12" text-anchor="middle" fill="#212529">헤드폰</text>
+<rect x="620" y="196" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="212.82" font-size="12" text-anchor="middle" fill="#212529">소리를 귀에 대고 재생</text>
+<text x="485" y="248" font-size="13" text-anchor="start" fill="#212529" font-weight="700">확장 카드와 통신장치</text>
+<rect x="485" y="255" width="135" height="25" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="552.5" y="271.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">용어</text>
+<rect x="620" y="255" width="320" height="25" fill="#2f9e44" fill-opacity=".18" stroke="#2f9e44" stroke-width="1"/>
+<text x="780" y="271.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">뜻</text>
+<rect x="485" y="280" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="552.5" y="296.82" font-size="12" text-anchor="middle" fill="#212529">그래픽카드</text>
+<rect x="620" y="280" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="296.82" font-size="12" text-anchor="middle" fill="#212529">GPU와 비디오 메모리를 얹은 영상 출력 카드</text>
+<rect x="485" y="305" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="552.5" y="321.82" font-size="12" text-anchor="middle" fill="#212529">사운드카드</text>
+<rect x="620" y="305" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="321.82" font-size="12" text-anchor="middle" fill="#212529">소리의 디지털 · 아날로그 변환을 담당</text>
+<rect x="485" y="330" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="552.5" y="346.82" font-size="12" text-anchor="middle" fill="#212529">랜카드</text>
+<rect x="620" y="330" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="346.82" font-size="12" text-anchor="middle" fill="#212529">컴퓨터를 근거리 통신망에 연결</text>
+<rect x="485" y="355" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="552.5" y="371.82" font-size="12" text-anchor="middle" fill="#212529">모뎀</text>
+<rect x="620" y="355" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="371.82" font-size="12" text-anchor="middle" fill="#212529">디지털 신호와 아날로그 신호를 서로 변환</text>
+<text x="485" y="407" font-size="13" text-anchor="start" fill="#212529" font-weight="700">외부 포트</text>
+<rect x="485" y="414" width="135" height="25" fill="#f08c00" fill-opacity=".18" stroke="#f08c00" stroke-width="1"/>
+<text x="552.5" y="430.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">용어</text>
+<rect x="620" y="414" width="320" height="25" fill="#f08c00" fill-opacity=".18" stroke="#f08c00" stroke-width="1"/>
+<text x="780" y="430.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">뜻</text>
+<rect x="485" y="439" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="552.5" y="455.82" font-size="12" text-anchor="middle" fill="#212529">USB</text>
+<rect x="620" y="439" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="455.82" font-size="12" text-anchor="middle" fill="#212529">여러 주변장치를 잇는 범용 직렬 버스</text>
+<rect x="485" y="464" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="552.5" y="480.82" font-size="12" text-anchor="middle" fill="#212529">HDMI</text>
+<rect x="620" y="464" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="480.82" font-size="12" text-anchor="middle" fill="#212529">영상과 소리를 함께 보내는 디지털 단자</text>
+<rect x="485" y="489" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="552.5" y="505.82" font-size="12" text-anchor="middle" fill="#212529">PS2(PS/2)</text>
+<rect x="620" y="489" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="505.82" font-size="12" text-anchor="middle" fill="#212529">키보드 · 마우스용 구형 원형 단자</text>
+<rect x="485" y="514" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="552.5" y="530.82" font-size="12" text-anchor="middle" fill="#212529">시리얼 포트</text>
+<rect x="620" y="514" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="530.82" font-size="12" text-anchor="middle" fill="#212529">한 번에 1비트씩 보내는 직렬 단자(RS-232)</text>
+<rect x="485" y="539" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="552.5" y="555.82" font-size="12" text-anchor="middle" fill="#212529">패러렐 포트</text>
+<rect x="620" y="539" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="555.82" font-size="12" text-anchor="middle" fill="#212529">여러 비트를 동시에 보내는 병렬 단자</text>
+<rect x="485" y="564" width="135" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="552.5" y="580.82" font-size="12" text-anchor="middle" fill="#212529">프린터 포트</text>
+<rect x="620" y="564" width="320" height="25" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="780" y="580.82" font-size="12" text-anchor="middle" fill="#212529">프린터를 잇던 패러렐 포트의 다른 이름</text>
+</svg>

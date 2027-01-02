@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>디스크 스케줄링 6종 비교</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">디스크 스케줄링 6종 비교</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">시작 53, 대기열 98, 183, 37, 122, 14, 124, 65, 67, 실린더 0~199</text>
+<rect x="20" y="70" width="300" height="155" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="330" y="70" width="300" height="155" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="640" y="70" width="300" height="155" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="20" y="235" width="300" height="155" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="330" y="235" width="300" height="155" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="640" y="235" width="300" height="155" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="32" y="91" font-size="13.5" text-anchor="start" fill="#212529" font-weight="700">FCFS</text>
+<text x="308" y="91" font-size="15" text-anchor="end" fill="#1c7ed6" font-weight="700">640</text>
+<polyline points="40,102 40,218" fill="none" stroke="#ced4da" stroke-width="1"/>
+<polyline points="300,102 300,218" fill="none" stroke="#ced4da" stroke-width="1"/>
+<polyline points="108.9,108 167.4,121" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="167.4,121 277.9,134" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="277.9,134 88.1,147" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="88.1,147 198.6,160" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="198.6,160 58.2,173" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="58.2,173 201.2,186" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="201.2,186 124.5,199" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="124.5,199 127.1,212" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<circle cx="108.9" cy="108" r="2.6" fill="#e8590c"/>
+<circle cx="167.4" cy="121" r="2.6" fill="#1c7ed6"/>
+<circle cx="277.9" cy="134" r="2.6" fill="#1c7ed6"/>
+<circle cx="88.1" cy="147" r="2.6" fill="#1c7ed6"/>
+<circle cx="198.6" cy="160" r="2.6" fill="#1c7ed6"/>
+<circle cx="58.2" cy="173" r="2.6" fill="#1c7ed6"/>
+<circle cx="201.2" cy="186" r="2.6" fill="#1c7ed6"/>
+<circle cx="124.5" cy="199" r="2.6" fill="#1c7ed6"/>
+<circle cx="127.1" cy="212" r="2.6" fill="#1c7ed6"/>
+<text x="342" y="91" font-size="13.5" text-anchor="start" fill="#212529" font-weight="700">SSTF</text>
+<text x="618" y="91" font-size="15" text-anchor="end" fill="#1c7ed6" font-weight="700">236</text>
+<polyline points="350,102 350,218" fill="none" stroke="#ced4da" stroke-width="1"/>
+<polyline points="610,102 610,218" fill="none" stroke="#ced4da" stroke-width="1"/>
+<polyline points="418.9,108 434.5,121" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="434.5,121 437.1,134" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="437.1,134 398.1,147" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="398.1,147 368.2,160" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="368.2,160 477.4,173" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="477.4,173 508.6,186" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="508.6,186 511.2,199" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="511.2,199 587.9,212" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<circle cx="418.9" cy="108" r="2.6" fill="#e8590c"/>
+<circle cx="434.5" cy="121" r="2.6" fill="#1c7ed6"/>
+<circle cx="437.1" cy="134" r="2.6" fill="#1c7ed6"/>
+<circle cx="398.1" cy="147" r="2.6" fill="#1c7ed6"/>
+<circle cx="368.2" cy="160" r="2.6" fill="#1c7ed6"/>
+<circle cx="477.4" cy="173" r="2.6" fill="#1c7ed6"/>
+<circle cx="508.6" cy="186" r="2.6" fill="#1c7ed6"/>
+<circle cx="511.2" cy="199" r="2.6" fill="#1c7ed6"/>
+<circle cx="587.9" cy="212" r="2.6" fill="#1c7ed6"/>
+<text x="652" y="91" font-size="13.5" text-anchor="start" fill="#212529" font-weight="700">SCAN (왼쪽)</text>
+<text x="928" y="91" font-size="15" text-anchor="end" fill="#1c7ed6" font-weight="700">236</text>
+<polyline points="660,102 660,218" fill="none" stroke="#ced4da" stroke-width="1"/>
+<polyline points="920,102 920,218" fill="none" stroke="#ced4da" stroke-width="1"/>
+<polyline points="728.9,108 708.1,119.556" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="708.1,119.556 678.2,131.111" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="678.2,131.111 660,142.667" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="660,142.667 744.5,154.222" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="744.5,154.222 747.1,165.778" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="747.1,165.778 787.4,177.333" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="787.4,177.333 818.6,188.889" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="818.6,188.889 821.2,200.444" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="821.2,200.444 897.9,212" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<circle cx="728.9" cy="108" r="2.6" fill="#e8590c"/>
+<circle cx="708.1" cy="119.556" r="2.6" fill="#1c7ed6"/>
+<circle cx="678.2" cy="131.111" r="2.6" fill="#1c7ed6"/>
+<circle cx="660" cy="142.667" r="2.6" fill="#495057"/>
+<circle cx="744.5" cy="154.222" r="2.6" fill="#1c7ed6"/>
+<circle cx="747.1" cy="165.778" r="2.6" fill="#1c7ed6"/>
+<circle cx="787.4" cy="177.333" r="2.6" fill="#1c7ed6"/>
+<circle cx="818.6" cy="188.889" r="2.6" fill="#1c7ed6"/>
+<circle cx="821.2" cy="200.444" r="2.6" fill="#1c7ed6"/>
+<circle cx="897.9" cy="212" r="2.6" fill="#1c7ed6"/>
+<text x="32" y="256" font-size="13.5" text-anchor="start" fill="#212529" font-weight="700">C-SCAN (오른쪽)</text>
+<text x="308" y="256" font-size="15" text-anchor="end" fill="#1c7ed6" font-weight="700">382</text>
+<polyline points="40,267 40,383" fill="none" stroke="#ced4da" stroke-width="1"/>
+<polyline points="300,267 300,383" fill="none" stroke="#ced4da" stroke-width="1"/>
+<polyline points="108.9,273 124.5,283.4" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="124.5,283.4 127.1,293.8" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="127.1,293.8 167.4,304.2" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="167.4,304.2 198.6,314.6" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="198.6,314.6 201.2,325" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="201.2,325 277.9,335.4" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="277.9,335.4 298.7,345.8" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="298.7,345.8 40,356.2" fill="none" stroke="#e03131" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="40,356.2 58.2,366.6" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="58.2,366.6 88.1,377" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<circle cx="108.9" cy="273" r="2.6" fill="#e8590c"/>
+<circle cx="124.5" cy="283.4" r="2.6" fill="#1c7ed6"/>
+<circle cx="127.1" cy="293.8" r="2.6" fill="#1c7ed6"/>
+<circle cx="167.4" cy="304.2" r="2.6" fill="#1c7ed6"/>
+<circle cx="198.6" cy="314.6" r="2.6" fill="#1c7ed6"/>
+<circle cx="201.2" cy="325" r="2.6" fill="#1c7ed6"/>
+<circle cx="277.9" cy="335.4" r="2.6" fill="#1c7ed6"/>
+<circle cx="298.7" cy="345.8" r="2.6" fill="#495057"/>
+<circle cx="40" cy="356.2" r="2.6" fill="#495057"/>
+<circle cx="58.2" cy="366.6" r="2.6" fill="#1c7ed6"/>
+<circle cx="88.1" cy="377" r="2.6" fill="#1c7ed6"/>
+<text x="342" y="256" font-size="13.5" text-anchor="start" fill="#212529" font-weight="700">LOOK (왼쪽)</text>
+<text x="618" y="256" font-size="15" text-anchor="end" fill="#1c7ed6" font-weight="700">208</text>
+<polyline points="350,267 350,383" fill="none" stroke="#ced4da" stroke-width="1"/>
+<polyline points="610,267 610,383" fill="none" stroke="#ced4da" stroke-width="1"/>
+<polyline points="418.9,273 398.1,286" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="398.1,286 368.2,299" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="368.2,299 434.5,312" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="434.5,312 437.1,325" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="437.1,325 477.4,338" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="477.4,338 508.6,351" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="508.6,351 511.2,364" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="511.2,364 587.9,377" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<circle cx="418.9" cy="273" r="2.6" fill="#e8590c"/>
+<circle cx="398.1" cy="286" r="2.6" fill="#1c7ed6"/>
+<circle cx="368.2" cy="299" r="2.6" fill="#1c7ed6"/>
+<circle cx="434.5" cy="312" r="2.6" fill="#1c7ed6"/>
+<circle cx="437.1" cy="325" r="2.6" fill="#1c7ed6"/>
+<circle cx="477.4" cy="338" r="2.6" fill="#1c7ed6"/>
+<circle cx="508.6" cy="351" r="2.6" fill="#1c7ed6"/>
+<circle cx="511.2" cy="364" r="2.6" fill="#1c7ed6"/>
+<circle cx="587.9" cy="377" r="2.6" fill="#1c7ed6"/>
+<text x="652" y="256" font-size="13.5" text-anchor="start" fill="#212529" font-weight="700">C-LOOK (오른쪽)</text>
+<text x="928" y="256" font-size="15" text-anchor="end" fill="#1c7ed6" font-weight="700">322</text>
+<polyline points="660,267 660,383" fill="none" stroke="#ced4da" stroke-width="1"/>
+<polyline points="920,267 920,383" fill="none" stroke="#ced4da" stroke-width="1"/>
+<polyline points="728.9,273 744.5,286" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="744.5,286 747.1,299" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="747.1,299 787.4,312" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="787.4,312 818.6,325" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="818.6,325 821.2,338" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="821.2,338 897.9,351" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="897.9,351 678.2,364" fill="none" stroke="#e03131" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="678.2,364 708.1,377" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<circle cx="728.9" cy="273" r="2.6" fill="#e8590c"/>
+<circle cx="744.5" cy="286" r="2.6" fill="#1c7ed6"/>
+<circle cx="747.1" cy="299" r="2.6" fill="#1c7ed6"/>
+<circle cx="787.4" cy="312" r="2.6" fill="#1c7ed6"/>
+<circle cx="818.6" cy="325" r="2.6" fill="#1c7ed6"/>
+<circle cx="821.2" cy="338" r="2.6" fill="#1c7ed6"/>
+<circle cx="897.9" cy="351" r="2.6" fill="#1c7ed6"/>
+<circle cx="678.2" cy="364" r="2.6" fill="#1c7ed6"/>
+<circle cx="708.1" cy="377" r="2.6" fill="#1c7ed6"/>
+<rect x="20" y="412" width="100" height="26" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="70" y="429.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">알고리즘</text>
+<rect x="120" y="412" width="170" height="26" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="205" y="429.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">처리 순서</text>
+<rect x="290" y="412" width="220" height="26" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="400" y="429.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">이동 범위</text>
+<rect x="510" y="412" width="100" height="26" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="560" y="429.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">왼쪽 시작</text>
+<rect x="610" y="412" width="100" height="26" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="660" y="429.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">오른쪽 시작</text>
+<rect x="710" y="412" width="230" height="26" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="825" y="429.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">특징</text>
+<rect x="20" y="438" width="100" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="70" y="455.5" font-size="12.5" text-anchor="middle" fill="#212529">FCFS</text>
+<rect x="120" y="438" width="170" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="205" y="455.5" font-size="12.5" text-anchor="middle" fill="#212529">도착 순서</text>
+<rect x="290" y="438" width="220" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="400" y="455.5" font-size="12.5" text-anchor="middle" fill="#212529">없음</text>
+<rect x="510" y="438" width="100" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="560" y="455.5" font-size="12.5" text-anchor="middle" fill="#212529">640</text>
+<rect x="610" y="438" width="100" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="660" y="455.5" font-size="12.5" text-anchor="middle" fill="#212529">640</text>
+<rect x="710" y="438" width="230" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="825" y="455.5" font-size="12.5" text-anchor="middle" fill="#212529">공평, 이동이 큼</text>
+<rect x="20" y="464" width="100" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="70" y="481.5" font-size="12.5" text-anchor="middle" fill="#212529">SSTF</text>
+<rect x="120" y="464" width="170" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="205" y="481.5" font-size="12.5" text-anchor="middle" fill="#212529">가장 가까운 요청</text>
+<rect x="290" y="464" width="220" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="400" y="481.5" font-size="12.5" text-anchor="middle" fill="#212529">없음</text>
+<rect x="510" y="464" width="100" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="560" y="481.5" font-size="12.5" text-anchor="middle" fill="#212529">236</text>
+<rect x="610" y="464" width="100" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="660" y="481.5" font-size="12.5" text-anchor="middle" fill="#212529">236</text>
+<rect x="710" y="464" width="230" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="825" y="481.5" font-size="12.5" text-anchor="middle" fill="#212529">먼 요청은 기아 가능</text>
+<rect x="20" y="490" width="100" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="70" y="507.5" font-size="12.5" text-anchor="middle" fill="#212529">SCAN</text>
+<rect x="120" y="490" width="170" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="205" y="507.5" font-size="12.5" text-anchor="middle" fill="#212529">왕복하며 처리</text>
+<rect x="290" y="490" width="220" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="400" y="507.5" font-size="12.5" text-anchor="middle" fill="#212529">0 또는 199까지</text>
+<rect x="510" y="490" width="100" height="26" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="560" y="507.5" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">236</text>
+<rect x="610" y="490" width="100" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="660" y="507.5" font-size="12.5" text-anchor="middle" fill="#212529">331</text>
+<rect x="710" y="490" width="230" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="825" y="507.5" font-size="12.5" text-anchor="middle" fill="#212529">엘리베이터 방식</text>
+<rect x="20" y="516" width="100" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="70" y="533.5" font-size="12.5" text-anchor="middle" fill="#212529">C-SCAN</text>
+<rect x="120" y="516" width="170" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="205" y="533.5" font-size="12.5" text-anchor="middle" fill="#212529">한 방향만 처리</text>
+<rect x="290" y="516" width="220" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="400" y="533.5" font-size="12.5" text-anchor="middle" fill="#212529">양 끝까지, 복귀 포함</text>
+<rect x="510" y="516" width="100" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="560" y="533.5" font-size="12.5" text-anchor="middle" fill="#212529">386</text>
+<rect x="610" y="516" width="100" height="26" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="660" y="533.5" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">382</text>
+<rect x="710" y="516" width="230" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="825" y="533.5" font-size="12.5" text-anchor="middle" fill="#212529">대기 시간이 균일</text>
+<rect x="20" y="542" width="100" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="70" y="559.5" font-size="12.5" text-anchor="middle" fill="#212529">LOOK</text>
+<rect x="120" y="542" width="170" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="205" y="559.5" font-size="12.5" text-anchor="middle" fill="#212529">왕복하며 처리</text>
+<rect x="290" y="542" width="220" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="400" y="559.5" font-size="12.5" text-anchor="middle" fill="#212529">마지막 요청까지</text>
+<rect x="510" y="542" width="100" height="26" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="560" y="559.5" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">208</text>
+<rect x="610" y="542" width="100" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="660" y="559.5" font-size="12.5" text-anchor="middle" fill="#212529">299</text>
+<rect x="710" y="542" width="230" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="825" y="559.5" font-size="12.5" text-anchor="middle" fill="#212529">SCAN의 끝 이동 생략</text>
+<rect x="20" y="568" width="100" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="70" y="585.5" font-size="12.5" text-anchor="middle" fill="#212529">C-LOOK</text>
+<rect x="120" y="568" width="170" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="205" y="585.5" font-size="12.5" text-anchor="middle" fill="#212529">한 방향만 처리</text>
+<rect x="290" y="568" width="220" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="400" y="585.5" font-size="12.5" text-anchor="middle" fill="#212529">마지막 요청까지, 복귀 포함</text>
+<rect x="510" y="568" width="100" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="560" y="585.5" font-size="12.5" text-anchor="middle" fill="#212529">326</text>
+<rect x="610" y="568" width="100" height="26" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="660" y="585.5" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">322</text>
+<rect x="710" y="568" width="230" height="26" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="825" y="585.5" font-size="12.5" text-anchor="middle" fill="#212529">C-SCAN의 끝 이동 생략</text>
+<text x="480" y="617" font-size="12.5" text-anchor="middle" fill="#495057">파란 칸이 위 그래프의 조건이다. 빨간 점선은 처리 없이 되돌아가는 이동이다.</text>
+</svg>

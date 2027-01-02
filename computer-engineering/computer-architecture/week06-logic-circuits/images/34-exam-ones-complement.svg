@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 340" width="940" height="340" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>4비트 1의 보수 변환 회로</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">4비트 1의 보수 변환 회로</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">비트마다 NOT을 두거나, XOR의 한 입력에 1을 넣어 반전한다</text>
+<rect x="20" y="70" width="440" height="255" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="480" y="70" width="440" height="255" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="34" y="92" font-size="14" text-anchor="start" fill="#212529" font-weight="700">NOT 4개</text>
+<text x="494" y="92" font-size="14" text-anchor="start" fill="#212529" font-weight="700">XOR 4개 (반전 여부를 M으로 제어)</text>
+<circle cx="520" cy="302" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="511" y="307" font-size="14" text-anchor="end" fill="#212529" font-weight="700">M</text>
+<circle cx="90" cy="120" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="81" y="125" font-size="14" text-anchor="end" fill="#212529" font-weight="700">B3</text>
+<polygon points="170,106 170,134 204,120" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="208.5" cy="120" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="90,120 170,120" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="320" cy="120" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="329" y="125" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">F3</text>
+<polyline points="213,120 320,120" fill="none" stroke="#495057" stroke-width="1.7"/>
+<text x="125" y="114" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">1</text>
+<text x="265" y="114" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">0</text>
+<circle cx="590" cy="113" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="581" y="118" font-size="14" text-anchor="end" fill="#212529" font-weight="700">B3</text>
+<path d="M690 104 H705.4 Q724.32 104 734 122 Q724.32 140 705.4 140 H690 Q700.56 122 690 104 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M683 104 Q693.56 122 683 140" fill="none" stroke="#212529" stroke-width="1.7"/>
+<polyline points="590,113 686.96,113" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="540,131 686.96,131" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="810" cy="122" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="819" y="127" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">F3</text>
+<polyline points="734,122 810,122" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="90" cy="170" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="81" y="175" font-size="14" text-anchor="end" fill="#212529" font-weight="700">B2</text>
+<polygon points="170,156 170,184 204,170" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="208.5" cy="170" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="90,170 170,170" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="320" cy="170" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="329" y="175" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">F2</text>
+<polyline points="213,170 320,170" fill="none" stroke="#495057" stroke-width="1.7"/>
+<text x="125" y="164" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">0</text>
+<text x="265" y="164" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<circle cx="590" cy="159" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="581" y="164" font-size="14" text-anchor="end" fill="#212529" font-weight="700">B2</text>
+<path d="M690 150 H705.4 Q724.32 150 734 168 Q724.32 186 705.4 186 H690 Q700.56 168 690 150 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M683 150 Q693.56 168 683 186" fill="none" stroke="#212529" stroke-width="1.7"/>
+<polyline points="590,159 686.96,159" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="540,177 686.96,177" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="810" cy="168" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="819" y="173" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">F2</text>
+<polyline points="734,168 810,168" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="90" cy="220" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="81" y="225" font-size="14" text-anchor="end" fill="#212529" font-weight="700">B1</text>
+<polygon points="170,206 170,234 204,220" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="208.5" cy="220" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="90,220 170,220" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="320" cy="220" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="329" y="225" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">F1</text>
+<polyline points="213,220 320,220" fill="none" stroke="#495057" stroke-width="1.7"/>
+<text x="125" y="214" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">1</text>
+<text x="265" y="214" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">0</text>
+<circle cx="590" cy="205" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="581" y="210" font-size="14" text-anchor="end" fill="#212529" font-weight="700">B1</text>
+<path d="M690 196 H705.4 Q724.32 196 734 214 Q724.32 232 705.4 232 H690 Q700.56 214 690 196 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M683 196 Q693.56 214 683 232" fill="none" stroke="#212529" stroke-width="1.7"/>
+<polyline points="590,205 686.96,205" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="540,223 686.96,223" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="810" cy="214" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="819" y="219" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">F1</text>
+<polyline points="734,214 810,214" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="90" cy="270" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="81" y="275" font-size="14" text-anchor="end" fill="#212529" font-weight="700">B0</text>
+<polygon points="170,256 170,284 204,270" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="208.5" cy="270" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="90,270 170,270" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="320" cy="270" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="329" y="275" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">F0</text>
+<polyline points="213,270 320,270" fill="none" stroke="#495057" stroke-width="1.7"/>
+<text x="125" y="264" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">1</text>
+<text x="265" y="264" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">0</text>
+<circle cx="590" cy="251" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="581" y="256" font-size="14" text-anchor="end" fill="#212529" font-weight="700">B0</text>
+<path d="M690 242 H705.4 Q724.32 242 734 260 Q724.32 278 705.4 278 H690 Q700.56 260 690 242 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M683 242 Q693.56 260 683 278" fill="none" stroke="#212529" stroke-width="1.7"/>
+<polyline points="590,251 686.96,251" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="540,269 686.96,269" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="810" cy="260" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="819" y="265" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">F0</text>
+<polyline points="734,260 810,260" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="520,302 540,302 540,131" fill="none" stroke="#495057" stroke-width="1.7"/>
+<text x="375" y="200" font-size="13" text-anchor="start" fill="#212529" font-weight="700">1011</text>
+<text x="375" y="217.55" font-size="13" text-anchor="start" fill="#212529" font-weight="700">→ 0100</text>
+<text x="700" y="308" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">M = 1: F = B', M = 0: F = B</text>
+<circle cx="540" cy="177" r="3.2" fill="#495057"/>
+<circle cx="540" cy="223" r="3.2" fill="#495057"/>
+<circle cx="540" cy="269" r="3.2" fill="#495057"/>
+</svg>

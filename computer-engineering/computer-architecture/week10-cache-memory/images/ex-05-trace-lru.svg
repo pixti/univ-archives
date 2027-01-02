@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 471" width="940" height="471" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>LRU 교체 추적표</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">LRU 교체 추적표</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">접근 순서 0 4 5 0 7 5 8 0 7 6, 슬롯 4개</text>
+<rect x="44" y="88" width="112" height="27" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="100" y="106" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">순번</text>
+<rect x="156" y="88" width="74" height="27" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="193" y="105.82" font-size="12" text-anchor="middle" fill="#495057">1</text>
+<rect x="230" y="88" width="74" height="27" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="267" y="105.82" font-size="12" text-anchor="middle" fill="#495057">2</text>
+<rect x="304" y="88" width="74" height="27" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="341" y="105.82" font-size="12" text-anchor="middle" fill="#495057">3</text>
+<rect x="378" y="88" width="74" height="27" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="415" y="105.82" font-size="12" text-anchor="middle" fill="#495057">4</text>
+<rect x="452" y="88" width="74" height="27" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="489" y="105.82" font-size="12" text-anchor="middle" fill="#495057">5</text>
+<rect x="526" y="88" width="74" height="27" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="563" y="105.82" font-size="12" text-anchor="middle" fill="#495057">6</text>
+<rect x="600" y="88" width="74" height="27" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="637" y="105.82" font-size="12" text-anchor="middle" fill="#495057">7</text>
+<rect x="674" y="88" width="74" height="27" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="711" y="105.82" font-size="12" text-anchor="middle" fill="#495057">8</text>
+<rect x="748" y="88" width="74" height="27" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="785" y="105.82" font-size="12" text-anchor="middle" fill="#495057">9</text>
+<rect x="822" y="88" width="74" height="27" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="859" y="105.82" font-size="12" text-anchor="middle" fill="#495057">10</text>
+<rect x="44" y="115" width="112" height="27" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="100" y="133" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">요청 블록</text>
+<rect x="156" y="115" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="193" y="133.54" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="230" y="115" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="267" y="133.54" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">4</text>
+<rect x="304" y="115" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="341" y="133.54" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">5</text>
+<rect x="378" y="115" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="415" y="133.54" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="452" y="115" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="489" y="133.54" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">7</text>
+<rect x="526" y="115" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="563" y="133.54" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">5</text>
+<rect x="600" y="115" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="637" y="133.54" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">8</text>
+<rect x="674" y="115" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="711" y="133.54" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="748" y="115" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="785" y="133.54" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">7</text>
+<rect x="822" y="115" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="859" y="133.54" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">6</text>
+<rect x="44" y="148" width="112" height="34" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="100" y="169.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">슬롯 0</text>
+<rect x="156" y="148" width="74" height="34" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="193" y="170.4" font-size="15" text-anchor="middle" fill="#1c7ed6" font-weight="700">0</text>
+<rect x="230" y="148" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="267" y="170.4" font-size="15" text-anchor="middle" fill="#212529">0</text>
+<rect x="304" y="148" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="341" y="170.4" font-size="15" text-anchor="middle" fill="#212529">0</text>
+<rect x="378" y="148" width="74" height="34" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1"/>
+<text x="415" y="170.4" font-size="15" text-anchor="middle" fill="#2f9e44" font-weight="700">0</text>
+<rect x="452" y="148" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="489" y="170.4" font-size="15" text-anchor="middle" fill="#212529">0</text>
+<rect x="526" y="148" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="563" y="170.4" font-size="15" text-anchor="middle" fill="#212529">0</text>
+<rect x="600" y="148" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="637" y="170.4" font-size="15" text-anchor="middle" fill="#212529">0</text>
+<rect x="674" y="148" width="74" height="34" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1"/>
+<text x="711" y="170.4" font-size="15" text-anchor="middle" fill="#2f9e44" font-weight="700">0</text>
+<rect x="748" y="148" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="785" y="170.4" font-size="15" text-anchor="middle" fill="#212529">0</text>
+<rect x="822" y="148" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="859" y="170.4" font-size="15" text-anchor="middle" fill="#212529">0</text>
+<rect x="44" y="182" width="112" height="34" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="100" y="203.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">슬롯 1</text>
+<rect x="156" y="182" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="230" y="182" width="74" height="34" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="267" y="204.4" font-size="15" text-anchor="middle" fill="#1c7ed6" font-weight="700">4</text>
+<rect x="304" y="182" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="341" y="204.4" font-size="15" text-anchor="middle" fill="#212529">4</text>
+<rect x="378" y="182" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="415" y="204.4" font-size="15" text-anchor="middle" fill="#212529">4</text>
+<rect x="452" y="182" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="489" y="204.4" font-size="15" text-anchor="middle" fill="#212529">4</text>
+<rect x="526" y="182" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="563" y="204.4" font-size="15" text-anchor="middle" fill="#212529">4</text>
+<rect x="600" y="182" width="74" height="34" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<text x="637" y="204.4" font-size="15" text-anchor="middle" fill="#e8590c" font-weight="700">8</text>
+<rect x="674" y="182" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="711" y="204.4" font-size="15" text-anchor="middle" fill="#212529">8</text>
+<rect x="748" y="182" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="785" y="204.4" font-size="15" text-anchor="middle" fill="#212529">8</text>
+<rect x="822" y="182" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="859" y="204.4" font-size="15" text-anchor="middle" fill="#212529">8</text>
+<rect x="44" y="216" width="112" height="34" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="100" y="237.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">슬롯 2</text>
+<rect x="156" y="216" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="230" y="216" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="304" y="216" width="74" height="34" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="341" y="238.4" font-size="15" text-anchor="middle" fill="#1c7ed6" font-weight="700">5</text>
+<rect x="378" y="216" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="415" y="238.4" font-size="15" text-anchor="middle" fill="#212529">5</text>
+<rect x="452" y="216" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="489" y="238.4" font-size="15" text-anchor="middle" fill="#212529">5</text>
+<rect x="526" y="216" width="74" height="34" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1"/>
+<text x="563" y="238.4" font-size="15" text-anchor="middle" fill="#2f9e44" font-weight="700">5</text>
+<rect x="600" y="216" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="637" y="238.4" font-size="15" text-anchor="middle" fill="#212529">5</text>
+<rect x="674" y="216" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="711" y="238.4" font-size="15" text-anchor="middle" fill="#212529">5</text>
+<rect x="748" y="216" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="785" y="238.4" font-size="15" text-anchor="middle" fill="#212529">5</text>
+<rect x="822" y="216" width="74" height="34" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1"/>
+<text x="859" y="238.4" font-size="15" text-anchor="middle" fill="#e8590c" font-weight="700">6</text>
+<rect x="44" y="250" width="112" height="34" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="100" y="271.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">슬롯 3</text>
+<rect x="156" y="250" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="230" y="250" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="304" y="250" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="378" y="250" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<rect x="452" y="250" width="74" height="34" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1"/>
+<text x="489" y="272.4" font-size="15" text-anchor="middle" fill="#1c7ed6" font-weight="700">7</text>
+<rect x="526" y="250" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="563" y="272.4" font-size="15" text-anchor="middle" fill="#212529">7</text>
+<rect x="600" y="250" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="637" y="272.4" font-size="15" text-anchor="middle" fill="#212529">7</text>
+<rect x="674" y="250" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="711" y="272.4" font-size="15" text-anchor="middle" fill="#212529">7</text>
+<rect x="748" y="250" width="74" height="34" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1"/>
+<text x="785" y="272.4" font-size="15" text-anchor="middle" fill="#2f9e44" font-weight="700">7</text>
+<rect x="822" y="250" width="74" height="34" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="859" y="272.4" font-size="15" text-anchor="middle" fill="#212529">7</text>
+<rect x="44" y="290" width="112" height="27" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="100" y="308" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">결과</text>
+<rect x="156" y="290" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="193" y="307.82" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">실패</text>
+<rect x="230" y="290" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="267" y="307.82" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">실패</text>
+<rect x="304" y="290" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="341" y="307.82" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">실패</text>
+<rect x="378" y="290" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="415" y="307.82" font-size="12" text-anchor="middle" fill="#2f9e44" font-weight="700">적중</text>
+<rect x="452" y="290" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="489" y="307.82" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">실패</text>
+<rect x="526" y="290" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="563" y="307.82" font-size="12" text-anchor="middle" fill="#2f9e44" font-weight="700">적중</text>
+<rect x="600" y="290" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="637" y="307.82" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">실패</text>
+<rect x="674" y="290" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="711" y="307.82" font-size="12" text-anchor="middle" fill="#2f9e44" font-weight="700">적중</text>
+<rect x="748" y="290" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="785" y="307.82" font-size="12" text-anchor="middle" fill="#2f9e44" font-weight="700">적중</text>
+<rect x="822" y="290" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="859" y="307.82" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">실패</text>
+<rect x="44" y="317" width="112" height="27" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="100" y="335" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">내보낸 블록</text>
+<rect x="156" y="317" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="193" y="334.82" font-size="12" text-anchor="middle" fill="#212529">–</text>
+<rect x="230" y="317" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="267" y="334.82" font-size="12" text-anchor="middle" fill="#212529">–</text>
+<rect x="304" y="317" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="341" y="334.82" font-size="12" text-anchor="middle" fill="#212529">–</text>
+<rect x="378" y="317" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="415" y="334.82" font-size="12" text-anchor="middle" fill="#212529">–</text>
+<rect x="452" y="317" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="489" y="334.82" font-size="12" text-anchor="middle" fill="#212529">–</text>
+<rect x="526" y="317" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="563" y="334.82" font-size="12" text-anchor="middle" fill="#212529">–</text>
+<rect x="600" y="317" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="637" y="334.82" font-size="12" text-anchor="middle" fill="#212529">4</text>
+<rect x="674" y="317" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="711" y="334.82" font-size="12" text-anchor="middle" fill="#212529">–</text>
+<rect x="748" y="317" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="785" y="334.82" font-size="12" text-anchor="middle" fill="#212529">–</text>
+<rect x="822" y="317" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="859" y="334.82" font-size="12" text-anchor="middle" fill="#212529">5</text>
+<rect x="44" y="344" width="112" height="27" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1"/>
+<text x="100" y="362" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">오래→최근</text>
+<rect x="156" y="344" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="193" y="361.82" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="230" y="344" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="267" y="361.82" font-size="12" text-anchor="middle" fill="#212529">0 4</text>
+<rect x="304" y="344" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="341" y="361.82" font-size="12" text-anchor="middle" fill="#212529">0 4 5</text>
+<rect x="378" y="344" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="415" y="361.82" font-size="12" text-anchor="middle" fill="#212529">4 5 0</text>
+<rect x="452" y="344" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="489" y="361.82" font-size="12" text-anchor="middle" fill="#212529">4 5 0 7</text>
+<rect x="526" y="344" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="563" y="361.82" font-size="12" text-anchor="middle" fill="#212529">4 0 7 5</text>
+<rect x="600" y="344" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="637" y="361.82" font-size="12" text-anchor="middle" fill="#212529">0 7 5 8</text>
+<rect x="674" y="344" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="711" y="361.82" font-size="12" text-anchor="middle" fill="#212529">7 5 8 0</text>
+<rect x="748" y="344" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="785" y="361.82" font-size="12" text-anchor="middle" fill="#212529">5 8 0 7</text>
+<rect x="822" y="344" width="74" height="27" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="859" y="361.82" font-size="12" text-anchor="middle" fill="#212529">8 0 7 6</text>
+<rect x="44" y="381" width="20" height="16" rx="2" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="71" y="394" font-size="12" text-anchor="start" fill="#212529">빈 슬롯에 적재</text>
+<rect x="183.92" y="381" width="20" height="16" rx="2" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="210.92" y="394" font-size="12" text-anchor="start" fill="#212529">교체하여 적재</text>
+<rect x="319.88" y="381" width="20" height="16" rx="2" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="346.88" y="394" font-size="12" text-anchor="start" fill="#212529">적중</text>
+<text x="896" y="394" font-size="13.5" text-anchor="end" fill="#e03131" font-weight="700">적중 4회, 실패 6회, 적중률 4/10 = 40%</text>
+<rect x="44" y="407" width="852" height="48.25" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="54" y="426.125" font-size="12.5" text-anchor="start" fill="#212529">가장 오래 쓰지 않은 블록을 내보낸다. 적중하면 그 블록이 가장 최근으로 옮겨 간다.</text>
+<text x="54" y="444.25" font-size="12.5" text-anchor="start" fill="#212529">7번째에서 2번째 이후 쓰지 않은 4가, 10번째에서 6번째 이후 쓰지 않은 5가 나간다.</text>
+</svg>

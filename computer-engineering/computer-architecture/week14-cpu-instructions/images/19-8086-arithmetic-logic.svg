@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 480" width="940" height="480" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>8086 산술 연산과 논리 연산 명령어</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">8086 산술 연산과 논리 연산 명령어</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">결과는 첫째 오퍼랜드(목적지)에 저장되고, 대부분 플래그도 함께 바뀐다</text>
+<text x="15" y="79" font-size="13" text-anchor="start" fill="#212529" font-weight="700">산술 연산 (Arithmetic)</text>
+<rect x="15" y="86" width="90" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="60" y="104" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">명령어</text>
+<rect x="105" y="86" width="360" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="285" y="104" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">동작</text>
+<rect x="465" y="86" width="460" height="27" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="695" y="104" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">실행 예</text>
+<rect x="15" y="113" width="90" height="27" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="60" y="131" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">ADD</text>
+<rect x="105" y="113" width="360" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="285" y="131" font-size="12.5" text-anchor="middle" fill="#212529">데이터를 더한다</text>
+<rect x="465" y="113" width="460" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="695" y="131" font-size="12.5" text-anchor="middle" fill="#212529">AL = 7, BL = 5: ADD AL, BL → AL = 12</text>
+<rect x="15" y="140" width="90" height="27" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="60" y="158" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">SUB</text>
+<rect x="105" y="140" width="360" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="285" y="158" font-size="12.5" text-anchor="middle" fill="#212529">데이터를 뺀다</text>
+<rect x="465" y="140" width="460" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="695" y="158" font-size="12.5" text-anchor="middle" fill="#212529">AL = 7, BL = 5: SUB AL, BL → AL = 2</text>
+<rect x="15" y="167" width="90" height="27" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="60" y="185" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">MUL</text>
+<rect x="105" y="167" width="360" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="285" y="185" font-size="12.5" text-anchor="middle" fill="#212529">부호 없는 8비트 또는 16비트 곱셈</text>
+<rect x="465" y="167" width="460" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="695" y="185" font-size="12.5" text-anchor="middle" fill="#212529">AL = 20, BL = 30: MUL BL → AX = 600</text>
+<rect x="15" y="194" width="90" height="27" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="60" y="212" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">DIV</text>
+<rect x="105" y="194" width="360" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="285" y="212" font-size="12.5" text-anchor="middle" fill="#212529">부호 없는 8비트 또는 16비트 나눗셈</text>
+<rect x="465" y="194" width="460" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="695" y="212" font-size="12.5" text-anchor="middle" fill="#212529">AX = 47, BL = 5: DIV BL → AL = 9(몫), AH = 2(나머지)</text>
+<rect x="15" y="221" width="90" height="27" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="60" y="239" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">INC</text>
+<rect x="105" y="221" width="360" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="285" y="239" font-size="12.5" text-anchor="middle" fill="#212529">레지스터나 기억장치의 값을 1 증가시킨다</text>
+<rect x="465" y="221" width="460" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="695" y="239" font-size="12.5" text-anchor="middle" fill="#212529">CX = 9: INC CX → CX = 10</text>
+<rect x="15" y="248" width="90" height="27" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="60" y="266" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">DEC</text>
+<rect x="105" y="248" width="360" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="285" y="266" font-size="12.5" text-anchor="middle" fill="#212529">레지스터나 기억장치의 값을 1 감소시킨다</text>
+<rect x="465" y="248" width="460" height="27" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="695" y="266" font-size="12.5" text-anchor="middle" fill="#212529">CX = 9: DEC CX → CX = 8</text>
+<text x="15" y="303" font-size="13" text-anchor="start" fill="#212529" font-weight="700">논리 연산 (Logical)</text>
+<rect x="15" y="310" width="90" height="29" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="60" y="329" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">명령어</text>
+<rect x="105" y="310" width="200" height="29" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="205" y="329" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">동작</text>
+<rect x="305" y="310" width="120" height="29" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="365" y="329" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">오퍼랜드 1</text>
+<rect x="425" y="310" width="120" height="29" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="485" y="329" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">오퍼랜드 2</text>
+<rect x="545" y="310" width="120" height="29" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="605" y="329" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">결과</text>
+<rect x="665" y="310" width="260" height="29" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="795" y="329" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">대표 용도</text>
+<rect x="15" y="339" width="90" height="29" fill="#f3f0ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="60" y="358" font-size="12.5" text-anchor="middle" fill="#7048e8" font-weight="700">AND</text>
+<rect x="105" y="339" width="200" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="205" y="358" font-size="12.5" text-anchor="middle" fill="#212529">비트 논리곱</text>
+<rect x="305" y="339" width="120" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="365" y="358" font-size="12.5" text-anchor="middle" fill="#212529">1100 1010</text>
+<rect x="425" y="339" width="120" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="485" y="358" font-size="12.5" text-anchor="middle" fill="#212529">1010 1100</text>
+<rect x="545" y="339" width="120" height="29" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="605" y="358" font-size="12.5" text-anchor="middle" fill="#f08c00" font-weight="700">1000 1000</text>
+<rect x="665" y="339" width="260" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="795" y="358" font-size="12.5" text-anchor="middle" fill="#212529">특정 비트를 0으로 만든다</text>
+<rect x="15" y="368" width="90" height="29" fill="#f3f0ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="60" y="387" font-size="12.5" text-anchor="middle" fill="#7048e8" font-weight="700">OR</text>
+<rect x="105" y="368" width="200" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="205" y="387" font-size="12.5" text-anchor="middle" fill="#212529">비트 논리합</text>
+<rect x="305" y="368" width="120" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="365" y="387" font-size="12.5" text-anchor="middle" fill="#212529">1100 1010</text>
+<rect x="425" y="368" width="120" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="485" y="387" font-size="12.5" text-anchor="middle" fill="#212529">1010 1100</text>
+<rect x="545" y="368" width="120" height="29" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="605" y="387" font-size="12.5" text-anchor="middle" fill="#f08c00" font-weight="700">1110 1110</text>
+<rect x="665" y="368" width="260" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="795" y="387" font-size="12.5" text-anchor="middle" fill="#212529">특정 비트를 1로 만든다</text>
+<rect x="15" y="397" width="90" height="29" fill="#f3f0ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="60" y="416" font-size="12.5" text-anchor="middle" fill="#7048e8" font-weight="700">XOR</text>
+<rect x="105" y="397" width="200" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="205" y="416" font-size="12.5" text-anchor="middle" fill="#212529">비트 배타적 논리합</text>
+<rect x="305" y="397" width="120" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="365" y="416" font-size="12.5" text-anchor="middle" fill="#212529">1100 1010</text>
+<rect x="425" y="397" width="120" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="485" y="416" font-size="12.5" text-anchor="middle" fill="#212529">1010 1100</text>
+<rect x="545" y="397" width="120" height="29" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="605" y="416" font-size="12.5" text-anchor="middle" fill="#f08c00" font-weight="700">0110 0110</text>
+<rect x="665" y="397" width="260" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="795" y="416" font-size="12.5" text-anchor="middle" fill="#212529">비트 반전, XOR AX, AX로 0 설정</text>
+<rect x="15" y="426" width="90" height="29" fill="#f3f0ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="60" y="445" font-size="12.5" text-anchor="middle" fill="#7048e8" font-weight="700">NOT</text>
+<rect x="105" y="426" width="200" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="205" y="445" font-size="12.5" text-anchor="middle" fill="#212529">1의 보수 (모든 비트 반전)</text>
+<rect x="305" y="426" width="120" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="365" y="445" font-size="12.5" text-anchor="middle" fill="#212529">1100 1010</text>
+<rect x="425" y="426" width="120" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="485" y="445" font-size="12.5" text-anchor="middle" fill="#212529">—</text>
+<rect x="545" y="426" width="120" height="29" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="605" y="445" font-size="12.5" text-anchor="middle" fill="#f08c00" font-weight="700">0011 0101</text>
+<rect x="665" y="426" width="260" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="795" y="445" font-size="12.5" text-anchor="middle" fill="#212529">전체 비트 반전</text>
+</svg>

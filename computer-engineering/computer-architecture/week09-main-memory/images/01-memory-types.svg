@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" width="900" height="350" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>주기억장치와 보조기억장치</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">주기억장치와 보조기억장치</text>
+<text x="450" y="51" text-anchor="middle" font-size="12.5" fill="#495057">CPU가 직접 접근하는지와 전원이 꺼져도 남는지로 갈린다</text>
+<rect x="40" y="84" width="130" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="105" y="102.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">구분</text>
+<rect x="170" y="84" width="330" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="335" y="102.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">주기억장치</text>
+<rect x="500" y="84" width="360" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="680" y="102.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">보조기억장치</text>
+<rect x="40" y="112" width="130" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="105" y="130.68" font-size="13" text-anchor="middle" fill="#212529">예</text>
+<rect x="170" y="112" width="330" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="335" y="130.68" font-size="13" text-anchor="middle" fill="#212529">RAM, ROM, 캐시 메모리</text>
+<rect x="500" y="112" width="360" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="680" y="130.68" font-size="13" text-anchor="middle" fill="#212529">SSD, HDD, FDD, CD, DVD, USB 메모리</text>
+<rect x="40" y="140" width="130" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="105" y="158.68" font-size="13" text-anchor="middle" fill="#212529">CPU 접근</text>
+<rect x="170" y="140" width="330" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="335" y="158.68" font-size="13" text-anchor="middle" fill="#212529">직접 접근한다</text>
+<rect x="500" y="140" width="360" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="680" y="158.68" font-size="13" text-anchor="middle" fill="#212529">주기억장치로 옮긴 뒤 사용한다</text>
+<rect x="40" y="168" width="130" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="105" y="186.68" font-size="13" text-anchor="middle" fill="#212529">저장 내용</text>
+<rect x="170" y="168" width="330" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="335" y="186.68" font-size="13" text-anchor="middle" fill="#212529">실행 중인 프로그램의 명령어와 데이터</text>
+<rect x="500" y="168" width="360" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="680" y="186.68" font-size="13" text-anchor="middle" fill="#212529">당장 쓰지 않는 프로그램과 데이터</text>
+<rect x="40" y="196" width="130" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="105" y="214.68" font-size="13" text-anchor="middle" fill="#212529">휘발성</text>
+<rect x="170" y="196" width="330" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="335" y="214.68" font-size="13" text-anchor="middle" fill="#212529">휘발성(Volatile), 단 ROM은 비휘발성</text>
+<rect x="500" y="196" width="360" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="680" y="214.68" font-size="13" text-anchor="middle" fill="#212529">비휘발성(Non-volatile)</text>
+<rect x="40" y="224" width="130" height="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="105" y="242.68" font-size="13" text-anchor="middle" fill="#212529">속도와 용량</text>
+<rect x="170" y="224" width="330" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="335" y="242.68" font-size="13" text-anchor="middle" fill="#212529">빠르고 작다</text>
+<rect x="500" y="224" width="360" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="680" y="242.68" font-size="13" text-anchor="middle" fill="#212529">느리고 크다</text>
+<rect x="120" y="278" width="120" height="44" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="180" y="305.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">CPU</text>
+<rect x="390" y="278" width="150" height="44" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="465" y="305.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">주기억장치</text>
+<rect x="690" y="278" width="150" height="44" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="765" y="305.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">보조기억장치</text>
+<polyline points="240,300 390,300" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)" marker-start="url(#a495057)"/>
+<text x="315" y="292" font-size="12" text-anchor="middle" fill="#212529">직접 접근</text>
+<polyline points="540,300 690,300" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)" marker-start="url(#a495057)"/>
+<text x="615" y="292" font-size="12" text-anchor="middle" fill="#212529">필요할 때 전달</text>
+</svg>

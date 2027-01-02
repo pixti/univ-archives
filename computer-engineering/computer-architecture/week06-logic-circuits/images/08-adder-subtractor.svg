@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 470" width="940" height="470" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>4비트 병렬 가감산기</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">4비트 병렬 가감산기</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">M=0이면 A + B, M=1이면 B를 2의 보수로 바꾸어 A − B를 계산한다</text>
+<rect x="130" y="250" width="90" height="76" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="175" y="293.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">FA3</text>
+<rect x="320" y="250" width="90" height="76" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="365" y="293.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">FA2</text>
+<rect x="510" y="250" width="90" height="76" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="555" y="293.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">FA1</text>
+<rect x="700" y="250" width="90" height="76" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="745" y="293.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">FA0</text>
+<circle cx="890" cy="150" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="890" y="141" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">M</text>
+<g transform="rotate(90 155.2 186)"><path d="M155.2 167 H169.9 Q187.96 167 197.2 186 Q187.96 205 169.9 205 H155.2 Q165.28 186 155.2 167 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/><path d="M148.2 167 Q158.28 186 148.2 205" fill="none" stroke="#212529" stroke-width="1.7"/></g>
+<polyline points="155.2,228 155.2,250" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="145.7" cy="106" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="145.7" y="97" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">B3</text>
+<polyline points="145.7,106 145.7,182.78" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="890,150 164.7,150 164.7,182.78" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="206.8" cy="106" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="206.8" y="97" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">A3</text>
+<polyline points="206.8,106 206.8,250" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="175" cy="362" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="175" y="381" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">S3</text>
+<polyline points="175,326 175,362" fill="none" stroke="#495057" stroke-width="1.7"/>
+<text x="270" y="281" font-size="12" text-anchor="middle" fill="#495057">C3</text>
+<g transform="rotate(90 345.2 186)"><path d="M345.2 167 H359.9 Q377.96 167 387.2 186 Q377.96 205 359.9 205 H345.2 Q355.28 186 345.2 167 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/><path d="M338.2 167 Q348.28 186 338.2 205" fill="none" stroke="#212529" stroke-width="1.7"/></g>
+<polyline points="345.2,228 345.2,250" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="335.7" cy="106" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="335.7" y="97" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">B2</text>
+<polyline points="335.7,106 335.7,182.78" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="354.7,150 354.7,182.78" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="396.8" cy="106" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="396.8" y="97" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">A2</text>
+<polyline points="396.8,106 396.8,250" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="365" cy="362" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="365" y="381" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">S2</text>
+<polyline points="365,326 365,362" fill="none" stroke="#495057" stroke-width="1.7"/>
+<text x="460" y="281" font-size="12" text-anchor="middle" fill="#495057">C2</text>
+<g transform="rotate(90 535.2 186)"><path d="M535.2 167 H549.9 Q567.96 167 577.2 186 Q567.96 205 549.9 205 H535.2 Q545.28 186 535.2 167 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/><path d="M528.2 167 Q538.28 186 528.2 205" fill="none" stroke="#212529" stroke-width="1.7"/></g>
+<polyline points="535.2,228 535.2,250" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="525.7" cy="106" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="525.7" y="97" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">B1</text>
+<polyline points="525.7,106 525.7,182.78" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="544.7,150 544.7,182.78" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="586.8" cy="106" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="586.8" y="97" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">A1</text>
+<polyline points="586.8,106 586.8,250" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="555" cy="362" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="555" y="381" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">S1</text>
+<polyline points="555,326 555,362" fill="none" stroke="#495057" stroke-width="1.7"/>
+<text x="650" y="281" font-size="12" text-anchor="middle" fill="#495057">C1</text>
+<g transform="rotate(90 725.2 186)"><path d="M725.2 167 H739.9 Q757.96 167 767.2 186 Q757.96 205 739.9 205 H725.2 Q735.28 186 725.2 167 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/><path d="M718.2 167 Q728.28 186 718.2 205" fill="none" stroke="#212529" stroke-width="1.7"/></g>
+<polyline points="725.2,228 725.2,250" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="715.7" cy="106" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="715.7" y="97" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">B0</text>
+<polyline points="715.7,106 715.7,182.78" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="734.7,150 734.7,182.78" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="776.8" cy="106" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="776.8" y="97" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">A0</text>
+<polyline points="776.8,106 776.8,250" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="745" cy="362" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="745" y="381" font-size="14" text-anchor="middle" fill="#e03131" font-weight="700">S0</text>
+<polyline points="745,326 745,362" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="320,288 220,288" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="510,288 410,288" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="700,288 600,288" fill="none" stroke="#495057" stroke-width="1.7"/>
+<circle cx="80" cy="288" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="71" y="293" font-size="14" text-anchor="end" fill="#e03131" font-weight="700">Cout</text>
+<polyline points="130,288 80,288" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="850,150 850,288 790,288" fill="none" stroke="#495057" stroke-width="1.7"/>
+<text x="812" y="281" font-size="12" text-anchor="middle" fill="#495057">C0</text>
+<rect x="20" y="398" width="440" height="48.25" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="30" y="417.125" font-size="12.5" text-anchor="start" fill="#212529">M=0 (덧셈): B ⊕ 0 = B이고 C0 = 0이다.</text>
+<text x="30" y="435.25" font-size="12.5" text-anchor="start" fill="#212529">결과는 A + B이다.</text>
+<rect x="480" y="398" width="440" height="48.25" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="490" y="417.125" font-size="12.5" text-anchor="start" fill="#212529">M=1 (뺄셈): B ⊕ 1 = B'(1의 보수)이고 C0 = 1이다.</text>
+<text x="490" y="435.25" font-size="12.5" text-anchor="start" fill="#212529">결과는 A + B' + 1 = A − B이다.</text>
+<circle cx="354.7" cy="150" r="3.2" fill="#495057"/>
+<circle cx="544.7" cy="150" r="3.2" fill="#495057"/>
+<circle cx="734.7" cy="150" r="3.2" fill="#495057"/>
+<circle cx="850" cy="150" r="3.2" fill="#495057"/>
+</svg>

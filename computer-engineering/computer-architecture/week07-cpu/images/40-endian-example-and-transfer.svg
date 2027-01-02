@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 500" width="940" height="500" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>0x12345678의 저장과 이종 시스템 전송</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">0x12345678의 저장과 이종 시스템 전송</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">바이 엔디언(Bi-Endian)은 두 방식 중 하나를 골라 쓸 수 있으며 ARM이 대표적이다</text>
+<rect x="540" y="86" width="380" height="236" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="195" y="98" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">빅 엔디언</text>
+<rect x="150" y="110" width="90" height="40" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="195" y="135.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">12</text>
+<text x="140" y="135" font-size="13" text-anchor="end" fill="#495057">0x00</text>
+<rect x="150" y="150" width="90" height="40" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="195" y="175.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">34</text>
+<text x="140" y="175" font-size="13" text-anchor="end" fill="#495057">0x01</text>
+<rect x="150" y="190" width="90" height="40" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="195" y="215.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">56</text>
+<text x="140" y="215" font-size="13" text-anchor="end" fill="#495057">0x02</text>
+<rect x="150" y="230" width="90" height="40" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="195" y="255.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">78</text>
+<text x="140" y="255" font-size="13" text-anchor="end" fill="#495057">0x03</text>
+<text x="405" y="98" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">리틀 엔디언</text>
+<rect x="360" y="110" width="90" height="40" rx="0" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="405" y="135.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">78</text>
+<text x="350" y="135" font-size="13" text-anchor="end" fill="#495057">0x00</text>
+<rect x="360" y="150" width="90" height="40" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="405" y="175.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">56</text>
+<text x="350" y="175" font-size="13" text-anchor="end" fill="#495057">0x01</text>
+<rect x="360" y="190" width="90" height="40" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="405" y="215.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">34</text>
+<text x="350" y="215" font-size="13" text-anchor="end" fill="#495057">0x02</text>
+<rect x="360" y="230" width="90" height="40" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="405" y="255.4" font-size="15" text-anchor="middle" fill="#212529" font-weight="700">12</text>
+<text x="350" y="255" font-size="13" text-anchor="end" fill="#495057">0x03</text>
+<text x="195" y="294" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">12 34 56 78</text>
+<text x="405" y="294" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">78 56 34 12</text>
+<text x="300" y="318" font-size="12.5" text-anchor="middle" fill="#495057">낮은 주소부터 읽은 바이트 나열(값은 둘 다 0x12345678)</text>
+<text x="554" y="108" font-size="14" text-anchor="start" fill="#212529" font-weight="700">변환 없이 전송하면</text>
+<rect x="560" y="124" width="150" height="50" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="635" y="145.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">PowerPC</text>
+<text x="635" y="162.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">(빅 엔디언)</text>
+<rect x="750" y="124" width="150" height="50" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="825" y="145.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">Intel x86</text>
+<text x="825" y="162.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">(리틀 엔디언)</text>
+<polyline points="710,149 750,149" fill="none" stroke="#212529" stroke-width="2" marker-end="url(#a212529)" marker-start="url(#a212529)"/>
+<text x="730" y="204" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">보낸 값: 0x12345678</text>
+<text x="730" y="230" font-size="13.5" text-anchor="middle" fill="#212529">전송 바이트: 12 34 56 78</text>
+<text x="730" y="256" font-size="13.5" text-anchor="middle" fill="#e03131" font-weight="700">받은 쪽의 해석: 0x78563412</text>
+<text x="730" y="294" font-size="12.5" text-anchor="middle" fill="#495057">송수신 전에 바이트 순서를 맞추어야 한다</text>
+<rect x="40" y="350" width="200" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="140" y="370.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">방식</text>
+<rect x="240" y="350" width="260" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="370" y="370.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">낮은 주소에 저장하는 바이트</text>
+<rect x="500" y="350" width="400" height="32" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="700" y="370.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">사용 예</text>
+<rect x="40" y="382" width="200" height="32" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="140" y="402.68" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">빅 엔디언(BE)</text>
+<rect x="240" y="382" width="260" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="370" y="402.68" font-size="13" text-anchor="middle" fill="#212529">최상위 바이트</text>
+<rect x="500" y="382" width="400" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="700" y="402.68" font-size="13" text-anchor="middle" fill="#212529">PowerPC, SPARC, MIPS, 네트워크 바이트 순서</text>
+<rect x="40" y="414" width="200" height="32" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="140" y="434.68" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">리틀 엔디언(LE)</text>
+<rect x="240" y="414" width="260" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="370" y="434.68" font-size="13" text-anchor="middle" fill="#212529">최하위 바이트</text>
+<rect x="500" y="414" width="400" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="700" y="434.68" font-size="13" text-anchor="middle" fill="#212529">인텔 x86 계열</text>
+<rect x="40" y="446" width="200" height="32" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="140" y="466.68" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">바이 엔디언</text>
+<rect x="240" y="446" width="260" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="370" y="466.68" font-size="13" text-anchor="middle" fill="#212529">설정에 따라 선택</text>
+<rect x="500" y="446" width="400" height="32" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="700" y="466.68" font-size="13" text-anchor="middle" fill="#212529">ARM</text>
+</svg>

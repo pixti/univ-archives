@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 430" width="940" height="430" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>입출력 모듈의 위치</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">입출력 모듈의 위치</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">보조기억장치와 입출력장치는 제어기(입출력 모듈)를 거쳐 시스템 버스에 연결된다</text>
+<rect x="20" y="84" width="120" height="140" rx="6" fill="#1c7ed6" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="80" y="160.48" font-size="18" text-anchor="middle" fill="#fff" font-weight="700">CPU</text>
+<polyline points="140,104 820,104" fill="none" stroke="#e03131" stroke-width="2.2" marker-end="url(#ae03131)"/>
+<polyline points="142,138 820,138" fill="none" stroke="#212529" stroke-width="2.2" marker-end="url(#a212529)" marker-start="url(#a212529)"/>
+<polyline points="140,178 820,178" fill="none" stroke="#868e96" stroke-width="2.2" marker-end="url(#a868e96)"/>
+<polyline points="820,202 142,202" fill="none" stroke="#868e96" stroke-width="2.2" marker-end="url(#a868e96)"/>
+<text x="832" y="109" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">주소버스</text>
+<text x="832" y="143" font-size="14" text-anchor="start" fill="#212529" font-weight="700">데이터버스</text>
+<text x="832" y="195" font-size="14" text-anchor="start" fill="#495057" font-weight="700">제어버스</text>
+<circle cx="190" cy="104" r="3.6" fill="#e03131"/>
+<polyline points="190,104 190,335" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<circle cx="225" cy="138" r="3.6" fill="#212529"/>
+<polyline points="225,142 225,335" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)" marker-start="url(#a212529)"/>
+<circle cx="260" cy="178" r="3.6" fill="#868e96"/>
+<polyline points="260,178 260,335" fill="none" stroke="#868e96" stroke-width="1.8" marker-end="url(#a868e96)"/>
+<circle cx="290" cy="202" r="3.6" fill="#868e96"/>
+<polyline points="290,336 290,206" fill="none" stroke="#868e96" stroke-width="1.8" marker-end="url(#a868e96)"/>
+<rect x="170" y="336" width="140" height="58" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="240" y="360.94" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">주기억장치</text>
+<text x="240" y="379.14" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">(RAM)</text>
+<circle cx="355" cy="104" r="3.6" fill="#e03131"/>
+<polyline points="355,104 355,269" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<circle cx="390" cy="138" r="3.6" fill="#212529"/>
+<polyline points="390,142 390,269" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)" marker-start="url(#a212529)"/>
+<circle cx="425" cy="178" r="3.6" fill="#868e96"/>
+<polyline points="425,178 425,269" fill="none" stroke="#868e96" stroke-width="1.8" marker-end="url(#a868e96)"/>
+<circle cx="455" cy="202" r="3.6" fill="#868e96"/>
+<polyline points="455,270 455,206" fill="none" stroke="#868e96" stroke-width="1.8" marker-end="url(#a868e96)"/>
+<rect x="335" y="270" width="140" height="36" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="405" y="293.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">제어기</text>
+<polyline points="405,306 405,335" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)" marker-start="url(#a495057)"/>
+<rect x="335" y="336" width="140" height="58" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="405" y="370.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">보조기억장치</text>
+<circle cx="520" cy="104" r="3.6" fill="#e03131"/>
+<polyline points="520,104 520,269" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<circle cx="555" cy="138" r="3.6" fill="#212529"/>
+<polyline points="555,142 555,269" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)" marker-start="url(#a212529)"/>
+<circle cx="590" cy="178" r="3.6" fill="#868e96"/>
+<polyline points="590,178 590,269" fill="none" stroke="#868e96" stroke-width="1.8" marker-end="url(#a868e96)"/>
+<circle cx="620" cy="202" r="3.6" fill="#868e96"/>
+<polyline points="620,270 620,206" fill="none" stroke="#868e96" stroke-width="1.8" marker-end="url(#a868e96)"/>
+<rect x="500" y="270" width="140" height="36" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="570" y="293.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">제어기</text>
+<polyline points="570,306 570,335" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)" marker-start="url(#a495057)"/>
+<rect x="500" y="336" width="140" height="58" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="570" y="370.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">입력장치</text>
+<circle cx="685" cy="104" r="3.6" fill="#e03131"/>
+<polyline points="685,104 685,269" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)"/>
+<circle cx="720" cy="138" r="3.6" fill="#212529"/>
+<polyline points="720,142 720,269" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)" marker-start="url(#a212529)"/>
+<circle cx="755" cy="178" r="3.6" fill="#868e96"/>
+<polyline points="755,178 755,269" fill="none" stroke="#868e96" stroke-width="1.8" marker-end="url(#a868e96)"/>
+<circle cx="785" cy="202" r="3.6" fill="#868e96"/>
+<polyline points="785,270 785,206" fill="none" stroke="#868e96" stroke-width="1.8" marker-end="url(#a868e96)"/>
+<rect x="665" y="270" width="140" height="36" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="735" y="293.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">제어기</text>
+<polyline points="735,306 735,335" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)" marker-start="url(#a495057)"/>
+<rect x="665" y="336" width="140" height="58" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="735" y="370.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">출력장치</text>
+<text x="470" y="418" font-size="13" text-anchor="middle" fill="#212529">주소는 CPU에서 나가는 한 방향, 데이터는 양방향이며, 제어 신호는 방향별로 선이 따로 있다.</text>
+</svg>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 610" width="960" height="610" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>디스크 팩의 구조</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">디스크 팩의 구조</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">섹터가 모여 트랙, 트랙이 모여 표면, 모든 표면의 같은 번호 트랙이 모여 실린더가 된다</text>
+<rect x="12" y="66" width="520" height="410" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="544" y="66" width="404" height="410" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="26" y="88" font-size="14" text-anchor="start" fill="#212529" font-weight="700">옆에서 본 디스크 팩</text>
+<text x="558" y="88" font-size="14" text-anchor="start" fill="#212529" font-weight="700">위에서 본 표면 한 개</text>
+<rect x="209" y="170" width="22" height="266" fill="#dee2e6" stroke="#868e96" stroke-width="1.4"/>
+<path d="M55 370 v11 A165 34 0 0 0 385 381 v-11 Z" fill="#ced4da" stroke="#868e96" stroke-width="1.4"/>
+<ellipse cx="220" cy="370" rx="165" ry="34" fill="#f8f9fa" stroke="#868e96" stroke-width="1.4"/>
+<ellipse cx="220" cy="370" rx="140" ry="28.848484848484848" fill="none" stroke="#adb5bd" stroke-width="1"/>
+<ellipse cx="220" cy="370" rx="75" ry="15.454545454545455" fill="none" stroke="#adb5bd" stroke-width="1"/>
+<ellipse cx="220" cy="370" rx="48" ry="9.89090909090909" fill="none" stroke="#adb5bd" stroke-width="1"/>
+<ellipse cx="220" cy="370" rx="108" ry="22.254545454545454" fill="none" stroke="#1c7ed6" stroke-width="2.8"/>
+<rect x="209" y="270" width="22" height="70" fill="#dee2e6" stroke="#868e96" stroke-width="1.4"/>
+<path d="M55 270 v11 A165 34 0 0 0 385 281 v-11 Z" fill="#ced4da" stroke="#868e96" stroke-width="1.4"/>
+<ellipse cx="220" cy="270" rx="165" ry="34" fill="#f8f9fa" stroke="#868e96" stroke-width="1.4"/>
+<ellipse cx="220" cy="270" rx="140" ry="28.848484848484848" fill="none" stroke="#adb5bd" stroke-width="1"/>
+<ellipse cx="220" cy="270" rx="75" ry="15.454545454545455" fill="none" stroke="#adb5bd" stroke-width="1"/>
+<ellipse cx="220" cy="270" rx="48" ry="9.89090909090909" fill="none" stroke="#adb5bd" stroke-width="1"/>
+<ellipse cx="220" cy="270" rx="108" ry="22.254545454545454" fill="none" stroke="#1c7ed6" stroke-width="2.8"/>
+<rect x="209" y="170" width="22" height="70" fill="#dee2e6" stroke="#868e96" stroke-width="1.4"/>
+<path d="M55 170 v11 A165 34 0 0 0 385 181 v-11 Z" fill="#ced4da" stroke="#868e96" stroke-width="1.4"/>
+<ellipse cx="220" cy="170" rx="165" ry="34" fill="#f8f9fa" stroke="#868e96" stroke-width="1.4"/>
+<ellipse cx="220" cy="170" rx="140" ry="28.848484848484848" fill="none" stroke="#adb5bd" stroke-width="1"/>
+<ellipse cx="220" cy="170" rx="75" ry="15.454545454545455" fill="none" stroke="#adb5bd" stroke-width="1"/>
+<ellipse cx="220" cy="170" rx="48" ry="9.89090909090909" fill="none" stroke="#adb5bd" stroke-width="1"/>
+<ellipse cx="220" cy="170" rx="108" ry="22.254545454545454" fill="none" stroke="#1c7ed6" stroke-width="2.8"/>
+<rect x="209" y="118" width="22" height="50" fill="#dee2e6" stroke="#868e96" stroke-width="1.4"/>
+<polyline points="112,170 112,370" fill="none" stroke="#1c7ed6" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polyline points="328,170 328,370" fill="none" stroke="#1c7ed6" stroke-width="1.6" stroke-dasharray="6 4"/>
+<path d="M190 122 A32 9 0 0 0 250 122" fill="none" stroke="#212529" stroke-width="1.8" marker-end="url(#a212529)"/>
+<text x="182" y="120" font-size="12.5" text-anchor="end" fill="#212529" font-weight="700">회전축</text>
+<rect x="430" y="128" width="16" height="310" rx="3" fill="#495057" stroke="#495057" stroke-width="1.5"/>
+<polyline points="430,155 328,155" fill="none" stroke="#e8590c" stroke-width="3"/>
+<polygon points="321,155 335,155 328,167" fill="#e03131"/>
+<polyline points="430,226 328,226" fill="none" stroke="#e8590c" stroke-width="3"/>
+<polygon points="321,226 335,226 328,214" fill="#e03131"/>
+<polyline points="430,255 328,255" fill="none" stroke="#e8590c" stroke-width="3"/>
+<polygon points="321,255 335,255 328,267" fill="#e03131"/>
+<polyline points="430,326 328,326" fill="none" stroke="#e8590c" stroke-width="3"/>
+<polygon points="321,326 335,326 328,314" fill="#e03131"/>
+<polyline points="430,355 328,355" fill="none" stroke="#e8590c" stroke-width="3"/>
+<polygon points="321,355 335,355 328,367" fill="#e03131"/>
+<polyline points="430,426 328,426" fill="none" stroke="#e8590c" stroke-width="3"/>
+<polygon points="321,426 335,426 328,414" fill="#e03131"/>
+<text x="454" y="159" font-size="12.5" text-anchor="start" fill="#e8590c" font-weight="700">암</text>
+<text x="454" y="175" font-size="11" text-anchor="start" fill="#e8590c">(함께 이동)</text>
+<polyline points="392,112 484,112" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)" marker-start="url(#ae8590c)"/>
+<text x="438" y="104" font-size="12" text-anchor="middle" fill="#e8590c" font-weight="700">탐색(안팎 이동)</text>
+<text x="338" y="345" font-size="12" text-anchor="start" fill="#e03131" font-weight="700">헤드(면당 1개)</text>
+<text x="26" y="142" font-size="12.5" text-anchor="start" fill="#212529" font-weight="700">원판</text>
+<polyline points="40,147 64,161" fill="none" stroke="#495057" stroke-width="1.2"/>
+<text x="26" y="236" font-size="12" text-anchor="start" fill="#212529">윗면</text>
+<polyline points="44,241 82,260" fill="none" stroke="#495057" stroke-width="1.2"/>
+<text x="26" y="326" font-size="12" text-anchor="start" fill="#212529">아랫면</text>
+<polyline points="56,313 84,302" fill="none" stroke="#495057" stroke-width="1.2"/>
+<text x="150" y="452" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">실린더: 점선으로 이은 파란 트랙 전체</text>
+<ellipse cx="736" cy="272" rx="140" ry="140" fill="#f8f9fa" stroke="#868e96" stroke-width="1.4"/>
+<path fill-rule="evenodd" d="M620 272 a116 116 0 1 0 232 0 a116 116 0 1 0 -232 0 M644 272 a92 92 0 1 0 184 0 a92 92 0 1 0 -184 0" fill="#d0ebff"/>
+<ellipse cx="736" cy="272" rx="140" ry="140" fill="none" stroke="#868e96" stroke-width="1.1"/>
+<ellipse cx="736" cy="272" rx="116" ry="116" fill="none" stroke="#868e96" stroke-width="1.1"/>
+<ellipse cx="736" cy="272" rx="92" ry="92" fill="none" stroke="#868e96" stroke-width="1.1"/>
+<ellipse cx="736" cy="272" rx="68" ry="68" fill="none" stroke="#868e96" stroke-width="1.1"/>
+<ellipse cx="736" cy="272" rx="44" ry="44" fill="none" stroke="#868e96" stroke-width="1.1"/>
+<polyline points="756,272 876,272" fill="none" stroke="#adb5bd" stroke-width="1"/>
+<polyline points="750.142,257.858 834.995,173.005" fill="none" stroke="#adb5bd" stroke-width="1"/>
+<polyline points="736,252 736,132" fill="none" stroke="#adb5bd" stroke-width="1"/>
+<polyline points="721.858,257.858 637.005,173.005" fill="none" stroke="#adb5bd" stroke-width="1"/>
+<polyline points="716,272 596,272" fill="none" stroke="#adb5bd" stroke-width="1"/>
+<polyline points="721.858,286.142 637.005,370.995" fill="none" stroke="#adb5bd" stroke-width="1"/>
+<polyline points="736,292 736,412" fill="none" stroke="#adb5bd" stroke-width="1"/>
+<polyline points="750.142,286.142 834.995,370.995" fill="none" stroke="#adb5bd" stroke-width="1"/>
+<path d="M818.0 190.0 A116 116 0 0 0 736.0 156.0 L736.0 180.0 A92 92 0 0 1 801.1 206.9 Z" fill="#ffd8a8" stroke="#e8590c" stroke-width="1.6"/>
+<ellipse cx="736" cy="272" rx="20" ry="20" fill="#dee2e6" stroke="#868e96" stroke-width="1.4"/>
+<polyline points="781,174 828,122" fill="none" stroke="#e8590c" stroke-width="1.3"/>
+<text x="832" y="120" font-size="13" text-anchor="start" fill="#e8590c" font-weight="700">섹터</text>
+<polyline points="654,338 612,400" fill="none" stroke="#1c7ed6" stroke-width="1.3"/>
+<text x="604" y="415" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">트랙</text>
+<text x="736" y="440" font-size="12" text-anchor="middle" fill="#212529">동심원 하나가 트랙, 트랙을 나눈 한 칸이 섹터(블록)</text>
+<rect x="20" y="490" width="164" height="50" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="102" y="511" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">섹터</text>
+<text x="102" y="530" font-size="11.5" text-anchor="middle" fill="#495057">읽고 쓰는 최소 단위</text>
+<polyline points="184,515 208,515" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="208" y="490" width="164" height="50" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="290" y="511" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">트랙</text>
+<text x="290" y="530" font-size="11.5" text-anchor="middle" fill="#495057">섹터 × 트랙당 섹터 수</text>
+<polyline points="372,515 396,515" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="396" y="490" width="164" height="50" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="478" y="511" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">표면</text>
+<text x="478" y="530" font-size="11.5" text-anchor="middle" fill="#495057">트랙 × 면당 트랙 수</text>
+<polyline points="560,515 584,515" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="584" y="490" width="164" height="50" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="666" y="511" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">원판</text>
+<text x="666" y="530" font-size="11.5" text-anchor="middle" fill="#495057">표면 × 2</text>
+<polyline points="748,515 772,515" fill="none" stroke="#495057" stroke-width="1.8" marker-end="url(#a495057)"/>
+<rect x="772" y="490" width="164" height="50" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="854" y="511" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">디스크 팩</text>
+<text x="854" y="530" font-size="11.5" text-anchor="middle" fill="#495057">원판 × 원판 수</text>
+<text x="480" y="568" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">실린더 수 = 면당 트랙 수,  실린더 용량 = 트랙 용량 × 표면 수</text>
+<text x="480" y="592" font-size="12.5" text-anchor="middle" fill="#212529">암을 움직이지 않고 읽을 수 있는 범위가 실린더이므로 이어진 데이터는 같은 실린더에 둔다.</text>
+</svg>

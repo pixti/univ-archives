@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 612" width="960" height="612" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>64K×8비트 칩 4개의 직렬·병렬 연결</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">64K×8비트 칩 4개의 직렬·병렬 연결</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">전체 용량은 256KB로 같고, 직렬은 주소가 2비트, 병렬은 데이터가 24비트 늘어난다</text>
+<rect x="12" y="66" width="462" height="534" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="486" y="66" width="462" height="534" rx="10" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="26" y="88" font-size="14" text-anchor="start" fill="#212529" font-weight="700">직렬 연결: 주소 공간을 4배로</text>
+<text x="28" y="112" font-size="12.5" text-anchor="start" fill="#1c7ed6" font-weight="700">주소 18비트 (A17~A0)</text>
+<rect x="74" y="182" width="88" height="316" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="118" y="336.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">디코더</text>
+<text x="118" y="353.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">2→4</text>
+<polyline points="42,124 42,340 74,340" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)"/>
+<text x="48" y="168" font-size="12" text-anchor="start" fill="#e8590c" font-weight="700">상위 A17, A16</text>
+<polyline points="42,124 208,124 208,490" fill="none" stroke="#1c7ed6" stroke-width="3"/>
+<circle cx="42" cy="124" r="3.5" fill="#1c7ed6"/>
+<text x="216" y="142" font-size="12" text-anchor="start" fill="#1c7ed6" font-weight="700">하위 A15~A0</text>
+<rect x="274" y="176" width="116" height="68" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="332" y="195" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">칩 0 (64K×8)</text>
+<text x="332" y="215" font-size="11" text-anchor="middle" fill="#495057">00000h ~</text>
+<text x="332" y="231" font-size="11" text-anchor="middle" fill="#495057">0FFFFh</text>
+<polyline points="162,192 274,192" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)"/>
+<text x="184" y="187" font-size="12" text-anchor="middle" fill="#e8590c" font-weight="700">00</text>
+<text x="267" y="187" font-size="11" text-anchor="end" fill="#e8590c" font-weight="700">CS0</text>
+<polyline points="208,226 274,226" fill="none" stroke="#1c7ed6" stroke-width="2.4" marker-end="url(#a1c7ed6)"/>
+<circle cx="208" cy="226" r="4" fill="#1c7ed6"/>
+<polyline points="390,210 424,210" fill="none" stroke="#2f9e44" stroke-width="2.4"/>
+<rect x="274" y="264" width="116" height="68" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="332" y="283" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">칩 1 (64K×8)</text>
+<text x="332" y="303" font-size="11" text-anchor="middle" fill="#495057">10000h ~</text>
+<text x="332" y="319" font-size="11" text-anchor="middle" fill="#495057">1FFFFh</text>
+<polyline points="162,280 274,280" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)"/>
+<text x="184" y="275" font-size="12" text-anchor="middle" fill="#e8590c" font-weight="700">01</text>
+<text x="267" y="275" font-size="11" text-anchor="end" fill="#e8590c" font-weight="700">CS1</text>
+<polyline points="208,314 274,314" fill="none" stroke="#1c7ed6" stroke-width="2.4" marker-end="url(#a1c7ed6)"/>
+<circle cx="208" cy="314" r="4" fill="#1c7ed6"/>
+<polyline points="390,298 424,298" fill="none" stroke="#2f9e44" stroke-width="2.4"/>
+<circle cx="424" cy="298" r="4" fill="#2f9e44"/>
+<rect x="274" y="352" width="116" height="68" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="332" y="371" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">칩 2 (64K×8)</text>
+<text x="332" y="391" font-size="11" text-anchor="middle" fill="#495057">20000h ~</text>
+<text x="332" y="407" font-size="11" text-anchor="middle" fill="#495057">2FFFFh</text>
+<polyline points="162,368 274,368" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)"/>
+<text x="184" y="363" font-size="12" text-anchor="middle" fill="#e8590c" font-weight="700">10</text>
+<text x="267" y="363" font-size="11" text-anchor="end" fill="#e8590c" font-weight="700">CS2</text>
+<polyline points="208,402 274,402" fill="none" stroke="#1c7ed6" stroke-width="2.4" marker-end="url(#a1c7ed6)"/>
+<circle cx="208" cy="402" r="4" fill="#1c7ed6"/>
+<polyline points="390,386 424,386" fill="none" stroke="#2f9e44" stroke-width="2.4"/>
+<circle cx="424" cy="386" r="4" fill="#2f9e44"/>
+<rect x="274" y="440" width="116" height="68" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="332" y="459" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">칩 3 (64K×8)</text>
+<text x="332" y="479" font-size="11" text-anchor="middle" fill="#495057">30000h ~</text>
+<text x="332" y="495" font-size="11" text-anchor="middle" fill="#495057">3FFFFh</text>
+<polyline points="162,456 274,456" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)"/>
+<text x="184" y="451" font-size="12" text-anchor="middle" fill="#e8590c" font-weight="700">11</text>
+<text x="267" y="451" font-size="11" text-anchor="end" fill="#e8590c" font-weight="700">CS3</text>
+<polyline points="208,490 274,490" fill="none" stroke="#1c7ed6" stroke-width="2.4" marker-end="url(#a1c7ed6)"/>
+<polyline points="390,474 424,474" fill="none" stroke="#2f9e44" stroke-width="2.4"/>
+<circle cx="424" cy="474" r="4" fill="#2f9e44"/>
+<polyline points="424,474 424,150" fill="none" stroke="#2f9e44" stroke-width="3" marker-end="url(#a2f9e44)"/>
+<text x="424" y="142" font-size="12" text-anchor="middle" fill="#2f9e44" font-weight="700">D7~D0</text>
+<text x="424" y="126" font-size="12" text-anchor="middle" fill="#2f9e44" font-weight="700">데이터 8비트</text>
+<rect x="26" y="528" width="434" height="48.25" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="36" y="547.125" font-size="12.5" text-anchor="start" fill="#212529">256K×8비트 = 256KB, 주소 18비트, 데이터 8비트</text>
+<text x="36" y="565.25" font-size="12.5" text-anchor="start" fill="#212529">상위 2비트가 고른 칩 1개만 데이터 버스를 쓴다</text>
+<text x="500" y="88" font-size="14" text-anchor="start" fill="#212529" font-weight="700">병렬 연결: 한 번에 읽는 폭을 4배로</text>
+<text x="502" y="112" font-size="12.5" text-anchor="start" fill="#1c7ed6" font-weight="700">주소 16비트 (A15~A0)</text>
+<polyline points="526,120 526,490" fill="none" stroke="#1c7ed6" stroke-width="3"/>
+<polyline points="578,154 578,456" fill="none" stroke="#e8590c" stroke-width="1.8"/>
+<text x="570" y="146" font-size="12" text-anchor="start" fill="#e8590c" font-weight="700">칩 선택 CS (공통)</text>
+<rect x="654" y="176" width="116" height="68" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="712" y="195" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">칩 3 (64K×8)</text>
+<text x="712" y="215" font-size="11" text-anchor="middle" fill="#495057">0000h ~</text>
+<text x="712" y="231" font-size="11" text-anchor="middle" fill="#495057">FFFFh</text>
+<polyline points="578,192 654,192" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)"/>
+<polyline points="526,226 654,226" fill="none" stroke="#1c7ed6" stroke-width="2.4" marker-end="url(#a1c7ed6)"/>
+<circle cx="578" cy="192" r="3.5" fill="#e8590c"/>
+<circle cx="526" cy="226" r="4" fill="#1c7ed6"/>
+<polyline points="770,210 858,210" fill="none" stroke="#2f9e44" stroke-width="2.4" marker-end="url(#a2f9e44)"/>
+<text x="814" y="202" font-size="11.5" text-anchor="middle" fill="#2f9e44">8비트</text>
+<text x="866" y="214" font-size="12.5" text-anchor="start" fill="#2f9e44" font-weight="700">D31~D24</text>
+<rect x="654" y="264" width="116" height="68" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="712" y="283" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">칩 2 (64K×8)</text>
+<text x="712" y="303" font-size="11" text-anchor="middle" fill="#495057">0000h ~</text>
+<text x="712" y="319" font-size="11" text-anchor="middle" fill="#495057">FFFFh</text>
+<polyline points="578,280 654,280" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)"/>
+<polyline points="526,314 654,314" fill="none" stroke="#1c7ed6" stroke-width="2.4" marker-end="url(#a1c7ed6)"/>
+<circle cx="578" cy="280" r="3.5" fill="#e8590c"/>
+<circle cx="526" cy="314" r="4" fill="#1c7ed6"/>
+<polyline points="770,298 858,298" fill="none" stroke="#2f9e44" stroke-width="2.4" marker-end="url(#a2f9e44)"/>
+<text x="814" y="290" font-size="11.5" text-anchor="middle" fill="#2f9e44">8비트</text>
+<text x="866" y="302" font-size="12.5" text-anchor="start" fill="#2f9e44" font-weight="700">D23~D16</text>
+<rect x="654" y="352" width="116" height="68" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="712" y="371" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">칩 1 (64K×8)</text>
+<text x="712" y="391" font-size="11" text-anchor="middle" fill="#495057">0000h ~</text>
+<text x="712" y="407" font-size="11" text-anchor="middle" fill="#495057">FFFFh</text>
+<polyline points="578,368 654,368" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)"/>
+<polyline points="526,402 654,402" fill="none" stroke="#1c7ed6" stroke-width="2.4" marker-end="url(#a1c7ed6)"/>
+<circle cx="578" cy="368" r="3.5" fill="#e8590c"/>
+<circle cx="526" cy="402" r="4" fill="#1c7ed6"/>
+<polyline points="770,386 858,386" fill="none" stroke="#2f9e44" stroke-width="2.4" marker-end="url(#a2f9e44)"/>
+<text x="814" y="378" font-size="11.5" text-anchor="middle" fill="#2f9e44">8비트</text>
+<text x="866" y="390" font-size="12.5" text-anchor="start" fill="#2f9e44" font-weight="700">D15~D8</text>
+<rect x="654" y="440" width="116" height="68" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="712" y="459" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">칩 0 (64K×8)</text>
+<text x="712" y="479" font-size="11" text-anchor="middle" fill="#495057">0000h ~</text>
+<text x="712" y="495" font-size="11" text-anchor="middle" fill="#495057">FFFFh</text>
+<polyline points="578,456 654,456" fill="none" stroke="#e8590c" stroke-width="1.8" marker-end="url(#ae8590c)"/>
+<polyline points="526,490 654,490" fill="none" stroke="#1c7ed6" stroke-width="2.4" marker-end="url(#a1c7ed6)"/>
+<polyline points="770,474 858,474" fill="none" stroke="#2f9e44" stroke-width="2.4" marker-end="url(#a2f9e44)"/>
+<text x="814" y="466" font-size="11.5" text-anchor="middle" fill="#2f9e44">8비트</text>
+<text x="866" y="478" font-size="12.5" text-anchor="start" fill="#2f9e44" font-weight="700">D7~D0</text>
+<text x="934" y="142" font-size="12" text-anchor="end" fill="#2f9e44" font-weight="700">데이터 32비트</text>
+<rect x="500" y="528" width="434" height="48.25" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="510" y="547.125" font-size="12.5" text-anchor="start" fill="#212529">64K×32비트 = 256KB, 주소 16비트, 데이터 32비트</text>
+<text x="510" y="565.25" font-size="12.5" text-anchor="start" fill="#212529">모든 칩이 같은 주소에서 8비트씩 동시에 내보낸다</text>
+</svg>

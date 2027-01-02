@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 360" width="930" height="360" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>-132.0625의 IEEE 754 변환 결과</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="465" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">-132.0625의 IEEE 754 변환 결과</text>
+<text x="465" y="51" text-anchor="middle" font-size="12.5" fill="#495057">변환기가 보여 주는 값을 필드별로 정리한 것이다</text>
+<rect x="33" y="105" width="27" height="32" rx="0" fill="#fff5f5" stroke="#e03131" stroke-width="1.1"/>
+<text x="46.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="60" y="105" width="27" height="32" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.1"/>
+<text x="73.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="87" y="105" width="27" height="32" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.1"/>
+<text x="100.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="114" y="105" width="27" height="32" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.1"/>
+<text x="127.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="141" y="105" width="27" height="32" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.1"/>
+<text x="154.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="168" y="105" width="27" height="32" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.1"/>
+<text x="181.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="195" y="105" width="27" height="32" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.1"/>
+<text x="208.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="222" y="105" width="27" height="32" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.1"/>
+<text x="235.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="249" y="105" width="27" height="32" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.1"/>
+<text x="262.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="276" y="105" width="27" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="289.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="303" y="105" width="27" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="316.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="330" y="105" width="27" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="343.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="357" y="105" width="27" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="370.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="384" y="105" width="27" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="397.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="411" y="105" width="27" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="424.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="438" y="105" width="27" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="451.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="465" y="105" width="27" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="478.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="492" y="105" width="27" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="505.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="519" y="105" width="27" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="532.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="546" y="105" width="27" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="559.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="573" y="105" width="27" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="586.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="600" y="105" width="27" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="613.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="627" y="105" width="27" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="640.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="654" y="105" width="27" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="667.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="681" y="105" width="27" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="694.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="708" y="105" width="27" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="721.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="735" y="105" width="27" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="748.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="762" y="105" width="27" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="775.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="789" y="105" width="27" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="802.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="816" y="105" width="27" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="829.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="843" y="105" width="27" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="856.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="870" y="105" width="27" height="32" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.1"/>
+<text x="883.5" y="126.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="46.5" y="151" font-size="11" text-anchor="middle" fill="#495057">31</text>
+<text x="73.5" y="151" font-size="11" text-anchor="middle" fill="#495057">30</text>
+<text x="262.5" y="151" font-size="11" text-anchor="middle" fill="#495057">23</text>
+<text x="289.5" y="151" font-size="11" text-anchor="middle" fill="#495057">22</text>
+<text x="883.5" y="151" font-size="11" text-anchor="middle" fill="#495057">0</text>
+<text x="46.5" y="95" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">부호</text>
+<text x="168" y="95" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="700">지수 8비트</text>
+<text x="586.5" y="95" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">가수 23비트</text>
+<rect x="33" y="175" width="130" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="98" y="194.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">구분</text>
+<rect x="163" y="175" width="90" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="208" y="194.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">부호</text>
+<rect x="253" y="175" width="260" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="383" y="194.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">지수</text>
+<rect x="513" y="175" width="384" height="30" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="705" y="194.86" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">가수</text>
+<rect x="33" y="205" width="130" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="98" y="224.86" font-size="13.5" text-anchor="middle" fill="#212529">저장된 정수</text>
+<rect x="163" y="205" width="90" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="208" y="224.86" font-size="13.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="253" y="205" width="260" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="383" y="224.86" font-size="13.5" text-anchor="middle" fill="#212529">134</text>
+<rect x="513" y="205" width="384" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="705" y="224.86" font-size="13.5" text-anchor="middle" fill="#212529">266240</text>
+<rect x="33" y="235" width="130" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="98" y="254.86" font-size="13.5" text-anchor="middle" fill="#212529">의미</text>
+<rect x="163" y="235" width="90" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="208" y="254.86" font-size="13.5" text-anchor="middle" fill="#212529">-1</text>
+<rect x="253" y="235" width="260" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="383" y="254.86" font-size="13.5" text-anchor="middle" fill="#212529">2⁷ (134 - 127 = 7)</text>
+<rect x="513" y="235" width="384" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="705" y="254.86" font-size="13.5" text-anchor="middle" fill="#212529">1 + 266240 / 2²³ = 1.03173828125</text>
+<rect x="33" y="265" width="130" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="98" y="284.86" font-size="13.5" text-anchor="middle" fill="#212529">비트열</text>
+<rect x="163" y="265" width="90" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="208" y="284.86" font-size="13.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="253" y="265" width="260" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="383" y="284.86" font-size="13.5" text-anchor="middle" fill="#212529">1000 0110</text>
+<rect x="513" y="265" width="384" height="30" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="705" y="284.86" font-size="13.5" text-anchor="middle" fill="#212529">0000 1000 0010 0000 0000 000</text>
+<rect x="33" y="305" width="864" height="30.85" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="43" y="324.65" font-size="13" text-anchor="start" fill="#212529">-1 × 2⁷ × 1.03173828125 = -132.0625, 16진수 표기 0xC3041000. 이 값은 변환 오차가 0이다.</text>
+</svg>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 440" width="940" height="440" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>IDE(PATA)와 SATA의 전송 방식</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">IDE(PATA)와 SATA의 전송 방식</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">병렬은 여러 비트를 한꺼번에, 직렬은 한 비트씩 아주 빠르게 보낸다</text>
+<rect x="20" y="70" width="440" height="356" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="480" y="70" width="440" height="356" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="34" y="92" font-size="13.5" text-anchor="start" fill="#e8590c" font-weight="700">IDE (Integrated Drive Electronics) = PATA</text>
+<text x="494" y="92" font-size="13.5" text-anchor="start" fill="#1c7ed6" font-weight="700">SATA (Serial Advanced Technology Attachment)</text>
+<rect x="40" y="112" width="76" height="154" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="78" y="193.32" font-size="12" text-anchor="middle" fill="#212529">메인보드</text>
+<rect x="364" y="112" width="76" height="154" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="402" y="177.72" font-size="12" text-anchor="middle" fill="#212529">드라이브</text>
+<text x="402" y="193.32" font-size="12" text-anchor="middle" fill="#212529">(컨트롤러</text>
+<text x="402" y="208.92" font-size="12" text-anchor="middle" fill="#212529">내장)</text>
+<polyline points="116,122 364,122" fill="none" stroke="#e8590c" stroke-width="1.3" marker-end="url(#ae8590c)"/>
+<rect x="222" y="114" width="20" height="16" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="232" y="126.14" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<polyline points="116,141 364,141" fill="none" stroke="#e8590c" stroke-width="1.3" marker-end="url(#ae8590c)"/>
+<rect x="222" y="133" width="20" height="16" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="232" y="145.14" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<polyline points="116,160 364,160" fill="none" stroke="#e8590c" stroke-width="1.3" marker-end="url(#ae8590c)"/>
+<rect x="222" y="152" width="20" height="16" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="232" y="164.14" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<polyline points="116,179 364,179" fill="none" stroke="#e8590c" stroke-width="1.3" marker-end="url(#ae8590c)"/>
+<rect x="222" y="171" width="20" height="16" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="232" y="183.14" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<polyline points="116,198 364,198" fill="none" stroke="#e8590c" stroke-width="1.3" marker-end="url(#ae8590c)"/>
+<rect x="222" y="190" width="20" height="16" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="232" y="202.14" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<polyline points="116,217 364,217" fill="none" stroke="#e8590c" stroke-width="1.3" marker-end="url(#ae8590c)"/>
+<rect x="222" y="209" width="20" height="16" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="232" y="221.14" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<polyline points="116,236 364,236" fill="none" stroke="#e8590c" stroke-width="1.3" marker-end="url(#ae8590c)"/>
+<rect x="222" y="228" width="20" height="16" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="232" y="240.14" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<polyline points="116,255 364,255" fill="none" stroke="#e8590c" stroke-width="1.3" marker-end="url(#ae8590c)"/>
+<rect x="222" y="247" width="20" height="16" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="232" y="259.14" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="240" y="284" font-size="12" text-anchor="middle" fill="#e8590c" font-weight="700">나란한 선끼리 간섭하고, 도착 시각도 어긋난다</text>
+<rect x="500" y="150" width="76" height="76" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="538" y="192.32" font-size="12" text-anchor="middle" fill="#212529">메인보드</text>
+<rect x="824" y="150" width="76" height="76" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="862" y="192.32" font-size="12" text-anchor="middle" fill="#212529">드라이브</text>
+<polyline points="576,188 824,188" fill="none" stroke="#1c7ed6" stroke-width="2" marker-end="url(#a1c7ed6)"/>
+<rect x="606" y="178" width="20" height="20" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="616" y="192.14" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="629" y="178" width="20" height="20" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="639" y="192.14" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="652" y="178" width="20" height="20" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="662" y="192.14" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="675" y="178" width="20" height="20" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="685" y="192.14" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="698" y="178" width="20" height="20" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="708" y="192.14" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="721" y="178" width="20" height="20" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="731" y="192.14" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="744" y="178" width="20" height="20" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="754" y="192.14" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="767" y="178" width="20" height="20" rx="2" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="777" y="192.14" font-size="11.5" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<text x="700" y="250" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">한 줄로 이어 보내므로 간섭이 적고 클록을 높일 수 있다</text>
+<rect x="40" y="300" width="92" height="23" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="0.8"/>
+<text x="86" y="315.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">등장</text>
+<rect x="132" y="300" width="308" height="23" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="0.8"/>
+<text x="286" y="315.82" font-size="12" text-anchor="middle" fill="#212529">1980년대 후반</text>
+<rect x="500" y="300" width="92" height="23" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="0.8"/>
+<text x="546" y="315.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">등장</text>
+<rect x="592" y="300" width="308" height="23" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="0.8"/>
+<text x="746" y="315.82" font-size="12" text-anchor="middle" fill="#212529">2000년대 초 (IDE의 후속)</text>
+<rect x="40" y="323" width="92" height="23" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="0.8"/>
+<text x="86" y="338.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">다른 이름</text>
+<rect x="132" y="323" width="308" height="23" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="0.8"/>
+<text x="286" y="338.82" font-size="12" text-anchor="middle" fill="#212529">EIDE(확장형), 병렬 ATA</text>
+<rect x="500" y="323" width="92" height="23" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="0.8"/>
+<text x="546" y="338.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">다른 이름</text>
+<rect x="592" y="323" width="308" height="23" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="0.8"/>
+<text x="746" y="338.82" font-size="12" text-anchor="middle" fill="#212529">직렬 ATA</text>
+<rect x="40" y="346" width="92" height="23" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="0.8"/>
+<text x="86" y="361.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">전송 방식</text>
+<rect x="132" y="346" width="308" height="23" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="0.8"/>
+<text x="286" y="361.82" font-size="12" text-anchor="middle" fill="#212529">병렬: 한 번에 16비트 (그림은 8비트만 표시)</text>
+<rect x="500" y="346" width="92" height="23" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="0.8"/>
+<text x="546" y="361.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">전송 방식</text>
+<rect x="592" y="346" width="308" height="23" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="0.8"/>
+<text x="746" y="361.82" font-size="12" text-anchor="middle" fill="#212529">직렬: 한 번에 1비트</text>
+<rect x="40" y="369" width="92" height="23" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="0.8"/>
+<text x="86" y="384.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">케이블</text>
+<rect x="132" y="369" width="308" height="23" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="0.8"/>
+<text x="286" y="384.82" font-size="12" text-anchor="middle" fill="#212529">넓은 리본 (40핀)</text>
+<rect x="500" y="369" width="92" height="23" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="0.8"/>
+<text x="546" y="384.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">케이블</text>
+<rect x="592" y="369" width="308" height="23" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="0.8"/>
+<text x="746" y="384.82" font-size="12" text-anchor="middle" fill="#212529">얇은 케이블 (신호 7핀)</text>
+<rect x="40" y="392" width="92" height="23" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="0.8"/>
+<text x="86" y="407.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">특징</text>
+<rect x="132" y="392" width="308" height="23" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="0.8"/>
+<text x="286" y="407.82" font-size="12" text-anchor="middle" fill="#212529">노이즈와 신호 간섭 발생</text>
+<rect x="500" y="392" width="92" height="23" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="0.8"/>
+<text x="546" y="407.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">특징</text>
+<rect x="592" y="392" width="308" height="23" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="0.8"/>
+<text x="746" y="407.82" font-size="12" text-anchor="middle" fill="#212529">간섭이 적고 전송 속도가 더 높다</text>
+</svg>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 610" width="960" height="610" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>80386 프로세서 다이의 기능 블록 배치</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">80386 프로세서 다이의 기능 블록 배치</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">실제 칩 사진의 위치를 단순화한 개략도이며, CPU 구성요소가 면적을 나누어 차지한다</text>
+<rect x="30" y="70" width="514.35" height="519.37" rx="4" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<rect x="55.4" y="84.4" width="99.06" height="96" rx="3" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="104.93" y="128.92" font-size="12" text-anchor="middle" fill="#212529">페이지 캐시</text>
+<text x="104.93" y="144.52" font-size="12" text-anchor="middle" fill="#212529">Page Cache</text>
+<rect x="159.54" y="84.4" width="139.7" height="96" rx="3" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="229.39" y="128.92" font-size="12" text-anchor="middle" fill="#212529">페이징 유닛</text>
+<text x="229.39" y="144.52" font-size="12" text-anchor="middle" fill="#212529">Paging Unit</text>
+<rect x="304.32" y="84.4" width="220.98" height="96" rx="3" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="414.81" y="128.92" font-size="12" text-anchor="middle" fill="#212529">버스 인터페이스 유닛</text>
+<text x="414.81" y="144.52" font-size="12" text-anchor="middle" fill="#212529">Bus Interface Unit</text>
+<rect x="55.4" y="185.2" width="99.06" height="64.8" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="104.93" y="214.166" font-size="11.8" text-anchor="middle" fill="#212529">프리페치 큐</text>
+<text x="104.93" y="229.506" font-size="11.8" text-anchor="middle" fill="#212529">Prefetch Queue</text>
+<rect x="159.54" y="185.2" width="139.7" height="64.8" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="229.39" y="214.12" font-size="12" text-anchor="middle" fill="#212529">프리페치 유닛</text>
+<text x="229.39" y="229.72" font-size="12" text-anchor="middle" fill="#212529">Prefetch Unit</text>
+<rect x="304.32" y="185.2" width="116.84" height="144" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="362.74" y="238.12" font-size="12" text-anchor="middle" fill="#212529">명령어</text>
+<text x="362.74" y="253.72" font-size="12" text-anchor="middle" fill="#212529">해독 유닛</text>
+<text x="362.74" y="269.32" font-size="12" text-anchor="middle" fill="#212529">Instruction</text>
+<text x="362.74" y="284.92" font-size="12" text-anchor="middle" fill="#212529">Decode Unit</text>
+<rect x="426.24" y="185.2" width="99.06" height="100.8" rx="3" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="475.77" y="216.52" font-size="12" text-anchor="middle" fill="#212529">보호 검사</text>
+<text x="475.77" y="232.12" font-size="12" text-anchor="middle" fill="#212529">유닛</text>
+<text x="475.77" y="247.72" font-size="12" text-anchor="middle" fill="#212529">Protection</text>
+<text x="475.77" y="263.32" font-size="12" text-anchor="middle" fill="#212529">Test Unit</text>
+<rect x="55.4" y="254.8" width="99.06" height="74.4" rx="3" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="104.93" y="280.72" font-size="12" text-anchor="middle" fill="#212529">세그먼트</text>
+<text x="104.93" y="296.32" font-size="12" text-anchor="middle" fill="#212529">디스크립터</text>
+<text x="104.93" y="311.92" font-size="12" text-anchor="middle" fill="#212529">캐시</text>
+<rect x="159.54" y="254.8" width="139.7" height="74.4" rx="3" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="229.39" y="288.52" font-size="12" text-anchor="middle" fill="#212529">세그먼트 유닛</text>
+<text x="229.39" y="304.12" font-size="12" text-anchor="middle" fill="#212529">Segment Unit</text>
+<rect x="426.24" y="290.8" width="99.06" height="79.2" rx="3" fill="#fff5f5" stroke="#e03131" stroke-width="1.5"/>
+<text x="475.77" y="326.92" font-size="12" text-anchor="middle" fill="#212529">클럭</text>
+<text x="475.77" y="342.52" font-size="12" text-anchor="middle" fill="#212529">Clock</text>
+<rect x="55.4" y="334" width="116.84" height="240" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="113.82" y="434.92" font-size="12" text-anchor="middle" fill="#212529">ALU</text>
+<text x="113.82" y="450.52" font-size="12" text-anchor="middle" fill="#212529">배럴 시프터</text>
+<text x="113.82" y="466.12" font-size="12" text-anchor="middle" fill="#212529">32비트</text>
+<text x="113.82" y="481.72" font-size="12" text-anchor="middle" fill="#212529">레지스터 파일</text>
+<rect x="177.32" y="334" width="109.22" height="240" rx="3" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="231.93" y="450.52" font-size="12" text-anchor="middle" fill="#212529">데이터 유닛</text>
+<text x="231.93" y="466.12" font-size="12" text-anchor="middle" fill="#212529">Data Unit</text>
+<rect x="291.62" y="334" width="129.54" height="79.2" rx="3" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="356.39" y="362.32" font-size="12" text-anchor="middle" fill="#212529">명령어 큐</text>
+<text x="356.39" y="377.92" font-size="12" text-anchor="middle" fill="#212529">Instruction</text>
+<text x="356.39" y="393.52" font-size="12" text-anchor="middle" fill="#212529">Queue</text>
+<rect x="291.62" y="418" width="109.22" height="156" rx="3" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="346.23" y="492.52" font-size="12" text-anchor="middle" fill="#212529">제어 유닛</text>
+<text x="346.23" y="508.12" font-size="12" text-anchor="middle" fill="#212529">Control Unit</text>
+<rect x="405.92" y="418" width="119.38" height="156" rx="3" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="465.61" y="492.52" font-size="12" text-anchor="middle" fill="#212529">마이크로코드</text>
+<text x="465.61" y="508.12" font-size="12" text-anchor="middle" fill="#212529">Microcode</text>
+<rect x="570" y="92" width="180" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="660" y="113.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">블록</text>
+<rect x="750" y="92" width="180" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="840" y="113.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">하는 일</text>
+<rect x="570" y="126" width="180" height="34" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="660" y="147.5" font-size="12.5" text-anchor="middle" fill="#e8590c" font-weight="700">ALU · 레지스터 파일</text>
+<rect x="750" y="126" width="180" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="147.5" font-size="12.5" text-anchor="middle" fill="#212529">연산과 임시 저장</text>
+<rect x="570" y="160" width="180" height="34" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="660" y="181.5" font-size="12.5" text-anchor="middle" fill="#e8590c" font-weight="700">배럴 시프터</text>
+<rect x="750" y="160" width="180" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="181.5" font-size="12.5" text-anchor="middle" fill="#212529">여러 비트를 한 번에 이동</text>
+<rect x="570" y="194" width="180" height="34" fill="#fff9db" stroke="#adb5bd" stroke-width="1"/>
+<text x="660" y="215.5" font-size="12.5" text-anchor="middle" fill="#f08c00" font-weight="700">제어 유닛 · 마이크로코드</text>
+<rect x="750" y="194" width="180" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="215.5" font-size="12.5" text-anchor="middle" fill="#212529">제어 신호 생성</text>
+<rect x="570" y="228" width="180" height="34" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="660" y="249.5" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">명령어 해독 유닛</text>
+<rect x="750" y="228" width="180" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="249.5" font-size="12.5" text-anchor="middle" fill="#212529">명령어를 해석</text>
+<rect x="570" y="262" width="180" height="34" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="660" y="283.5" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">프리페치 유닛 · 큐</text>
+<rect x="750" y="262" width="180" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="283.5" font-size="12.5" text-anchor="middle" fill="#212529">명령어를 미리 가져와 대기</text>
+<rect x="570" y="296" width="180" height="34" fill="#f3f0ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="660" y="317.5" font-size="12.5" text-anchor="middle" fill="#7048e8" font-weight="700">세그먼트 · 페이징 유닛</text>
+<rect x="750" y="296" width="180" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="317.5" font-size="12.5" text-anchor="middle" fill="#212529">논리 주소 → 물리 주소</text>
+<rect x="570" y="330" width="180" height="34" fill="#f3f0ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="660" y="351.5" font-size="12.5" text-anchor="middle" fill="#7048e8" font-weight="700">보호 검사 유닛</text>
+<rect x="750" y="330" width="180" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="351.5" font-size="12.5" text-anchor="middle" fill="#212529">접근 권한 검사</text>
+<rect x="570" y="364" width="180" height="34" fill="#ebfbee" stroke="#adb5bd" stroke-width="1"/>
+<text x="660" y="385.5" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">버스 인터페이스 유닛</text>
+<rect x="750" y="364" width="180" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="385.5" font-size="12.5" text-anchor="middle" fill="#212529">외부 시스템 버스와 연결</text>
+<rect x="570" y="398" width="180" height="34" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="660" y="419.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">클럭</text>
+<rect x="750" y="398" width="180" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="840" y="419.5" font-size="12.5" text-anchor="middle" fill="#212529">동작 시점을 맞추는 신호</text>
+<rect x="570" y="460" width="360" height="66.375" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="580" y="479.125" font-size="12.5" text-anchor="start" fill="#212529">주황: 데이터 처리, 노랑: 제어</text>
+<text x="580" y="497.25" font-size="12.5" text-anchor="start" fill="#212529">파랑: 명령어 인출 · 해독, 보라: 메모리 관리</text>
+<text x="580" y="515.375" font-size="12.5" text-anchor="start" fill="#212529">초록: 버스 접속, 빨강: 클럭</text>
+</svg>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 500" width="940" height="500" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>자기 코어 기억장치</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">자기 코어 기억장치</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">X선과 Y선에 절반씩 흘린 전류가 만나는 코어 하나만 자화 방향이 바뀐다</text>
+<polyline points="110,110 110,410" fill="none" stroke="#868e96" stroke-width="1.5"/>
+<text x="110" y="102" font-size="13" text-anchor="middle" fill="#495057" font-weight="700">X0</text>
+<polyline points="70,150 390,150" fill="none" stroke="#868e96" stroke-width="1.5"/>
+<text x="60" y="155" font-size="13" text-anchor="end" fill="#495057" font-weight="700">Y0</text>
+<polyline points="190,110 190,410" fill="none" stroke="#868e96" stroke-width="1.5"/>
+<text x="190" y="102" font-size="13" text-anchor="middle" fill="#495057" font-weight="700">X1</text>
+<polyline points="70,225 390,225" fill="none" stroke="#1c7ed6" stroke-width="2.6"/>
+<text x="60" y="230" font-size="13" text-anchor="end" fill="#1c7ed6" font-weight="700">Y1</text>
+<polyline points="270,110 270,410" fill="none" stroke="#e03131" stroke-width="2.6"/>
+<text x="270" y="102" font-size="13" text-anchor="middle" fill="#e03131" font-weight="700">X2</text>
+<polyline points="70,300 390,300" fill="none" stroke="#868e96" stroke-width="1.5"/>
+<text x="60" y="305" font-size="13" text-anchor="end" fill="#495057" font-weight="700">Y2</text>
+<polyline points="350,110 350,410" fill="none" stroke="#868e96" stroke-width="1.5"/>
+<text x="350" y="102" font-size="13" text-anchor="middle" fill="#495057" font-weight="700">X3</text>
+<polyline points="70,375 390,375" fill="none" stroke="#868e96" stroke-width="1.5"/>
+<text x="60" y="380" font-size="13" text-anchor="end" fill="#495057" font-weight="700">Y3</text>
+<rect x="93" y="144" width="34" height="12" rx="2" transform="rotate(-45 110 150)" fill="#495057"/>
+<rect x="93" y="219" width="34" height="12" rx="2" transform="rotate(45 110 225)" fill="#495057"/>
+<rect x="93" y="294" width="34" height="12" rx="2" transform="rotate(-45 110 300)" fill="#495057"/>
+<rect x="93" y="369" width="34" height="12" rx="2" transform="rotate(45 110 375)" fill="#495057"/>
+<rect x="173" y="144" width="34" height="12" rx="2" transform="rotate(45 190 150)" fill="#495057"/>
+<rect x="173" y="219" width="34" height="12" rx="2" transform="rotate(-45 190 225)" fill="#495057"/>
+<rect x="173" y="294" width="34" height="12" rx="2" transform="rotate(45 190 300)" fill="#495057"/>
+<rect x="173" y="369" width="34" height="12" rx="2" transform="rotate(-45 190 375)" fill="#495057"/>
+<rect x="253" y="144" width="34" height="12" rx="2" transform="rotate(-45 270 150)" fill="#495057"/>
+<rect x="253" y="219" width="34" height="12" rx="2" transform="rotate(45 270 225)" fill="#e8590c"/>
+<rect x="253" y="294" width="34" height="12" rx="2" transform="rotate(-45 270 300)" fill="#495057"/>
+<rect x="253" y="369" width="34" height="12" rx="2" transform="rotate(45 270 375)" fill="#495057"/>
+<rect x="333" y="144" width="34" height="12" rx="2" transform="rotate(45 350 150)" fill="#495057"/>
+<rect x="333" y="219" width="34" height="12" rx="2" transform="rotate(-45 350 225)" fill="#495057"/>
+<rect x="333" y="294" width="34" height="12" rx="2" transform="rotate(45 350 300)" fill="#495057"/>
+<rect x="333" y="369" width="34" height="12" rx="2" transform="rotate(-45 350 375)" fill="#495057"/>
+<text x="230" y="436" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="700">X2에 I/2, Y1에 I/2 → (X2, Y1) 코어만 선택</text>
+<ellipse cx="560" cy="170" rx="34" ry="64" fill="#f1f3f5" stroke="#868e96" stroke-width="1.4"/>
+<ellipse cx="560" cy="170" rx="20" ry="46" fill="#ffffff" stroke="#868e96" stroke-width="1.4"/>
+<polyline points="490,140 630,140" fill="none" stroke="#e03131" stroke-width="2"/>
+<text x="640" y="144" font-size="12.5" text-anchor="start" fill="#e03131" font-weight="700">X선: 열 선택(I/2)</text>
+<polyline points="490,160 630,160" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<text x="640" y="164" font-size="12.5" text-anchor="start" fill="#1c7ed6" font-weight="700">Y선: 행 선택(I/2)</text>
+<polyline points="490,180 630,180" fill="none" stroke="#2f9e44" stroke-width="2"/>
+<text x="640" y="184" font-size="12.5" text-anchor="start" fill="#2f9e44" font-weight="700">S선: 읽기 감지(Sense)</text>
+<polyline points="490,200 630,200" fill="none" stroke="#7048e8" stroke-width="2"/>
+<text x="640" y="204" font-size="12.5" text-anchor="start" fill="#7048e8" font-weight="700">Z선: 쓰기 금지(Inhibit)</text>
+<text x="560" y="96" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">코어 1개 = 1비트</text>
+<rect x="470" y="290" width="80" height="29" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="510" y="308.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">단계</text>
+<rect x="550" y="290" width="370" height="29" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="735" y="308.82" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">동작</text>
+<rect x="470" y="319" width="80" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="510" y="337.82" font-size="12" text-anchor="middle" fill="#212529">① 읽기</text>
+<rect x="550" y="319" width="370" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="337.82" font-size="12" text-anchor="middle" fill="#212529">선택한 코어를 0 방향으로 자화한다</text>
+<rect x="470" y="348" width="80" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="510" y="366.82" font-size="12" text-anchor="middle" fill="#212529">② 감지</text>
+<rect x="550" y="348" width="370" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="366.82" font-size="12" text-anchor="middle" fill="#212529">1이었으면 자화가 뒤집혀 S선에 펄스가 생긴다</text>
+<rect x="470" y="377" width="80" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="510" y="395.82" font-size="12" text-anchor="middle" fill="#212529">③ 결과</text>
+<rect x="550" y="377" width="370" height="29" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="395.82" font-size="12" text-anchor="middle" fill="#212529">코어는 모두 0이 되어 원래 값이 지워진다</text>
+<rect x="470" y="406" width="80" height="29" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="510" y="424.82" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">④ 재저장</text>
+<rect x="550" y="406" width="370" height="29" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="735" y="424.82" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">읽은 값을 다시 쓴다(사이클 시간 = 읽기 + 쓰기)</text>
+<text x="695" y="464" font-size="12.5" text-anchor="middle" fill="#495057">자화 방향은 전원이 꺼져도 남으므로 비휘발성이다.</text>
+</svg>

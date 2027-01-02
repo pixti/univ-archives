@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>플래터 표면의 구획</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">플래터 표면의 구획</text>
+<text x="450" y="51" text-anchor="middle" font-size="12.5" fill="#495057">트랙을 각도로 나눈 조각이 섹터이고, 이웃한 섹터를 묶으면 클러스터다</text>
+<circle cx="250" cy="250" r="180" fill="#f1f3f5" stroke="#495057" stroke-width="1.4"/>
+<path d="M405.9 160.0 A180 180 0 0 0 340.0 94.1 L268.0 218.8 A36 36 0 0 1 281.2 232.0 Z" fill="#b197fc" fill-opacity="1" stroke="#7048e8" stroke-width="1.2"/>
+<path d="M370.0 250.0 A120 120 0 0 0 130.0 249.8 L142.0 249.8 A108 108 0 0 1 358.0 250.0 Z" fill="#ffa8a8" fill-opacity="1" stroke="none" stroke-width="0"/>
+<path d="M130.0 250.0 A120 120 0 0 0 370.0 250.2 L358.0 250.2 A108 108 0 0 1 142.0 250.0 Z" fill="#ffa8a8" fill-opacity="1" stroke="none" stroke-width="0"/>
+<path d="M353.9 190.0 A120 120 0 0 0 310.0 146.1 L304.0 156.5 A108 108 0 0 1 343.5 196.0 Z" fill="#862e9c" fill-opacity="1" stroke="#212529" stroke-width="1.2"/>
+<path d="M166.0 395.5 A168 168 0 0 0 395.5 334.0 L385.1 328.0 A156 156 0 0 1 172.0 385.1 Z" fill="#51cf66" fill-opacity="1" stroke="#212529" stroke-width="1.2"/>
+<circle cx="250" cy="250" r="36" fill="none" stroke="#868e96" stroke-width="0.8"/>
+<circle cx="250" cy="250" r="48" fill="none" stroke="#868e96" stroke-width="0.8"/>
+<circle cx="250" cy="250" r="60" fill="none" stroke="#868e96" stroke-width="0.8"/>
+<circle cx="250" cy="250" r="72" fill="none" stroke="#868e96" stroke-width="0.8"/>
+<circle cx="250" cy="250" r="84" fill="none" stroke="#868e96" stroke-width="0.8"/>
+<circle cx="250" cy="250" r="96" fill="none" stroke="#868e96" stroke-width="0.8"/>
+<circle cx="250" cy="250" r="108" fill="none" stroke="#868e96" stroke-width="0.8"/>
+<circle cx="250" cy="250" r="120" fill="none" stroke="#868e96" stroke-width="0.8"/>
+<circle cx="250" cy="250" r="132" fill="none" stroke="#868e96" stroke-width="0.8"/>
+<circle cx="250" cy="250" r="144" fill="none" stroke="#868e96" stroke-width="0.8"/>
+<circle cx="250" cy="250" r="156" fill="none" stroke="#868e96" stroke-width="0.8"/>
+<circle cx="250" cy="250" r="168" fill="none" stroke="#868e96" stroke-width="0.8"/>
+<circle cx="250" cy="250" r="180" fill="none" stroke="#868e96" stroke-width="0.8"/>
+<circle cx="250" cy="250" r="36" fill="#fff" stroke="#495057" stroke-width="1.2"/>
+<polyline points="286,250 430,250" fill="none" stroke="#868e96" stroke-width="1"/>
+<polyline points="281.177,232 405.885,160" fill="none" stroke="#868e96" stroke-width="1"/>
+<polyline points="268,218.823 340,94.1154" fill="none" stroke="#868e96" stroke-width="1"/>
+<polyline points="250,214 250,70" fill="none" stroke="#868e96" stroke-width="1"/>
+<polyline points="232,218.823 160,94.1154" fill="none" stroke="#868e96" stroke-width="1"/>
+<polyline points="218.823,232 94.1154,160" fill="none" stroke="#868e96" stroke-width="1"/>
+<polyline points="214,250 70,250" fill="none" stroke="#868e96" stroke-width="1"/>
+<polyline points="218.823,268 94.1154,340" fill="none" stroke="#868e96" stroke-width="1"/>
+<polyline points="232,281.177 160,405.885" fill="none" stroke="#868e96" stroke-width="1"/>
+<polyline points="250,286 250,430" fill="none" stroke="#868e96" stroke-width="1"/>
+<polyline points="268,281.177 340,405.885" fill="none" stroke="#868e96" stroke-width="1"/>
+<polyline points="281.177,268 405.885,340" fill="none" stroke="#868e96" stroke-width="1"/>
+<rect x="470" y="100" width="412" height="54" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="480" y="111" width="32" height="32" rx="4" fill="#ffa8a8" stroke="#212529" stroke-width="1"/>
+<text x="496" y="132" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">A</text>
+<text x="524" y="122" font-size="13.5" text-anchor="start" fill="#212529" font-weight="700">트랙 (Track)</text>
+<text x="524" y="142" font-size="12" text-anchor="start" fill="#495057">회전축을 중심으로 한 동심원 하나</text>
+<circle cx="279.505" cy="139.884" r="3" fill="#212529"/>
+<polyline points="279.505,139.884 440,127 470,127" fill="none" stroke="#212529" stroke-width="1.2"/>
+<rect x="470" y="170" width="412" height="54" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="480" y="181" width="32" height="32" rx="4" fill="#b197fc" stroke="#212529" stroke-width="1"/>
+<text x="496" y="202" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">B</text>
+<text x="524" y="192" font-size="13.5" text-anchor="start" fill="#212529" font-weight="700">기하학적 섹터 (Geometrical sector)</text>
+<text x="524" y="212" font-size="12" text-anchor="start" fill="#495057">중심각으로 자른 부채꼴 전체</text>
+<circle cx="361.845" cy="116.708" r="3" fill="#212529"/>
+<polyline points="361.845,116.708 440,197 470,197" fill="none" stroke="#212529" stroke-width="1.2"/>
+<rect x="470" y="240" width="412" height="54" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="480" y="251" width="32" height="32" rx="4" fill="#862e9c" stroke="#212529" stroke-width="1"/>
+<text x="496" y="272" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">C</text>
+<text x="524" y="262" font-size="13.5" text-anchor="start" fill="#212529" font-weight="700">디스크 섹터 (Disk sector)</text>
+<text x="524" y="282" font-size="12" text-anchor="start" fill="#495057">트랙과 부채꼴이 만나는 한 조각, 기록의 최소 단위 (512바이트)</text>
+<circle cx="337.329" cy="176.722" r="3" fill="#212529"/>
+<polyline points="337.329,176.722 440,267 470,267" fill="none" stroke="#212529" stroke-width="1.2"/>
+<rect x="470" y="310" width="412" height="54" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<rect x="480" y="321" width="32" height="32" rx="4" fill="#51cf66" stroke="#212529" stroke-width="1"/>
+<text x="496" y="342" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">D</text>
+<text x="524" y="332" font-size="13.5" text-anchor="start" fill="#212529" font-weight="700">클러스터 (Cluster)</text>
+<text x="524" y="352" font-size="12" text-anchor="start" fill="#495057">같은 트랙에서 이어진 섹터 여러 개의 묶음, 파일 할당 단위</text>
+<circle cx="377.658" cy="349.737" r="3" fill="#212529"/>
+<polyline points="377.658,349.737 440,337 470,337" fill="none" stroke="#212529" stroke-width="1.2"/>
+<text x="670" y="398" font-size="12" text-anchor="middle" fill="#495057">이 그림의 클러스터는 섹터 3개다 (3 × 512 = 1,536바이트)</text>
+</svg>

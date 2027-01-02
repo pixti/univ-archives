@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 500" width="940" height="500" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>LCD의 층 구조</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">LCD의 층 구조</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">액정은 스스로 빛나지 않으므로 백라이트의 빛을 화소마다 통과시키거나 막는다</text>
+<rect x="250" y="84" width="300" height="30" rx="1" fill="#495057" stroke="#495057" stroke-width="1.5"/>
+<text x="238" y="104" font-size="13" text-anchor="end" fill="#212529" font-weight="700">편광판 (Polarizer)</text>
+<text x="564" y="104" font-size="13" text-anchor="start" fill="#212529">한 방향으로 진동하는 빛만 통과</text>
+<rect x="250" y="117" width="300" height="30" rx="1" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="238" y="137" font-size="13" text-anchor="end" fill="#212529" font-weight="700">유리 기판 (Glass substrate)</text>
+<text x="564" y="137" font-size="13" text-anchor="start" fill="#212529">액정을 담는 윗면</text>
+<rect x="250" y="150" width="50" height="30" rx="0" fill="#e03131" stroke="#fff" stroke-width="1"/>
+<rect x="300" y="150" width="50" height="30" rx="0" fill="#2f9e44" stroke="#fff" stroke-width="1"/>
+<rect x="350" y="150" width="50" height="30" rx="0" fill="#1c7ed6" stroke="#fff" stroke-width="1"/>
+<rect x="400" y="150" width="50" height="30" rx="0" fill="#e03131" stroke="#fff" stroke-width="1"/>
+<rect x="450" y="150" width="50" height="30" rx="0" fill="#2f9e44" stroke="#fff" stroke-width="1"/>
+<rect x="500" y="150" width="50" height="30" rx="0" fill="#1c7ed6" stroke="#fff" stroke-width="1"/>
+<text x="238" y="170" font-size="13" text-anchor="end" fill="#212529" font-weight="700">컬러 필터 (Color filter, RGB)</text>
+<text x="564" y="170" font-size="13" text-anchor="start" fill="#212529">부화소마다 R, G, B 색을 입힘</text>
+<rect x="250" y="183" width="300" height="30" rx="1" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="238" y="203" font-size="13" text-anchor="end" fill="#212529" font-weight="700">공통 전극 (Common electrode)</text>
+<text x="564" y="203" font-size="13" text-anchor="start" fill="#212529">모든 화소가 함께 쓰는 전극</text>
+<rect x="250" y="216" width="300" height="66" rx="1" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<ellipse cx="275" cy="225" rx="19" ry="3.2" fill="#1c7ed6"/>
+<ellipse cx="275" cy="237" rx="17.8349" ry="3.2" fill="#1c7ed6"/>
+<ellipse cx="275" cy="249" rx="14.5094" ry="3.2" fill="#1c7ed6"/>
+<ellipse cx="275" cy="261" rx="9.50779" ry="3.2" fill="#1c7ed6"/>
+<ellipse cx="275" cy="273" rx="3.55839" ry="3.2" fill="#1c7ed6"/>
+<ellipse cx="325" cy="225" rx="3" ry="5.5" fill="#1c7ed6"/>
+<ellipse cx="325" cy="237" rx="3" ry="5.5" fill="#1c7ed6"/>
+<ellipse cx="325" cy="249" rx="3" ry="5.5" fill="#1c7ed6"/>
+<ellipse cx="325" cy="261" rx="3" ry="5.5" fill="#1c7ed6"/>
+<ellipse cx="325" cy="273" rx="3" ry="5.5" fill="#1c7ed6"/>
+<ellipse cx="375" cy="225" rx="19" ry="3.2" fill="#1c7ed6"/>
+<ellipse cx="375" cy="237" rx="17.8349" ry="3.2" fill="#1c7ed6"/>
+<ellipse cx="375" cy="249" rx="14.5094" ry="3.2" fill="#1c7ed6"/>
+<ellipse cx="375" cy="261" rx="9.50779" ry="3.2" fill="#1c7ed6"/>
+<ellipse cx="375" cy="273" rx="3.55839" ry="3.2" fill="#1c7ed6"/>
+<ellipse cx="425" cy="225" rx="3" ry="5.5" fill="#1c7ed6"/>
+<ellipse cx="425" cy="237" rx="3" ry="5.5" fill="#1c7ed6"/>
+<ellipse cx="425" cy="249" rx="3" ry="5.5" fill="#1c7ed6"/>
+<ellipse cx="425" cy="261" rx="3" ry="5.5" fill="#1c7ed6"/>
+<ellipse cx="425" cy="273" rx="3" ry="5.5" fill="#1c7ed6"/>
+<ellipse cx="475" cy="225" rx="19" ry="3.2" fill="#1c7ed6"/>
+<ellipse cx="475" cy="237" rx="17.8349" ry="3.2" fill="#1c7ed6"/>
+<ellipse cx="475" cy="249" rx="14.5094" ry="3.2" fill="#1c7ed6"/>
+<ellipse cx="475" cy="261" rx="9.50779" ry="3.2" fill="#1c7ed6"/>
+<ellipse cx="475" cy="273" rx="3.55839" ry="3.2" fill="#1c7ed6"/>
+<ellipse cx="525" cy="225" rx="3" ry="5.5" fill="#1c7ed6"/>
+<ellipse cx="525" cy="237" rx="3" ry="5.5" fill="#1c7ed6"/>
+<ellipse cx="525" cy="249" rx="3" ry="5.5" fill="#1c7ed6"/>
+<ellipse cx="525" cy="261" rx="3" ry="5.5" fill="#1c7ed6"/>
+<ellipse cx="525" cy="273" rx="3" ry="5.5" fill="#1c7ed6"/>
+<text x="238" y="254" font-size="13" text-anchor="end" fill="#212529" font-weight="700">액정 (Liquid crystal)</text>
+<text x="564" y="254" font-size="13" text-anchor="start" fill="#212529">전압에 따라 배열이 바뀌어 빛의 편광 방향을 조절</text>
+<rect x="250" y="285" width="300" height="30" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="0.6"/>
+<rect x="254" y="290" width="42" height="20" rx="1" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<rect x="304" y="290" width="42" height="20" rx="1" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<rect x="354" y="290" width="42" height="20" rx="1" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<rect x="404" y="290" width="42" height="20" rx="1" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<rect x="454" y="290" width="42" height="20" rx="1" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<rect x="504" y="290" width="42" height="20" rx="1" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="238" y="305" font-size="13" text-anchor="end" fill="#212529" font-weight="700">화소 전극 (Pixel electrode)</text>
+<text x="564" y="305" font-size="13" text-anchor="start" fill="#212529">부화소마다 따로 전압을 거는 전극</text>
+<rect x="250" y="318" width="300" height="30" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="0.6"/>
+<rect x="280" y="323" width="15" height="20" rx="1" fill="#7048e8" stroke="#7048e8" stroke-width="1.5"/>
+<rect x="330" y="323" width="15" height="20" rx="1" fill="#7048e8" stroke="#7048e8" stroke-width="1.5"/>
+<rect x="380" y="323" width="15" height="20" rx="1" fill="#7048e8" stroke="#7048e8" stroke-width="1.5"/>
+<rect x="430" y="323" width="15" height="20" rx="1" fill="#7048e8" stroke="#7048e8" stroke-width="1.5"/>
+<rect x="480" y="323" width="15" height="20" rx="1" fill="#7048e8" stroke="#7048e8" stroke-width="1.5"/>
+<rect x="530" y="323" width="15" height="20" rx="1" fill="#7048e8" stroke="#7048e8" stroke-width="1.5"/>
+<text x="238" y="338" font-size="13" text-anchor="end" fill="#212529" font-weight="700">TFT (박막 트랜지스터)</text>
+<text x="564" y="338" font-size="13" text-anchor="start" fill="#212529">화소 전극의 전압을 켜고 끄는 스위치</text>
+<rect x="250" y="351" width="300" height="30" rx="1" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="238" y="371" font-size="13" text-anchor="end" fill="#212529" font-weight="700">유리 기판 (Glass substrate)</text>
+<text x="564" y="371" font-size="13" text-anchor="start" fill="#212529">TFT를 올리는 아랫면</text>
+<rect x="250" y="384" width="300" height="30" rx="1" fill="#495057" stroke="#495057" stroke-width="1.5"/>
+<text x="238" y="404" font-size="13" text-anchor="end" fill="#212529" font-weight="700">편광판 (Polarizer)</text>
+<text x="564" y="404" font-size="13" text-anchor="start" fill="#212529">위쪽 편광판과 직각 방향</text>
+<rect x="250" y="417" width="300" height="40" rx="1" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="238" y="442" font-size="13" text-anchor="end" fill="#212529" font-weight="700">백라이트 (Backlight)</text>
+<text x="564" y="442" font-size="13" text-anchor="start" fill="#212529">흰빛을 내는 광원 (CCFL 또는 LED)</text>
+<polyline points="275,452 275,424" fill="none" stroke="#e8590c" stroke-width="2.5" marker-end="url(#ae8590c)"/>
+<polyline points="325,452 325,424" fill="none" stroke="#e8590c" stroke-width="2.5" marker-end="url(#ae8590c)"/>
+<polyline points="375,452 375,424" fill="none" stroke="#e8590c" stroke-width="2.5" marker-end="url(#ae8590c)"/>
+<polyline points="425,452 425,424" fill="none" stroke="#e8590c" stroke-width="2.5" marker-end="url(#ae8590c)"/>
+<polyline points="475,452 475,424" fill="none" stroke="#e8590c" stroke-width="2.5" marker-end="url(#ae8590c)"/>
+<polyline points="525,452 525,424" fill="none" stroke="#e8590c" stroke-width="2.5" marker-end="url(#ae8590c)"/>
+<text x="400" y="480" font-size="13" text-anchor="middle" fill="#212529">빛은 아래에서 위로 진행한다. R, G, B 부화소 3개가 모여 화소 1개가 된다.</text>
+</svg>

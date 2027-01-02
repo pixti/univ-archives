@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 400" width="940" height="400" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>F = A'BCD + AB'C'D' + ABC'D의 논리 회로</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">F = A'BCD + AB'C'D' + ABC'D의 논리 회로</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">각 항은 4입력 AND, 항의 합은 3입력 OR로 만든다</text>
+<rect x="20" y="76" width="580" height="308" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<circle cx="50" cy="110" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="50" y="101" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">A</text>
+<text x="100" y="132" font-size="11.5" text-anchor="start" fill="#495057">A'</text>
+<circle cx="140" cy="110" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="140" y="101" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">B</text>
+<text x="190" y="132" font-size="11.5" text-anchor="start" fill="#495057">B'</text>
+<circle cx="230" cy="110" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="230" y="101" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">C</text>
+<text x="280" y="132" font-size="11.5" text-anchor="start" fill="#495057">C'</text>
+<circle cx="320" cy="110" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="320" y="101" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">D</text>
+<text x="370" y="132" font-size="11.5" text-anchor="start" fill="#495057">D'</text>
+<path d="M505 232 H523.9 Q547.12 232 559 260 Q547.12 288 523.9 288 H505 Q517.96 260 505 232 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M400 165 H425 A25 25 0 0 1 425 215 H400 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="96,171.25 400,171.25" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="140,183.75 400,183.75" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="230,196.25 400,196.25" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="320,208.75 400,208.75" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="450,190 480,190 480,241.333 508.6,241.333" fill="none" stroke="#495057" stroke-width="1.7"/>
+<text x="425" y="158" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">A'BCD</text>
+<path d="M400 235 H425 A25 25 0 0 1 425 285 H400 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="50,241.25 400,241.25" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="186,253.75 400,253.75" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="276,266.25 400,266.25" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="366,278.75 400,278.75" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="450,260 511.48,260" fill="none" stroke="#495057" stroke-width="1.7"/>
+<text x="425" y="228" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">AB'C'D'</text>
+<path d="M400 305 H425 A25 25 0 0 1 425 355 H400 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="50,311.25 400,311.25" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="140,323.75 400,323.75" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="276,336.25 400,336.25" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="320,348.75 400,348.75" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="450,330 480,330 480,278.667 508.6,278.667" fill="none" stroke="#495057" stroke-width="1.7"/>
+<text x="425" y="298" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">ABC'D</text>
+<circle cx="580" cy="260" r="3.4" fill="#fff" stroke="#212529" stroke-width="1.5"/>
+<text x="589" y="265" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">F</text>
+<polyline points="559,260 580,260" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polygon points="60,135 60,153 80,144" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="84.5" cy="144" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="50,144 60,144" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="89,144 96,144 96,171.25" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="50,110 50,311.25" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polygon points="150,135 150,153 170,144" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="174.5" cy="144" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="140,144 150,144" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="179,144 186,144 186,253.75" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="140,110 140,323.75" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polygon points="240,135 240,153 260,144" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="264.5" cy="144" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="230,144 240,144" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="269,144 276,144 276,336.25" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="230,110 230,196.25" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polygon points="330,135 330,153 350,144" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="354.5" cy="144" r="4.5" fill="#fff" stroke="#212529" stroke-width="1.7"/>
+<polyline points="320,144 330,144" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="359,144 366,144 366,278.75" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="320,110 320,348.75" fill="none" stroke="#495057" stroke-width="1.7"/>
+<polyline points="664,120 690,146" fill="none" stroke="#495057" stroke-width="1.2"/>
+<text x="686" y="131" font-size="12" text-anchor="start" fill="#1c7ed6" font-weight="700">CD</text>
+<text x="660" y="142" font-size="12" text-anchor="end" fill="#e8590c" font-weight="700">AB</text>
+<text x="713" y="139" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">00</text>
+<text x="759" y="139" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">01</text>
+<text x="805" y="139" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">11</text>
+<text x="851" y="139" font-size="12" text-anchor="middle" fill="#1c7ed6" font-weight="700">10</text>
+<text x="682" y="168" font-size="12" text-anchor="end" fill="#e8590c" font-weight="700">00</text>
+<rect x="690" y="146" width="46" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="713" y="169.04" font-size="14" text-anchor="middle" fill="#868e96">0</text>
+<rect x="736" y="146" width="46" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="759" y="169.04" font-size="14" text-anchor="middle" fill="#868e96">0</text>
+<rect x="782" y="146" width="46" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="805" y="169.04" font-size="14" text-anchor="middle" fill="#868e96">0</text>
+<rect x="828" y="146" width="46" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="851" y="169.04" font-size="14" text-anchor="middle" fill="#868e96">0</text>
+<text x="682" y="204" font-size="12" text-anchor="end" fill="#e8590c" font-weight="700">01</text>
+<rect x="690" y="182" width="46" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="713" y="205.04" font-size="14" text-anchor="middle" fill="#868e96">0</text>
+<rect x="736" y="182" width="46" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="759" y="205.04" font-size="14" text-anchor="middle" fill="#868e96">0</text>
+<rect x="782" y="182" width="46" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="805" y="205.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="828" y="182" width="46" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="851" y="205.04" font-size="14" text-anchor="middle" fill="#868e96">0</text>
+<text x="682" y="240" font-size="12" text-anchor="end" fill="#e8590c" font-weight="700">11</text>
+<rect x="690" y="218" width="46" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="713" y="241.04" font-size="14" text-anchor="middle" fill="#868e96">0</text>
+<rect x="736" y="218" width="46" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="759" y="241.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="782" y="218" width="46" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="805" y="241.04" font-size="14" text-anchor="middle" fill="#868e96">0</text>
+<rect x="828" y="218" width="46" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="851" y="241.04" font-size="14" text-anchor="middle" fill="#868e96">0</text>
+<text x="682" y="276" font-size="12" text-anchor="end" fill="#e8590c" font-weight="700">10</text>
+<rect x="690" y="254" width="46" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="713" y="277.04" font-size="14" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="736" y="254" width="46" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="759" y="277.04" font-size="14" text-anchor="middle" fill="#868e96">0</text>
+<rect x="782" y="254" width="46" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="805" y="277.04" font-size="14" text-anchor="middle" fill="#868e96">0</text>
+<rect x="828" y="254" width="46" height="36" rx="0" fill="#ffffff" stroke="#868e96" stroke-width="1"/>
+<text x="851" y="277.04" font-size="14" text-anchor="middle" fill="#868e96">0</text>
+<text x="640" y="92" font-size="14" text-anchor="start" fill="#212529" font-weight="700">카르노 맵</text>
+<rect x="620" y="316" width="300" height="48.25" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="630" y="335.125" font-size="12.5" text-anchor="start" fill="#212529">1인 칸 7, 8, 13번은 서로 이웃하지 않아</text>
+<text x="630" y="353.25" font-size="12.5" text-anchor="start" fill="#212529">더 줄일 수 없다.</text>
+<circle cx="140" cy="183.75" r="3.2" fill="#495057"/>
+<circle cx="320" cy="208.75" r="3.2" fill="#495057"/>
+<circle cx="50" cy="241.25" r="3.2" fill="#495057"/>
+<circle cx="276" cy="266.25" r="3.2" fill="#495057"/>
+<circle cx="50" cy="144" r="3.2" fill="#495057"/>
+<circle cx="140" cy="144" r="3.2" fill="#495057"/>
+<circle cx="230" cy="144" r="3.2" fill="#495057"/>
+<circle cx="320" cy="144" r="3.2" fill="#495057"/>
+</svg>

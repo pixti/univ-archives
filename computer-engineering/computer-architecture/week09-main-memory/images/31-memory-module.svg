@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 400" width="940" height="400" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>메모리 모듈의 병렬 확장</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">메모리 모듈의 병렬 확장</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">64K×4 칩 8개를 병렬로 연결하면 1워드가 32비트가 된다</text>
+<rect x="40" y="90" width="860" height="190" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="58" y="110" width="88" height="76" rx="6" fill="#495057" stroke="#495057" stroke-width="1.5"/>
+<text x="102" y="144.23" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">칩 0</text>
+<text x="102" y="161.13" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">64K×4</text>
+<polyline points="102,186 102,296" fill="none" stroke="#e03131" stroke-width="2" marker-end="url(#ae03131)"/>
+<text x="102" y="314" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">D0~D3</text>
+<rect x="52" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="63" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="74" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="85" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="96" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="107" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="118" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="129" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="140" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="163" y="110" width="88" height="76" rx="6" fill="#495057" stroke="#495057" stroke-width="1.5"/>
+<text x="207" y="144.23" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">칩 1</text>
+<text x="207" y="161.13" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">64K×4</text>
+<polyline points="207,186 207,296" fill="none" stroke="#e03131" stroke-width="2" marker-end="url(#ae03131)"/>
+<text x="207" y="314" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">D4~D7</text>
+<rect x="157" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="168" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="179" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="190" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="201" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="212" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="223" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="234" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="245" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="268" y="110" width="88" height="76" rx="6" fill="#495057" stroke="#495057" stroke-width="1.5"/>
+<text x="312" y="144.23" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">칩 2</text>
+<text x="312" y="161.13" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">64K×4</text>
+<polyline points="312,186 312,296" fill="none" stroke="#e03131" stroke-width="2" marker-end="url(#ae03131)"/>
+<text x="312" y="314" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">D8~D11</text>
+<rect x="262" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="273" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="284" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="295" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="306" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="317" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="328" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="339" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="350" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="373" y="110" width="88" height="76" rx="6" fill="#495057" stroke="#495057" stroke-width="1.5"/>
+<text x="417" y="144.23" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">칩 3</text>
+<text x="417" y="161.13" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">64K×4</text>
+<polyline points="417,186 417,296" fill="none" stroke="#e03131" stroke-width="2" marker-end="url(#ae03131)"/>
+<text x="417" y="314" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">D12~D15</text>
+<rect x="367" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="378" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="389" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="400" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="411" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="422" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="433" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="444" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="455" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="478" y="110" width="88" height="76" rx="6" fill="#495057" stroke="#495057" stroke-width="1.5"/>
+<text x="522" y="144.23" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">칩 4</text>
+<text x="522" y="161.13" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">64K×4</text>
+<polyline points="522,186 522,296" fill="none" stroke="#e03131" stroke-width="2" marker-end="url(#ae03131)"/>
+<text x="522" y="314" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">D16~D19</text>
+<rect x="472" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="483" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="494" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="505" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="516" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="527" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="538" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="549" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="560" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="583" y="110" width="88" height="76" rx="6" fill="#495057" stroke="#495057" stroke-width="1.5"/>
+<text x="627" y="144.23" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">칩 5</text>
+<text x="627" y="161.13" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">64K×4</text>
+<polyline points="627,186 627,296" fill="none" stroke="#e03131" stroke-width="2" marker-end="url(#ae03131)"/>
+<text x="627" y="314" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">D20~D23</text>
+<rect x="577" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="588" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="599" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="610" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="621" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="632" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="643" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="654" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="665" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="688" y="110" width="88" height="76" rx="6" fill="#495057" stroke="#495057" stroke-width="1.5"/>
+<text x="732" y="144.23" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">칩 6</text>
+<text x="732" y="161.13" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">64K×4</text>
+<polyline points="732,186 732,296" fill="none" stroke="#e03131" stroke-width="2" marker-end="url(#ae03131)"/>
+<text x="732" y="314" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">D24~D27</text>
+<rect x="682" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="693" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="704" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="715" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="726" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="737" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="748" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="759" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="770" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="793" y="110" width="88" height="76" rx="6" fill="#495057" stroke="#495057" stroke-width="1.5"/>
+<text x="837" y="144.23" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">칩 7</text>
+<text x="837" y="161.13" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">64K×4</text>
+<polyline points="837,186 837,296" fill="none" stroke="#e03131" stroke-width="2" marker-end="url(#ae03131)"/>
+<text x="837" y="314" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">D28~D31</text>
+<rect x="787" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="798" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="809" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="820" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="831" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="842" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="853" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="864" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<rect x="875" y="258" width="7" height="20" rx="0" fill="#fff9db" stroke="#f08c00" stroke-width="1"/>
+<text x="470" y="350" font-size="14.5" text-anchor="middle" fill="#212529" font-weight="700">1워드 = 4비트 × 8개 = 32비트,  용량 = 64K × 32비트 = 256KB</text>
+<text x="470" y="378" font-size="12.5" text-anchor="middle" fill="#495057">주소와 제어 신호는 모든 칩에 똑같이 들어간다. 아래쪽 단자가 72핀 연결부이다.</text>
+</svg>

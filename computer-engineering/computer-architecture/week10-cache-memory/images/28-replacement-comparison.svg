@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 430" width="940" height="430" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>캐시 교체 알고리즘의 비교</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">캐시 교체 알고리즘의 비교</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">연관 매핑과 집합 연관 매핑에서만 필요하고, 직접 매핑은 들어갈 슬롯이 정해져 있어 필요 없다</text>
+<rect x="20" y="84" width="230" height="36" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="135" y="106.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">알고리즘</text>
+<rect x="250" y="84" width="240" height="36" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="370" y="106.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">내보내는 블록</text>
+<rect x="490" y="84" width="170" height="36" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="575" y="106.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">필요한 정보</text>
+<rect x="660" y="84" width="260" height="36" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="790" y="106.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">A B C D E B F E B (슬롯 4개)</text>
+<rect x="20" y="120" width="230" height="36" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="135" y="142.68" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">Random</text>
+<rect x="250" y="120" width="240" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="370" y="142.68" font-size="13" text-anchor="middle" fill="#212529">임의의 블록</text>
+<rect x="490" y="120" width="170" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="575" y="142.68" font-size="13" text-anchor="middle" fill="#212529">없음</text>
+<rect x="660" y="120" width="260" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="790" y="142.68" font-size="13" text-anchor="middle" fill="#212529">실행마다 달라진다</text>
+<rect x="20" y="156" width="230" height="36" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="135" y="178.68" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">FIFO(First In First Out)</text>
+<rect x="250" y="156" width="240" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="370" y="178.68" font-size="13" text-anchor="middle" fill="#212529">가장 먼저 들어온 블록</text>
+<rect x="490" y="156" width="170" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="575" y="178.68" font-size="13" text-anchor="middle" fill="#212529">들어온 순서</text>
+<rect x="660" y="156" width="260" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="790" y="178.68" font-size="13" text-anchor="middle" fill="#212529">적중 2, 실패 7</text>
+<rect x="20" y="192" width="230" height="36" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="135" y="214.68" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">LRU(Least Recently Used)</text>
+<rect x="250" y="192" width="240" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="370" y="214.68" font-size="13" text-anchor="middle" fill="#212529">가장 오래 쓰지 않은 블록</text>
+<rect x="490" y="192" width="170" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="575" y="214.68" font-size="13" text-anchor="middle" fill="#212529">마지막 사용 시각</text>
+<rect x="660" y="192" width="260" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="790" y="214.68" font-size="13" text-anchor="middle" fill="#212529">적중 3, 실패 6</text>
+<rect x="20" y="228" width="230" height="36" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="135" y="250.68" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">LFU(Least Frequently Used)</text>
+<rect x="250" y="228" width="240" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="370" y="250.68" font-size="13" text-anchor="middle" fill="#212529">사용 횟수가 가장 적은 블록</text>
+<rect x="490" y="228" width="170" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="575" y="250.68" font-size="13" text-anchor="middle" fill="#212529">사용 횟수</text>
+<rect x="660" y="228" width="260" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="790" y="250.68" font-size="13" text-anchor="middle" fill="#212529">적중 3, 실패 6</text>
+<rect x="20" y="264" width="230" height="36" fill="#e7f5ff" stroke="#adb5bd" stroke-width="1"/>
+<text x="135" y="286.68" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="700">MRU(Most Recently Used)</text>
+<rect x="250" y="264" width="240" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="370" y="286.68" font-size="13" text-anchor="middle" fill="#212529">가장 최근에 쓴 블록</text>
+<rect x="490" y="264" width="170" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="575" y="286.68" font-size="13" text-anchor="middle" fill="#212529">마지막 사용 시각</text>
+<rect x="660" y="264" width="260" height="36" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="790" y="286.68" font-size="13" text-anchor="middle" fill="#212529">적중 2, 실패 7</text>
+<rect x="60" y="330" width="380" height="70" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="250" y="361.085" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">직접 매핑</text>
+<text x="250" y="378.635" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">교체 알고리즘 불필요(슬롯이 고정)</text>
+<rect x="500" y="330" width="380" height="70" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="690" y="361.085" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">연관·집합 연관 매핑</text>
+<text x="690" y="378.635" font-size="13.5" text-anchor="middle" fill="#212529" font-weight="700">교체 알고리즘 필요(슬롯이 유동적)</text>
+</svg>

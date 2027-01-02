@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 312.125" width="940" height="312.125" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>3주소 명령어의 연산</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">3주소 명령어의 연산</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">X = (A + B) × (C + D), 예: A = 2, B = 3, C = 4, D = 5</text>
+<rect x="15" y="72" width="80" height="28" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="55" y="90.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">OP code</text>
+<rect x="95" y="72" width="80" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="135" y="90.5" font-size="12.5" text-anchor="middle" fill="#212529">Operand1</text>
+<rect x="175" y="72" width="80" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="215" y="90.5" font-size="12.5" text-anchor="middle" fill="#212529">Operand2</text>
+<rect x="255" y="72" width="80" height="28" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="295" y="90.5" font-size="12.5" text-anchor="middle" fill="#212529">Operand3</text>
+<text x="351" y="91" font-size="13" text-anchor="start" fill="#212529">오퍼랜드 3개, 기억장치나 레지스터를 사용한다</text>
+<rect x="15" y="118" width="45" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="37.5" y="139.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">순서</text>
+<rect x="60" y="118" width="130" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="125" y="139.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">명령어</text>
+<rect x="190" y="118" width="65" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="222.5" y="139.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">주소 수</text>
+<rect x="255" y="118" width="165" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="337.5" y="139.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">동작</text>
+<rect x="420" y="118" width="168.333" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="504.167" y="139.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">R1</text>
+<rect x="588.333" y="118" width="168.333" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="672.5" y="139.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">R2</text>
+<rect x="756.667" y="118" width="168.333" height="34" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="840.833" y="139.5" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">X</text>
+<rect x="15" y="152" width="45" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="37.5" y="173.5" font-size="12.5" text-anchor="middle" fill="#212529">1</text>
+<rect x="60" y="152" width="130" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="173.5" font-size="12.5" text-anchor="middle" fill="#212529">ADD R1, A, B</text>
+<rect x="190" y="152" width="65" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="222.5" y="173.5" font-size="12.5" text-anchor="middle" fill="#212529">3주소</text>
+<rect x="255" y="152" width="165" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="337.5" y="173.5" font-size="12.5" text-anchor="middle" fill="#212529">R1 = M[A] + M[B]</text>
+<rect x="420" y="152" width="168.333" height="34" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="504.167" y="173.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">A+B = 5</text>
+<rect x="588.333" y="152" width="168.333" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="672.5" y="173.5" font-size="12.5" text-anchor="middle" fill="#212529">—</text>
+<rect x="756.667" y="152" width="168.333" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="840.833" y="173.5" font-size="12.5" text-anchor="middle" fill="#212529">—</text>
+<rect x="15" y="186" width="45" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="37.5" y="207.5" font-size="12.5" text-anchor="middle" fill="#212529">2</text>
+<rect x="60" y="186" width="130" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="207.5" font-size="12.5" text-anchor="middle" fill="#212529">ADD R2, C, D</text>
+<rect x="190" y="186" width="65" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="222.5" y="207.5" font-size="12.5" text-anchor="middle" fill="#212529">3주소</text>
+<rect x="255" y="186" width="165" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="337.5" y="207.5" font-size="12.5" text-anchor="middle" fill="#212529">R2 = M[C] + M[D]</text>
+<rect x="420" y="186" width="168.333" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="504.167" y="207.5" font-size="12.5" text-anchor="middle" fill="#212529">A+B = 5</text>
+<rect x="588.333" y="186" width="168.333" height="34" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="672.5" y="207.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">C+D = 9</text>
+<rect x="756.667" y="186" width="168.333" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="840.833" y="207.5" font-size="12.5" text-anchor="middle" fill="#212529">—</text>
+<rect x="15" y="220" width="45" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="37.5" y="241.5" font-size="12.5" text-anchor="middle" fill="#212529">3</text>
+<rect x="60" y="220" width="130" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="125" y="241.5" font-size="12.5" text-anchor="middle" fill="#212529">MUL X, R1, R2</text>
+<rect x="190" y="220" width="65" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="222.5" y="241.5" font-size="12.5" text-anchor="middle" fill="#212529">3주소</text>
+<rect x="255" y="220" width="165" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="337.5" y="241.5" font-size="12.5" text-anchor="middle" fill="#212529">M[X] = R1 × R2</text>
+<rect x="420" y="220" width="168.333" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="504.167" y="241.5" font-size="12.5" text-anchor="middle" fill="#212529">A+B = 5</text>
+<rect x="588.333" y="220" width="168.333" height="34" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="672.5" y="241.5" font-size="12.5" text-anchor="middle" fill="#212529">C+D = 9</text>
+<rect x="756.667" y="220" width="168.333" height="34" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="840.833" y="241.5" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">(A+B)×(C+D) = 45</text>
+<rect x="15" y="268" width="910" height="30.125" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="25" y="287.125" font-size="12.5" text-anchor="start" fill="#212529">목적지를 따로 지정하므로 원본 값이 보존되고 명령어 수가 가장 적다.</text>
+</svg>

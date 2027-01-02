@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>수의 체계 분류</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">수의 체계 분류</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">숫자를 나타내기 위해 정한 기호와 규칙을 수의 체계(Number System)라 한다</text>
+<rect x="20" y="240" width="130" height="44" rx="6" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="85" y="258.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">복소수 ℂ</text>
+<text x="85" y="275.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">a + bi</text>
+<rect x="190" y="190" width="130" height="44" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="255" y="208.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">실수 ℝ</text>
+<text x="255" y="225.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">a</text>
+<rect x="190" y="390" width="130" height="44" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="255" y="408.23" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">허수</text>
+<text x="255" y="425.13" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">bi</text>
+<rect x="360" y="150" width="130" height="44" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="425" y="176.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">유리수 ℚ</text>
+<rect x="360" y="330" width="130" height="44" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="425" y="356.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">무리수</text>
+<rect x="530" y="105" width="130" height="44" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="595" y="131.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">정수 ℤ</text>
+<rect x="530" y="232" width="130" height="44" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="595" y="258.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">정수가 아닌 분수</text>
+<rect x="700" y="85" width="120" height="44" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="760" y="111.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">자연수 ℕ (양수)</text>
+<rect x="700" y="145" width="120" height="44" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="760" y="171.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">음의 정수</text>
+<rect x="700" y="200" width="240" height="28" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="820" y="218.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">유한소수</text>
+<rect x="700" y="234" width="240" height="28" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="820" y="252.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">2진 유한소수 (분모가 2의 거듭제곱)</text>
+<rect x="700" y="268" width="240" height="28" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="820" y="286.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">순환소수</text>
+<rect x="700" y="318" width="240" height="28" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="820" y="336.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">대수적 무리수 (예: √2)</text>
+<rect x="700" y="352" width="240" height="28" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="820" y="370.68" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">초월수 (예: π, e)</text>
+<rect x="860" y="68" width="80" height="25" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="900" y="85.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">0</text>
+<rect x="860" y="97" width="80" height="25" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="900" y="114.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="860" y="126" width="80" height="25" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="900" y="143.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">소수</text>
+<rect x="860" y="155" width="80" height="25" rx="6" fill="#ffffff" stroke="#868e96" stroke-width="1.5"/>
+<text x="900" y="172.18" font-size="13" text-anchor="middle" fill="#212529" font-weight="700">합성수</text>
+<polyline points="150,262 170,262" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="170,212 170,412" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="170,212 190,212" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="170,412 190,412" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="320,212 340,212" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="340,172 340,352" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="340,172 360,172" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="340,352 360,352" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="490,172 510,172" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="510,127 510,254" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="510,127 530,127" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="510,254 530,254" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="660,127 680,127" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="680,107 680,167" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="680,107 700,107" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="680,167 700,167" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="660,254 680,254" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="680,214 680,282" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="680,214 700,214" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="680,248 700,248" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="680,282 700,282" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="490,352 595,352" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="595,332 595,366" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="595,332 700,332" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="595,366 700,366" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="820,107 840,107" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="840,80.5 840,167.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="840,80.5 860,80.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="840,109.5 860,109.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="840,138.5 860,138.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="840,167.5 860,167.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<rect x="360" y="400" width="580" height="30.125" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="370" y="419.125" font-size="12.5" text-anchor="start" fill="#212529">0을 자연수에 넣을지는 정의에 따라 다르다. 이 분류는 0을 포함한 경우이다.</text>
+</svg>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>디스크 포맷팅: 트랙의 섹터 형식</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">디스크 포맷팅: 트랙의 섹터 형식</text>
+<text x="480" y="51" text-anchor="middle" font-size="12.5" fill="#495057">Winchester Disk Format (Seagate ST506), 트랙당 30섹터, 섹터당 600바이트</text>
+<text x="56" y="104" font-size="12.5" text-anchor="end" fill="#212529" font-weight="700">섹터</text>
+<text x="56" y="118" font-size="12.5" text-anchor="end" fill="#212529" font-weight="700">신호</text>
+<text x="56" y="241" font-size="12.5" text-anchor="end" fill="#212529" font-weight="700">바이트</text>
+<polyline points="62,120 70,120 70,92 84,92 84,120 330,120 330,92 344,92 344,120 590,120 598,120" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<polyline points="626,120 640,120 640,92 654,92 654,120 900,120 900,92 914,92 914,120 924,120" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<text x="612" y="125" font-size="20" text-anchor="middle" fill="#495057" font-weight="700">…</text>
+<text x="612" y="190" font-size="20" text-anchor="middle" fill="#495057" font-weight="700">…</text>
+<text x="207" y="110" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">물리 섹터 0</text>
+<rect x="70" y="150" width="52" height="70" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+<text x="96" y="189.32" font-size="12" text-anchor="middle" fill="#212529">갭 1</text>
+<text x="96" y="241" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">17</text>
+<rect x="122" y="150" width="52" height="70" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="148" y="181.52" font-size="12" text-anchor="middle" fill="#212529">ID</text>
+<text x="148" y="197.12" font-size="12" text-anchor="middle" fill="#212529">필드 0</text>
+<text x="148" y="241" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">7</text>
+<rect x="174" y="150" width="52" height="70" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+<text x="200" y="189.32" font-size="12" text-anchor="middle" fill="#212529">갭 2</text>
+<text x="200" y="241" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">41</text>
+<rect x="226" y="150" width="52" height="70" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="252" y="181.52" font-size="12" text-anchor="middle" fill="#212529">데이터</text>
+<text x="252" y="197.12" font-size="12" text-anchor="middle" fill="#212529">필드 0</text>
+<text x="252" y="241" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">515</text>
+<rect x="278" y="150" width="52" height="70" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+<text x="304" y="189.32" font-size="12" text-anchor="middle" fill="#212529">갭 3</text>
+<text x="304" y="241" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">20</text>
+<polyline points="70,120 70,150" fill="none" stroke="#868e96" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="467" y="110" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">물리 섹터 1</text>
+<rect x="330" y="150" width="52" height="70" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+<text x="356" y="189.32" font-size="12" text-anchor="middle" fill="#212529">갭 1</text>
+<text x="356" y="241" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">17</text>
+<rect x="382" y="150" width="52" height="70" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="408" y="181.52" font-size="12" text-anchor="middle" fill="#212529">ID</text>
+<text x="408" y="197.12" font-size="12" text-anchor="middle" fill="#212529">필드 1</text>
+<text x="408" y="241" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">7</text>
+<rect x="434" y="150" width="52" height="70" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+<text x="460" y="189.32" font-size="12" text-anchor="middle" fill="#212529">갭 2</text>
+<text x="460" y="241" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">41</text>
+<rect x="486" y="150" width="52" height="70" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="512" y="181.52" font-size="12" text-anchor="middle" fill="#212529">데이터</text>
+<text x="512" y="197.12" font-size="12" text-anchor="middle" fill="#212529">필드 1</text>
+<text x="512" y="241" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">515</text>
+<rect x="538" y="150" width="52" height="70" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+<text x="564" y="189.32" font-size="12" text-anchor="middle" fill="#212529">갭 3</text>
+<text x="564" y="241" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">20</text>
+<polyline points="330,120 330,150" fill="none" stroke="#868e96" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="777" y="110" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">물리 섹터 29</text>
+<rect x="640" y="150" width="52" height="70" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+<text x="666" y="189.32" font-size="12" text-anchor="middle" fill="#212529">갭 1</text>
+<text x="666" y="241" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">17</text>
+<rect x="692" y="150" width="52" height="70" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="718" y="181.52" font-size="12" text-anchor="middle" fill="#212529">ID</text>
+<text x="718" y="197.12" font-size="12" text-anchor="middle" fill="#212529">필드 29</text>
+<text x="718" y="241" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">7</text>
+<rect x="744" y="150" width="52" height="70" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+<text x="770" y="189.32" font-size="12" text-anchor="middle" fill="#212529">갭 2</text>
+<text x="770" y="241" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">41</text>
+<rect x="796" y="150" width="52" height="70" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="822" y="181.52" font-size="12" text-anchor="middle" fill="#212529">데이터</text>
+<text x="822" y="197.12" font-size="12" text-anchor="middle" fill="#212529">필드 29</text>
+<text x="822" y="241" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">515</text>
+<rect x="848" y="150" width="52" height="70" rx="0" fill="#f1f3f5" stroke="#868e96" stroke-width="1.2"/>
+<text x="874" y="189.32" font-size="12" text-anchor="middle" fill="#212529">갭 3</text>
+<text x="874" y="241" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">20</text>
+<polyline points="640,120 640,150" fill="none" stroke="#868e96" stroke-width="1" stroke-dasharray="6 4"/>
+<polyline points="900,120 900,150" fill="none" stroke="#868e96" stroke-width="1" stroke-dasharray="6 4"/>
+<polyline points="640,266 900,266" fill="none" stroke="#e03131" stroke-width="1.8" marker-end="url(#ae03131)" marker-start="url(#ae03131)"/>
+<text x="770" y="285" font-size="12.5" text-anchor="middle" fill="#e03131" font-weight="700">17 + 7 + 41 + 515 + 20 = 600바이트/섹터</text>
+<polyline points="122,246 36,316" fill="none" stroke="#1c7ed6" stroke-width="1.2" stroke-dasharray="6 4"/>
+<polyline points="174,246 426,316" fill="none" stroke="#1c7ed6" stroke-width="1.2" stroke-dasharray="6 4"/>
+<rect x="36" y="316" width="78" height="42" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="75" y="341.32" font-size="12" text-anchor="middle" fill="#212529">동기 바이트</text>
+<text x="75" y="376" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="114" y="316" width="78" height="42" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="153" y="341.32" font-size="12" text-anchor="middle" fill="#212529">트랙 번호</text>
+<text x="153" y="376" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">2</text>
+<rect x="192" y="316" width="78" height="42" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="231" y="341.32" font-size="12" text-anchor="middle" fill="#212529">헤드 번호</text>
+<text x="231" y="376" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="270" y="316" width="78" height="42" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="309" y="341.32" font-size="12" text-anchor="middle" fill="#212529">섹터 번호</text>
+<text x="309" y="376" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="348" y="316" width="78" height="42" rx="0" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="387" y="341.32" font-size="12" text-anchor="middle" fill="#212529">CRC</text>
+<text x="387" y="376" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">2</text>
+<text x="231" y="398" font-size="12.5" text-anchor="middle" fill="#1c7ed6" font-weight="700">ID 필드 (제어 정보): 1 + 2 + 1 + 1 + 2 = 7바이트</text>
+<polyline points="486,246 470,316" fill="none" stroke="#2f9e44" stroke-width="1.2" stroke-dasharray="6 4"/>
+<polyline points="538,246 704,316" fill="none" stroke="#2f9e44" stroke-width="1.2" stroke-dasharray="6 4"/>
+<rect x="470" y="316" width="78" height="42" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="509" y="341.32" font-size="12" text-anchor="middle" fill="#212529">동기 바이트</text>
+<text x="509" y="376" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">1</text>
+<rect x="548" y="316" width="78" height="42" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="587" y="341.32" font-size="12" text-anchor="middle" fill="#212529">데이터</text>
+<text x="587" y="376" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">512</text>
+<rect x="626" y="316" width="78" height="42" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="665" y="341.32" font-size="12" text-anchor="middle" fill="#212529">CRC</text>
+<text x="665" y="376" font-size="12.5" text-anchor="middle" fill="#212529" font-weight="700">2</text>
+<text x="587" y="398" font-size="12.5" text-anchor="middle" fill="#2f9e44" font-weight="700">데이터 필드: 1 + 512 + 2 = 515바이트</text>
+<rect x="724" y="316" width="216" height="81.6" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="734" y="334.6" font-size="12" text-anchor="start" fill="#212529">갭(Gap): 필드 사이를 띄워</text>
+<text x="734" y="352" font-size="12" text-anchor="start" fill="#212529">구분하는 빈 구간</text>
+<text x="734" y="369.4" font-size="12" text-anchor="start" fill="#212529">동기 바이트: 필드의 시작 표시</text>
+<text x="734" y="386.8" font-size="12" text-anchor="start" fill="#212529">CRC: 오류 검출 코드</text>
+<rect x="36" y="420" width="904" height="66.375" rx="6" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<text x="46" y="439.125" font-size="12.5" text-anchor="start" fill="#212529">포맷팅은 디스크 구성을 검사하고, 트랙 시작점과 섹터의 시작 · 끝 같은 제어 정보를 디스크에 기록하는 과정이다.</text>
+<text x="46" y="457.25" font-size="12.5" text-anchor="start" fill="#212529">트랙 하나: 600 × 30 = 18,000바이트, 그중 사용자 데이터는 512 × 30 = 15,360바이트로 85.3%다. 포맷하면 용량이 줄어드는 이유다.</text>
+<text x="46" y="475.375" font-size="12.5" text-anchor="start" fill="#212529">저수준 포맷팅은 트랙과 섹터를 나누는 물리적 작업, 고수준 포맷팅은 그 위에 NTFS, FAT32 같은 파일 시스템을 만드는 작업이다.</text>
+</svg>

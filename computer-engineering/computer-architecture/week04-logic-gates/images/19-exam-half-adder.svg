@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 300" width="940" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Segoe UI',sans-serif">
+<title>반가산기 회로</title>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#212529"/></marker><marker id="a495057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#495057"/></marker><marker id="ae03131" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e03131"/></marker><marker id="a1c7ed6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#1c7ed6"/></marker><marker id="a2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2f9e44"/></marker><marker id="ae8590c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#e8590c"/></marker><marker id="a7048e8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#7048e8"/></marker><marker id="a868e96" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#868e96"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">반가산기 회로</text>
+<text x="470" y="51" text-anchor="middle" font-size="12.5" fill="#495057">1비트 두 수를 더해 합(Sum)과 자리올림(Carry)을 구한다</text>
+<polyline points="73.5,110 150,110 150,115.5 217.5,115.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="73.5,140 150,140 150,134.5 217.5,134.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="73.5,110 130,110 130,200.5 220,200.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="73.5,140 110,140 110,219.5 220,219.5" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="270,125 326.5,125" fill="none" stroke="#495057" stroke-width="1.6"/>
+<polyline points="270,210 326.5,210" fill="none" stroke="#495057" stroke-width="1.6"/>
+<text x="62" y="114.5" font-size="14" text-anchor="end" fill="#1c7ed6" font-weight="700">A</text>
+<circle cx="70" cy="110" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<text x="62" y="144.5" font-size="14" text-anchor="end" fill="#1c7ed6" font-weight="700">B</text>
+<circle cx="70" cy="140" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<path d="M220 106 H237.5 Q259 106 270 125 Q259 144 237.5 144 H220 Q232 125 220 106 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<path d="M213 106 Q225 125 213 144" fill="none" stroke="#212529" stroke-width="1.7"/>
+<path d="M220 191 H251 A19 19 0 0 1 251 229 H220 Z" fill="#ffffff" stroke="#212529" stroke-width="1.7"/>
+<circle cx="130" cy="110" r="3.2" fill="#495057"/>
+<circle cx="110" cy="140" r="3.2" fill="#495057"/>
+<circle cx="330" cy="125" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<text x="339" y="129.5" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">Sum = A⊕B</text>
+<circle cx="330" cy="210" r="3.5" fill="#fff" stroke="#495057" stroke-width="1.5"/>
+<text x="339" y="214.5" font-size="14" text-anchor="start" fill="#e03131" font-weight="700">Carry = A·B</text>
+<rect x="560" y="80" width="50" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="585" y="98.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">A</text>
+<rect x="610" y="80" width="50" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="635" y="98.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">B</text>
+<rect x="660" y="80" width="70" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="695" y="98.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">Carry</text>
+<rect x="730" y="80" width="70" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="765" y="98.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">Sum</text>
+<rect x="800" y="80" width="90" height="28" fill="#1c7ed6" fill-opacity=".18" stroke="#1c7ed6" stroke-width="1"/>
+<text x="845" y="98.32" font-size="12" text-anchor="middle" fill="#212529" font-weight="700">A+B</text>
+<rect x="560" y="108" width="50" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="585" y="126.32" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="610" y="108" width="50" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="635" y="126.32" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="660" y="108" width="70" height="28" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="695" y="126.32" font-size="12" text-anchor="middle" fill="#e8590c" font-weight="700">0</text>
+<rect x="730" y="108" width="70" height="28" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="765" y="126.32" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">0</text>
+<rect x="800" y="108" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="845" y="126.32" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="560" y="136" width="50" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="585" y="154.32" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="610" y="136" width="50" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="635" y="154.32" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="660" y="136" width="70" height="28" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="695" y="154.32" font-size="12" text-anchor="middle" fill="#e8590c" font-weight="700">0</text>
+<rect x="730" y="136" width="70" height="28" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="765" y="154.32" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<rect x="800" y="136" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="845" y="154.32" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="560" y="164" width="50" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="585" y="182.32" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="610" y="164" width="50" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="635" y="182.32" font-size="12" text-anchor="middle" fill="#212529">0</text>
+<rect x="660" y="164" width="70" height="28" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="695" y="182.32" font-size="12" text-anchor="middle" fill="#e8590c" font-weight="700">0</text>
+<rect x="730" y="164" width="70" height="28" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="765" y="182.32" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">1</text>
+<rect x="800" y="164" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="845" y="182.32" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="560" y="192" width="50" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="585" y="210.32" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="610" y="192" width="50" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="635" y="210.32" font-size="12" text-anchor="middle" fill="#212529">1</text>
+<rect x="660" y="192" width="70" height="28" fill="#fff4e6" stroke="#adb5bd" stroke-width="1"/>
+<text x="695" y="210.32" font-size="12" text-anchor="middle" fill="#e8590c" font-weight="700">1</text>
+<rect x="730" y="192" width="70" height="28" fill="#fff5f5" stroke="#adb5bd" stroke-width="1"/>
+<text x="765" y="210.32" font-size="12" text-anchor="middle" fill="#e03131" font-weight="700">0</text>
+<rect x="800" y="192" width="90" height="28" fill="#fff" stroke="#adb5bd" stroke-width="1"/>
+<text x="845" y="210.32" font-size="12" text-anchor="middle" fill="#212529">2</text>
+<rect x="20" y="246" width="900" height="30.125" rx="6" fill="#f1f3f5" stroke="#868e96" stroke-width="1.5"/>
+<text x="30" y="265.125" font-size="12.5" text-anchor="start" fill="#212529">합은 두 입력이 다를 때만 1이므로 XOR, 자리올림은 둘 다 1일 때만 1이므로 AND로 만든다. 1+1은 이진수 10이다.</text>
+</svg>
